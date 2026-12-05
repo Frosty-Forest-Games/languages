@@ -24,3 +24,11 @@
 
 ## Secrets
 - API keys (audio generation) go only in `.env`, which must be listed in `.gitignore`. Never commit keys.
+
+## Commands
+- `npm run dev`: run the app locally (http://localhost:5173)
+- `npm run build`: type-check and build into `dist/`
+- `npm test`: unit tests
+- `npm run check-data`: check all data files; run after every content batch
+- File layout and data decisions: `docs/00-APP-PLAN.md` §11
+

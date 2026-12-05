@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ill",
+    "pattern": "ill",
+    "title": "ILL: the 'y' sound",
+    "ipa": "/j/",
+    "soundEn": "like 'y' in 'yes'",
+    "soundRu": "как «й»",
+    "rule": "После гласной -ill-, -il на конце (travail, soleil) и чаще всего после согласной (fille) читается как «й». Исключения, где читается «ил»: ville, mille, tranquille и их производные.",
+    "examples": [
+      {
+        "text": "la fille",
+        "ipa": "/la fij/",
+        "soundRu": "ла фи́й",
+        "en": "girl / daughter",
+        "ru": "девочка / дочь",
+        "audio": "audio/fr/reading/fille.mp3"
+      },
+      {
+        "text": "le travail",
+        "ipa": "/lə tʁa.vaj/",
+        "soundRu": "лё тра-ва́й",
+        "en": "work",
+        "ru": "работа",
+        "audio": "audio/fr/reading/travail.mp3"
+      },
+      {
+        "text": "le soleil",
+        "ipa": "/lə sɔ.lɛj/",
+        "soundRu": "лё со-ле́й",
+        "en": "sun",
+        "ru": "солнце",
+        "audio": "audio/fr/reading/soleil.mp3"
+      }
+    ],
+    "exceptions": [
+      "la ville",
+      "mille",
+      "tranquille"
+    ],
+    "categories": [
+      "consonants"
+    ],
+    "audio": "audio/fr/reading/ill.mp3",
+    "verified": false
+  }
+]

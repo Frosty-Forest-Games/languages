@@ -1,0 +1,131 @@
+[
+  {
+    "id": "ile-to-kosztuje",
+    "text": "Ile to kosztuje?",
+    "en": "How much is it?",
+    "ru": "Сколько это стоит?",
+    "ipa": "/ˈilɛ tɔ kɔʂˈtujɛ/",
+    "soundEn": "EE-leh toh kosh-TOO-yeh",
+    "soundRu": "и́-лэ то кош-ту́-е",
+    "context": "Самый нужный вопрос в магазине.",
+    "breakdown": [
+      {
+        "text": "ile",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "to",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "kosztuje",
+        "en": "costs",
+        "ru": "стоит"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 1
+    },
+    "audio": "audio/pl/phrases/ile-to-kosztuje.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-rozumiem",
+    "text": "Nie rozumiem",
+    "en": "I don't understand",
+    "ru": "Я не понимаю",
+    "ipa": "/ɲɛ rɔˈzumjɛm/",
+    "soundEn": "nyeh roh-ZOO-myem",
+    "soundRu": "нье ро-зу́-мьем",
+    "context": "«Я понимаю» — rozumiem.",
+    "breakdown": [
+      {
+        "text": "nie",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "rozumiem",
+        "en": "I understand",
+        "ru": "понимаю"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 2
+    },
+    "audio": "audio/pl/phrases/nie-rozumiem.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-rachunek",
+    "text": "Poproszę rachunek",
+    "en": "The bill, please",
+    "ru": "Счёт, пожалуйста",
+    "ipa": "/pɔˈprɔʂɛ raˈxunɛk/",
+    "soundEn": "poh-PROH-sheh rah-KHOO-nek",
+    "soundRu": "по-про́-шэ ра-ху́-нэк",
+    "context": "Poproszę — вежливое «я бы хотел(а), дайте, пожалуйста». Так же заказывают: poproszę kawę — «кофе, пожалуйста».",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "en": "I'd like / please give me",
+        "ru": "дайте, пожалуйста"
+      },
+      {
+        "text": "rachunek",
+        "en": "bill",
+        "ru": "счёт"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 3
+    },
+    "audio": "audio/pl/phrases/poprosze-rachunek.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-jest",
+    "text": "Gdzie jest…?",
+    "en": "Where is…?",
+    "ru": "Где находится…?",
+    "ipa": "/ɡd͡ʑɛ jɛst/",
+    "soundEn": "gjeh yest",
+    "soundRu": "гдже ест",
+    "context": "Добавьте нужное слово: Gdzie jest toaleta? — «Где туалет?»",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "jest",
+        "en": "is",
+        "ru": "есть, находится"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 4
+    },
+    "audio": "audio/pl/phrases/gdzie-jest.mp3",
+    "verified": false
+  }
+]

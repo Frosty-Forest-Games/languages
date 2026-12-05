@@ -128,7 +128,8 @@ round length.
 
 | Field | Description |
 |---|---|
-| `text` | the word or phrase in the target language. **For French and Polish nouns, include the gender**: French with its article (le / la / l' + un / une); Polish with a gender marker (m / f / n). |
+| `text` | the word or phrase in the target language. French and Spanish nouns include the definite article (le / la / l', el / la). |
+| `gender` | nouns only (Polish, French, Spanish): `"m"`, `"f"` or `"n"`. Shown as a small badge, so the gender is visible even for l' words. (This replaces writing the indefinite article un / une into `text`.) |
 | `en` | English translation |
 | `ru` | Russian translation |
 | `ipa` | International Phonetic Alphabet |
@@ -141,6 +142,7 @@ round length.
 | `learnFirst` | optional, only for essential cards: `{ "deck": "signs", "order": 4 }` |
 | `audio` | path to the audio file (if it's missing, hide the button) |
 | `verified` | `true` once a native speaker has checked it |
+| `doubt` | optional: a note (in Russian) about anything uncertain, for the native-speaker review |
 
 ### 4.2 Letter card (Georgian only)
 See `01-georgian.md`.
@@ -307,7 +309,7 @@ Categories are defined in each language's config file, so adding one later is ea
 
 Stop after each phase so the owner can test it on his phone. Commit to git after each phase.
 
-- [ ] **Phase 1: Skeleton.** Project setup, language switcher, tabs, Learn First / Random /
+- [x] **Phase 1: Skeleton.** Project setup, language switcher, tabs, Learn First / Random /
   Categories layout, the card components, Learn/Test/Quiz modes, archive, localStorage,
   settings. Use a handful of sample cards for each language.
 - [ ] **Phase 2: Deploy.** GitHub Pages + PWA install, so the owner can test on his phone from now on.
@@ -320,3 +322,31 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [ ] **Phase 9: Spanish:** variant settings and comparison layout, Reading, Learn First, Numbers, Time
 - [ ] **Phase 10: English:** structure and first decks
 - [ ] **Phase 11+: Categories** for every language, a few at a time, plus the unverified-cards list
+
+---
+
+## 11. How the files are organised (decided in Phase 1)
+
+```
+data/_shared/categories.json     the shared word and phrase category lists (§7)
+data/<lang>/config.json          the language: sections, categories, accent color, voices, Spanish variants
+data/<lang>/<section>/*.json     the cards; the folder name is the section (letters, reading, words, phrases)
+audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No file = no 🔊 button.
+```
+
+- Each card file is a list `[ … ]` of cards. A file can hold any cards of that section; which decks
+  a card appears in comes only from its `categories` and `learnFirst`.
+- A language's own category with the same id as a shared one replaces it (Spanish Culture has
+  sub-decks per variant); a new id is added at the end of the list.
+- The card type is worked out from its fields: `letter` → letter card, `rule` → reading card,
+  English config → English card, otherwise word / phrase card.
+- Reading tip cards (Georgian) can leave out `pattern`, `ipa` and the sound-alikes.
+- Letter cards only store the modern letter; the Mtavruli, Asomtavruli and Nuskhuri forms are
+  worked out from it. Optional `lookalikes` (letters it's confused with, used for quiz answers)
+  and `handwritten` (path to an SVG, Phase 3).
+- Phrase Learn First has no sub-decks; its cards use `"learnFirst": { "deck": "essentials", … }`.
+- **Settings:** theme, audio autoplay, voice and quiz round length apply to all languages. Quiz
+  question types, the English accent and the Spanish variants are saved per language.
+- **`npm run check-data`** checks every data file (ids, categories, required fields, variants)
+  and counts the unverified cards. Run it after adding content.
+

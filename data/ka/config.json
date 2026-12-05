@@ -1,0 +1,27 @@
+{
+  "code": "ka",
+  "name": "Georgian",
+  "nativeName": "ქართული",
+  "flag": "🇬🇪",
+  "accent": { "light": "#b3261e", "dark": "#ff8a80" },
+  "textScale": 1.3,
+  "cardKind": "standard",
+  "sections": [
+    { "id": "letters", "name": "Letters", "icon": "🔤", "layout": "letters",
+      "categories": [
+        { "id": "alphabet", "name": "Alphabet", "icon": "🔤" },
+        { "id": "reading-tips", "name": "Reading tips", "icon": "📘" }
+      ] },
+    { "id": "words", "name": "Words", "icon": "📖", "layout": "standard", "sharedCategories": "words",
+      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival words", "decks": [
+        { "id": "politeness", "name": "Politeness and basics", "icon": "👋" },
+        { "id": "signs", "name": "Signs", "icon": "🪧" },
+        { "id": "directions", "name": "Directions", "icon": "🧭" },
+        { "id": "little-words", "name": "Question words and little words", "icon": "❓" },
+        { "id": "needs", "name": "Essential verbs and needs", "icon": "🙋" }
+      ] } },
+    { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
+      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] } }
+  ],
+  "voices": { "default": { "female": "ka-GE-EkaNeural", "male": "ka-GE-GiorgiNeural" } }
+}

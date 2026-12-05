@@ -1,0 +1,186 @@
+// Shapes of the config and content files in data/. See docs/00-APP-PLAN.md §4 for the fields.
+
+export type LangCode = 'ka' | 'pl' | 'fr' | 'es' | 'en';
+export type SectionId = 'letters' | 'reading' | 'words' | 'phrases';
+export type Mode = 'learn' | 'test' | 'quiz';
+export type Gender = 'm' | 'f' | 'n';
+
+// ---------- Language config (data/<lang>/config.json) ----------
+
+export interface SubdeckDef {
+  id: string;
+  name: string;
+  icon?: string;
+}
+
+export interface CategoryDef {
+  id: string;
+  name: string;
+  icon: string;
+  pinned?: boolean;
+  subdecks?: SubdeckDef[];
+}
+
+/** English "General" / "Specialist" tiles: each opens a grid of decks, optionally under sub-headings. */
+export interface DeckGroup {
+  id: string;
+  name: string;
+  icon: string;
+  subtitle?: string;
+  headings: { title?: string; categories: string[] }[];
+}
+
+export interface SectionConfig {
+  id: SectionId;
+  name: string;
+  icon: string;
+  layout: 'standard' | 'letters' | 'reading' | 'english';
+  learnFirst?: { title: string; subtitle: string; decks: SubdeckDef[] };
+  /** Name of a list in data/_shared/categories.json to start from. */
+  sharedCategories?: string;
+  /** Language-specific categories. Same id as a shared one = replaces it; new id = added at the end. */
+  categories?: CategoryDef[];
+  groups?: DeckGroup[];
+  wordOfTheDay?: boolean;
+}
+
+export interface Voices {
+  female: string;
+  male: string;
+}
+
+export interface VariantDef {
+  code: string;
+  name: string;
+  flag: string;
+  regions: string;
+  voices: Voices;
+}
+
+export interface LangConfig {
+  code: LangCode;
+  name: string;
+  nativeName: string;
+  flag: string;
+  /** Accent color for light and dark mode. */
+  accent: { light: string; dark: string };
+  /** Size multiplier for target-language text (Georgian needs it bigger). */
+  textScale: number;
+  cardKind: 'standard' | 'english';
+  sections: SectionConfig[];
+  /** Azure voices. Key "default", or accents for English (uk, us, au, ie…). */
+  voices: Record<string, Voices>;
+  variants?: VariantDef[];
+  defaultVariants?: { show: string[]; main: string };
+}
+
+// ---------- Cards (data/<lang>/<section>/*.json, each file is an array of cards) ----------
+
+/** Audio is a path ("audio/ka/words/x.mp3") or, for Spanish, one path per variant. */
+export type AudioRef = string | Record<string, string>;
+
+export interface TextWithMeaning {
+  text: string;
+  en: string;
+  ru: string;
+}
+
+export interface WordFields {
+  text: string;
+  gender?: Gender;
+  en: string;
+  ru: string;
+  ipa: string;
+  soundEn: string;
+  soundRu: string;
+  context?: string;
+  notes?: string;
+  example?: TextWithMeaning;
+  breakdown?: TextWithMeaning[];
+}
+
+interface CardCommon {
+  id: string;
+  categories: string[];
+  verified: boolean;
+  /** A doubt or question about this card's accuracy, for the native-speaker review. */
+  doubt?: string;
+}
+
+export interface RawWordCard extends CardCommon, Partial<WordFields> {
+  learnFirst?: { deck: string; order: number };
+  audio?: AudioRef;
+  /** Spanish: per-variant fields. Missing fields fall back to the shared ones above. */
+  variants?: Record<string, Partial<WordFields>>;
+  /** Spanish: the card exists only in these variants. */
+  onlyIn?: string[];
+}
+
+export interface LetterExample extends TextWithMeaning {
+  ipa?: string;
+  soundRu?: string;
+}
+
+export interface RawLetterCard extends CardCommon {
+  /** The Mkhedruli letter. Mtavruli, Asomtavruli and Nuskhuri forms are worked out from it. */
+  letter: string;
+  name: string;
+  ipa: string;
+  soundEn: string;
+  soundRu: string;
+  examples: LetterExample[];
+  context?: string;
+  /** Letters that beginners confuse with this one (used for plausible quiz answers). */
+  lookalikes?: string[];
+  /** Path to an SVG of the handwritten form (Phase 3). */
+  handwritten?: string;
+  audio?: string;
+}
+
+export interface ReadingExample extends TextWithMeaning {
+  ipa: string;
+  soundRu: string;
+  audio?: AudioRef;
+  /** Spanish: per-variant pronunciation. */
+  variants?: Record<string, { ipa?: string; soundRu?: string }>;
+}
+
+export interface RawReadingCard extends CardCommon {
+  /** The spelling taught, e.g. "cz", "rz / ż". Optional for general tip cards. */
+  pattern?: string;
+  title: string;
+  ipa?: string;
+  soundEn?: string;
+  soundRu?: string;
+  rule: string;
+  examples: ReadingExample[];
+  exceptions?: string[];
+  audio?: AudioRef;
+}
+
+export interface RawEnglishCard extends CardCommon {
+  text: string;
+  pos: string;
+  ipa: string | { uk?: string; us?: string };
+  definition: string;
+  ru: string;
+  example?: string | string[];
+  notes?: string;
+  origin?: string;
+  related?: string[];
+  region?: string;
+  diagram?: { deck: string; highlight: string };
+  audio?: string;
+}
+
+/** Added by the loader to every card. */
+interface Loaded {
+  lang: LangCode;
+  section: SectionId;
+}
+
+export type WordCard = RawWordCard & Loaded & { kind: 'word' };
+export type LetterCard = RawLetterCard & Loaded & { kind: 'letter' };
+export type ReadingCard = RawReadingCard & Loaded & { kind: 'reading' };
+export type EnglishCard = RawEnglishCard & Loaded & { kind: 'english' };
+export type Card = WordCard | LetterCard | ReadingCard | EnglishCard;

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "eau",
+    "text": "l'eau",
+    "gender": "f",
+    "en": "Water",
+    "ru": "Вода",
+    "ipa": "/lo/",
+    "soundEn": "loh",
+    "soundRu": "ло",
+    "context": "eau читается как «о». Из-под крана — l'eau du robinet, это бесплатно в кафе.",
+    "categories": [
+      "food-drinks"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 1
+    },
+    "audio": "audio/fr/words/eau.mp3",
+    "verified": false
+  },
+  {
+    "id": "pain",
+    "text": "le pain",
+    "gender": "m",
+    "en": "Bread",
+    "ru": "Хлеб",
+    "ipa": "/lə pɛ̃/",
+    "soundEn": "luh PAⁿ",
+    "soundRu": "лё пэ́ⁿ",
+    "context": "ain читается как носовое «эⁿ».",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/pain.mp3",
+    "verified": false
+  }
+]

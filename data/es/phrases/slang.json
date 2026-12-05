@@ -1,0 +1,50 @@
+[
+  {
+    "id": "che",
+    "text": "che",
+    "en": "hey / mate (calling someone)",
+    "ru": "эй / слушай",
+    "onlyIn": [
+      "rio"
+    ],
+    "categories": [
+      "slang-rio"
+    ],
+    "variants": {
+      "rio": {
+        "ipa": "/tʃe/",
+        "soundEn": "cheh",
+        "soundRu": "че"
+      }
+    },
+    "context": "Типичное аргентинское и уругвайское обращение. Отсюда прозвище Че Гевары.",
+    "audio": {
+      "rio": "audio/es/phrases/che.rio.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "que-onda",
+    "text": "¿Qué onda?",
+    "en": "What's up?",
+    "ru": "Как дела? / Что нового?",
+    "context": "Дружеское приветствие, только с друзьями и ровесниками. Ответ: nada, aquí nomás («да ничего»).",
+    "onlyIn": [
+      "mx"
+    ],
+    "categories": [
+      "slang-mx"
+    ],
+    "variants": {
+      "mx": {
+        "ipa": "/ke ˈon.da/",
+        "soundEn": "keh OHN-dah",
+        "soundRu": "кэ о́н-да"
+      }
+    },
+    "audio": {
+      "mx": "audio/es/phrases/que-onda.mx.mp3"
+    },
+    "verified": false
+  }
+]

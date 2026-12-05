@@ -1,0 +1,65 @@
+[
+  {
+    "id": "bus",
+    "en": "bus",
+    "ru": "автобус",
+    "gender": "m",
+    "categories": [
+      "transport",
+      "same-different"
+    ],
+    "context": "Одно из самых «разных» слов в испанском: в каждой стране своё. В Мексике camión — это и автобус, и грузовик.",
+    "variants": {
+      "es": {
+        "text": "el autobús",
+        "ipa": "/el aw.toˈβus/",
+        "soundEn": "el ow-toh-BOOS",
+        "soundRu": "эль ау-то-бу́с"
+      },
+      "mx": {
+        "text": "el camión",
+        "ipa": "/el kaˈmjon/",
+        "soundEn": "el kah-MYOHN",
+        "soundRu": "эль ка-мьо́н"
+      },
+      "car": {
+        "text": "la guagua",
+        "gender": "f",
+        "ipa": "/la ˈɣwa.ɣwa/",
+        "soundEn": "lah GWAH-gwah",
+        "soundRu": "ла гуа́-гуа",
+        "notes": "Также на Канарских островах."
+      },
+      "and": {
+        "text": "el bus",
+        "ipa": "/el bus/",
+        "soundEn": "el boos",
+        "soundRu": "эль бус",
+        "notes": "В Колумбии также buseta; в Перу — micro, combi."
+      },
+      "rio": {
+        "text": "el colectivo",
+        "ipa": "/el ko.lek.ˈti.βo/",
+        "soundEn": "el koh-lek-TEE-voh",
+        "soundRu": "эль ко-лек-ти́-во",
+        "notes": "В Уругвае чаще ómnibus."
+      },
+      "cl": {
+        "text": "la micro",
+        "gender": "f",
+        "ipa": "/la ˈmi.kɾo/",
+        "soundEn": "lah MEE-kroh",
+        "soundRu": "ла ми́-кро"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/bus.es.mp3",
+      "mx": "audio/es/words/bus.mx.mp3",
+      "car": "audio/es/words/bus.car.mp3",
+      "and": "audio/es/words/bus.and.mp3",
+      "rio": "audio/es/words/bus.rio.mp3",
+      "cl": "audio/es/words/bus.cl.mp3"
+    },
+    "verified": false
+  }
+]

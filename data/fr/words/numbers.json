@@ -1,0 +1,47 @@
+[
+  {
+    "id": "un",
+    "text": "un",
+    "en": "One",
+    "ru": "Один",
+    "ipa": "/œ̃/",
+    "soundEn": "aⁿ",
+    "soundRu": "эⁿ",
+    "context": "Число 1. С существительными женского рода — une.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/un.mp3",
+    "verified": false
+  },
+  {
+    "id": "deux",
+    "text": "deux",
+    "en": "Two",
+    "ru": "Два",
+    "ipa": "/dø/",
+    "soundEn": "duh",
+    "soundRu": "дё",
+    "context": "Число 2. x в конце не читается.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/deux.mp3",
+    "verified": false
+  },
+  {
+    "id": "trois",
+    "text": "trois",
+    "en": "Three",
+    "ru": "Три",
+    "ipa": "/tʁwa/",
+    "soundEn": "TRWAH",
+    "soundRu": "труа́",
+    "context": "Число 3. s в конце не читается.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/trois.mp3",
+    "verified": false
+  }
+]

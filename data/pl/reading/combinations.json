@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cz",
+    "pattern": "cz",
+    "title": "CZ: hard ch",
+    "ipa": "/t͡ʂ/",
+    "soundEn": "a hard 'ch', like in 'church' but with the tongue further back",
+    "soundRu": "твёрдое «ч» (в русском «ч» всегда мягкое)",
+    "rule": "Сочетание cz всегда читается как твёрдое «ч». Не путайте с ć / ci — мягким «ч».",
+    "examples": [
+      {
+        "text": "czas",
+        "ipa": "/t͡ʂas/",
+        "soundRu": "час",
+        "en": "time",
+        "ru": "время",
+        "audio": "audio/pl/reading/czas.mp3"
+      },
+      {
+        "text": "czekolada",
+        "ipa": "/t͡ʂɛkɔˈlada/",
+        "soundRu": "че-ко-ла́-да",
+        "en": "chocolate",
+        "ru": "шоколад",
+        "audio": "audio/pl/reading/czekolada.mp3"
+      },
+      {
+        "text": "cztery",
+        "ipa": "/ˈt͡ʂtɛrɨ/",
+        "soundRu": "чтэ́-ры",
+        "en": "four",
+        "ru": "четыре",
+        "audio": "audio/pl/reading/cztery.mp3"
+      }
+    ],
+    "categories": [
+      "combinations"
+    ],
+    "audio": "audio/pl/reading/cz.mp3",
+    "verified": false
+  },
+  {
+    "id": "sz",
+    "pattern": "sz",
+    "title": "SZ: hard sh",
+    "ipa": "/ʂ/",
+    "soundEn": "'sh', with the tongue further back",
+    "soundRu": "твёрдое «ш»",
+    "rule": "Сочетание sz всегда читается как твёрдое «ш». Не путайте с ś / si — мягким «сь».",
+    "examples": [
+      {
+        "text": "szafa",
+        "ipa": "/ˈʂafa/",
+        "soundRu": "ша́-фа",
+        "en": "wardrobe",
+        "ru": "шкаф",
+        "audio": "audio/pl/reading/szafa.mp3"
+      },
+      {
+        "text": "kasza",
+        "ipa": "/ˈkaʂa/",
+        "soundRu": "ка́-ша",
+        "en": "groats, porridge",
+        "ru": "каша, крупа",
+        "audio": "audio/pl/reading/kasza.mp3"
+      },
+      {
+        "text": "proszę",
+        "ipa": "/ˈprɔʂɛ/",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста",
+        "audio": "audio/pl/reading/prosze.mp3"
+      }
+    ],
+    "categories": [
+      "combinations"
+    ],
+    "audio": "audio/pl/reading/sz.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "words": [
+    { "id": "numbers", "name": "Numbers", "icon": "🔢", "pinned": true, "subdecks": [
+      { "id": "numbers-0-20", "name": "0–20" },
+      { "id": "numbers-tens", "name": "Tens" },
+      { "id": "numbers-hundreds", "name": "Hundreds" },
+      { "id": "numbers-thousands", "name": "Thousands" },
+      { "id": "numbers-ordinals", "name": "Ordinals" },
+      { "id": "numbers-rules", "name": "Rules: building any number" },
+      { "id": "numbers-practice", "name": "Number practice" }
+    ] },
+    { "id": "time", "name": "Time", "icon": "🕐", "pinned": true, "subdecks": [
+      { "id": "time-days", "name": "Days of the week" },
+      { "id": "time-months", "name": "Months" },
+      { "id": "time-seasons", "name": "Seasons" },
+      { "id": "time-clock", "name": "Clock time" },
+      { "id": "time-words", "name": "Time words" },
+      { "id": "time-dates", "name": "Dates and years" }
+    ] },
+    { "id": "politeness", "name": "Greetings and politeness", "icon": "👋" },
+    { "id": "verbs", "name": "Useful verbs", "icon": "🏃" },
+    { "id": "adjectives", "name": "Describing words", "icon": "🎨" },
+    { "id": "little-words", "name": "Little words", "icon": "🔤" },
+    { "id": "food", "name": "Food and drink", "icon": "🍽", "subdecks": [
+      { "id": "food-fruit", "name": "Fruit" },
+      { "id": "food-vegetables", "name": "Vegetables" },
+      { "id": "food-meat-fish", "name": "Meat and fish" },
+      { "id": "food-drinks", "name": "Drinks" },
+      { "id": "food-basics", "name": "Basics" },
+      { "id": "food-dishes", "name": "National dishes" }
+    ] },
+    { "id": "restaurant", "name": "Restaurant and café", "icon": "☕" },
+    { "id": "shopping", "name": "Shopping and money", "icon": "🛒" },
+    { "id": "transport", "name": "Transport", "icon": "🚕" },
+    { "id": "city", "name": "City and directions", "icon": "🏙" },
+    { "id": "places", "name": "Places", "icon": "🏛" },
+    { "id": "home", "name": "Home and household", "icon": "🏠" },
+    { "id": "body", "name": "Body", "icon": "🫀" },
+    { "id": "health", "name": "Health and pharmacy", "icon": "💊" },
+    { "id": "people", "name": "People and family", "icon": "👪" },
+    { "id": "feelings", "name": "Feelings and personality", "icon": "😊" },
+    { "id": "clothes", "name": "Clothes", "icon": "👕" },
+    { "id": "colors", "name": "Colors and shapes", "icon": "🌈" },
+    { "id": "weather", "name": "Weather and nature", "icon": "🌦" },
+    { "id": "animals", "name": "Animals", "icon": "🐾" },
+    { "id": "work", "name": "Work and study", "icon": "💼" },
+    { "id": "tech", "name": "Phone and tech", "icon": "📱" },
+    { "id": "emergencies", "name": "Emergencies and safety", "icon": "🚨" },
+    { "id": "culture", "name": "Culture", "icon": "🎭" }
+  ],
+  "phrases": [
+    { "id": "numbers", "name": "Numbers", "icon": "🔢", "pinned": true },
+    { "id": "time", "name": "Time", "icon": "🕐", "pinned": true },
+    { "id": "small-talk", "name": "Small talk", "icon": "👋" },
+    { "id": "restaurant", "name": "Restaurant", "icon": "☕" },
+    { "id": "shopping", "name": "Shopping", "icon": "🛒" },
+    { "id": "transport", "name": "Transport and taxi", "icon": "🚕" },
+    { "id": "hotel", "name": "Hotel and renting", "icon": "🏨" },
+    { "id": "doctor", "name": "Doctor and pharmacy", "icon": "💊" },
+    { "id": "emergencies", "name": "Emergencies", "icon": "🚨" },
+    { "id": "phone", "name": "Phone and messages", "icon": "📱" },
+    { "id": "culture", "name": "Culture", "icon": "🎭" },
+    { "id": "everyday", "name": "Everyday expressions and reactions", "icon": "💬" }
+  ]
+}

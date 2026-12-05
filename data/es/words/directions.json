@@ -1,0 +1,118 @@
+[
+  {
+    "id": "izquierda",
+    "text": "a la izquierda",
+    "en": "To the left",
+    "ru": "Налево",
+    "context": "«Налево», «слева». Направо — a la derecha.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 1
+    },
+    "variants": {
+      "es": {
+        "ipa": "/a la iθˈkjeɾ.ða/",
+        "soundEn": "ah lah eeth-KYEHR-dah",
+        "soundRu": "а ла иθ-кье́р-да"
+      },
+      "mx": {
+        "ipa": "/a la isˈkjeɾ.ða/",
+        "soundEn": "ah lah ees-KYEHR-dah",
+        "soundRu": "а ла ис-кье́р-да"
+      },
+      "car": {
+        "ipa": "/a la isˈkjeɾ.ða/",
+        "soundEn": "ah lah ees-KYEHR-dah",
+        "soundRu": "а ла ис-кье́р-да"
+      },
+      "and": {
+        "ipa": "/a la isˈkjeɾ.ða/",
+        "soundEn": "ah lah ees-KYEHR-dah",
+        "soundRu": "а ла ис-кье́р-да"
+      },
+      "rio": {
+        "ipa": "/a la isˈkjeɾ.ða/",
+        "soundEn": "ah lah ees-KYEHR-dah",
+        "soundRu": "а ла ис-кье́р-да"
+      },
+      "cl": {
+        "ipa": "/a la isˈkjeɾ.ða/",
+        "soundEn": "ah lah ees-KYEHR-dah",
+        "soundRu": "а ла ис-кье́р-да"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/izquierda.es.mp3",
+      "mx": "audio/es/words/izquierda.mx.mp3",
+      "car": "audio/es/words/izquierda.car.mp3",
+      "and": "audio/es/words/izquierda.and.mp3",
+      "rio": "audio/es/words/izquierda.rio.mp3",
+      "cl": "audio/es/words/izquierda.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "straight-ahead",
+    "en": "Straight ahead",
+    "ru": "Прямо",
+    "context": "В Испании говорят todo recto, в Латинской Америке — (todo) derecho. Осторожно: a la derecha — это «направо».",
+    "categories": [
+      "city",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "variants": {
+      "es": {
+        "text": "todo recto",
+        "ipa": "/ˈto.ðo ˈrek.to/",
+        "soundEn": "TOH-doh REK-toh",
+        "soundRu": "то́-до рре́к-то"
+      },
+      "mx": {
+        "text": "todo derecho",
+        "ipa": "/ˈto.ðo ðeˈɾe.tʃo/",
+        "soundEn": "TOH-doh deh-REH-choh",
+        "soundRu": "то́-до дэ-рэ́-чо"
+      },
+      "car": {
+        "text": "todo derecho",
+        "ipa": "/ˈto.ðo ðeˈɾe.tʃo/",
+        "soundEn": "TOH-doh deh-REH-choh",
+        "soundRu": "то́-до дэ-рэ́-чо"
+      },
+      "and": {
+        "text": "todo derecho",
+        "ipa": "/ˈto.ðo ðeˈɾe.tʃo/",
+        "soundEn": "TOH-doh deh-REH-choh",
+        "soundRu": "то́-до дэ-рэ́-чо"
+      },
+      "rio": {
+        "text": "todo derecho",
+        "ipa": "/ˈto.ðo ðeˈɾe.tʃo/",
+        "soundEn": "TOH-doh deh-REH-choh",
+        "soundRu": "то́-до дэ-рэ́-чо"
+      },
+      "cl": {
+        "text": "todo derecho",
+        "ipa": "/ˈto.ðo ðeˈɾe.tʃo/",
+        "soundEn": "TOH-doh deh-REH-choh",
+        "soundRu": "то́-до дэ-рэ́-чо"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/straight-ahead.es.mp3",
+      "mx": "audio/es/words/straight-ahead.mx.mp3",
+      "car": "audio/es/words/straight-ahead.car.mp3",
+      "and": "audio/es/words/straight-ahead.and.mp3",
+      "rio": "audio/es/words/straight-ahead.rio.mp3",
+      "cl": "audio/es/words/straight-ahead.cl.mp3"
+    },
+    "verified": false
+  }
+]

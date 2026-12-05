@@ -1,0 +1,131 @@
+[
+  {
+    "id": "cest-combien",
+    "text": "C'est combien ?",
+    "en": "How much is it?",
+    "ru": "Сколько стоит?",
+    "ipa": "/sɛ kɔ̃.bjɛ̃/",
+    "soundEn": "seh kohⁿ-BYAⁿ",
+    "soundRu": "сэ коⁿ-бьэ́ⁿ",
+    "context": "Разговорный вопрос о цене. Вежливее — Combien ça coûte ?",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "combien",
+        "en": "how much",
+        "ru": "сколько"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 1
+    },
+    "audio": "audio/fr/phrases/cest-combien.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-ne-comprends-pas",
+    "text": "Je ne comprends pas",
+    "en": "I don't understand",
+    "ru": "Я не понимаю",
+    "ipa": "/ʒə nə kɔ̃.pʁɑ̃ pa/",
+    "soundEn": "zhuh nuh kohⁿ-prahⁿ PAH",
+    "soundRu": "жё нё коⁿ-праⁿ па́",
+    "context": "В быстрой речи ne часто выпадает: «je comprends pas».",
+    "breakdown": [
+      {
+        "text": "je",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "ne … pas",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "comprends",
+        "en": "understand",
+        "ru": "понимаю"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 2
+    },
+    "audio": "audio/fr/phrases/je-ne-comprends-pas.mp3",
+    "verified": false
+  },
+  {
+    "id": "laddition",
+    "text": "L'addition, s'il vous plaît",
+    "en": "The bill, please",
+    "ru": "Счёт, пожалуйста",
+    "ipa": "/la.di.sjɔ̃ sil vu plɛ/",
+    "soundEn": "lah-dee-SYOHⁿ, seel voo PLEH",
+    "soundRu": "ла-ди-сьо́ⁿ, силь ву плэ́",
+    "context": "Во Франции счёт не приносят, пока вы его не попросите.",
+    "breakdown": [
+      {
+        "text": "l'addition",
+        "en": "the bill",
+        "ru": "счёт"
+      },
+      {
+        "text": "s'il vous plaît",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 3
+    },
+    "audio": "audio/fr/phrases/laddition.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-est",
+    "text": "Où est… ?",
+    "en": "Where is…?",
+    "ru": "Где находится…?",
+    "ipa": "/u ɛ/",
+    "soundEn": "oo EH",
+    "soundRu": "у э́",
+    "context": "Добавьте нужное слово: Où est la gare ? — «Где вокзал?»",
+    "breakdown": [
+      {
+        "text": "où",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "est",
+        "en": "is",
+        "ru": "находится"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 4
+    },
+    "audio": "audio/fr/phrases/ou-est.mp3",
+    "verified": false
+  }
+]

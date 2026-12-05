@@ -1,0 +1,583 @@
+{
+  "code": "en",
+  "name": "English",
+  "nativeName": "English",
+  "flag": "🇬🇧",
+  "accent": {
+    "light": "#0f766e",
+    "dark": "#5eead4"
+  },
+  "textScale": 1,
+  "cardKind": "english",
+  "sections": [
+    {
+      "id": "words",
+      "name": "Words",
+      "icon": "📖",
+      "layout": "english",
+      "wordOfTheDay": true,
+      "categories": [
+        {
+          "id": "things-with-names",
+          "name": "Things you didn't know had a name",
+          "icon": "🏷"
+        },
+        {
+          "id": "rare-beautiful",
+          "name": "Rare and beautiful words",
+          "icon": "✨"
+        },
+        {
+          "id": "precise-verbs",
+          "name": "Precise verbs",
+          "icon": "🏃"
+        },
+        {
+          "id": "rich-adjectives",
+          "name": "Rich adjectives",
+          "icon": "🎨"
+        },
+        {
+          "id": "emotions",
+          "name": "Emotions and states of mind",
+          "icon": "😶"
+        },
+        {
+          "id": "character",
+          "name": "Character and personality",
+          "icon": "🧑"
+        },
+        {
+          "id": "appearance",
+          "name": "Describing appearance",
+          "icon": "👤"
+        },
+        {
+          "id": "sounds",
+          "name": "Sounds",
+          "icon": "🔊"
+        },
+        {
+          "id": "movement",
+          "name": "Movement and ways of walking",
+          "icon": "🚶"
+        },
+        {
+          "id": "light-texture",
+          "name": "Light, color and texture",
+          "icon": "💡"
+        },
+        {
+          "id": "speaking",
+          "name": "Ways of speaking",
+          "icon": "🗣"
+        },
+        {
+          "id": "thinking",
+          "name": "Thinking and arguing",
+          "icon": "🧠"
+        },
+        {
+          "id": "landscape",
+          "name": "Landscape and nature",
+          "icon": "🏞"
+        },
+        {
+          "id": "taste",
+          "name": "Taste and food words",
+          "icon": "🍋"
+        },
+        {
+          "id": "confused",
+          "name": "Commonly confused words",
+          "icon": "🔀"
+        },
+        {
+          "id": "formal",
+          "name": "Formal and academic",
+          "icon": "🎓"
+        },
+        {
+          "id": "insults-compliments",
+          "name": "Witty insults and compliments",
+          "icon": "🗡"
+        },
+        {
+          "id": "specialist-knife",
+          "name": "Knife",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-car",
+          "name": "Car",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-bicycle",
+          "name": "Bicycle",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-shoe",
+          "name": "Shoe",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-clothing-parts",
+          "name": "Clothing parts (sewing)",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-kitchen-tools",
+          "name": "Kitchen tools",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-workshop-tools",
+          "name": "Workshop tools",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-furniture",
+          "name": "Furniture",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-guitar",
+          "name": "Guitar",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-clock-and-watch",
+          "name": "Clock and watch",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-everyday-objects",
+          "name": "Umbrella, lock, key and other everyday objects",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-jewelry-and-gems",
+          "name": "Jewelry and gems",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-book",
+          "name": "Book",
+          "icon": "🔧"
+        },
+        {
+          "id": "specialist-detailed-anatomy",
+          "name": "Detailed anatomy",
+          "icon": "🫀"
+        },
+        {
+          "id": "specialist-face-and-head",
+          "name": "Face and head",
+          "icon": "🫀"
+        },
+        {
+          "id": "specialist-hands-and-feet",
+          "name": "Hands and feet",
+          "icon": "🫀"
+        },
+        {
+          "id": "specialist-hair-and-beards",
+          "name": "Hair and beards",
+          "icon": "🫀"
+        },
+        {
+          "id": "specialist-bones",
+          "name": "Bones",
+          "icon": "🫀"
+        },
+        {
+          "id": "specialist-organs",
+          "name": "Organs",
+          "icon": "🫀"
+        },
+        {
+          "id": "specialist-trees-and-leaves",
+          "name": "Trees and leaves",
+          "icon": "🌿"
+        },
+        {
+          "id": "specialist-flowers",
+          "name": "Flowers",
+          "icon": "🌿"
+        },
+        {
+          "id": "specialist-birds",
+          "name": "Birds",
+          "icon": "🌿"
+        },
+        {
+          "id": "specialist-clouds-weather",
+          "name": "Clouds and weather phenomena",
+          "icon": "🌿"
+        },
+        {
+          "id": "specialist-landforms-and-geology",
+          "name": "Landforms and geology",
+          "icon": "🌿"
+        },
+        {
+          "id": "specialist-ocean-and-coast",
+          "name": "Ocean and coast",
+          "icon": "🌿"
+        },
+        {
+          "id": "specialist-insects",
+          "name": "Insects",
+          "icon": "🌿"
+        },
+        {
+          "id": "specialist-horses",
+          "name": "Horses (anatomy and tack)",
+          "icon": "🌿"
+        },
+        {
+          "id": "specialist-house-and-construction",
+          "name": "House and construction",
+          "icon": "🏛"
+        },
+        {
+          "id": "specialist-architecture",
+          "name": "Architecture",
+          "icon": "🏛"
+        },
+        {
+          "id": "specialist-castle-and-medieval",
+          "name": "Castle and medieval",
+          "icon": "🏛"
+        },
+        {
+          "id": "specialist-church-and-cathedral",
+          "name": "Church and cathedral",
+          "icon": "🏛"
+        },
+        {
+          "id": "specialist-ship-and-sailing",
+          "name": "Ship and sailing",
+          "icon": "🏛"
+        },
+        {
+          "id": "specialist-railway",
+          "name": "Railway",
+          "icon": "🏛"
+        },
+        {
+          "id": "specialist-airport-and-aircraft",
+          "name": "Airport and aircraft",
+          "icon": "🏛"
+        },
+        {
+          "id": "specialist-theatre",
+          "name": "Theatre",
+          "icon": "🏛"
+        },
+        {
+          "id": "specialist-law-and-courtroom",
+          "name": "Law and courtroom",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-medicine-and-hospital",
+          "name": "Medicine and hospital",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-finance-and-money",
+          "name": "Finance and money",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-cooking-techniques",
+          "name": "Cooking techniques",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-music-theory",
+          "name": "Music theory",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-painting-and-art",
+          "name": "Painting and art",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-typography-and-printing",
+          "name": "Typography and printing",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-photography-and-film",
+          "name": "Photography and film",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-computers-and-networking",
+          "name": "Computers and networking",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-military-ranks",
+          "name": "Military ranks",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-plumbing-and-electrics",
+          "name": "Plumbing and electrics",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-sewing-and-textiles",
+          "name": "Sewing and textiles",
+          "icon": "💼"
+        },
+        {
+          "id": "specialist-trades",
+          "name": "Trades and job titles",
+          "icon": "💼"
+        }
+      ],
+      "groups": [
+        {
+          "id": "general",
+          "name": "General",
+          "icon": "🌐",
+          "subtitle": "Broad vocabulary themes",
+          "headings": [
+            {
+              "categories": [
+                "things-with-names",
+                "rare-beautiful",
+                "precise-verbs",
+                "rich-adjectives",
+                "emotions",
+                "character",
+                "appearance",
+                "sounds",
+                "movement",
+                "light-texture",
+                "speaking",
+                "thinking",
+                "landscape",
+                "taste",
+                "confused",
+                "formal",
+                "insults-compliments"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "specialist",
+          "name": "Specialist",
+          "icon": "🔬",
+          "subtitle": "Names of parts, tools and terms",
+          "headings": [
+            {
+              "title": "🔧 Objects",
+              "categories": [
+                "specialist-knife",
+                "specialist-car",
+                "specialist-bicycle",
+                "specialist-shoe",
+                "specialist-clothing-parts",
+                "specialist-kitchen-tools",
+                "specialist-workshop-tools",
+                "specialist-furniture",
+                "specialist-guitar",
+                "specialist-clock-and-watch",
+                "specialist-everyday-objects",
+                "specialist-jewelry-and-gems",
+                "specialist-book"
+              ]
+            },
+            {
+              "title": "🫀 Body",
+              "categories": [
+                "specialist-detailed-anatomy",
+                "specialist-face-and-head",
+                "specialist-hands-and-feet",
+                "specialist-hair-and-beards",
+                "specialist-bones",
+                "specialist-organs"
+              ]
+            },
+            {
+              "title": "🌿 Nature",
+              "categories": [
+                "specialist-trees-and-leaves",
+                "specialist-flowers",
+                "specialist-birds",
+                "specialist-clouds-weather",
+                "specialist-landforms-and-geology",
+                "specialist-ocean-and-coast",
+                "specialist-insects",
+                "specialist-horses"
+              ]
+            },
+            {
+              "title": "🏛 Places and buildings",
+              "categories": [
+                "specialist-house-and-construction",
+                "specialist-architecture",
+                "specialist-castle-and-medieval",
+                "specialist-church-and-cathedral",
+                "specialist-ship-and-sailing",
+                "specialist-railway",
+                "specialist-airport-and-aircraft",
+                "specialist-theatre"
+              ]
+            },
+            {
+              "title": "💼 Professions and fields",
+              "categories": [
+                "specialist-law-and-courtroom",
+                "specialist-medicine-and-hospital",
+                "specialist-finance-and-money",
+                "specialist-cooking-techniques",
+                "specialist-music-theory",
+                "specialist-painting-and-art",
+                "specialist-typography-and-printing",
+                "specialist-photography-and-film",
+                "specialist-computers-and-networking",
+                "specialist-military-ranks",
+                "specialist-plumbing-and-electrics",
+                "specialist-sewing-and-textiles",
+                "specialist-trades"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "name": "Phrases",
+      "icon": "💬",
+      "layout": "english",
+      "categories": [
+        {
+          "id": "idioms",
+          "name": "Idioms",
+          "icon": "🎭"
+        },
+        {
+          "id": "phrasal-verbs",
+          "name": "Phrasal verbs",
+          "icon": "🔗"
+        },
+        {
+          "id": "turns-of-phrase",
+          "name": "Turns of phrase",
+          "icon": "💬"
+        },
+        {
+          "id": "slang",
+          "name": "Slang",
+          "icon": "🛹"
+        },
+        {
+          "id": "regional",
+          "name": "Regional",
+          "icon": "🗺",
+          "subdecks": [
+            {
+              "id": "regional-uk",
+              "name": "British",
+              "icon": "🇬🇧"
+            },
+            {
+              "id": "regional-scot",
+              "name": "Scottish",
+              "icon": "🏴"
+            },
+            {
+              "id": "regional-ie",
+              "name": "Irish",
+              "icon": "🇮🇪"
+            },
+            {
+              "id": "regional-us",
+              "name": "American",
+              "icon": "🇺🇸"
+            },
+            {
+              "id": "regional-us-south",
+              "name": "US South",
+              "icon": "🤠"
+            },
+            {
+              "id": "regional-ca",
+              "name": "Canadian",
+              "icon": "🇨🇦"
+            },
+            {
+              "id": "regional-au",
+              "name": "Australian",
+              "icon": "🇦🇺"
+            },
+            {
+              "id": "regional-nz",
+              "name": "New Zealand",
+              "icon": "🇳🇿"
+            },
+            {
+              "id": "regional-za",
+              "name": "South African",
+              "icon": "🇿🇦"
+            }
+          ]
+        },
+        {
+          "id": "proverbs",
+          "name": "Proverbs and sayings",
+          "icon": "📜"
+        },
+        {
+          "id": "business",
+          "name": "Formal and business",
+          "icon": "👔"
+        },
+        {
+          "id": "euphemisms",
+          "name": "Euphemisms and understatement",
+          "icon": "🙊"
+        },
+        {
+          "id": "old-fashioned",
+          "name": "Old-fashioned and literary",
+          "icon": "🎩"
+        },
+        {
+          "id": "uk-vs-us",
+          "name": "UK vs US words",
+          "icon": "🔄"
+        }
+      ]
+    }
+  ],
+  "voices": {
+    "uk": {
+      "female": "en-GB-SoniaNeural",
+      "male": "en-GB-RyanNeural"
+    },
+    "us": {
+      "female": "en-US-JennyNeural",
+      "male": "en-US-GuyNeural"
+    },
+    "au": {
+      "female": "en-AU-NatashaNeural",
+      "male": "en-AU-WilliamNeural"
+    },
+    "ie": {
+      "female": "en-IE-EmilyNeural",
+      "male": "en-IE-ConnorNeural"
+    }
+  }
+}

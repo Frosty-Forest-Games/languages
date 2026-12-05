@@ -1,0 +1,40 @@
+[
+  {
+    "id": "ou-where",
+    "text": "où",
+    "en": "Where",
+    "ru": "Где / Куда",
+    "ipa": "/u/",
+    "soundEn": "oo",
+    "soundRu": "у",
+    "context": "«Где?», «куда?». Без accent (ou) — это «или».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 1
+    },
+    "audio": "audio/fr/words/ou-where.mp3",
+    "verified": false
+  },
+  {
+    "id": "combien",
+    "text": "combien",
+    "en": "How much / How many",
+    "ru": "Сколько",
+    "ipa": "/kɔ̃.bjɛ̃/",
+    "soundEn": "kohⁿ-BYAⁿ",
+    "soundRu": "коⁿ-бьэ́ⁿ",
+    "context": "C'est combien ? — «Сколько стоит?»",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 2
+    },
+    "audio": "audio/fr/words/combien.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "entree",
+    "text": "l'entrée",
+    "gender": "f",
+    "en": "Entrance",
+    "ru": "Вход",
+    "ipa": "/lɑ̃.tʁe/",
+    "soundEn": "lahⁿ-TRAY",
+    "soundRu": "лаⁿ-трэ́",
+    "context": "Надпись над входом. Осторожно: в меню entrée — это «закуска», а не основное блюдо.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 1
+    },
+    "audio": "audio/fr/words/entree.mp3",
+    "verified": false
+  },
+  {
+    "id": "sortie",
+    "text": "la sortie",
+    "gender": "f",
+    "en": "Exit",
+    "ru": "Выход",
+    "ipa": "/la sɔʁ.ti/",
+    "soundEn": "lah sor-TEE",
+    "soundRu": "ла сор-ти́",
+    "context": "Надпись над выходом. Аварийный выход — sortie de secours.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 2
+    },
+    "audio": "audio/fr/words/sortie.mp3",
+    "verified": false
+  },
+  {
+    "id": "ouvert",
+    "text": "ouvert",
+    "en": "Open",
+    "ru": "Открыто",
+    "ipa": "/u.vɛʁ/",
+    "soundEn": "oo-VEHR",
+    "soundRu": "у-вэ́р",
+    "context": "Надпись на двери. Конечная t не читается.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 3
+    },
+    "audio": "audio/fr/words/ouvert.mp3",
+    "verified": false
+  },
+  {
+    "id": "ferme",
+    "text": "fermé",
+    "en": "Closed",
+    "ru": "Закрыто",
+    "ipa": "/fɛʁ.me/",
+    "soundEn": "fehr-MAY",
+    "soundRu": "фэр-мэ́",
+    "context": "Надпись на двери.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 4
+    },
+    "audio": "audio/fr/words/ferme.mp3",
+    "verified": false
+  }
+]

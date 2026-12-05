@@ -1,0 +1,122 @@
+// Everything the app remembers lives in localStorage on the device.
+import type { LangCode, LangConfig, Mode } from './types';
+
+const P = 'cards.';
+
+function read<T>(key: string, fallback: T): T {
+  try {
+    const v = localStorage.getItem(P + key);
+    return v === null ? fallback : (JSON.parse(v) as T);
+  } catch {
+    return fallback;
+  }
+}
+
+function write(key: string, value: unknown): void {
+  try {
+    localStorage.setItem(P + key, JSON.stringify(value));
+  } catch {
+    // Storage full or blocked: the app still works, it just won't remember.
+  }
+}
+
+// ---------- General settings (shared by all languages) ----------
+
+export interface GeneralSettings {
+  theme: 'auto' | 'light' | 'dark';
+  autoplay: boolean;
+  voice: 'female' | 'male';
+  roundLength: number;
+}
+
+const GENERAL_DEFAULTS: GeneralSettings = { theme: 'auto', autoplay: false, voice: 'female', roundLength: 10 };
+
+export function getGeneral(): GeneralSettings {
+  return { ...GENERAL_DEFAULTS, ...read<Partial<GeneralSettings>>('settings', {}) };
+}
+
+export function setGeneral(patch: Partial<GeneralSettings>): void {
+  write('settings', { ...getGeneral(), ...patch });
+}
+
+// ---------- Per-language settings ----------
+
+export interface VariantChoice {
+  show: string[];
+  main: string;
+}
+
+export interface LangSettings {
+  /** Quiz question types turned off. */
+  quizOff: string[];
+  /** English: accent for audio (uk, us, au, ie…). */
+  accent?: string;
+  /** Spanish: which variants to show, and the main one. */
+  variants?: VariantChoice;
+}
+
+export function getLangSettings(code: LangCode): LangSettings {
+  return { quizOff: [], ...read<Partial<LangSettings>>(`${code}.settings`, {}) };
+}
+
+export function setLangSettings(code: LangCode, patch: Partial<LangSettings>): void {
+  write(`${code}.settings`, { ...getLangSettings(code), ...patch });
+}
+
+/** The Spanish variant choice, always valid: 1–6 known variants, and main is one of them. */
+export function getVariants(config: LangConfig): VariantChoice | null {
+  if (!config.variants?.length) return null;
+  const known = config.variants.map((v) => v.code);
+  const saved = getLangSettings(config.code).variants ?? config.defaultVariants ?? { show: [known[0]], main: known[0] };
+  const show = known.filter((c) => saved.show.includes(c));
+  if (show.length === 0) show.push(known[0]);
+  const main = show.includes(saved.main) ? saved.main : show[0];
+  return { show, main };
+}
+
+// ---------- Archive ----------
+
+export function getArchive(code: LangCode): string[] {
+  return read<string[]>(`${code}.archive`, []);
+}
+
+export function archiveCard(code: LangCode, id: string): void {
+  const a = getArchive(code);
+  if (!a.includes(id)) write(`${code}.archive`, [...a, id]);
+}
+
+export function restoreCard(code: LangCode, id: string): void {
+  write(`${code}.archive`, getArchive(code).filter((x) => x !== id));
+}
+
+export function restoreAll(code: LangCode): void {
+  write(`${code}.archive`, []);
+}
+
+// ---------- Where the user was ----------
+
+export interface DeckState {
+  mode: Mode;
+  shuffle: boolean;
+  seed: number;
+  cardId?: string;
+}
+
+export function getDeckState(code: LangCode, deckId: string): DeckState | undefined {
+  return read<Record<string, DeckState>>(`${code}.decks`, {})[deckId];
+}
+
+export function setDeckState(code: LangCode, deckId: string, state: DeckState): void {
+  const all = read<Record<string, DeckState>>(`${code}.decks`, {});
+  all[deckId] = state;
+  write(`${code}.decks`, all);
+}
+
+export function getLastRoute(code?: LangCode): string | undefined {
+  return read<string | undefined>(code ? `${code}.last` : 'last', undefined);
+}
+
+export function setLastRoute(hash: string, code: LangCode): void {
+  write('last', hash);
+  write(`${code}.last`, hash);
+}

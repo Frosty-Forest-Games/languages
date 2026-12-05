@@ -1,0 +1,14 @@
+[
+  {
+    "id": "tip-one-letter-one-sound",
+    "title": "One letter = one sound, always",
+    "rule": "В грузинском каждая буква всегда читается одинаково, и читаются все буквы. Немых букв нет, и нет сочетаний букв, которые дают один звук. Если вы знаете алфавит, вы можете прочитать любое слово.",
+    "examples": [
+      { "text": "მადლობა", "ipa": "/mɑdlɔbɑ/", "soundRu": "мадлоба", "en": "thank you", "ru": "спасибо", "audio": "audio/ka/reading/madloba.mp3" },
+      { "text": "გამარჯობა", "ipa": "/ɡɑmɑrd͡ʒɔbɑ/", "soundRu": "гамарджоба", "en": "hello", "ru": "здравствуйте", "audio": "audio/ka/reading/gamarjoba.mp3" },
+      { "text": "წყალი", "ipa": "/t͡sʼqʼɑli/", "soundRu": "ц'къали", "en": "water", "ru": "вода", "audio": "audio/ka/reading/tsqali.mp3" }
+    ],
+    "categories": ["reading-tips"],
+    "verified": false
+  }
+]

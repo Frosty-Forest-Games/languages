@@ -1,0 +1,147 @@
+[
+  {
+    "id": "enye",
+    "pattern": "ñ",
+    "title": "Ñ: 'ny'",
+    "ipa": "/ɲ/",
+    "soundEn": "ny, as in 'canyon'",
+    "soundRu": "нь",
+    "rule": "ñ — отдельная буква алфавита. Читается как мягкое «нь» перед гласной.",
+    "examples": [
+      {
+        "text": "España",
+        "ipa": "/esˈpa.ɲa/",
+        "soundRu": "эс-па́-нья",
+        "en": "Spain",
+        "ru": "Испания",
+        "audio": {
+          "es": "audio/es/reading/espana.es.mp3",
+          "mx": "audio/es/reading/espana.mx.mp3"
+        }
+      },
+      {
+        "text": "el niño",
+        "ipa": "/el ˈni.ɲo/",
+        "soundRu": "эль ни́-ньо",
+        "en": "boy / child",
+        "ru": "мальчик / ребёнок",
+        "audio": {
+          "es": "audio/es/reading/nino.es.mp3",
+          "mx": "audio/es/reading/nino.mx.mp3"
+        }
+      },
+      {
+        "text": "el año",
+        "ipa": "/el ˈa.ɲo/",
+        "soundRu": "эль а́-ньо",
+        "en": "year",
+        "ru": "год",
+        "audio": {
+          "es": "audio/es/reading/ano.es.mp3",
+          "mx": "audio/es/reading/ano.mx.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "h-silent",
+    "pattern": "h",
+    "title": "H: always silent",
+    "ipa": "—",
+    "soundEn": "silent",
+    "soundRu": "не читается",
+    "rule": "Буква h в испанском никогда не читается. Исключение — сочетание ch, это отдельный звук «ч».",
+    "examples": [
+      {
+        "text": "hola",
+        "ipa": "/ˈo.la/",
+        "soundRu": "о́-ла",
+        "en": "hello",
+        "ru": "привет"
+      },
+      {
+        "text": "hoy",
+        "ipa": "/oj/",
+        "soundRu": "ой",
+        "en": "today",
+        "ru": "сегодня"
+      },
+      {
+        "text": "el hotel",
+        "ipa": "/el oˈtel/",
+        "soundRu": "эль о-тэ́ль",
+        "en": "hotel",
+        "ru": "гостиница"
+      }
+    ],
+    "exceptions": [
+      "ch: el chocolate"
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "ll",
+    "pattern": "ll",
+    "title": "LL: 'y' (or 'sh')",
+    "ipa": "/ʝ/",
+    "soundEn": "y, as in 'yes'; 'sh' in Argentina and Uruguay",
+    "soundRu": "й; в Аргентине и Уругвае — ш",
+    "rule": "Почти везде ll читается как «й» (так же, как y). В Аргентине и Уругвае — как «ш» или «ж». В части Анд ll ещё звучит как мягкое «ль».",
+    "examples": [
+      {
+        "text": "la calle",
+        "ipa": "/la ˈka.ʝe/",
+        "soundRu": "ла ка́-йе",
+        "en": "street",
+        "ru": "улица",
+        "variants": {
+          "rio": {
+            "ipa": "/la ˈka.ʃe/",
+            "soundRu": "ла ка́-ше"
+          },
+          "and": {
+            "ipa": "/la ˈka.ʎe/",
+            "soundRu": "ла ка́-лье"
+          }
+        }
+      },
+      {
+        "text": "el pollo",
+        "ipa": "/el ˈpo.ʝo/",
+        "soundRu": "эль по́-йо",
+        "en": "chicken",
+        "ru": "курица",
+        "variants": {
+          "rio": {
+            "ipa": "/el ˈpo.ʃo/",
+            "soundRu": "эль по́-шо"
+          }
+        }
+      },
+      {
+        "text": "la llave",
+        "ipa": "/la ˈʝa.βe/",
+        "soundRu": "ла я́-бэ",
+        "en": "key",
+        "ru": "ключ",
+        "variants": {
+          "rio": {
+            "ipa": "/la ˈʃa.βe/",
+            "soundRu": "ла ша́-бэ"
+          }
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  }
+]

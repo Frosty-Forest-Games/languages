@@ -1,0 +1,135 @@
+[
+  {
+    "id": "ra-ghirs",
+    "text": "რა ღირს?",
+    "en": "How much is it?",
+    "ru": "Сколько стоит?",
+    "ipa": "/rɑ ɣirs/",
+    "soundEn": "rah GHEERS",
+    "soundRu": "ра гхирс",
+    "context": "Самый нужный вопрос в магазине и на рынке. Можно показать на товар.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 1
+    },
+    "audio": "audio/ka/phrases/ra-ghirs.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить.",
+    "breakdown": [
+      {
+        "text": "რა",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "ღირს",
+        "en": "costs",
+        "ru": "стоит"
+      }
+    ]
+  },
+  {
+    "id": "ar-mesmis",
+    "text": "არ მესმის",
+    "en": "I don't understand",
+    "ru": "Я не понимаю",
+    "ipa": "/ɑr mɛsmis/",
+    "soundEn": "ahr MEHS-mees",
+    "soundRu": "ар мэ́с-мис",
+    "context": "Буквально «мне не слышно». Чтобы сказать «я понимаю» — მესმის.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 2
+    },
+    "audio": "audio/ka/phrases/ar-mesmis.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить.",
+    "breakdown": [
+      {
+        "text": "არ",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "მესმის",
+        "en": "I understand (lit. 'I hear')",
+        "ru": "понимаю (букв. «мне слышно»)"
+      }
+    ]
+  },
+  {
+    "id": "angarishi-tu-sheidzleba",
+    "text": "ანგარიში, თუ შეიძლება",
+    "en": "The bill, please",
+    "ru": "Счёт, пожалуйста",
+    "ipa": "/ɑnɡɑriʃi tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "AHN-gah-ree-shee, too SHEH-eedz-leh-bah",
+    "soundRu": "а́н-га-ри-ши, ту шэ́-идз-лэ-ба",
+    "context": "თუ შეიძლება («если можно») — вежливое «пожалуйста» при просьбе.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 3
+    },
+    "audio": "audio/ka/phrases/angarishi-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить.",
+    "breakdown": [
+      {
+        "text": "ანგარიში",
+        "en": "bill",
+        "ru": "счёт"
+      },
+      {
+        "text": "თუ",
+        "en": "if",
+        "ru": "если"
+      },
+      {
+        "text": "შეიძლება",
+        "en": "(it is) possible",
+        "ru": "можно"
+      }
+    ]
+  },
+  {
+    "id": "sad-aris",
+    "text": "სად არის…?",
+    "en": "Where is…?",
+    "ru": "Где находится…?",
+    "ipa": "/sɑd ɑris/",
+    "soundEn": "sahd AH-rees",
+    "soundRu": "сад а́-рис",
+    "context": "Добавьте нужное слово в конце: სად არის მეტრო? — «Где метро?»",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 4
+    },
+    "audio": "audio/ka/phrases/sad-aris.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить.",
+    "breakdown": [
+      {
+        "text": "სად",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "არის",
+        "en": "is",
+        "ru": "есть, находится"
+      }
+    ]
+  }
+]

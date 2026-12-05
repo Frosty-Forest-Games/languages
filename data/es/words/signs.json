@@ -1,0 +1,84 @@
+[
+  {
+    "id": "abierto",
+    "text": "abierto",
+    "en": "Open",
+    "ru": "Открыто",
+    "ipa": "/aˈβjeɾ.to/",
+    "soundEn": "ah-BYEHR-toh",
+    "soundRu": "а-бье́р-то",
+    "context": "Надпись на двери.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 1
+    },
+    "audio": {
+      "es": "audio/es/words/abierto.es.mp3",
+      "mx": "audio/es/words/abierto.mx.mp3",
+      "car": "audio/es/words/abierto.car.mp3",
+      "and": "audio/es/words/abierto.and.mp3",
+      "rio": "audio/es/words/abierto.rio.mp3",
+      "cl": "audio/es/words/abierto.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cerrado",
+    "text": "cerrado",
+    "en": "Closed",
+    "ru": "Закрыто",
+    "context": "Надпись на двери. rr — раскатистое «рр».",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 2
+    },
+    "variants": {
+      "es": {
+        "ipa": "/θeˈra.ðo/",
+        "soundEn": "theh-RAH-doh",
+        "soundRu": "θэ-рра́-до"
+      },
+      "mx": {
+        "ipa": "/seˈra.ðo/",
+        "soundEn": "seh-RAH-doh",
+        "soundRu": "сэ-рра́-до"
+      },
+      "car": {
+        "ipa": "/seˈra.o/",
+        "soundEn": "seh-RAH-oh",
+        "soundRu": "сэ-рра́-о",
+        "notes": "В быстрой речи d между гласными выпадает: «cerrao»."
+      },
+      "and": {
+        "ipa": "/seˈra.ðo/",
+        "soundEn": "seh-RAH-doh",
+        "soundRu": "сэ-рра́-до"
+      },
+      "rio": {
+        "ipa": "/seˈra.ðo/",
+        "soundEn": "seh-RAH-doh",
+        "soundRu": "сэ-рра́-до"
+      },
+      "cl": {
+        "ipa": "/seˈra.ðo/",
+        "soundEn": "seh-RAH-doh",
+        "soundRu": "сэ-рра́-до"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cerrado.es.mp3",
+      "mx": "audio/es/words/cerrado.mx.mp3",
+      "car": "audio/es/words/cerrado.car.mp3",
+      "and": "audio/es/words/cerrado.and.mp3",
+      "rio": "audio/es/words/cerrado.rio.mp3",
+      "cl": "audio/es/words/cerrado.cl.mp3"
+    },
+    "verified": false
+  }
+]

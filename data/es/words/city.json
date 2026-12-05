@@ -1,0 +1,54 @@
+[
+  {
+    "id": "calle",
+    "text": "la calle",
+    "gender": "f",
+    "en": "street",
+    "ru": "улица",
+    "categories": [
+      "city"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/la ˈka.ʝe/",
+        "soundEn": "lah KAH-yeh",
+        "soundRu": "ла ка́-йе"
+      },
+      "mx": {
+        "ipa": "/la ˈka.ʝe/",
+        "soundEn": "lah KAH-yeh",
+        "soundRu": "ла ка́-йе"
+      },
+      "car": {
+        "ipa": "/la ˈka.ʝe/",
+        "soundEn": "lah KAH-yeh",
+        "soundRu": "ла ка́-йе"
+      },
+      "and": {
+        "ipa": "/la ˈka.ʎe/",
+        "soundEn": "lah KAH-lyeh",
+        "soundRu": "ла ка́-лье",
+        "notes": "В части Анд (Боливия, Парагвай, горы Перу) ll ещё отличают от y."
+      },
+      "rio": {
+        "ipa": "/la ˈka.ʃe/",
+        "soundEn": "lah KAH-sheh",
+        "soundRu": "ла ка́-ше"
+      },
+      "cl": {
+        "ipa": "/la ˈka.ʝe/",
+        "soundEn": "lah KAH-yeh",
+        "soundRu": "ла ка́-йе"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/calle.es.mp3",
+      "mx": "audio/es/words/calle.mx.mp3",
+      "car": "audio/es/words/calle.car.mp3",
+      "and": "audio/es/words/calle.and.mp3",
+      "rio": "audio/es/words/calle.rio.mp3",
+      "cl": "audio/es/words/calle.cl.mp3"
+    },
+    "verified": false
+  }
+]

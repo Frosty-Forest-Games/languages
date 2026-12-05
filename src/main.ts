@@ -1,0 +1,172 @@
+// Start-up: draws the top bar, the current screen and the tab bar, and reacts to navigation.
+import '@fontsource/noto-sans-georgian/georgian-400.css';
+import '@fontsource/noto-sans-georgian/georgian-900.css';
+import '@fontsource/noto-serif-georgian/georgian-400.css';
+import './styles.css';
+
+import type { LangCode } from './types';
+import { LANG_ORDER, configs, loadLanguage } from './data';
+import { getGeneral, getLastRoute, setLastRoute } from './storage';
+import { makeCtx, parseHash, sectionHash, type Ctx, type Route } from './ui/app';
+import { archiveScreen } from './ui/archive';
+import { deckScreen } from './ui/deck';
+import { h, sheet } from './ui/dom';
+import { groupScreen, menuScreen, sectionScreen, type Screen } from './ui/home';
+import { settingsScreen } from './ui/settings';
+
+const app = document.getElementById('app')!;
+let current: Screen | null = null;
+let renderToken = 0;
+let lastHash = '';
+/** The hashes visited in this session, so the in-app back button can use the browser's back. */
+const visited: string[] = [];
+
+function firstRoute(code: LangCode): string {
+  return getLastRoute(code) ?? sectionHash(code, configs[code].sections[0].id);
+}
+
+function go(hash: string, replace = false): void {
+  if (replace) {
+    history.replaceState(null, '', hash);
+    void render();
+  } else if (location.hash === hash) {
+    void render();
+  } else {
+    location.hash = hash;
+  }
+}
+
+function goBack(target: string): void {
+  if (visited.length > 1 && visited[visited.length - 2] === target) history.back();
+  else go(target, true);
+}
+
+// ---------- Theme ----------
+
+const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+let themeLang: LangCode = 'ka';
+
+function applyTheme(code: LangCode = themeLang): void {
+  themeLang = code;
+  const { theme } = getGeneral();
+  const dark = theme === 'dark' || (theme === 'auto' && darkQuery.matches);
+  const root = document.documentElement;
+  root.dataset.theme = dark ? 'dark' : 'light';
+  const c = configs[code];
+  root.style.setProperty('--accent', dark ? c.accent.dark : c.accent.light);
+  root.style.setProperty('--tscale', String(c.textScale));
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#14161a' : '#f7f6f3');
+}
+darkQuery.addEventListener('change', () => applyTheme());
+
+// ---------- Shell ----------
+
+function languageSheet(currentLang: LangCode): void {
+  const close = sheet(
+    'Language',
+    h('div', { class: 'lang-list' }, LANG_ORDER.map((code) => {
+      const c = configs[code];
+      return h('button', {
+        class: `lang-option ${code === currentLang ? 'on' : ''}`,
+        onclick: () => {
+          close();
+          if (code !== currentLang) go(firstRoute(code));
+        },
+      }, h('span', { class: 'flag big' }, c.flag), h('span', null, h('strong', null, c.name), h('small', null, c.nativeName)));
+    })),
+  );
+}
+
+function topBar(ctx: Ctx): HTMLElement {
+  const c = ctx.config;
+  return h('header', { class: 'topbar' },
+    h('button', { class: 'lang-btn', onclick: () => languageSheet(c.code), 'aria-label': `Language: ${c.name}. Tap to change.` },
+      h('span', { class: 'flag' }, c.flag), h('span', null, c.name), h('span', { class: 'caret' }, '▾')),
+    h('button', { class: 'icon-btn', 'aria-label': 'Settings', onclick: () => go(`#/${c.code}/settings`) }, '⚙️'));
+}
+
+function subBar(screen: Screen): HTMLElement | null {
+  if (!screen.title) return null;
+  return h('div', { class: 'subbar' },
+    screen.back ? h('button', { class: 'icon-btn back', 'aria-label': 'Back', onclick: () => goBack(screen.back!) }, '‹') : h('span'),
+    h('h1', { class: 'subbar-title' }, screen.title),
+    screen.actions ?? h('span'));
+}
+
+function tabBar(ctx: Ctx, route: Route): HTMLElement {
+  const c = ctx.config;
+  const active = route.name === 'archive' ? 'archive' : 'section' in route ? route.section : '';
+  const tabs = [
+    ...c.sections.map((s) => ({ id: s.id as string, icon: s.icon, name: s.name, hash: sectionHash(c.code, s.id) })),
+    { id: 'archive', icon: '📦', name: 'Archive', hash: `#/${c.code}/archive` },
+  ];
+  return h('nav', { class: 'tabbar', 'aria-label': 'Sections' }, tabs.map((t) =>
+    h('button', { class: `tab ${t.id === active ? 'on' : ''}`, 'aria-current': t.id === active ? 'page' : undefined, onclick: () => go(t.hash) },
+      h('span', { class: 'tab-icon', 'aria-hidden': 'true' }, t.icon), h('span', { class: 'tab-name' }, t.name))));
+}
+
+// ---------- Render ----------
+
+async function render(): Promise<void> {
+  const token = ++renderToken;
+  const route = parseHash(location.hash);
+  if (!route) {
+    const last = getLastRoute();
+    const fallback = last && parseHash(last) ? last : firstRoute('ka');
+    history.replaceState(null, '', fallback);
+    if (fallback === location.hash) return render();
+    return;
+  }
+  const config = configs[route.lang];
+  if ('section' in route && !config.sections.some((s) => s.id === route.section)) {
+    history.replaceState(null, '', sectionHash(route.lang, config.sections[0].id));
+    return render();
+  }
+
+  if (!app.childElementCount) app.replaceChildren(h('div', { class: 'loading' }, 'Loading…'));
+  const data = await loadLanguage(route.lang);
+  if (token !== renderToken) return; // a newer navigation started meanwhile
+
+  const ctx = makeCtx(data, route, go, () => void render());
+  applyTheme(route.lang);
+
+  const previous = visited.at(-1);
+  const sameScreen = location.hash === lastHash;
+  const settingsBack = previous && !previous.includes('/settings') ? previous : sectionHash(route.lang, config.sections[0].id);
+  const screen: Screen | null =
+    route.name === 'section' ? sectionScreen(ctx, route.section)
+    : route.name === 'group' ? groupScreen(ctx, route.section, route.group)
+    : route.name === 'menu' ? menuScreen(ctx, route.section, route.key)
+    : route.name === 'deck' ? deckScreen(ctx, route)
+    : route.name === 'archive' ? archiveScreen(ctx)
+    : settingsScreen(ctx, sameScreen ? (current?.back ?? settingsBack) : settingsBack, () => applyTheme());
+
+  if (!screen) {
+    // Unknown deck or menu (e.g. renamed in the data): go to the tab instead.
+    history.replaceState(null, '', 'section' in route ? sectionHash(route.lang, route.section) : firstRoute(route.lang));
+    return render();
+  }
+
+  current?.unmount?.();
+  current = screen;
+  const scrollY = window.scrollY;
+  app.replaceChildren(
+    topBar(ctx),
+    ...[subBar(screen)].filter((x): x is HTMLElement => !!x),
+    h('main', { class: `content ${screen.hideTabs ? 'no-tabs' : ''}` }, screen.body),
+    ...(screen.hideTabs ? [] : [tabBar(ctx, route)]),
+  );
+  window.scrollTo(0, sameScreen ? scrollY : 0);
+
+  if (!sameScreen) {
+    if (visited.at(-2) === location.hash) visited.pop();
+    else visited.push(location.hash);
+  }
+  lastHash = location.hash;
+  if (route.name !== 'settings') setLastRoute(location.hash, route.lang);
+  document.title = `${config.flag} ${config.name} · Flash cards`;
+  screen.mounted?.();
+}
+
+window.addEventListener('hashchange', () => void render());
+void render();

@@ -1,0 +1,154 @@
+[
+  {
+    "id": "cuanto-cuesta",
+    "text": "¿Cuánto cuesta?",
+    "en": "How much is it?",
+    "ru": "Сколько стоит?",
+    "ipa": "/ˈkwan.to ˈkwes.ta/",
+    "soundEn": "KWAHN-toh KWEHS-tah",
+    "soundRu": "куа́н-то куэ́с-та",
+    "context": "Самый нужный вопрос в магазине.",
+    "breakdown": [
+      {
+        "text": "cuánto",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "cuesta",
+        "en": "costs",
+        "ru": "стоит"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 1
+    },
+    "audio": {
+      "es": "audio/es/phrases/cuanto-cuesta.es.mp3",
+      "mx": "audio/es/phrases/cuanto-cuesta.mx.mp3",
+      "car": "audio/es/phrases/cuanto-cuesta.car.mp3",
+      "and": "audio/es/phrases/cuanto-cuesta.and.mp3",
+      "rio": "audio/es/phrases/cuanto-cuesta.rio.mp3",
+      "cl": "audio/es/phrases/cuanto-cuesta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "no-entiendo",
+    "text": "No entiendo",
+    "en": "I don't understand",
+    "ru": "Я не понимаю",
+    "ipa": "/no enˈtjen.do/",
+    "soundEn": "noh en-TYEHN-doh",
+    "soundRu": "но эн-тье́н-до",
+    "context": "«Я понимаю» — entiendo.",
+    "breakdown": [
+      {
+        "text": "no",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "entiendo",
+        "en": "I understand",
+        "ru": "понимаю"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 2
+    },
+    "audio": {
+      "es": "audio/es/phrases/no-entiendo.es.mp3",
+      "mx": "audio/es/phrases/no-entiendo.mx.mp3",
+      "car": "audio/es/phrases/no-entiendo.car.mp3",
+      "and": "audio/es/phrases/no-entiendo.and.mp3",
+      "rio": "audio/es/phrases/no-entiendo.rio.mp3",
+      "cl": "audio/es/phrases/no-entiendo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "la-cuenta",
+    "text": "La cuenta, por favor",
+    "en": "The bill, please",
+    "ru": "Счёт, пожалуйста",
+    "ipa": "/la ˈkwen.ta poɾ faˈβoɾ/",
+    "soundEn": "lah KWEHN-tah, pohr fah-VOHR",
+    "soundRu": "ла куэ́н-та, пор фа-во́р",
+    "context": "Так просят счёт везде. В Испании часто просто: ¿Me cobras?",
+    "breakdown": [
+      {
+        "text": "la cuenta",
+        "en": "the bill",
+        "ru": "счёт"
+      },
+      {
+        "text": "por favor",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 3
+    },
+    "audio": {
+      "es": "audio/es/phrases/la-cuenta.es.mp3",
+      "mx": "audio/es/phrases/la-cuenta.mx.mp3",
+      "car": "audio/es/phrases/la-cuenta.car.mp3",
+      "and": "audio/es/phrases/la-cuenta.and.mp3",
+      "rio": "audio/es/phrases/la-cuenta.rio.mp3",
+      "cl": "audio/es/phrases/la-cuenta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "donde-esta",
+    "text": "¿Dónde está…?",
+    "en": "Where is…?",
+    "ru": "Где находится…?",
+    "ipa": "/ˈdon.de esˈta/",
+    "soundEn": "DOHN-deh es-TAH",
+    "soundRu": "до́н-дэ эс-та́",
+    "context": "Добавьте нужное слово: ¿Dónde está el baño? — «Где туалет?»",
+    "breakdown": [
+      {
+        "text": "dónde",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "está",
+        "en": "is (located)",
+        "ru": "находится"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 4
+    },
+    "audio": {
+      "es": "audio/es/phrases/donde-esta.es.mp3",
+      "mx": "audio/es/phrases/donde-esta.mx.mp3",
+      "car": "audio/es/phrases/donde-esta.car.mp3",
+      "and": "audio/es/phrases/donde-esta.and.mp3",
+      "rio": "audio/es/phrases/donde-esta.rio.mp3",
+      "cl": "audio/es/phrases/donde-esta.cl.mp3"
+    },
+    "verified": false
+  }
+]

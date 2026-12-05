@@ -1,0 +1,54 @@
+[
+  {
+    "id": "woda",
+    "text": "woda",
+    "gender": "f",
+    "en": "Water",
+    "ru": "Вода",
+    "ipa": "/ˈvɔda/",
+    "soundEn": "VOH-dah",
+    "soundRu": "во́-да",
+    "context": "Негазированная — woda niegazowana, газированная — woda gazowana.",
+    "categories": [
+      "food-drinks"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 1
+    },
+    "audio": "audio/pl/words/woda.mp3",
+    "verified": false
+  },
+  {
+    "id": "piwo",
+    "text": "piwo",
+    "gender": "n",
+    "en": "Beer",
+    "ru": "Пиво",
+    "ipa": "/ˈpivɔ/",
+    "soundEn": "PEE-voh",
+    "soundRu": "пи́-во",
+    "context": "После числа форма меняется: 1 piwo, 2–4 piwa, 5 и больше — piw.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/piwo.mp3",
+    "verified": false
+  },
+  {
+    "id": "chleb",
+    "text": "chleb",
+    "gender": "m",
+    "en": "Bread",
+    "ru": "Хлеб",
+    "ipa": "/xlɛp/",
+    "soundEn": "khlehp",
+    "soundRu": "хлеп",
+    "context": "Конечная b оглушается и читается как «п».",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/chleb.mp3",
+    "verified": false
+  }
+]

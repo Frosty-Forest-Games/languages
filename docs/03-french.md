@@ -4,8 +4,8 @@
 
 **Sections:** 🗣 Reading · 📖 Words · 💬 Phrases (no alphabet section; the owner knows the Latin alphabet)
 **Card fields:** the standard word/phrase card (master plan §4.1). **Every noun is shown with its
-article**, both the definite and the indefinite (le / la / l' / les, un / une), so the gender is
-always visible. `context` is in Russian.
+definite article** (le / la / l' / les) **and a `gender` field** (m / f), shown as a badge, so the
+gender is always visible, even for l' words. `context` is in Russian.
 
 ---
 

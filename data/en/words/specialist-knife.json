@@ -1,0 +1,56 @@
+[
+  {
+    "id": "tang",
+    "text": "tang",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/tæŋ/",
+      "us": "/tæŋ/"
+    },
+    "definition": "The part of a knife blade that extends down into the handle.",
+    "ru": "хвостовик (клинка)",
+    "example": "A full-tang knife is stronger because the metal runs the whole length of the handle.",
+    "notes": "'Full tang' vs 'partial tang' is a common quality point in knife reviews. Also means a sharp, strong taste ('a tang of lemon'), which is a different meaning.",
+    "related": [
+      "bolster",
+      "scales",
+      "pommel"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "tang"
+    },
+    "audio": "audio/en/words/tang.mp3",
+    "verified": false
+  },
+  {
+    "id": "bolster",
+    "text": "bolster",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈbəʊlstə/",
+      "us": "/ˈboʊlstər/"
+    },
+    "definition": "On a knife, the thick band of metal between the blade and the handle. It adds balance and protects the fingers.",
+    "ru": "больстер (утолщение между клинком и рукоятью)",
+    "example": "Forged chef's knives usually have a bolster; stamped ones often don't.",
+    "notes": "As a verb, 'to bolster' means to support or strengthen ('bolster your argument').",
+    "related": [
+      "tang",
+      "heel",
+      "guard"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "bolster"
+    },
+    "audio": "audio/en/words/bolster.mp3",
+    "verified": false
+  }
+]

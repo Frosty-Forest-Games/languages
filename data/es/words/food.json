@@ -1,0 +1,87 @@
+[
+  {
+    "id": "agua",
+    "text": "el agua",
+    "gender": "f",
+    "en": "Water",
+    "ru": "Вода",
+    "ipa": "/el ˈa.ɣwa/",
+    "soundEn": "el AH-gwah",
+    "soundRu": "эль а́-гуа",
+    "context": "Слово женского рода, но в единственном числе с артиклем el (потому что начинается с ударного a): el agua fría. Во множественном — las aguas.",
+    "categories": [
+      "food-drinks"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 1
+    },
+    "audio": {
+      "es": "audio/es/words/agua.es.mp3",
+      "mx": "audio/es/words/agua.mx.mp3",
+      "car": "audio/es/words/agua.car.mp3",
+      "and": "audio/es/words/agua.and.mp3",
+      "rio": "audio/es/words/agua.rio.mp3",
+      "cl": "audio/es/words/agua.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "juice",
+    "gender": "m",
+    "en": "Juice",
+    "ru": "Сок",
+    "context": "В Испании — zumo, во всей Латинской Америке — jugo.",
+    "categories": [
+      "food-drinks",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "el zumo",
+        "ipa": "/el ˈθu.mo/",
+        "soundEn": "el THOO-moh",
+        "soundRu": "эль θу́-мо"
+      },
+      "mx": {
+        "text": "el jugo",
+        "ipa": "/el ˈxu.ɣo/",
+        "soundEn": "el HOO-goh",
+        "soundRu": "эль ху́-го"
+      },
+      "car": {
+        "text": "el jugo",
+        "ipa": "/el ˈxu.ɣo/",
+        "soundEn": "el HOO-goh",
+        "soundRu": "эль ху́-го"
+      },
+      "and": {
+        "text": "el jugo",
+        "ipa": "/el ˈxu.ɣo/",
+        "soundEn": "el HOO-goh",
+        "soundRu": "эль ху́-го"
+      },
+      "rio": {
+        "text": "el jugo",
+        "ipa": "/el ˈxu.ɣo/",
+        "soundEn": "el HOO-goh",
+        "soundRu": "эль ху́-го"
+      },
+      "cl": {
+        "text": "el jugo",
+        "ipa": "/el ˈxu.ɣo/",
+        "soundEn": "el HOO-goh",
+        "soundRu": "эль ху́-го"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/juice.es.mp3",
+      "mx": "audio/es/words/juice.mx.mp3",
+      "car": "audio/es/words/juice.car.mp3",
+      "and": "audio/es/words/juice.and.mp3",
+      "rio": "audio/es/words/juice.rio.mp3",
+      "cl": "audio/es/words/juice.cl.mp3"
+    },
+    "verified": false
+  }
+]

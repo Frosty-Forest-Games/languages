@@ -1,0 +1,59 @@
+[
+  {
+    "id": "a-gauche",
+    "text": "à gauche",
+    "en": "To the left",
+    "ru": "Налево",
+    "ipa": "/a ɡoʃ/",
+    "soundEn": "ah GOHSH",
+    "soundRu": "а го́ш",
+    "context": "«Налево», «слева». au читается как «о».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 1
+    },
+    "audio": "audio/fr/words/a-gauche.mp3",
+    "verified": false
+  },
+  {
+    "id": "a-droite",
+    "text": "à droite",
+    "en": "To the right",
+    "ru": "Направо",
+    "ipa": "/a dʁwat/",
+    "soundEn": "ah DRWAHT",
+    "soundRu": "а друа́т",
+    "context": "«Направо», «справа». Не путайте с tout droit — «прямо».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "audio": "audio/fr/words/a-droite.mp3",
+    "verified": false
+  },
+  {
+    "id": "tout-droit",
+    "text": "tout droit",
+    "en": "Straight ahead",
+    "ru": "Прямо",
+    "ipa": "/tu dʁwa/",
+    "soundEn": "too DRWAH",
+    "soundRu": "ту друа́",
+    "context": "«Прямо». Обе конечные t не читаются.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 3
+    },
+    "audio": "audio/fr/words/tout-droit.mp3",
+    "verified": false
+  }
+]

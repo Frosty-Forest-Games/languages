@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ou",
+    "pattern": "ou",
+    "title": "OU: the 'oo' sound",
+    "ipa": "/u/",
+    "soundEn": "oo, as in 'food'",
+    "soundRu": "у",
+    "rule": "Сочетание ou всегда читается как «у». Не путайте с одной буквой u — это звук [y], «ю» без «й».",
+    "examples": [
+      {
+        "text": "bonjour",
+        "ipa": "/bɔ̃.ʒuʁ/",
+        "soundRu": "боⁿ-жу́р",
+        "en": "hello",
+        "ru": "здравствуйте",
+        "audio": "audio/fr/reading/bonjour.mp3"
+      },
+      {
+        "text": "la soupe",
+        "ipa": "/la sup/",
+        "soundRu": "ла су́п",
+        "en": "soup",
+        "ru": "суп",
+        "audio": "audio/fr/reading/soupe.mp3"
+      },
+      {
+        "text": "rouge",
+        "ipa": "/ʁuʒ/",
+        "soundRu": "ру́ж",
+        "en": "red",
+        "ru": "красный",
+        "audio": "audio/fr/reading/rouge.mp3"
+      }
+    ],
+    "categories": [
+      "vowels"
+    ],
+    "audio": "audio/fr/reading/ou.mp3",
+    "verified": false
+  },
+  {
+    "id": "oi",
+    "pattern": "oi",
+    "title": "OI: 'wa'",
+    "ipa": "/wa/",
+    "soundEn": "wa, as in 'wow'",
+    "soundRu": "уа",
+    "rule": "Сочетание oi читается как «уа».",
+    "examples": [
+      {
+        "text": "moi",
+        "ipa": "/mwa/",
+        "soundRu": "муа́",
+        "en": "me",
+        "ru": "я, мне",
+        "audio": "audio/fr/reading/moi.mp3"
+      },
+      {
+        "text": "le soir",
+        "ipa": "/lə swaʁ/",
+        "soundRu": "лё суа́р",
+        "en": "evening",
+        "ru": "вечер",
+        "audio": "audio/fr/reading/soir.mp3"
+      },
+      {
+        "text": "trois",
+        "ipa": "/tʁwa/",
+        "soundRu": "труа́",
+        "en": "three",
+        "ru": "три",
+        "audio": "audio/fr/reading/trois.mp3"
+      }
+    ],
+    "categories": [
+      "vowels"
+    ],
+    "audio": "audio/fr/reading/oi.mp3",
+    "verified": false
+  }
+]

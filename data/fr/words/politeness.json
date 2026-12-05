@@ -1,0 +1,118 @@
+[
+  {
+    "id": "bonjour",
+    "text": "bonjour",
+    "en": "Hello / Good day",
+    "ru": "Здравствуйте / Добрый день",
+    "ipa": "/bɔ̃.ʒuʁ/",
+    "soundEn": "bohⁿ-ZHOOR",
+    "soundRu": "боⁿ-жу́р",
+    "context": "Главное слово во Франции. Говорите «Bonjour, madame / monsieur», когда входите в магазин, кафе или обращаетесь к кому-то. Без bonjour вас сочтут грубым. Вечером — bonsoir.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 1
+    },
+    "audio": "audio/fr/words/bonjour.mp3",
+    "verified": false
+  },
+  {
+    "id": "merci",
+    "text": "merci",
+    "en": "Thank you",
+    "ru": "Спасибо",
+    "ipa": "/mɛʁ.si/",
+    "soundEn": "mehr-SEE",
+    "soundRu": "мэр-си́",
+    "context": "Обычное «спасибо». Большое спасибо — merci beaucoup.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 2
+    },
+    "audio": "audio/fr/words/merci.mp3",
+    "verified": false
+  },
+  {
+    "id": "excusez-moi",
+    "text": "excusez-moi",
+    "en": "Excuse me",
+    "ru": "Извините",
+    "ipa": "/ɛk.sky.ze mwa/",
+    "soundEn": "ex-kü-ZAY MWAH",
+    "soundRu": "экс-кю-зэ́ муа́",
+    "context": "Чтобы привлечь внимание, обратиться с вопросом или перебить. Чтобы пройти мимо кого-то, чаще говорят «pardon». Для настоящего извинения — «désolé(e)». С друзьями: «excuse-moi».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "audio": "audio/fr/words/excusez-moi.mp3",
+    "verified": false
+  },
+  {
+    "id": "pardon",
+    "text": "pardon",
+    "en": "Sorry / Excuse me / Pardon?",
+    "ru": "Простите / Извините / Что, простите?",
+    "ipa": "/paʁ.dɔ̃/",
+    "soundEn": "pahr-DOHⁿ",
+    "soundRu": "пар-до́ⁿ",
+    "context": "Чтобы пройти мимо кого-то, после лёгкого толчка или как «простите?», если не расслышали. Для серьёзного извинения — désolé(e).",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "audio": "audio/fr/words/pardon.mp3",
+    "verified": false
+  },
+  {
+    "id": "oui",
+    "text": "oui",
+    "en": "Yes",
+    "ru": "Да",
+    "ipa": "/wi/",
+    "soundEn": "wee",
+    "soundRu": "уи",
+    "context": "Обычное «да».",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "audio": "audio/fr/words/oui.mp3",
+    "verified": false
+  },
+  {
+    "id": "non",
+    "text": "non",
+    "en": "No",
+    "ru": "Нет",
+    "ipa": "/nɔ̃/",
+    "soundEn": "nohⁿ",
+    "soundRu": "ноⁿ",
+    "context": "Обычное «нет». n в конце не читается полностью: гласная становится носовой.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "audio": "audio/fr/words/non.mp3",
+    "verified": false
+  }
+]

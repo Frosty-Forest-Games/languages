@@ -1,0 +1,66 @@
+{
+  "code": "es",
+  "name": "Spanish",
+  "nativeName": "español",
+  "flag": "🇪🇸",
+  "accent": { "light": "#c2410c", "dark": "#fdba74" },
+  "textScale": 1,
+  "cardKind": "standard",
+  "sections": [
+    { "id": "reading", "name": "Reading", "icon": "🗣", "layout": "reading",
+      "categories": [
+        { "id": "letters", "name": "Letters and combinations", "icon": "🔤" },
+        { "id": "stress", "name": "Stress and accent marks", "icon": "✒️" },
+        { "id": "variants", "name": "How the variants sound", "icon": "🌎" }
+      ] },
+    { "id": "words", "name": "Words", "icon": "📖", "layout": "standard", "sharedCategories": "words",
+      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival words", "decks": [
+        { "id": "politeness", "name": "Politeness and basics", "icon": "👋" },
+        { "id": "signs", "name": "Signs", "icon": "🪧" },
+        { "id": "directions", "name": "Directions", "icon": "🧭" },
+        { "id": "little-words", "name": "Question words and little words", "icon": "❓" },
+        { "id": "needs", "name": "Essential verbs and needs", "icon": "🙋" }
+      ] },
+      "categories": [
+        { "id": "culture", "name": "Culture", "icon": "🎭", "subdecks": [
+          { "id": "culture-es", "name": "Spain", "icon": "🇪🇸" },
+          { "id": "culture-mx", "name": "Mexico and Central America", "icon": "🇲🇽" },
+          { "id": "culture-car", "name": "Caribbean", "icon": "🌴" },
+          { "id": "culture-and", "name": "Andean", "icon": "🏔" },
+          { "id": "culture-rio", "name": "Rioplatense", "icon": "🧉" },
+          { "id": "culture-cl", "name": "Chile", "icon": "🇨🇱" }
+        ] },
+        { "id": "same-different", "name": "Same thing, different words", "icon": "🌎" },
+        { "id": "careful", "name": "Careful: regional meanings", "icon": "⚠️" },
+        { "id": "false-friends", "name": "False friends (RU / EN–ES)", "icon": "⚠️" }
+      ] },
+    { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
+      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] },
+      "categories": [
+        { "id": "regional-slang", "name": "Regional slang and expressions", "icon": "🗣", "subdecks": [
+          { "id": "slang-es", "name": "Spain", "icon": "🇪🇸" },
+          { "id": "slang-mx", "name": "Mexico and Central America", "icon": "🇲🇽" },
+          { "id": "slang-car", "name": "Caribbean", "icon": "🌴" },
+          { "id": "slang-and", "name": "Andean", "icon": "🏔" },
+          { "id": "slang-rio", "name": "Rioplatense", "icon": "🧉" },
+          { "id": "slang-cl", "name": "Chile", "icon": "🇨🇱" }
+        ] }
+      ] }
+  ],
+  "voices": { "default": { "female": "es-ES-ElviraNeural", "male": "es-ES-AlvaroNeural" } },
+  "variants": [
+    { "code": "es", "name": "Spain", "flag": "🇪🇸", "regions": "Spain (standard Peninsular)",
+      "voices": { "female": "es-ES-ElviraNeural", "male": "es-ES-AlvaroNeural" } },
+    { "code": "mx", "name": "Mexico", "flag": "🇲🇽", "regions": "Mexico and Central America",
+      "voices": { "female": "es-MX-DaliaNeural", "male": "es-MX-JorgeNeural" } },
+    { "code": "car", "name": "Caribbean", "flag": "🌴", "regions": "Cuba, Puerto Rico, Dominican Republic, coastal Venezuela and Colombia",
+      "voices": { "female": "es-CU-BelkysNeural", "male": "es-CU-ManuelNeural" } },
+    { "code": "and", "name": "Andean", "flag": "🏔", "regions": "inland Colombia, Peru, Ecuador, Bolivia",
+      "voices": { "female": "es-CO-SalomeNeural", "male": "es-CO-GonzaloNeural" } },
+    { "code": "rio", "name": "Rioplatense", "flag": "🧉", "regions": "Argentina and Uruguay",
+      "voices": { "female": "es-AR-ElenaNeural", "male": "es-AR-TomasNeural" } },
+    { "code": "cl", "name": "Chile", "flag": "🇨🇱", "regions": "Chile",
+      "voices": { "female": "es-CL-CatalinaNeural", "male": "es-CL-LorenzoNeural" } }
+  ],
+  "defaultVariants": { "show": ["es", "mx"], "main": "es" }
+}

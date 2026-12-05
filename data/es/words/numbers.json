@@ -1,0 +1,68 @@
+[
+  {
+    "id": "uno",
+    "text": "uno",
+    "en": "One",
+    "ru": "Один",
+    "ipa": "/ˈu.no/",
+    "soundEn": "OO-noh",
+    "soundRu": "у́-но",
+    "context": "Число 1. Перед существительным мужского рода — un (un café), женского — una.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "es": "audio/es/words/uno.es.mp3",
+      "mx": "audio/es/words/uno.mx.mp3",
+      "car": "audio/es/words/uno.car.mp3",
+      "and": "audio/es/words/uno.and.mp3",
+      "rio": "audio/es/words/uno.rio.mp3",
+      "cl": "audio/es/words/uno.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dos",
+    "text": "dos",
+    "en": "Two",
+    "ru": "Два",
+    "ipa": "/dos/",
+    "soundEn": "dohs",
+    "soundRu": "дос",
+    "context": "Число 2.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "es": "audio/es/words/dos.es.mp3",
+      "mx": "audio/es/words/dos.mx.mp3",
+      "car": "audio/es/words/dos.car.mp3",
+      "and": "audio/es/words/dos.and.mp3",
+      "rio": "audio/es/words/dos.rio.mp3",
+      "cl": "audio/es/words/dos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tres",
+    "text": "tres",
+    "en": "Three",
+    "ru": "Три",
+    "ipa": "/tɾes/",
+    "soundEn": "trehs",
+    "soundRu": "трэс",
+    "context": "Число 3. r после t — одно касание языка.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "es": "audio/es/words/tres.es.mp3",
+      "mx": "audio/es/words/tres.mx.mp3",
+      "car": "audio/es/words/tres.car.mp3",
+      "and": "audio/es/words/tres.and.mp3",
+      "rio": "audio/es/words/tres.rio.mp3",
+      "cl": "audio/es/words/tres.cl.mp3"
+    },
+    "verified": false
+  }
+]

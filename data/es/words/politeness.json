@@ -1,0 +1,203 @@
+[
+  {
+    "id": "hola",
+    "text": "hola",
+    "en": "Hello / Hi",
+    "ru": "Привет / Здравствуйте",
+    "ipa": "/ˈo.la/",
+    "soundEn": "OH-lah",
+    "soundRu": "о́-ла",
+    "context": "Универсальное приветствие, и формальное, и дружеское. h не читается.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 1
+    },
+    "audio": {
+      "es": "audio/es/words/hola.es.mp3",
+      "mx": "audio/es/words/hola.mx.mp3",
+      "car": "audio/es/words/hola.car.mp3",
+      "and": "audio/es/words/hola.and.mp3",
+      "rio": "audio/es/words/hola.rio.mp3",
+      "cl": "audio/es/words/hola.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "gracias",
+    "text": "gracias",
+    "en": "Thank you",
+    "ru": "Спасибо",
+    "context": "Обычное «спасибо». Большое спасибо — muchas gracias. Слово одинаковое везде, но произношение разное: в Испании c перед i — как английское th.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 2
+    },
+    "variants": {
+      "es": {
+        "ipa": "/ˈɡɾa.θjas/",
+        "soundEn": "GRAH-thyahs",
+        "soundRu": "гра́-θьяс"
+      },
+      "mx": {
+        "ipa": "/ˈɡɾa.sjas/",
+        "soundEn": "GRAH-syahs",
+        "soundRu": "гра́-сьяс"
+      },
+      "car": {
+        "ipa": "/ˈɡɾa.sjah/",
+        "soundEn": "GRAH-syah",
+        "soundRu": "гра́-сьях",
+        "notes": "Конечная s ослабляется до лёгкого «х» или исчезает."
+      },
+      "and": {
+        "ipa": "/ˈɡɾa.sjas/",
+        "soundEn": "GRAH-syahs",
+        "soundRu": "гра́-сьяс"
+      },
+      "rio": {
+        "ipa": "/ˈɡɾa.sjas/",
+        "soundEn": "GRAH-syahs",
+        "soundRu": "гра́-сьяс"
+      },
+      "cl": {
+        "ipa": "/ˈɡɾa.sjah/",
+        "soundEn": "GRAH-syah",
+        "soundRu": "гра́-сьях",
+        "notes": "Конечная s ослабляется до лёгкого «х» или исчезает."
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/gracias.es.mp3",
+      "mx": "audio/es/words/gracias.mx.mp3",
+      "car": "audio/es/words/gracias.car.mp3",
+      "and": "audio/es/words/gracias.and.mp3",
+      "rio": "audio/es/words/gracias.rio.mp3",
+      "cl": "audio/es/words/gracias.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ok",
+    "en": "OK / All right",
+    "ru": "Ладно / Хорошо / Договорились",
+    "context": "«Окей» в каждой стране своё. Это одно из самых заметных различий между вариантами испанского.",
+    "categories": [
+      "politeness",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "variants": {
+      "es": {
+        "text": "vale",
+        "ipa": "/ˈba.le/",
+        "soundEn": "BAH-leh",
+        "soundRu": "ба́-ле",
+        "notes": "Самое частое слово в Испании: «ладно», «договорились»."
+      },
+      "mx": {
+        "text": "órale",
+        "ipa": "/ˈo.ɾa.le/",
+        "soundEn": "OH-rah-leh",
+        "soundRu": "о́-ра-ле",
+        "notes": "Также sale и va. Órale ещё значит «давай!» или «ого!»."
+      },
+      "car": {
+        "text": "dale",
+        "ipa": "/ˈda.le/",
+        "soundEn": "DAH-leh",
+        "soundRu": "да́-ле"
+      },
+      "and": {
+        "text": "listo",
+        "ipa": "/ˈlis.to/",
+        "soundEn": "LEES-toh",
+        "soundRu": "ли́с-то",
+        "notes": "Буквально «готово»."
+      },
+      "rio": {
+        "text": "dale",
+        "ipa": "/ˈda.le/",
+        "soundEn": "DAH-leh",
+        "soundRu": "да́-ле",
+        "notes": "Буквально «давай». Очень широко распространено."
+      },
+      "cl": {
+        "text": "ya",
+        "ipa": "/ʝa/",
+        "soundEn": "yah",
+        "soundRu": "я",
+        "notes": "Буквально «уже». В Чили — обычное «да, ладно»."
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/ok.es.mp3",
+      "mx": "audio/es/words/ok.mx.mp3",
+      "car": "audio/es/words/ok.car.mp3",
+      "and": "audio/es/words/ok.and.mp3",
+      "rio": "audio/es/words/ok.rio.mp3",
+      "cl": "audio/es/words/ok.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "perdon",
+    "text": "perdón",
+    "en": "Sorry / Excuse me",
+    "ru": "Простите / Извините",
+    "ipa": "/peɾˈðon/",
+    "soundEn": "pehr-DOHN",
+    "soundRu": "пэр-до́н",
+    "context": "Извинение за мелкую неловкость или чтобы привлечь внимание. Для серьёзного извинения — lo siento. Чтобы пройти мимо — con permiso.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "audio": {
+      "es": "audio/es/words/perdon.es.mp3",
+      "mx": "audio/es/words/perdon.mx.mp3",
+      "car": "audio/es/words/perdon.car.mp3",
+      "and": "audio/es/words/perdon.and.mp3",
+      "rio": "audio/es/words/perdon.rio.mp3",
+      "cl": "audio/es/words/perdon.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "con-permiso",
+    "text": "con permiso",
+    "en": "Excuse me (to get past)",
+    "ru": "Разрешите пройти",
+    "ipa": "/kom peɾˈmi.so/",
+    "soundEn": "kohm pehr-MEE-soh",
+    "soundRu": "ком пэр-ми́-со",
+    "context": "Говорят, когда нужно пройти мимо кого-то или выйти из-за стола. Очень распространено в Латинской Америке.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "audio": {
+      "es": "audio/es/words/con-permiso.es.mp3",
+      "mx": "audio/es/words/con-permiso.mx.mp3",
+      "car": "audio/es/words/con-permiso.car.mp3",
+      "and": "audio/es/words/con-permiso.and.mp3",
+      "rio": "audio/es/words/con-permiso.rio.mp3",
+      "cl": "audio/es/words/con-permiso.cl.mp3"
+    },
+    "verified": false
+  }
+]

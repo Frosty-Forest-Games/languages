@@ -1,0 +1,47 @@
+[
+  {
+    "id": "jeden",
+    "text": "jeden",
+    "en": "One",
+    "ru": "Один",
+    "ipa": "/ˈjɛdɛn/",
+    "soundEn": "YEH-den",
+    "soundRu": "е́-дэн",
+    "context": "Число 1. Женский род — jedna, средний — jedno.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/jeden.mp3",
+    "verified": false
+  },
+  {
+    "id": "dwa",
+    "text": "dwa",
+    "en": "Two",
+    "ru": "Два",
+    "ipa": "/dva/",
+    "soundEn": "dvah",
+    "soundRu": "два",
+    "context": "Число 2. С существительными женского рода — dwie.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/dwa.mp3",
+    "verified": false
+  },
+  {
+    "id": "trzy",
+    "text": "trzy",
+    "en": "Three",
+    "ru": "Три",
+    "ipa": "/tʂɨ/",
+    "soundEn": "tshih",
+    "soundRu": "тшы",
+    "context": "Число 3. rz после t оглушается: «тшы».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/trzy.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,97 @@
+// Loads language configs and card files from data/, and finds audio files in audio/.
+import type { Card, CategoryDef, LangCode, LangConfig, SectionConfig, SectionId } from './types';
+import sharedCategories from '../data/_shared/categories.json';
+
+// Configs are small and needed at start-up (language switcher), so they load right away.
+const configFiles = import.meta.glob<LangConfig>('../data/*/config.json', { eager: true, import: 'default' });
+// Card files load lazily, one language at a time: data/<lang>/<section>/<file>.json
+const cardFiles = import.meta.glob<unknown[]>('../data/*/*/*.json', { import: 'default' });
+// Every MP3 in audio/ becomes a URL. A card whose audio file is missing simply has no audio button.
+const audioFiles = import.meta.glob<string>('../audio/**/*.mp3', { eager: true, query: '?url', import: 'default' });
+
+export const LANG_ORDER: LangCode[] = ['ka', 'pl', 'fr', 'es', 'en'];
+
+export const configs = Object.fromEntries(
+  Object.values(configFiles).map((c) => [c.code, c]),
+) as Record<LangCode, LangConfig>;
+
+export interface SectionData {
+  config: SectionConfig;
+  categories: CategoryDef[];
+  cards: Card[];
+}
+
+export interface LangData {
+  config: LangConfig;
+  cards: Card[];
+  byId: Map<string, Card>;
+  sections: Partial<Record<SectionId, SectionData>>;
+}
+
+/** Shared categories first; a language category with the same id replaces it, a new id is added at the end. */
+export function mergeCategories(section: SectionConfig, shared: Record<string, CategoryDef[]> = sharedCategories): CategoryDef[] {
+  const base = section.sharedCategories ? (shared[section.sharedCategories] ?? []) : [];
+  const own = section.categories ?? [];
+  const merged = base.map((c) => own.find((o) => o.id === c.id) ?? c);
+  for (const c of own) if (!merged.some((m) => m.id === c.id)) merged.push(c);
+  return merged;
+}
+
+function kindOf(config: LangConfig, raw: Record<string, unknown>): Card['kind'] {
+  if (config.cardKind === 'english') return 'english';
+  if ('letter' in raw) return 'letter';
+  if ('rule' in raw) return 'reading';
+  return 'word';
+}
+
+/** Builds a language's data from its loaded files. Files are taken in path order. */
+export function buildLangData(config: LangConfig, files: { section: SectionId; cards: unknown[] }[]): LangData {
+  const cards: Card[] = [];
+  const byId = new Map<string, Card>();
+  const sections: LangData['sections'] = {};
+  for (const s of config.sections) sections[s.id] = { config: s, categories: mergeCategories(s), cards: [] };
+
+  for (const file of files) {
+    const section = sections[file.section];
+    if (!section) continue;
+    for (const raw of file.cards as Record<string, unknown>[]) {
+      const card = { ...raw, lang: config.code, section: file.section, kind: kindOf(config, raw) } as Card;
+      card.categories ??= [];
+      if (byId.has(card.id)) {
+        console.warn(`Duplicate card id "${card.id}" in ${config.code}/${file.section}; skipped.`);
+        continue;
+      }
+      byId.set(card.id, card);
+      cards.push(card);
+      section.cards.push(card);
+    }
+  }
+  return { config, cards, byId, sections };
+}
+
+const loaded = new Map<LangCode, Promise<LangData>>();
+
+export function loadLanguage(code: LangCode): Promise<LangData> {
+  let p = loaded.get(code);
+  if (!p) {
+    p = (async () => {
+      const prefix = `../data/${code}/`;
+      const paths = Object.keys(cardFiles).filter((k) => k.startsWith(prefix)).sort();
+      const files = await Promise.all(
+        paths.map(async (path) => ({
+          section: path.slice(prefix.length).split('/')[0] as SectionId,
+          cards: await cardFiles[path](),
+        })),
+      );
+      return buildLangData(configs[code], files);
+    })();
+    loaded.set(code, p);
+  }
+  return p;
+}
+
+/** URL of an audio file, or undefined when the file doesn't exist (then the button is hidden). */
+export function audioUrl(path: string | undefined): string | undefined {
+  if (!path) return undefined;
+  return audioFiles[`../${path.replace(/^\/+/, '')}`];
+}

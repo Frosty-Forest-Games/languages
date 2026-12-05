@@ -1,0 +1,46 @@
+[
+  {
+    "id": "hoy",
+    "text": "hoy",
+    "en": "Today",
+    "ru": "Сегодня",
+    "ipa": "/oj/",
+    "soundEn": "oy",
+    "soundRu": "ой",
+    "context": "«Сегодня». h не читается.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/hoy.es.mp3",
+      "mx": "audio/es/words/hoy.mx.mp3",
+      "car": "audio/es/words/hoy.car.mp3",
+      "and": "audio/es/words/hoy.and.mp3",
+      "rio": "audio/es/words/hoy.rio.mp3",
+      "cl": "audio/es/words/hoy.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "manana",
+    "text": "mañana",
+    "en": "Tomorrow / Morning",
+    "ru": "Завтра / Утро",
+    "ipa": "/maˈɲa.na/",
+    "soundEn": "mah-NYAH-nah",
+    "soundRu": "ма-нья́-на",
+    "context": "Два значения: «завтра» и «утро». Завтра утром — mañana por la mañana.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/manana.es.mp3",
+      "mx": "audio/es/words/manana.mx.mp3",
+      "car": "audio/es/words/manana.car.mp3",
+      "and": "audio/es/words/manana.and.mp3",
+      "rio": "audio/es/words/manana.rio.mp3",
+      "cl": "audio/es/words/manana.cl.mp3"
+    },
+    "verified": false
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "code": "pl",
+  "name": "Polish",
+  "nativeName": "polski",
+  "flag": "🇵🇱",
+  "accent": { "light": "#c2185b", "dark": "#f48fb1" },
+  "textScale": 1,
+  "cardKind": "standard",
+  "sections": [
+    { "id": "reading", "name": "Reading", "icon": "🗣", "layout": "reading",
+      "categories": [
+        { "id": "special-letters", "name": "Special letters", "icon": "🔤" },
+        { "id": "combinations", "name": "Letter combinations", "icon": "🔗" },
+        { "id": "same-sound", "name": "Same sound, different spelling", "icon": "🔁" },
+        { "id": "rules", "name": "Reading rules", "icon": "📏" },
+        { "id": "tongue-twisters", "name": "Tongue twisters and clusters", "icon": "👅" }
+      ] },
+    { "id": "words", "name": "Words", "icon": "📖", "layout": "standard", "sharedCategories": "words",
+      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival words", "decks": [
+        { "id": "politeness", "name": "Politeness and basics", "icon": "👋" },
+        { "id": "signs", "name": "Signs", "icon": "🪧" },
+        { "id": "directions", "name": "Directions", "icon": "🧭" },
+        { "id": "little-words", "name": "Question words and little words", "icon": "❓" },
+        { "id": "needs", "name": "Essential verbs and needs", "icon": "🙋" }
+      ] },
+      "categories": [
+        { "id": "false-friends", "name": "False friends (RU–PL)", "icon": "⚠️" }
+      ] },
+    { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
+      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] } }
+  ],
+  "voices": { "default": { "female": "pl-PL-ZofiaNeural", "male": "pl-PL-MarekNeural" } }
+}

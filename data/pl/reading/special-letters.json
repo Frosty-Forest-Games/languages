@@ -1,0 +1,42 @@
+[
+  {
+    "id": "l-stroke",
+    "pattern": "ł",
+    "title": "Ł: like English w",
+    "ipa": "/w/",
+    "soundEn": "w, as in 'water'",
+    "soundRu": "у̯ — как английское w",
+    "rule": "Буква ł читается как английское w — короткое «у». Это не «л»! Твёрдое «л» на месте ł осталось только в некоторых говорах.",
+    "examples": [
+      {
+        "text": "łatwo",
+        "ipa": "/ˈwatfɔ/",
+        "soundRu": "у̯а́т-фо",
+        "en": "easy",
+        "ru": "легко",
+        "audio": "audio/pl/reading/latwo.mp3"
+      },
+      {
+        "text": "mały",
+        "ipa": "/ˈmawɨ/",
+        "soundRu": "ма́-у̯ы",
+        "en": "small",
+        "ru": "маленький",
+        "audio": "audio/pl/reading/maly.mp3"
+      },
+      {
+        "text": "małpa",
+        "ipa": "/ˈmawpa/",
+        "soundRu": "ма́у̯-па",
+        "en": "monkey",
+        "ru": "обезьяна",
+        "audio": "audio/pl/reading/malpa.mp3"
+      }
+    ],
+    "categories": [
+      "special-letters"
+    ],
+    "audio": "audio/pl/reading/l-stroke.mp3",
+    "verified": false
+  }
+]

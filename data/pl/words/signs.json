@@ -1,0 +1,80 @@
+[
+  {
+    "id": "wejscie",
+    "text": "wejście",
+    "gender": "n",
+    "en": "Entrance",
+    "ru": "Вход",
+    "ipa": "/ˈvɛjɕt͡ɕɛ/",
+    "soundEn": "VAY-shcheh",
+    "soundRu": "ве́й-сьче",
+    "context": "Надпись над входом. Сравните: wyjście — «выход».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 1
+    },
+    "audio": "audio/pl/words/wejscie.mp3",
+    "verified": false
+  },
+  {
+    "id": "wyjscie",
+    "text": "wyjście",
+    "gender": "n",
+    "en": "Exit",
+    "ru": "Выход",
+    "ipa": "/ˈvɨjɕt͡ɕɛ/",
+    "soundEn": "VIY-shcheh",
+    "soundRu": "вы́й-сьче",
+    "context": "Надпись над выходом. Аварийный выход — wyjście awaryjne.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 2
+    },
+    "audio": "audio/pl/words/wyjscie.mp3",
+    "verified": false
+  },
+  {
+    "id": "otwarte",
+    "text": "otwarte",
+    "en": "Open",
+    "ru": "Открыто",
+    "ipa": "/ɔtˈfartɛ/",
+    "soundEn": "ot-FAR-teh",
+    "soundRu": "от-фа́р-тэ",
+    "context": "Надпись на двери. w после глухого t читается как «ф».",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 3
+    },
+    "audio": "audio/pl/words/otwarte.mp3",
+    "verified": false
+  },
+  {
+    "id": "zamkniete",
+    "text": "zamknięte",
+    "en": "Closed",
+    "ru": "Закрыто",
+    "ipa": "/zamˈkɲɛntɛ/",
+    "soundEn": "zahm-KNYEN-teh",
+    "soundRu": "зам-кнье́н-тэ",
+    "context": "Надпись на двери. ę перед t читается как «эн».",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 4
+    },
+    "audio": "audio/pl/words/zamkniete.mp3",
+    "verified": false
+  }
+]

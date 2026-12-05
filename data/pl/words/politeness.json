@@ -1,0 +1,118 @@
+[
+  {
+    "id": "dzien-dobry",
+    "text": "dzień dobry",
+    "en": "Hello / Good day",
+    "ru": "Здравствуйте / Добрый день",
+    "ipa": "/d͡ʑɛɲ ˈdɔbrɨ/",
+    "soundEn": "jen DOH-brih",
+    "soundRu": "джень до́-бры",
+    "context": "Вежливое приветствие до вечера: в магазине, с незнакомыми, со старшими. Вечером — dobry wieczór. С друзьями — cześć.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 1
+    },
+    "audio": "audio/pl/words/dzien-dobry.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziekuje",
+    "text": "dziękuję",
+    "en": "Thank you",
+    "ru": "Спасибо",
+    "ipa": "/d͡ʑɛ̃ˈkujɛ/",
+    "soundEn": "jen-KOO-yeh",
+    "soundRu": "джен-ку́-е",
+    "context": "Обычное «спасибо». ę перед k читается как «эн», а ę на конце слова — почти как простое «э».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 2
+    },
+    "audio": "audio/pl/words/dziekuje.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze",
+    "text": "proszę",
+    "en": "Please / Here you are / You're welcome",
+    "ru": "Пожалуйста / Вот, держите / Не за что",
+    "ipa": "/ˈprɔʂɛ/",
+    "soundEn": "PROH-sheh",
+    "soundRu": "про́-шэ",
+    "context": "Очень многозначное слово: «пожалуйста» при просьбе; «вот, держите», когда что-то даёте; «не за что» в ответ на спасибо; «слушаю?» или «простите?», если не расслышали (с вопросительной интонацией).",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "audio": "audio/pl/words/prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "przepraszam",
+    "text": "przepraszam",
+    "en": "Sorry / Excuse me",
+    "ru": "Извините / Простите",
+    "ipa": "/pʂɛˈpraʂam/",
+    "soundEn": "psheh-PRAH-shahm",
+    "soundRu": "пше-пра́-шам",
+    "context": "Универсальное «извините»: и чтобы извиниться, и чтобы привлечь внимание или пройти. Обратите внимание: «prz» читается как «пш», потому что rz после глухой согласной оглушается.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "audio": "audio/pl/words/przepraszam.mp3",
+    "verified": false
+  },
+  {
+    "id": "tak",
+    "text": "tak",
+    "en": "Yes",
+    "ru": "Да",
+    "ipa": "/tak/",
+    "soundEn": "tahk",
+    "soundRu": "так",
+    "context": "Обычное «да». Не путайте с русским «так»!",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "audio": "audio/pl/words/tak.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie",
+    "text": "nie",
+    "en": "No / Not",
+    "ru": "Нет / Не",
+    "ipa": "/ɲɛ/",
+    "soundEn": "nyeh",
+    "soundRu": "нье",
+    "context": "И «нет», и частица «не»: nie rozumiem — «не понимаю». i после n смягчает её и отдельно не читается.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "audio": "audio/pl/words/nie.mp3",
+    "verified": false
+  }
+]
