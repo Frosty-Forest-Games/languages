@@ -92,9 +92,9 @@ Also on the card:
 
 - Letter name (for example "an"), IPA, English sound-alike, Russian sound-alike
 - One or two **example words** that start with the letter, with translations
-- `context` in Russian: only what is useful, for example how to make an ejective sound, or a
-  letter it really looks like and how to tell them apart. **If there is nothing useful to say, leave
-  `context` out.** (The owner rejected look-alike claims for letters that don't look alike.)
+- `context` in Russian: only what is useful, for example how to make an ejective sound.
+  **If there is nothing useful to say, leave `context` out.** Look-alike letters: the owner
+  confirmed only **კ / პ**. Don't claim any other pair looks alike.
 - An audio button that plays the letter's sound and its name
 
 ### Letter decks
@@ -126,9 +126,8 @@ with example words and audio. These use the Reading card format (master plan §4
    Verify the examples.
 6. **Stress** is weak and usually falls early in the word. Don't stress like Russian.
 7. **No capital letters** in normal text. Mtavruli is only used for ALL-CAPS signs and headings.
-8. **Look-alike letters**: only pairs that really look alike, checked side by side in the app's
-   font. Usually one has an extra curl or loop: მ/შ, ნ/წ, პ/ჰ, ქ/ჟ, ო/თ, დ/ღ; also კ/პ (კ drops
-   below the line), ძ/ხ (mirror images) and ჭ/ჯ (both have a crossbar). Not ა/ო/ღ, ბ/ც or ე/ვ.
+8. **Look-alike letters**: only **კ / პ** (კ drops below the line, პ sits on it). The owner
+   rejected every other pair; don't add more.
 
 ---
 

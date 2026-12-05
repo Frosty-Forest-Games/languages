@@ -307,85 +307,38 @@
   },
   {
     "id": "tip-lookalikes",
-    "title": "Look-alike letters",
-    "rule": "Эти пары букв легко перепутать: обычно у одной из них есть лишний завиток или петля. {{მ|м}} и {{შ|ш}}: у {{შ|ш}} сверху слева ещё один завиток. {{ნ|н}} и {{წ|ц'}}: у {{წ|ц'}} сверху справа ещё один завиток. {{პ|п'}} и {{ჰ|һ}}: у {{ჰ|һ}} сверху слева ещё один завиток. {{ქ|к}} и {{ჟ|ж}}: у {{ჟ|ж}} сверху слева ещё один завиток. {{ო|о}} и {{თ|т}}: у {{თ|т}} левая часть — замкнутая петля. {{დ|д}} и {{ღ|гх}}: у {{დ|д}} слева внизу замкнутая петля. {{კ|к'}} и {{პ|п'}}: {{კ|к'}} опускается ниже строки. {{ძ|дз}} и {{ხ|х}} — зеркальные, как латинские {{en:d}} и {{en:b}}.",
+    "title": "Two look-alike letters",
+    "rule": "{{კ|к'}} и {{პ|п'}} очень похожи. {{კ|к'}} опускается ниже строки, а {{პ|п'}} стоит на строке. Обе буквы — абруптивные: «к» и «п» с задержкой дыхания и щелчком.",
     "examples": [
       {
-        "text": "მადლობა",
-        "ipa": "/mɑdlɔbɑ/",
-        "soundRu": "ма́д-ло-ба",
-        "en": "thank you",
-        "ru": "спасибо",
-        "audio": "audio/ka/reading/madloba.mp3"
+        "text": "კი",
+        "ipa": "/kʼi/",
+        "soundRu": "к'и",
+        "en": "yes (informal)",
+        "ru": "да (разговорное)",
+        "audio": "audio/ka/reading/k-i.mp3"
       },
       {
-        "text": "შაქარი",
-        "ipa": "/ʃɑkʰɑri/",
-        "soundRu": "ша́-ка-ри",
-        "en": "sugar",
-        "ru": "сахар",
-        "audio": "audio/ka/reading/shakari.mp3"
+        "text": "კარი",
+        "ipa": "/kʼɑri/",
+        "soundRu": "к'а́-ри",
+        "en": "door",
+        "ru": "дверь",
+        "audio": "audio/ka/reading/k-ari.mp3"
       },
       {
-        "text": "ნახვამდის",
-        "ipa": "/nɑχvɑmdis/",
-        "soundRu": "на́х-вам-дис",
-        "en": "goodbye",
-        "ru": "до свидания",
-        "audio": "audio/ka/reading/nakhvamdis.mp3"
-      },
-      {
-        "text": "წყალი",
-        "ipa": "/t͡sʼqʼɑli/",
-        "soundRu": "ц'къа́-ли",
-        "en": "water",
-        "ru": "вода",
-        "audio": "audio/ka/reading/tsqali.mp3"
-      },
-      {
-        "text": "ორი",
-        "ipa": "/ɔri/",
-        "soundRu": "о́-ри",
-        "en": "two",
-        "ru": "два",
-        "audio": "audio/ka/reading/ori.mp3"
-      },
-      {
-        "text": "ერთი",
-        "ipa": "/ɛrtʰi/",
-        "soundRu": "э́р-ти",
-        "en": "one",
-        "ru": "один",
-        "audio": "audio/ka/reading/erti.mp3"
-      },
-      {
-        "text": "დღეს",
-        "ipa": "/dɣɛs/",
-        "soundRu": "дгхэс",
-        "en": "today",
-        "ru": "сегодня",
-        "audio": "audio/ka/reading/dghes.mp3"
-      },
-      {
-        "text": "ძაღლი",
-        "ipa": "/d͡zɑɣli/",
-        "soundRu": "дза́гх-ли",
-        "en": "dog",
-        "ru": "собака",
-        "audio": "audio/ka/reading/dzaghli.mp3"
-      },
-      {
-        "text": "ხვალ",
-        "ipa": "/χvɑl/",
-        "soundRu": "хвал",
-        "en": "tomorrow",
-        "ru": "завтра",
-        "audio": "audio/ka/reading/khval.mp3"
+        "text": "პური",
+        "ipa": "/pʼuri/",
+        "soundRu": "п'у́-ри",
+        "en": "bread",
+        "ru": "хлеб",
+        "audio": "audio/ka/reading/p-uri.mp3"
       }
     ],
     "categories": [
       "reading-tips"
     ],
-    "verified": false
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примеров оно поставлено на первый слог — проверить."
   }
 ]
