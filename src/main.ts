@@ -16,6 +16,7 @@ import { h, sheet } from './ui/dom';
 import { groupScreen, menuScreen, sectionScreen, type Screen } from './ui/home';
 import { flag, icon, type IconName } from './ui/icons';
 import { settingsScreen } from './ui/settings';
+import { setupOffline } from './pwa';
 
 const app = document.getElementById('app')!;
 let current: Screen | null = null;
@@ -177,3 +178,4 @@ async function render(): Promise<void> {
 
 window.addEventListener('hashchange', () => void render());
 void render();
+setupOffline();

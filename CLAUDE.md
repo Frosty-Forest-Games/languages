@@ -31,4 +31,5 @@
 - `npm test`: unit tests
 - `npm run check-data`: check all data files; run after every content batch
 - File layout and data decisions: `docs/00-APP-PLAN.md` §11
+- Live app: https://frosty-forest-games.github.io/languages/ (publishes automatically on every push to `main`)
 

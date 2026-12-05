@@ -312,7 +312,7 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **Phase 1: Skeleton.** Project setup, language switcher, tabs, Learn First / Random /
   Categories layout, the card components, Learn/Test/Quiz modes, archive, localStorage,
   settings. Use a handful of sample cards for each language.
-- [ ] **Phase 2: Deploy.** GitHub Pages + PWA install, so the owner can test on his phone from now on.
+- [x] **Phase 2: Deploy.** GitHub Pages + PWA install, so the owner can test on his phone from now on.
 - [ ] **Phase 3: Georgian Letters** (see `01-georgian.md`)
 - [ ] **Phase 4: Georgian Learn First** words and phrases
 - [ ] **Phase 5: Georgian Numbers and Time**
@@ -350,4 +350,19 @@ audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No fi
   question types, the English accent and the Spanish variants are saved per language.
 - **`npm run check-data`** checks every data file (ids, categories, required fields, variants)
   and counts the unverified cards. Run it after adding content.
+
+### Publishing and offline (decided in Phase 2)
+
+- **Live app:** https://frosty-forest-games.github.io/languages/ . Every push to `main` runs
+  `.github/workflows/deploy.yml`, which checks the data, runs the tests, builds and publishes.
+  A failed check stops the publish, so a broken version never goes live.
+- **Install:** `public/manifest.webmanifest` and the icons in `public/icons/` make it installable.
+- **Offline:** `npm run build` also writes `dist/sw.js` (template `scripts/sw-template.js`,
+  filled in by `scripts/vite-sw-plugin.ts`). It downloads the whole app, every language's cards and
+  the fonts on the first visit. **Audio is not downloaded up front:** each file is saved the first
+  time it plays, then works offline. (If offline audio for unplayed cards is wanted, add a
+  "download audio" button in Phase 6.)
+- **Updates:** a new version is downloaded in the background. If it's ready when the app opens,
+  the app switches to it straight away; if it arrives while the app is in use, a message offers
+  "Update". The service worker only runs in the built app, never in `npm run dev`.
 
