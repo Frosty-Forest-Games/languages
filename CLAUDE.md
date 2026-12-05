@@ -1,0 +1,26 @@
+# Project: Language Learning App (Georgian, Polish, French, Spanish, English)
+
+## The owner
+- Not a programmer. Explain every step he must do himself in plain, numbered steps,
+  including exactly what to click or type. Avoid jargon, or explain it in one short line.
+- He works in VS Code on Windows with WSL. He tests mostly on his phone.
+
+## Specs
+- The full spec is in `docs/`. Read `docs/00-APP-PLAN.md` first, then the language file you're working on.
+- If the spec is unclear or contradicts itself, ask before building. Don't guess on big decisions.
+- If a decision changes the spec, update the docs so they stay the source of truth.
+
+## Working rules
+- Build one phase at a time (see the phases in `docs/00-APP-PLAN.md`). At the end of each phase:
+  run it, check it works, tell the owner how to test it, then stop and wait.
+- Commit to git after each working step, with a clear message.
+- Keep content in JSON data files, never hard-coded in components.
+- Generate language content in batches (one category or ~50 cards at a time).
+
+## Content accuracy
+- Accuracy of foreign-language content matters more than speed. Never invent words.
+- Mark every new card `"verified": false`. Note any doubt in the data.
+- Keep the pronunciation spelling conventions from each language file consistent.
+
+## Secrets
+- API keys (audio generation) go only in `.env`, which must be listed in `.gitignore`. Never commit keys.

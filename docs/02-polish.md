@@ -1,0 +1,173 @@
+# 🇵🇱 Polish: Content Specification
+
+> Read `00-APP-PLAN.md` first. This file covers only what is specific to Polish.
+
+**Sections:** 🗣 Reading · 📖 Words · 💬 Phrases (no alphabet section; the owner knows the Latin alphabet)
+**Card fields:** the standard word/phrase card (master plan §4.1), with a **gender marker on
+nouns** (m / f / n). `context` is in Russian. Russian sound-alikes work especially well for Polish.
+
+---
+
+## 1. Pronunciation reference (use consistently in `soundEn` / `soundRu`)
+
+| Spelling | IPA | EN sound-alike | RU sound-alike |
+|---|---|---|---|
+| a | a | a (father, short) | а |
+| ą | ɔ̃ | nasal "on" | он (носовое) |
+| ę | ɛ̃ | nasal "en" | эн (носовое) |
+| c | t͡s | ts | ц |
+| ć / ci | t͡ɕ | soft ch | ч (мягкое) |
+| cz | t͡ʂ | ch (hard) | ч (твёрдое) |
+| ch / h | x | kh | х |
+| dz | d͡z | dz | дз |
+| dź / dzi | d͡ʑ | soft j | дь (мягкое дж) |
+| dż | d͡ʐ | j (hard) | дж |
+| e | ɛ | e (bed) | э |
+| i | i | ee | и |
+| j | j | y (yes) | й |
+| ł | w | w | у̯ (как английское w) |
+| l | l | l | л (светлое, ближе к ль) |
+| ń / ni | ɲ | ny (canyon) | нь |
+| o | ɔ | o | о |
+| ó / u | u | oo | у |
+| r | r | rolled r | р |
+| rz / ż | ʐ | zh | ж |
+| s | s | s | с |
+| ś / si | ɕ | soft sh | сь (близко к щ) |
+| sz | ʂ | sh | ш |
+| szcz | ʂt͡ʂ | sh-ch | шч (≈ щ) |
+| w | v | v | в |
+| y | ɨ | i (bit), deeper | ы |
+| z | z | z | з |
+| ź / zi | ʑ | soft zh | зь (мягкое ж) |
+
+**Stress** is almost always on the **second-to-last syllable**. Mark it with CAPS in `soundEn` and
+with ´ in `soundRu`.
+
+---
+
+## 2. 🗣 Reading section
+
+It uses Reading cards (master plan §4.3). Each card has the sound explanation, a rule in Russian,
+**3–6 example words with audio**, and exceptions. Decks (in this order), plus "All, in order"
+and "All, random":
+
+### 1. Special letters
+ą · ę · ć · ł · ń · ó · ś · ź · ż. One card each, with an explanation of what makes the letter special.
+
+### 2. Letter combinations
+ch · cz · sz · rz · dz · dź · dż · szcz. Also **"i" softening**: ci, si, zi, ni, dzi (the i
+makes the consonant soft, and before another vowel it isn't read as a separate sound:
+"nie" = ńe, "siostra" = śostra).
+
+### 3. Same sound, different spelling
+- ó = u
+- rz = ż (with tips on when each is used)
+- ch = h
+- ć = ci, ś = si, ź = zi, ń = ni, dź = dzi
+- y vs i (ы vs и)
+
+### 4. Reading rules
+- **w = v**, **ł = w**: the classic traps
+- **Final devoicing:** chleb → [xlɛp], róg → [ruk], paw → [paf]
+- **Voicing assimilation:** wtorek → [ftɔrɛk], "w" before voiceless consonants
+- **rz after a voiceless consonant sounds like sz:** przepraszam → [pʂɛ…], trzy → [tʂɨ], krzesło
+- **Nasal vowels change:** ę at the end of a word ≈ e (idę → [idɛ]); before b/p, ą → om and
+  ę → em (ząb, dąb); before t/d → on/en; before k/g → oŋ/eŋ; before l/ł, the nasal disappears (wziął)
+- **Stress on the second-to-last syllable**, and the exceptions (words ending in -yka, such as
+  matematyka, muzyka, fizyka; past-tense forms like byliśmy)
+
+### 5. Tongue twisters and clusters (for fun)
+szcz, chrz, drzw, źdźbło, chrząszcz, "W Szczebrzeszynie chrząszcz brzmi w trzcinie",
+Grzegorz Brzęczyszczykiewicz.
+
+**Test mode** shows an example word without highlighting. **Quiz mode:** word → pick the correct
+pronunciation; pattern → pick a word that contains that sound; 🔊 → pick the spelling.
+
+---
+
+## 3. Words: Polish specifics
+
+### Learn First sub-decks
+1. **Politeness and basics:** dzień dobry, cześć (informal, and explain when to use it), do
+   widzenia, dobry wieczór, dziękuję, tak, nie, dobrze / OK, and:
+   - **proszę:** please / here you are / you're welcome / pardon? Explain each meaning.
+   - **przepraszam:** sorry, and excuse me (to get attention or get past someone)
+   - **Pan / Pani / Państwo:** the formal "you", which takes the third-person verb form. Explain in context.
+2. **Signs:** wejście, wyjście, otwarte, zamknięte, pchać, ciągnąć, toaleta / WC (**tip: ○
+   circle = women, ▽ triangle = men**), apteka, kasa, wstęp wzbroniony, wyjście awaryjne,
+   przystanek, dworzec, kantor (currency exchange), promocja, czynne / nieczynne
+3. **Directions:** w lewo, w prawo, prosto, z powrotem, tutaj, tam, blisko, daleko, w górę, w dół
+4. **Question words and little words:** co, gdzie, kiedy, ile, kto, dlaczego, to, tamto, ja, ty, i, ale, nie
+5. **Essential verbs and needs:** chcę, mam, potrzebuję, poproszę (the polite way to order),
+   rozumiem / nie rozumiem, mówię, płacę, mogę, plus woda, pieniądze, karta, gotówka, rachunek
+
+### Numbers: rule cards
+- Teens end in **-naście**, the tens in **-dzieści / -dziesiąt**, and the hundreds vary (sto,
+  dwieście, trzysta, pięćset…)
+- **The noun changes after a number:** 1 piwo, 2–4 piwa, 5+ piw. This also applies to money:
+  1 złoty, 2 złote, 5 złotych; grosz / grosze / groszy.
+- Ordinals, years (1987, 2026), prices, phone numbers
+
+### Grammar notes for `context`
+- Nouns have **gender** (always show it) and **7 cases**. Give the dictionary form, and mention
+  the common changed forms (for example "do Krakowa").
+- Verbs come in pairs (imperfective / perfective). Mention this only when it matters.
+- **False friends with Russian** deserve a warning in `context`. Examples: zapomnieć
+  (to forget), uroda (beauty), dywan (carpet), sklep (shop), pukać (to knock). Consider making a
+  dedicated category: **⚠️ False friends (RU–PL)**. This is very valuable for a Russian speaker.
+
+### 🎭 Culture category
+Wigilia, Wszystkich Świętych, imieniny (name days), Tłusty Czwartek, Śmigus-dyngus, and similar.
+National dishes for the Food category: pierogi, żurek, bigos, barszcz, gołąbki, pączki, oscypek…
+
+---
+
+## 4. Phrases: Learn First examples
+- Dzień dobry / Good day · Dziękuję / Thank you · Nie rozumiem / I don't understand
+- Ile to kosztuje? / How much is it?
+- Poproszę rachunek / The bill, please
+- Gdzie jest…? / Where is…?
+- Czy mówi Pan/Pani po angielsku / po rosyjsku? / Do you speak English / Russian?
+- Help!, Can I pay by card?, Slower please, Repeat please
+
+---
+
+## 5. Example data
+
+```json
+{
+  "id": "przepraszam",
+  "text": "przepraszam",
+  "en": "Sorry / Excuse me",
+  "ru": "Извините / Простите",
+  "ipa": "/pʂɛˈpraʂam/",
+  "soundEn": "psheh-PRAH-shahm",
+  "soundRu": "пше-пра́-шам",
+  "context": "Универсальное «извините»: и чтобы извиниться, и чтобы привлечь внимание или пройти. Обратите внимание: «prz» читается как «пш», потому что rz после глухой согласной оглушается.",
+  "categories": ["politeness"],
+  "learnFirst": { "deck": "politeness", "order": 6 },
+  "audio": "audio/pl/words/przepraszam.mp3",
+  "verified": false
+}
+```
+
+Reading card:
+
+```json
+{
+  "id": "cz",
+  "pattern": "cz",
+  "title": "CZ: hard ch",
+  "ipa": "/t͡ʂ/",
+  "soundEn": "a hard 'ch', like in 'church' but with the tongue further back",
+  "soundRu": "твёрдое «ч» (в русском «ч» всегда мягкое)",
+  "rule": "Сочетание cz всегда читается как твёрдое «ч». Не путайте с ć / ci — мягким «ч».",
+  "examples": [
+    { "text": "czas", "ipa": "/t͡ʂas/", "soundRu": "час", "en": "time", "ru": "время", "audio": "audio/pl/reading/czas.mp3" },
+    { "text": "czekolada", "ipa": "/t͡ʂɛkɔˈlada/", "soundRu": "че-ко-ла́-да", "en": "chocolate", "ru": "шоколад", "audio": "audio/pl/reading/czekolada.mp3" }
+  ],
+  "audio": "audio/pl/reading/cz.mp3",
+  "verified": false
+}
+```

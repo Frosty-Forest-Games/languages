@@ -1,0 +1,322 @@
+# Language Learning App: Master Plan
+
+> **For Claude Code:** This is the master specification for a flash-card app that teaches
+> **five languages: Georgian, Polish, French, Spanish and English.** Read this file first. Each language's
+> content is specified in its own file:
+>
+> - `01-georgian.md`
+> - `02-polish.md`
+> - `03-french.md`
+> - `04-english.md`
+> - `05-spanish.md` (has 6 regional variants, with its own variant settings)
+>
+> The owner is not a programmer. Make sensible technical decisions yourself and explain anything
+> he needs to do in plain, step-by-step language. Build in the phases at the end of this file,
+> and stop after each phase so he can test it.
+
+---
+
+## 1. Overview
+
+One app with five languages. The owner is a Russian speaker who is fluent in English.
+
+| Language | Goal | Sections |
+|---|---|---|
+| 🇬🇪 Georgian | learn from zero, survival first | **Letters** · Words · Phrases |
+| 🇵🇱 Polish | learn from zero, survival first | **Reading** · Words · Phrases |
+| 🇫🇷 French | learn from zero, survival first | **Reading** · Words · Phrases |
+| 🇪🇸 Spanish | learn from zero, survival first; **6 regional variants** (user picks which to show) | **Reading** · Words · Phrases |
+| 🇬🇧 English | already fluent; grow vocabulary with rare, specific words and idioms | Words · Phrases |
+
+- **Three study modes** everywhere: Learn, Test, Quiz (§6)
+- **Archive:** a "📦 Archive" button takes a card out of rotation. Archived cards can be restored (§6).
+- **Audio** on every card (§8)
+- **Interface language:** English
+- No accounts, no server. Everything is stored on the device.
+
+---
+
+## 2. Tech stack and platform
+
+- A **web app** that is also a **PWA**, so it installs on a phone home screen and works offline.
+- Suggested stack: **Vite + TypeScript**. Plain DOM or a light framework is fine; keep it simple.
+- **Mobile-first** layout. The phone is the main device, but it should also work on desktop.
+- All content lives in **JSON data files**, one folder per language: `data/ka/`, `data/pl/`,
+  `data/fr/`, `data/es/`, `data/en/`. Inside each folder, use one file per category/deck. Content must be
+  addable without touching code.
+- **Language config:** one config file per language that defines which sections it has, its
+  categories (with icons and order), which card fields it uses, and its audio voices. Adding a
+  fifth language later should mostly mean adding a config file and data.
+- Archive and settings are saved with **localStorage**, separately for each language.
+- Hosting: **GitHub Pages** with a GitHub Actions deploy, so the owner can open it on his phone.
+- **Fonts:** bundle them locally so they work offline. Georgian needs fonts that cover the
+  Mkhedruli, Mtavruli, Asomtavruli and Nuskhuri ranges (see `01-georgian.md`); verify that they render.
+- **Lazy-load** each language's data and audio so the app stays fast.
+
+---
+
+## 3. Navigation and ergonomics
+
+### Structure
+
+```
+Top bar:   [🇬🇪 Georgian ▾]                         [⚙️]
+           ↑ language switcher. Tap it to pick 🇬🇪 🇵🇱 🇫🇷 🇪🇸 🇬🇧.
+             The app remembers the last language used.
+
+Content:   the current tab
+
+Bottom tab bar (changes per language):
+  🇬🇪  🔤 Letters | 📖 Words | 💬 Phrases | 📦 Archive
+  🇵🇱  🗣 Reading | 📖 Words | 💬 Phrases | 📦 Archive
+  🇫🇷  🗣 Reading | 📖 Words | 💬 Phrases | 📦 Archive
+  🇪🇸  🗣 Reading | 📖 Words | 💬 Phrases | 📦 Archive   (+ 🌎 variant picker)
+  🇬🇧              📖 Words | 💬 Phrases | 📦 Archive
+```
+
+### Words / Phrases tab layout (Georgian, Polish, French)
+
+```
+┌─────────────────────────────┐
+│ ⭐ LEARN FIRST              │  ← big card, the main entry point
+│    Essential survival words │
+└─────────────────────────────┘
+┌─────────────────────────────┐
+│ 🎲 RANDOM                   │  ← every word in this language, shuffled
+└─────────────────────────────┘
+CATEGORIES
+ [🔢 Numbers]  [🕐 Time]                         ← pinned, larger tiles
+ [👋 Politeness] [🏃 Verbs] [🍎 Food] [🫀 Body] …  ← grid
+```
+
+English uses a different layout. See `04-english.md`.
+
+### Deck screen
+
+```
+[ Learn | Test | Quiz ]   [🔀]      ← mode switch + order/shuffle, one tap each
+┌─────────────────────────────┐
+│          the card           │
+│                             │
+│  [🔊]  [Reveal]  [📦 Archive] │  ← main buttons at the bottom, within thumb reach
+└─────────────────────────────┘
+        42 cards · 8 archived
+```
+
+- Category tiles also have a small **"Quiz"** shortcut, to start a quiz directly.
+- If a category has sub-decks, its screen lists them, with an **"All"** option at the top.
+
+### Ergonomic rules
+
+- Large tap targets (at least 48px). The main actions sit in the lower half of the screen.
+- **Tap or swipe left** → next card. **Swipe right** → previous card. There are always visible
+  buttons too (never gestures only).
+- Big target-language text. Georgian needs a larger font size than Latin to read comfortably.
+- Quick, subtle slide/flip animations. Light haptic feedback where supported. Never sluggish.
+- The app reopens exactly where it was left (language, tab, deck, mode, card).
+- Clean, calm design with dark mode. Each language has a subtle accent color.
+
+### Settings
+Audio autoplay on or off, voice (female/male, and the English accent), quiz question types, quiz
+round length.
+
+---
+
+## 4. Card types
+
+### 4.1 Word / phrase card (Georgian, Polish, French)
+
+| Field | Description |
+|---|---|
+| `text` | the word or phrase in the target language. **For French and Polish nouns, include the gender**: French with its article (le / la / l' + un / une); Polish with a gender marker (m / f / n). |
+| `en` | English translation |
+| `ru` | Russian translation |
+| `ipa` | International Phonetic Alphabet |
+| `soundEn` | English sound-alike spelling, syllables split with hyphens, stressed syllable in CAPS |
+| `soundRu` | Russian sound-alike spelling in Cyrillic, syllables split with hyphens, stressed syllable marked with an accent (´) |
+| `context` | **In Russian.** When and how to use it, politeness level, grammar notes, common mistakes, cultural notes |
+| `example` | optional example sentence, with `en` and `ru` translations |
+| `breakdown` | phrases only: a word-by-word list, each word with its English and Russian meaning |
+| `categories` | the categories the card belongs to, for example `["politeness"]` |
+| `learnFirst` | optional, only for essential cards: `{ "deck": "signs", "order": 4 }` |
+| `audio` | path to the audio file (if it's missing, hide the button) |
+| `verified` | `true` once a native speaker has checked it |
+
+### 4.2 Letter card (Georgian only)
+See `01-georgian.md`.
+
+### 4.3 Reading card (Polish and French)
+This card teaches one sound, letter combination or reading rule.
+
+| Field | Description |
+|---|---|
+| `pattern` | the spelling, for example `ou`, `eau`, `cz`, `rz / ż` |
+| `title` | short name, for example "OU sound" or "Silent final consonants" |
+| `ipa` | the sound(s) in IPA |
+| `soundEn` / `soundRu` | how it sounds, compared with English and Russian sounds |
+| `rule` | **in Russian:** when it is read this way, positions, exceptions |
+| `examples` | **3–6 example words**, each with `text`, `ipa`, `soundRu`, `en`, `ru` and its own `audio`. The pattern is highlighted inside each word. |
+| `exceptions` | optional: words that break the rule |
+| `audio` | the sound on its own, or a short example |
+
+In Test mode, a reading card shows **one example word** (pattern not highlighted). The user reads
+it aloud, then taps Reveal. Quiz mode: show a word → pick the correct pronunciation (IPA or
+Russian sound-alike), or show a pattern → pick the word that contains that sound.
+
+### 4.4 Spanish card
+The standard card plus per-variant data and a comparison block. See `05-spanish.md`.
+
+### 4.5 English card
+See `04-english.md`. It uses a definition, IPA and example sentence instead of sound-alikes.
+
+### Pronunciation spelling rules
+Each language file has a **reference table** of how to write each sound in the sound-alikes.
+Follow it consistently on every card.
+
+---
+
+## 5. "Learn First": the strict rule (Georgian, Polish, French, Spanish)
+
+Only words and phrases a newcomer needs **in their first days in the country**: reading signs,
+finding their way, being polite, and basic survival. Test each one: *"Would a tourist be stuck or
+embarrassed without this in the first week?"* If not, it goes **only** into a category.
+
+- ❌ NOT Learn First: apple, knee, fever, cousin, blue, cat, most food, most body parts, most doctor words
+- ✅ Learn First: open, closed, left, right, thank you, excuse me, how much, water, toilet, help
+
+About **150–200 words** and **~60 phrases**, ordered from most essential to least essential. A
+card can be in Learn First **and** in a category at the same time.
+
+**Learn First word sub-decks** (plus an "All" deck that goes through them in order):
+
+1. Politeness and basics (including **every form of "excuse me" / "sorry"**, each on its own card, with context explaining the difference)
+2. Signs
+3. Directions
+4. Question words and little words
+5. Essential verbs and needs
+
+---
+
+## 6. Modes
+
+### Learn mode
+The card shows everything. Tap or swipe to go through the cards.
+
+### Test mode
+- Only the target-language text is shown (for a Georgian letter: the glyph, sometimes in a random
+  form; for a reading card: one example word).
+- The user tries to read it or recall it, then taps **Reveal** to see everything.
+- **The audio is hidden until reveal**, because hearing it would give away the answer.
+
+### Quiz mode (multiple choice)
+- **4 answer options.** Correct is green, wrong is red, then the full card is shown.
+- Question types, picked at random (a setting can turn off some types):
+  - Target text → pick the meaning
+  - Meaning → pick the target text
+  - 🔊 Listen → pick the text (only for cards with audio)
+  - Letter / reading types: see §4.3 and the language files
+  - English: definition → pick the word, and word → pick the definition
+- Wrong answers come from the same deck and should be plausible (similar-looking letters, words
+  from the same category).
+- A round is 10 questions by default. At the end, show the score and a "Retry missed" button.
+
+### Archive ("📦 Archive" button)
+- Available on every card in every mode. Archiving takes the card out of **all** decks (for that
+  language), with a short "Undo" toast.
+- The Archive tab lists archived cards, filterable by section and category. Each has a
+  **Restore** button, plus "Restore all" (with confirmation).
+- A fully archived deck shows "All cards archived 🎉" with a link to the archive.
+
+There is no other progress tracking.
+
+---
+
+## 7. Categories (Georgian, Polish, French, Spanish)
+
+All four languages share the same category list, so the app feels the same everywhere. Each
+language file says what's special for that language. **Numbers and Time are pinned at the top.**
+
+| Category | Contents / sub-decks |
+|---|---|
+| 📌 🔢 **Numbers** | 0–20, the tens, hundreds, thousands, ordinals, **rule cards** for building any number (with worked examples), and a **number practice** deck that generates random numbers |
+| 📌 🕐 **Time** | Days of the week · Months · Seasons · Clock time (plus rules) · Time words (today, tomorrow, now…) · Dates and years (plus rules) |
+| 👋 **Greetings and politeness** | greetings, thanks, apologies, all the forms of "excuse me", forms of address |
+| 🏃 **Useful verbs** | the 80–100 most common verbs, with the most useful forms and grammar notes in `context` |
+| 🎨 **Describing words** | adjectives, in opposite pairs where possible |
+| 🔤 **Little words** | pronouns, question words, prepositions/postpositions, conjunctions, very, also, only… |
+| 🍽 **Food and drink** | sub-decks: Fruit · Vegetables · Meat and fish · Drinks · Basics · National dishes |
+| ☕ **Restaurant and café** | |
+| 🛒 **Shopping and money** | |
+| 🚕 **Transport** | |
+| 🏙 **City and directions** | |
+| 🏛 **Places** | bank, post office, church, museum, hotel, embassy… |
+| 🏠 **Home and household** | |
+| 🫀 **Body** | |
+| 💊 **Health and pharmacy** | |
+| 👪 **People and family** | |
+| 😊 **Feelings and personality** | |
+| 👕 **Clothes** | |
+| 🌈 **Colors and shapes** | |
+| 🌦 **Weather and nature** | |
+| 🐾 **Animals** | |
+| 💼 **Work and study** | |
+| 📱 **Phone and tech** | |
+| 🚨 **Emergencies and safety** | |
+| 🎭 **Culture** | the country's own traditions, holidays and customs |
+
+**Phrase categories:** 🔢 Numbers and 🕐 Time (pinned), then 👋 Small talk, ☕ Restaurant,
+🛒 Shopping, 🚕 Transport and taxi, 🏨 Hotel and renting, 💊 Doctor and pharmacy, 🚨 Emergencies,
+📱 Phone and messages, 🎭 Culture (toasts, holidays…), 💬 Everyday expressions and reactions.
+
+Categories are defined in each language's config file, so adding one later is easy.
+
+---
+
+## 8. Audio
+
+- **Approach:** pre-generate MP3 files with a text-to-speech service and ship them with the app,
+  so audio works offline at no ongoing cost.
+- **Default provider:** **Microsoft Azure Text-to-Speech**. It has neural voices for Georgian
+  (ka-GE), Polish (pl-PL), French (fr-FR), Spanish (one voice per variant, see `05-spanish.md`) and English (en-GB, en-US, en-AU and more), and the free
+  tier should be enough. For English **regional phrases**, use a voice with the matching accent
+  where one exists.
+- **The provider must be swappable.** ElevenLabs is an alternative with more expressive voices.
+  Make the provider a setting in the script.
+- Write a script, `scripts/generate-audio`, that reads every data file and generates any missing
+  audio. Re-running it only generates new or changed items.
+- The API key goes in `.env`, **never committed to git**. Walk the owner through getting the key
+  step by step.
+- Any audio file can be **replaced by a human recording** by dropping an MP3 with the same name
+  into the folder.
+- If an audio file is missing, hide the button. Never show a broken button.
+
+---
+
+## 9. Content accuracy
+
+- **Accuracy is critical.** Never invent words. When unsure, set `verified: false` and add a
+  note in the data.
+- Add a screen or script that lists all unverified cards, so a native speaker can review them.
+- **Generate content in batches** (for example one category or ~50 cards at a time). Don't
+  generate everything at once.
+- Avoid duplicates. A word that belongs to several categories is one card with several `categories`.
+
+---
+
+## 10. Build phases
+
+Stop after each phase so the owner can test it on his phone. Commit to git after each phase.
+
+- [ ] **Phase 1: Skeleton.** Project setup, language switcher, tabs, Learn First / Random /
+  Categories layout, the card components, Learn/Test/Quiz modes, archive, localStorage,
+  settings. Use a handful of sample cards for each language.
+- [ ] **Phase 2: Deploy.** GitHub Pages + PWA install, so the owner can test on his phone from now on.
+- [ ] **Phase 3: Georgian Letters** (see `01-georgian.md`)
+- [ ] **Phase 4: Georgian Learn First** words and phrases
+- [ ] **Phase 5: Georgian Numbers and Time**
+- [ ] **Phase 6: Audio pipeline** and audio for everything so far
+- [ ] **Phase 7: Polish:** Reading, Learn First, Numbers, Time
+- [ ] **Phase 8: French:** Reading, Learn First, Numbers, Time
+- [ ] **Phase 9: Spanish:** variant settings and comparison layout, Reading, Learn First, Numbers, Time
+- [ ] **Phase 10: English:** structure and first decks
+- [ ] **Phase 11+: Categories** for every language, a few at a time, plus the unverified-cards list
