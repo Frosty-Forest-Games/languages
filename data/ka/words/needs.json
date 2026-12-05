@@ -1,0 +1,490 @@
+[
+  {
+    "id": "minda",
+    "text": "მინდა",
+    "en": "I want",
+    "ru": "Я хочу",
+    "ipa": "/mindɑ/",
+    "soundEn": "MEEN-dah",
+    "soundRu": "ми́н-да",
+    "context": "{{ეს მინდა|эс ми́н-да|я хочу это}}. «Не хочу» — {{არ მინდა|ар ми́н-да|не хочу}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 2
+    },
+    "audio": "audio/ka/words/minda.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mchirdeba",
+    "text": "მჭირდება",
+    "en": "I need",
+    "ru": "Мне нужно",
+    "ipa": "/mt͡ʃʼirdɛbɑ/",
+    "soundEn": "MCH'EER-deh-bah",
+    "soundRu": "мч'и́р-дэ-ба",
+    "context": "{{დახმარება მჭირდება|да́х-ма-рэ-ба мч'и́р-дэ-ба|мне нужна помощь}}",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 3
+    },
+    "audio": "audio/ka/words/mchirdeba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "makvs",
+    "text": "მაქვს",
+    "en": "I have",
+    "ru": "У меня есть",
+    "ipa": "/mɑkʰvs/",
+    "soundEn": "mahkvs",
+    "soundRu": "маквс",
+    "context": "«У меня нет» — {{არ მაქვს|ар маквс|у меня нет}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 4
+    },
+    "audio": "audio/ka/words/makvs.mp3",
+    "verified": false
+  },
+  {
+    "id": "mesmis",
+    "text": "მესმის",
+    "en": "I understand",
+    "ru": "Я понимаю",
+    "ipa": "/mɛsmis/",
+    "soundEn": "MEHS-mees",
+    "soundRu": "мэ́с-мис",
+    "context": "Буквально «мне слышно». «Не понимаю» — {{არ მესმის|ар мэ́с-мис|не понимаю}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 5
+    },
+    "audio": "audio/ka/words/mesmis.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sheidzleba",
+    "text": "შეიძლება",
+    "en": "May I? (It is possible)",
+    "ru": "Можно?",
+    "ipa": "/ʃɛid͡zlɛbɑ/",
+    "soundEn": "SHEH-eedz-leh-bah",
+    "soundRu": "шэ́-идз-лэ-ба",
+    "context": "С жестом — «можно?»: сесть, войти, взять. Отсюда и {{თუ შეიძლება|ту шэ́-идз-лэ-ба|если можно, пожалуйста}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 6
+    },
+    "audio": "audio/ka/words/sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "puli",
+    "text": "ფული",
+    "en": "Money",
+    "ru": "Деньги",
+    "ipa": "/pʰuli/",
+    "soundEn": "POO-lee",
+    "soundRu": "пу́-ли",
+    "context": "{{ფ|п}} — это «п» с придыханием, а не «ф».",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 7
+    },
+    "audio": "audio/ka/words/puli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "barati",
+    "text": "ბარათი",
+    "en": "Card (bank card)",
+    "ru": "Карта (банковская)",
+    "ipa": "/bɑrɑtʰi/",
+    "soundEn": "BAH-rah-tee",
+    "soundRu": "ба́-ра-ти",
+    "context": "«Картой» — {{ბარათით|ба́-ра-тит|картой}}: {{ბარათით შეიძლება?|ба́-ра-тит шэ́-идз-лэ-ба|можно картой?}}",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 8
+    },
+    "audio": "audio/ka/words/barati.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "naghdi-puli",
+    "text": "ნაღდი ფული",
+    "en": "Cash",
+    "ru": "Наличные",
+    "ipa": "/nɑɣdi pʰuli/",
+    "soundEn": "NAHGH-dee POO-lee",
+    "soundRu": "на́гх-ди пу́-ли",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 9
+    },
+    "audio": "audio/ka/words/naghdi-puli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "angarishi",
+    "text": "ანგარიში",
+    "en": "The bill",
+    "ru": "Счёт",
+    "ipa": "/ɑnɡɑriʃi/",
+    "soundEn": "AHN-gah-ree-shee",
+    "soundRu": "а́н-га-ри-ши",
+    "context": "Ещё значит «банковский счёт».",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 10
+    },
+    "audio": "audio/ka/words/angarishi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mishvelet",
+    "text": "მიშველეთ!",
+    "en": "Help!",
+    "ru": "Помогите!",
+    "ipa": "/miʃvɛlɛtʰ/",
+    "soundEn": "MEE-shveh-leht",
+    "soundRu": "ми́-швэ-лэт",
+    "context": "Крик о помощи в опасности.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 11
+    },
+    "audio": "audio/ka/words/mishvelet.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "damekhmaret",
+    "text": "დამეხმარეთ",
+    "en": "Help me (polite)",
+    "ru": "Помогите мне",
+    "ipa": "/dɑmɛχmɑrɛtʰ/",
+    "soundEn": "DAH-mehkh-mah-reht",
+    "soundRu": "да́-мэх-ма-рэт",
+    "context": "Просьба о помощи. В опасности кричат {{მიშველეთ!|ми́-швэ-лэт|помогите!}}",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 12
+    },
+    "audio": "audio/ka/words/damekhmaret.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ekimi",
+    "text": "ექიმი",
+    "en": "Doctor",
+    "ru": "Врач",
+    "ipa": "/ɛkʰimi/",
+    "soundEn": "EH-kee-mee",
+    "soundRu": "э́-ки-ми",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 13
+    },
+    "audio": "audio/ka/words/ekimi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mometsit",
+    "text": "მომეცით",
+    "en": "Give me (polite)",
+    "ru": "Дайте мне",
+    "ipa": "/mɔmɛt͡sʰitʰ/",
+    "soundEn": "MOH-meh-tseet",
+    "soundRu": "мо́-мэ-цит",
+    "context": "Вежливо, к незнакомым. Мягче с {{თუ შეიძლება|ту шэ́-идз-лэ-ба|пожалуйста}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 14
+    },
+    "audio": "audio/ka/words/mometsit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "vitsi",
+    "text": "ვიცი",
+    "en": "I know",
+    "ru": "Я знаю",
+    "ipa": "/vit͡sʰi/",
+    "soundEn": "VEE-tsee",
+    "soundRu": "ви́-ци",
+    "context": "{{არ ვიცი|ар ви́-ци|не знаю}}",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 15
+    },
+    "audio": "audio/ka/words/vitsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "vlaparakob",
+    "text": "ვლაპარაკობ",
+    "en": "I speak",
+    "ru": "Я говорю",
+    "ipa": "/vlɑpʼɑrɑkʼɔb/",
+    "soundEn": "VLAH-p'ah-rah-k'ohb",
+    "soundRu": "вла́-п'а-ра-к'об",
+    "context": "{{ცოტა ვლაპარაკობ ქართულად|цо́-т'а вла́-п'а-ра-к'об ка́р-ту-лад|я немного говорю по-грузински}}",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 16
+    },
+    "audio": "audio/ka/words/vlaparakob.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shemidzlia",
+    "text": "შემიძლია",
+    "en": "I can",
+    "ru": "Я могу",
+    "ipa": "/ʃɛmid͡zliɑ/",
+    "soundEn": "SHEH-mee-dzlee-ah",
+    "soundRu": "шэ́-ми-дзли-а",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 17
+    },
+    "audio": "audio/ka/words/shemidzlia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gadavikhdi",
+    "text": "გადავიხდი",
+    "en": "I'll pay",
+    "ru": "Я заплачу",
+    "ipa": "/ɡɑdɑviχdi/",
+    "soundEn": "GAH-dah-veekh-dee",
+    "soundRu": "га́-да-вих-ди",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 18
+    },
+    "audio": "audio/ka/words/gadavikhdi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "moitsadet",
+    "text": "მოიცადეთ",
+    "en": "Wait (polite)",
+    "ru": "Подождите",
+    "ipa": "/mɔit͡sʰɑdɛtʰ/",
+    "soundEn": "MOH-ee-tsah-deht",
+    "soundRu": "мо́-и-ца-дэт",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 19
+    },
+    "audio": "audio/ka/words/moitsadet.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "lari",
+    "text": "ლარი",
+    "en": "Lari (Georgian money)",
+    "ru": "Лари",
+    "ipa": "/lɑri/",
+    "soundEn": "LAH-ree",
+    "soundRu": "ла́-ри",
+    "context": "Грузинская валюта: в одном лари 100 {{თეთრი|тэ́т-ри|тетри}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 20
+    },
+    "audio": "audio/ka/words/lari.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pasi",
+    "text": "ფასი",
+    "en": "Price",
+    "ru": "Цена",
+    "ipa": "/pʰɑsi/",
+    "soundEn": "PAH-see",
+    "soundRu": "па́-си",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 21
+    },
+    "audio": "audio/ka/words/pasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "taksi",
+    "text": "ტაქსი",
+    "en": "Taxi",
+    "ru": "Такси",
+    "ipa": "/tʼɑkʰsi/",
+    "soundEn": "T'AHK-see",
+    "soundRu": "т'а́к-си",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 22
+    },
+    "audio": "audio/ka/words/taksi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "bileti",
+    "text": "ბილეთი",
+    "en": "Ticket",
+    "ru": "Билет",
+    "ipa": "/bilɛtʰi/",
+    "soundEn": "BEE-leh-tee",
+    "soundRu": "би́-лэ-ти",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 23
+    },
+    "audio": "audio/ka/words/bileti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mshia",
+    "text": "მშია",
+    "en": "I'm hungry",
+    "ru": "Я голоден",
+    "ipa": "/mʃiɑ/",
+    "soundEn": "MSHEE-ah",
+    "soundRu": "мши́-а",
+    "categories": [
+      "feelings"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 24
+    },
+    "audio": "audio/ka/words/mshia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mtsquria",
+    "text": "მწყურია",
+    "en": "I'm thirsty",
+    "ru": "Я хочу пить",
+    "ipa": "/mt͡sʼqʼuriɑ/",
+    "soundEn": "MTS'Q'OO-ree-ah",
+    "soundRu": "мц'къу́-ри-а",
+    "categories": [
+      "feelings"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 25
+    },
+    "audio": "audio/ka/words/mtsquria.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sachmeli",
+    "text": "საჭმელი",
+    "en": "Food",
+    "ru": "Еда",
+    "ipa": "/sɑt͡ʃʼmɛli/",
+    "soundEn": "SAHCH'-meh-lee",
+    "soundRu": "са́ч'-мэ-ли",
+    "categories": [
+      "food-basics"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 26
+    },
+    "audio": "audio/ka/words/sachmeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]
