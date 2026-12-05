@@ -1,3 +1,5 @@
+import { icon } from './icons';
+
 // A tiny helper to build HTML elements in code: h('button', { class: 'x', onclick }, 'Label').
 
 export type Child = Node | string | number | null | undefined | false | Child[];
@@ -75,7 +77,8 @@ export function sheet(title: string, body: Node, onClose?: () => void): () => vo
     'div',
     { class: 'sheet-backdrop', onclick: (e: Event) => e.target === backdrop && close() },
     h('div', { class: 'sheet', role: 'dialog', 'aria-label': title },
-      h('div', { class: 'sheet-head' }, h('h2', null, title), h('button', { class: 'icon-btn', 'aria-label': 'Close', onclick: close }, '✕')),
+      h('div', { class: 'sheet-grabber', 'aria-hidden': 'true' }),
+      h('div', { class: 'sheet-head' }, h('h2', null, title), h('button', { class: 'icon-btn', 'aria-label': 'Close', onclick: close }, icon('close', 22))),
       body,
     ),
   );

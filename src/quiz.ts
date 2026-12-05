@@ -2,7 +2,7 @@
 // and preferring cards from the same category (or look-alike letters).
 import type { Card, EnglishCard, LangConfig, LetterCard, ReadingCard, WordCard } from './types';
 import type { VariantChoice } from './storage';
-import { glyphFor, type LetterForm } from './georgian';
+import { formsOf, glyphFor, type LetterForm } from './georgian';
 import { pick, shuffle } from './random';
 import { resolveExample, resolveWord, mainVariantFor, shownVariantsFor } from './variants';
 
@@ -29,7 +29,7 @@ export const QUIZ_TYPES: Record<QuizType, { label: string; kind: Card['kind']; v
   'which-variant': { label: '🌎 🔊 "Which variant is this?"', kind: 'word', variantsOnly: true },
   'glyph-sound': { label: 'Letter (any form) → pick its sound', kind: 'letter' },
   'listen-letter': { label: '🔊 Sound → pick the letter', kind: 'letter' },
-  'same-letter': { label: '"Which is the same letter?"', kind: 'letter' },
+  'same-letter': { label: 'Letter → pick its church-script form', kind: 'letter' },
   'word-sound': { label: 'Word → pick the pronunciation', kind: 'reading' },
   'pattern-word': { label: 'Sound → pick the word that has it', kind: 'reading' },
   'listen-spelling': { label: '🔊 Listen → pick the spelling', kind: 'reading' },
@@ -190,15 +190,14 @@ function wordQuestion(card: WordCard, type: QuizType, env: QuizEnv): Question | 
 
 // ---------- Georgian letters ----------
 
-const ANY_FORMS: LetterForm[] = ['sans', 'serif', 'sign', 'mtavruli', 'asomtavruli', 'nuskhuri'];
-const OTHER_SCRIPTS: LetterForm[] = ['mtavruli', 'asomtavruli', 'nuskhuri'];
+const CHURCH_SCRIPTS: LetterForm[] = ['asomtavruli', 'nuskhuri'];
 
 function letterQuestion(card: LetterCard, type: QuizType, env: QuizEnv): Question | null {
   const lookalike = (c: Card) => (c.kind === 'letter' && card.lookalikes?.includes(c.letter) ? 5 : 0);
   const sound = (c: Card) => (c.kind === 'letter' ? `${c.name} · ${c.soundRu}` : undefined);
   switch (type) {
     case 'glyph-sound': {
-      const form = pick(ANY_FORMS, env.rng);
+      const form = pick(formsOf(card).filter((f) => f !== 'handwritten'), env.rng);
       const wrong = distractors(card, env, sound, sound(card)!, 3, lookalike);
       return build(card, type, { kind: 'glyph', letter: card.letter, form, hint: 'Which letter is this?' }, { label: sound(card)! }, wrong.map((label) => ({ label })), env);
     }
@@ -209,12 +208,12 @@ function letterQuestion(card: LetterCard, type: QuizType, env: QuizEnv): Questio
       return build(card, type, { kind: 'audio', src, hint: 'Which letter do you hear?' }, { label: card.letter, target: true }, wrong.map((label) => ({ label, target: true })), env);
     }
     case 'same-letter': {
-      const form = pick(OTHER_SCRIPTS, env.rng);
+      const form = pick(CHURCH_SCRIPTS, env.rng);
       const wrong = distractors(card, env, (c) => (c.kind === 'letter' ? c.letter : undefined), card.letter, 3, lookalike);
       return build(
         card,
         type,
-        { kind: 'glyph', letter: card.letter, form: 'sans', hint: 'Which is the same letter?' },
+        { kind: 'glyph', letter: card.letter, form: 'modern', hint: 'Which is the same letter in the church script?' },
         { label: glyphFor(card.letter, form), form },
         wrong.map((l) => ({ label: glyphFor(l, form), form })),
         env,

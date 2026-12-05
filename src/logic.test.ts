@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { LANG_ORDER, configs, loadLanguage, mergeCategories } from './data';
 import { getDeck, getMenu, learnFirstCards } from './decks';
-import { glyphFor, letterForms } from './georgian';
+import { formsOf, glyphFor, letterForms } from './georgian';
 import { makeQuestion, makeRound, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import type { Card, WordCard } from './types';
@@ -68,8 +68,9 @@ describe('Georgian scripts', () => {
   it('works out all four forms', () => {
     expect(letterForms('ა')).toEqual({ mkhedruli: 'ა', mtavruli: 'Ა', asomtavruli: 'Ⴀ', nuskhuri: 'ⴀ' });
     expect(letterForms('ჰ')).toEqual({ mkhedruli: 'ჰ', mtavruli: 'Ჰ', asomtavruli: 'Ⴠ', nuskhuri: 'ⴠ' });
-    // Mtavruli is the official uppercase of Mkhedruli in Unicode.
-    expect(glyphFor('ღ', 'mtavruli')).toBe('ღ'.toUpperCase());
+    expect(glyphFor('ღ', 'nuskhuri')).toBe('ⴖ');
+    expect(formsOf({})).toEqual(['modern', 'asomtavruli', 'nuskhuri']);
+    expect(formsOf({ printVariant: true })).toEqual(['modern', 'print', 'asomtavruli', 'nuskhuri']);
     expect(letterForms('a')).toBeNull();
   });
 });

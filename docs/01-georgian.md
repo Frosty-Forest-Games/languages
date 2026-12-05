@@ -66,17 +66,21 @@ All 33 modern Georgian letters (Mkhedruli), in alphabetical order.
 
 ### Letter card
 
-The main letter is shown big. **Every form of the letter appears on the same card**, labelled:
+The main letter is shown big. Below it, under "Other forms of this letter", the card shows **only the
+forms that really look different**. (Decided with the owner: identical-looking forms are left out.)
 
-1. **Mkhedruli (printed):** the normal everyday letter, shown in two or three different fonts
-   (sans, serif, and a bold sign-style font), because letters look different from font to font.
-2. **Mtavruli (capitals):** Unicode U+1C90 to U+1CBF. **Important:** shop signs and headings often
-   use these, and some look quite different from the normal letter.
-3. **Handwritten / cursive:** how people actually write it. Use an open-licensed Georgian
+1. **Print variant:** only for the few letters whose printed (serif) shape differs from the everyday
+   sans shape: ტ, წ, ჯ. Set `"printVariant": true` on those cards. For every other letter, sans,
+   serif and bold fonts give the same shape, so no font row is shown.
+2. **Handwritten / cursive (Phase 3):** how people actually write it. Use an open-licensed Georgian
    handwriting font if one can be found. Otherwise create simple SVG drawings of each letter.
-4. **Asomtavruli and Nuskhuri (old church scripts):** Unicode U+10A0 to U+10C5 and
-   U+2D00 to U+2D25. **Always included** (the owner wants them). Label them as "historical forms"
-   and add a short note that they appear on churches, icons and monuments.
+3. **Asomtavruli and Nuskhuri (old church scripts):** Unicode U+10A0 to U+10C5 and
+   U+2D00 to U+2D25. **Always included** (the owner wants them), labelled "Old church capitals" and
+   "Old church small letters", with a short note that they appear on churches, icons and monuments.
+
+**Mtavruli (capitals, U+1C90 to U+1CBF) is not shown.** Its letters have the same shapes as the
+normal letters, only drawn at one even height (no parts above or below the line). Reading tip 7
+explains this instead.
 
 Also on the card:
 
@@ -92,10 +96,10 @@ Also on the card:
 - **Reading tips** (see below)
 
 ### Test and Quiz for letters
-- **Test:** show one form of the letter, chosen at random (printed, capital, handwritten or
-  church script). The user names the letter or its sound, then taps Reveal.
+- **Test:** show one of the letter's distinct forms, chosen at random (modern, print variant if it has
+  one, or a church script; handwritten once it exists). The user names the letter or its sound, then taps Reveal.
 - **Quiz:** glyph (any form) → pick its sound/name; sound 🔊 → pick the letter; and
-  "which of these is the same letter?" (match a printed letter to its Mtavruli/handwritten/church form).
+  "which of these is the same letter?" (match a modern letter to its church-script form).
 
 ### 📘 Reading tips deck (in the Letters tab, after the alphabet)
 

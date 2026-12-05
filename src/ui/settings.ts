@@ -3,7 +3,8 @@ import type { LangConfig } from '../types';
 import { QUIZ_TYPES, quizTypesFor } from '../quiz';
 import { getGeneral, getLangSettings, getVariants, setGeneral, setLangSettings, type GeneralSettings } from '../storage';
 import type { Ctx } from './app';
-import { buzz, h, toast } from './dom';
+import { buzz, h, toast, type Child } from './dom';
+import { flag } from './icons';
 import type { Screen } from './home';
 
 function segmented<T extends string | number>(options: { value: T; label: string }[], current: T, onPick: (v: T) => void): HTMLElement {
@@ -81,21 +82,23 @@ export function settingsScreen(ctx: Ctx, back: string, applyTheme: () => void): 
   const types = quizTypesFor(config);
   const accents = Object.keys(config.voices).filter((k) => k !== 'default');
 
+  const group = (...rows: Child[]) => h('div', { class: 'group' }, ...rows);
   const body = h(
     'div',
     { class: 'settings' },
-    h('h2', { class: 'section-title' }, 'General'),
-    row('Theme', segmented([{ value: 'auto', label: 'Auto' }, { value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }], g.theme, (v) => { setG({ theme: v }); applyTheme(); })),
-    toggle('Play audio automatically', g.autoplay, (v) => setG({ autoplay: v }), 'Audio files are added in a later phase. Until then there is no 🔊 button.'),
-    row('Voice', segmented([{ value: 'female', label: 'Female' }, { value: 'male', label: 'Male' }], g.voice, (v) => setG({ voice: v }))),
-    row('Quiz round length', segmented([5, 10, 15, 20].map((n) => ({ value: n, label: String(n) })), g.roundLength, (v) => setG({ roundLength: v }))),
+    h('h2', { class: 'section-title' }, 'All languages'),
+    group(
+      row('Theme', segmented([{ value: 'auto', label: 'Auto' }, { value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }], g.theme, (v) => { setG({ theme: v }); applyTheme(); })),
+      toggle('Play audio automatically', g.autoplay, (v) => setG({ autoplay: v }), 'Audio files come in a later phase. Until then there is no audio button.'),
+      row('Voice', segmented([{ value: 'female', label: 'Female' }, { value: 'male', label: 'Male' }], g.voice, (v) => setG({ voice: v }))),
+      row('Questions per quiz', segmented([5, 10, 15, 20].map((n) => ({ value: n, label: String(n) })), g.roundLength, (v) => setG({ roundLength: v })))),
 
-    h('h2', { class: 'section-title' }, `${config.flag} ${config.name}`),
+    h('h2', { class: 'section-title with-flag' }, flag(config.code, 22), config.name),
     accents.length > 1 &&
-      row('English accent', segmented(accents.map((a) => ({ value: a, label: a.toUpperCase() })), ls.accent ?? accents[0], (v) => setLangSettings(config.code, { accent: v }))),
-    config.variants?.length && h('div', { class: 'setting-group' }, h('h3', null, '🌎 Spanish variants'), variantPicker(config)),
-    h('div', { class: 'setting-group' },
-      h('h3', null, 'Quiz question types'),
+      group(row('Accent for audio', segmented(accents.map((a) => ({ value: a, label: a.toUpperCase() })), ls.accent ?? accents[0], (v) => setLangSettings(config.code, { accent: v })))),
+    config.variants?.length && [h('h3', { class: 'group-title' }, 'Regional variants'), group(variantPicker(config))],
+    h('h3', { class: 'group-title' }, 'Quiz question types'),
+    group(
       types.map((t) =>
         toggle(QUIZ_TYPES[t].label, !ls.quizOff.includes(t), (on) => {
           const off = new Set(getLangSettings(config.code).quizOff);
@@ -105,5 +108,5 @@ export function settingsScreen(ctx: Ctx, back: string, applyTheme: () => void): 
         }))),
     h('p', { class: 'hint about' }, 'Everything is saved on this device only.'),
   );
-  return { title: '⚙️ Settings', back, body, hideTabs: true };
+  return { title: 'Settings', back, body, hideTabs: true };
 }

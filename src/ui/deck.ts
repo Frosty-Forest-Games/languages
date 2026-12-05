@@ -12,6 +12,14 @@ import { buzz, h, sheet, toast, type Child } from './dom';
 import type { Screen } from './home';
 import { glyphFor } from '../georgian';
 import { variantPicker } from './settings';
+import { icon } from './icons';
+
+function progress(done: number, total: number, label: string): HTMLElement {
+  return h('div', { class: 'progress-row' },
+    h('div', { class: 'progress', role: 'progressbar', 'aria-valuemin': '0', 'aria-valuemax': String(total), 'aria-valuenow': String(done) },
+      h('div', { class: 'progress-fill', style: { width: `${total ? Math.round((done / total) * 100) : 0}%` } })),
+    h('span', { class: 'progress-label' }, label));
+}
 
 interface QuizRun {
   questions: Question[];
@@ -187,7 +195,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
           h('p', { class: 'big-emoji' }, '🏁'),
           h('p', null, `You've gone through all ${cards.length} cards.`),
           h('button', { class: 'btn primary', onclick: () => { atEnd = false; show(cards[0], 'next'); } }, 'Start again'),
-          h('button', { class: 'btn', onclick: () => { atEnd = false; state.shuffle = true; state.seed = newSeed(); show(ordered()[0], 'next'); } }, '🔀 Shuffle and start again')),
+          h('button', { class: 'btn', onclick: () => { atEnd = false; state.shuffle = true; state.seed = newSeed(); show(ordered()[0], 'next'); } }, 'Shuffle and start again')),
         controls(undefined),
         status,
       ];
@@ -209,7 +217,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     const stage = h('div', { class: `stage ${direction ? `slide-${direction}` : revealed ? 'flip' : ''}` }, note && h('p', { class: 'face-note' }, note), view);
     attachGestures(stage);
     return [
-      h('p', { class: 'position' }, `${i + 1} / ${cards.length}`),
+      progress(i + 1, cards.length, `${i + 1} of ${cards.length}`),
       stage,
       controls(card),
       status,
@@ -219,16 +227,22 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
   function controls(card: Card | undefined): HTMLElement {
     const audio = card && (state.mode === 'learn' || revealed) ? cardAudio(card, ctx) : undefined;
     const testFront = state.mode === 'test' && !revealed && card;
+    // Layout: [previous] [audio, or "skip" on a Test front] [Reveal / Next] [Archive]
     return h(
       'div',
       { class: 'controls' },
-      h('button', { class: 'ctl', 'aria-label': 'Previous card', onclick: prev }, '◀'),
-      audioUrl(audio) ? h('button', { class: 'ctl', 'aria-label': 'Play audio', onclick: () => play(audio) }, '🔊') : h('span', { class: 'ctl-spacer' }),
+      h('button', { class: 'ctl round', 'aria-label': 'Previous card', onclick: prev }, icon('back', 24)),
       testFront
-        ? h('button', { class: 'ctl primary wide', onclick: reveal }, 'Reveal')
-        : h('button', { class: 'ctl wide', onclick: next, disabled: atEnd }, 'Next'),
-      card ? h('button', { class: 'ctl', 'aria-label': 'Archive this card', onclick: archiveCurrent }, '📦', h('span', { class: 'ctl-label' }, 'Archive')) : h('span', { class: 'ctl-spacer' }),
-      h('button', { class: 'ctl', 'aria-label': 'Next card', onclick: next }, '▶'),
+        ? h('button', { class: 'ctl round', 'aria-label': 'Skip to the next card', onclick: next }, icon('next', 24))
+        : audioUrl(audio)
+          ? h('button', { class: 'ctl round', 'aria-label': 'Play audio', onclick: () => play(audio) }, icon('audio', 24))
+          : h('span', { class: 'ctl-spacer' }),
+      testFront
+        ? h('button', { class: 'ctl primary wide', onclick: reveal }, icon('eye', 20), h('span', null, 'Reveal'))
+        : h('button', { class: 'ctl primary wide', onclick: next, disabled: atEnd || !card }, h('span', null, 'Next'), icon('next', 20)),
+      card
+        ? h('button', { class: 'ctl round labelled', 'aria-label': 'Archive this card', onclick: archiveCurrent }, icon('archive', 22), h('span', { class: 'ctl-label' }, 'Archive'))
+        : h('span', { class: 'ctl-spacer' }),
     );
   }
 
@@ -257,7 +271,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
   function promptView(q: Question): HTMLElement {
     const p = q.prompt;
     if (p.kind === 'audio') {
-      return h('div', { class: 'prompt' }, h('p', { class: 'hint' }, p.hint), h('button', { class: 'big-audio', onclick: () => playUrl(p.src) }, '🔊'));
+      return h('div', { class: 'prompt' }, h('p', { class: 'hint' }, p.hint), h('button', { class: 'big-audio', 'aria-label': 'Play again', onclick: () => playUrl(p.src) }, icon('audio', 40)));
     }
     if (p.kind === 'glyph') {
       return h('div', { class: 'prompt' }, h('p', { class: 'hint' }, p.hint), h('div', { class: 'glyph-hero' }, h('span', { class: `glyph form-${p.form}`, lang: 'ka' }, glyphFor(p.letter, p.form))));
@@ -304,7 +318,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     };
 
     return [
-      h('p', { class: 'position' }, `Question ${r.i + 1} / ${r.questions.length} · ✓ ${score}`),
+      progress(r.i + (answered ? 1 : 0), r.questions.length, `Question ${r.i + 1} of ${r.questions.length}`),
       h('div', { class: 'stage quiz' },
         promptView(q),
         h('div', { class: 'options' }, q.options.map((o, k) =>
@@ -313,14 +327,16 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
             disabled: answered,
             onclick: () => choose(k),
           },
-          h('span', { class: o.form ? `glyph small form-${o.form}` : o.target ? 'target small' : '', lang: o.target || o.form ? lang : undefined }, o.label),
-          o.sub && h('span', { class: 'option-sub' }, o.sub)))),
+          h('span', { class: 'opt-key', 'aria-hidden': 'true' }, answered && k === q.correct ? icon('check', 16) : answered && k === picked ? icon('close', 16) : 'ABCD'[k]),
+          h('span', { class: 'opt-text' },
+            h('span', { class: o.form ? `glyph small form-${o.form}` : o.target ? 'target small' : '', lang: o.target || o.form ? lang : undefined }, o.label),
+            o.sub && h('span', { class: 'option-sub' }, o.sub))))),
         answered && h('div', { class: 'quiz-reveal' }, renderFull(q.card, ctx))),
       h('div', { class: 'controls' },
-        h('span', { class: 'ctl-spacer' }),
-        answered ? h('button', { class: 'ctl primary wide', onclick: nextQ }, r.i + 1 < r.questions.length ? 'Next' : 'See score') : h('span', { class: 'ctl-spacer wide' }),
-        h('button', { class: 'ctl', 'aria-label': 'Archive this card', onclick: () => archive(q.card, () => { if (r.picked[r.i] === null) r.picked[r.i] = q.correct; nextQ(); }) }, '📦', h('span', { class: 'ctl-label' }, 'Archive')),
-        h('span', { class: 'ctl-spacer' })),
+        answered
+          ? h('button', { class: 'ctl primary wide', onclick: nextQ }, h('span', null, r.i + 1 < r.questions.length ? 'Next question' : 'See score'), icon('next', 20))
+          : h('span', { class: 'ctl-hint' }, `Score so far: ${score}`),
+        h('button', { class: 'ctl round labelled', 'aria-label': 'Archive this card', onclick: () => archive(q.card, () => { if (r.picked[r.i] === null) r.picked[r.i] = q.correct; nextQ(); }) }, icon('archive', 22), h('span', { class: 'ctl-label' }, 'Archive'))),
     ];
   }
 
@@ -355,10 +371,10 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
             state.shuffle = !state.shuffle;
             if (state.shuffle) state.seed = newSeed();
             save();
-            toast(state.shuffle ? '🔀 Shuffled' : '➡️ In order', undefined, 1500);
+            toast(state.shuffle ? 'Shuffled' : 'In order', undefined, 1500);
             draw();
           },
-        }, state.shuffle ? '🔀' : '➡️'),
+        }, icon(state.shuffle ? 'shuffle' : 'ordered', 22)),
     );
   }
 
@@ -396,11 +412,11 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
         class: 'icon-btn',
         'aria-label': 'Choose Spanish variants',
         onclick: () => sheet('Spanish variants', variantPicker(ctx.config), () => ctx.refresh()),
-      }, '🌎')
+      }, icon('globe', 22))
     : null;
 
   return {
-    title: `${deck.icon} ${deck.title}`,
+    title: deck.title,
     back: deckParent(ctx, route.section, route.key),
     body: root,
     hideTabs: true,

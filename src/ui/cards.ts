@@ -1,7 +1,7 @@
 // How each kind of card looks: the full card (Learn mode, or after Reveal) and the front (Test mode).
 import type { Card, EnglishCard, LangConfig, LetterCard, ReadingCard, WordCard } from '../types';
 import type { VariantChoice } from '../storage';
-import { FORM_LABELS, glyphFor, letterForms, type LetterForm } from '../georgian';
+import { FORM_LABELS, formsOf, glyphFor, type LetterForm } from '../georgian';
 import { mainVariantFor, resolveExample, resolveWord, sameWord, shownVariantsFor, type ResolvedWord } from '../variants';
 import { audioButton } from './audio';
 import { h, type Child } from './dom';
@@ -27,29 +27,28 @@ function genderBadge(g: ResolvedWord['gender']): Child {
   return g ? h('span', { class: `gender gender-${g}`, title: GENDER_NAMES[g] }, g) : null;
 }
 
-function sounds(soundEn?: string, soundRu?: string, ipa?: string): HTMLElement | null {
-  if (!soundEn && !soundRu && !ipa) return null;
-  return h(
-    'div',
-    { class: 'pron' },
-    ipa && h('div', { class: 'ipa' }, ipa),
-    soundEn && h('div', { class: 'sound' }, h('span', { class: 'tag' }, 'EN'), soundEn),
-    soundRu && h('div', { class: 'sound', lang: 'ru' }, h('span', { class: 'tag' }, 'RU'), soundRu),
-  );
+function chip(label: string | null, value: string, cls = ''): HTMLElement {
+  return h('span', { class: `pchip ${cls}` }, label && h('span', { class: 'pchip-label' }, label), h('span', { class: 'pchip-value' }, value));
 }
 
-function block(label: string, ...content: Child[]): HTMLElement {
-  return h('section', { class: 'block' }, h('h3', null, label), ...content);
+/** Pronunciation: IPA, then the English and Russian sound-alikes. */
+function pron(ipa?: string, soundEn?: string, soundRu?: string): HTMLElement | null {
+  if (!ipa && !soundEn && !soundRu) return null;
+  return h('div', { class: 'pron' },
+    ipa && chip(null, ipa, 'ipa'),
+    soundEn && chip('EN', soundEn),
+    soundRu && h('span', { lang: 'ru' }, chip('RU', soundRu)));
 }
 
-function footer(card: Card, extra?: string): HTMLElement | null {
-  if (card.verified && !card.doubt && !extra) return null;
-  return h(
-    'footer',
-    { class: 'card-foot' },
-    !card.verified && h('span', { class: 'unverified', title: 'Not yet checked by a native speaker' }, '⚠ unverified'),
-    card.doubt && h('p', { class: 'doubt', lang: 'ru' }, card.doubt),
-  );
+function detail(label: string, ...content: Child[]): HTMLElement {
+  return h('section', { class: 'detail' }, h('h3', null, label), ...content);
+}
+
+function footer(card: Card): HTMLElement | null {
+  if (card.verified && !card.doubt) return null;
+  return h('footer', { class: 'card-foot' },
+    !card.verified && h('span', { class: 'unverified', title: 'Not yet checked by a native speaker' }, 'Not yet checked by a native speaker'),
+    card.doubt && h('p', { class: 'doubt', lang: 'ru' }, card.doubt));
 }
 
 /** Wraps every occurrence of the pattern (e.g. "rz / ż") in <mark>. */
@@ -60,12 +59,14 @@ export function highlighted(text: string, pattern: string | undefined): Child[] 
   return text.split(re).map((piece, i) => (i % 2 === 1 ? h('mark', null, piece) : piece));
 }
 
+const variantInfo = (ctx: CardCtx) => Object.fromEntries((ctx.config.variants ?? []).map((v) => [v.code, v]));
+
 // ---------- Word / phrase card ----------
 
 function variantBlock(card: WordCard, ctx: CardCtx, main: ResolvedWord): HTMLElement | null {
   const codes = shownVariantsFor(card, ctx.variants);
   if (codes.length < 2) return null;
-  const info = Object.fromEntries((ctx.config.variants ?? []).map((v) => [v.code, v]));
+  const info = variantInfo(ctx);
   const all = codes.map((c) => resolveWord(card, c));
   const others = all.slice(1);
   if (others.every((o) => sameWord(o, main))) {
@@ -75,15 +76,12 @@ function variantBlock(card: WordCard, ctx: CardCtx, main: ResolvedWord): HTMLEle
   return h(
     'section',
     { class: 'variants' },
-    h('h3', null, '🌎 Variants'),
+    h('h3', null, 'In other variants'),
     others.map((r) => {
-      const details = h(
-        'div',
-        { class: 'variant-details', hidden: true },
-        r.ipa && h('div', { class: 'ipa' }, r.ipa),
-        r.soundRu && h('div', { class: 'sound', lang: 'ru' }, h('span', { class: 'tag' }, 'RU'), r.soundRu),
-        r.notes && h('p', { class: 'note', lang: 'ru' }, r.notes),
-      );
+      const details = h('div', { class: 'variant-details', hidden: true },
+        r.ipa && chip(null, r.ipa, 'ipa'),
+        r.soundRu && h('span', { lang: 'ru' }, chip('RU', r.soundRu)),
+        r.notes && h('p', { class: 'note', lang: 'ru' }, r.notes));
       const differs = r.text !== main.text;
       return h(
         'div',
@@ -94,41 +92,41 @@ function variantBlock(card: WordCard, ctx: CardCtx, main: ResolvedWord): HTMLEle
             class: 'variant-main',
             'aria-expanded': 'false',
             onclick: (e: Event) => {
-              const btn = e.currentTarget as HTMLElement;
               details.hidden = !details.hidden;
-              btn.setAttribute('aria-expanded', String(!details.hidden));
+              (e.currentTarget as HTMLElement).setAttribute('aria-expanded', String(!details.hidden));
             },
           },
-          h('span', { class: 'flag', title: info[r.variant!]?.name }, info[r.variant!]?.flag ?? r.variant),
+          h('span', { class: 'vflag', title: info[r.variant!]?.name }, info[r.variant!]?.flag ?? r.variant),
           sameText
-            ? h('span', { class: 'variant-sound' }, r.soundEn, sameWord(r, main) && h('span', { class: 'same-as' }, ' = same'))
-            : [h('span', { class: differs ? 'variant-text differs' : 'variant-text' }, genderBadge(r.gender), r.text), h('span', { class: 'variant-sound' }, r.soundEn)],
+            ? h('span', { class: 'variant-sound' }, r.soundEn, sameWord(r, main) && h('span', { class: 'same-as' }, ' · same'))
+            : [h('span', { class: differs ? 'variant-text differs' : 'variant-text' }, r.text, genderBadge(r.gender)), h('span', { class: 'variant-sound' }, r.soundEn)],
         ),
         audioButton(r.audio),
         details,
       );
     }),
-    h('p', { class: 'hint' }, 'Tap a row for its IPA, Russian sound-alike and notes.'),
   );
 }
 
 function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
   const v = mainVariantFor(card, ctx.variants);
   const w = resolveWord(card, v);
-  const flag = v && ctx.config.variants?.find((x) => x.code === v)?.flag;
+  const vinfo = v ? variantInfo(ctx)[v] : undefined;
   return h(
     'article',
     { class: 'card word' },
-    h('div', { class: 'card-head' }, flag && h('span', { class: 'flag' }, flag), target(card, w.text, 'target big'), genderBadge(w.gender)),
-    sounds(w.soundEn, w.soundRu, w.ipa),
-    h('div', { class: 'meaning' }, h('div', { class: 'en' }, w.en), h('div', { class: 'ru', lang: 'ru' }, w.ru)),
-    w.notes && h('p', { class: 'note', lang: 'ru' }, w.notes),
+    h('div', { class: 'card-hero' },
+      vinfo && (ctx.variants?.show.length ?? 0) > 1 && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`),
+      h('div', { class: 'headword' }, target(card, w.text, 'target big'), genderBadge(w.gender)),
+      pron(w.ipa, w.soundEn, w.soundRu),
+      h('div', { class: 'meaning' }, h('div', { class: 'en' }, w.en), h('div', { class: 'ru', lang: 'ru' }, w.ru))),
+    w.notes && h('p', { class: 'note center', lang: 'ru' }, w.notes),
     variantBlock(card, ctx, w),
     w.breakdown?.length &&
-      block('Word by word', h('ul', { class: 'breakdown' }, w.breakdown.map((b) =>
-        h('li', null, target(card, b.text, 'target small'), h('span', null, b.en), h('span', { lang: 'ru' }, b.ru))))),
-    w.example && block('Example', target(card, w.example.text, 'target small'), h('div', null, w.example.en), h('div', { lang: 'ru' }, w.example.ru)),
-    w.context && block('Usage', h('p', { lang: 'ru' }, w.context)),
+      detail('Word by word', h('ul', { class: 'breakdown' }, w.breakdown.map((b) =>
+        h('li', null, target(card, b.text, 'target small'), h('span', null, b.en), h('span', { class: 'ru', lang: 'ru' }, b.ru))))),
+    w.example && detail('Example', target(card, w.example.text, 'target small'), h('p', null, w.example.en), h('p', { class: 'ru', lang: 'ru' }, w.example.ru)),
+    w.context && detail('Usage', h('p', { lang: 'ru' }, w.context)),
     footer(card),
   );
 }
@@ -139,36 +137,40 @@ function glyph(letter: string, form: LetterForm, cls = 'glyph'): HTMLElement {
   return h('span', { class: `${cls} form-${form}`, lang: 'ka' }, glyphFor(letter, form));
 }
 
-function formBox(letter: string, form: LetterForm, label: string): HTMLElement {
-  return h('figure', { class: 'form-box' }, glyph(letter, form), h('figcaption', null, label));
+const FORM_NOTES: Partial<Record<LetterForm, string>> = {
+  print: 'How some fonts and signs print it',
+  handwritten: 'How people write it',
+  asomtavruli: 'Old church capitals',
+  nuskhuri: 'Old church small letters',
+};
+
+function formTile(card: LetterCard, form: LetterForm): HTMLElement {
+  const shape = form === 'handwritten' && card.handwritten
+    ? h('img', { class: 'handwritten', src: card.handwritten, alt: `${card.letter}, handwritten` })
+    : glyph(card.letter, form);
+  return h('figure', { class: `form-tile ${form === 'asomtavruli' || form === 'nuskhuri' ? 'church' : ''}` },
+    shape,
+    h('figcaption', null, h('strong', null, FORM_LABELS[form].split(' (')[0]), h('small', null, FORM_NOTES[form] ?? '')));
 }
 
 function letterFull(card: LetterCard): HTMLElement {
-  const forms = letterForms(card.letter);
+  const others = formsOf(card).filter((f) => f !== 'modern');
+  const hasChurch = others.some((f) => f === 'asomtavruli' || f === 'nuskhuri');
   return h(
     'article',
     { class: 'card letter' },
-    h('div', { class: 'glyph-hero', lang: 'ka' }, card.letter),
-    h('div', { class: 'letter-name' }, h('strong', null, card.name), ' · ', card.ipa),
-    sounds(card.soundEn, card.soundRu),
-    forms &&
-      h(
-        'section',
-        { class: 'forms' },
-        h('h3', null, 'Printed'),
-        h('div', { class: 'form-row' }, formBox(card.letter, 'sans', 'Sans'), formBox(card.letter, 'serif', 'Serif'), formBox(card.letter, 'sign', 'Sign style')),
-        h('h3', null, 'Capital (Mtavruli)'),
-        h('div', { class: 'form-row' }, formBox(card.letter, 'mtavruli', 'Mtavruli')),
-        h('p', { class: 'hint' }, 'Used on shop signs and headings, in ALL CAPS.'),
-        card.handwritten && [h('h3', null, 'Handwritten'), h('div', { class: 'form-row' }, h('img', { class: 'handwritten', src: card.handwritten, alt: `${card.letter} handwritten` }))],
-        h('h3', null, 'Historical forms'),
-        h('div', { class: 'form-row' }, formBox(card.letter, 'asomtavruli', 'Asomtavruli'), formBox(card.letter, 'nuskhuri', 'Nuskhuri')),
-        h('p', { class: 'hint' }, 'Old church scripts. You see them on churches, icons and monuments.'),
-      ),
-    card.examples.length &&
-      block('Examples', h('ul', { class: 'examples' }, card.examples.map((e) =>
-        h('li', null, target(card, e.text, 'target small'), e.ipa && h('span', { class: 'ipa' }, e.ipa), h('span', null, e.en), h('span', { lang: 'ru' }, e.ru))))),
-    card.context && block('Notes', h('p', { lang: 'ru' }, card.context)),
+    h('div', { class: 'card-hero' },
+      h('div', { class: 'glyph-hero', lang: 'ka' }, card.letter),
+      h('div', { class: 'letter-name' }, h('strong', null, card.name)),
+      pron(card.ipa, card.soundEn, card.soundRu)),
+    others.length > 0 && h('section', { class: 'detail' },
+      h('h3', null, 'Other forms of this letter'),
+      h('div', { class: 'form-grid' }, others.map((f) => formTile(card, f))),
+      hasChurch && h('p', { class: 'hint' }, 'The church scripts are still seen on churches, icons and monuments.')),
+    card.examples.length > 0 &&
+      detail('Example', h('ul', { class: 'examples' }, card.examples.map((e) =>
+        h('li', null, target(card, e.text, 'target small'), e.ipa && h('span', { class: 'ipa-inline' }, e.ipa), h('span', null, e.en), h('span', { class: 'ru', lang: 'ru' }, e.ru))))),
+    card.context && detail('Notes', h('p', { lang: 'ru' }, card.context)),
     footer(card),
   );
 }
@@ -178,17 +180,18 @@ function letterFull(card: LetterCard): HTMLElement {
 function readingFull(card: ReadingCard, ctx: CardCtx): HTMLElement {
   const shown = ctx.variants?.show ?? [];
   const main = ctx.variants?.main;
-  const info = Object.fromEntries((ctx.config.variants ?? []).map((v) => [v.code, v]));
+  const info = variantInfo(ctx);
   return h(
     'article',
     { class: 'card reading' },
-    h('div', { class: 'card-head' }, card.pattern && target(card, card.pattern, 'target big pattern')),
-    h('h2', { class: 'reading-title' }, card.title),
-    sounds(card.soundEn, card.soundRu, card.ipa),
-    block('Rule', h('p', { lang: 'ru' }, card.rule)),
-    block(
+    h('div', { class: 'card-hero' },
+      card.pattern && target(card, card.pattern, 'target big pattern'),
+      h('h2', { class: 'reading-title' }, card.title),
+      pron(card.ipa && card.ipa !== '—' ? card.ipa : undefined, card.soundEn, card.soundRu)),
+    detail('Rule', h('p', { lang: 'ru' }, card.rule)),
+    detail(
       'Examples',
-      h('ul', { class: 'examples' }, card.examples.map((e) => {
+      h('ul', { class: 'examples reading-examples' }, card.examples.map((e) => {
         const r = resolveExample(e, main);
         const variantRows = shown.length > 1 && e.variants
           ? shown.filter((v) => v !== main).map((v) => ({ v, r: resolveExample(e, v) })).filter((x) => x.r.ipa !== r.ipa)
@@ -197,14 +200,14 @@ function readingFull(card: ReadingCard, ctx: CardCtx): HTMLElement {
           'li',
           null,
           h('div', { class: 'example-head' }, h('span', { class: 'target small', lang: card.lang }, highlighted(e.text, card.pattern)), audioButton(r.audio)),
-          h('div', { class: 'example-pron' }, h('span', { class: 'ipa' }, r.ipa), h('span', { lang: 'ru' }, r.soundRu)),
+          h('div', { class: 'example-pron' }, h('span', { class: 'ipa-inline' }, r.ipa), h('span', { lang: 'ru' }, r.soundRu)),
           h('div', { class: 'example-meaning' }, e.en, ' · ', h('span', { lang: 'ru' }, e.ru)),
           variantRows.map(({ v, r: vr }) =>
-            h('div', { class: 'example-variant' }, h('span', { class: 'flag' }, info[v]?.flag ?? v), h('span', { class: 'ipa' }, vr.ipa), h('span', { lang: 'ru' }, vr.soundRu), audioButton(vr.audio))),
+            h('div', { class: 'example-variant' }, h('span', { class: 'vflag' }, info[v]?.flag ?? v), h('span', { class: 'ipa-inline' }, vr.ipa), h('span', { lang: 'ru' }, vr.soundRu), audioButton(vr.audio))),
         );
       })),
     ),
-    card.exceptions?.length && block('Exceptions', h('p', { class: 'exceptions', lang: card.lang }, card.exceptions.join(' · '))),
+    card.exceptions?.length && detail('Exceptions', h('p', { class: 'exceptions', lang: card.lang }, card.exceptions.join(' · '))),
     footer(card),
   );
 }
@@ -217,17 +220,18 @@ function englishFull(card: EnglishCard): HTMLElement {
   return h(
     'article',
     { class: 'card english' },
-    h('div', { class: 'card-head' }, h('div', { class: 'target big' }, card.text)),
-    h('div', { class: 'chips' }, h('span', { class: 'chip' }, card.pos), card.region && h('span', { class: 'chip' }, card.region.toUpperCase())),
-    h('div', { class: 'pron' },
-      ipa.uk && h('div', { class: 'ipa' }, h('span', { class: 'tag' }, 'UK'), ipa.uk),
-      ipa.us && ipa.us !== ipa.uk && h('div', { class: 'ipa' }, h('span', { class: 'tag' }, 'US'), ipa.us)),
-    h('p', { class: 'definition' }, card.definition),
-    h('div', { class: 'meaning' }, h('div', { class: 'ru', lang: 'ru' }, card.ru)),
-    examples.length && block('Example', examples.map((e) => h('p', { class: 'example' }, e))),
-    card.notes && block('Notes', h('p', null, card.notes)),
-    card.origin && block('Origin', h('p', null, card.origin)),
-    card.related?.length && block('Related', h('div', { class: 'chips' }, card.related.map((r) => h('span', { class: 'chip' }, r)))),
+    h('div', { class: 'card-hero' },
+      h('div', { class: 'tags' }, h('span', { class: 'tag-pill' }, card.pos), card.region && h('span', { class: 'tag-pill' }, card.region.toUpperCase())),
+      h('div', { class: 'headword' }, h('div', { class: 'target big' }, card.text)),
+      h('div', { class: 'pron' },
+        ipa.uk && chip('UK', ipa.uk, 'ipa'),
+        ipa.us && ipa.us !== ipa.uk && chip('US', ipa.us, 'ipa')),
+      h('p', { class: 'definition' }, card.definition),
+      h('div', { class: 'meaning' }, h('div', { class: 'ru', lang: 'ru' }, card.ru))),
+    examples.length > 0 && detail('Example', examples.map((e) => h('p', { class: 'example' }, e))),
+    card.notes && detail('Notes', h('p', null, card.notes)),
+    card.origin && detail('Origin', h('p', null, card.origin)),
+    card.related?.length && detail('Related', h('div', { class: 'tags left' }, card.related.map((r) => h('span', { class: 'tag-pill' }, r)))),
     footer(card),
   );
 }
@@ -243,11 +247,9 @@ export function renderFull(card: Card, ctx: CardCtx): HTMLElement {
 
 // ---------- Test mode: the front of the card ----------
 
-const TEST_FORMS: LetterForm[] = ['sans', 'serif', 'sign', 'mtavruli', 'asomtavruli', 'nuskhuri'];
-
 export function pickFace(card: Card): Face {
   if (card.kind === 'letter') {
-    const forms: LetterForm[] = card.handwritten ? [...TEST_FORMS, 'handwritten'] : TEST_FORMS;
+    const forms = formsOf(card);
     return { form: forms[Math.floor(Math.random() * forms.length)] };
   }
   if (card.kind === 'reading') return { example: Math.floor(Math.random() * Math.max(1, card.examples.length)) };
@@ -256,30 +258,30 @@ export function pickFace(card: Card): Face {
 
 export function renderFront(card: Card, ctx: CardCtx, face: Face): HTMLElement {
   let main: Child;
-  let hint = 'Read it or recall it, then tap Reveal.';
+  let hint = 'Read it or recall it, then tap Reveal';
   switch (card.kind) {
     case 'word': {
       const v = mainVariantFor(card, ctx.variants);
-      const flag = v && (ctx.config.variants?.length ?? 0) > 0 && (ctx.variants?.show.length ?? 0) > 1 ? ctx.config.variants?.find((x) => x.code === v)?.flag : undefined;
-      main = [flag && h('span', { class: 'flag' }, flag), target(card, resolveWord(card, v).text, 'target huge')];
+      const vinfo = v && (ctx.variants?.show.length ?? 0) > 1 ? variantInfo(ctx)[v] : undefined;
+      main = [vinfo && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`), target(card, resolveWord(card, v).text, 'target huge')];
       break;
     }
     case 'letter':
       main = h('div', { class: 'glyph-hero' },
         face.form === 'handwritten' && card.handwritten
           ? h('img', { class: 'handwritten', src: card.handwritten, alt: 'handwritten letter' })
-          : glyph(card.letter, face.form ?? 'sans', 'glyph'));
-      hint = 'Name the letter or its sound, then tap Reveal.';
+          : glyph(card.letter, face.form ?? 'modern', 'glyph'));
+      hint = 'Name the letter or its sound';
       break;
     case 'reading': {
       const ex = card.examples[face.example ?? 0];
-      main = ex ? target(card, ex.text, 'target huge') : target(card, card.title, 'target huge');
-      hint = 'Read it aloud, then tap Reveal.';
+      main = target(card, ex ? ex.text : card.title, 'target huge');
+      hint = 'Read it aloud, then tap Reveal';
       break;
     }
     case 'english':
-      main = [h('div', { class: 'target huge' }, card.text), h('div', { class: 'chips' }, h('span', { class: 'chip' }, card.pos))];
-      hint = 'Recall the meaning, then tap Reveal.';
+      main = [h('div', { class: 'tags' }, h('span', { class: 'tag-pill' }, card.pos)), h('div', { class: 'target huge' }, card.text)];
+      hint = 'Recall the meaning, then tap Reveal';
       break;
   }
   return h('article', { class: 'card front' }, h('div', { class: 'front-main' }, main), h('p', { class: 'hint' }, hint));
@@ -287,7 +289,7 @@ export function renderFront(card: Card, ctx: CardCtx, face: Face): HTMLElement {
 
 /** A note shown after Reveal in Test mode, e.g. which letter form was shown. */
 export function faceNote(card: Card, face: Face): string | null {
-  if (card.kind === 'letter' && face.form) return `You saw: ${FORM_LABELS[face.form]}`;
+  if (card.kind === 'letter' && face.form && face.form !== 'modern') return `You saw: ${FORM_LABELS[face.form]}`;
   return null;
 }
 

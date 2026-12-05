@@ -62,6 +62,8 @@ export interface LangConfig {
   name: string;
   nativeName: string;
   flag: string;
+  /** A characteristic letter, used as a decoration and as the Letters tab icon. */
+  motif: string;
   /** Accent color for light and dark mode. */
   accent: { light: string; dark: string };
   /** Size multiplier for target-language text (Georgian needs it bigger). */
@@ -132,6 +134,8 @@ export interface RawLetterCard extends CardCommon {
   context?: string;
   /** Letters that beginners confuse with this one (used for plausible quiz answers). */
   lookalikes?: string[];
+  /** True when serif fonts print this letter in a noticeably different shape (ტ, წ, ჯ). */
+  printVariant?: boolean;
   /** Path to an SVG of the handwritten form (Phase 3). */
   handwritten?: string;
   audio?: string;

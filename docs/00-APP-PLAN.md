@@ -341,9 +341,10 @@ audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No fi
 - The card type is worked out from its fields: `letter` → letter card, `rule` → reading card,
   English config → English card, otherwise word / phrase card.
 - Reading tip cards (Georgian) can leave out `pattern`, `ipa` and the sound-alikes.
-- Letter cards only store the modern letter; the Mtavruli, Asomtavruli and Nuskhuri forms are
-  worked out from it. Optional `lookalikes` (letters it's confused with, used for quiz answers)
-  and `handwritten` (path to an SVG, Phase 3).
+- Letter cards only store the modern letter; the Asomtavruli and Nuskhuri forms are worked out
+  from it. Optional `lookalikes` (letters it's confused with, used for quiz answers),
+  `printVariant: true` (the serif print shape differs: ტ, წ, ჯ) and `handwritten` (path to an SVG,
+  Phase 3). Mtavruli is not shown (same shapes as the normal letters).
 - Phrase Learn First has no sub-decks; its cards use `"learnFirst": { "deck": "essentials", … }`.
 - **Settings:** theme, audio autoplay, voice and quiz round length apply to all languages. Quiz
   question types, the English accent and the Spanish variants are saved per language.

@@ -12,6 +12,7 @@ export function archiveScreen(ctx: Ctx): Screen {
   let sectionFilter: SectionId | '' = '';
   let categoryFilter = '';
   const root = h('div', { class: 'archive' });
+  const head = h('header', { class: 'page-head' }, h('h1', null, 'Archive'), h('p', null, 'Cards you took out of your decks'));
 
   const categoryName = (card: Card, id: string): string => {
     const sec = ctx.data.sections[card.section];
@@ -24,7 +25,7 @@ export function archiveScreen(ctx: Ctx): Screen {
     const ids = getArchive(lang);
     const cards = ids.map((id) => ctx.data.byId.get(id)).filter((c): c is Card => !!c).reverse(); // newest first
     if (!cards.length) {
-      root.replaceChildren(h('div', { class: 'empty-state' },
+      root.replaceChildren(head, h('div', { class: 'empty-state' },
         h('p', { class: 'big-emoji' }, '📦'),
         h('p', null, 'Nothing archived yet.'),
         h('p', { class: 'hint' }, 'Tap 📦 Archive on any card to take it out of your decks. It will wait here until you restore it.')));
@@ -37,7 +38,7 @@ export function archiveScreen(ctx: Ctx): Screen {
     if (categoryFilter && !catIds.includes(categoryFilter)) categoryFilter = '';
     const shown = inSection.filter((c) => !categoryFilter || c.categories.includes(categoryFilter));
 
-    root.replaceChildren(
+    root.replaceChildren(head, 
       h('div', { class: 'filters' },
         h('select', { 'aria-label': 'Section', onchange: (e: Event) => { sectionFilter = (e.target as HTMLSelectElement).value as SectionId | ''; categoryFilter = ''; draw(); } },
           h('option', { value: '' }, 'All sections'),

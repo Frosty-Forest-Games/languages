@@ -1,6 +1,8 @@
 // Start-up: draws the top bar, the current screen and the tab bar, and reacts to navigation.
+import '@fontsource-variable/inter/wght.css';
+import '@fontsource/charis-sil/400.css';
 import '@fontsource/noto-sans-georgian/georgian-400.css';
-import '@fontsource/noto-sans-georgian/georgian-900.css';
+import '@fontsource/noto-sans-georgian/georgian-600.css';
 import '@fontsource/noto-serif-georgian/georgian-400.css';
 import './styles.css';
 
@@ -12,6 +14,7 @@ import { archiveScreen } from './ui/archive';
 import { deckScreen } from './ui/deck';
 import { h, sheet } from './ui/dom';
 import { groupScreen, menuScreen, sectionScreen, type Screen } from './ui/home';
+import { flag, icon, type IconName } from './ui/icons';
 import { settingsScreen } from './ui/settings';
 
 const app = document.getElementById('app')!;
@@ -55,7 +58,7 @@ function applyTheme(code: LangCode = themeLang): void {
   const c = configs[code];
   root.style.setProperty('--accent', dark ? c.accent.dark : c.accent.light);
   root.style.setProperty('--tscale', String(c.textScale));
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#14161a' : '#f7f6f3');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#101216' : '#f5f3ee');
 }
 darkQuery.addEventListener('change', () => applyTheme());
 
@@ -72,7 +75,8 @@ function languageSheet(currentLang: LangCode): void {
           close();
           if (code !== currentLang) go(firstRoute(code));
         },
-      }, h('span', { class: 'flag big' }, c.flag), h('span', null, h('strong', null, c.name), h('small', null, c.nativeName)));
+      }, flag(code, 40), h('span', { class: 'lang-names' }, h('strong', null, c.name), h('small', { lang: code }, c.nativeName)),
+        code === currentLang && h('span', { class: 'lang-check' }, icon('check', 20)));
     })),
   );
 }
@@ -81,14 +85,14 @@ function topBar(ctx: Ctx): HTMLElement {
   const c = ctx.config;
   return h('header', { class: 'topbar' },
     h('button', { class: 'lang-btn', onclick: () => languageSheet(c.code), 'aria-label': `Language: ${c.name}. Tap to change.` },
-      h('span', { class: 'flag' }, c.flag), h('span', null, c.name), h('span', { class: 'caret' }, '▾')),
-    h('button', { class: 'icon-btn', 'aria-label': 'Settings', onclick: () => go(`#/${c.code}/settings`) }, '⚙️'));
+      flag(c.code, 30), h('span', null, c.name), h('span', { class: 'caret' }, icon('down', 18))),
+    h('button', { class: 'icon-btn', 'aria-label': 'Settings', onclick: () => go(`#/${c.code}/settings`) }, icon('settings', 24)));
 }
 
 function subBar(screen: Screen): HTMLElement | null {
   if (!screen.title) return null;
   return h('div', { class: 'subbar' },
-    screen.back ? h('button', { class: 'icon-btn back', 'aria-label': 'Back', onclick: () => goBack(screen.back!) }, '‹') : h('span'),
+    screen.back ? h('button', { class: 'icon-btn back', 'aria-label': 'Back', onclick: () => goBack(screen.back!) }, icon('back', 26)) : h('span'),
     h('h1', { class: 'subbar-title' }, screen.title),
     screen.actions ?? h('span'));
 }
@@ -96,13 +100,16 @@ function subBar(screen: Screen): HTMLElement | null {
 function tabBar(ctx: Ctx, route: Route): HTMLElement {
   const c = ctx.config;
   const active = route.name === 'archive' ? 'archive' : 'section' in route ? route.section : '';
+  const TAB_ICONS: Record<string, IconName> = { reading: 'sound', words: 'book', phrases: 'chat', archive: 'archive' };
   const tabs = [
-    ...c.sections.map((s) => ({ id: s.id as string, icon: s.icon, name: s.name, hash: sectionHash(c.code, s.id) })),
-    { id: 'archive', icon: '📦', name: 'Archive', hash: `#/${c.code}/archive` },
+    ...c.sections.map((s) => ({ id: s.id as string, name: s.name, hash: sectionHash(c.code, s.id) })),
+    { id: 'archive', name: 'Archive', hash: `#/${c.code}/archive` },
   ];
-  return h('nav', { class: 'tabbar', 'aria-label': 'Sections' }, tabs.map((t) =>
+  return h('nav', { class: 'tabbar', 'aria-label': 'Sections' }, h('div', { class: 'tabbar-inner' }, tabs.map((t) =>
     h('button', { class: `tab ${t.id === active ? 'on' : ''}`, 'aria-current': t.id === active ? 'page' : undefined, onclick: () => go(t.hash) },
-      h('span', { class: 'tab-icon', 'aria-hidden': 'true' }, t.icon), h('span', { class: 'tab-name' }, t.name))));
+      h('span', { class: 'tab-icon', 'aria-hidden': 'true' },
+        TAB_ICONS[t.id] ? icon(TAB_ICONS[t.id], 23) : h('span', { class: 'tab-glyph', lang: c.code }, c.motif)),
+      h('span', { class: 'tab-name' }, t.name)))));
 }
 
 // ---------- Render ----------

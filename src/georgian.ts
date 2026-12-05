@@ -7,17 +7,30 @@ const MTAVRULI_FIRST = 0x1c90; // Ა (capitals, used on signs and headings)
 const ASOMTAVRULI_FIRST = 0x10a0; // Ⴀ (old church capitals)
 const NUSKHURI_FIRST = 0x2d00; // ⴀ (old church lowercase)
 
-export type LetterForm = 'sans' | 'serif' | 'sign' | 'mtavruli' | 'asomtavruli' | 'nuskhuri' | 'handwritten';
+// Only forms whose shape really differs are shown. In the bundled fonts, the printed letter looks
+// the same in sans, serif and bold for 30 of 33 letters, and Mtavruli (capitals) is the same shape
+// drawn at one even height, so neither gets its own box. Letters whose serif print shape does
+// differ (ტ, წ, ჯ) set "printVariant": true in their data.
+export type LetterForm = 'modern' | 'print' | 'asomtavruli' | 'nuskhuri' | 'handwritten';
 
 export const FORM_LABELS: Record<LetterForm, string> = {
-  sans: 'Printed',
-  serif: 'Printed (serif)',
-  sign: 'Printed (bold, sign style)',
-  mtavruli: 'Mtavruli (capital)',
-  asomtavruli: 'Asomtavruli (historical)',
-  nuskhuri: 'Nuskhuri (historical)',
+  modern: 'Modern letter',
+  print: 'Print variant',
+  asomtavruli: 'Asomtavruli (church capitals)',
+  nuskhuri: 'Nuskhuri (church small letters)',
   handwritten: 'Handwritten',
 };
+
+/** The forms a letter card has, in display order. */
+export function formsOf(card: { printVariant?: boolean; handwritten?: string }): LetterForm[] {
+  return [
+    'modern',
+    ...(card.printVariant ? (['print'] as const) : []),
+    ...(card.handwritten ? (['handwritten'] as const) : []),
+    'asomtavruli',
+    'nuskhuri',
+  ];
+}
 
 export interface LetterForms {
   mkhedruli: string;
@@ -38,11 +51,10 @@ export function letterForms(letter: string): LetterForms | null {
   };
 }
 
-/** The character to show for a letter in a given form (the printed forms differ only by font). */
+/** The character to show for a letter in a given form (modern and print variant differ only by font). */
 export function glyphFor(letter: string, form: LetterForm): string {
   const f = letterForms(letter);
   if (!f) return letter;
-  if (form === 'mtavruli') return f.mtavruli;
   if (form === 'asomtavruli') return f.asomtavruli;
   if (form === 'nuskhuri') return f.nuskhuri;
   return f.mkhedruli;

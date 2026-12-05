@@ -7,11 +7,21 @@
     "soundEn": "a (as in 'father')",
     "soundRu": "а",
     "examples": [
-      { "text": "არა", "ipa": "/ɑrɑ/", "en": "no", "ru": "нет" }
+      {
+        "text": "არა",
+        "ipa": "/ɑrɑ/",
+        "en": "no",
+        "ru": "нет"
+      }
     ],
     "context": "Обычный звук «а». Новички путают ა с ო (о) и ღ (гх) — сравните их рядом.",
-    "lookalikes": ["ო", "ღ"],
-    "categories": ["alphabet"],
+    "lookalikes": [
+      "ო",
+      "ღ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
     "audio": "audio/ka/letters/an.mp3",
     "verified": false
   },
@@ -23,11 +33,20 @@
     "soundEn": "b",
     "soundRu": "б",
     "examples": [
-      { "text": "ბოდიში", "ipa": "/bɔdiʃi/", "en": "sorry", "ru": "извините (извинение)" }
+      {
+        "text": "ბოდიში",
+        "ipa": "/bɔdiʃi/",
+        "en": "sorry",
+        "ru": "извините (извинение)"
+      }
     ],
     "context": "Обычный звук «б». По форме похожа на ც (ц) — не перепутайте.",
-    "lookalikes": ["ც"],
-    "categories": ["alphabet"],
+    "lookalikes": [
+      "ც"
+    ],
+    "categories": [
+      "alphabet"
+    ],
     "audio": "audio/ka/letters/ban.mp3",
     "verified": false
   },
@@ -39,10 +58,17 @@
     "soundEn": "g (as in 'go')",
     "soundRu": "г",
     "examples": [
-      { "text": "გამარჯობა", "ipa": "/ɡɑmɑrd͡ʒɔbɑ/", "en": "hello", "ru": "здравствуйте" }
+      {
+        "text": "გამარჯობა",
+        "ipa": "/ɡɑmɑrd͡ʒɔbɑ/",
+        "en": "hello",
+        "ru": "здравствуйте"
+      }
     ],
     "context": "Твёрдое «г», как в слове «город». Не путайте с ღ — это мягкий гортанный звук.",
-    "categories": ["alphabet"],
+    "categories": [
+      "alphabet"
+    ],
     "audio": "audio/ka/letters/gan.mp3",
     "verified": false
   },
@@ -54,11 +80,41 @@
     "soundEn": "k' (a 'popping' k)",
     "soundRu": "к'",
     "examples": [
-      { "text": "კი", "ipa": "/kʼi/", "en": "yes (informal)", "ru": "да (разговорное)" }
+      {
+        "text": "კი",
+        "ipa": "/kʼi/",
+        "en": "yes (informal)",
+        "ru": "да (разговорное)"
+      }
     ],
     "context": "Абруптивный (смычно-гортанный) «к»: задержите дыхание и произнесите «к» коротким щелчком, без выдоха. Сравните: ქ — «к» с придыханием, გ — «г».",
-    "categories": ["alphabet"],
+    "categories": [
+      "alphabet"
+    ],
     "audio": "audio/ka/letters/kan.mp3",
+    "verified": false
+  },
+  {
+    "id": "letter-tar",
+    "letter": "ტ",
+    "name": "t'ar",
+    "ipa": "/tʼ/",
+    "soundEn": "t' (a 'popping' t)",
+    "soundRu": "т'",
+    "examples": [
+      {
+        "text": "ტელეფონი",
+        "ipa": "/tʼɛlɛpʰɔni/",
+        "en": "telephone",
+        "ru": "телефон"
+      }
+    ],
+    "context": "Абруптивный «т»: задержите дыхание и произнесите «т» коротким щелчком, без выдоха. Сравните: თ — «т» с придыханием, დ — «д». В шрифтах с засечками ტ часто пишется с петлёй наверху — это та же буква.",
+    "printVariant": true,
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/tar.mp3",
     "verified": false
   },
   {
@@ -69,11 +125,21 @@
     "soundEn": "gh (like a French R)",
     "soundRu": "гх",
     "examples": [
-      { "text": "ღვინო", "ipa": "/ɣvinɔ/", "en": "wine", "ru": "вино" }
+      {
+        "text": "ღვინო",
+        "ipa": "/ɣvinɔ/",
+        "en": "wine",
+        "ru": "вино"
+      }
     ],
     "context": "Мягкий гортанный звук, похожий на французское R или на южнорусское фрикативное «г». Новички путают ღ с დ (д) и ა (а).",
-    "lookalikes": ["დ", "ა"],
-    "categories": ["alphabet"],
+    "lookalikes": [
+      "დ",
+      "ა"
+    ],
+    "categories": [
+      "alphabet"
+    ],
     "audio": "audio/ka/letters/ghan.mp3",
     "verified": false
   }
