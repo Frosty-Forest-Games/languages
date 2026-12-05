@@ -19,6 +19,9 @@ Georgian has sounds that English and Russian don't have. Use these rules in `sou
 - **ხ:** a harsh "kh", like the Russian х or the Scottish "loch". Write it `kh` / `х`.
 - **ყ:** a deep throat-click "q'". Write it `q'` / `къ`.
 - **Stress** in Georgian is weak. Mark it in `soundEn` with CAPS, but don't exaggerate it.
+- **Stress in `soundRu`** (decided in Phase 3): new words get the accent mark on the **first
+  syllable**, and the card's `doubt` asks the native speaker to check it. A few early cards
+  (გამარჯობა, უკაცრავად) follow phrasebook stress instead; the review should settle these.
 
 **Reference table (all 33 letters):**
 
@@ -72,8 +75,11 @@ forms that really look different**. (Decided with the owner: identical-looking f
 1. **Print variant:** only for the few letters whose printed (serif) shape differs from the everyday
    sans shape: ტ, წ, ჯ. Set `"printVariant": true` on those cards. For every other letter, sans,
    serif and bold fonts give the same shape, so no font row is shown.
-2. **Handwritten / cursive (Phase 3):** how people actually write it. Use an open-licensed Georgian
-   handwriting font if one can be found. Otherwise create simple SVG drawings of each letter.
+2. **Handwritten / cursive:** how people actually write it. *Not done yet.* In Phase 3 no
+   open-licensed Georgian handwriting font could be found (Fontsource only has Noto Sans/Serif
+   Georgian; "Mkhedruli Grunge" is OFL but a distressed display font, not handwriting). Waiting for
+   the owner's choice: photos of a native speaker's handwriting, or simple drawn SVGs. A card shows
+   the form once its `handwritten` field points to an image.
 3. **Asomtavruli and Nuskhuri (old church scripts):** Unicode U+10A0 to U+10C5 and
    U+2D00 to U+2D25. **Always included** (the owner wants them), labelled "Old church capitals" and
    "Old church small letters", with a short note that they appear on churches, icons and monuments.

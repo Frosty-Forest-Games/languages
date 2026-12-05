@@ -4,11 +4,364 @@
     "title": "One letter = one sound, always",
     "rule": "В грузинском каждая буква всегда читается одинаково, и читаются все буквы. Немых букв нет, и нет сочетаний букв, которые дают один звук. Если вы знаете алфавит, вы можете прочитать любое слово.",
     "examples": [
-      { "text": "მადლობა", "ipa": "/mɑdlɔbɑ/", "soundRu": "мадлоба", "en": "thank you", "ru": "спасибо", "audio": "audio/ka/reading/madloba.mp3" },
-      { "text": "გამარჯობა", "ipa": "/ɡɑmɑrd͡ʒɔbɑ/", "soundRu": "гамарджоба", "en": "hello", "ru": "здравствуйте", "audio": "audio/ka/reading/gamarjoba.mp3" },
-      { "text": "წყალი", "ipa": "/t͡sʼqʼɑli/", "soundRu": "ц'къали", "en": "water", "ru": "вода", "audio": "audio/ka/reading/tsqali.mp3" }
+      {
+        "text": "მადლობა",
+        "ipa": "/mɑdlɔbɑ/",
+        "soundRu": "ма́д-ло-ба",
+        "en": "thank you",
+        "ru": "спасибо",
+        "audio": "audio/ka/reading/madloba.mp3"
+      },
+      {
+        "text": "გამარჯობა",
+        "ipa": "/ɡɑmɑrd͡ʒɔbɑ/",
+        "soundRu": "га-мар-джо́-ба",
+        "en": "hello",
+        "ru": "здравствуйте",
+        "audio": "audio/ka/reading/gamarjoba.mp3"
+      },
+      {
+        "text": "წყალი",
+        "ipa": "/t͡sʼqʼɑli/",
+        "soundRu": "ц'къа́-ли",
+        "en": "water",
+        "ru": "вода",
+        "audio": "audio/ka/reading/tsqali.mp3"
+      }
     ],
-    "categories": ["reading-tips"],
+    "categories": [
+      "reading-tips"
+    ],
+    "verified": false
+  },
+  {
+    "id": "tip-three-way-consonants",
+    "title": "Plain, breathy and popped consonants",
+    "rule": "В грузинском пять троек похожих согласных. В каждой тройке: звонкий звук, глухой с лёгким выдохом (придыханием) и абруптивный — глухой, с задержкой дыхания и коротким щелчком, без выдоха: {{ბ|б}} – {{ფ|п}} – {{პ|п'}}, {{დ|д}} – {{თ|т}} – {{ტ|т'}}, {{გ|г}} – {{ქ|к}} – {{კ|к'}}, {{ძ|дз}} – {{ც|ц}} – {{წ|ц'}}, {{ჯ|дж}} – {{ჩ|ч}} – {{ჭ|ч'}}. От этого меняется смысл: {{ქარი|ка́-ри|ветер}}, но {{კარი|к'а́-ри|дверь}}. Поднесите ладонь ко рту: при звуках с придыханием вы почувствуете выдох, при абруптивных — нет.",
+    "examples": [
+      {
+        "text": "ქარი",
+        "ipa": "/kʰɑri/",
+        "soundRu": "ка́-ри",
+        "en": "wind",
+        "ru": "ветер",
+        "audio": "audio/ka/reading/kari.mp3"
+      },
+      {
+        "text": "კარი",
+        "ipa": "/kʼɑri/",
+        "soundRu": "к'а́-ри",
+        "en": "door",
+        "ru": "дверь",
+        "audio": "audio/ka/reading/k-ari.mp3"
+      },
+      {
+        "text": "ძელი",
+        "ipa": "/d͡zɛli/",
+        "soundRu": "дзэ́-ли",
+        "en": "beam, log",
+        "ru": "бревно, брус",
+        "audio": "audio/ka/reading/dzeli.mp3"
+      },
+      {
+        "text": "ცელი",
+        "ipa": "/t͡sʰɛli/",
+        "soundRu": "цэ́-ли",
+        "en": "scythe",
+        "ru": "коса (инструмент)",
+        "audio": "audio/ka/reading/tseli.mp3"
+      },
+      {
+        "text": "წელი",
+        "ipa": "/t͡sʼɛli/",
+        "soundRu": "ц'э́-ли",
+        "en": "year",
+        "ru": "год",
+        "audio": "audio/ka/reading/ts-eli.mp3"
+      }
+    ],
+    "categories": [
+      "reading-tips"
+    ],
+    "verified": false,
+    "doubt": "Проверить тройку {{ძელი|дзэ́-ли|бревно}} / {{ცელი|цэ́-ли|коса}} / {{წელი|ц'э́-ли|год}} и их чтение. Ударение в грузинском слабое; в чтении примеров оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tip-throat-sounds",
+    "title": "Throat sounds",
+    "pattern": "ყ / ღ / ხ",
+    "ipa": "/qʼ/ /ɣ/ /χ/",
+    "soundEn": "q' / gh / kh",
+    "soundRu": "къ / гх / х",
+    "rule": "Три гортанных звука. {{ყ|къ}} — «к» в самой глубине горла, с задержкой дыхания и щелчком; в русском такого нет. {{ღ|гх}} — мягкий звонкий звук, как французское R или южнорусское «г». {{ხ|х}} — жёсткое «х», чуть глубже русского. Не путайте {{ღ|гх}} с {{გ|г}}, а {{ყ|къ}} с {{ქ|к}} и {{კ|к'}}.",
+    "examples": [
+      {
+        "text": "ყავა",
+        "ipa": "/qʼɑvɑ/",
+        "soundRu": "къа́-ва",
+        "en": "coffee",
+        "ru": "кофе",
+        "audio": "audio/ka/reading/q-ava.mp3"
+      },
+      {
+        "text": "ყველი",
+        "ipa": "/qʼvɛli/",
+        "soundRu": "къвэ́-ли",
+        "en": "cheese",
+        "ru": "сыр",
+        "audio": "audio/ka/reading/q-veli.mp3"
+      },
+      {
+        "text": "ღვინო",
+        "ipa": "/ɣvinɔ/",
+        "soundRu": "гхви́-но",
+        "en": "wine",
+        "ru": "вино",
+        "audio": "audio/ka/reading/ghvino.mp3"
+      },
+      {
+        "text": "ხვალ",
+        "ipa": "/χvɑl/",
+        "soundRu": "хвал",
+        "en": "tomorrow",
+        "ru": "завтра",
+        "audio": "audio/ka/reading/khval.mp3"
+      }
+    ],
+    "categories": [
+      "reading-tips"
+    ],
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примеров оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tip-clusters",
+    "title": "Consonant clusters",
+    "rule": "Грузинские слова часто начинаются с нескольких согласных подряд. Читайте их слитно и не вставляйте гласных: не «тэ-би-ли-си», а {{თბილისი|тби́-ли-си|Тбилиси}}. В трудном слове сначала прочитайте согласные медленно, по одной, потом ускоряйтесь.",
+    "examples": [
+      {
+        "text": "თბილისი",
+        "ipa": "/tʰbilisi/",
+        "soundRu": "тби́-ли-си",
+        "en": "Tbilisi",
+        "ru": "Тбилиси",
+        "audio": "audio/ka/reading/tbilisi.mp3"
+      },
+      {
+        "text": "ზღვა",
+        "ipa": "/zɣvɑ/",
+        "soundRu": "згхва",
+        "en": "sea",
+        "ru": "море",
+        "audio": "audio/ka/reading/zghva.mp3"
+      },
+      {
+        "text": "მცხეთა",
+        "ipa": "/mt͡sʰχɛtʰɑ/",
+        "soundRu": "мцхэ́-та",
+        "en": "Mtskheta (the old capital)",
+        "ru": "Мцхета (древняя столица)",
+        "audio": "audio/ka/reading/mtskheta.mp3"
+      },
+      {
+        "text": "მწვრთნელი",
+        "ipa": "/mt͡sʼvrtʰnɛli/",
+        "soundRu": "мц'вртнэ́-ли",
+        "en": "coach, trainer",
+        "ru": "тренер",
+        "audio": "audio/ka/reading/mts-vrtneli.mp3"
+      }
+    ],
+    "categories": [
+      "reading-tips"
+    ],
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примеров оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tip-v-after-consonant",
+    "title": "V after a consonant",
+    "pattern": "ვ",
+    "ipa": "/v/",
+    "soundEn": "v, often close to 'w'",
+    "soundRu": "в (часто ближе к w)",
+    "rule": "После согласной {{ვ|в}} часто звучит не как русское «в», а ближе к английскому {{en:w}}: губы округляются, а зубы не касаются нижней губы. Поэтому {{ქვა|ква|камень}} звучит почти как «куа».",
+    "examples": [
+      {
+        "text": "ქვა",
+        "ipa": "/kʰvɑ/",
+        "soundRu": "ква",
+        "en": "stone",
+        "ru": "камень",
+        "audio": "audio/ka/reading/kva.mp3"
+      },
+      {
+        "text": "ძველი",
+        "ipa": "/d͡zvɛli/",
+        "soundRu": "дзвэ́-ли",
+        "en": "old",
+        "ru": "старый",
+        "audio": "audio/ka/reading/dzveli.mp3"
+      },
+      {
+        "text": "ღვინო",
+        "ipa": "/ɣvinɔ/",
+        "soundRu": "гхви́-но",
+        "en": "wine",
+        "ru": "вино",
+        "audio": "audio/ka/reading/ghvino.mp3"
+      },
+      {
+        "text": "ხვალ",
+        "ipa": "/χvɑl/",
+        "soundRu": "хвал",
+        "en": "tomorrow",
+        "ru": "завтра",
+        "audio": "audio/ka/reading/khval.mp3"
+      }
+    ],
+    "categories": [
+      "reading-tips"
+    ],
+    "verified": false,
+    "doubt": "Проверить, насколько {{ვ|в}} звучит как {{en:w}} в этих словах. Ударение в грузинском слабое; в чтении примеров оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tip-stress",
+    "title": "Stress is weak",
+    "rule": "Ударение в грузинском слабое: все слоги звучат почти одинаково. Безударные гласные не ослабляются, как в русском: {{ო|о}} всегда «о», {{ე|э}} всегда «э». Обычно ударение ближе к началу слова. Не выделяйте ударный слог так сильно, как в русском.",
+    "examples": [
+      {
+        "text": "ლამაზი",
+        "ipa": "/lɑmɑzi/",
+        "soundRu": "ла́-ма-зи",
+        "en": "beautiful",
+        "ru": "красивый",
+        "audio": "audio/ka/reading/lamazi.mp3"
+      },
+      {
+        "text": "ქალაქი",
+        "ipa": "/kʰɑlɑkʰi/",
+        "soundRu": "ка́-ла-ки",
+        "en": "city",
+        "ru": "город",
+        "audio": "audio/ka/reading/kalaki.mp3"
+      },
+      {
+        "text": "საქართველო",
+        "ipa": "/sɑkʰɑrtʰvɛlɔ/",
+        "soundRu": "са́-кар-твэ-ло",
+        "en": "Georgia (the country)",
+        "ru": "Грузия",
+        "audio": "audio/ka/reading/sakartvelo.mp3"
+      }
+    ],
+    "categories": [
+      "reading-tips"
+    ],
+    "verified": false,
+    "doubt": "Правило о месте ударения и ударения в примерах нужно проверить у носителя."
+  },
+  {
+    "id": "tip-no-capitals",
+    "title": "No capital letters",
+    "rule": "В обычном тексте заглавных букв нет: имена, города и начало предложения пишутся так же, как всё остальное, например {{თბილისი|тби́-ли-си|Тбилиси}}. На вывесках и в заголовках иногда пишут «заглавными» буквами (мтаврули): это те же буквы, только все одной высоты, без выступов вверх и вниз.",
+    "examples": [
+      {
+        "text": "თბილისი",
+        "ipa": "/tʰbilisi/",
+        "soundRu": "тби́-ли-си",
+        "en": "Tbilisi",
+        "ru": "Тбилиси",
+        "audio": "audio/ka/reading/tbilisi.mp3"
+      },
+      {
+        "text": "ᲗᲑᲘᲚᲘᲡᲘ",
+        "ipa": "/tʰbilisi/",
+        "soundRu": "тби́-ли-си",
+        "en": "Tbilisi, as on a sign",
+        "ru": "Тбилиси, как на вывеске",
+        "audio": "audio/ka/reading/tbilisi.mp3"
+      },
+      {
+        "text": "გასასვლელი",
+        "ipa": "/ɡɑsɑsvlɛli/",
+        "soundRu": "га́-сас-влэ-ли",
+        "en": "exit",
+        "ru": "выход",
+        "audio": "audio/ka/reading/gasasvleli.mp3"
+      },
+      {
+        "text": "ᲒᲐᲡᲐᲡᲕᲚᲔᲚᲘ",
+        "ipa": "/ɡɑsɑsvlɛli/",
+        "soundRu": "га́-сас-влэ-ли",
+        "en": "exit, as on a sign",
+        "ru": "выход, как на вывеске",
+        "audio": "audio/ka/reading/gasasvleli.mp3"
+      }
+    ],
+    "categories": [
+      "reading-tips"
+    ],
+    "verified": false
+  },
+  {
+    "id": "tip-lookalikes",
+    "title": "Look-alike letters",
+    "rule": "Эти буквы новички путают чаще всего — сравните их рядом: {{ა|а}} / {{ო|о}} / {{ღ|гх}}, {{დ|д}} / {{ღ|гх}}, {{ბ|б}} / {{ც|ц}}, {{მ|м}} / {{შ|ш}}, {{ე|э}} / {{ვ|в}}.",
+    "examples": [
+      {
+        "text": "არა",
+        "ipa": "/ɑrɑ/",
+        "soundRu": "а́-ра",
+        "en": "no",
+        "ru": "нет",
+        "audio": "audio/ka/reading/ara.mp3"
+      },
+      {
+        "text": "ორი",
+        "ipa": "/ɔri/",
+        "soundRu": "о́-ри",
+        "en": "two",
+        "ru": "два",
+        "audio": "audio/ka/reading/ori.mp3"
+      },
+      {
+        "text": "დღეს",
+        "ipa": "/dɣɛs/",
+        "soundRu": "дгхэс",
+        "en": "today",
+        "ru": "сегодня",
+        "audio": "audio/ka/reading/dghes.mp3"
+      },
+      {
+        "text": "ცივი",
+        "ipa": "/t͡sʰivi/",
+        "soundRu": "ци́-ви",
+        "en": "cold",
+        "ru": "холодный",
+        "audio": "audio/ka/reading/tsivi.mp3"
+      },
+      {
+        "text": "შაქარი",
+        "ipa": "/ʃɑkʰɑri/",
+        "soundRu": "ша́-ка-ри",
+        "en": "sugar",
+        "ru": "сахар",
+        "audio": "audio/ka/reading/shakari.mp3"
+      },
+      {
+        "text": "ვაშლი",
+        "ipa": "/vɑʃli/",
+        "soundRu": "ва́ш-ли",
+        "en": "apple",
+        "ru": "яблоко",
+        "audio": "audio/ka/reading/vashli.mp3"
+      }
+    ],
+    "categories": [
+      "reading-tips"
+    ],
     "verified": false
   }
 ]

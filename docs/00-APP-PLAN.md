@@ -313,7 +313,8 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   Categories layout, the card components, Learn/Test/Quiz modes, archive, localStorage,
   settings. Use a handful of sample cards for each language.
 - [x] **Phase 2: Deploy.** GitHub Pages + PWA install, so the owner can test on his phone from now on.
-- [ ] **Phase 3: Georgian Letters** (see `01-georgian.md`)
+- [x] **Phase 3: Georgian Letters** (see `01-georgian.md`): all 33 letters and 8 reading tips.
+  Still open: the handwritten forms (no free Georgian handwriting font exists; see `01-georgian.md`).
 - [ ] **Phase 4: Georgian Learn First** words and phrases
 - [ ] **Phase 5: Georgian Numbers and Time**
 - [ ] **Phase 6: Audio pipeline** and audio for everything so far
@@ -353,6 +354,9 @@ audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No fi
   card's own `soundRu` where the same word has a card. `breakdown` words and letter `examples` need
   `soundRu`. In the quiz, after answering, every option in the language shows its reading and meaning.
   `npm run check-data` refuses unmarked foreign words and words (over 3 letters) without a meaning.
+- **Letter ids and audio names** come from the letter's name, with the apostrophe of the popped
+  (ejective) letters turned into a hyphen: კ k'an → `letter-k-an`, `audio/ka/letters/k-an.mp3`;
+  ქ kan → `letter-kan`. (Otherwise k'an and kan would clash.)
 - Phrase Learn First has no sub-decks; its cards use `"learnFirst": { "deck": "essentials", … }`.
 - **Settings:** theme, audio autoplay, voice and quiz round length apply to all languages. Quiz
   question types, the English accent and the Spanish variants are saved per language.

@@ -35,6 +35,7 @@ function checkNote(at: string, lang: string, text: unknown, field: string): void
   const foreign = FOREIGN[lang];
   if (!foreign || typeof text !== 'string') return;
   for (const part of parseRich(text)) {
+    if (part.kind === 'text' && /[{}]/.test(part.text)) warn(at, `${field}: a broken {{ … }} (check the braces) near "${part.text.trim().slice(0, 40)}"`);
     if (part.kind === 'text') {
       const plain = part.text.replace(/\/[^/\s][^/]*\/|\[[^\]]*\]/g, ''); // IPA in /…/ or […] is fine
       const m = plain.match(foreign);

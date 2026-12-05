@@ -76,7 +76,158 @@
     "verified": false
   },
   {
-    "id": "letter-kan",
+    "id": "letter-don",
+    "letter": "დ",
+    "name": "don",
+    "ipa": "/d/",
+    "soundEn": "d",
+    "soundRu": "д",
+    "examples": [
+      {
+        "text": "დიახ",
+        "ipa": "/diɑχ/",
+        "soundRu": "ди́-ах",
+        "en": "yes (polite)",
+        "ru": "да (вежливое)"
+      }
+    ],
+    "context": "Обычный звук «д». По форме похожа на {{ღ|гх}} — сравните их рядом.",
+    "lookalikes": [
+      "ღ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/don.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-en",
+    "letter": "ე",
+    "name": "en",
+    "ipa": "/ɛ/",
+    "soundEn": "e (as in 'bed')",
+    "soundRu": "э",
+    "examples": [
+      {
+        "text": "ერთი",
+        "ipa": "/ɛrtʰi/",
+        "soundRu": "э́р-ти",
+        "en": "one",
+        "ru": "один"
+      }
+    ],
+    "context": "Звук «э», как в слове «этот». Согласная перед ним не смягчается. По форме похожа на {{ვ|в}}.",
+    "lookalikes": [
+      "ვ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/en.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-vin",
+    "letter": "ვ",
+    "name": "vin",
+    "ipa": "/v/",
+    "soundEn": "v",
+    "soundRu": "в",
+    "examples": [
+      {
+        "text": "ვაშლი",
+        "ipa": "/vɑʃli/",
+        "soundRu": "ва́ш-ли",
+        "en": "apple",
+        "ru": "яблоко"
+      }
+    ],
+    "context": "Звук «в». После согласной часто звучит ближе к английскому {{en:w}}: {{ქვა|ква|камень}}. По форме похожа на {{ე|э}}.",
+    "lookalikes": [
+      "ე"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/vin.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-zen",
+    "letter": "ზ",
+    "name": "zen",
+    "ipa": "/z/",
+    "soundEn": "z",
+    "soundRu": "з",
+    "examples": [
+      {
+        "text": "ზღვა",
+        "ipa": "/zɣvɑ/",
+        "soundRu": "згхва",
+        "en": "sea",
+        "ru": "море"
+      }
+    ],
+    "context": "Звук «з». Не путайте со звуком {{ძ|дз}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/zen.mp3",
+    "verified": false
+  },
+  {
+    "id": "letter-tan",
+    "letter": "თ",
+    "name": "tan",
+    "ipa": "/tʰ/",
+    "soundEn": "t (with a puff of air)",
+    "soundRu": "т",
+    "examples": [
+      {
+        "text": "თბილისი",
+        "ipa": "/tʰbilisi/",
+        "soundRu": "тби́-ли-си",
+        "en": "Tbilisi",
+        "ru": "Тбилиси"
+      }
+    ],
+    "context": "Звук «т» с лёгким выдохом (придыханием). В грузинском три разных «т»: {{დ|д}}, {{თ|т}} и абруптивное {{ტ|т'}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/tan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-in",
+    "letter": "ი",
+    "name": "in",
+    "ipa": "/i/",
+    "soundEn": "ee (as in 'see')",
+    "soundRu": "и",
+    "examples": [
+      {
+        "text": "იქ",
+        "ipa": "/ikʰ/",
+        "soundRu": "ик",
+        "en": "there",
+        "ru": "там"
+      }
+    ],
+    "context": "Звук «и». Согласные перед ним не смягчаются так сильно, как в русском.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/in.mp3",
+    "verified": false
+  },
+  {
+    "id": "letter-k-an",
     "letter": "კ",
     "name": "k'an",
     "ipa": "/kʼ/",
@@ -95,11 +246,208 @@
     "categories": [
       "alphabet"
     ],
-    "audio": "audio/ka/letters/kan.mp3",
+    "audio": "audio/ka/letters/k-an.mp3",
     "verified": false
   },
   {
-    "id": "letter-tar",
+    "id": "letter-las",
+    "letter": "ლ",
+    "name": "las",
+    "ipa": "/l/",
+    "soundEn": "l",
+    "soundRu": "л",
+    "examples": [
+      {
+        "text": "ლამაზი",
+        "ipa": "/lɑmɑzi/",
+        "soundRu": "ла́-ма-зи",
+        "en": "beautiful",
+        "ru": "красивый"
+      }
+    ],
+    "context": "Звук «л». Перед {{ა|а}}, {{ო|о}}, {{უ|у}} он твёрдый, перед {{ე|э}} и {{ი|и}} — мягче.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/las.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-man",
+    "letter": "მ",
+    "name": "man",
+    "ipa": "/m/",
+    "soundEn": "m",
+    "soundRu": "м",
+    "examples": [
+      {
+        "text": "მადლობა",
+        "ipa": "/mɑdlɔbɑ/",
+        "soundRu": "ма́д-ло-ба",
+        "en": "thank you",
+        "ru": "спасибо"
+      }
+    ],
+    "context": "Звук «м». По форме похожа на {{შ|ш}} — сравните их рядом.",
+    "lookalikes": [
+      "შ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/man.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-nar",
+    "letter": "ნ",
+    "name": "nar",
+    "ipa": "/n/",
+    "soundEn": "n",
+    "soundRu": "н",
+    "examples": [
+      {
+        "text": "ნახვამდის",
+        "ipa": "/nɑχvɑmdis/",
+        "soundRu": "на́х-вам-дис",
+        "en": "goodbye",
+        "ru": "до свидания"
+      }
+    ],
+    "context": "Звук «н».",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/nar.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-on",
+    "letter": "ო",
+    "name": "on",
+    "ipa": "/ɔ/",
+    "soundEn": "o (as in 'more')",
+    "soundRu": "о",
+    "examples": [
+      {
+        "text": "ორი",
+        "ipa": "/ɔri/",
+        "soundRu": "о́-ри",
+        "en": "two",
+        "ru": "два"
+      }
+    ],
+    "context": "Звук «о». Всегда «о», даже без ударения: в отличие от русского, он не превращается в «а». По форме похожа на {{ა|а}}.",
+    "lookalikes": [
+      "ა"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/on.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-p-ar",
+    "letter": "პ",
+    "name": "p'ar",
+    "ipa": "/pʼ/",
+    "soundEn": "p' (popped, no puff of air)",
+    "soundRu": "п'",
+    "examples": [
+      {
+        "text": "პური",
+        "ipa": "/pʼuri/",
+        "soundRu": "п'у́-ри",
+        "en": "bread",
+        "ru": "хлеб"
+      }
+    ],
+    "context": "Абруптивный «п»: сомкните губы, задержите дыхание и произнесите «п» коротким щелчком, без выдоха. Сравните: {{ფ|п}} — «п» с придыханием, {{ბ|б}} — «б». Пара для тренировки: {{პური|п'у́-ри|хлеб}} и {{ფული|пу́-ли|деньги}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/p-ar.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-zhan",
+    "letter": "ჟ",
+    "name": "zhan",
+    "ipa": "/ʒ/",
+    "soundEn": "zh (as in 'measure')",
+    "soundRu": "ж",
+    "examples": [
+      {
+        "text": "ჟურნალი",
+        "ipa": "/ʒurnɑli/",
+        "soundRu": "жу́р-на-ли",
+        "en": "magazine",
+        "ru": "журнал"
+      }
+    ],
+    "context": "Звук «ж», чуть мягче русского. Встречается нечасто.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/zhan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-rae",
+    "letter": "რ",
+    "name": "rae",
+    "ipa": "/r/",
+    "soundEn": "r (rolled)",
+    "soundRu": "р",
+    "examples": [
+      {
+        "text": "რა",
+        "ipa": "/rɑ/",
+        "soundRu": "ра",
+        "en": "what",
+        "ru": "что"
+      }
+    ],
+    "context": "Звук «р», как в русском.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/rae.mp3",
+    "verified": false
+  },
+  {
+    "id": "letter-san",
+    "letter": "ს",
+    "name": "san",
+    "ipa": "/s/",
+    "soundEn": "s",
+    "soundRu": "с",
+    "examples": [
+      {
+        "text": "სახლი",
+        "ipa": "/sɑχli/",
+        "soundRu": "са́х-ли",
+        "en": "house",
+        "ru": "дом"
+      }
+    ],
+    "context": "Звук «с».",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/san.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-t-ar",
     "letter": "ტ",
     "name": "t'ar",
     "ipa": "/tʼ/",
@@ -109,7 +457,7 @@
       {
         "text": "ტელეფონი",
         "ipa": "/tʼɛlɛpʰɔni/",
-        "soundRu": "т'э-лэ-фо́-ни",
+        "soundRu": "т'э́-лэ-по-ни",
         "en": "telephone",
         "ru": "телефон"
       }
@@ -119,8 +467,80 @@
     "categories": [
       "alphabet"
     ],
-    "audio": "audio/ka/letters/tar.mp3",
+    "audio": "audio/ka/letters/t-ar.mp3",
     "verified": false
+  },
+  {
+    "id": "letter-un",
+    "letter": "უ",
+    "name": "un",
+    "ipa": "/u/",
+    "soundEn": "oo (as in 'moon')",
+    "soundRu": "у",
+    "examples": [
+      {
+        "text": "უკაცრავად",
+        "ipa": "/ukʼɑt͡sʰrɑvɑd/",
+        "soundRu": "у-к'ац-ра́-вад",
+        "en": "excuse me",
+        "ru": "извините"
+      }
+    ],
+    "context": "Звук «у».",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/un.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-par",
+    "letter": "ფ",
+    "name": "par",
+    "ipa": "/pʰ/",
+    "soundEn": "p (with a puff of air)",
+    "soundRu": "п",
+    "examples": [
+      {
+        "text": "ფული",
+        "ipa": "/pʰuli/",
+        "soundRu": "пу́-ли",
+        "en": "money",
+        "ru": "деньги"
+      }
+    ],
+    "context": "Звук «п» с лёгким выдохом (придыханием). Это не «ф»! В грузинском три разных «п»: {{ბ|б}}, {{ფ|п}} и абруптивное {{პ|п'}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/par.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-kan",
+    "letter": "ქ",
+    "name": "kan",
+    "ipa": "/kʰ/",
+    "soundEn": "k (with a puff of air)",
+    "soundRu": "к",
+    "examples": [
+      {
+        "text": "ქალაქი",
+        "ipa": "/kʰɑlɑkʰi/",
+        "soundRu": "ка́-ла-ки",
+        "en": "city",
+        "ru": "город"
+      }
+    ],
+    "context": "Звук «к» с лёгким выдохом (придыханием). В грузинском три разных «к»: {{გ|г}}, {{ქ|к}} и абруптивное {{კ|к'}}. Пара для тренировки: {{ქარი|ка́-ри|ветер}} и {{კარი|к'а́-ри|дверь}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/kan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
   },
   {
     "id": "letter-ghan",
@@ -148,5 +568,253 @@
     ],
     "audio": "audio/ka/letters/ghan.mp3",
     "verified": false
+  },
+  {
+    "id": "letter-q-ar",
+    "letter": "ყ",
+    "name": "q'ar",
+    "ipa": "/qʼ/",
+    "soundEn": "q' (a deep click in the throat)",
+    "soundRu": "къ",
+    "examples": [
+      {
+        "text": "ყავა",
+        "ipa": "/qʼɑvɑ/",
+        "soundRu": "къа́-ва",
+        "en": "coffee",
+        "ru": "кофе"
+      }
+    ],
+    "context": "Глубокий гортанный абруптивный звук: «к», произнесённый в самой глубине горла, с задержкой дыхания и щелчком, без выдоха. В русском такого звука нет; приблизительно — «къ». Ещё пример: {{ყველი|къвэ́-ли|сыр}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/q-ar.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-shin",
+    "letter": "შ",
+    "name": "shin",
+    "ipa": "/ʃ/",
+    "soundEn": "sh",
+    "soundRu": "ш",
+    "examples": [
+      {
+        "text": "შაქარი",
+        "ipa": "/ʃɑkʰɑri/",
+        "soundRu": "ша́-ка-ри",
+        "en": "sugar",
+        "ru": "сахар"
+      }
+    ],
+    "context": "Звук «ш», мягче русского. По форме похожа на {{მ|м}} — сравните их рядом.",
+    "lookalikes": [
+      "მ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/shin.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-chin",
+    "letter": "ჩ",
+    "name": "chin",
+    "ipa": "/t͡ʃʰ/",
+    "soundEn": "ch (with a puff of air)",
+    "soundRu": "ч",
+    "examples": [
+      {
+        "text": "ჩაი",
+        "ipa": "/t͡ʃʰɑi/",
+        "soundRu": "ча́-и",
+        "en": "tea",
+        "ru": "чай"
+      }
+    ],
+    "context": "Звук «ч» с лёгким выдохом, твёрже русского «ч». В грузинском три разных «ч»: {{ჯ|дж}}, {{ჩ|ч}} и абруптивное {{ჭ|ч'}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/chin.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-tsan",
+    "letter": "ც",
+    "name": "tsan",
+    "ipa": "/t͡sʰ/",
+    "soundEn": "ts (with a puff of air)",
+    "soundRu": "ц",
+    "examples": [
+      {
+        "text": "ცივი",
+        "ipa": "/t͡sʰivi/",
+        "soundRu": "ци́-ви",
+        "en": "cold",
+        "ru": "холодный"
+      }
+    ],
+    "context": "Звук «ц» с лёгким выдохом. В грузинском три разных «ц»: {{ძ|дз}}, {{ც|ц}} и абруптивное {{წ|ц'}}. По форме похожа на {{ბ|б}}.",
+    "lookalikes": [
+      "ბ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/tsan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-dzil",
+    "letter": "ძ",
+    "name": "dzil",
+    "ipa": "/d͡z/",
+    "soundEn": "dz",
+    "soundRu": "дз",
+    "examples": [
+      {
+        "text": "ძაღლი",
+        "ipa": "/d͡zɑɣli/",
+        "soundRu": "дза́гх-ли",
+        "en": "dog",
+        "ru": "собака"
+      }
+    ],
+    "context": "Звонкое «дз» — это один звук, а не «д» плюс «з».",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/dzil.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-ts-il",
+    "letter": "წ",
+    "name": "ts'il",
+    "ipa": "/t͡sʼ/",
+    "soundEn": "ts' (popped, no puff of air)",
+    "soundRu": "ц'",
+    "examples": [
+      {
+        "text": "წყალი",
+        "ipa": "/t͡sʼqʼɑli/",
+        "soundRu": "ц'къа́-ли",
+        "en": "water",
+        "ru": "вода"
+      }
+    ],
+    "context": "Абруптивное «ц»: задержите дыхание и произнесите «ц» коротким щелчком, без выдоха. В шрифтах с засечками {{წ|ц'}} выглядит немного иначе — это та же буква.",
+    "printVariant": true,
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/ts-il.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-ch-ar",
+    "letter": "ჭ",
+    "name": "ch'ar",
+    "ipa": "/t͡ʃʼ/",
+    "soundEn": "ch' (popped, no puff of air)",
+    "soundRu": "ч'",
+    "examples": [
+      {
+        "text": "ჭიქა",
+        "ipa": "/t͡ʃʼikʰɑ/",
+        "soundRu": "ч'и́-ка",
+        "en": "glass (for drinking)",
+        "ru": "стакан"
+      }
+    ],
+    "context": "Абруптивное «ч»: задержите дыхание и произнесите «ч» коротким щелчком, без выдоха.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/ch-ar.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-khan",
+    "letter": "ხ",
+    "name": "khan",
+    "ipa": "/χ/",
+    "soundEn": "kh (as in Scottish 'loch')",
+    "soundRu": "х",
+    "examples": [
+      {
+        "text": "ხაჭაპური",
+        "ipa": "/χɑt͡ʃʼɑpʰuri/",
+        "soundRu": "ха́-ч'а-пу-ри",
+        "en": "khachapuri (cheese bread)",
+        "ru": "хачапури"
+      }
+    ],
+    "context": "Жёсткое «х», как в русском, но глубже в горле. В слове-примере есть и абруптивное {{ჭ|ч'}}, и придыхательное {{ფ|п}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/khan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-jan",
+    "letter": "ჯ",
+    "name": "jan",
+    "ipa": "/d͡ʒ/",
+    "soundEn": "j (as in 'jam')",
+    "soundRu": "дж",
+    "examples": [
+      {
+        "text": "ჯიბე",
+        "ipa": "/d͡ʒibɛ/",
+        "soundRu": "джи́-бэ",
+        "en": "pocket",
+        "ru": "карман"
+      }
+    ],
+    "context": "Звонкое «дж» — это один звук, как в английском {{en:jam}}. В шрифтах с засечками {{ჯ|дж}} выглядит немного иначе — это та же буква.",
+    "printVariant": true,
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/jan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "letter-hae",
+    "letter": "ჰ",
+    "name": "hae",
+    "ipa": "/h/",
+    "soundEn": "h (as in 'hello')",
+    "soundRu": "һ (лёгкое х)",
+    "examples": [
+      {
+        "text": "ჰაერი",
+        "ipa": "/hɑɛri/",
+        "soundRu": "һа́-э-ри",
+        "en": "air",
+        "ru": "воздух"
+      }
+    ],
+    "context": "Лёгкое «h» — просто выдох, как в английском {{en:hello}}, а не жёсткое русское «х». Сравните с {{ხ|х}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/ka/letters/hae.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примера оно поставлено на первый слог — проверить."
   }
 ]
