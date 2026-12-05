@@ -4,6 +4,7 @@ import { getDeck, getMenu, learnFirstCards } from './decks';
 import { formsOf, glyphFor, letterForms } from './georgian';
 import { makeQuestion, makeRound, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
+import { parseRich, plainRich } from './rich';
 import type { Card, WordCard } from './types';
 import { isVisible, mainVariantFor, resolveWord, shownVariantsFor } from './variants';
 
@@ -154,6 +155,28 @@ describe('quiz', () => {
     expect(quizTypesFor(configs.en)).toEqual(['definition-word', 'word-definition']);
     expect(quizTypesFor(configs.es)).toContain('variant-word');
     expect(quizTypesFor(configs.fr)).not.toContain('variant-word');
+  });
+});
+
+describe('foreign words in notes', () => {
+  it('reads {{word|reading|meaning}}, {{letter|reading}} and {{en:…}}', () => {
+    const parts = parseRich('Ответ: {{გაგიმარჯოს|га-ги-мар-джо́с|победы тебе}}. Не путайте с {{ღ|гх}}, как {{en:th}}.');
+    expect(parts.filter((p) => p.kind === 'mention')).toEqual([
+      { kind: 'mention', text: 'გაგიმარჯოს', reading: 'га-ги-мар-джо́с', meaning: 'победы тебе' },
+      { kind: 'mention', text: 'ღ', reading: 'гх', meaning: undefined },
+    ]);
+    expect(parts.find((p) => p.kind === 'english')?.text).toBe('th');
+    expect(plainRich('a {{b|c|d}} e')).toBe('a b e');
+  });
+
+  it('quiz options in the language being learned carry their reading and meaning', async () => {
+    const ka = await loadLanguage('ka');
+    const words = ka.sections.words!.cards;
+    const q = makeQuestion(ka.byId.get('gamarjoba')!, {
+      pool: words, wider: words, enabled: (t) => t === 'meaning-text', variants: null, variantInfo: {}, audio: () => undefined, rng: seededRandom(1),
+    })!;
+    for (const o of q.options) expect(o.reveal, o.label).toMatch(/ · /);
+    expect(q.options[q.correct].reveal).toBe('га-мар-джо́-ба · Здравствуйте');
   });
 });
 

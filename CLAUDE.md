@@ -21,6 +21,10 @@
 - Accuracy of foreign-language content matters more than speed. Never invent words.
 - Mark every new card `"verified": false`. Note any doubt in the data.
 - Keep the pronunciation spelling conventions from each language file consistent.
+- **Every word in the language being learned comes with how to read it and what it means**, wherever
+  it appears, including inside Russian notes (`context`, `rule`, `notes`, `doubt`, `exceptions`).
+  Write it as `{{word|reading|meaning}}`, or `{{letter|reading}}` for a single letter or sound.
+  Word-by-word lists and examples need `soundRu`. `npm run check-data` enforces this (§11 of the plan).
 
 ## Secrets
 - API keys (audio generation) go only in `.env`, which must be listed in `.gitignore`. Never commit keys.

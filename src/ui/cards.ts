@@ -3,6 +3,7 @@ import type { Card, EnglishCard, LangConfig, LetterCard, ReadingCard, WordCard }
 import type { VariantChoice } from '../storage';
 import { FORM_LABELS, formsOf, glyphFor, type LetterForm } from '../georgian';
 import { mainVariantFor, resolveExample, resolveWord, sameWord, shownVariantsFor, type ResolvedWord } from '../variants';
+import { parseRich } from '../rich';
 import { audioButton } from './audio';
 import { h, type Child } from './dom';
 
@@ -40,6 +41,22 @@ function pron(ipa?: string, soundEn?: string, soundRu?: string): HTMLElement | n
     soundRu && h('span', { lang: 'ru' }, chip('RU', soundRu)));
 }
 
+/**
+ * A note in Russian. Foreign words in it ({{word|reading|meaning}}) are shown in the language's
+ * font, followed by how to read them and what they mean.
+ */
+export function rich(text: string | undefined, lang: string, cls?: string): HTMLElement | null {
+  if (!text) return null;
+  return h('p', { class: cls, lang: 'ru' }, parseRich(text).map((p) => {
+    if (p.kind === 'text') return p.text;
+    if (p.kind === 'english') return h('span', { lang: 'en' }, p.text);
+    return h('span', { class: 'mention' },
+      h('span', { class: 'mention-text', lang }, p.text),
+      ' ',
+      h('span', { class: 'mention-gloss' }, '(', h('span', { class: 'mention-reading' }, p.reading), p.meaning && ` · ${p.meaning}`, ')'));
+  }));
+}
+
 function detail(label: string, ...content: Child[]): HTMLElement {
   return h('section', { class: 'detail' }, h('h3', null, label), ...content);
 }
@@ -48,7 +65,7 @@ function footer(card: Card): HTMLElement | null {
   if (card.verified && !card.doubt) return null;
   return h('footer', { class: 'card-foot' },
     !card.verified && h('span', { class: 'unverified', title: 'Not yet checked by a native speaker' }, 'Not yet checked by a native speaker'),
-    card.doubt && h('p', { class: 'doubt', lang: 'ru' }, card.doubt));
+    rich(card.doubt, card.lang, 'doubt'));
 }
 
 /** Wraps every occurrence of the pattern (e.g. "rz / ż") in <mark>. */
@@ -81,7 +98,7 @@ function variantBlock(card: WordCard, ctx: CardCtx, main: ResolvedWord): HTMLEle
       const details = h('div', { class: 'variant-details', hidden: true },
         r.ipa && chip(null, r.ipa, 'ipa'),
         r.soundRu && h('span', { lang: 'ru' }, chip('RU', r.soundRu)),
-        r.notes && h('p', { class: 'note', lang: 'ru' }, r.notes));
+        rich(r.notes, card.lang, 'note'));
       const differs = r.text !== main.text;
       return h(
         'div',
@@ -120,13 +137,13 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
       h('div', { class: 'headword' }, target(card, w.text, 'target big'), genderBadge(w.gender)),
       pron(w.ipa, w.soundEn, w.soundRu),
       h('div', { class: 'meaning' }, h('div', { class: 'en' }, w.en), h('div', { class: 'ru', lang: 'ru' }, w.ru))),
-    w.notes && h('p', { class: 'note center', lang: 'ru' }, w.notes),
+    rich(w.notes, card.lang, 'note center'),
     variantBlock(card, ctx, w),
     w.breakdown?.length &&
       detail('Word by word', h('ul', { class: 'breakdown' }, w.breakdown.map((b) =>
-        h('li', null, target(card, b.text, 'target small'), h('span', null, b.en), h('span', { class: 'ru', lang: 'ru' }, b.ru))))),
-    w.example && detail('Example', target(card, w.example.text, 'target small'), h('p', null, w.example.en), h('p', { class: 'ru', lang: 'ru' }, w.example.ru)),
-    w.context && detail('Usage', h('p', { lang: 'ru' }, w.context)),
+        h('li', null, target(card, b.text, 'target small'), b.soundRu && h('span', { class: 'reading-inline', lang: 'ru' }, b.soundRu), h('span', null, b.en), h('span', { class: 'ru', lang: 'ru' }, b.ru))))),
+    w.example && detail('Example', target(card, w.example.text, 'target small'), w.example.soundRu && h('p', { class: 'reading-inline', lang: 'ru' }, w.example.soundRu), h('p', null, w.example.en), h('p', { class: 'ru', lang: 'ru' }, w.example.ru)),
+    w.context && detail('Usage', rich(w.context, card.lang)),
     footer(card),
   );
 }
@@ -169,8 +186,8 @@ function letterFull(card: LetterCard): HTMLElement {
       hasChurch && h('p', { class: 'hint' }, 'The church scripts are still seen on churches, icons and monuments.')),
     card.examples.length > 0 &&
       detail('Example', h('ul', { class: 'examples' }, card.examples.map((e) =>
-        h('li', null, target(card, e.text, 'target small'), e.ipa && h('span', { class: 'ipa-inline' }, e.ipa), h('span', null, e.en), h('span', { class: 'ru', lang: 'ru' }, e.ru))))),
-    card.context && detail('Notes', h('p', { lang: 'ru' }, card.context)),
+        h('li', null, target(card, e.text, 'target small'), e.ipa && h('span', { class: 'ipa-inline' }, e.ipa), e.soundRu && h('span', { class: 'reading-inline', lang: 'ru' }, e.soundRu), h('span', null, e.en), h('span', { class: 'ru', lang: 'ru' }, e.ru))))),
+    card.context && detail('Notes', rich(card.context, card.lang)),
     footer(card),
   );
 }
@@ -188,7 +205,7 @@ function readingFull(card: ReadingCard, ctx: CardCtx): HTMLElement {
       card.pattern && target(card, card.pattern, 'target big pattern'),
       h('h2', { class: 'reading-title' }, card.title),
       pron(card.ipa && card.ipa !== '—' ? card.ipa : undefined, card.soundEn, card.soundRu)),
-    detail('Rule', h('p', { lang: 'ru' }, card.rule)),
+    detail('Rule', rich(card.rule, card.lang)),
     detail(
       'Examples',
       h('ul', { class: 'examples reading-examples' }, card.examples.map((e) => {
@@ -207,7 +224,7 @@ function readingFull(card: ReadingCard, ctx: CardCtx): HTMLElement {
         );
       })),
     ),
-    card.exceptions?.length && detail('Exceptions', h('p', { class: 'exceptions', lang: card.lang }, card.exceptions.join(' · '))),
+    card.exceptions?.length && detail('Exceptions', h('div', { class: 'exceptions' }, card.exceptions.map((e) => rich(e, card.lang)))),
     footer(card),
   );
 }
@@ -305,7 +322,7 @@ export function cardSummary(card: Card, ctx: CardCtx): { text: string; sub: stri
   switch (card.kind) {
     case 'word': {
       const w = resolveWord(card, mainVariantFor(card, ctx.variants));
-      return { text: w.text, sub: w.en };
+      return { text: w.text, sub: [w.soundRu, w.en].filter(Boolean).join(' · ') };
     }
     case 'letter': return { text: card.letter, sub: `${card.name} · ${card.soundEn}` };
     case 'reading': return { text: card.pattern ?? '📘', sub: card.title };

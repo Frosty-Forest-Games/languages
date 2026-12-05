@@ -177,7 +177,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     const all = deck.cards;
     const cards = ordered();
     const archivedHere = all.filter((c) => ctx.archived.has(c.id)).length;
-    const status = h('p', { class: 'deck-status' }, `${cards.length} cards${archivedHere ? ` · ${archivedHere} archived` : ''}`);
+    const status = h('p', { class: 'deck-status' }, `${cards.length} ${cards.length === 1 ? 'card' : 'cards'}${archivedHere ? ` · ${archivedHere} archived` : ''}`);
 
     if (!all.length) return [h('div', { class: 'stage empty-state' }, h('p', null, 'No cards here yet.'))];
     if (!cards.length) {
@@ -330,7 +330,8 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
           h('span', { class: 'opt-key', 'aria-hidden': 'true' }, answered && k === q.correct ? icon('check', 16) : answered && k === picked ? icon('close', 16) : 'ABCD'[k]),
           h('span', { class: 'opt-text' },
             h('span', { class: o.form ? `glyph small form-${o.form}` : o.target ? 'target small' : '', lang: o.target || o.form ? lang : undefined }, o.label),
-            o.sub && h('span', { class: 'option-sub' }, o.sub))))),
+            o.sub && h('span', { class: 'option-sub' }, o.sub),
+            answered && o.reveal && h('span', { class: 'option-reveal', lang: 'ru' }, o.reveal))))),
         answered && h('div', { class: 'quiz-reveal' }, renderFull(q.card, ctx))),
       h('div', { class: 'controls' },
         answered

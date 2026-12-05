@@ -548,7 +548,14 @@ h1, h2, h3, p, figure { margin: 0; }
 .detail h3 { font-size: 0.8rem; font-weight: 700; color: var(--accent); letter-spacing: 0.01em; }
 .detail p { line-height: 1.5; }
 .breakdown, .examples { list-style: none; margin: 0; padding: 0; }
-.breakdown li { display: grid; grid-template-columns: minmax(0, auto) 1fr 1fr; gap: 12px; align-items: baseline; padding: 5px 0; }
+.breakdown li { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.breakdown li:last-child { border-bottom: none; }
+.reading-inline { color: var(--muted); font-size: 0.95rem; }
+
+/* A foreign word inside a Russian note: the word, then (reading · meaning). */
+.mention-text { font-weight: 650; color: var(--text); }
+.mention-gloss { color: var(--muted); font-size: 0.92em; }
+.mention-reading { font-weight: 500; }
 .examples li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .examples li:last-child { border-bottom: none; padding-bottom: 0; }
 .reading-examples li { display: grid; gap: 3px; }
@@ -567,7 +574,7 @@ mark {
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
-.exceptions { font-weight: 600; }
+.exceptions { display: flex; flex-direction: column; gap: 4px; }
 .definition { font-size: 1.12rem; line-height: 1.5; max-width: 34ch; }
 .tags { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
 .tags.left { justify-content: flex-start; }
@@ -663,6 +670,7 @@ mark {
 .option.correct .opt-key { background: var(--correct); color: #fff; }
 .option.wrong { background: color-mix(in oklab, var(--wrong) 10%, var(--surface)); box-shadow: 0 0 0 2px var(--wrong); }
 .option.wrong .opt-key { background: var(--wrong); color: #fff; }
+.option-reveal { display: block; margin-top: 2px; font-size: 0.84rem; font-weight: 500; color: var(--muted); }
 .option-sub { font-size: 0.84rem; color: var(--muted); font-family: var(--font-ipa); }
 .quiz-reveal { margin-top: 8px; }
 

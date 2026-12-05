@@ -83,6 +83,8 @@ export type AudioRef = string | Record<string, string>;
 
 export interface TextWithMeaning {
   text: string;
+  /** How to read it (Russian sound-alike). Required for breakdown words and examples. */
+  soundRu?: string;
   en: string;
   ru: string;
 }
@@ -120,7 +122,6 @@ export interface RawWordCard extends CardCommon, Partial<WordFields> {
 
 export interface LetterExample extends TextWithMeaning {
   ipa?: string;
-  soundRu?: string;
 }
 
 export interface RawLetterCard extends CardCommon {

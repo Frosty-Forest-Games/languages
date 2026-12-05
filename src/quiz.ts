@@ -1,6 +1,6 @@
 // Quiz questions: 4 options, wrong answers taken from the same deck where possible
 // and preferring cards from the same category (or look-alike letters).
-import type { Card, EnglishCard, LangConfig, LetterCard, ReadingCard, WordCard } from './types';
+import type { Card, EnglishCard, LangConfig, LetterCard, ReadingCard, ReadingExample, WordCard } from './types';
 import type { VariantChoice } from './storage';
 import { formsOf, glyphFor, type LetterForm } from './georgian';
 import { pick, shuffle } from './random';
@@ -63,6 +63,8 @@ export interface Option {
   /** Georgian letter form to draw the label with. */
   form?: LetterForm;
   sub?: string;
+  /** Shown after answering, for options in the language being learned: how to read it and what it means. */
+  reveal?: string;
 }
 
 export interface Question {
@@ -95,21 +97,21 @@ const norm = (s: string) => s.trim().toLowerCase();
 function distractors(
   card: Card,
   env: QuizEnv,
-  value: (c: Card) => string | undefined,
+  value: (c: Card) => Option | undefined,
   correct: string,
   n = 3,
   extraScore: (c: Card) => number = () => 0,
-): string[] {
+): Option[] {
   const seen = new Set([norm(correct)]);
-  const out: string[] = [];
+  const out: Option[] = [];
   for (const group of [env.pool, env.wider]) {
     const ranked = shuffle(group.filter((c) => c !== card && c.kind === card.kind), env.rng)
       .map((c) => ({ c, s: c.categories.filter((x) => card.categories.includes(x)).length + extraScore(c) }))
       .sort((a, b) => b.s - a.s);
     for (const { c } of ranked) {
       const v = value(c);
-      if (!v || seen.has(norm(v))) continue;
-      seen.add(norm(v));
+      if (!v?.label || seen.has(norm(v.label))) continue;
+      seen.add(norm(v.label));
       out.push(v);
       if (out.length === n) return out;
     }
@@ -125,9 +127,13 @@ function build(card: Card, type: QuizType, prompt: Prompt, right: Option, wrong:
 
 // ---------- Word / phrase cards ----------
 
-function mainText(card: Card, env: QuizEnv): string | undefined {
+const glossOf = (r: { soundRu?: string; ru?: string }) => [r.soundRu, r.ru].filter(Boolean).join(' · ') || undefined;
+
+/** A card's word as a quiz option (in the given variant, or the main one), with its reading and meaning for after answering. */
+function wordOption(card: Card, env: QuizEnv, target: boolean, variant?: string): Option | undefined {
   if (card.kind !== 'word') return undefined;
-  return resolveWord(card, mainVariantFor(card, env.variants)).text || undefined;
+  const r = resolveWord(card, variant ?? mainVariantFor(card, env.variants));
+  return r.text ? { label: r.text, target, reveal: glossOf(r) } : undefined;
 }
 
 function wordQuestion(card: WordCard, type: QuizType, env: QuizEnv): Question | null {
@@ -136,18 +142,18 @@ function wordQuestion(card: WordCard, type: QuizType, env: QuizEnv): Question | 
   const target = card.lang === 'ka';
   switch (type) {
     case 'text-meaning': {
-      const wrong = distractors(card, env, (c) => (c.kind === 'word' ? c.en : undefined), w.en);
-      return build(card, type, { kind: 'text', text: w.text, target, hint: 'What does it mean?' }, { label: w.en }, wrong.map((label) => ({ label })), env);
+      const wrong = distractors(card, env, (c) => (c.kind === 'word' && c.en ? { label: c.en } : undefined), w.en);
+      return build(card, type, { kind: 'text', text: w.text, target, hint: 'What does it mean?' }, { label: w.en }, wrong, env);
     }
     case 'meaning-text': {
-      const wrong = distractors(card, env, (c) => mainText(c, env), w.text);
-      return build(card, type, { kind: 'text', text: w.en, target: false, hint: 'How do you say it?', sub: w.ru }, { label: w.text, target }, wrong.map((label) => ({ label, target })), env);
+      const wrong = distractors(card, env, (c) => wordOption(c, env, target), w.text);
+      return build(card, type, { kind: 'text', text: w.en, target: false, hint: 'How do you say it?', sub: w.ru }, wordOption(card, env, target)!, wrong, env);
     }
     case 'listen-text': {
       const src = env.audio(w.audio);
       if (!src) return null;
-      const wrong = distractors(card, env, (c) => mainText(c, env), w.text);
-      return build(card, type, { kind: 'audio', src, hint: 'Which word do you hear?' }, { label: w.text, target }, wrong.map((label) => ({ label, target })), env);
+      const wrong = distractors(card, env, (c) => wordOption(c, env, target), w.text);
+      return build(card, type, { kind: 'audio', src, hint: 'Which word do you hear?' }, wordOption(card, env, target)!, wrong, env);
     }
     case 'variant-word': {
       if (!env.variants || env.variants.show.length < 2) return null;
@@ -160,16 +166,18 @@ function wordQuestion(card: WordCard, type: QuizType, env: QuizEnv): Question | 
       const v = pick(others, env.rng);
       const right = resolveWord(card, v).text;
       // Best wrong answers: this concept's word in the other variants; then other cards in that variant.
-      const sameConcept = [...texts].filter((t) => norm(t) !== norm(right));
-      const more = distractors(card, env, (c) => (c.kind === 'word' ? resolveWord(c, v).text : undefined), right, 3);
-      const wrong = [...new Set([...sameConcept, ...more])].slice(0, 3);
+      const sameConcept = all.map((x) => wordOption(card, env, target, x)!).filter((o, i, list) =>
+        norm(o.label) !== norm(right) && list.findIndex((p) => norm(p.label) === norm(o.label)) === i);
+      const more = distractors(card, env, (c) => wordOption(c, env, target, v), right, 3)
+        .filter((o) => !sameConcept.some((p) => norm(p.label) === norm(o.label)));
+      const wrong = [...sameConcept, ...more].slice(0, 3);
       const info = env.variantInfo[v];
       return build(
         card,
         type,
         { kind: 'text', text: `How do you say “${w.en}” in ${info.flag} ${info.name}?`, target: false, hint: 'Pick the word' },
-        { label: right },
-        wrong.map((label) => ({ label })),
+        wordOption(card, env, target, v)!,
+        wrong,
         env,
       );
     }
@@ -195,27 +203,32 @@ const CHURCH_SCRIPTS: LetterForm[] = ['asomtavruli', 'nuskhuri'];
 function letterQuestion(card: LetterCard, type: QuizType, env: QuizEnv): Question | null {
   const lookalike = (c: Card) => (c.kind === 'letter' && card.lookalikes?.includes(c.letter) ? 5 : 0);
   const sound = (c: Card) => (c.kind === 'letter' ? `${c.name} · ${c.soundRu}` : undefined);
+  const soundOption = (c: Card): Option | undefined => (c.kind === 'letter' ? { label: sound(c)! } : undefined);
+  const letterOption = (c: Card, form?: LetterForm): Option | undefined => (c.kind === 'letter'
+    ? { label: form ? glyphFor(c.letter, form) : c.letter, form, target: !form, reveal: form ? `${c.letter} · ${sound(c)}` : sound(c) }
+    : undefined);
   switch (type) {
     case 'glyph-sound': {
       const form = pick(formsOf(card).filter((f) => f !== 'handwritten'), env.rng);
-      const wrong = distractors(card, env, sound, sound(card)!, 3, lookalike);
-      return build(card, type, { kind: 'glyph', letter: card.letter, form, hint: 'Which letter is this?' }, { label: sound(card)! }, wrong.map((label) => ({ label })), env);
+      const wrong = distractors(card, env, soundOption, sound(card)!, 3, lookalike);
+      return build(card, type, { kind: 'glyph', letter: card.letter, form, hint: 'Which letter is this?' }, soundOption(card)!, wrong, env);
     }
     case 'listen-letter': {
       const src = env.audio(card.audio);
       if (!src) return null;
-      const wrong = distractors(card, env, (c) => (c.kind === 'letter' ? c.letter : undefined), card.letter, 3, lookalike);
-      return build(card, type, { kind: 'audio', src, hint: 'Which letter do you hear?' }, { label: card.letter, target: true }, wrong.map((label) => ({ label, target: true })), env);
+      const wrong = distractors(card, env, (c) => letterOption(c), card.letter, 3, lookalike);
+      return build(card, type, { kind: 'audio', src, hint: 'Which letter do you hear?' }, letterOption(card)!, wrong, env);
     }
     case 'same-letter': {
       const form = pick(CHURCH_SCRIPTS, env.rng);
-      const wrong = distractors(card, env, (c) => (c.kind === 'letter' ? c.letter : undefined), card.letter, 3, lookalike);
+      const right = letterOption(card, form)!;
+      const wrong = distractors(card, env, (c) => letterOption(c, form), right.label, 3, lookalike);
       return build(
         card,
         type,
         { kind: 'glyph', letter: card.letter, form: 'modern', hint: 'Which is the same letter in the church script?' },
-        { label: glyphFor(card.letter, form), form },
-        wrong.map((l) => ({ label: glyphFor(l, form), form })),
+        right,
+        wrong,
         env,
       );
     }
@@ -237,25 +250,31 @@ function readingQuestion(card: ReadingCard, type: QuizType, env: QuizEnv): Quest
   const r = resolveExample(ex, main);
   const target = card.lang === 'ka';
   const otherExamples = (c: Card) => (c.kind === 'reading' && c !== card ? c.examples : []);
+  const exampleOption = (e: ReadingExample): Option => ({ label: e.text, target, reveal: glossOf({ soundRu: resolveExample(e, main).soundRu, ru: e.ru }) });
   switch (type) {
     case 'word-sound': {
       const wrong = distractors(card, env, (c) => {
         const e = otherExamples(c);
-        return e.length ? resolveExample(pick(e, env.rng), main).soundRu : undefined;
+        if (!e.length) return undefined;
+        const other = pick(e, env.rng);
+        return { label: resolveExample(other, main).soundRu, reveal: other.text };
       }, r.soundRu);
-      return build(card, type, { kind: 'text', text: ex.text, target, hint: 'How is it pronounced?' }, { label: r.soundRu, sub: r.ipa }, wrong.map((label) => ({ label })), env);
+      return build(card, type, { kind: 'text', text: ex.text, target, hint: 'How is it pronounced?' }, { label: r.soundRu, sub: r.ipa }, wrong, env);
     }
     case 'pattern-word': {
       const parts = patternParts(card.pattern);
       if (!parts.length) return null;
       const has = (t: string) => parts.some((p) => t.toLowerCase().includes(p));
-      const wrong = distractors(card, env, (c) => otherExamples(c).map((e) => e.text).find((t) => !has(t)), ex.text);
+      const wrong = distractors(card, env, (c) => {
+        const e = otherExamples(c).find((x) => !has(x.text));
+        return e && exampleOption(e);
+      }, ex.text);
       return build(
         card,
         type,
         { kind: 'text', text: card.pattern!, target, hint: 'Which word has this sound?', sub: card.ipa },
-        { label: ex.text, target },
-        wrong.map((label) => ({ label, target })),
+        exampleOption(ex),
+        wrong,
         env,
       );
     }
@@ -264,9 +283,9 @@ function readingQuestion(card: ReadingCard, type: QuizType, env: QuizEnv): Quest
       if (!src) return null;
       const wrong = distractors(card, env, (c) => {
         const e = otherExamples(c);
-        return e.length ? pick(e, env.rng).text : undefined;
+        return e.length ? exampleOption(pick(e, env.rng)) : undefined;
       }, ex.text);
-      return build(card, type, { kind: 'audio', src, hint: 'Which word do you hear?' }, { label: ex.text, target }, wrong.map((label) => ({ label, target })), env);
+      return build(card, type, { kind: 'audio', src, hint: 'Which word do you hear?' }, exampleOption(ex), wrong, env);
     }
     default:
       return null;
@@ -278,12 +297,12 @@ function readingQuestion(card: ReadingCard, type: QuizType, env: QuizEnv): Quest
 function englishQuestion(card: EnglishCard, type: QuizType, env: QuizEnv): Question | null {
   switch (type) {
     case 'definition-word': {
-      const wrong = distractors(card, env, (c) => (c.kind === 'english' ? c.text : undefined), card.text);
-      return build(card, type, { kind: 'text', text: card.definition, target: false, hint: 'Which word is this?' }, { label: card.text }, wrong.map((label) => ({ label })), env);
+      const wrong = distractors(card, env, (c) => (c.kind === 'english' ? { label: c.text, reveal: c.ru } : undefined), card.text);
+      return build(card, type, { kind: 'text', text: card.definition, target: false, hint: 'Which word is this?' }, { label: card.text, reveal: card.ru }, wrong, env);
     }
     case 'word-definition': {
-      const wrong = distractors(card, env, (c) => (c.kind === 'english' ? c.definition : undefined), card.definition);
-      return build(card, type, { kind: 'text', text: card.text, target: false, hint: 'What does it mean?' }, { label: card.definition }, wrong.map((label) => ({ label })), env);
+      const wrong = distractors(card, env, (c) => (c.kind === 'english' ? { label: c.definition, reveal: c.text } : undefined), card.definition);
+      return build(card, type, { kind: 'text', text: card.text, target: false, hint: 'What does it mean?' }, { label: card.definition }, wrong, env);
     }
     default:
       return null;

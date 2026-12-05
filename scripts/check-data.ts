@@ -2,6 +2,7 @@
 // It reports problems and lists how many cards still need checking by a native speaker.
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { parseRich } from '../src/rich.ts';
 
 const ROOT = new URL('../data/', import.meta.url).pathname;
 const problems: string[] = [];
@@ -16,6 +17,40 @@ interface Section {
   categories?: { id: string; subdecks?: { id: string }[] }[];
   learnFirst?: { decks: { id: string }[] };
   groups?: { headings: { categories: string[] }[] }[];
+}
+
+// ---------- Foreign words in notes must come with a reading and a meaning ----------
+
+// Letters of the language being learned, as they could appear in a Russian note.
+const FOREIGN: Record<string, RegExp> = {
+  ka: /[\u10A0-\u10FF\u1C90-\u1CBF\u2D00-\u2D2F]+/,
+  pl: /[A-Za-zÀ-ž]+/,
+  fr: /[A-Za-zÀ-ž]+/,
+  es: /[A-Za-zÀ-ž]+/,
+};
+const NOTE_FIELDS = ['context', 'rule', 'notes', 'doubt'];
+
+/** Checks one note: foreign words only inside {{…|reading|meaning}}. */
+function checkNote(at: string, lang: string, text: unknown, field: string): void {
+  const foreign = FOREIGN[lang];
+  if (!foreign || typeof text !== 'string') return;
+  for (const part of parseRich(text)) {
+    if (part.kind === 'text') {
+      const plain = part.text.replace(/\/[^/\s][^/]*\/|\[[^\]]*\]/g, ''); // IPA in /…/ or […] is fine
+      const m = plain.match(foreign);
+      if (m) warn(at, `${field}: "${m[0]}" needs a reading and meaning: write {{${m[0]}|reading|meaning}}`);
+    } else if (part.kind === 'mention') {
+      if (!part.text) warn(at, `${field}: an empty {{…}}`);
+      if (!part.reading) warn(at, `${field}: {{${part.text}}} needs a reading: {{${part.text}|reading|meaning}}`);
+      const letters = part.text.replace(/[^\p{L}]/gu, '').length;
+      if (letters > 3 && !part.meaning) warn(at, `${field}: {{${part.text}|${part.reading}}} is a word, so it needs a meaning too`);
+    }
+  }
+}
+
+function checkNotes(at: string, lang: string, obj: Record<string, unknown>): void {
+  for (const f of NOTE_FIELDS) checkNote(at, lang, obj[f], f);
+  for (const e of (obj.exceptions as unknown[] | undefined) ?? []) checkNote(at, lang, e, 'exceptions');
 }
 
 let total = 0;
@@ -65,6 +100,17 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         if (lf && (!lf.deck || !lfDecks.has(lf.deck)) && lfDecks.size) warn(at, `unknown Learn First deck "${lf.deck}"`);
         if (lf && typeof lf.order !== 'number') warn(at, 'learnFirst needs a number "order"');
         if (!categories.length && !lf) warn(at, 'is in no category and not in Learn First, so no deck will show it');
+
+        checkNotes(at, lang, c);
+        for (const [v, data] of Object.entries((c.variants ?? {}) as Record<string, Record<string, unknown>>)) checkNotes(`${at} (${v})`, lang, data);
+        if (config.cardKind !== 'english') {
+          for (const b of (c.breakdown as Record<string, unknown>[] | undefined) ?? [])
+            if (!b.soundRu) warn(at, `breakdown word "${b.text}" needs "soundRu" (how to read it)`);
+          for (const e of ('letter' in c ? (c.examples as Record<string, unknown>[] | undefined) ?? [] : []))
+            if (!e.soundRu) warn(at, `example "${e.text}" needs "soundRu" (how to read it)`);
+          const ex = c.example as Record<string, unknown> | undefined;
+          if (ex && typeof ex === 'object' && !ex.soundRu) warn(at, 'example needs "soundRu" (how to read it)');
+        }
 
         const need = (fields: string[]) => { for (const f of fields) if (c[f] === undefined || c[f] === '') warn(at, `missing "${f}"`); };
         if (config.cardKind === 'english') need(['text', 'pos', 'ipa', 'definition', 'ru']);

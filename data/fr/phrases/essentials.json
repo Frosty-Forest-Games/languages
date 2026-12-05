@@ -7,15 +7,17 @@
     "ipa": "/sɛ kɔ̃.bjɛ̃/",
     "soundEn": "seh kohⁿ-BYAⁿ",
     "soundRu": "сэ коⁿ-бьэ́ⁿ",
-    "context": "Разговорный вопрос о цене. Вежливее — Combien ça coûte ?",
+    "context": "Разговорный вопрос о цене. Вежливее — {{Combien ça coûte ?|коⁿ-бьэ́ⁿ са ку́т|сколько это стоит?}}",
     "breakdown": [
       {
         "text": "c'est",
+        "soundRu": "сэ",
         "en": "it is",
         "ru": "это"
       },
       {
         "text": "combien",
+        "soundRu": "коⁿ-бьэ́ⁿ",
         "en": "how much",
         "ru": "сколько"
       }
@@ -38,20 +40,23 @@
     "ipa": "/ʒə nə kɔ̃.pʁɑ̃ pa/",
     "soundEn": "zhuh nuh kohⁿ-prahⁿ PAH",
     "soundRu": "жё нё коⁿ-праⁿ па́",
-    "context": "В быстрой речи ne часто выпадает: «je comprends pas».",
+    "context": "В быстрой речи {{ne|нё}} часто выпадает: {{je comprends pas|жё коⁿ-праⁿ па́|я не понимаю}}.",
     "breakdown": [
       {
         "text": "je",
+        "soundRu": "жё",
         "en": "I",
         "ru": "я"
       },
       {
         "text": "ne … pas",
+        "soundRu": "нё … па",
         "en": "not",
         "ru": "не"
       },
       {
         "text": "comprends",
+        "soundRu": "коⁿ-праⁿ",
         "en": "understand",
         "ru": "понимаю"
       }
@@ -78,11 +83,13 @@
     "breakdown": [
       {
         "text": "l'addition",
+        "soundRu": "ла-ди-сьо́ⁿ",
         "en": "the bill",
         "ru": "счёт"
       },
       {
         "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
         "en": "please",
         "ru": "пожалуйста"
       }
@@ -105,15 +112,17 @@
     "ipa": "/u ɛ/",
     "soundEn": "oo EH",
     "soundRu": "у э́",
-    "context": "Добавьте нужное слово: Où est la gare ? — «Где вокзал?»",
+    "context": "Добавьте нужное слово: {{Où est la gare ?|у э ла га́р|где вокзал?}}",
     "breakdown": [
       {
         "text": "où",
+        "soundRu": "у",
         "en": "where",
         "ru": "где"
       },
       {
         "text": "est",
+        "soundRu": "э",
         "en": "is",
         "ru": "находится"
       }

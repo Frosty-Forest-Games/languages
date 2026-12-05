@@ -137,7 +137,7 @@ round length.
 | `soundRu` | Russian sound-alike spelling in Cyrillic, syllables split with hyphens, stressed syllable marked with an accent (´) |
 | `context` | **In Russian.** When and how to use it, politeness level, grammar notes, common mistakes, cultural notes |
 | `example` | optional example sentence, with `en` and `ru` translations |
-| `breakdown` | phrases only: a word-by-word list, each word with its English and Russian meaning |
+| `breakdown` | phrases only: a word-by-word list, each word with its reading (`soundRu`) and its English and Russian meaning |
 | `categories` | the categories the card belongs to, for example `["politeness"]` |
 | `learnFirst` | optional, only for essential cards: `{ "deck": "signs", "order": 4 }` |
 | `audio` | path to the audio file (if it's missing, hide the button) |
@@ -345,6 +345,14 @@ audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No fi
   from it. Optional `lookalikes` (letters it's confused with, used for quiz answers),
   `printVariant: true` (the serif print shape differs: ტ, წ, ჯ) and `handwritten` (path to an SVG,
   Phase 3). Mtavruli is not shown (same shapes as the normal letters).
+- **Foreign words in notes** (owner's rule: nothing in the language being learned without its
+  reading and meaning). Inside `context`, `rule`, `notes`, `doubt` and `exceptions`, write:
+  `{{გაგიმარჯოს|га-ги-мар-джо́с|и тебе победы}}` (word | reading | meaning), `{{ღ|гх}}` for a single
+  letter, sound or letter group (no meaning needed), and `{{en:th}}` for a bit of English. The app
+  shows it as **word** (reading · meaning). The reading uses the `soundRu` convention, matching the
+  card's own `soundRu` where the same word has a card. `breakdown` words and letter `examples` need
+  `soundRu`. In the quiz, after answering, every option in the language shows its reading and meaning.
+  `npm run check-data` refuses unmarked foreign words and words (over 3 letters) without a meaning.
 - Phrase Learn First has no sub-decks; its cards use `"learnFirst": { "deck": "essentials", … }`.
 - **Settings:** theme, audio autoplay, voice and quiz round length apply to all languages. Quiz
   question types, the English accent and the Spanish variants are saved per language.
