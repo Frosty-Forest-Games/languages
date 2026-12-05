@@ -33,7 +33,7 @@
     ],
     "learnFirst": {
       "deck": "signs",
-      "order": 2
+      "order": 3
     },
     "audio": "audio/ka/words/shesasvleli.mp3",
     "verified": false,
@@ -53,10 +53,442 @@
     ],
     "learnFirst": {
       "deck": "signs",
-      "order": 3
+      "order": 4
     },
     "audio": "audio/ka/words/gasasvleli.mp3",
     "verified": false,
     "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+  },
+  {
+    "id": "daketilia",
+    "text": "დაკეტილია",
+    "en": "Closed (sign)",
+    "ru": "Закрыто",
+    "ipa": "/dɑkʼɛtʼiliɑ/",
+    "soundEn": "DAH-k'eh-t'ee-lee-ah",
+    "soundRu": "да́-к'э-т'и-ли-а",
+    "context": "Надпись на двери. Противоположное — {{ღიაა|гхи́-а-а|открыто}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 2
+    },
+    "audio": "audio/ka/words/daketilia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tualeti",
+    "text": "ტუალეტი",
+    "en": "Toilet",
+    "ru": "Туалет",
+    "ipa": "/tʼuɑlɛtʼi/",
+    "soundEn": "T'OO-ah-leh-t'ee",
+    "soundRu": "т'у́-а-лэ-т'и",
+    "context": "На табличках часто пишут просто {{en:WC}}.",
+    "categories": [
+      "places"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 5
+    },
+    "audio": "audio/ka/words/tualeti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kali",
+    "text": "ქალი",
+    "en": "Woman (toilet sign)",
+    "ru": "Женщина (на туалете)",
+    "ipa": "/kʰɑli/",
+    "soundEn": "KAH-lee",
+    "soundRu": "ка́-ли",
+    "context": "На дверях туалетов. Пара: {{კაცი|к'а́-ци|мужчина}}. Часто вместо слов только значки.",
+    "categories": [
+      "people"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 6
+    },
+    "audio": "audio/ka/words/kali.mp3",
+    "verified": false,
+    "doubt": "Проверить, как обычно подписывают туалеты. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "katsi",
+    "text": "კაცი",
+    "en": "Man (toilet sign)",
+    "ru": "Мужчина (на туалете)",
+    "ipa": "/kʼɑt͡sʰi/",
+    "soundEn": "K'AH-tsee",
+    "soundRu": "к'а́-ци",
+    "context": "На дверях туалетов. Пара: {{ქალი|ка́-ли|женщина}}.",
+    "categories": [
+      "people"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 7
+    },
+    "audio": "audio/ka/words/katsi.mp3",
+    "verified": false,
+    "doubt": "Проверить, как обычно подписывают туалеты. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tkvenken",
+    "text": "თქვენკენ",
+    "en": "Pull (door)",
+    "ru": "К себе (на двери)",
+    "ipa": "/tʰkʰvɛnkʼɛn/",
+    "soundEn": "TKVEHN-k'ehn",
+    "soundRu": "тквэ́н-к'эн",
+    "context": "Надпись на двери. Буквально «к вам» — тяните дверь на себя. Пара: {{თქვენგან|тквэ́н-ган|от себя}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 8
+    },
+    "audio": "audio/ka/words/tkvenken.mp3",
+    "verified": false,
+    "doubt": "Проверить, что на дверях пишут именно так. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tkvengan",
+    "text": "თქვენგან",
+    "en": "Push (door)",
+    "ru": "От себя (на двери)",
+    "ipa": "/tʰkʰvɛnɡɑn/",
+    "soundEn": "TKVEHN-gahn",
+    "soundRu": "тквэ́н-ган",
+    "context": "Надпись на двери. Буквально «от вас» — толкайте дверь от себя. Пара: {{თქვენკენ|тквэ́н-к'эн|к себе}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 9
+    },
+    "audio": "audio/ka/words/tkvengan.mp3",
+    "verified": false,
+    "doubt": "Проверить, что на дверях пишут именно так. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shesvla-akrdzalulia",
+    "text": "შესვლა აკრძალულია",
+    "en": "No entry",
+    "ru": "Вход запрещён",
+    "ipa": "/ʃɛsvlɑ ɑkʼrd͡zɑluliɑ/",
+    "soundEn": "SHEHS-vlah AH-k'rdzah-loo-lee-ah",
+    "soundRu": "шэ́с-вла а́-к'рдза-лу-ли-а",
+    "context": "{{შესვლა|шэ́с-вла|вход}} + {{აკრძალულია|а́-к'рдза-лу-ли-а|запрещено}}. Слово {{აკრძალულია|а́-к'рдза-лу-ли-а|запрещено}} встречается на многих запрещающих табличках.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 10
+    },
+    "audio": "audio/ka/words/shesvla-akrdzalulia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "salaro",
+    "text": "სალარო",
+    "en": "Cash desk",
+    "ru": "Касса",
+    "ipa": "/sɑlɑrɔ/",
+    "soundEn": "SAH-lah-roh",
+    "soundRu": "са́-ла-ро",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 11
+    },
+    "audio": "audio/ka/words/salaro.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "aptiaki",
+    "text": "აფთიაქი",
+    "en": "Pharmacy",
+    "ru": "Аптека",
+    "ipa": "/ɑpʰtʰiɑkʰi/",
+    "soundEn": "AHP-tee-ah-kee",
+    "soundRu": "а́п-ти-а-ки",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 12
+    },
+    "audio": "audio/ka/words/aptiaki.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saavadmqopo",
+    "text": "საავადმყოფო",
+    "en": "Hospital",
+    "ru": "Больница",
+    "ipa": "/sɑɑvɑdmqʼɔpʰɔ/",
+    "soundEn": "SAH-ah-vahd-mq'oh-poh",
+    "soundRu": "са́-а-вад-мкъо-по",
+    "context": "Буквально «место для больных».",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 13
+    },
+    "audio": "audio/ka/words/saavadmqopo.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "metro",
+    "text": "მეტრო",
+    "en": "Metro",
+    "ru": "Метро",
+    "ipa": "/mɛtʼrɔ/",
+    "soundEn": "MEHT'-roh",
+    "soundRu": "мэ́т'-ро",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 14
+    },
+    "audio": "audio/ka/words/metro.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gachereba",
+    "text": "გაჩერება",
+    "en": "Stop (bus, tram)",
+    "ru": "Остановка",
+    "ipa": "/ɡɑt͡ʃʰɛrɛbɑ/",
+    "soundEn": "GAH-cheh-reh-bah",
+    "soundRu": "га́-чэ-рэ-ба",
+    "context": "Автобусная остановка — {{ავტობუსის გაჩერება|а́в-т'о-бу-сис га́-чэ-рэ-ба|автобусная остановка}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 15
+    },
+    "audio": "audio/ka/words/gachereba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sadguri",
+    "text": "სადგური",
+    "en": "Station",
+    "ru": "Станция, вокзал",
+    "ipa": "/sɑdɡuri/",
+    "soundEn": "SAHD-goo-ree",
+    "soundRu": "са́д-гу-ри",
+    "context": "И станция метро, и вокзал: {{მეტროს სადგური|мэ́т'-рос са́д-гу-ри|станция метро}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 16
+    },
+    "audio": "audio/ka/words/sadguri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "satadarigo-gasasvleli",
+    "text": "სათადარიგო გასასვლელი",
+    "en": "Emergency exit",
+    "ru": "Запасной выход",
+    "ipa": "/sɑtʰɑdɑriɡɔ ɡɑsɑsvlɛli/",
+    "soundEn": "SAH-tah-dah-ree-goh GAH-sahs-vleh-lee",
+    "soundRu": "са́-та-да-ри-го га́-сас-влэ-ли",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 17
+    },
+    "audio": "audio/ka/words/satadarigo-gasasvleli.mp3",
+    "verified": false,
+    "doubt": "Проверить, что запасной выход обычно подписывают так. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pasdakleba",
+    "text": "ფასდაკლება",
+    "en": "Sale, discount",
+    "ru": "Скидка",
+    "ipa": "/pʰɑsdɑkʼlɛbɑ/",
+    "soundEn": "PAHS-dah-k'leh-bah",
+    "soundRu": "па́с-да-к'лэ-ба",
+    "context": "Буквально «снижение цены»: {{ფასი|па́-си|цена}} + {{დაკლება|да́-к'лэ-ба|снижение}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 18
+    },
+    "audio": "audio/ka/words/pasdakleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shesveneba",
+    "text": "შესვენება",
+    "en": "Break (closed for a break)",
+    "ru": "Перерыв",
+    "ipa": "/ʃɛsvɛnɛbɑ/",
+    "soundEn": "SHEHS-veh-neh-bah",
+    "soundRu": "шэ́с-вэ-нэ-ба",
+    "context": "Табличка на двери магазина или учреждения: закрыто на перерыв.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 19
+    },
+    "audio": "audio/ka/words/shesveneba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "samushao-saatebi",
+    "text": "სამუშაო საათები",
+    "en": "Opening hours",
+    "ru": "Часы работы",
+    "ipa": "/sɑmuʃɑɔ sɑɑtʰɛbi/",
+    "soundEn": "SAH-moo-shah-oh SAH-ah-teh-bee",
+    "soundRu": "са́-му-ша-о са́-а-тэ-би",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 20
+    },
+    "audio": "audio/ka/words/samushao-saatebi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "bankomati",
+    "text": "ბანკომატი",
+    "en": "ATM",
+    "ru": "Банкомат",
+    "ipa": "/bɑnkʼɔmɑtʼi/",
+    "soundEn": "BAHN-k'oh-mah-t'ee",
+    "soundRu": "ба́н-к'о-ма-т'и",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 21
+    },
+    "audio": "audio/ka/words/bankomati.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "valutis-gatsvla",
+    "text": "ვალუტის გაცვლა",
+    "en": "Currency exchange",
+    "ru": "Обмен валюты",
+    "ipa": "/vɑlutʼis ɡɑt͡sʰvlɑ/",
+    "soundEn": "VAH-loo-t'ees GAHTS-vlah",
+    "soundRu": "ва́-лу-т'ис га́ц-вла",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 22
+    },
+    "audio": "audio/ka/words/valutis-gatsvla.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "politsia",
+    "text": "პოლიცია",
+    "en": "Police",
+    "ru": "Полиция",
+    "ipa": "/pʼɔlit͡sʰiɑ/",
+    "soundEn": "P'OH-lee-tsee-ah",
+    "soundRu": "п'о́-ли-ци-а",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 23
+    },
+    "audio": "audio/ka/words/politsia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "motseva-akrdzalulia",
+    "text": "მოწევა აკრძალულია",
+    "en": "No smoking",
+    "ru": "Курить запрещено",
+    "ipa": "/mɔt͡sʼɛvɑ ɑkʼrd͡zɑluliɑ/",
+    "soundEn": "MOH-ts'eh-vah AH-k'rdzah-loo-lee-ah",
+    "soundRu": "мо́-ц'э-ва а́-к'рдза-лу-ли-а",
+    "context": "{{მოწევა|мо́-ц'э-ва|курение}} + {{აკრძალულია|а́-к'рдза-лу-ли-а|запрещено}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 24
+    },
+    "audio": "audio/ka/words/motseva-akrdzalulia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "quradgheba",
+    "text": "ყურადღება",
+    "en": "Attention!",
+    "ru": "Внимание!",
+    "ipa": "/qʼurɑdɣɛbɑ/",
+    "soundEn": "Q'OO-rahd-gheh-bah",
+    "soundRu": "къу́-рад-гхэ-ба",
+    "context": "На предупреждающих табличках и в объявлениях.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 25
+    },
+    "audio": "audio/ka/words/quradgheba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   }
 ]

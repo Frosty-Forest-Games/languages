@@ -54,7 +54,7 @@
     ],
     "learnFirst": {
       "deck": "politeness",
-      "order": 3
+      "order": 4
     },
     "audio": "audio/ka/words/ki.mp3",
     "verified": false,
@@ -75,7 +75,7 @@
     ],
     "learnFirst": {
       "deck": "politeness",
-      "order": 4
+      "order": 5
     },
     "audio": "audio/ka/words/diakh.mp3",
     "verified": false,
@@ -96,7 +96,7 @@
     ],
     "learnFirst": {
       "deck": "politeness",
-      "order": 5
+      "order": 6
     },
     "audio": "audio/ka/words/ara.mp3",
     "verified": false,
@@ -116,7 +116,7 @@
     ],
     "learnFirst": {
       "deck": "politeness",
-      "order": 6
+      "order": 7
     },
     "audio": "audio/ka/words/ukatsravad.mp3",
     "verified": false,
@@ -136,10 +136,387 @@
     ],
     "learnFirst": {
       "deck": "politeness",
-      "order": 7
+      "order": 8
     },
     "audio": "audio/ka/words/bodishi.mp3",
     "verified": false,
     "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+  },
+  {
+    "id": "nakhvamdis",
+    "text": "ნახვამდის",
+    "en": "Goodbye",
+    "ru": "До свидания",
+    "ipa": "/nɑχvɑmdis/",
+    "soundEn": "NAHKH-vahm-dees",
+    "soundRu": "на́х-вам-дис",
+    "context": "Вежливое «до свидания». Неформально часто говорят {{კარგად|к'а́р-гад|всего хорошего}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "audio": "audio/ka/words/nakhvamdis.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tu-sheidzleba",
+    "text": "თუ შეიძლება",
+    "en": "Please (if possible)",
+    "ru": "Пожалуйста (если можно)",
+    "ipa": "/tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "too SHEH-eedz-leh-bah",
+    "soundRu": "ту шэ́-идз-лэ-ба",
+    "context": "Буквально «если можно». Мягкое «пожалуйста» в конце просьбы: {{ანგარიში, თუ შეიძლება|а́н-га-ри-ши, ту шэ́-идз-лэ-ба|счёт, пожалуйста}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 9
+    },
+    "audio": "audio/ka/words/tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gtkhovt",
+    "text": "გთხოვთ",
+    "en": "Please (when asking)",
+    "ru": "Пожалуйста (просьба)",
+    "ipa": "/ɡtʰχɔvtʰ/",
+    "soundEn": "gtkhohvt",
+    "soundRu": "гтховт",
+    "context": "Вежливое «пожалуйста», когда о чём-то просите. В начале три согласных подряд: {{გთხ|гтх}} — читайте их слитно.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "audio": "audio/ka/words/gtkhovt.mp3",
+    "verified": false
+  },
+  {
+    "id": "kargi",
+    "text": "კარგი",
+    "en": "OK, good",
+    "ru": "Хорошо, ладно",
+    "ipa": "/kʼɑrɡi/",
+    "soundEn": "K'AHR-gee",
+    "soundRu": "к'а́р-ги",
+    "context": "«Хорошо», «ладно» — когда соглашаетесь. Как прилагательное значит «хороший».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "audio": "audio/ka/words/kargi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gmadlobt",
+    "text": "გმადლობთ",
+    "en": "Thank you (polite)",
+    "ru": "Благодарю вас",
+    "ipa": "/ɡmɑdlɔbtʰ/",
+    "soundEn": "GMAHD-lohbt",
+    "soundRu": "гма́д-лобт",
+    "context": "Более вежливое «спасибо»: так благодарят незнакомых и старших. Обычное — {{მადლობა|ма́д-ло-ба|спасибо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "audio": "audio/ka/words/gmadlobt.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "didi-madloba",
+    "text": "დიდი მადლობა",
+    "en": "Thank you very much",
+    "ru": "Большое спасибо",
+    "ipa": "/didi mɑdlɔbɑ/",
+    "soundEn": "DEE-dee MAHD-loh-bah",
+    "soundRu": "ди́-ди ма́д-ло-ба",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 13
+    },
+    "audio": "audio/ka/words/didi-madloba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "arapris",
+    "text": "არაფრის",
+    "en": "You're welcome",
+    "ru": "Не за что",
+    "ipa": "/ɑrɑpʰris/",
+    "soundEn": "AH-rah-prees",
+    "soundRu": "а́-ра-прис",
+    "context": "Ответ на «спасибо». Буквально «не за что».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 14
+    },
+    "audio": "audio/ka/words/arapris.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ara-ushavs",
+    "text": "არა უშავს",
+    "en": "No problem, it's OK",
+    "ru": "Ничего страшного",
+    "ipa": "/ɑrɑ uʃɑvs/",
+    "soundEn": "AH-rah OO-shahvs",
+    "soundRu": "а́-ра у́-шавс",
+    "context": "Ответ на извинение: «ничего страшного», «не беда».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 15
+    },
+    "audio": "audio/ka/words/ara-ushavs.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gagimarjos",
+    "text": "გაგიმარჯოს",
+    "en": "Hello (in reply)",
+    "ru": "Здравствуйте (в ответ)",
+    "ipa": "/ɡɑɡimɑrd͡ʒɔs/",
+    "soundEn": "gah-gee-mahr-JOHS",
+    "soundRu": "га-ги-мар-джо́с",
+    "context": "Ответ на {{გამარჯობა|га-мар-джо́-ба|здравствуйте}}. Буквально «победы тебе».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
+    },
+    "audio": "audio/ka/words/gagimarjos.mp3",
+    "verified": false,
+    "doubt": "Ударение поставлено так же, как в {{გამარჯობა|га-мар-джо́-ба|здравствуйте}} (по разговорникам) — проверить оба."
+  },
+  {
+    "id": "batono",
+    "text": "ბატონო",
+    "en": "Sir (polite address)",
+    "ru": "Господин (обращение)",
+    "ipa": "/bɑtʼɔnɔ/",
+    "soundEn": "BAH-t'oh-noh",
+    "soundRu": "ба́-т'о-но",
+    "context": "Вежливое обращение к мужчине. Тем же словом отвечают на телефонный звонок и переспрашивают «простите?», если не расслышали.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "audio": "audio/ka/words/batono.mp3",
+    "verified": false,
+    "doubt": "Проверить употребление при ответе на звонок и как «простите?». Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kalbatono",
+    "text": "ქალბატონო",
+    "en": "Madam (polite address)",
+    "ru": "Госпожа (обращение)",
+    "ipa": "/kʰɑlbɑtʼɔnɔ/",
+    "soundEn": "KAHL-bah-t'oh-noh",
+    "soundRu": "ка́л-ба-т'о-но",
+    "context": "Вежливое обращение к женщине. Часто с именем: {{ქალბატონო ნინო|ка́л-ба-т'о-но ни́-но|госпожа Нино}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "audio": "audio/ka/words/kalbatono.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mapatiet",
+    "text": "მაპატიეთ",
+    "en": "Forgive me",
+    "ru": "Простите меня",
+    "ipa": "/mɑpʼɑtʼiɛtʰ/",
+    "soundEn": "MAH-p'ah-t'ee-eht",
+    "soundRu": "ма́-п'а-т'и-эт",
+    "context": "Вежливое «простите меня» — более серьёзное извинение, чем {{ბოდიში|бо́-ди-ши|простите}}. Другу говорят {{მაპატიე|ма́-п'а-т'и-э|прости}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "audio": "audio/ka/words/mapatiet.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ho",
+    "text": "ჰო",
+    "en": "Yeah",
+    "ru": "Ага, да",
+    "ipa": "/hɔ/",
+    "soundEn": "hoh",
+    "soundRu": "һо",
+    "context": "Разговорное «ага», «да» — между своими. Вежливее — {{დიახ|ди́-ах|да}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 20
+    },
+    "audio": "audio/ka/words/ho.mp3",
+    "verified": false
+  },
+  {
+    "id": "inebet",
+    "text": "ინებეთ",
+    "en": "Here you are",
+    "ru": "Пожалуйста, возьмите",
+    "ipa": "/inɛbɛtʰ/",
+    "soundEn": "EE-neh-beht",
+    "soundRu": "и́-нэ-бэт",
+    "context": "Так говорят, когда что-то подают или предлагают: «пожалуйста», «вот, возьмите».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 21
+    },
+    "audio": "audio/ka/words/inebet.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dila-mshvidobisa",
+    "text": "დილა მშვიდობისა",
+    "en": "Good morning",
+    "ru": "Доброе утро",
+    "ipa": "/dilɑ mʃvidɔbisɑ/",
+    "soundEn": "DEE-lah MSHVEE-doh-bee-sah",
+    "soundRu": "ди́-ла мшви́-до-би-са",
+    "context": "Буквально «мирного утра».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 22
+    },
+    "audio": "audio/ka/words/dila-mshvidobisa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saghamo-mshvidobisa",
+    "text": "საღამო მშვიდობისა",
+    "en": "Good evening",
+    "ru": "Добрый вечер",
+    "ipa": "/sɑɣɑmɔ mʃvidɔbisɑ/",
+    "soundEn": "SAH-ghah-moh MSHVEE-doh-bee-sah",
+    "soundRu": "са́-гха-мо мшви́-до-би-са",
+    "context": "Буквально «мирного вечера».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 23
+    },
+    "audio": "audio/ka/words/saghamo-mshvidobisa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ghame-mshvidobisa",
+    "text": "ღამე მშვიდობისა",
+    "en": "Good night",
+    "ru": "Спокойной ночи",
+    "ipa": "/ɣɑmɛ mʃvidɔbisɑ/",
+    "soundEn": "GHAH-meh MSHVEE-doh-bee-sah",
+    "soundRu": "гха́-мэ мшви́-до-би-са",
+    "context": "Говорят, прощаясь поздно вечером. Буквально «мирной ночи».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 24
+    },
+    "audio": "audio/ka/words/ghame-mshvidobisa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kargad",
+    "text": "კარგად",
+    "en": "Fine, well; bye",
+    "ru": "Хорошо; пока",
+    "ipa": "/kʼɑrɡɑd/",
+    "soundEn": "K'AHR-gahd",
+    "soundRu": "к'а́р-гад",
+    "context": "Буквально «хорошо». Так отвечают на «как дела?», и так же неформально прощаются — «всего хорошего».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 25
+    },
+    "audio": "audio/ka/words/kargad.mp3",
+    "verified": false,
+    "doubt": "Проверить, что {{კარგად|к'а́р-гад|хорошо}} обычно говорят и при прощании. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sasiamovnoa",
+    "text": "სასიამოვნოა",
+    "en": "Nice to meet you",
+    "ru": "Приятно познакомиться",
+    "ipa": "/sɑsiɑmɔvnɔɑ/",
+    "soundEn": "SAH-see-ah-mohv-noh-ah",
+    "soundRu": "са́-си-а-мов-но-а",
+    "context": "Говорят при знакомстве. Буквально «приятно».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 26
+    },
+    "audio": "audio/ka/words/sasiamovnoa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   }
 ]
