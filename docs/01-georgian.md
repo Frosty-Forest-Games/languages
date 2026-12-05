@@ -77,8 +77,8 @@ forms that really look different**. (Decided with the owner: identical-looking f
    serif and bold fonts give the same shape, so no font row is shown.
 2. **Handwritten / cursive:** how people actually write it. *Not done yet.* In Phase 3 no
    open-licensed Georgian handwriting font could be found (Fontsource only has Noto Sans/Serif
-   Georgian; "Mkhedruli Grunge" is OFL but a distressed display font, not handwriting). Waiting for
-   the owner's choice: photos of a native speaker's handwriting, or simple drawn SVGs. A card shows
+   Georgian; "Mkhedruli Grunge" is OFL but a distressed display font, not handwriting). **Postponed by
+   the owner**; maybe later (photos of a native speaker's handwriting, or drawn SVGs). A card shows
    the form once its `handwritten` field points to an image.
 3. **Asomtavruli and Nuskhuri (old church scripts):** Unicode U+10A0 to U+10C5 and
    U+2D00 to U+2D25. **Always included** (the owner wants them), labelled "Old church capitals" and
@@ -92,7 +92,9 @@ Also on the card:
 
 - Letter name (for example "an"), IPA, English sound-alike, Russian sound-alike
 - One or two **example words** that start with the letter, with translations
-- `context` in Russian, for example a note on how to make an ejective sound, or which letters look similar and get confused (for example ა / ო, ღ / დ)
+- `context` in Russian: only what is useful, for example how to make an ejective sound, or a
+  letter it really looks like and how to tell them apart. **If there is nothing useful to say, leave
+  `context` out.** (The owner rejected look-alike claims for letters that don't look alike.)
 - An audio button that plays the letter's sound and its name
 
 ### Letter decks
@@ -124,7 +126,9 @@ with example words and audio. These use the Reading card format (master plan §4
    Verify the examples.
 6. **Stress** is weak and usually falls early in the word. Don't stress like Russian.
 7. **No capital letters** in normal text. Mtavruli is only used for ALL-CAPS signs and headings.
-8. **Look-alike letters** that beginners confuse (ა/ო/ღ, დ/ღ, ბ/ც, მ/შ, ე/ვ…).
+8. **Look-alike letters**: only pairs that really look alike, checked side by side in the app's
+   font. Usually one has an extra curl or loop: მ/შ, ნ/წ, პ/ჰ, ქ/ჟ, ო/თ, დ/ღ; also კ/პ (კ drops
+   below the line), ძ/ხ (mirror images) and ჭ/ჯ (both have a crossbar). Not ა/ო/ღ, ბ/ც or ე/ვ.
 
 ---
 

@@ -308,39 +308,15 @@
   {
     "id": "tip-lookalikes",
     "title": "Look-alike letters",
-    "rule": "Эти буквы новички путают чаще всего — сравните их рядом: {{ა|а}} / {{ო|о}} / {{ღ|гх}}, {{დ|д}} / {{ღ|гх}}, {{ბ|б}} / {{ც|ц}}, {{მ|м}} / {{შ|ш}}, {{ე|э}} / {{ვ|в}}.",
+    "rule": "Эти пары букв легко перепутать: обычно у одной из них есть лишний завиток или петля. {{მ|м}} и {{შ|ш}}: у {{შ|ш}} сверху слева ещё один завиток. {{ნ|н}} и {{წ|ц'}}: у {{წ|ц'}} сверху справа ещё один завиток. {{პ|п'}} и {{ჰ|һ}}: у {{ჰ|һ}} сверху слева ещё один завиток. {{ქ|к}} и {{ჟ|ж}}: у {{ჟ|ж}} сверху слева ещё один завиток. {{ო|о}} и {{თ|т}}: у {{თ|т}} левая часть — замкнутая петля. {{დ|д}} и {{ღ|гх}}: у {{დ|д}} слева внизу замкнутая петля. {{კ|к'}} и {{პ|п'}}: {{კ|к'}} опускается ниже строки. {{ძ|дз}} и {{ხ|х}} — зеркальные, как латинские {{en:d}} и {{en:b}}.",
     "examples": [
       {
-        "text": "არა",
-        "ipa": "/ɑrɑ/",
-        "soundRu": "а́-ра",
-        "en": "no",
-        "ru": "нет",
-        "audio": "audio/ka/reading/ara.mp3"
-      },
-      {
-        "text": "ორი",
-        "ipa": "/ɔri/",
-        "soundRu": "о́-ри",
-        "en": "two",
-        "ru": "два",
-        "audio": "audio/ka/reading/ori.mp3"
-      },
-      {
-        "text": "დღეს",
-        "ipa": "/dɣɛs/",
-        "soundRu": "дгхэс",
-        "en": "today",
-        "ru": "сегодня",
-        "audio": "audio/ka/reading/dghes.mp3"
-      },
-      {
-        "text": "ცივი",
-        "ipa": "/t͡sʰivi/",
-        "soundRu": "ци́-ви",
-        "en": "cold",
-        "ru": "холодный",
-        "audio": "audio/ka/reading/tsivi.mp3"
+        "text": "მადლობა",
+        "ipa": "/mɑdlɔbɑ/",
+        "soundRu": "ма́д-ло-ба",
+        "en": "thank you",
+        "ru": "спасибо",
+        "audio": "audio/ka/reading/madloba.mp3"
       },
       {
         "text": "შაქარი",
@@ -351,12 +327,60 @@
         "audio": "audio/ka/reading/shakari.mp3"
       },
       {
-        "text": "ვაშლი",
-        "ipa": "/vɑʃli/",
-        "soundRu": "ва́ш-ли",
-        "en": "apple",
-        "ru": "яблоко",
-        "audio": "audio/ka/reading/vashli.mp3"
+        "text": "ნახვამდის",
+        "ipa": "/nɑχvɑmdis/",
+        "soundRu": "на́х-вам-дис",
+        "en": "goodbye",
+        "ru": "до свидания",
+        "audio": "audio/ka/reading/nakhvamdis.mp3"
+      },
+      {
+        "text": "წყალი",
+        "ipa": "/t͡sʼqʼɑli/",
+        "soundRu": "ц'къа́-ли",
+        "en": "water",
+        "ru": "вода",
+        "audio": "audio/ka/reading/tsqali.mp3"
+      },
+      {
+        "text": "ორი",
+        "ipa": "/ɔri/",
+        "soundRu": "о́-ри",
+        "en": "two",
+        "ru": "два",
+        "audio": "audio/ka/reading/ori.mp3"
+      },
+      {
+        "text": "ერთი",
+        "ipa": "/ɛrtʰi/",
+        "soundRu": "э́р-ти",
+        "en": "one",
+        "ru": "один",
+        "audio": "audio/ka/reading/erti.mp3"
+      },
+      {
+        "text": "დღეს",
+        "ipa": "/dɣɛs/",
+        "soundRu": "дгхэс",
+        "en": "today",
+        "ru": "сегодня",
+        "audio": "audio/ka/reading/dghes.mp3"
+      },
+      {
+        "text": "ძაღლი",
+        "ipa": "/d͡zɑɣli/",
+        "soundRu": "дза́гх-ли",
+        "en": "dog",
+        "ru": "собака",
+        "audio": "audio/ka/reading/dzaghli.mp3"
+      },
+      {
+        "text": "ხვალ",
+        "ipa": "/χvɑl/",
+        "soundRu": "хвал",
+        "en": "tomorrow",
+        "ru": "завтра",
+        "audio": "audio/ka/reading/khval.mp3"
       }
     ],
     "categories": [

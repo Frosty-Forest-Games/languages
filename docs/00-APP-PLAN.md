@@ -314,7 +314,7 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   settings. Use a handful of sample cards for each language.
 - [x] **Phase 2: Deploy.** GitHub Pages + PWA install, so the owner can test on his phone from now on.
 - [x] **Phase 3: Georgian Letters** (see `01-georgian.md`): all 33 letters and 8 reading tips.
-  Still open: the handwritten forms (no free Georgian handwriting font exists; see `01-georgian.md`).
+  Handwritten forms postponed by the owner (no free Georgian handwriting font exists); maybe later.
 - [ ] **Phase 4: Georgian Learn First** words and phrases
 - [ ] **Phase 5: Georgian Numbers and Time**
 - [ ] **Phase 6: Audio pipeline** and audio for everything so far
