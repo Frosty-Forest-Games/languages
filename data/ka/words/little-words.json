@@ -38,5 +38,421 @@
     "audio": "audio/ka/words/ra.mp3",
     "verified": false,
     "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+  },
+  {
+    "id": "ramdeni",
+    "text": "რამდენი",
+    "en": "How much, how many",
+    "ru": "Сколько",
+    "ipa": "/rɑmdɛni/",
+    "soundEn": "RAHM-deh-nee",
+    "soundRu": "ра́м-дэ-ни",
+    "context": "Цену обычно спрашивают так: {{რა ღირს?|ра гхирс|сколько стоит?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 3
+    },
+    "audio": "audio/ka/words/ramdeni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rodis",
+    "text": "როდის",
+    "en": "When",
+    "ru": "Когда",
+    "ipa": "/rɔdis/",
+    "soundEn": "ROH-dees",
+    "soundRu": "ро́-дис",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 4
+    },
+    "audio": "audio/ka/words/rodis.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "vin",
+    "text": "ვინ",
+    "en": "Who",
+    "ru": "Кто",
+    "ipa": "/vin/",
+    "soundEn": "veen",
+    "soundRu": "вин",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 5
+    },
+    "audio": "audio/ka/words/vin.mp3",
+    "verified": false
+  },
+  {
+    "id": "ratom",
+    "text": "რატომ",
+    "en": "Why",
+    "ru": "Почему",
+    "ipa": "/rɑtʼɔm/",
+    "soundEn": "RAH-t'ohm",
+    "soundRu": "ра́-т'ом",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 6
+    },
+    "audio": "audio/ka/words/ratom.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rogor",
+    "text": "როგორ",
+    "en": "How",
+    "ru": "Как",
+    "ipa": "/rɔɡɔr/",
+    "soundEn": "ROH-gohr",
+    "soundRu": "ро́-гор",
+    "context": "{{როგორ ხარ?|ро́-гор хар|как дела?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 7
+    },
+    "audio": "audio/ka/words/rogor.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "romeli",
+    "text": "რომელი",
+    "en": "Which",
+    "ru": "Который",
+    "ipa": "/rɔmɛli/",
+    "soundEn": "ROH-meh-lee",
+    "soundRu": "ро́-мэ-ли",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 8
+    },
+    "audio": "audio/ka/words/romeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "es",
+    "text": "ეს",
+    "en": "This",
+    "ru": "Это, этот",
+    "ipa": "/ɛs/",
+    "soundEn": "ehs",
+    "soundRu": "эс",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 9
+    },
+    "audio": "audio/ka/words/es.mp3",
+    "verified": false
+  },
+  {
+    "id": "is",
+    "text": "ის",
+    "en": "That; he, she",
+    "ru": "То, тот; он, она",
+    "ipa": "/is/",
+    "soundEn": "ees",
+    "soundRu": "ис",
+    "context": "И «тот», и «он», «она»: рода в грузинском нет.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 10
+    },
+    "audio": "audio/ka/words/is.mp3",
+    "verified": false
+  },
+  {
+    "id": "me",
+    "text": "მე",
+    "en": "I",
+    "ru": "Я",
+    "ipa": "/mɛ/",
+    "soundEn": "meh",
+    "soundRu": "мэ",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 11
+    },
+    "audio": "audio/ka/words/me.mp3",
+    "verified": false
+  },
+  {
+    "id": "shen",
+    "text": "შენ",
+    "en": "You (informal)",
+    "ru": "Ты",
+    "ipa": "/ʃɛn/",
+    "soundEn": "shehn",
+    "soundRu": "шэн",
+    "context": "С незнакомыми и старшими говорят {{თქვენ|тквэн|вы}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 12
+    },
+    "audio": "audio/ka/words/shen.mp3",
+    "verified": false
+  },
+  {
+    "id": "tkven",
+    "text": "თქვენ",
+    "en": "You (polite, plural)",
+    "ru": "Вы",
+    "ipa": "/tʰkʰvɛn/",
+    "soundEn": "tkvehn",
+    "soundRu": "тквэн",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 13
+    },
+    "audio": "audio/ka/words/tkven.mp3",
+    "verified": false
+  },
+  {
+    "id": "chven",
+    "text": "ჩვენ",
+    "en": "We",
+    "ru": "Мы",
+    "ipa": "/t͡ʃʰvɛn/",
+    "soundEn": "chvehn",
+    "soundRu": "чвэн",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 14
+    },
+    "audio": "audio/ka/words/chven.mp3",
+    "verified": false
+  },
+  {
+    "id": "da",
+    "text": "და",
+    "en": "And",
+    "ru": "И",
+    "ipa": "/dɑ/",
+    "soundEn": "dah",
+    "soundRu": "да",
+    "context": "Осторожно: {{და|да}} — это «и», а не «да»! «Да» — {{კი|к'и|да}} или {{დიახ|ди́-ах|да}}. Ещё {{და|да}} значит «сестра».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 15
+    },
+    "audio": "audio/ka/words/da.mp3",
+    "verified": false
+  },
+  {
+    "id": "magram",
+    "text": "მაგრამ",
+    "en": "But",
+    "ru": "Но",
+    "ipa": "/mɑɡrɑm/",
+    "soundEn": "MAHG-rahm",
+    "soundRu": "ма́г-рам",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 16
+    },
+    "audio": "audio/ka/words/magram.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ar",
+    "text": "არ",
+    "en": "Not",
+    "ru": "Не",
+    "ipa": "/ɑr/",
+    "soundEn": "ahr",
+    "soundRu": "ар",
+    "context": "Ставится перед глаголом: {{არ მესმის|ар мэ́с-мис|не понимаю}}. «Нет» — {{არა|а́-ра|нет}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 17
+    },
+    "audio": "audio/ka/words/ar.mp3",
+    "verified": false
+  },
+  {
+    "id": "an",
+    "text": "ან",
+    "en": "Or",
+    "ru": "Или",
+    "ipa": "/ɑn/",
+    "soundEn": "ahn",
+    "soundRu": "ан",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 18
+    },
+    "audio": "audio/ka/words/an.mp3",
+    "verified": false
+  },
+  {
+    "id": "dzalian",
+    "text": "ძალიან",
+    "en": "Very",
+    "ru": "Очень",
+    "ipa": "/d͡zɑliɑn/",
+    "soundEn": "DZAH-lee-ahn",
+    "soundRu": "дза́-ли-ан",
+    "context": "{{ძალიან კარგი|дза́-ли-ан к'а́р-ги|очень хорошо}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 19
+    },
+    "audio": "audio/ka/words/dzalian.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsota",
+    "text": "ცოტა",
+    "en": "A little",
+    "ru": "Немного",
+    "ipa": "/t͡sʰɔtʼɑ/",
+    "soundEn": "TSOH-t'ah",
+    "soundRu": "цо́-т'а",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 20
+    },
+    "audio": "audio/ka/words/tsota.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "bevri",
+    "text": "ბევრი",
+    "en": "A lot, many",
+    "ru": "Много",
+    "ipa": "/bɛvri/",
+    "soundEn": "BEHV-ree",
+    "soundRu": "бэ́в-ри",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 21
+    },
+    "audio": "audio/ka/words/bevri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kidev",
+    "text": "კიდევ",
+    "en": "More, again",
+    "ru": "Ещё",
+    "ipa": "/kʼidɛv/",
+    "soundEn": "K'EE-dehv",
+    "soundRu": "к'и́-дэв",
+    "context": "{{კიდევ ერთი|к'и́-дэв э́р-ти|ещё один}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 22
+    },
+    "audio": "audio/ka/words/kidev.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "akhla",
+    "text": "ახლა",
+    "en": "Now",
+    "ru": "Сейчас",
+    "ipa": "/ɑχlɑ/",
+    "soundEn": "AHKH-lah",
+    "soundRu": "а́х-ла",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 23
+    },
+    "audio": "audio/ka/words/akhla.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mere",
+    "text": "მერე",
+    "en": "Later, then",
+    "ru": "Потом",
+    "ipa": "/mɛrɛ/",
+    "soundEn": "MEH-reh",
+    "soundRu": "мэ́-рэ",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 24
+    },
+    "audio": "audio/ka/words/mere.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   }
 ]

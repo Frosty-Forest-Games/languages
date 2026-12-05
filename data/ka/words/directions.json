@@ -58,5 +58,255 @@
     "audio": "audio/ka/words/pirdapir.mp3",
     "verified": false,
     "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+  },
+  {
+    "id": "ukan",
+    "text": "უკან",
+    "en": "Back, behind",
+    "ru": "Назад, сзади",
+    "ipa": "/ukʼɑn/",
+    "soundEn": "OO-k'ahn",
+    "soundRu": "у́-к'ан",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "audio": "audio/ka/words/ukan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ak",
+    "text": "აქ",
+    "en": "Here",
+    "ru": "Здесь, сюда",
+    "ipa": "/ɑkʰ/",
+    "soundEn": "ahk",
+    "soundRu": "ак",
+    "context": "И «здесь», и «сюда». Пара: {{იქ|ик|там}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "audio": "audio/ka/words/ak.mp3",
+    "verified": false
+  },
+  {
+    "id": "ik",
+    "text": "იქ",
+    "en": "There",
+    "ru": "Там, туда",
+    "ipa": "/ikʰ/",
+    "soundEn": "eek",
+    "soundRu": "ик",
+    "context": "И «там», и «туда». Пара: {{აქ|ак|здесь}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": "audio/ka/words/ik.mp3",
+    "verified": false
+  },
+  {
+    "id": "akhlos",
+    "text": "ახლოს",
+    "en": "Near",
+    "ru": "Близко",
+    "ipa": "/ɑχlɔs/",
+    "soundEn": "AHKH-lohs",
+    "soundRu": "а́х-лос",
+    "context": "Спросить: {{ახლოს არის?|а́х-лос а́-рис|это близко?}}",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "audio": "audio/ka/words/akhlos.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shors",
+    "text": "შორს",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/ʃɔrs/",
+    "soundEn": "shohrs",
+    "soundRu": "шорс",
+    "context": "Спросить: {{შორს არის?|шорс а́-рис|это далеко?}}",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": "audio/ka/words/shors.mp3",
+    "verified": false
+  },
+  {
+    "id": "zemot",
+    "text": "ზემოთ",
+    "en": "Up, above",
+    "ru": "Наверх, наверху",
+    "ipa": "/zɛmɔtʰ/",
+    "soundEn": "ZEH-moht",
+    "soundRu": "зэ́-мот",
+    "context": "Пара: {{ქვემოთ|квэ́-мот|вниз}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "audio": "audio/ka/words/zemot.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kvemot",
+    "text": "ქვემოთ",
+    "en": "Down, below",
+    "ru": "Вниз, внизу",
+    "ipa": "/kʰvɛmɔtʰ/",
+    "soundEn": "KVEH-moht",
+    "soundRu": "квэ́-мот",
+    "context": "Пара: {{ზემოთ|зэ́-мот|наверх}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "audio": "audio/ka/words/kvemot.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsin",
+    "text": "წინ",
+    "en": "Ahead, in front",
+    "ru": "Вперёд, впереди",
+    "ipa": "/t͡sʼin/",
+    "soundEn": "ts'een",
+    "soundRu": "ц'ин",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "audio": "audio/ka/words/tsin.mp3",
+    "verified": false
+  },
+  {
+    "id": "gverdit",
+    "text": "გვერდით",
+    "en": "Next to",
+    "ru": "Рядом",
+    "ipa": "/ɡvɛrditʰ/",
+    "soundEn": "GVEHR-deet",
+    "soundRu": "гвэ́р-дит",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": "audio/ka/words/gverdit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kutkhe",
+    "text": "კუთხე",
+    "en": "Corner",
+    "ru": "Угол",
+    "ipa": "/kʼutʰχɛ/",
+    "soundEn": "K'OOT-kheh",
+    "soundRu": "к'у́т-хэ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 13
+    },
+    "audio": "audio/ka/words/kutkhe.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kucha",
+    "text": "ქუჩა",
+    "en": "Street",
+    "ru": "Улица",
+    "ipa": "/kʰut͡ʃʰɑ/",
+    "soundEn": "KOO-chah",
+    "soundRu": "ку́-ча",
+    "context": "В адресах сокращают до {{ქ.|ку́-ча}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 14
+    },
+    "audio": "audio/ka/words/kucha.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gadasasvleli",
+    "text": "გადასასვლელი",
+    "en": "Pedestrian crossing",
+    "ru": "Пешеходный переход",
+    "ipa": "/ɡɑdɑsɑsvlɛli/",
+    "soundEn": "GAH-dah-sahs-vleh-lee",
+    "soundRu": "га́-да-сас-влэ-ли",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 15
+    },
+    "audio": "audio/ka/words/gadasasvleli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsentri",
+    "text": "ცენტრი",
+    "en": "Town centre",
+    "ru": "Центр (города)",
+    "ipa": "/t͡sʰɛntʼri/",
+    "soundEn": "TSEHNT'-ree",
+    "soundRu": "цэ́нт'-ри",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 16
+    },
+    "audio": "audio/ka/words/tsentri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   }
 ]
