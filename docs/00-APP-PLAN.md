@@ -315,7 +315,9 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **Phase 2: Deploy.** GitHub Pages + PWA install, so the owner can test on his phone from now on.
 - [x] **Phase 3: Georgian Letters** (see `01-georgian.md`): all 33 letters and 8 reading tips.
   Handwritten forms postponed by the owner (no free Georgian handwriting font exists); maybe later.
-- [ ] **Phase 4: Georgian Learn First** words and phrases
+- [x] **Phase 4: Georgian Learn First** words and phrases: 117 words (politeness 26, signs 25,
+  directions 16, little words 24, verbs and needs 26) and 43 phrases. Below the 150–200 / ~60 target on
+  purpose: only words that pass the strict test in §5; more can be added after the native-speaker review.
 - [ ] **Phase 5: Georgian Numbers and Time**
 - [ ] **Phase 6: Audio pipeline** and audio for everything so far
 - [ ] **Phase 7: Polish:** Reading, Learn First, Numbers, Time

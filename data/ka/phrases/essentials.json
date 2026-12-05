@@ -140,5 +140,1327 @@
         "ru": "есть, находится"
       }
     ]
+  },
+  {
+    "id": "inglisurad-laparakobt",
+    "text": "ინგლისურად ლაპარაკობთ?",
+    "en": "Do you speak English?",
+    "ru": "Вы говорите по-английски?",
+    "ipa": "/inɡlisurɑd lɑpʼɑrɑkʼɔbtʰ/",
+    "soundEn": "EEN-glee-soo-rahd LAH-p'ah-rah-k'ohbt",
+    "soundRu": "и́н-гли-су-рад ла́-п'а-ра-к'обт",
+    "breakdown": [
+      {
+        "text": "ინგლისურად",
+        "soundRu": "и́н-гли-су-рад",
+        "en": "in English",
+        "ru": "по-английски"
+      },
+      {
+        "text": "ლაპარაკობთ",
+        "soundRu": "ла́-п'а-ра-к'обт",
+        "en": "you speak (polite)",
+        "ru": "вы говорите"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 5
+    },
+    "audio": "audio/ka/phrases/inglisurad-laparakobt.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rusulad-laparakobt",
+    "text": "რუსულად ლაპარაკობთ?",
+    "en": "Do you speak Russian?",
+    "ru": "Вы говорите по-русски?",
+    "ipa": "/rusulɑd lɑpʼɑrɑkʼɔbtʰ/",
+    "soundEn": "ROO-soo-lahd LAH-p'ah-rah-k'ohbt",
+    "soundRu": "ру́-су-лад ла́-п'а-ра-к'обт",
+    "context": "Многие люди старшего поколения в Грузии говорят по-русски.",
+    "breakdown": [
+      {
+        "text": "რუსულად",
+        "soundRu": "ру́-су-лад",
+        "en": "in Russian",
+        "ru": "по-русски"
+      },
+      {
+        "text": "ლაპარაკობთ",
+        "soundRu": "ла́-п'а-ра-к'обт",
+        "en": "you speak (polite)",
+        "ru": "вы говорите"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 6
+    },
+    "audio": "audio/ka/phrases/rusulad-laparakobt.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "nela-tu-sheidzleba",
+    "text": "ნელა, თუ შეიძლება",
+    "en": "Slower, please",
+    "ru": "Помедленнее, пожалуйста",
+    "ipa": "/nɛlɑ tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "NEH-lah, too SHEH-eedz-leh-bah",
+    "soundRu": "нэ́-ла, ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "ნელა",
+        "soundRu": "нэ́-ла",
+        "en": "slowly",
+        "ru": "медленно"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 7
+    },
+    "audio": "audio/ka/phrases/nela-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gaimeoret-tu-sheidzleba",
+    "text": "გაიმეორეთ, თუ შეიძლება",
+    "en": "Please repeat",
+    "ru": "Повторите, пожалуйста",
+    "ipa": "/ɡɑimɛɔrɛtʰ tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "GAH-ee-meh-oh-reht, too SHEH-eedz-leh-bah",
+    "soundRu": "га́-и-мэ-о-рэт, ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "გაიმეორეთ",
+        "soundRu": "га́-и-мэ-о-рэт",
+        "en": "repeat (polite)",
+        "ru": "повторите"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 8
+    },
+    "audio": "audio/ka/phrases/gaimeoret-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "baratit-sheidzleba",
+    "text": "ბარათით შეიძლება?",
+    "en": "Can I pay by card?",
+    "ru": "Можно картой?",
+    "ipa": "/bɑrɑtʰitʰ ʃɛid͡zlɛbɑ/",
+    "soundEn": "BAH-rah-teet SHEH-eedz-leh-bah",
+    "soundRu": "ба́-ра-тит шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "ბარათით",
+        "soundRu": "ба́-ра-тит",
+        "en": "by card",
+        "ru": "картой"
+      },
+      {
+        "text": "შეიძლება",
+        "soundRu": "шэ́-идз-лэ-ба",
+        "en": "is it possible",
+        "ru": "можно"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 9
+    },
+    "audio": "audio/ka/phrases/baratit-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tualeti-sad-aris",
+    "text": "ტუალეტი სად არის?",
+    "en": "Where is the toilet?",
+    "ru": "Где туалет?",
+    "ipa": "/tʼuɑlɛtʼi sɑd ɑris/",
+    "soundEn": "T'OO-ah-leh-t'ee sahd AH-rees",
+    "soundRu": "т'у́-а-лэ-т'и сад а́-рис",
+    "breakdown": [
+      {
+        "text": "ტუალეტი",
+        "soundRu": "т'у́-а-лэ-т'и",
+        "en": "toilet",
+        "ru": "туалет"
+      },
+      {
+        "text": "სად",
+        "soundRu": "сад",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "находится, есть"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 10
+    },
+    "audio": "audio/ka/phrases/tualeti-sad-aris.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "es-minda",
+    "text": "ეს მინდა",
+    "en": "I'd like this",
+    "ru": "Я хочу это",
+    "ipa": "/ɛs mindɑ/",
+    "soundEn": "ehs MEEN-dah",
+    "soundRu": "эс ми́н-да",
+    "context": "Удобно в магазине и кафе: покажите и скажите.",
+    "breakdown": [
+      {
+        "text": "ეს",
+        "soundRu": "эс",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "მინდა",
+        "soundRu": "ми́н-да",
+        "en": "I want",
+        "ru": "хочу"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 11
+    },
+    "audio": "audio/ka/phrases/es-minda.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "es-ra-aris",
+    "text": "ეს რა არის?",
+    "en": "What is this?",
+    "ru": "Что это?",
+    "ipa": "/ɛs rɑ ɑris/",
+    "soundEn": "ehs rah AH-rees",
+    "soundRu": "эс ра а́-рис",
+    "breakdown": [
+      {
+        "text": "ეს",
+        "soundRu": "эс",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "რა",
+        "soundRu": "ра",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 12
+    },
+    "audio": "audio/ka/phrases/es-ra-aris.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ar-vitsi",
+    "text": "არ ვიცი",
+    "en": "I don't know",
+    "ru": "Я не знаю",
+    "ipa": "/ɑr vit͡sʰi/",
+    "soundEn": "ahr VEE-tsee",
+    "soundRu": "ар ви́-ци",
+    "breakdown": [
+      {
+        "text": "არ",
+        "soundRu": "ар",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "ვიცი",
+        "soundRu": "ви́-ци",
+        "en": "I know",
+        "ru": "знаю"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 13
+    },
+    "audio": "audio/ka/phrases/ar-vitsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gasagebia",
+    "text": "გასაგებია",
+    "en": "Got it, understood",
+    "ru": "Понятно",
+    "ipa": "/ɡɑsɑɡɛbiɑ/",
+    "soundEn": "GAH-sah-geh-bee-ah",
+    "soundRu": "га́-са-гэ-би-а",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 14
+    },
+    "audio": "audio/ka/phrases/gasagebia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ar-vlaparakob-kartulad",
+    "text": "არ ვლაპარაკობ ქართულად",
+    "en": "I don't speak Georgian",
+    "ru": "Я не говорю по-грузински",
+    "ipa": "/ɑr vlɑpʼɑrɑkʼɔb kʰɑrtʰulɑd/",
+    "soundEn": "ahr VLAH-p'ah-rah-k'ohb KAHR-too-lahd",
+    "soundRu": "ар вла́-п'а-ра-к'об ка́р-ту-лад",
+    "breakdown": [
+      {
+        "text": "არ",
+        "soundRu": "ар",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "ვლაპარაკობ",
+        "soundRu": "вла́-п'а-ра-к'об",
+        "en": "I speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "ქართულად",
+        "soundRu": "ка́р-ту-лад",
+        "en": "in Georgian",
+        "ru": "по-грузински"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 15
+    },
+    "audio": "audio/ka/phrases/ar-vlaparakob-kartulad.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsota-vlaparakob-kartulad",
+    "text": "ცოტა ვლაპარაკობ ქართულად",
+    "en": "I speak a little Georgian",
+    "ru": "Я немного говорю по-грузински",
+    "ipa": "/t͡sʰɔtʼɑ vlɑpʼɑrɑkʼɔb kʰɑrtʰulɑd/",
+    "soundEn": "TSOH-t'ah VLAH-p'ah-rah-k'ohb KAHR-too-lahd",
+    "soundRu": "цо́-т'а вла́-п'а-ра-к'об ка́р-ту-лад",
+    "breakdown": [
+      {
+        "text": "ცოტა",
+        "soundRu": "цо́-т'а",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "ვლაპარაკობ",
+        "soundRu": "вла́-п'а-ра-к'об",
+        "en": "I speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "ქართულად",
+        "soundRu": "ка́р-ту-лад",
+        "en": "in Georgian",
+        "ru": "по-грузински"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 16
+    },
+    "audio": "audio/ka/phrases/tsota-vlaparakob-kartulad.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rogor-khar",
+    "text": "როგორ ხარ?",
+    "en": "How are you? (informal)",
+    "ru": "Как дела? (на «ты»)",
+    "ipa": "/rɔɡɔr χɑr/",
+    "soundEn": "ROH-gohr khahr",
+    "soundRu": "ро́-гор хар",
+    "context": "С незнакомыми и старшими: {{როგორ ხართ?|ро́-гор харт|как поживаете?}}",
+    "breakdown": [
+      {
+        "text": "როგორ",
+        "soundRu": "ро́-гор",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "ხარ",
+        "soundRu": "хар",
+        "en": "you are",
+        "ru": "ты (есть)"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 17
+    },
+    "audio": "audio/ka/phrases/rogor-khar.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rogor-khart",
+    "text": "როგორ ხართ?",
+    "en": "How are you? (polite)",
+    "ru": "Как поживаете? (на «вы»)",
+    "ipa": "/rɔɡɔr χɑrtʰ/",
+    "soundEn": "ROH-gohr khahrt",
+    "soundRu": "ро́-гор харт",
+    "breakdown": [
+      {
+        "text": "როგორ",
+        "soundRu": "ро́-гор",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "ხართ",
+        "soundRu": "харт",
+        "en": "you are (polite)",
+        "ru": "вы (есть)"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 18
+    },
+    "audio": "audio/ka/phrases/rogor-khart.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kargad-madloba",
+    "text": "კარგად, მადლობა",
+    "en": "Fine, thanks",
+    "ru": "Хорошо, спасибо",
+    "ipa": "/kʼɑrɡɑd mɑdlɔbɑ/",
+    "soundEn": "K'AHR-gahd, MAHD-loh-bah",
+    "soundRu": "к'а́р-гад, ма́д-ло-ба",
+    "breakdown": [
+      {
+        "text": "კარგად",
+        "soundRu": "к'а́р-гад",
+        "en": "well",
+        "ru": "хорошо"
+      },
+      {
+        "text": "მადლობა",
+        "soundRu": "ма́д-ло-ба",
+        "en": "thank you",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 19
+    },
+    "audio": "audio/ka/phrases/kargad-madloba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ra-gkviat",
+    "text": "რა გქვიათ?",
+    "en": "What's your name?",
+    "ru": "Как вас зовут?",
+    "ipa": "/rɑ ɡkʰviɑtʰ/",
+    "soundEn": "rah GKVEE-aht",
+    "soundRu": "ра гкви́-ат",
+    "context": "На «ты»: {{რა გქვია?|ра гкви́-а|как тебя зовут?}}",
+    "breakdown": [
+      {
+        "text": "რა",
+        "soundRu": "ра",
+        "en": "what",
+        "ru": "как (букв. «что»)"
+      },
+      {
+        "text": "გქვიათ",
+        "soundRu": "гкви́-ат",
+        "en": "you are called (polite)",
+        "ru": "вас зовут"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 20
+    },
+    "audio": "audio/ka/phrases/ra-gkviat.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "me-mkvia",
+    "text": "მე მქვია…",
+    "en": "My name is…",
+    "ru": "Меня зовут…",
+    "ipa": "/mɛ mkʰviɑ/",
+    "soundEn": "meh MKVEE-ah",
+    "soundRu": "мэ мкви́-а",
+    "context": "Имя ставят в конце: {{მე მქვია ნინო|мэ мкви́-а ни́-но|меня зовут Нино}}.",
+    "breakdown": [
+      {
+        "text": "მე",
+        "soundRu": "мэ",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "მქვია",
+        "soundRu": "мкви́-а",
+        "en": "I am called",
+        "ru": "меня зовут"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 21
+    },
+    "audio": "audio/ka/phrases/me-mkvia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saidan-khart",
+    "text": "საიდან ხართ?",
+    "en": "Where are you from?",
+    "ru": "Откуда вы?",
+    "ipa": "/sɑidɑn χɑrtʰ/",
+    "soundEn": "SAH-ee-dahn khahrt",
+    "soundRu": "са́-и-дан харт",
+    "breakdown": [
+      {
+        "text": "საიდან",
+        "soundRu": "са́-и-дан",
+        "en": "from where",
+        "ru": "откуда"
+      },
+      {
+        "text": "ხართ",
+        "soundRu": "харт",
+        "en": "you are (polite)",
+        "ru": "вы (есть)"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 22
+    },
+    "audio": "audio/ka/phrases/saidan-khart.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "meniu-tu-sheidzleba",
+    "text": "მენიუ, თუ შეიძლება",
+    "en": "The menu, please",
+    "ru": "Меню, пожалуйста",
+    "ipa": "/mɛniu tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "MEH-nee-oo, too SHEH-eedz-leh-bah",
+    "soundRu": "мэ́-ни-у, ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "მენიუ",
+        "soundRu": "мэ́-ни-у",
+        "en": "menu",
+        "ru": "меню"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 23
+    },
+    "audio": "audio/ka/phrases/meniu-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "erti-qava-tu-sheidzleba",
+    "text": "ერთი ყავა, თუ შეიძლება",
+    "en": "One coffee, please",
+    "ru": "Один кофе, пожалуйста",
+    "ipa": "/ɛrtʰi qʼɑvɑ tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "EHR-tee Q'AH-vah, too SHEH-eedz-leh-bah",
+    "soundRu": "э́р-ти къа́-ва, ту шэ́-идз-лэ-ба",
+    "context": "Так же заказывают что угодно: замените {{ყავა|къа́-ва|кофе}} на нужное слово.",
+    "breakdown": [
+      {
+        "text": "ერთი",
+        "soundRu": "э́р-ти",
+        "en": "one",
+        "ru": "один"
+      },
+      {
+        "text": "ყავა",
+        "soundRu": "къа́-ва",
+        "en": "coffee",
+        "ru": "кофе"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 24
+    },
+    "audio": "audio/ka/phrases/erti-qava-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsqali-tu-sheidzleba",
+    "text": "წყალი, თუ შეიძლება",
+    "en": "Water, please",
+    "ru": "Воды, пожалуйста",
+    "ipa": "/t͡sʼqʼɑli tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "TS'Q'AH-lee, too SHEH-eedz-leh-bah",
+    "soundRu": "ц'къа́-ли, ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "წყალი",
+        "soundRu": "ц'къа́-ли",
+        "en": "water",
+        "ru": "вода"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 25
+    },
+    "audio": "audio/ka/phrases/tsqali-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kidev-erti-tu-sheidzleba",
+    "text": "კიდევ ერთი, თუ შეიძლება",
+    "en": "One more, please",
+    "ru": "Ещё один, пожалуйста",
+    "ipa": "/kʼidɛv ɛrtʰi tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "K'EE-dehv EHR-tee, too SHEH-eedz-leh-bah",
+    "soundRu": "к'и́-дэв э́р-ти, ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "კიდევ",
+        "soundRu": "к'и́-дэв",
+        "en": "more",
+        "ru": "ещё"
+      },
+      {
+        "text": "ერთი",
+        "soundRu": "э́р-ти",
+        "en": "one",
+        "ru": "один"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 26
+    },
+    "audio": "audio/ka/phrases/kidev-erti-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dzalian-gemrielia",
+    "text": "ძალიან გემრიელია",
+    "en": "It's delicious",
+    "ru": "Очень вкусно",
+    "ipa": "/d͡zɑliɑn ɡɛmriɛliɑ/",
+    "soundEn": "DZAH-lee-ahn GEHM-ree-eh-lee-ah",
+    "soundRu": "дза́-ли-ан гэ́м-ри-э-ли-а",
+    "context": "Хозяевам и поварам будет приятно.",
+    "breakdown": [
+      {
+        "text": "ძალიან",
+        "soundRu": "дза́-ли-ан",
+        "en": "very",
+        "ru": "очень"
+      },
+      {
+        "text": "გემრიელია",
+        "soundRu": "гэ́м-ри-э-ли-а",
+        "en": "it's tasty",
+        "ru": "вкусно"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 27
+    },
+    "audio": "audio/ka/phrases/dzalian-gemrielia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "es-ar-minda",
+    "text": "ეს არ მინდა",
+    "en": "I don't want this",
+    "ru": "Я не хочу это",
+    "ipa": "/ɛs ɑr mindɑ/",
+    "soundEn": "ehs ahr MEEN-dah",
+    "soundRu": "эс ар ми́н-да",
+    "breakdown": [
+      {
+        "text": "ეს",
+        "soundRu": "эс",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "არ",
+        "soundRu": "ар",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "მინდა",
+        "soundRu": "ми́н-да",
+        "en": "I want",
+        "ru": "хочу"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 28
+    },
+    "audio": "audio/ka/phrases/es-ar-minda.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ara-madloba",
+    "text": "არა, მადლობა",
+    "en": "No, thank you",
+    "ru": "Нет, спасибо",
+    "ipa": "/ɑrɑ mɑdlɔbɑ/",
+    "soundEn": "AH-rah, MAHD-loh-bah",
+    "soundRu": "а́-ра, ма́д-ло-ба",
+    "breakdown": [
+      {
+        "text": "არა",
+        "soundRu": "а́-ра",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "text": "მადლობა",
+        "soundRu": "ма́д-ло-ба",
+        "en": "thank you",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 29
+    },
+    "audio": "audio/ka/phrases/ara-madloba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "erti-tsutit",
+    "text": "ერთი წუთით",
+    "en": "Just a moment",
+    "ru": "Минутку",
+    "ipa": "/ɛrtʰi t͡sʼutʰitʰ/",
+    "soundEn": "EHR-tee TS'OO-teet",
+    "soundRu": "э́р-ти ц'у́-тит",
+    "breakdown": [
+      {
+        "text": "ერთი",
+        "soundRu": "э́р-ти",
+        "en": "one",
+        "ru": "один"
+      },
+      {
+        "text": "წუთით",
+        "soundRu": "ц'у́-тит",
+        "en": "for a minute",
+        "ru": "на минуту"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 30
+    },
+    "audio": "audio/ka/phrases/erti-tsutit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "momtsons",
+    "text": "მომწონს",
+    "en": "I like it",
+    "ru": "Мне нравится",
+    "ipa": "/mɔmt͡sʼɔns/",
+    "soundEn": "MOHM-ts'ohns",
+    "soundRu": "мо́м-ц'онс",
+    "context": "«Не нравится» — {{არ მომწონს|ар мо́м-ц'онс|не нравится}}.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 31
+    },
+    "audio": "audio/ka/phrases/momtsons.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khurda-ar-makvs",
+    "text": "ხურდა არ მაქვს",
+    "en": "I don't have change",
+    "ru": "У меня нет мелочи",
+    "ipa": "/χurdɑ ɑr mɑkʰvs/",
+    "soundEn": "KHOOR-dah ahr mahkvs",
+    "soundRu": "ху́р-да ар маквс",
+    "breakdown": [
+      {
+        "text": "ხურდა",
+        "soundRu": "ху́р-да",
+        "en": "change (coins)",
+        "ru": "мелочь, сдача"
+      },
+      {
+        "text": "არ",
+        "soundRu": "ар",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "მაქვს",
+        "soundRu": "маквс",
+        "en": "I have",
+        "ru": "у меня есть"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 32
+    },
+    "audio": "audio/ka/phrases/khurda-ar-makvs.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rogor-mivide-tsentramde",
+    "text": "როგორ მივიდე ცენტრამდე?",
+    "en": "How do I get to the centre?",
+    "ru": "Как добраться до центра?",
+    "ipa": "/rɔɡɔr mividɛ t͡sʰɛntʼrɑmdɛ/",
+    "soundEn": "ROH-gohr MEE-vee-deh TSEHNT'-rahm-deh",
+    "soundRu": "ро́-гор ми́-ви-дэ цэ́нт'-рам-дэ",
+    "context": "Окончание {{-მდე|мдэ}} значит «до»: подставьте нужное место.",
+    "breakdown": [
+      {
+        "text": "როგორ",
+        "soundRu": "ро́-гор",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "მივიდე",
+        "soundRu": "ми́-ви-дэ",
+        "en": "I get (there)",
+        "ru": "мне добраться"
+      },
+      {
+        "text": "ცენტრამდე",
+        "soundRu": "цэ́нт'-рам-дэ",
+        "en": "to the centre",
+        "ru": "до центра"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 33
+    },
+    "audio": "audio/ka/phrases/rogor-mivide-tsentramde.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shors-aris",
+    "text": "შორს არის?",
+    "en": "Is it far?",
+    "ru": "Это далеко?",
+    "ipa": "/ʃɔrs ɑris/",
+    "soundEn": "shohrs AH-rees",
+    "soundRu": "шорс а́-рис",
+    "breakdown": [
+      {
+        "text": "შორს",
+        "soundRu": "шорс",
+        "en": "far",
+        "ru": "далеко"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 34
+    },
+    "audio": "audio/ka/phrases/shors-aris.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ak-gacherdit",
+    "text": "აქ გაჩერდით, თუ შეიძლება",
+    "en": "Stop here, please",
+    "ru": "Остановите здесь, пожалуйста",
+    "ipa": "/ɑkʰ ɡɑt͡ʃʰɛrditʰ tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "ahk GAH-chehr-deet, too SHEH-eedz-leh-bah",
+    "soundRu": "ак га́-чэр-дит, ту шэ́-идз-лэ-ба",
+    "context": "Например, таксисту.",
+    "breakdown": [
+      {
+        "text": "აქ",
+        "soundRu": "ак",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "გაჩერდით",
+        "soundRu": "га́-чэр-дит",
+        "en": "stop (polite)",
+        "ru": "остановитесь"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 35
+    },
+    "audio": "audio/ka/phrases/ak-gacherdit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "bodishi-rom-shegatsukhet",
+    "text": "ბოდიში, რომ შეგაწუხეთ",
+    "en": "Sorry to bother you",
+    "ru": "Извините за беспокойство",
+    "ipa": "/bɔdiʃi rɔm ʃɛɡɑt͡sʼuχɛtʰ/",
+    "soundEn": "BOH-dee-shee rohm SHEH-gah-ts'oo-kheht",
+    "soundRu": "бо́-ди-ши ром шэ́-га-ц'у-хэт",
+    "breakdown": [
+      {
+        "text": "ბოდიში",
+        "soundRu": "бо́-ди-ши",
+        "en": "sorry",
+        "ru": "простите"
+      },
+      {
+        "text": "რომ",
+        "soundRu": "ром",
+        "en": "that",
+        "ru": "что"
+      },
+      {
+        "text": "შეგაწუხეთ",
+        "soundRu": "шэ́-га-ц'у-хэт",
+        "en": "I bothered you",
+        "ru": "побеспокоил(а) вас"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 36
+    },
+    "audio": "audio/ka/phrases/bodishi-rom-shegatsukhet.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shegidzliat-damekhmarot",
+    "text": "შეგიძლიათ დამეხმაროთ?",
+    "en": "Can you help me?",
+    "ru": "Вы можете мне помочь?",
+    "ipa": "/ʃɛɡid͡zliɑtʰ dɑmɛχmɑrɔtʰ/",
+    "soundEn": "SHEH-gee-dzlee-aht DAH-mehkh-mah-roht",
+    "soundRu": "шэ́-ги-дзли-ат да́-мэх-ма-рот",
+    "breakdown": [
+      {
+        "text": "შეგიძლიათ",
+        "soundRu": "шэ́-ги-дзли-ат",
+        "en": "can you (polite)",
+        "ru": "вы можете"
+      },
+      {
+        "text": "დამეხმაროთ",
+        "soundRu": "да́-мэх-ма-рот",
+        "en": "help me",
+        "ru": "мне помочь"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 37
+    },
+    "audio": "audio/ka/phrases/shegidzliat-damekhmarot.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dakhmareba-mchirdeba",
+    "text": "დახმარება მჭირდება",
+    "en": "I need help",
+    "ru": "Мне нужна помощь",
+    "ipa": "/dɑχmɑrɛbɑ mt͡ʃʼirdɛbɑ/",
+    "soundEn": "DAHKH-mah-reh-bah MCH'EER-deh-bah",
+    "soundRu": "да́х-ма-рэ-ба мч'и́р-дэ-ба",
+    "breakdown": [
+      {
+        "text": "დახმარება",
+        "soundRu": "да́х-ма-рэ-ба",
+        "en": "help",
+        "ru": "помощь"
+      },
+      {
+        "text": "მჭირდება",
+        "soundRu": "мч'и́р-дэ-ба",
+        "en": "I need",
+        "ru": "мне нужна"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 38
+    },
+    "audio": "audio/ka/phrases/dakhmareba-mchirdeba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gamoidzakhet-ekimi",
+    "text": "გამოიძახეთ ექიმი!",
+    "en": "Call a doctor!",
+    "ru": "Вызовите врача!",
+    "ipa": "/ɡɑmɔid͡zɑχɛtʰ ɛkʰimi/",
+    "soundEn": "GAH-moh-ee-dzah-kheht EH-kee-mee",
+    "soundRu": "га́-мо-и-дза-хэт э́-ки-ми",
+    "context": "Номер экстренных служб в Грузии — 112.",
+    "breakdown": [
+      {
+        "text": "გამოიძახეთ",
+        "soundRu": "га́-мо-и-дза-хэт",
+        "en": "call (polite)",
+        "ru": "вызовите"
+      },
+      {
+        "text": "ექიმი",
+        "soundRu": "э́-ки-ми",
+        "en": "doctor",
+        "ru": "врача"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 39
+    },
+    "audio": "audio/ka/phrases/gamoidzakhet-ekimi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gamoidzakhet-politsia",
+    "text": "გამოიძახეთ პოლიცია!",
+    "en": "Call the police!",
+    "ru": "Вызовите полицию!",
+    "ipa": "/ɡɑmɔid͡zɑχɛtʰ pʼɔlit͡sʰiɑ/",
+    "soundEn": "GAH-moh-ee-dzah-kheht P'OH-lee-tsee-ah",
+    "soundRu": "га́-мо-и-дза-хэт п'о́-ли-ци-а",
+    "breakdown": [
+      {
+        "text": "გამოიძახეთ",
+        "soundRu": "га́-мо-и-дза-хэт",
+        "en": "call (polite)",
+        "ru": "вызовите"
+      },
+      {
+        "text": "პოლიცია",
+        "soundRu": "п'о́-ли-ци-а",
+        "en": "police",
+        "ru": "полицию"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 40
+    },
+    "audio": "audio/ka/phrases/gamoidzakhet-politsia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "davikarge",
+    "text": "დავიკარგე",
+    "en": "I'm lost",
+    "ru": "Я заблудился (заблудилась)",
+    "ipa": "/dɑvikʼɑrɡɛ/",
+    "soundEn": "DAH-vee-k'ahr-geh",
+    "soundRu": "да́-ви-к'ар-гэ",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 41
+    },
+    "audio": "audio/ka/phrases/davikarge.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsudad-var",
+    "text": "ცუდად ვარ",
+    "en": "I feel unwell",
+    "ru": "Мне плохо",
+    "ipa": "/t͡sʰudɑd vɑr/",
+    "soundEn": "TSOO-dahd vahr",
+    "soundRu": "цу́-дад вар",
+    "breakdown": [
+      {
+        "text": "ცუდად",
+        "soundRu": "цу́-дад",
+        "en": "badly",
+        "ru": "плохо"
+      },
+      {
+        "text": "ვარ",
+        "soundRu": "вар",
+        "en": "I am",
+        "ru": "я (есть)"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 42
+    },
+    "audio": "audio/ka/phrases/tsudad-var.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "romeli-saatia",
+    "text": "რომელი საათია?",
+    "en": "What time is it?",
+    "ru": "Который час?",
+    "ipa": "/rɔmɛli sɑɑtʰiɑ/",
+    "soundEn": "ROH-meh-lee SAH-ah-tee-ah",
+    "soundRu": "ро́-мэ-ли са́-а-ти-а",
+    "breakdown": [
+      {
+        "text": "რომელი",
+        "soundRu": "ро́-мэ-ли",
+        "en": "which",
+        "ru": "который"
+      },
+      {
+        "text": "საათია",
+        "soundRu": "са́-а-ти-а",
+        "en": "o'clock is it",
+        "ru": "час"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 43
+    },
+    "audio": "audio/ka/phrases/romeli-saatia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   }
 ]
