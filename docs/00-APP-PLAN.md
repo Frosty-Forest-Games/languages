@@ -350,7 +350,12 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   and male voice, Azure `ka-GE-EkaNeural` / `ka-GE-GiorgiNeural` for Georgian), about 18 MB. A sample was
   checked by running it back through Azure speech recognition. Polish and French pattern cards
   (cz, sz, ł, ou, oi, ill) have no audio yet: they need a `say` in their own phases.
-- [ ] **Phase 7: Polish:** Reading, Learn First, Numbers, Time
+- [x] **Phase 7: Polish:** Reading 32 cards (special letters 9, combinations 9, same sound 5,
+  rules 6, tongue twisters 3). Learn First: 114 words (politeness 22, signs 27, directions 16, little
+  words 25, verbs and needs 24) and 42 phrases. Numbers: 0–20 (21), tens (8), hundreds (9), thousands
+  (7), ordinals (16), 9 rule cards, Number practice in Polish. Time: days (7), months (12), seasons (4),
+  time words (27), 6 clock and 2 date rule cards. Phrases: numbers 9, time 10. Reading conventions
+  in `02-polish.md` §1.
 - [ ] **Phase 8: French:** Reading, Learn First, Numbers, Time
 - [ ] **Phase 9: Spanish:** variant settings and comparison layout, Reading, Learn First, Numbers, Time
 - [ ] **Phase 10: English:** structure and first decks
@@ -391,10 +396,13 @@ audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No fi
   ქ kan → `letter-kan`. (Otherwise k'an and kan would clash.)
 - Phrase Learn First has no sub-decks; its cards use `"learnFirst": { "deck": "essentials", … }`.
 - **Number practice** (decided in Phase 5): `data/<lang>/number-parts.json` holds the number words
-  (0–19, the tens or twenties, hundreds, thousand, money) with readings *without* stress marks.
-  `src/numbers.ts` puts them together (one builder per counting system; only Georgian so far), adds
-  the stress on the first syllable of each word, and makes 40 cards: mostly 21–99, then hundreds,
-  years, bigger numbers and prices. They have a word-by-word list and a formula ("64 = 3 × 20 + 4"),
+  (0–19, the tens or twenties, hundreds, thousand, money). `src/numbers.ts` puts them together, one
+  builder per counting system (`"system"`: `georgian` or `polish`), and makes 40 cards: mostly 21–99,
+  then hundreds, years, bigger numbers and prices. Georgian pieces have readings *without* stress
+  marks (the builder stresses the first syllable of each word). Polish pieces carry their stress, and
+  the thousands and money words come in three forms (`one` 1, `few` 2–4 but not 12–14, `many` the
+  rest), so the builder picks tysiąc / tysiące / tysięcy and złoty / złote / złotych. Prices use the
+  language's decimal sign (2,50 zł). Cards have a word-by-word list (Georgian also a formula, "64 = 3 × 20 + 4"),
   no audio, and no Archive button. A new seed (shuffle, "New numbers", a new quiz round) gives new
   numbers. `npm run check-data` checks that every number card and rule example says the number
   exactly as the builder does, so the two can't drift apart. Number cards show the digits as `en`.

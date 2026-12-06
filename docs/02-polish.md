@@ -16,33 +16,49 @@ nouns** (m / f / n). `context` is in Russian. Russian sound-alikes work especial
 | ą | ɔ̃ | nasal "on" | он (носовое) |
 | ę | ɛ̃ | nasal "en" | эн (носовое) |
 | c | t͡s | ts | ц |
-| ć / ci | t͡ɕ | soft ch | ч (мягкое) |
+| ć / ci | t͡ɕ | soft ch | ч; at the end of a word чь |
 | cz | t͡ʂ | ch (hard) | ч (твёрдое) |
 | ch / h | x | kh | х |
 | dz | d͡z | dz | дз |
-| dź / dzi | d͡ʑ | soft j | дь (мягкое дж) |
+| dź / dzi | d͡ʑ | soft j | дж |
 | dż | d͡ʐ | j (hard) | дж |
 | e | ɛ | e (bed) | э |
 | i | i | ee | и |
 | j | j | y (yes) | й |
 | ł | w | w | у̯ (как английское w) |
 | l | l | l | л (светлое, ближе к ль) |
-| ń / ni | ɲ | ny (canyon) | нь |
+| ń / ni | ɲ | ny (canyon) | нь (ni + vowel: нье, ня…) |
 | o | ɔ | o | о |
 | ó / u | u | oo | у |
 | r | r | rolled r | р |
-| rz / ż | ʐ | zh | ж |
+| rz / ż | ʐ | zh | ж; ш after a voiceless consonant (trzy тшы) and at the end (już юш) |
 | s | s | s | с |
-| ś / si | ɕ | soft sh | сь (близко к щ) |
+| ś / si | ɕ | soft sh | сь; si + vowel: ся, сье… (ście = сьче) |
 | sz | ʂ | sh | ш |
 | szcz | ʂt͡ʂ | sh-ch | шч (≈ щ) |
-| w | v | v | в |
+| w | v | v | в; ф next to a voiceless consonant (wtorek фто́-рэк, czwarty чфа́р-ты) |
 | y | ɨ | i (bit), deeper | ы |
 | z | z | z | з |
-| ź / zi | ʑ | soft zh | зь (мягкое ж) |
+| ź / zi | ʑ | soft zh | зь (zima зи́-ма) |
 
 **Stress** is almost always on the **second-to-last syllable**. Mark it with CAPS in `soundEn` and
-with ´ in `soundRu`.
+with ´ in `soundRu`; words of one syllable get no mark. IPA marks it with ˈ.
+
+**Decided in Phase 7** (keep these the same in every card):
+- **Nasal vowels** in `soundRu`: ą = он, ę = эн, also at the end of a word for ą (kartą ка́р-тон);
+  ę at the end of a word = э (proszę про́-шэ); before b/p ą = ом. Before ć: pięć пьенчь.
+- **e = э** after hard consonants (jeden е́-дэн), **y = ы**, **l = л**, **ch / h = х**.
+- **Soft i after a consonant** before a vowel is written ь: wiem вьем, pięć пьенчь, piątek пьо́н-тэк.
+  But ki, gi, li stay ки, ги, ли (kiedy ке́-ды, angielsku ан-гье́л-ску).
+- **Final devoicing:** d → т, b → п, w → ф, ż / rz → ш at the end of a word (listopad лис-то́-пат).
+- **Numbers:** pięćdziesiąt пьень-дже́-сьонт and sześćdziesiąt шэзь-дже́-сьонт (the ć merges);
+  piętnaście / dziewiętnaście without the nasal (пьет-на́сь-че); czterysta, siedemset, osiemset,
+  dziewięćset stressed on the first syllable (the norm; colloquially often the second-to-last).
+  Each has a `doubt` note for the native-speaker review.
+- **Reading cards** have a card-level `audio` and a `say` (the examples joined with " | "), so the
+  pattern card plays its examples.
+- **Nouns** carry `gender`. Clock time: hours are feminine ordinals (jest trzecia), "at" = o + -ej
+  (o trzeciej), half = wpół do + the next hour.
 
 ---
 
@@ -108,6 +124,8 @@ pronunciation; pattern → pick a word that contains that sound; 🔊 → pick t
 - **The noun changes after a number:** 1 piwo, 2–4 piwa, 5+ piw. This also applies to money:
   1 złoty, 2 złote, 5 złotych; grosz / grosze / groszy.
 - Ordinals, years (1987, 2026), prices, phone numbers
+- Done in Phase 7 as 9 rule cards (`data/pl/words/numbers-more.json`); Number practice builds Polish
+  numbers and prices from `data/pl/number-parts.json` (see master plan §11).
 
 ### Grammar notes for `context`
 - Nouns have **gender** (always show it) and **7 cases**. Give the dictionary form, and mention
