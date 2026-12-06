@@ -12,8 +12,7 @@
       "time-words"
     ],
     "audio": "audio/ka/words/dghes.mp3",
-    "verified": false,
-    "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+    "verified": false
   },
   {
     "id": "khval",
@@ -28,7 +27,834 @@
       "time-words"
     ],
     "audio": "audio/ka/words/khval.mp3",
+    "verified": false
+  },
+  {
+    "id": "gushin",
+    "text": "გუშინ",
+    "en": "Yesterday",
+    "ru": "вчера",
+    "ipa": "/ɡuʃin/",
+    "soundEn": "GOO-sheen",
+    "soundRu": "гу́-шин",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/gushin.mp3",
     "verified": false,
-    "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "zeg",
+    "text": "ზეგ",
+    "en": "The day after tomorrow",
+    "ru": "послезавтра",
+    "ipa": "/zɛɡ/",
+    "soundEn": "zehg",
+    "soundRu": "зэг",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/zeg.mp3",
+    "verified": false
+  },
+  {
+    "id": "gushintsin",
+    "text": "გუშინწინ",
+    "en": "The day before yesterday",
+    "ru": "позавчера",
+    "ipa": "/ɡuʃint͡sʼin/",
+    "soundEn": "GOO-sheen-ts'een",
+    "soundRu": "гу́-шин-ц'ин",
+    "context": "{{გუშინ|гу́-шин|вчера}} + {{წინ|ц'ин|перед}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/gushintsin.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dghe",
+    "text": "დღე",
+    "en": "Day",
+    "ru": "день",
+    "ipa": "/dɣɛ/",
+    "soundEn": "dgheh",
+    "soundRu": "дгхэ",
+    "context": "Отсюда {{დღეს|дгхэс|сегодня}} — дословно «в (этот) день».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/dghe.mp3",
+    "verified": false
+  },
+  {
+    "id": "dila",
+    "text": "დილა",
+    "en": "Morning",
+    "ru": "утро",
+    "ipa": "/dilɑ/",
+    "soundEn": "DEE-lah",
+    "soundRu": "ди́-ла",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/dila.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dilit",
+    "text": "დილით",
+    "en": "In the morning",
+    "ru": "утром",
+    "ipa": "/dilitʰ/",
+    "soundEn": "DEE-leet",
+    "soundRu": "ди́-лит",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/dilit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saghamo",
+    "text": "საღამო",
+    "en": "Evening",
+    "ru": "вечер",
+    "ipa": "/sɑɣɑmɔ/",
+    "soundEn": "SAH-ghah-moh",
+    "soundRu": "са́-гха-мо",
+    "context": "«Добрый вечер» — {{საღამო მშვიდობისა|са́-гха-мо мшви́-до-би-са|добрый вечер}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/saghamo.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saghamos",
+    "text": "საღამოს",
+    "en": "In the evening",
+    "ru": "вечером",
+    "ipa": "/sɑɣɑmɔs/",
+    "soundEn": "SAH-ghah-mohs",
+    "soundRu": "са́-гха-мос",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/saghamos.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ghame",
+    "text": "ღამე",
+    "en": "Night",
+    "ru": "ночь",
+    "ipa": "/ɣɑmɛ/",
+    "soundEn": "GHAH-meh",
+    "soundRu": "гха́-мэ",
+    "context": "«Спокойной ночи» — {{ღამე მშვიდობისა|гха́-мэ мшви́-до-би-са|спокойной ночи}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/ghame.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ghamit",
+    "text": "ღამით",
+    "en": "At night",
+    "ru": "ночью",
+    "ipa": "/ɣɑmitʰ/",
+    "soundEn": "GHAH-meet",
+    "soundRu": "гха́-мит",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/ghamit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shuadghe",
+    "text": "შუადღე",
+    "en": "Noon, midday",
+    "ru": "полдень",
+    "ipa": "/ʃuɑdɣɛ/",
+    "soundEn": "SHOO-ahd-gheh",
+    "soundRu": "шу́-ад-гхэ",
+    "context": "{{შუა|шу́-а|середина}} + {{დღე|дгхэ|день}}.",
+    "categories": [
+      "time-words",
+      "time-clock"
+    ],
+    "audio": "audio/ka/words/shuadghe.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shuaghame",
+    "text": "შუაღამე",
+    "en": "Midnight",
+    "ru": "полночь",
+    "ipa": "/ʃuɑɣɑmɛ/",
+    "soundEn": "SHOO-ah-ghah-meh",
+    "soundRu": "шу́-а-гха-мэ",
+    "categories": [
+      "time-words",
+      "time-clock"
+    ],
+    "audio": "audio/ka/words/shuaghame.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kvira-week",
+    "text": "კვირა",
+    "en": "Week",
+    "ru": "неделя",
+    "ipa": "/kʼvirɑ/",
+    "soundEn": "K'VEE-rah",
+    "soundRu": "к'ви́-ра",
+    "context": "То же слово значит «воскресенье».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/kvira-week.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shabat-kvira",
+    "text": "შაბათ-კვირა",
+    "en": "The weekend",
+    "ru": "выходные",
+    "ipa": "/ʃɑbɑtʰkʼvirɑ/",
+    "soundEn": "SHAH-baht-k'vee-rah",
+    "soundRu": "ша́-бат-к'ви-ра",
+    "context": "Дословно «суббота-воскресенье»: {{შაბათი|ша́-ба-ти|суббота}} + {{კვირა|к'ви́-ра|воскресенье}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/shabat-kvira.mp3",
+    "verified": false,
+    "doubt": "Проверить, что так обычно говорят о выходных. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tve",
+    "text": "თვე",
+    "en": "Month",
+    "ru": "месяц",
+    "ipa": "/tʰvɛ/",
+    "soundEn": "tveh",
+    "soundRu": "твэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/tve.mp3",
+    "verified": false
+  },
+  {
+    "id": "tseli",
+    "text": "წელი",
+    "en": "Year",
+    "ru": "год",
+    "ipa": "/t͡sʼɛli/",
+    "soundEn": "TS'EH-lee",
+    "soundRu": "ц'э́-ли",
+    "context": "«В этом году» — {{წელს|ц'элс|в этом году}}.",
+    "categories": [
+      "time-words",
+      "time-dates"
+    ],
+    "audio": "audio/ka/words/tseli.mp3",
+    "verified": false,
+    "doubt": "Проверить {{წელს|ц'элс|в этом году}}. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saati",
+    "text": "საათი",
+    "en": "Hour; clock, watch",
+    "ru": "час; часы",
+    "ipa": "/sɑɑtʰi/",
+    "soundEn": "SAH-ah-tee",
+    "soundRu": "са́-а-ти",
+    "context": "Одно слово для «час» и «часы». Две {{ა|а}} подряд: произносятся обе.",
+    "categories": [
+      "time-words",
+      "time-clock"
+    ],
+    "audio": "audio/ka/words/saati.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsuti",
+    "text": "წუთი",
+    "en": "Minute",
+    "ru": "минута",
+    "ipa": "/t͡sʼutʰi/",
+    "soundEn": "TS'OO-tee",
+    "soundRu": "ц'у́-ти",
+    "context": "{{ერთი წუთი!|э́р-ти ц'у́-ти|одну минуту!}} — «подождите минутку».",
+    "categories": [
+      "time-words",
+      "time-clock"
+    ],
+    "audio": "audio/ka/words/tsuti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsami",
+    "text": "წამი",
+    "en": "Second",
+    "ru": "секунда",
+    "ipa": "/t͡sʼɑmi/",
+    "soundEn": "TS'AH-mee",
+    "soundRu": "ц'а́-ми",
+    "categories": [
+      "time-words",
+      "time-clock"
+    ],
+    "audio": "audio/ka/words/tsami.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dro",
+    "text": "დრო",
+    "en": "Time",
+    "ru": "время",
+    "ipa": "/drɔ/",
+    "soundEn": "droh",
+    "soundRu": "дро",
+    "context": "«Нет времени» — {{დრო არ მაქვს|дро ар ма́к-вс|у меня нет времени}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/dro.mp3",
+    "verified": false
+  },
+  {
+    "id": "akhlave",
+    "text": "ახლავე",
+    "en": "Right now",
+    "ru": "сейчас же, прямо сейчас",
+    "ipa": "/ɑχlɑvɛ/",
+    "soundEn": "AHKH-lah-veh",
+    "soundRu": "а́х-ла-вэ",
+    "context": "{{ახლა|а́х-ла|сейчас}} + {{ვე|вэ}} «как раз».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/akhlave.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "adre",
+    "text": "ადრე",
+    "en": "Early; before",
+    "ru": "рано; раньше",
+    "ipa": "/ɑdrɛ/",
+    "soundEn": "AHD-reh",
+    "soundRu": "а́д-рэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/adre.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gvian",
+    "text": "გვიან",
+    "en": "Late",
+    "ru": "поздно",
+    "ipa": "/ɡviɑn/",
+    "soundEn": "GVEE-ahn",
+    "soundRu": "гви́-ан",
+    "context": "«Уже поздно» — {{უკვე გვიანია|у́к'-вэ гви́-а-ни-а|уже поздно}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/gvian.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "male",
+    "text": "მალე",
+    "en": "Soon",
+    "ru": "скоро",
+    "ipa": "/mɑlɛ/",
+    "soundEn": "MAH-leh",
+    "soundRu": "ма́-лэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/male.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ukve",
+    "text": "უკვე",
+    "en": "Already",
+    "ru": "уже",
+    "ipa": "/ukʼvɛ/",
+    "soundEn": "OOK'-veh",
+    "soundRu": "у́к'-вэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/ukve.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "jer",
+    "text": "ჯერ",
+    "en": "Yet; first",
+    "ru": "ещё; сначала",
+    "ipa": "/d͡ʒɛr/",
+    "soundEn": "jehr",
+    "soundRu": "джэр",
+    "context": "«Ещё нет» — {{ჯერ არა|джэр а́-ра|ещё нет}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/jer.mp3",
+    "verified": false
+  },
+  {
+    "id": "qoveldghe",
+    "text": "ყოველდღე",
+    "en": "Every day",
+    "ru": "каждый день",
+    "ipa": "/qʼɔvɛldɣɛ/",
+    "soundEn": "Q'OH-vehl-dgheh",
+    "soundRu": "къо́-вэл-дгхэ",
+    "context": "{{ყოველი|къо́-вэ-ли|каждый}} + {{დღე|дгхэ|день}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/qoveldghe.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "qoveltvis",
+    "text": "ყოველთვის",
+    "en": "Always",
+    "ru": "всегда",
+    "ipa": "/qʼɔvɛltʰvis/",
+    "soundEn": "Q'OH-vehl-tvees",
+    "soundRu": "къо́-вэл-твис",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/qoveltvis.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khandakhan",
+    "text": "ხანდახან",
+    "en": "Sometimes",
+    "ru": "иногда",
+    "ipa": "/χɑndɑχɑn/",
+    "soundEn": "KHAHN-dah-khahn",
+    "soundRu": "ха́н-да-хан",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/khandakhan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "arasdros",
+    "text": "არასდროს",
+    "en": "Never",
+    "ru": "никогда",
+    "ipa": "/ɑrɑsdrɔs/",
+    "soundEn": "AH-rahs-drohs",
+    "soundRu": "а́-рас-дрос",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/ka/words/arasdros.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "nakhevari",
+    "text": "ნახევარი",
+    "en": "Half",
+    "ru": "половина",
+    "ipa": "/nɑχɛvɑri/",
+    "soundEn": "NAH-kheh-vah-ree",
+    "soundRu": "на́-хэ-ва-ри",
+    "context": "О времени — как в русском «половина третьего»: {{სამის ნახევარია|са́-мис на́-хэ-ва-ри-а|половина третьего}}.",
+    "categories": [
+      "time-clock"
+    ],
+    "audio": "audio/ka/words/nakhevari.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ritskhvi",
+    "text": "რიცხვი",
+    "en": "Date (day of the month); number",
+    "ru": "число",
+    "ipa": "/rit͡sʰχvi/",
+    "soundEn": "REETS-khvee",
+    "soundRu": "ри́ц-хви",
+    "context": "{{რა რიცხვია დღეს?|ра ри́ц-хви-а дгхэс|какое сегодня число?}}",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/ka/words/ritskhvi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tarighi",
+    "text": "თარიღი",
+    "en": "Date (full date, e.g. on a form)",
+    "ru": "дата",
+    "ipa": "/tʰɑriɣi/",
+    "soundEn": "TAH-ree-ghee",
+    "soundRu": "та́-ри-гхи",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/ka/words/tarighi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saukune",
+    "text": "საუკუნე",
+    "en": "Century",
+    "ru": "век",
+    "ipa": "/sɑukʼunɛ/",
+    "soundEn": "SAH-oo-k'oo-neh",
+    "soundRu": "са́-у-к'у-нэ",
+    "context": "{{ოცდამეერთე საუკუნე|о́ц-да-мэ-эр-тэ са́-у-к'у-нэ|двадцать первый век}}.",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/ka/words/saukune.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dabadebis-dghe",
+    "text": "დაბადების დღე",
+    "en": "Birthday",
+    "ru": "день рождения",
+    "ipa": "/dɑbɑdɛbis dɣɛ/",
+    "soundEn": "DAH-bah-deh-bees dgheh",
+    "soundRu": "да́-ба-дэ-бис дгхэ",
+    "context": "Дословно «день рождения». Поздравить: {{გილოცავ!|ги́-ло-цав|поздравляю!}}",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/ka/words/dabadebis-dghe.mp3",
+    "verified": false,
+    "doubt": "Проверить {{გილოცავ|ги́-ло-цав|поздравляю}} (на «ты»). Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dghesastsauli",
+    "text": "დღესასწაული",
+    "en": "Holiday, feast day",
+    "ru": "праздник",
+    "ipa": "/dɣɛsɑst͡sʼɑuli/",
+    "soundEn": "DGHEH-sahs-ts'ah-oo-lee",
+    "soundRu": "дгхэ́-сас-ц'а-у-ли",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/ka/words/dghesastsauli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rule-clock-hours",
+    "title": "What time is it? … o'clock",
+    "rule": "Спросить время: {{რომელი საათია?|ро́-мэ-ли са́-а-ти-а|который час?}} Ответ: число + {{საათია|са́-а-ти-а|час (есть)}}: {{სამი საათია|са́-ми са́-а-ти-а|три часа}}. {{ა|а}} на конце — короткое «есть». После числа слово остаётся в единственном числе.",
+    "examples": [
+      {
+        "text": "ორი საათია",
+        "ipa": "/ɔri sɑɑtʰiɑ/",
+        "soundRu": "о́-ри са́-а-ти-а",
+        "en": "It's two o'clock",
+        "ru": "Два часа",
+        "audio": "audio/ka/words/ori-saatia.mp3"
+      },
+      {
+        "text": "ხუთი საათია",
+        "ipa": "/χutʰi sɑɑtʰiɑ/",
+        "soundRu": "ху́-ти са́-а-ти-а",
+        "en": "It's five o'clock",
+        "ru": "Пять часов",
+        "audio": "audio/ka/words/khuti-saatia.mp3"
+      },
+      {
+        "text": "თორმეტი საათია",
+        "ipa": "/tʰɔrmɛtʼi sɑɑtʰiɑ/",
+        "soundRu": "то́р-мэ-т'и са́-а-ти-а",
+        "en": "It's twelve o'clock",
+        "ru": "Двенадцать часов",
+        "audio": "audio/ka/words/tormeti-saatia.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rule-clock-at",
+    "title": "At … o'clock",
+    "rule": "«В три часа» — {{სამ საათზე|сам са́-ат-зэ|в три часа}}: у слова «час» окончание {{ზე|зэ}} («на»), а число теряет {{ი|и}} на конце. Спросить: {{რომელ საათზე?|ро́-мэл са́-ат-зэ|во сколько?}}",
+    "examples": [
+      {
+        "text": "ორ საათზე",
+        "ipa": "/ɔr sɑɑtʰzɛ/",
+        "soundRu": "ор са́-ат-зэ",
+        "en": "At two o'clock",
+        "ru": "В два часа",
+        "audio": "audio/ka/words/or-saatze.mp3"
+      },
+      {
+        "text": "ათ საათზე",
+        "ipa": "/ɑtʰ sɑɑtʰzɛ/",
+        "soundRu": "ат са́-ат-зэ",
+        "en": "At ten o'clock",
+        "ru": "В десять часов",
+        "audio": "audio/ka/words/at-saatze.mp3"
+      },
+      {
+        "text": "რვა საათზე",
+        "ipa": "/rvɑ sɑɑtʰzɛ/",
+        "soundRu": "рва са́-ат-зэ",
+        "en": "At eight o'clock",
+        "ru": "В восемь часов",
+        "audio": "audio/ka/words/rva-saatze.mp3"
+      },
+      {
+        "text": "რომელ საათზე?",
+        "ipa": "/rɔmɛl sɑɑtʰzɛ/",
+        "soundRu": "ро́-мэл са́-ат-зэ",
+        "en": "At what time?",
+        "ru": "Во сколько?",
+        "audio": "audio/ka/words/romel-saatze.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false,
+    "doubt": "Проверить. {{რვა|рва|восемь}} кончается на {{ა|а}}, поэтому не меняется. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rule-clock-half",
+    "title": "Half past: half of the next hour",
+    "rule": "Как в русском «половина третьего»: {{ნახევარი|на́-хэ-ва-ри|половина}} следующего часа, а число часа — с окончанием {{ის|ис}}: {{სამის ნახევარია|са́-мис на́-хэ-ва-ри-а|половина третьего, 2:30}}.",
+    "examples": [
+      {
+        "text": "ორის ნახევარია",
+        "ipa": "/ɔris nɑχɛvɑriɑ/",
+        "soundRu": "о́-рис на́-хэ-ва-ри-а",
+        "en": "It's half past one (1:30)",
+        "ru": "Половина второго",
+        "audio": "audio/ka/words/oris-nakhevaria.mp3"
+      },
+      {
+        "text": "ექვსის ნახევარია",
+        "ipa": "/ɛkʰvsis nɑχɛvɑriɑ/",
+        "soundRu": "э́к-всис на́-хэ-ва-ри-а",
+        "en": "It's half past five (5:30)",
+        "ru": "Половина шестого",
+        "audio": "audio/ka/words/ekvsis-nakhevaria.mp3"
+      },
+      {
+        "text": "ათის ნახევარზე",
+        "ipa": "/ɑtʰis nɑχɛvɑrzɛ/",
+        "soundRu": "а́-тис на́-хэ-вар-зэ",
+        "en": "At half past nine (9:30)",
+        "ru": "В половине десятого",
+        "audio": "audio/ka/words/atis-nakhevarze.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false,
+    "doubt": "Проверить все примеры. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rule-clock-minutes",
+    "title": "Minutes past and to",
+    "rule": "Проще всего — как на электронных часах: {{სამი საათი და ათი წუთი|са́-ми са́-а-ти да а́-ти ц'у́-ти|три часа десять минут}}. «Без десяти четыре»: {{ოთხს აკლია ათი წუთი|отхс а́к'-ли-а а́-ти ц'у́-ти|без десяти четыре}}, дословно «четырём не хватает десяти минут».",
+    "examples": [
+      {
+        "text": "სამი საათი და ათი წუთი",
+        "ipa": "/sɑmi sɑɑtʰi dɑ ɑtʰi t͡sʼutʰi/",
+        "soundRu": "са́-ми са́-а-ти да а́-ти ц'у́-ти",
+        "en": "3:10",
+        "ru": "Три часа десять минут",
+        "audio": "audio/ka/words/sami-saati-da-ati-tsuti.mp3"
+      },
+      {
+        "text": "ოთხს აკლია ათი წუთი",
+        "ipa": "/ɔtʰχs ɑkʼliɑ ɑtʰi t͡sʼutʰi/",
+        "soundRu": "отхс а́к'-ли-а а́-ти ц'у́-ти",
+        "en": "3:50, ten to four",
+        "ru": "Без десяти четыре",
+        "audio": "audio/ka/words/otkhs-aklia-ati-tsuti.mp3"
+      },
+      {
+        "text": "ორს აკლია თხუთმეტი წუთი",
+        "ipa": "/ɔrs ɑkʼliɑ tʰχutʰmɛtʼi t͡sʼutʰi/",
+        "soundRu": "орс а́к'-ли-а тху́т-мэ-т'и ц'у́-ти",
+        "en": "1:45, a quarter to two",
+        "ru": "Без пятнадцати два",
+        "audio": "audio/ka/words/ors-aklia-tkhutmeti-tsuti.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false,
+    "doubt": "Проверить, какие формы обычны в разговоре; например, говорят ли и «{{ოთხის ათი წუთია|о́т-хис а́-ти ц'у́-ти-а|десять минут четвёртого}}». Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rule-clock-day-parts",
+    "title": "Morning, evening, night",
+    "rule": "Чтобы уточнить время суток, перед временем ставят {{დილის|ди́-лис|утра}}, {{საღამოს|са́-гха-мос|вечера}} или {{ღამის|гха́-мис|ночи}}. В расписаниях и на вывесках время пишут по 24 часа: 18:00.",
+    "examples": [
+      {
+        "text": "დილის რვა საათი",
+        "ipa": "/dilis rvɑ sɑɑtʰi/",
+        "soundRu": "ди́-лис рва са́-а-ти",
+        "en": "8 a.m.",
+        "ru": "Восемь утра",
+        "audio": "audio/ka/words/dilis-rva-saati.mp3"
+      },
+      {
+        "text": "საღამოს შვიდი საათი",
+        "ipa": "/sɑɣɑmɔs ʃvidi sɑɑtʰi/",
+        "soundRu": "са́-гха-мос шви́-ди са́-а-ти",
+        "en": "7 p.m.",
+        "ru": "Семь вечера",
+        "audio": "audio/ka/words/saghamos-shvidi-saati.mp3"
+      },
+      {
+        "text": "ღამის ორი საათი",
+        "ipa": "/ɣɑmis ɔri sɑɑtʰi/",
+        "soundRu": "гха́-мис о́-ри са́-а-ти",
+        "en": "2 a.m.",
+        "ru": "Два часа ночи",
+        "audio": "audio/ka/words/ghamis-ori-saati.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false,
+    "doubt": "Проверить примеры. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rule-dates",
+    "title": "Dates: number + month",
+    "rule": "Дата: число + месяц, и число обычное, не порядковое: {{ცხრა აპრილი|цхра а́-п'ри-ли|девятое апреля}}. Только первое число месяца — порядковое: {{პირველი იანვარი|п'и́р-вэ-ли и́-ан-ва-ри|первое января}}. Спросить: {{რა რიცხვია დღეს?|ра ри́ц-хви-а дгхэс|какое сегодня число?}}",
+    "examples": [
+      {
+        "text": "პირველი იანვარი",
+        "ipa": "/pʼirvɛli iɑnvɑri/",
+        "soundRu": "п'и́р-вэ-ли и́-ан-ва-ри",
+        "en": "1 January",
+        "ru": "Первое января",
+        "audio": "audio/ka/words/pirveli-ianvari.mp3"
+      },
+      {
+        "text": "ცხრა აპრილი",
+        "ipa": "/t͡sʰχrɑ ɑpʼrili/",
+        "soundRu": "цхра а́-п'ри-ли",
+        "en": "9 April",
+        "ru": "Девятое апреля",
+        "audio": "audio/ka/words/tskhra-aprili.mp3"
+      },
+      {
+        "text": "ოცდაექვსი მაისი",
+        "ipa": "/ɔt͡sʰdɑɛkʰvsi mɑisi/",
+        "soundRu": "о́ц-да-эк-вси ма́-и-си",
+        "en": "26 May (Independence Day)",
+        "ru": "Двадцать шестое мая (День независимости)",
+        "audio": "audio/ka/words/otsdaekvsi-maisi.mp3"
+      },
+      {
+        "text": "ექვსი დეკემბერი",
+        "ipa": "/ɛkʰvsi dɛkʼɛmbɛri/",
+        "soundRu": "э́к-вси дэ́-к'эм-бэ-ри",
+        "en": "6 December",
+        "ru": "Шестое декабря",
+        "audio": "audio/ka/words/ekvsi-dekemberi.mp3"
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false,
+    "doubt": "Проверить, что первое число всегда называют {{პირველი|п'и́р-вэ-ли|первый}}. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rule-on-a-day",
+    "title": "On Monday, on 6 December, in 2026",
+    "rule": "«Когда?» — окончание {{ს|с}}: {{ორშაბათს|о́р-ша-батс|в понедельник}}. Число перед ним теряет {{ი|и}} на конце: {{ექვს დეკემბერს|эквс дэ́-к'эм-бэрс|шестого декабря}}. С годом так же: {{წელს|ц'элс|в году}}. Но времена года — с {{ში|ши}}: {{ზაფხულში|за́п-хул-ши|летом}}.",
+    "examples": [
+      {
+        "text": "ორშაბათს",
+        "ipa": "/ɔrʃɑbɑtʰs/",
+        "soundRu": "о́р-ша-батс",
+        "en": "On Monday",
+        "ru": "В понедельник",
+        "audio": "audio/ka/words/orshabats.mp3"
+      },
+      {
+        "text": "ექვს დეკემბერს",
+        "ipa": "/ɛkʰvs dɛkʼɛmbɛrs/",
+        "soundRu": "эквс дэ́-к'эм-бэрс",
+        "en": "On 6 December",
+        "ru": "Шестого декабря",
+        "audio": "audio/ka/words/ekvs-dekembers.mp3"
+      },
+      {
+        "text": "ორი ათას ოცდაექვს წელს",
+        "ipa": "/ɔri ɑtʰɑs ɔt͡sʰdɑɛkʰvs t͡sʼɛls/",
+        "soundRu": "о́-ри а́-тас о́ц-да-эквс ц'элс",
+        "en": "In 2026",
+        "ru": "В 2026 году",
+        "audio": "audio/ka/words/ori-atas-otsdaekvs-tsels.mp3"
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false,
+    "doubt": "Проверить все примеры, особенно год. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   }
 ]
