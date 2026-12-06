@@ -1,0 +1,334 @@
+[
+  {
+    "id": "an-en",
+    "pattern": "an / am / en / em",
+    "title": "AN, EN: nasal 'ah'",
+    "ipa": "/ɑ̃/",
+    "soundEn": "ahⁿ: 'ah' through the nose, no n",
+    "soundRu": "аⁿ",
+    "rule": "Знак ⁿ значит: «н» не произносить, а сказать гласную в нос. {{an|аⁿ}}, {{en|аⁿ}} — носовое «а». Перед {{b|б}} и {{p|п}} пишется {{m|м}}: {{am|аⁿ}}, {{em|аⁿ}}.",
+    "examples": [
+      {
+        "text": "en",
+        "ipa": "/ɑ̃/",
+        "soundRu": "аⁿ",
+        "en": "in",
+        "ru": "в",
+        "audio": "audio/fr/reading/en.mp3"
+      },
+      {
+        "text": "le temps",
+        "ipa": "/lə tɑ̃/",
+        "soundRu": "лё та́ⁿ",
+        "en": "time, weather",
+        "ru": "время, погода",
+        "audio": "audio/fr/reading/le-temps.mp3"
+      },
+      {
+        "text": "l'enfant",
+        "ipa": "/lɑ̃.fɑ̃/",
+        "soundRu": "лаⁿ-фа́ⁿ",
+        "en": "child",
+        "ru": "ребёнок",
+        "audio": "audio/fr/reading/l-enfant.mp3"
+      },
+      {
+        "text": "la chambre",
+        "ipa": "/la ʃɑ̃bʁ/",
+        "soundRu": "ла ша́ⁿбр",
+        "en": "bedroom, room",
+        "ru": "комната, номер",
+        "audio": "audio/fr/reading/la-chambre.mp3"
+      },
+      {
+        "text": "maman",
+        "ipa": "/ma.mɑ̃/",
+        "soundRu": "ма-ма́ⁿ",
+        "en": "mum",
+        "ru": "мама",
+        "audio": "audio/fr/reading/maman.mp3"
+      }
+    ],
+    "categories": [
+      "nasals"
+    ],
+    "audio": "audio/fr/reading/an-en.mp3",
+    "say": "en | le temps | l'enfant | la chambre | maman",
+    "verified": false
+  },
+  {
+    "id": "on",
+    "pattern": "on / om",
+    "title": "ON: nasal 'oh'",
+    "ipa": "/ɔ̃/",
+    "soundEn": "ohⁿ: 'oh' through the nose",
+    "soundRu": "оⁿ",
+    "rule": "{{on|оⁿ}} — носовое «о». Перед {{b|б}} и {{p|п}} пишется {{om|оⁿ}}.",
+    "examples": [
+      {
+        "text": "bon",
+        "ipa": "/bɔ̃/",
+        "soundRu": "боⁿ",
+        "en": "good",
+        "ru": "хороший",
+        "audio": "audio/fr/reading/bon.mp3"
+      },
+      {
+        "text": "le pont",
+        "ipa": "/lə pɔ̃/",
+        "soundRu": "лё по́ⁿ",
+        "en": "bridge",
+        "ru": "мост",
+        "audio": "audio/fr/reading/le-pont.mp3"
+      },
+      {
+        "text": "le nom",
+        "ipa": "/lə nɔ̃/",
+        "soundRu": "лё но́ⁿ",
+        "en": "name",
+        "ru": "имя, фамилия",
+        "audio": "audio/fr/reading/le-nom.mp3"
+      },
+      {
+        "text": "combien",
+        "ipa": "/kɔ̃.bjɛ̃/",
+        "soundRu": "коⁿ-бьэ́ⁿ",
+        "en": "how much",
+        "ru": "сколько",
+        "audio": "audio/fr/reading/combien.mp3"
+      }
+    ],
+    "categories": [
+      "nasals"
+    ],
+    "audio": "audio/fr/reading/on.mp3",
+    "say": "bon | le pont | le nom | combien",
+    "verified": false
+  },
+  {
+    "id": "in",
+    "pattern": "in / im / ain / ein / un",
+    "title": "IN, AIN, UN: nasal 'a' as in 'bag'",
+    "ipa": "/ɛ̃/",
+    "soundEn": "aⁿ: 'a' of 'bag' through the nose",
+    "soundRu": "эⁿ",
+    "rule": "{{in|эⁿ}}, {{im|эⁿ}}, {{ain|эⁿ}}, {{ein|эⁿ}}, {{yn|эⁿ}} — носовое «э». {{un|эⁿ}} раньше звучал иначе, но сейчас во Франции почти всегда так же.",
+    "examples": [
+      {
+        "text": "le vin",
+        "ipa": "/lə vɛ̃/",
+        "soundRu": "лё вэ́ⁿ",
+        "en": "wine",
+        "ru": "вино",
+        "audio": "audio/fr/reading/le-vin.mp3"
+      },
+      {
+        "text": "le pain",
+        "ipa": "/lə pɛ̃/",
+        "soundRu": "лё пэ́ⁿ",
+        "en": "bread",
+        "ru": "хлеб",
+        "audio": "audio/fr/reading/le-pain.mp3"
+      },
+      {
+        "text": "plein",
+        "ipa": "/plɛ̃/",
+        "soundRu": "плэⁿ",
+        "en": "full",
+        "ru": "полный",
+        "audio": "audio/fr/reading/plein.mp3"
+      },
+      {
+        "text": "important",
+        "ipa": "/ɛ̃.pɔʁ.tɑ̃/",
+        "soundRu": "эⁿ-пор-та́ⁿ",
+        "en": "important",
+        "ru": "важный",
+        "audio": "audio/fr/reading/important.mp3"
+      },
+      {
+        "text": "lundi",
+        "ipa": "/lɛ̃.di/",
+        "soundRu": "лэⁿ-ди́",
+        "en": "Monday",
+        "ru": "понедельник",
+        "audio": "audio/fr/reading/lundi.mp3"
+      }
+    ],
+    "categories": [
+      "nasals"
+    ],
+    "audio": "audio/fr/reading/in.mp3",
+    "say": "le vin | le pain | plein | important | lundi",
+    "verified": false,
+    "doubt": "{{un|эⁿ}} как [œ̃] ещё слышно на юге Франции и в Бельгии; здесь — парижское [ɛ̃]."
+  },
+  {
+    "id": "ien",
+    "pattern": "ien",
+    "title": "IEN: 'yaⁿ'",
+    "ipa": "/jɛ̃/",
+    "soundEn": "yaⁿ: 'y' + nasal 'a' of 'bag'",
+    "soundRu": "ьэⁿ",
+    "rule": "{{ien|ьэⁿ}} — короткое «й» и носовое «эⁿ».",
+    "examples": [
+      {
+        "text": "bien",
+        "ipa": "/bjɛ̃/",
+        "soundRu": "бьэⁿ",
+        "en": "well",
+        "ru": "хорошо",
+        "audio": "audio/fr/reading/bien.mp3"
+      },
+      {
+        "text": "rien",
+        "ipa": "/ʁjɛ̃/",
+        "soundRu": "рьэⁿ",
+        "en": "nothing",
+        "ru": "ничего",
+        "audio": "audio/fr/reading/rien.mp3"
+      },
+      {
+        "text": "le chien",
+        "ipa": "/lə ʃjɛ̃/",
+        "soundRu": "лё шьэ́ⁿ",
+        "en": "dog",
+        "ru": "собака",
+        "audio": "audio/fr/reading/le-chien.mp3"
+      },
+      {
+        "text": "italien",
+        "ipa": "/i.ta.ljɛ̃/",
+        "soundRu": "и-та-льэ́ⁿ",
+        "en": "Italian",
+        "ru": "итальянский",
+        "audio": "audio/fr/reading/italien.mp3"
+      }
+    ],
+    "exceptions": [
+      "Перед {{c|с}} и {{t|т}} — «яⁿ»: {{la science|ла сья́ⁿс|наука}}, {{le client|лё кли-я́ⁿ|клиент}}."
+    ],
+    "categories": [
+      "nasals"
+    ],
+    "audio": "audio/fr/reading/ien.mp3",
+    "say": "bien | rien | le chien | italien",
+    "verified": false
+  },
+  {
+    "id": "oin",
+    "pattern": "oin",
+    "title": "OIN: 'waⁿ'",
+    "ipa": "/wɛ̃/",
+    "soundEn": "waⁿ: 'w' + nasal 'a' of 'bag'",
+    "soundRu": "уэⁿ",
+    "rule": "{{oin|уэⁿ}} — «у» и носовое «эⁿ», одним слогом.",
+    "examples": [
+      {
+        "text": "loin",
+        "ipa": "/lwɛ̃/",
+        "soundRu": "луэⁿ",
+        "en": "far",
+        "ru": "далеко",
+        "audio": "audio/fr/reading/loin.mp3"
+      },
+      {
+        "text": "moins",
+        "ipa": "/mwɛ̃/",
+        "soundRu": "муэⁿ",
+        "en": "less",
+        "ru": "меньше",
+        "audio": "audio/fr/reading/moins.mp3"
+      },
+      {
+        "text": "le coin",
+        "ipa": "/lə kwɛ̃/",
+        "soundRu": "лё куэ́ⁿ",
+        "en": "corner",
+        "ru": "угол",
+        "audio": "audio/fr/reading/le-coin.mp3"
+      },
+      {
+        "text": "le besoin",
+        "ipa": "/lə bə.zwɛ̃/",
+        "soundRu": "лё бё-зуэ́ⁿ",
+        "en": "need",
+        "ru": "нужда, потребность",
+        "audio": "audio/fr/reading/le-besoin.mp3"
+      }
+    ],
+    "categories": [
+      "nasals"
+    ],
+    "audio": "audio/fr/reading/oin.mp3",
+    "say": "loin | moins | le coin | le besoin",
+    "verified": false
+  },
+  {
+    "id": "not-nasal",
+    "pattern": "bon / bonne",
+    "title": "When it is NOT nasal",
+    "soundEn": "a vowel or a double n/m after it: a plain vowel + n",
+    "soundRu": "он, ан, ин",
+    "rule": "Носового звука нет, если после {{n|н}} или {{m|м}} идёт гласная или вторая {{n|н}} / {{m|м}}. Тогда гласная обычная и «н» звучит: {{bon|боⁿ|хороший}} — {{bonne|бон|хорошая}}.",
+    "examples": [
+      {
+        "text": "bon",
+        "ipa": "/bɔ̃/",
+        "soundRu": "боⁿ",
+        "en": "good (m)",
+        "ru": "хороший",
+        "audio": "audio/fr/reading/bon.mp3"
+      },
+      {
+        "text": "bonne",
+        "ipa": "/bɔn/",
+        "soundRu": "бон",
+        "en": "good (f)",
+        "ru": "хорошая",
+        "audio": "audio/fr/reading/bonne.mp3"
+      },
+      {
+        "text": "un an",
+        "ipa": "/œ̃.nɑ̃/",
+        "soundRu": "эⁿ-на́ⁿ",
+        "en": "a year",
+        "ru": "год",
+        "audio": "audio/fr/reading/un-an.mp3"
+      },
+      {
+        "text": "l'année",
+        "ipa": "/la.ne/",
+        "soundRu": "ла-нэ́",
+        "en": "year (the whole year)",
+        "ru": "год (весь год)",
+        "audio": "audio/fr/reading/l-annee.mp3"
+      },
+      {
+        "text": "fin",
+        "ipa": "/fɛ̃/",
+        "soundRu": "фэⁿ",
+        "en": "thin, fine (m)",
+        "ru": "тонкий",
+        "audio": "audio/fr/reading/fin.mp3"
+      },
+      {
+        "text": "fine",
+        "ipa": "/fin/",
+        "soundRu": "фин",
+        "en": "thin, fine (f)",
+        "ru": "тонкая",
+        "audio": "audio/fr/reading/fine.mp3"
+      }
+    ],
+    "exceptions": [
+      "В начале слова {{emm-|аⁿм}} и {{enn-|аⁿн}} остаются носовыми: {{emmener|аⁿм-нэ́|увести}}, {{l'ennui|лаⁿ-нюи́|скука}}."
+    ],
+    "categories": [
+      "nasals"
+    ],
+    "audio": "audio/fr/reading/not-nasal.mp3",
+    "say": "bon | bonne | un an | l'année | fin | fine",
+    "verified": false
+  }
+]

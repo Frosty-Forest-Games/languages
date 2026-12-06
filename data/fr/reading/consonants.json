@@ -1,20 +1,301 @@
 [
   {
+    "id": "ch",
+    "pattern": "ch",
+    "title": "CH: 'sh'",
+    "ipa": "/ʃ/",
+    "soundEn": "sh, as in 'shop'",
+    "soundRu": "ш",
+    "rule": "{{ch|ш}} читается как «ш», не «ч».",
+    "examples": [
+      {
+        "text": "le chat",
+        "ipa": "/lə ʃa/",
+        "soundRu": "лё ша́",
+        "en": "cat",
+        "ru": "кошка",
+        "audio": "audio/fr/reading/le-chat.mp3"
+      },
+      {
+        "text": "le chocolat",
+        "ipa": "/lə ʃɔ.kɔ.la/",
+        "soundRu": "лё шо-ко-ла́",
+        "en": "chocolate",
+        "ru": "шоколад",
+        "audio": "audio/fr/reading/le-chocolat.mp3"
+      },
+      {
+        "text": "chercher",
+        "ipa": "/ʃɛʁ.ʃe/",
+        "soundRu": "шэр-шэ́",
+        "en": "to look for",
+        "ru": "искать",
+        "audio": "audio/fr/reading/chercher.mp3"
+      },
+      {
+        "text": "le marché",
+        "ipa": "/lə maʁ.ʃe/",
+        "soundRu": "лё мар-шэ́",
+        "en": "market",
+        "ru": "рынок",
+        "audio": "audio/fr/reading/le-marche.mp3"
+      }
+    ],
+    "exceptions": [
+      "В словах из греческого — «к»: {{l'orchestre|лор-кэ́стр|оркестр}}, {{le chœur|лё кё́р|хор}}."
+    ],
+    "categories": [
+      "consonants"
+    ],
+    "audio": "audio/fr/reading/ch.mp3",
+    "say": "le chat | le chocolat | chercher | le marché",
+    "verified": false
+  },
+  {
+    "id": "gn",
+    "pattern": "gn",
+    "title": "GN: 'ny'",
+    "ipa": "/ɲ/",
+    "soundEn": "ny, as in 'canyon'",
+    "soundRu": "нь",
+    "rule": "{{gn|нь}} читается как «нь».",
+    "examples": [
+      {
+        "text": "la montagne",
+        "ipa": "/la mɔ̃.taɲ/",
+        "soundRu": "ла моⁿ-та́нь",
+        "en": "mountain",
+        "ru": "гора",
+        "audio": "audio/fr/reading/la-montagne.mp3"
+      },
+      {
+        "text": "le champagne",
+        "ipa": "/lə ʃɑ̃.paɲ/",
+        "soundRu": "лё шаⁿ-па́нь",
+        "en": "champagne",
+        "ru": "шампанское",
+        "audio": "audio/fr/reading/le-champagne.mp3"
+      },
+      {
+        "text": "gagner",
+        "ipa": "/ɡa.ɲe/",
+        "soundRu": "га-ньэ́",
+        "en": "to win, to earn",
+        "ru": "выиграть, зарабатывать",
+        "audio": "audio/fr/reading/gagner.mp3"
+      },
+      {
+        "text": "la ligne",
+        "ipa": "/la liɲ/",
+        "soundRu": "ла ли́нь",
+        "en": "line",
+        "ru": "линия",
+        "audio": "audio/fr/reading/la-ligne.mp3"
+      }
+    ],
+    "categories": [
+      "consonants"
+    ],
+    "audio": "audio/fr/reading/gn.mp3",
+    "say": "la montagne | le champagne | gagner | la ligne",
+    "verified": false
+  },
+  {
+    "id": "ph",
+    "pattern": "ph",
+    "title": "PH: 'f'",
+    "ipa": "/f/",
+    "soundEn": "f",
+    "soundRu": "ф",
+    "rule": "{{ph|ф}} читается как «ф».",
+    "examples": [
+      {
+        "text": "la pharmacie",
+        "ipa": "/la faʁ.ma.si/",
+        "soundRu": "ла фар-ма-си́",
+        "en": "pharmacy",
+        "ru": "аптека",
+        "audio": "audio/fr/reading/la-pharmacie.mp3"
+      },
+      {
+        "text": "le téléphone",
+        "ipa": "/lə te.le.fɔn/",
+        "soundRu": "лё тэ-лэ-фо́н",
+        "en": "phone",
+        "ru": "телефон",
+        "audio": "audio/fr/reading/le-telephone.mp3"
+      },
+      {
+        "text": "la photo",
+        "ipa": "/la fɔ.to/",
+        "soundRu": "ла фо-то́",
+        "en": "photo",
+        "ru": "фото",
+        "audio": "audio/fr/reading/la-photo.mp3"
+      }
+    ],
+    "categories": [
+      "consonants"
+    ],
+    "audio": "audio/fr/reading/ph.mp3",
+    "say": "la pharmacie | le téléphone | la photo",
+    "verified": false
+  },
+  {
+    "id": "th",
+    "pattern": "th",
+    "title": "TH: just 't'",
+    "ipa": "/t/",
+    "soundEn": "t (never 'th' as in 'the')",
+    "soundRu": "т",
+    "rule": "{{th|т}} читается как простое «т».",
+    "examples": [
+      {
+        "text": "le thé",
+        "ipa": "/lə te/",
+        "soundRu": "лё тэ́",
+        "en": "tea",
+        "ru": "чай",
+        "audio": "audio/fr/reading/le-the.mp3"
+      },
+      {
+        "text": "le théâtre",
+        "ipa": "/lə te.ɑtʁ/",
+        "soundRu": "лё тэ-а́тр",
+        "en": "theatre",
+        "ru": "театр",
+        "audio": "audio/fr/reading/le-theatre.mp3"
+      },
+      {
+        "text": "le thon",
+        "ipa": "/lə tɔ̃/",
+        "soundRu": "лё то́ⁿ",
+        "en": "tuna",
+        "ru": "тунец",
+        "audio": "audio/fr/reading/le-thon.mp3"
+      }
+    ],
+    "categories": [
+      "consonants"
+    ],
+    "audio": "audio/fr/reading/th.mp3",
+    "say": "le thé | le théâtre | le thon",
+    "verified": false
+  },
+  {
+    "id": "qu",
+    "pattern": "qu",
+    "title": "QU: 'k'",
+    "ipa": "/k/",
+    "soundEn": "k (the u is silent)",
+    "soundRu": "к",
+    "rule": "{{qu|к}} читается как «к», {{u|ю}} не звучит.",
+    "examples": [
+      {
+        "text": "qui",
+        "ipa": "/ki/",
+        "soundRu": "ки",
+        "en": "who",
+        "ru": "кто",
+        "audio": "audio/fr/reading/qui.mp3"
+      },
+      {
+        "text": "quatre",
+        "ipa": "/katʁ/",
+        "soundRu": "катр",
+        "en": "four",
+        "ru": "четыре",
+        "audio": "audio/fr/reading/quatre.mp3"
+      },
+      {
+        "text": "pourquoi",
+        "ipa": "/puʁ.kwa/",
+        "soundRu": "пур-куа́",
+        "en": "why",
+        "ru": "почему",
+        "audio": "audio/fr/reading/pourquoi.mp3"
+      },
+      {
+        "text": "la question",
+        "ipa": "/la kɛs.tjɔ̃/",
+        "soundRu": "ла кэс-тьо́ⁿ",
+        "en": "question",
+        "ru": "вопрос",
+        "audio": "audio/fr/reading/la-question.mp3"
+      }
+    ],
+    "categories": [
+      "consonants"
+    ],
+    "audio": "audio/fr/reading/qu.mp3",
+    "say": "qui | quatre | pourquoi | la question",
+    "verified": false
+  },
+  {
+    "id": "gu",
+    "pattern": "gu",
+    "title": "GU before e, i: hard 'g'",
+    "ipa": "/ɡ/",
+    "soundEn": "g, as in 'go' (the u is silent)",
+    "soundRu": "г",
+    "rule": "Перед {{e|э}} и {{i|и}} буква {{g|ж}} читалась бы как «ж». Немая {{u|ю}} после неё сохраняет твёрдое «г».",
+    "examples": [
+      {
+        "text": "la guerre",
+        "ipa": "/la ɡɛʁ/",
+        "soundRu": "ла гэ́р",
+        "en": "war",
+        "ru": "война",
+        "audio": "audio/fr/reading/la-guerre.mp3"
+      },
+      {
+        "text": "le guide",
+        "ipa": "/lə ɡid/",
+        "soundRu": "лё ги́д",
+        "en": "guide",
+        "ru": "гид, путеводитель",
+        "audio": "audio/fr/reading/le-guide.mp3"
+      },
+      {
+        "text": "la baguette",
+        "ipa": "/la ba.ɡɛt/",
+        "soundRu": "ла ба-гэ́т",
+        "en": "baguette",
+        "ru": "багет",
+        "audio": "audio/fr/reading/la-baguette.mp3"
+      },
+      {
+        "text": "la langue",
+        "ipa": "/la lɑ̃ɡ/",
+        "soundRu": "ла ла́ⁿг",
+        "en": "tongue, language",
+        "ru": "язык",
+        "audio": "audio/fr/reading/la-langue.mp3"
+      }
+    ],
+    "categories": [
+      "consonants"
+    ],
+    "audio": "audio/fr/reading/gu.mp3",
+    "say": "la guerre | le guide | la baguette | la langue",
+    "verified": false
+  },
+  {
     "id": "ill",
     "pattern": "ill",
     "title": "ILL: the 'y' sound",
     "ipa": "/j/",
     "soundEn": "like 'y' in 'yes'",
-    "soundRu": "как «й»",
-    "rule": "После гласной {{-ill-|й}} и {{-il|й}} на конце ({{travail|тра-ва́й|работа}}, {{soleil|со-ле́й|солнце}}), и чаще всего после согласной ({{fille|фи́й|девочка, дочь}}) читается как «й». Исключения, где читается «ил»: {{ville|ви́ль|город}}, {{mille|ми́ль|тысяча}}, {{tranquille|траⁿ-ки́ль|спокойный}} и их производные.",
+    "soundRu": "й",
+    "rule": "После гласной {{-ill-|й}} и {{-il|й}} на конце ({{travail|тра-ва́й|работа}}, {{soleil|со-лэ́й|солнце}}) и чаще всего после согласной ({{fille|фий|девочка}}) читаются как «й».",
     "examples": [
       {
         "text": "la fille",
         "ipa": "/la fij/",
         "soundRu": "ла фи́й",
-        "en": "girl / daughter",
-        "ru": "девочка / дочь",
-        "audio": "audio/fr/reading/fille.mp3"
+        "en": "girl, daughter",
+        "ru": "девочка, дочь",
+        "audio": "audio/fr/reading/la-fille.mp3"
       },
       {
         "text": "le travail",
@@ -22,26 +303,41 @@
         "soundRu": "лё тра-ва́й",
         "en": "work",
         "ru": "работа",
-        "audio": "audio/fr/reading/travail.mp3"
+        "audio": "audio/fr/reading/le-travail.mp3"
       },
       {
         "text": "le soleil",
         "ipa": "/lə sɔ.lɛj/",
-        "soundRu": "лё со-ле́й",
+        "soundRu": "лё со-лэ́й",
         "en": "sun",
         "ru": "солнце",
-        "audio": "audio/fr/reading/soleil.mp3"
+        "audio": "audio/fr/reading/le-soleil.mp3"
+      },
+      {
+        "text": "la feuille",
+        "ipa": "/la fœj/",
+        "soundRu": "ла фё́й",
+        "en": "leaf, sheet",
+        "ru": "лист",
+        "audio": "audio/fr/reading/la-feuille.mp3"
+      },
+      {
+        "text": "la bouteille",
+        "ipa": "/la bu.tɛj/",
+        "soundRu": "ла бу-тэ́й",
+        "en": "bottle",
+        "ru": "бутылка",
+        "audio": "audio/fr/reading/la-bouteille.mp3"
       }
     ],
     "exceptions": [
-      "{{la ville|ла ви́ль|город}}",
-      "{{mille|ми́ль|тысяча}}",
-      "{{tranquille|траⁿ-ки́ль|спокойный}}"
+      "Читается «иль»: {{la ville|ла ви́ль|город}}, {{mille|миль|тысяча}}, {{tranquille|траⁿ-ки́ль|спокойный}}."
     ],
     "categories": [
       "consonants"
     ],
     "audio": "audio/fr/reading/ill.mp3",
+    "say": "la fille | le travail | le soleil | la feuille | la bouteille",
     "verified": false
   }
 ]

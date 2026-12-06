@@ -1,0 +1,387 @@
+[
+  {
+    "id": "c-cedilla",
+    "pattern": "c / ç",
+    "title": "C: 's' or 'k'; Ç is always 's'",
+    "ipa": "/s/, /k/",
+    "soundEn": "s before e, i, y; k before a, o, u",
+    "soundRu": "с / к",
+    "rule": "{{c|с}} перед {{e|э}}, {{i|и}}, {{y|и}} — «с», перед {{a|а}}, {{o|о}}, {{u|ю}} и согласными — «к». {{ç|с}} всегда «с»: так «с» ставят перед {{a|а}}, {{o|о}}, {{u|ю}}.",
+    "examples": [
+      {
+        "text": "le café",
+        "ipa": "/lə ka.fe/",
+        "soundRu": "лё ка-фэ́",
+        "en": "coffee, café",
+        "ru": "кофе, кафе",
+        "audio": "audio/fr/reading/le-cafe.mp3"
+      },
+      {
+        "text": "le citron",
+        "ipa": "/lə si.tʁɔ̃/",
+        "soundRu": "лё си-тро́ⁿ",
+        "en": "lemon",
+        "ru": "лимон",
+        "audio": "audio/fr/reading/le-citron.mp3"
+      },
+      {
+        "text": "merci",
+        "ipa": "/mɛʁ.si/",
+        "soundRu": "мэр-си́",
+        "en": "thank you",
+        "ru": "спасибо",
+        "audio": "audio/fr/reading/merci.mp3"
+      },
+      {
+        "text": "ça",
+        "ipa": "/sa/",
+        "soundRu": "са",
+        "en": "that",
+        "ru": "это",
+        "audio": "audio/fr/reading/ca.mp3"
+      },
+      {
+        "text": "le garçon",
+        "ipa": "/lə ɡaʁ.sɔ̃/",
+        "soundRu": "лё гар-со́ⁿ",
+        "en": "boy",
+        "ru": "мальчик",
+        "audio": "audio/fr/reading/le-garcon.mp3"
+      }
+    ],
+    "categories": [
+      "changing"
+    ],
+    "audio": "audio/fr/reading/c-cedilla.mp3",
+    "say": "le café | le citron | merci | ça | le garçon",
+    "verified": false
+  },
+  {
+    "id": "g-soft",
+    "pattern": "g",
+    "title": "G: 'zh' or 'g'",
+    "ipa": "/ʒ/, /ɡ/",
+    "soundEn": "zh before e, i, y; g before a, o, u",
+    "soundRu": "ж / г",
+    "rule": "{{g|ж}} перед {{e|э}}, {{i|и}}, {{y|и}} — «ж», перед {{a|а}}, {{o|о}}, {{u|ю}} — «г». Чтобы сохранить «ж» перед {{a|а}} или {{o|о}}, добавляют немую {{e|э}}: {{nous mangeons|ну маⁿ-жо́ⁿ|мы едим}}.",
+    "examples": [
+      {
+        "text": "la gare",
+        "ipa": "/la ɡaʁ/",
+        "soundRu": "ла га́р",
+        "en": "station",
+        "ru": "вокзал",
+        "audio": "audio/fr/reading/la-gare.mp3"
+      },
+      {
+        "text": "le gâteau",
+        "ipa": "/lə ɡɑ.to/",
+        "soundRu": "лё га-то́",
+        "en": "cake",
+        "ru": "торт, пирожное",
+        "audio": "audio/fr/reading/le-gateau.mp3"
+      },
+      {
+        "text": "rouge",
+        "ipa": "/ʁuʒ/",
+        "soundRu": "руж",
+        "en": "red",
+        "ru": "красный",
+        "audio": "audio/fr/reading/rouge.mp3"
+      },
+      {
+        "text": "la plage",
+        "ipa": "/la plaʒ/",
+        "soundRu": "ла пла́ж",
+        "en": "beach",
+        "ru": "пляж",
+        "audio": "audio/fr/reading/la-plage.mp3"
+      },
+      {
+        "text": "nous mangeons",
+        "ipa": "/nu mɑ̃.ʒɔ̃/",
+        "soundRu": "ну маⁿ-жо́ⁿ",
+        "en": "we eat",
+        "ru": "мы едим",
+        "audio": "audio/fr/reading/nous-mangeons.mp3"
+      }
+    ],
+    "categories": [
+      "changing"
+    ],
+    "audio": "audio/fr/reading/g-soft.mp3",
+    "say": "la gare | le gâteau | rouge | la plage | nous mangeons",
+    "verified": false
+  },
+  {
+    "id": "s-z",
+    "pattern": "s / ss",
+    "title": "S between vowels: 'z'",
+    "ipa": "/z/, /s/",
+    "soundEn": "s between two vowels = z; ss = s",
+    "soundRu": "з / с",
+    "rule": "Одна {{s|с}} между гласными читается как «з». Две {{ss|с}} — «с». Это меняет смысл.",
+    "examples": [
+      {
+        "text": "la rose",
+        "ipa": "/la ʁoz/",
+        "soundRu": "ла ро́з",
+        "en": "rose",
+        "ru": "роза",
+        "audio": "audio/fr/reading/la-rose.mp3"
+      },
+      {
+        "text": "le poison",
+        "ipa": "/lə pwa.zɔ̃/",
+        "soundRu": "лё пуа-зо́ⁿ",
+        "en": "poison",
+        "ru": "яд",
+        "audio": "audio/fr/reading/le-poison.mp3"
+      },
+      {
+        "text": "le poisson",
+        "ipa": "/lə pwa.sɔ̃/",
+        "soundRu": "лё пуа-со́ⁿ",
+        "en": "fish",
+        "ru": "рыба",
+        "audio": "audio/fr/reading/le-poisson.mp3"
+      },
+      {
+        "text": "le désert",
+        "ipa": "/lə de.zɛʁ/",
+        "soundRu": "лё дэ-зэ́р",
+        "en": "desert",
+        "ru": "пустыня",
+        "audio": "audio/fr/reading/le-desert.mp3"
+      },
+      {
+        "text": "le dessert",
+        "ipa": "/lə de.sɛʁ/",
+        "soundRu": "лё дэ-сэ́р",
+        "en": "dessert",
+        "ru": "десерт",
+        "audio": "audio/fr/reading/le-dessert.mp3"
+      }
+    ],
+    "categories": [
+      "changing"
+    ],
+    "audio": "audio/fr/reading/s-z.mp3",
+    "say": "la rose | le poison | le poisson | le désert | le dessert",
+    "verified": false
+  },
+  {
+    "id": "x",
+    "pattern": "x",
+    "title": "X: five ways",
+    "ipa": "/ks/, /ɡz/, /s/, /z/, —",
+    "soundEn": "ks, gz, s, z, or silent",
+    "soundRu": "кс, гз, с, з, —",
+    "rule": "{{x|кс}} обычно «кс», в начале слова перед гласной {{ex-|эгз}} — «гз». В числах {{six|сис|6}} и {{dix|дис|10}} — «с», в {{sixième|си-зьэ́м|шестой}} — «з». На конце слова {{x|кс}} обычно не читается.",
+    "examples": [
+      {
+        "text": "le taxi",
+        "ipa": "/lə tak.si/",
+        "soundRu": "лё так-си́",
+        "en": "taxi",
+        "ru": "такси",
+        "audio": "audio/fr/reading/le-taxi.mp3"
+      },
+      {
+        "text": "l'examen",
+        "ipa": "/lɛɡ.za.mɛ̃/",
+        "soundRu": "лэг-за-мэ́ⁿ",
+        "en": "exam",
+        "ru": "экзамен",
+        "audio": "audio/fr/reading/l-examen.mp3"
+      },
+      {
+        "text": "six",
+        "ipa": "/sis/",
+        "soundRu": "сис",
+        "en": "six",
+        "ru": "шесть",
+        "audio": "audio/fr/reading/six.mp3"
+      },
+      {
+        "text": "dixième",
+        "ipa": "/di.zjɛm/",
+        "soundRu": "ди-зьэ́м",
+        "en": "tenth",
+        "ru": "десятый",
+        "audio": "audio/fr/reading/dixieme.mp3"
+      },
+      {
+        "text": "le prix",
+        "ipa": "/lə pʁi/",
+        "soundRu": "лё при́",
+        "en": "price, prize",
+        "ru": "цена, приз",
+        "audio": "audio/fr/reading/le-prix.mp3"
+      }
+    ],
+    "categories": [
+      "changing"
+    ],
+    "audio": "audio/fr/reading/x.mp3",
+    "say": "le taxi | l'examen | six | dixième | le prix",
+    "verified": false
+  },
+  {
+    "id": "tion",
+    "pattern": "-tion",
+    "title": "-TION: 'syohⁿ'",
+    "ipa": "/sjɔ̃/",
+    "soundEn": "syohⁿ",
+    "soundRu": "сьоⁿ",
+    "rule": "{{-tion|сьоⁿ|-ция}} читается «сьоⁿ»: {{t|т}} звучит как «с».",
+    "examples": [
+      {
+        "text": "la nation",
+        "ipa": "/la na.sjɔ̃/",
+        "soundRu": "ла на-сьо́ⁿ",
+        "en": "nation",
+        "ru": "нация",
+        "audio": "audio/fr/reading/la-nation.mp3"
+      },
+      {
+        "text": "la station",
+        "ipa": "/la sta.sjɔ̃/",
+        "soundRu": "ла ста-сьо́ⁿ",
+        "en": "station (metro, ski)",
+        "ru": "станция",
+        "audio": "audio/fr/reading/la-station.mp3"
+      },
+      {
+        "text": "l'addition",
+        "ipa": "/la.di.sjɔ̃/",
+        "soundRu": "ла-ди-сьо́ⁿ",
+        "en": "bill",
+        "ru": "счёт",
+        "audio": "audio/fr/reading/l-addition.mp3"
+      },
+      {
+        "text": "l'information",
+        "ipa": "/lɛ̃.fɔʁ.ma.sjɔ̃/",
+        "soundRu": "лэⁿ-фор-ма-сьо́ⁿ",
+        "en": "information",
+        "ru": "информация",
+        "audio": "audio/fr/reading/l-information.mp3"
+      }
+    ],
+    "exceptions": [
+      "После {{s|с}} — «тьоⁿ»: {{la question|ла кэс-тьо́ⁿ|вопрос}}."
+    ],
+    "categories": [
+      "changing"
+    ],
+    "audio": "audio/fr/reading/tion.mp3",
+    "say": "la nation | la station | l'addition | l'information",
+    "verified": false
+  },
+  {
+    "id": "h",
+    "pattern": "h",
+    "title": "H: always silent",
+    "soundEn": "never pronounced",
+    "soundRu": "не читается",
+    "rule": "{{h|—}} никогда не читается. Но есть два вида {{h|—}}. Обычное («немое») ведёт себя как гласная: {{l'homme|лом|человек, мужчина}}, {{les hommes|лэ-зо́м|люди}}. «Придыхательное» (в словаре со звёздочкой) — как согласная: нет {{l'|л}} и нет связывания: {{le héros|лё э-ро́|герой}}, {{les héros|лэ э-ро́|герои}}.",
+    "examples": [
+      {
+        "text": "l'homme",
+        "ipa": "/lɔm/",
+        "soundRu": "лом",
+        "en": "man",
+        "ru": "мужчина, человек",
+        "audio": "audio/fr/reading/l-homme.mp3"
+      },
+      {
+        "text": "l'hôtel",
+        "ipa": "/lo.tɛl/",
+        "soundRu": "ло-тэ́ль",
+        "en": "hotel",
+        "ru": "отель",
+        "audio": "audio/fr/reading/l-hotel.mp3"
+      },
+      {
+        "text": "les hôtels",
+        "ipa": "/le.zo.tɛl/",
+        "soundRu": "лэ-зо-тэ́ль",
+        "en": "hotels",
+        "ru": "отели",
+        "audio": "audio/fr/reading/les-hotels.mp3"
+      },
+      {
+        "text": "le héros",
+        "ipa": "/lə e.ʁo/",
+        "soundRu": "лё э-ро́",
+        "en": "hero",
+        "ru": "герой",
+        "audio": "audio/fr/reading/le-heros.mp3"
+      },
+      {
+        "text": "les haricots",
+        "ipa": "/le a.ʁi.ko/",
+        "soundRu": "лэ а-ри-ко́",
+        "en": "beans",
+        "ru": "фасоль",
+        "audio": "audio/fr/reading/les-haricots.mp3"
+      }
+    ],
+    "categories": [
+      "changing"
+    ],
+    "audio": "audio/fr/reading/h.mp3",
+    "say": "l'homme | l'hôtel | les hôtels | le héros | les haricots",
+    "verified": false
+  },
+  {
+    "id": "y",
+    "pattern": "y",
+    "title": "Y: 'ee' or 'y'",
+    "ipa": "/i/, /j/",
+    "soundEn": "ee as a vowel, y before a vowel",
+    "soundRu": "и / й",
+    "rule": "{{y|и}} как гласная — «и». Перед гласной — «й». Между двумя гласными — как две {{i|и}}, см. {{oy|уай}} / {{ay|эй}}.",
+    "examples": [
+      {
+        "text": "le stylo",
+        "ipa": "/lə sti.lo/",
+        "soundRu": "лё сти-ло́",
+        "en": "pen",
+        "ru": "ручка",
+        "audio": "audio/fr/reading/le-stylo.mp3"
+      },
+      {
+        "text": "il y a",
+        "ipa": "/il.i.ja/",
+        "soundRu": "и-ли-я́",
+        "en": "there is",
+        "ru": "есть, имеется",
+        "audio": "audio/fr/reading/il-y-a.mp3"
+      },
+      {
+        "text": "le yaourt",
+        "ipa": "/lə ja.uʁt/",
+        "soundRu": "лё я-у́рт",
+        "en": "yoghurt",
+        "ru": "йогурт",
+        "audio": "audio/fr/reading/le-yaourt.mp3"
+      },
+      {
+        "text": "le crayon",
+        "ipa": "/lə kʁɛ.jɔ̃/",
+        "soundRu": "лё крэ-йо́ⁿ",
+        "en": "pencil",
+        "ru": "карандаш",
+        "audio": "audio/fr/reading/le-crayon.mp3"
+      }
+    ],
+    "categories": [
+      "changing"
+    ],
+    "audio": "audio/fr/reading/y.mp3",
+    "say": "le stylo | il y a | le yaourt | le crayon",
+    "verified": false
+  }
+]

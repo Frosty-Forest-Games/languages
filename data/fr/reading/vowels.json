@@ -6,7 +6,7 @@
     "ipa": "/u/",
     "soundEn": "oo, as in 'food'",
     "soundRu": "у",
-    "rule": "Сочетание {{ou|у}} всегда читается как «у». Не путайте с одной буквой {{u|ю}} — это звук [y], «ю» без «й».",
+    "rule": "Сочетание {{ou|у}} всегда читается как «у». Не путайте с одной буквой {{u|ю}}: это звук [y], «ю» без «й».",
     "examples": [
       {
         "text": "bonjour",
@@ -22,21 +22,30 @@
         "soundRu": "ла су́п",
         "en": "soup",
         "ru": "суп",
-        "audio": "audio/fr/reading/soupe.mp3"
+        "audio": "audio/fr/reading/la-soupe.mp3"
       },
       {
         "text": "rouge",
         "ipa": "/ʁuʒ/",
-        "soundRu": "ру́ж",
+        "soundRu": "руж",
         "en": "red",
         "ru": "красный",
         "audio": "audio/fr/reading/rouge.mp3"
+      },
+      {
+        "text": "vous",
+        "ipa": "/vu/",
+        "soundRu": "ву",
+        "en": "you (polite)",
+        "ru": "вы",
+        "audio": "audio/fr/reading/vous.mp3"
       }
     ],
     "categories": [
       "vowels"
     ],
     "audio": "audio/fr/reading/ou.mp3",
+    "say": "bonjour | la soupe | rouge | vous",
     "verified": false
   },
   {
@@ -46,12 +55,12 @@
     "ipa": "/wa/",
     "soundEn": "wa, as in 'wow'",
     "soundRu": "уа",
-    "rule": "Сочетание {{oi|уа}} читается как «уа».",
+    "rule": "Сочетание {{oi|уа}} читается как «уа», одним слогом.",
     "examples": [
       {
         "text": "moi",
         "ipa": "/mwa/",
-        "soundRu": "муа́",
+        "soundRu": "муа",
         "en": "me",
         "ru": "я, мне",
         "audio": "audio/fr/reading/moi.mp3"
@@ -62,21 +71,373 @@
         "soundRu": "лё суа́р",
         "en": "evening",
         "ru": "вечер",
-        "audio": "audio/fr/reading/soir.mp3"
+        "audio": "audio/fr/reading/le-soir.mp3"
       },
       {
-        "text": "trois",
-        "ipa": "/tʁwa/",
-        "soundRu": "труа́",
-        "en": "three",
-        "ru": "три",
-        "audio": "audio/fr/reading/trois.mp3"
+        "text": "la voiture",
+        "ipa": "/la vwa.tyʁ/",
+        "soundRu": "ла вуа-тю́р",
+        "en": "car",
+        "ru": "машина",
+        "audio": "audio/fr/reading/la-voiture.mp3"
+      },
+      {
+        "text": "boire",
+        "ipa": "/bwaʁ/",
+        "soundRu": "буар",
+        "en": "to drink",
+        "ru": "пить",
+        "audio": "audio/fr/reading/boire.mp3"
       }
+    ],
+    "exceptions": [
+      "{{l'oignon|ло-ньо́ⁿ|лук}}: здесь {{oi|уа}} читается как «о»."
     ],
     "categories": [
       "vowels"
     ],
     "audio": "audio/fr/reading/oi.mp3",
+    "say": "moi | le soir | la voiture | boire",
+    "verified": false
+  },
+  {
+    "id": "ai-ei",
+    "pattern": "ai / ei",
+    "title": "AI, EI: 'e'",
+    "ipa": "/ɛ/",
+    "soundEn": "eh, as in 'bed'",
+    "soundRu": "э",
+    "rule": "{{ai|э}} и {{ei|э}} читаются как «э». Перед {{n|н}} или {{m|м}} в конце слога это уже носовой звук ({{pain|пэⁿ|хлеб}}), см. «Носовые звуки».",
+    "examples": [
+      {
+        "text": "le lait",
+        "ipa": "/lə lɛ/",
+        "soundRu": "лё лэ́",
+        "en": "milk",
+        "ru": "молоко",
+        "audio": "audio/fr/reading/le-lait.mp3"
+      },
+      {
+        "text": "la maison",
+        "ipa": "/la mɛ.zɔ̃/",
+        "soundRu": "ла мэ-зо́ⁿ",
+        "en": "house",
+        "ru": "дом",
+        "audio": "audio/fr/reading/la-maison.mp3"
+      },
+      {
+        "text": "la neige",
+        "ipa": "/la nɛʒ/",
+        "soundRu": "ла нэ́ж",
+        "en": "snow",
+        "ru": "снег",
+        "audio": "audio/fr/reading/la-neige.mp3"
+      },
+      {
+        "text": "seize",
+        "ipa": "/sɛz/",
+        "soundRu": "сэз",
+        "en": "sixteen",
+        "ru": "шестнадцать",
+        "audio": "audio/fr/reading/seize.mp3"
+      }
+    ],
+    "categories": [
+      "vowels"
+    ],
+    "audio": "audio/fr/reading/ai-ei.mp3",
+    "say": "le lait | la maison | la neige | seize",
+    "verified": false
+  },
+  {
+    "id": "au-eau",
+    "pattern": "au / eau",
+    "title": "AU, EAU: 'o'",
+    "ipa": "/o/",
+    "soundEn": "oh, as in 'go' (without the w)",
+    "soundRu": "о",
+    "rule": "{{au|о}} и {{eau|о}} читаются как простое «о».",
+    "examples": [
+      {
+        "text": "l'eau",
+        "ipa": "/lo/",
+        "soundRu": "ло",
+        "en": "water",
+        "ru": "вода",
+        "audio": "audio/fr/reading/l-eau.mp3"
+      },
+      {
+        "text": "le bateau",
+        "ipa": "/lə ba.to/",
+        "soundRu": "лё ба-то́",
+        "en": "boat",
+        "ru": "лодка, корабль",
+        "audio": "audio/fr/reading/le-bateau.mp3"
+      },
+      {
+        "text": "aussi",
+        "ipa": "/o.si/",
+        "soundRu": "о-си́",
+        "en": "also",
+        "ru": "тоже",
+        "audio": "audio/fr/reading/aussi.mp3"
+      },
+      {
+        "text": "chaud",
+        "ipa": "/ʃo/",
+        "soundRu": "шо",
+        "en": "hot",
+        "ru": "горячий, жарко",
+        "audio": "audio/fr/reading/chaud.mp3"
+      },
+      {
+        "text": "le château",
+        "ipa": "/lə ʃa.to/",
+        "soundRu": "лё ша-то́",
+        "en": "castle",
+        "ru": "замок",
+        "audio": "audio/fr/reading/le-chateau.mp3"
+      }
+    ],
+    "categories": [
+      "vowels"
+    ],
+    "audio": "audio/fr/reading/au-eau.mp3",
+    "say": "l'eau | le bateau | aussi | chaud | le château",
+    "verified": false
+  },
+  {
+    "id": "eu",
+    "pattern": "eu / œu",
+    "title": "EU, ŒU: 'uh' with rounded lips",
+    "ipa": "/ø/, /œ/",
+    "soundEn": "like 'uh' with lips rounded, as in 'fur'",
+    "soundRu": "ё",
+    "rule": "{{eu|ё}} и {{œu|ё}} — звук между «о» и «э» с округлёнными губами. Ближе всего русское «ё», но без «й» в начале.",
+    "examples": [
+      {
+        "text": "deux",
+        "ipa": "/dø/",
+        "soundRu": "дё",
+        "en": "two",
+        "ru": "два",
+        "audio": "audio/fr/reading/deux.mp3"
+      },
+      {
+        "text": "bleu",
+        "ipa": "/blø/",
+        "soundRu": "блё",
+        "en": "blue",
+        "ru": "синий",
+        "audio": "audio/fr/reading/bleu.mp3"
+      },
+      {
+        "text": "la sœur",
+        "ipa": "/la sœʁ/",
+        "soundRu": "ла сё́р",
+        "en": "sister",
+        "ru": "сестра",
+        "audio": "audio/fr/reading/la-soeur.mp3"
+      },
+      {
+        "text": "le cœur",
+        "ipa": "/lə kœʁ/",
+        "soundRu": "лё кё́р",
+        "en": "heart",
+        "ru": "сердце",
+        "audio": "audio/fr/reading/le-coeur.mp3"
+      },
+      {
+        "text": "l'heure",
+        "ipa": "/lœʁ/",
+        "soundRu": "лёр",
+        "en": "hour, time",
+        "ru": "час, время",
+        "audio": "audio/fr/reading/l-heure.mp3"
+      }
+    ],
+    "exceptions": [
+      "{{eu|ю|имел}} — причастие от {{avoir|а-вуа́р|иметь}}: {{j'ai eu|жэ ю́|у меня было}}."
+    ],
+    "categories": [
+      "vowels"
+    ],
+    "audio": "audio/fr/reading/eu.mp3",
+    "say": "deux | bleu | la sœur | le cœur | l'heure",
+    "verified": false
+  },
+  {
+    "id": "ui",
+    "pattern": "ui",
+    "title": "UI: 'wee' with rounded lips",
+    "ipa": "/ɥi/",
+    "soundEn": "like 'wee', lips rounded",
+    "soundRu": "юи",
+    "rule": "{{ui|юи}} — быстрое «ю» и сразу «и», одним слогом.",
+    "examples": [
+      {
+        "text": "huit",
+        "ipa": "/ɥit/",
+        "soundRu": "юит",
+        "en": "eight",
+        "ru": "восемь",
+        "audio": "audio/fr/reading/huit.mp3"
+      },
+      {
+        "text": "la nuit",
+        "ipa": "/la nɥi/",
+        "soundRu": "ла нюи́",
+        "en": "night",
+        "ru": "ночь",
+        "audio": "audio/fr/reading/la-nuit.mp3"
+      },
+      {
+        "text": "la pluie",
+        "ipa": "/la plɥi/",
+        "soundRu": "ла плюи́",
+        "en": "rain",
+        "ru": "дождь",
+        "audio": "audio/fr/reading/la-pluie.mp3"
+      },
+      {
+        "text": "aujourd'hui",
+        "ipa": "/o.ʒuʁ.dɥi/",
+        "soundRu": "о-жур-дюи́",
+        "en": "today",
+        "ru": "сегодня",
+        "audio": "audio/fr/reading/aujourd-hui.mp3"
+      },
+      {
+        "text": "la cuisine",
+        "ipa": "/la kɥi.zin/",
+        "soundRu": "ла кюи-зи́н",
+        "en": "kitchen, cooking",
+        "ru": "кухня",
+        "audio": "audio/fr/reading/la-cuisine.mp3"
+      }
+    ],
+    "categories": [
+      "vowels"
+    ],
+    "audio": "audio/fr/reading/ui.mp3",
+    "say": "huit | la nuit | la pluie | aujourd'hui | la cuisine",
+    "verified": false
+  },
+  {
+    "id": "oy-ay",
+    "pattern": "oy / ay",
+    "title": "OY, AY before a vowel",
+    "ipa": "/waj/, /ɛj/",
+    "soundEn": "oy = 'wy', ay = 'ey'",
+    "soundRu": "уай, эй",
+    "rule": "{{y|и}} между гласными работает как две {{i|и}}: {{oy|уай}} = {{oi|уа}} + {{i|й}}, {{ay|эй}} = {{ai|э}} + {{i|й}}.",
+    "examples": [
+      {
+        "text": "le voyage",
+        "ipa": "/lə vwa.jaʒ/",
+        "soundRu": "лё вуа-я́ж",
+        "en": "journey",
+        "ru": "путешествие",
+        "audio": "audio/fr/reading/le-voyage.mp3"
+      },
+      {
+        "text": "payer",
+        "ipa": "/pe.je/",
+        "soundRu": "пэ-йэ́",
+        "en": "to pay",
+        "ru": "платить",
+        "audio": "audio/fr/reading/payer.mp3"
+      },
+      {
+        "text": "le crayon",
+        "ipa": "/lə kʁɛ.jɔ̃/",
+        "soundRu": "лё крэ-йо́ⁿ",
+        "en": "pencil",
+        "ru": "карандаш",
+        "audio": "audio/fr/reading/le-crayon.mp3"
+      },
+      {
+        "text": "moyen",
+        "ipa": "/mwa.jɛ̃/",
+        "soundRu": "муа-йэ́ⁿ",
+        "en": "average, medium",
+        "ru": "средний",
+        "audio": "audio/fr/reading/moyen.mp3"
+      }
+    ],
+    "exceptions": [
+      "{{le pays|лё пэ-и́|страна}}: «пэ-и», два слога."
+    ],
+    "categories": [
+      "vowels"
+    ],
+    "audio": "audio/fr/reading/oy-ay.mp3",
+    "say": "le voyage | payer | le crayon | moyen",
+    "verified": false
+  },
+  {
+    "id": "u-ou",
+    "pattern": "u / ou",
+    "title": "U or OU: 'ü' or 'oo'",
+    "ipa": "/y/ – /u/",
+    "soundEn": "u: say 'ee' with lips rounded for 'oo'; ou: 'oo'",
+    "soundRu": "ю – у",
+    "rule": "Одна {{u|ю}} — звук [y]: губы как для «у», а язык как для «и». Похоже на «ю» без «й». {{ou|у}} — обычное «у». От этой разницы меняется смысл слова.",
+    "examples": [
+      {
+        "text": "tu",
+        "ipa": "/ty/",
+        "soundRu": "тю",
+        "en": "you (informal)",
+        "ru": "ты",
+        "audio": "audio/fr/reading/tu.mp3"
+      },
+      {
+        "text": "tout",
+        "ipa": "/tu/",
+        "soundRu": "ту",
+        "en": "all",
+        "ru": "всё",
+        "audio": "audio/fr/reading/tout.mp3"
+      },
+      {
+        "text": "la rue",
+        "ipa": "/la ʁy/",
+        "soundRu": "ла рю́",
+        "en": "street",
+        "ru": "улица",
+        "audio": "audio/fr/reading/la-rue.mp3"
+      },
+      {
+        "text": "la roue",
+        "ipa": "/la ʁu/",
+        "soundRu": "ла ру́",
+        "en": "wheel",
+        "ru": "колесо",
+        "audio": "audio/fr/reading/la-roue.mp3"
+      },
+      {
+        "text": "dessus",
+        "ipa": "/də.sy/",
+        "soundRu": "дё-сю́",
+        "en": "on top",
+        "ru": "сверху",
+        "audio": "audio/fr/reading/dessus.mp3"
+      },
+      {
+        "text": "dessous",
+        "ipa": "/də.su/",
+        "soundRu": "дё-су́",
+        "en": "underneath",
+        "ru": "снизу",
+        "audio": "audio/fr/reading/dessous.mp3"
+      }
+    ],
+    "categories": [
+      "vowels"
+    ],
+    "audio": "audio/fr/reading/u-ou.mp3",
+    "say": "tu | tout | la rue | la roue | dessus | dessous",
     "verified": false
   }
 ]
