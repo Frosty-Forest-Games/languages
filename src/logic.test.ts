@@ -88,7 +88,7 @@ describe('Spanish variants', () => {
     const es = await loadLanguage('es');
     const bus = es.byId.get('bus') as WordCard;
     expect(resolveWord(bus, 'mx').text).toBe('el camión');
-    expect(resolveWord(bus, 'mx').en).toBe('bus');
+    expect(resolveWord(bus, 'mx').en).toBe('Bus');
     expect(resolveWord(bus, 'car').gender).toBe('f');
     expect(resolveWord(bus, 'mx').audio).toBe('audio/es/words/bus.mx.mp3');
     const calle = es.byId.get('calle') as WordCard;
