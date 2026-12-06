@@ -7,7 +7,7 @@
     "ipa": "/aˈβjeɾ.to/",
     "soundEn": "ah-BYEHR-toh",
     "soundRu": "а-бье́р-то",
-    "context": "Надпись на двери.",
+    "context": "Надпись на двери магазина.",
     "categories": [
       "shopping"
     ],
@@ -30,7 +30,10 @@
     "text": "cerrado",
     "en": "Closed",
     "ru": "Закрыто",
-    "context": "Надпись на двери. {{rr|рр}} — раскатистое «рр».",
+    "ipa": "/seˈra.ðo/",
+    "soundEn": "seh-RRAH-doh",
+    "soundRu": "сэ-рра́-до",
+    "context": "Надпись на двери. {{rr|рр}} — раскатистое. В Испании многие магазины закрыты с 14 до 17 часов и по воскресеньям.",
     "categories": [
       "shopping"
     ],
@@ -41,34 +44,13 @@
     "variants": {
       "es": {
         "ipa": "/θeˈra.ðo/",
-        "soundEn": "theh-RAH-doh",
+        "soundEn": "theh-RRAH-doh",
         "soundRu": "θэ-рра́-до"
-      },
-      "mx": {
-        "ipa": "/seˈra.ðo/",
-        "soundEn": "seh-RAH-doh",
-        "soundRu": "сэ-рра́-до"
       },
       "car": {
         "ipa": "/seˈra.o/",
-        "soundEn": "seh-RAH-oh",
-        "soundRu": "сэ-рра́-о",
-        "notes": "В быстрой речи {{d|д}} между гласными выпадает: {{cerrao|сэ-рра́-о|закрыто}}."
-      },
-      "and": {
-        "ipa": "/seˈra.ðo/",
-        "soundEn": "seh-RAH-doh",
-        "soundRu": "сэ-рра́-до"
-      },
-      "rio": {
-        "ipa": "/seˈra.ðo/",
-        "soundEn": "seh-RAH-doh",
-        "soundRu": "сэ-рра́-до"
-      },
-      "cl": {
-        "ipa": "/seˈra.ðo/",
-        "soundEn": "seh-RAH-doh",
-        "soundRu": "сэ-рра́-до"
+        "soundEn": "seh-RRAH-oh",
+        "soundRu": "сэ-рра́-о"
       }
     },
     "audio": {
@@ -78,6 +60,596 @@
       "and": "audio/es/words/cerrado.and.mp3",
       "rio": "audio/es/words/cerrado.rio.mp3",
       "cl": "audio/es/words/cerrado.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "entrada",
+    "text": "entrada",
+    "gender": "f",
+    "en": "Entrance",
+    "ru": "Вход",
+    "ipa": "/enˈtɾa.ða/",
+    "soundEn": "en-TRAH-dah",
+    "soundRu": "эн-тра́-да",
+    "context": "Ещё значит «билет»: {{la entrada|ла эн-тра́-да|билет (в музей, на концерт)}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 3
+    },
+    "audio": {
+      "es": "audio/es/words/entrada.es.mp3",
+      "mx": "audio/es/words/entrada.mx.mp3",
+      "car": "audio/es/words/entrada.car.mp3",
+      "and": "audio/es/words/entrada.and.mp3",
+      "rio": "audio/es/words/entrada.rio.mp3",
+      "cl": "audio/es/words/entrada.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "salida",
+    "text": "salida",
+    "gender": "f",
+    "en": "Exit",
+    "ru": "Выход",
+    "ipa": "/saˈli.ða/",
+    "soundEn": "sah-LEE-dah",
+    "soundRu": "са-ли́-да",
+    "context": "Аварийный выход — {{salida de emergencia|са-ли́-да дэ э-мэр-хэ́н-сья|аварийный выход}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 4
+    },
+    "audio": {
+      "es": "audio/es/words/salida.es.mp3",
+      "mx": "audio/es/words/salida.mx.mp3",
+      "car": "audio/es/words/salida.car.mp3",
+      "and": "audio/es/words/salida.and.mp3",
+      "rio": "audio/es/words/salida.rio.mp3",
+      "cl": "audio/es/words/salida.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "empuje",
+    "text": "empuje",
+    "en": "Push",
+    "ru": "От себя",
+    "ipa": "/emˈpu.xe/",
+    "soundEn": "em-POO-heh",
+    "soundRu": "эм-пу́-хэ",
+    "context": "На двери. Иногда пишут {{empujar|эм-пу-ха́р|толкать}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 5
+    },
+    "variants": {
+      "es": {
+        "soundEn": "em-POO-kheh"
+      },
+      "car": {
+        "ipa": "/emˈpu.he/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/empuje.es.mp3",
+      "mx": "audio/es/words/empuje.mx.mp3",
+      "car": "audio/es/words/empuje.car.mp3",
+      "and": "audio/es/words/empuje.and.mp3",
+      "rio": "audio/es/words/empuje.rio.mp3",
+      "cl": "audio/es/words/empuje.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pull",
+    "en": "Pull",
+    "ru": "На себя",
+    "context": "На двери. В Испании и на юге Латинской Америки — {{tire|ти́-рэ|тяните}}, в Мексике и Перу — {{jale|ха́-ле|тяните}}, на Карибах и в Колумбии — {{hale|а́-ле|тяните}}.",
+    "categories": [
+      "city",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 6
+    },
+    "variants": {
+      "es": {
+        "text": "tire",
+        "ipa": "/ˈti.ɾe/",
+        "soundEn": "TEE-reh",
+        "soundRu": "ти́-рэ"
+      },
+      "mx": {
+        "text": "jale",
+        "ipa": "/ˈxa.le/",
+        "soundEn": "HAH-leh",
+        "soundRu": "ха́-ле"
+      },
+      "car": {
+        "text": "hale",
+        "ipa": "/ˈha.le/",
+        "soundEn": "HAH-leh",
+        "soundRu": "ха́-ле",
+        "notes": "Пишется с {{h|х}}, но читается как «ха́-ле»: здесь {{h|х}} звучит."
+      },
+      "and": {
+        "text": "hale",
+        "ipa": "/ˈha.le/",
+        "soundEn": "HAH-leh",
+        "soundRu": "ха́-ле",
+        "notes": "Так в Колумбии. В Перу пишут {{jale|ха́-ле|тяните}}."
+      },
+      "rio": {
+        "text": "tire",
+        "ipa": "/ˈti.ɾe/",
+        "soundEn": "TEE-reh",
+        "soundRu": "ти́-рэ",
+        "notes": "Буквально «тяните». {{tirar|ти-ра́р|тянуть; бросать}}."
+      },
+      "cl": {
+        "text": "tire",
+        "ipa": "/ˈti.ɾe/",
+        "soundEn": "TEE-reh",
+        "soundRu": "ти́-рэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/pull.es.mp3",
+      "mx": "audio/es/words/pull.mx.mp3",
+      "car": "audio/es/words/pull.car.mp3",
+      "and": "audio/es/words/pull.and.mp3",
+      "rio": "audio/es/words/pull.rio.mp3",
+      "cl": "audio/es/words/pull.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "{{hale|ха́-ле|тяните}} на Карибах и в Колумбии произносят с придыхательным {{h|х}}; синтезатор может прочитать его немым."
+  },
+  {
+    "id": "toilets",
+    "en": "Toilets",
+    "ru": "Туалет",
+    "context": "Спросить, где туалет, везде можно так: {{¿Dónde está el baño?|до́н-дэ эс-та́ эль ба́-ньо|где туалет?}}",
+    "categories": [
+      "city",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 7
+    },
+    "variants": {
+      "es": {
+        "text": "aseos",
+        "ipa": "/aˈse.os/",
+        "soundEn": "ah-SEH-ohs",
+        "soundRu": "а-сэ́-ос",
+        "notes": "На табличках в Испании — {{aseos|а-сэ́-ос|туалет}} или {{servicios|сэр-би́-θьос|туалет}}. Вслух — {{el baño|эль ба́-ньо|туалет}}."
+      },
+      "mx": {
+        "text": "baños",
+        "ipa": "/ˈba.ɲos/",
+        "soundEn": "BAH-nyohs",
+        "soundRu": "ба́-ньос",
+        "notes": "Ещё пишут {{sanitarios|са-ни-та́-рьос|туалет}}."
+      },
+      "car": {
+        "text": "baños",
+        "ipa": "/ˈba.ɲoh/",
+        "soundEn": "BAH-nyoh",
+        "soundRu": "ба́-ньох"
+      },
+      "and": {
+        "text": "baños",
+        "ipa": "/ˈba.ɲos/",
+        "soundEn": "BAH-nyohs",
+        "soundRu": "ба́-ньос"
+      },
+      "rio": {
+        "text": "baños",
+        "ipa": "/ˈba.ɲos/",
+        "soundEn": "BAH-nyohs",
+        "soundRu": "ба́-ньос"
+      },
+      "cl": {
+        "text": "baños",
+        "ipa": "/ˈba.ɲoh/",
+        "soundEn": "BAH-nyoh",
+        "soundRu": "ба́-ньох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/toilets.es.mp3",
+      "mx": "audio/es/words/toilets.mx.mp3",
+      "car": "audio/es/words/toilets.car.mp3",
+      "and": "audio/es/words/toilets.and.mp3",
+      "rio": "audio/es/words/toilets.rio.mp3",
+      "cl": "audio/es/words/toilets.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "damas",
+    "text": "damas",
+    "en": "Ladies",
+    "ru": "Женский",
+    "ipa": "/ˈda.mas/",
+    "soundEn": "DAH-mahs",
+    "soundRu": "да́-мас",
+    "context": "На двери туалета. Ещё пишут {{mujeres|му-хэ́-рэс|женщины}} или {{señoras|сэ-ньо́-рас|дамы}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 8
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈda.mah/",
+        "soundEn": "DAH-mah",
+        "soundRu": "да́-мах"
+      },
+      "cl": {
+        "ipa": "/ˈda.mah/",
+        "soundEn": "DAH-mah",
+        "soundRu": "да́-мах"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/damas.es.mp3",
+      "mx": "audio/es/words/damas.mx.mp3",
+      "car": "audio/es/words/damas.car.mp3",
+      "and": "audio/es/words/damas.and.mp3",
+      "rio": "audio/es/words/damas.rio.mp3",
+      "cl": "audio/es/words/damas.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "caballeros",
+    "text": "caballeros",
+    "en": "Gentlemen",
+    "ru": "Мужской",
+    "ipa": "/ka.βaˈʝe.ɾos/",
+    "soundEn": "kah-bah-YEH-rohs",
+    "soundRu": "ка-ба-йе́-рос",
+    "context": "На двери туалета. Ещё пишут {{hombres|о́м-брэс|мужчины}}. Буквально «кабальеро, рыцари».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 9
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ka.βaˈʝe.ɾoh/",
+        "soundEn": "kah-bah-YEH-roh",
+        "soundRu": "ка-ба-йе́-рох"
+      },
+      "rio": {
+        "ipa": "/ka.βaˈʃe.ɾos/",
+        "soundEn": "kah-bah-SHEH-rohs",
+        "soundRu": "ка-ба-ше́-рос"
+      },
+      "cl": {
+        "ipa": "/ka.βaˈʝe.ɾoh/",
+        "soundEn": "kah-bah-YEH-roh",
+        "soundRu": "ка-ба-йе́-рох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/caballeros.es.mp3",
+      "mx": "audio/es/words/caballeros.mx.mp3",
+      "car": "audio/es/words/caballeros.car.mp3",
+      "and": "audio/es/words/caballeros.and.mp3",
+      "rio": "audio/es/words/caballeros.rio.mp3",
+      "cl": "audio/es/words/caballeros.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "farmacia",
+    "text": "farmacia",
+    "gender": "f",
+    "en": "Pharmacy",
+    "ru": "Аптека",
+    "ipa": "/faɾˈma.sja/",
+    "soundEn": "fahr-MAH-syah",
+    "soundRu": "фар-ма́-сья",
+    "context": "Вывеска с зелёным крестом. Дежурная аптека — {{farmacia de guardia|фар-ма́-сья дэ гуа́р-дья|дежурная аптека}} (в Испании) или {{farmacia de turno|фар-ма́-сья дэ ту́р-но|дежурная аптека}} (в Латинской Америке).",
+    "categories": [
+      "health",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 10
+    },
+    "variants": {
+      "es": {
+        "ipa": "/faɾˈma.θja/",
+        "soundEn": "fahr-MAH-thyah",
+        "soundRu": "фар-ма́-θья"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/farmacia.es.mp3",
+      "mx": "audio/es/words/farmacia.mx.mp3",
+      "car": "audio/es/words/farmacia.car.mp3",
+      "and": "audio/es/words/farmacia.and.mp3",
+      "rio": "audio/es/words/farmacia.rio.mp3",
+      "cl": "audio/es/words/farmacia.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "caja",
+    "text": "caja",
+    "gender": "f",
+    "en": "Cash desk / Checkout",
+    "ru": "Касса",
+    "ipa": "/ˈka.xa/",
+    "soundEn": "KAH-hah",
+    "soundRu": "ка́-ха",
+    "context": "Ещё значит «коробка». Банкомат — {{el cajero|эль ка-хэ́-ро|банкомат}} (в Испании {{el cajero automático|эль ка-хэ́-ро ау-то-ма́-ти-ко|банкомат}}).",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 11
+    },
+    "variants": {
+      "es": {
+        "soundEn": "KAH-khah"
+      },
+      "car": {
+        "ipa": "/ˈka.ha/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/caja.es.mp3",
+      "mx": "audio/es/words/caja.mx.mp3",
+      "car": "audio/es/words/caja.car.mp3",
+      "and": "audio/es/words/caja.and.mp3",
+      "rio": "audio/es/words/caja.rio.mp3",
+      "cl": "audio/es/words/caja.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "prohibido-el-paso",
+    "text": "prohibido el paso",
+    "en": "No entry",
+    "ru": "Вход воспрещён",
+    "ipa": "/pɾojˈβi.ðo el ˈpa.so/",
+    "soundEn": "proy-BEE-doh el PAH-soh",
+    "soundRu": "прой-би́-до эль па́-со",
+    "context": "{{h|не читается}}, {{oi|ой}} сливаются: «прой-би́-до». Похожие таблички: {{prohibido fumar|прой-би́-до фу-ма́р|курить запрещено}}, {{no pasar|но па-са́р|не входить}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 12
+    },
+    "audio": {
+      "es": "audio/es/words/prohibido-el-paso.es.mp3",
+      "mx": "audio/es/words/prohibido-el-paso.mx.mp3",
+      "car": "audio/es/words/prohibido-el-paso.car.mp3",
+      "and": "audio/es/words/prohibido-el-paso.and.mp3",
+      "rio": "audio/es/words/prohibido-el-paso.rio.mp3",
+      "cl": "audio/es/words/prohibido-el-paso.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "salida-de-emergencia",
+    "text": "salida de emergencia",
+    "en": "Emergency exit",
+    "ru": "Запасный выход",
+    "ipa": "/saˈli.ða ðe e.meɾˈxen.sja/",
+    "soundEn": "sah-LEE-dah deh eh-mehr-HEN-syah",
+    "soundRu": "са-ли́-да дэ э-мэр-хэ́н-сья",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 13
+    },
+    "variants": {
+      "es": {
+        "ipa": "/saˈli.ða ðe e.meɾˈxen.θja/",
+        "soundEn": "sah-LEE-dah deh eh-mehr-KHEN-thyah",
+        "soundRu": "са-ли́-да дэ э-мэр-хэ́н-θья"
+      },
+      "car": {
+        "ipa": "/saˈli.ða ðe e.meɾˈhen.sja/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/salida-de-emergencia.es.mp3",
+      "mx": "audio/es/words/salida-de-emergencia.mx.mp3",
+      "car": "audio/es/words/salida-de-emergencia.car.mp3",
+      "and": "audio/es/words/salida-de-emergencia.and.mp3",
+      "rio": "audio/es/words/salida-de-emergencia.rio.mp3",
+      "cl": "audio/es/words/salida-de-emergencia.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bus-stop",
+    "gender": "f",
+    "en": "Stop (bus)",
+    "ru": "Остановка",
+    "context": "Автобусная остановка: {{la parada del autobús|ла па-ра́-да дэль ау-то-бу́с|автобусная остановка}}.",
+    "categories": [
+      "transport",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 14
+    },
+    "variants": {
+      "es": {
+        "text": "parada",
+        "ipa": "/paˈɾa.ða/",
+        "soundEn": "pah-RAH-dah",
+        "soundRu": "па-ра́-да"
+      },
+      "mx": {
+        "text": "parada",
+        "ipa": "/paˈɾa.ða/",
+        "soundEn": "pah-RAH-dah",
+        "soundRu": "па-ра́-да"
+      },
+      "car": {
+        "text": "parada",
+        "ipa": "/paˈɾa.ða/",
+        "soundEn": "pah-RAH-dah",
+        "soundRu": "па-ра́-да"
+      },
+      "and": {
+        "text": "paradero",
+        "ipa": "/pa.ɾaˈðe.ɾo/",
+        "soundEn": "pah-rah-DEH-roh",
+        "soundRu": "па-ра-дэ́-ро",
+        "notes": "Так в Колумбии и Перу."
+      },
+      "rio": {
+        "text": "parada",
+        "ipa": "/paˈɾa.ða/",
+        "soundEn": "pah-RAH-dah",
+        "soundRu": "па-ра́-да"
+      },
+      "cl": {
+        "text": "paradero",
+        "ipa": "/pa.ɾaˈðe.ɾo/",
+        "soundEn": "pah-rah-DEH-roh",
+        "soundRu": "па-ра-дэ́-ро",
+        "notes": "В Чили — {{el paradero|эль па-ра-дэ́-ро|остановка}}, мужской род.",
+        "gender": "m"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/bus-stop.es.mp3",
+      "mx": "audio/es/words/bus-stop.mx.mp3",
+      "car": "audio/es/words/bus-stop.car.mp3",
+      "and": "audio/es/words/bus-stop.and.mp3",
+      "rio": "audio/es/words/bus-stop.rio.mp3",
+      "cl": "audio/es/words/bus-stop.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ofertas",
+    "text": "ofertas",
+    "en": "Special offers",
+    "ru": "Скидки / Акция",
+    "ipa": "/oˈfeɾ.tas/",
+    "soundEn": "oh-FEHR-tahs",
+    "soundRu": "о-фэ́р-тас",
+    "context": "Распродажа в Испании — {{rebajas|ррэ-ба́-хас|распродажа}} (в январе и июле), в Латинской Америке — {{liquidación|ли-ки-да-сьо́н|распродажа}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 15
+    },
+    "variants": {
+      "car": {
+        "ipa": "/oˈfeɾ.tah/",
+        "soundEn": "oh-FEHR-tah",
+        "soundRu": "о-фэ́р-тах"
+      },
+      "cl": {
+        "ipa": "/oˈfeɾ.tah/",
+        "soundEn": "oh-FEHR-tah",
+        "soundRu": "о-фэ́р-тах"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/ofertas.es.mp3",
+      "mx": "audio/es/words/ofertas.mx.mp3",
+      "car": "audio/es/words/ofertas.car.mp3",
+      "and": "audio/es/words/ofertas.and.mp3",
+      "rio": "audio/es/words/ofertas.rio.mp3",
+      "cl": "audio/es/words/ofertas.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ocupado",
+    "text": "ocupado",
+    "en": "Occupied / Busy",
+    "ru": "Занято",
+    "ipa": "/o.kuˈpa.ðo/",
+    "soundEn": "oh-koo-PAH-doh",
+    "soundRu": "о-ку-па́-до",
+    "context": "На двери туалета; о человеке — «занят».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 16
+    },
+    "variants": {
+      "car": {
+        "ipa": "/o.kuˈpa.o/",
+        "soundEn": "oh-koo-PAH-oh",
+        "soundRu": "о-ку-па́-о"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/ocupado.es.mp3",
+      "mx": "audio/es/words/ocupado.mx.mp3",
+      "car": "audio/es/words/ocupado.car.mp3",
+      "and": "audio/es/words/ocupado.and.mp3",
+      "rio": "audio/es/words/ocupado.rio.mp3",
+      "cl": "audio/es/words/ocupado.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "libre",
+    "text": "libre",
+    "en": "Vacant / Free",
+    "ru": "Свободно",
+    "ipa": "/ˈli.βɾe/",
+    "soundEn": "LEE-breh",
+    "soundRu": "ли́-брэ",
+    "context": "Табличка на такси: свободно. Внимание: «бесплатно» — другое слово, {{gratis|гра́-тис|бесплатно}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 17
+    },
+    "audio": {
+      "es": "audio/es/words/libre.es.mp3",
+      "mx": "audio/es/words/libre.mx.mp3",
+      "car": "audio/es/words/libre.car.mp3",
+      "and": "audio/es/words/libre.and.mp3",
+      "rio": "audio/es/words/libre.rio.mp3",
+      "cl": "audio/es/words/libre.cl.mp3"
     },
     "verified": false
   }

@@ -4,7 +4,10 @@
     "text": "a la izquierda",
     "en": "To the left",
     "ru": "Налево",
-    "context": "«Налево», «слева». Направо — {{a la derecha|а ла дэ-рэ́-ча|направо}}.",
+    "ipa": "/a la isˈkjeɾ.ða/",
+    "soundEn": "ah lah ees-KYEHR-dah",
+    "soundRu": "а ла ис-кье́р-да",
+    "context": "«Налево», «слева». Левый — {{izquierdo|ис-кье́р-до|левый}}.",
     "categories": [
       "city"
     ],
@@ -17,31 +20,6 @@
         "ipa": "/a la iθˈkjeɾ.ða/",
         "soundEn": "ah lah eeth-KYEHR-dah",
         "soundRu": "а ла иθ-кье́р-да"
-      },
-      "mx": {
-        "ipa": "/a la isˈkjeɾ.ða/",
-        "soundEn": "ah lah ees-KYEHR-dah",
-        "soundRu": "а ла ис-кье́р-да"
-      },
-      "car": {
-        "ipa": "/a la isˈkjeɾ.ða/",
-        "soundEn": "ah lah ees-KYEHR-dah",
-        "soundRu": "а ла ис-кье́р-да"
-      },
-      "and": {
-        "ipa": "/a la isˈkjeɾ.ða/",
-        "soundEn": "ah lah ees-KYEHR-dah",
-        "soundRu": "а ла ис-кье́р-да"
-      },
-      "rio": {
-        "ipa": "/a la isˈkjeɾ.ða/",
-        "soundEn": "ah lah ees-KYEHR-dah",
-        "soundRu": "а ла ис-кье́р-да"
-      },
-      "cl": {
-        "ipa": "/a la isˈkjeɾ.ða/",
-        "soundEn": "ah lah ees-KYEHR-dah",
-        "soundRu": "а ла ис-кье́р-да"
       }
     },
     "audio": {
@@ -55,24 +33,50 @@
     "verified": false
   },
   {
+    "id": "derecha",
+    "text": "a la derecha",
+    "en": "To the right",
+    "ru": "Направо",
+    "ipa": "/a la ðeˈɾe.tʃa/",
+    "soundEn": "ah lah deh-REH-chah",
+    "soundRu": "а ла дэ-рэ́-ча",
+    "context": "«Направо», «справа». Не путайте с {{derecho|дэ-рэ́-чо|прямо}}, которое в Латинской Америке значит «прямо».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "audio": {
+      "es": "audio/es/words/derecha.es.mp3",
+      "mx": "audio/es/words/derecha.mx.mp3",
+      "car": "audio/es/words/derecha.car.mp3",
+      "and": "audio/es/words/derecha.and.mp3",
+      "rio": "audio/es/words/derecha.rio.mp3",
+      "cl": "audio/es/words/derecha.cl.mp3"
+    },
+    "verified": false
+  },
+  {
     "id": "straight-ahead",
     "en": "Straight ahead",
     "ru": "Прямо",
-    "context": "В Испании говорят {{todo recto|то́-до рре́к-то|прямо}}, в Латинской Америке — {{(todo) derecho|(то́-до) дэ-рэ́-чо|прямо}}. Осторожно: не путайте с {{a la derecha|а ла дэ-рэ́-ча|направо}}.",
+    "context": "В Испании говорят {{todo recto|то́-до ррэ́к-то|прямо}}, в Латинской Америке — {{(todo) derecho|то́-до дэ-рэ́-чо|прямо}}. Не путайте с {{a la derecha|а ла дэ-рэ́-ча|направо}}.",
     "categories": [
       "city",
       "same-different"
     ],
     "learnFirst": {
       "deck": "directions",
-      "order": 2
+      "order": 3
     },
     "variants": {
       "es": {
         "text": "todo recto",
         "ipa": "/ˈto.ðo ˈrek.to/",
-        "soundEn": "TOH-doh REK-toh",
-        "soundRu": "то́-до рре́к-то"
+        "soundEn": "TOH-doh RREK-toh",
+        "soundRu": "то́-до ррэ́к-то"
       },
       "mx": {
         "text": "todo derecho",
@@ -112,6 +116,423 @@
       "and": "audio/es/words/straight-ahead.and.mp3",
       "rio": "audio/es/words/straight-ahead.rio.mp3",
       "cl": "audio/es/words/straight-ahead.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "aqui",
+    "en": "Here",
+    "ru": "Здесь / Сюда",
+    "context": "{{aquí|а-ки́|здесь}} и {{acá|а-ка́|здесь}} значат одно и то же. В Латинской Америке {{acá|а-ка́|здесь}} обычнее, чем в Испании.",
+    "categories": [
+      "city",
+      "little-words",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "variants": {
+      "es": {
+        "text": "aquí",
+        "ipa": "/aˈki/",
+        "soundEn": "ah-KEE",
+        "soundRu": "а-ки́"
+      },
+      "mx": {
+        "text": "aquí",
+        "ipa": "/aˈki/",
+        "soundEn": "ah-KEE",
+        "soundRu": "а-ки́"
+      },
+      "car": {
+        "text": "aquí",
+        "ipa": "/aˈki/",
+        "soundEn": "ah-KEE",
+        "soundRu": "а-ки́"
+      },
+      "and": {
+        "text": "aquí",
+        "ipa": "/aˈki/",
+        "soundEn": "ah-KEE",
+        "soundRu": "а-ки́"
+      },
+      "rio": {
+        "text": "acá",
+        "ipa": "/aˈka/",
+        "soundEn": "ah-KAH",
+        "soundRu": "а-ка́",
+        "notes": "В Аргентине и Уругвае почти всегда {{acá|а-ка́|здесь}}. {{aquí|а-ки́|здесь}} звучит книжно."
+      },
+      "cl": {
+        "text": "aquí",
+        "ipa": "/aˈki/",
+        "soundEn": "ah-KEE",
+        "soundRu": "а-ки́"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/aqui.es.mp3",
+      "mx": "audio/es/words/aqui.mx.mp3",
+      "car": "audio/es/words/aqui.car.mp3",
+      "and": "audio/es/words/aqui.and.mp3",
+      "rio": "audio/es/words/aqui.rio.mp3",
+      "cl": "audio/es/words/aqui.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "alli",
+    "text": "allí",
+    "en": "There",
+    "ru": "Там",
+    "ipa": "/aˈʝi/",
+    "soundEn": "ah-YEE",
+    "soundRu": "а-йи́",
+    "context": "Там (подальше). Ещё {{ahí|а-и́|там, рядом с вами}} — «там, около вас», и {{allá|а-я́|вон там}} — «вон там, далеко», в Латинской Америке очень частое.",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "variants": {
+      "rio": {
+        "ipa": "/aˈʃi/",
+        "soundEn": "ah-SHEE",
+        "soundRu": "а-ши́"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/alli.es.mp3",
+      "mx": "audio/es/words/alli.mx.mp3",
+      "car": "audio/es/words/alli.car.mp3",
+      "and": "audio/es/words/alli.and.mp3",
+      "rio": "audio/es/words/alli.rio.mp3",
+      "cl": "audio/es/words/alli.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cerca",
+    "text": "cerca",
+    "en": "Near",
+    "ru": "Близко",
+    "ipa": "/ˈseɾ.ka/",
+    "soundEn": "SEHR-kah",
+    "soundRu": "сэ́р-ка",
+    "context": "Рядом с чем-то — {{cerca de|сэ́р-ка дэ|около}}: {{cerca del hotel|сэ́р-ка дэль о-тэ́ль|около гостиницы}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "variants": {
+      "es": {
+        "ipa": "/ˈθeɾ.ka/",
+        "soundEn": "THEHR-kah",
+        "soundRu": "θэ́р-ка"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cerca.es.mp3",
+      "mx": "audio/es/words/cerca.mx.mp3",
+      "car": "audio/es/words/cerca.car.mp3",
+      "and": "audio/es/words/cerca.and.mp3",
+      "rio": "audio/es/words/cerca.rio.mp3",
+      "cl": "audio/es/words/cerca.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "lejos",
+    "text": "lejos",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/ˈle.xos/",
+    "soundEn": "LEH-hohs",
+    "soundRu": "ле́-хос",
+    "context": "{{¿Está lejos?|эс-та́ ле́-хос|это далеко?}} — «Это далеко?»",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "variants": {
+      "es": {
+        "soundEn": "LEH-khohs"
+      },
+      "car": {
+        "ipa": "/ˈle.hoh/",
+        "soundEn": "LEH-hoh",
+        "soundRu": "ле́-хох"
+      },
+      "cl": {
+        "ipa": "/ˈle.xoh/",
+        "soundEn": "LEH-hoh",
+        "soundRu": "ле́-хох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/lejos.es.mp3",
+      "mx": "audio/es/words/lejos.mx.mp3",
+      "car": "audio/es/words/lejos.car.mp3",
+      "and": "audio/es/words/lejos.and.mp3",
+      "rio": "audio/es/words/lejos.rio.mp3",
+      "cl": "audio/es/words/lejos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "arriba",
+    "text": "arriba",
+    "en": "Up / Upstairs",
+    "ru": "Наверху / Наверх",
+    "ipa": "/aˈri.βa/",
+    "soundEn": "ah-RREE-bah",
+    "soundRu": "а-рри́-ба",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": {
+      "es": "audio/es/words/arriba.es.mp3",
+      "mx": "audio/es/words/arriba.mx.mp3",
+      "car": "audio/es/words/arriba.car.mp3",
+      "and": "audio/es/words/arriba.and.mp3",
+      "rio": "audio/es/words/arriba.rio.mp3",
+      "cl": "audio/es/words/arriba.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "abajo",
+    "text": "abajo",
+    "en": "Down / Downstairs",
+    "ru": "Внизу / Вниз",
+    "ipa": "/aˈβa.xo/",
+    "soundEn": "ah-BAH-hoh",
+    "soundRu": "а-ба́-хо",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "variants": {
+      "es": {
+        "soundEn": "ah-BAH-khoh"
+      },
+      "car": {
+        "ipa": "/aˈβa.ho/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/abajo.es.mp3",
+      "mx": "audio/es/words/abajo.mx.mp3",
+      "car": "audio/es/words/abajo.car.mp3",
+      "and": "audio/es/words/abajo.and.mp3",
+      "rio": "audio/es/words/abajo.rio.mp3",
+      "cl": "audio/es/words/abajo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "esquina",
+    "text": "la esquina",
+    "gender": "f",
+    "en": "Corner",
+    "ru": "Угол (улицы)",
+    "ipa": "/la esˈki.na/",
+    "soundEn": "lah es-KEE-nah",
+    "soundRu": "ла эс-ки́-на",
+    "context": "На углу — {{en la esquina|эн ла эс-ки́-на|на углу}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "variants": {
+      "car": {
+        "ipa": "/la ehˈki.na/",
+        "soundEn": "lah eh-KEE-nah",
+        "soundRu": "ла эх-ки́-на"
+      },
+      "cl": {
+        "ipa": "/la ehˈki.na/",
+        "soundEn": "lah eh-KEE-nah",
+        "soundRu": "ла эх-ки́-на"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/esquina.es.mp3",
+      "mx": "audio/es/words/esquina.mx.mp3",
+      "car": "audio/es/words/esquina.car.mp3",
+      "and": "audio/es/words/esquina.and.mp3",
+      "rio": "audio/es/words/esquina.rio.mp3",
+      "cl": "audio/es/words/esquina.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "block",
+    "gender": "f",
+    "en": "City block",
+    "ru": "Квартал",
+    "context": "В Латинской Америке расстояния считают кварталами: {{a dos cuadras|а дос куа́-драс|через два квартала}}.",
+    "categories": [
+      "city",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "variants": {
+      "es": {
+        "text": "la manzana",
+        "ipa": "/la manˈθa.na/",
+        "soundEn": "lah mahn-THAH-nah",
+        "soundRu": "ла ман-θа́-на",
+        "notes": "Ещё значит «яблоко». В Испании расстояние чаще говорят в метрах или улицах: {{la segunda calle|ла сэ-гу́н-да ка́-йе|вторая улица}}."
+      },
+      "mx": {
+        "text": "la cuadra",
+        "ipa": "/la ˈkwa.ðɾa/",
+        "soundEn": "lah KWAH-drah",
+        "soundRu": "ла куа́-дра"
+      },
+      "car": {
+        "text": "la cuadra",
+        "ipa": "/la ˈkwa.ðɾa/",
+        "soundEn": "lah KWAH-drah",
+        "soundRu": "ла куа́-дра"
+      },
+      "and": {
+        "text": "la cuadra",
+        "ipa": "/la ˈkwa.ðɾa/",
+        "soundEn": "lah KWAH-drah",
+        "soundRu": "ла куа́-дра"
+      },
+      "rio": {
+        "text": "la cuadra",
+        "ipa": "/la ˈkwa.ðɾa/",
+        "soundEn": "lah KWAH-drah",
+        "soundRu": "ла куа́-дра"
+      },
+      "cl": {
+        "text": "la cuadra",
+        "ipa": "/la ˈkwa.ðɾa/",
+        "soundEn": "lah KWAH-drah",
+        "soundRu": "ла куа́-дра"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/block.es.mp3",
+      "mx": "audio/es/words/block.mx.mp3",
+      "car": "audio/es/words/block.car.mp3",
+      "and": "audio/es/words/block.and.mp3",
+      "rio": "audio/es/words/block.rio.mp3",
+      "cl": "audio/es/words/block.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "enfrente",
+    "text": "enfrente",
+    "en": "Opposite",
+    "ru": "Напротив",
+    "ipa": "/enˈfɾen.te/",
+    "soundEn": "en-FREN-teh",
+    "soundRu": "эн-фрэ́н-тэ",
+    "context": "Напротив чего-то — {{enfrente de|эн-фрэ́н-тэ дэ|напротив}}: {{enfrente del banco|эн-фрэ́н-тэ дэль ба́н-ко|напротив банка}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": {
+      "es": "audio/es/words/enfrente.es.mp3",
+      "mx": "audio/es/words/enfrente.mx.mp3",
+      "car": "audio/es/words/enfrente.car.mp3",
+      "and": "audio/es/words/enfrente.and.mp3",
+      "rio": "audio/es/words/enfrente.rio.mp3",
+      "cl": "audio/es/words/enfrente.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "al-lado",
+    "text": "al lado",
+    "en": "Next to",
+    "ru": "Рядом",
+    "ipa": "/al ˈla.ðo/",
+    "soundEn": "ahl LAH-doh",
+    "soundRu": "аль ла́-до",
+    "context": "Рядом с чем-то — {{al lado de|аль ла́-до дэ|рядом с}}: {{al lado de la farmacia|аль ла́-до дэ ла фар-ма́-сья|рядом с аптекой}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 13
+    },
+    "variants": {
+      "car": {
+        "ipa": "/al ˈla.o/",
+        "soundEn": "ahl LAH-oh",
+        "soundRu": "аль ла́-о"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/al-lado.es.mp3",
+      "mx": "audio/es/words/al-lado.mx.mp3",
+      "car": "audio/es/words/al-lado.car.mp3",
+      "and": "audio/es/words/al-lado.and.mp3",
+      "rio": "audio/es/words/al-lado.rio.mp3",
+      "cl": "audio/es/words/al-lado.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "semaforo",
+    "text": "el semáforo",
+    "gender": "m",
+    "en": "Traffic lights",
+    "ru": "Светофор",
+    "ipa": "/el seˈma.fo.ɾo/",
+    "soundEn": "el seh-MAH-foh-roh",
+    "soundRu": "эль сэ-ма́-фо-ро",
+    "categories": [
+      "city",
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 14
+    },
+    "audio": {
+      "es": "audio/es/words/semaforo.es.mp3",
+      "mx": "audio/es/words/semaforo.mx.mp3",
+      "car": "audio/es/words/semaforo.car.mp3",
+      "and": "audio/es/words/semaforo.and.mp3",
+      "rio": "audio/es/words/semaforo.rio.mp3",
+      "cl": "audio/es/words/semaforo.cl.mp3"
     },
     "verified": false
   }

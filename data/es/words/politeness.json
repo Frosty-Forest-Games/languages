@@ -7,7 +7,7 @@
     "ipa": "/ˈo.la/",
     "soundEn": "OH-lah",
     "soundRu": "о́-ла",
-    "context": "Универсальное приветствие, и формальное, и дружеское. Первая буква {{h|не читается}}.",
+    "context": "Универсальное приветствие, и с друзьями, и с незнакомыми. Первая буква {{h|не читается}}.",
     "categories": [
       "politeness"
     ],
@@ -26,11 +26,10 @@
     "verified": false
   },
   {
-    "id": "gracias",
-    "text": "gracias",
-    "en": "Thank you",
-    "ru": "Спасибо",
-    "context": "Обычное «спасибо». Большое спасибо — {{muchas gracias|му́-час гра́-сьяс|большое спасибо}}. Слово одинаковое везде, но произношение разное: в Испании {{c|θ}} перед {{i|и}} — как английское {{en:th}} в слове {{en:think}}.",
+    "id": "buenos-dias",
+    "en": "Good morning",
+    "ru": "Доброе утро / Добрый день",
+    "context": "До обеда (примерно до 12–14 часов). Входя в магазин или лифт, принято здороваться. Коротко и по-дружески — {{¡Buenas!|буэ́-нас|здрасьте!}}.",
     "categories": [
       "politeness"
     ],
@@ -40,36 +39,300 @@
     },
     "variants": {
       "es": {
+        "text": "buenos días",
+        "ipa": "/ˈbwe.nos ˈði.as/",
+        "soundEn": "BWEH-nohs DEE-ahs",
+        "soundRu": "буэ́-нос ди́-ас"
+      },
+      "mx": {
+        "text": "buenos días",
+        "ipa": "/ˈbwe.nos ˈði.as/",
+        "soundEn": "BWEH-nohs DEE-ahs",
+        "soundRu": "буэ́-нос ди́-ас"
+      },
+      "car": {
+        "text": "buenos días",
+        "ipa": "/ˈbwe.noh ˈði.ah/",
+        "soundEn": "BWEH-noh DEE-ah",
+        "soundRu": "буэ́-нох ди́-ах"
+      },
+      "and": {
+        "text": "buenos días",
+        "ipa": "/ˈbwe.nos ˈði.as/",
+        "soundEn": "BWEH-nohs DEE-ahs",
+        "soundRu": "буэ́-нос ди́-ас"
+      },
+      "rio": {
+        "text": "buen día",
+        "ipa": "/bwen ˈdi.a/",
+        "soundEn": "bwen DEE-ah",
+        "soundRu": "буэн ди́-а",
+        "notes": "В Аргентине и Уругвае чаще {{buen día|буэн ди́-а|доброе утро}}, но {{buenos días|буэ́-нос ди́-ас|доброе утро}} тоже говорят."
+      },
+      "cl": {
+        "text": "buenos días",
+        "ipa": "/ˈbwe.noh ˈði.ah/",
+        "soundEn": "BWEH-noh DEE-ah",
+        "soundRu": "буэ́-нох ди́-ах"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/buenos-dias.es.mp3",
+      "mx": "audio/es/words/buenos-dias.mx.mp3",
+      "car": "audio/es/words/buenos-dias.car.mp3",
+      "and": "audio/es/words/buenos-dias.and.mp3",
+      "rio": "audio/es/words/buenos-dias.rio.mp3",
+      "cl": "audio/es/words/buenos-dias.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "buenas-tardes",
+    "text": "buenas tardes",
+    "en": "Good afternoon",
+    "ru": "Добрый день",
+    "ipa": "/ˈbwe.nas ˈtaɾ.ðes/",
+    "soundEn": "BWEH-nahs TAHR-des",
+    "soundRu": "буэ́-нас та́р-дэс",
+    "context": "После обеда и до темноты. В Испании обед поздний, поэтому «день» начинается примерно с 14 часов.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈbwe.nah ˈtaɾ.ðeh/",
+        "soundEn": "BWEH-nah TAHR-deh",
+        "soundRu": "буэ́-нах та́р-дэх"
+      },
+      "cl": {
+        "ipa": "/ˈbwe.nah ˈtaɾ.ðeh/",
+        "soundEn": "BWEH-nah TAHR-deh",
+        "soundRu": "буэ́-нах та́р-дэх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/buenas-tardes.es.mp3",
+      "mx": "audio/es/words/buenas-tardes.mx.mp3",
+      "car": "audio/es/words/buenas-tardes.car.mp3",
+      "and": "audio/es/words/buenas-tardes.and.mp3",
+      "rio": "audio/es/words/buenas-tardes.rio.mp3",
+      "cl": "audio/es/words/buenas-tardes.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "buenas-noches",
+    "text": "buenas noches",
+    "en": "Good evening / Good night",
+    "ru": "Добрый вечер / Спокойной ночи",
+    "ipa": "/ˈbwe.nas ˈno.tʃes/",
+    "soundEn": "BWEH-nahs NOH-ches",
+    "soundRu": "буэ́-нас но́-чес",
+    "context": "И приветствие вечером, и пожелание на ночь.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈbwe.nah ˈno.tʃeh/",
+        "soundEn": "BWEH-nah NOH-cheh",
+        "soundRu": "буэ́-нах но́-чех"
+      },
+      "cl": {
+        "ipa": "/ˈbwe.nah ˈno.tʃeh/",
+        "soundEn": "BWEH-nah NOH-cheh",
+        "soundRu": "буэ́-нах но́-чех"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/buenas-noches.es.mp3",
+      "mx": "audio/es/words/buenas-noches.mx.mp3",
+      "car": "audio/es/words/buenas-noches.car.mp3",
+      "and": "audio/es/words/buenas-noches.and.mp3",
+      "rio": "audio/es/words/buenas-noches.rio.mp3",
+      "cl": "audio/es/words/buenas-noches.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "adios",
+    "text": "adiós",
+    "en": "Goodbye",
+    "ru": "До свидания",
+    "ipa": "/aˈðjos/",
+    "soundEn": "ah-DYOHS",
+    "soundRu": "а-дьо́с",
+    "context": "Прощание. В Испании, уходя из магазина, чаще говорят {{hasta luego|а́с-та луэ́-го|до свидания}}, даже если больше не увидитесь.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "variants": {
+      "car": {
+        "ipa": "/aˈðjoh/",
+        "soundEn": "ah-DYOH",
+        "soundRu": "а-дьо́х"
+      },
+      "cl": {
+        "ipa": "/aˈðjoh/",
+        "soundEn": "ah-DYOH",
+        "soundRu": "а-дьо́х"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/adios.es.mp3",
+      "mx": "audio/es/words/adios.mx.mp3",
+      "car": "audio/es/words/adios.car.mp3",
+      "and": "audio/es/words/adios.and.mp3",
+      "rio": "audio/es/words/adios.rio.mp3",
+      "cl": "audio/es/words/adios.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "chao",
+    "en": "Bye",
+    "ru": "Пока",
+    "context": "Дружеское «пока». В Латинской Америке так прощаются почти все, в Испании реже.",
+    "categories": [
+      "politeness",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "variants": {
+      "es": {
+        "text": "adiós",
+        "ipa": "/aˈðjos/",
+        "soundEn": "ah-DYOHS",
+        "soundRu": "а-дьо́с",
+        "notes": "В Испании тоже говорят {{chao|ча́-о|пока}}, но чаще {{adiós|а-дьо́с|пока}} или {{hasta luego|а́с-та луэ́-го|до встречи}}."
+      },
+      "mx": {
+        "text": "bye",
+        "ipa": "/baj/",
+        "soundEn": "bye",
+        "soundRu": "бай",
+        "notes": "В Мексике часто по-английски «{{en:bye}}», а ещё {{nos vemos|нос бэ́-мос|увидимся}}."
+      },
+      "car": {
+        "text": "chao",
+        "ipa": "/ˈtʃa.o/",
+        "soundEn": "CHAH-oh",
+        "soundRu": "ча́-о"
+      },
+      "and": {
+        "text": "chao",
+        "ipa": "/ˈtʃa.o/",
+        "soundEn": "CHAH-oh",
+        "soundRu": "ча́-о"
+      },
+      "rio": {
+        "text": "chau",
+        "ipa": "/tʃaw/",
+        "soundEn": "chow",
+        "soundRu": "чау",
+        "notes": "Пишется через {{u|у}}: «ча́у»."
+      },
+      "cl": {
+        "text": "chao",
+        "ipa": "/ˈtʃa.o/",
+        "soundEn": "CHAH-oh",
+        "soundRu": "ча́-о"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/chao.es.mp3",
+      "mx": "audio/es/words/chao.mx.mp3",
+      "car": "audio/es/words/chao.car.mp3",
+      "and": "audio/es/words/chao.and.mp3",
+      "rio": "audio/es/words/chao.rio.mp3",
+      "cl": "audio/es/words/chao.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hasta-luego",
+    "text": "hasta luego",
+    "en": "See you later",
+    "ru": "До встречи / Пока",
+    "ipa": "/ˈas.ta ˈlwe.ɣo/",
+    "soundEn": "AHS-tah LWEH-goh",
+    "soundRu": "а́с-та луэ́-го",
+    "context": "Буквально «до потом». Ещё: {{hasta mañana|а́с-та ма-нья́-на|до завтра}}, {{nos vemos|нос бэ́-мос|увидимся}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 7
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈah.ta ˈlwe.ɣo/",
+        "soundEn": "AH-tah LWEH-goh",
+        "soundRu": "а́х-та луэ́-го"
+      },
+      "cl": {
+        "ipa": "/ˈah.ta ˈlwe.ɣo/",
+        "soundEn": "AH-tah LWEH-goh",
+        "soundRu": "а́х-та луэ́-го"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/hasta-luego.es.mp3",
+      "mx": "audio/es/words/hasta-luego.mx.mp3",
+      "car": "audio/es/words/hasta-luego.car.mp3",
+      "and": "audio/es/words/hasta-luego.and.mp3",
+      "rio": "audio/es/words/hasta-luego.rio.mp3",
+      "cl": "audio/es/words/hasta-luego.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "gracias",
+    "text": "gracias",
+    "en": "Thank you",
+    "ru": "Спасибо",
+    "ipa": "/ˈɡɾa.sjas/",
+    "soundEn": "GRAH-syahs",
+    "soundRu": "гра́-сьяс",
+    "context": "Обычное «спасибо». Большое спасибо — {{muchas gracias|му́-час гра́-сьяс|большое спасибо}}. В Испании {{c|θ}} перед {{i|и}} звучит как английское {{en:th}} в слове {{en:think}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 8
+    },
+    "variants": {
+      "es": {
         "ipa": "/ˈɡɾa.θjas/",
         "soundEn": "GRAH-thyahs",
         "soundRu": "гра́-θьяс"
       },
-      "mx": {
-        "ipa": "/ˈɡɾa.sjas/",
-        "soundEn": "GRAH-syahs",
-        "soundRu": "гра́-сьяс"
-      },
       "car": {
         "ipa": "/ˈɡɾa.sjah/",
         "soundEn": "GRAH-syah",
-        "soundRu": "гра́-сьях",
-        "notes": "Конечная {{s|с}} ослабляется до лёгкого «х» или исчезает."
-      },
-      "and": {
-        "ipa": "/ˈɡɾa.sjas/",
-        "soundEn": "GRAH-syahs",
-        "soundRu": "гра́-сьяс"
-      },
-      "rio": {
-        "ipa": "/ˈɡɾa.sjas/",
-        "soundEn": "GRAH-syahs",
-        "soundRu": "гра́-сьяс"
+        "soundRu": "гра́-сьях"
       },
       "cl": {
         "ipa": "/ˈɡɾa.sjah/",
         "soundEn": "GRAH-syah",
-        "soundRu": "гра́-сьях",
-        "notes": "Конечная {{s|с}} ослабляется до лёгкого «х» или исчезает."
+        "soundRu": "гра́-сьях"
       }
     },
     "audio": {
@@ -83,17 +346,122 @@
     "verified": false
   },
   {
+    "id": "de-nada",
+    "text": "de nada",
+    "en": "You're welcome",
+    "ru": "Не за что / Пожалуйста",
+    "ipa": "/de ˈna.ða/",
+    "soundEn": "deh NAH-dah",
+    "soundRu": "дэ на́-да",
+    "context": "Ответ на «спасибо». Ещё говорят {{no hay de qué|но ай дэ кэ|не за что}}. В Колумбии очень часто {{con gusto|кон гу́с-то|с удовольствием}}, в Мексике — {{para servirle|па́-ра сэр-би́р-ле|к вашим услугам}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 9
+    },
+    "audio": {
+      "es": "audio/es/words/de-nada.es.mp3",
+      "mx": "audio/es/words/de-nada.mx.mp3",
+      "car": "audio/es/words/de-nada.car.mp3",
+      "and": "audio/es/words/de-nada.and.mp3",
+      "rio": "audio/es/words/de-nada.rio.mp3",
+      "cl": "audio/es/words/de-nada.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "por-favor",
+    "text": "por favor",
+    "en": "Please",
+    "ru": "Пожалуйста (в просьбе)",
+    "ipa": "/poɾ faˈβoɾ/",
+    "soundEn": "pohr fah-BOHR",
+    "soundRu": "пор фа-бо́р",
+    "context": "Добавляйте к любой просьбе: {{un café, por favor|ун ка-фэ́, пор фа-бо́р|кофе, пожалуйста}}. В ответ на «спасибо» говорят другое — {{de nada|дэ на́-да|не за что}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "audio": {
+      "es": "audio/es/words/por-favor.es.mp3",
+      "mx": "audio/es/words/por-favor.mx.mp3",
+      "car": "audio/es/words/por-favor.car.mp3",
+      "and": "audio/es/words/por-favor.and.mp3",
+      "rio": "audio/es/words/por-favor.rio.mp3",
+      "cl": "audio/es/words/por-favor.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "si",
+    "text": "sí",
+    "en": "Yes",
+    "ru": "Да",
+    "ipa": "/si/",
+    "soundEn": "see",
+    "soundRu": "си",
+    "context": "Со знаком ударения. Без него {{si|си|если}} значит «если».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "audio": {
+      "es": "audio/es/words/si.es.mp3",
+      "mx": "audio/es/words/si.mx.mp3",
+      "car": "audio/es/words/si.car.mp3",
+      "and": "audio/es/words/si.and.mp3",
+      "rio": "audio/es/words/si.rio.mp3",
+      "cl": "audio/es/words/si.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "no",
+    "text": "no",
+    "en": "No / Not",
+    "ru": "Нет / Не",
+    "ipa": "/no/",
+    "soundEn": "noh",
+    "soundRu": "но",
+    "context": "И «нет», и «не»: {{No, gracias|но, гра́-сьяс|нет, спасибо}}, {{no entiendo|но эн-тье́н-до|не понимаю}}.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "audio": {
+      "es": "audio/es/words/no.es.mp3",
+      "mx": "audio/es/words/no.mx.mp3",
+      "car": "audio/es/words/no.car.mp3",
+      "and": "audio/es/words/no.and.mp3",
+      "rio": "audio/es/words/no.rio.mp3",
+      "cl": "audio/es/words/no.cl.mp3"
+    },
+    "verified": false
+  },
+  {
     "id": "ok",
     "en": "OK / All right",
     "ru": "Ладно / Хорошо / Договорились",
-    "context": "«Окей» в каждой стране своё. Это одно из самых заметных различий между вариантами испанского.",
+    "context": "«Окей» в каждой стране своё. Это одно из самых заметных различий между вариантами испанского. Английское «окей» тоже понимают везде.",
     "categories": [
       "politeness",
       "same-different"
     ],
     "learnFirst": {
       "deck": "politeness",
-      "order": 3
+      "order": 13
     },
     "variants": {
       "es": {
@@ -114,14 +482,15 @@
         "text": "dale",
         "ipa": "/ˈda.le/",
         "soundEn": "DAH-leh",
-        "soundRu": "да́-ле"
+        "soundRu": "да́-ле",
+        "notes": "Буквально «давай». Так же говорят в Колумбии и Венесуэле."
       },
       "and": {
         "text": "listo",
         "ipa": "/ˈlis.to/",
         "soundEn": "LEES-toh",
         "soundRu": "ли́с-то",
-        "notes": "Буквально «готово»."
+        "notes": "Буквально «готово». Особенно в Колумбии."
       },
       "rio": {
         "text": "dale",
@@ -135,7 +504,7 @@
         "ipa": "/ʝa/",
         "soundEn": "yah",
         "soundRu": "я",
-        "notes": "Буквально «уже». В Чили — обычное «да, ладно»."
+        "notes": "Буквально «уже». В Чили — обычное «да, ладно»; ещё {{ya, po|я, по|ну ладно}}."
       }
     },
     "audio": {
@@ -156,13 +525,13 @@
     "ipa": "/peɾˈðon/",
     "soundEn": "pehr-DOHN",
     "soundRu": "пэр-до́н",
-    "context": "Извинение за мелкую неловкость или чтобы привлечь внимание. Для серьёзного извинения — {{lo siento|ло сье́н-то|мне очень жаль}}. Чтобы пройти мимо — {{con permiso|ком пэр-ми́-со|разрешите пройти}}.",
+    "context": "Извинение за мелкую неловкость: толкнули, перебили. Можно и чтобы привлечь внимание. На «ты» — {{perdona|пэр-до́-на|прости}}, на «вы» — {{perdone|пэр-до́-нэ|простите}}. Для серьёзного извинения — {{lo siento|ло сье́н-то|мне очень жаль}}.",
     "categories": [
       "politeness"
     ],
     "learnFirst": {
       "deck": "politeness",
-      "order": 4
+      "order": 14
     },
     "audio": {
       "es": "audio/es/words/perdon.es.mp3",
@@ -175,20 +544,61 @@
     "verified": false
   },
   {
-    "id": "con-permiso",
-    "text": "con permiso",
-    "en": "Excuse me (to get past)",
-    "ru": "Разрешите пройти",
-    "ipa": "/kom peɾˈmi.so/",
-    "soundEn": "kohm pehr-MEE-soh",
-    "soundRu": "ком пэр-ми́-со",
-    "context": "Говорят, когда нужно пройти мимо кого-то или выйти из-за стола. Очень распространено в Латинской Америке.",
+    "id": "disculpe",
+    "text": "disculpe",
+    "en": "Excuse me (to ask something)",
+    "ru": "Извините (чтобы обратиться)",
+    "ipa": "/disˈkul.pe/",
+    "soundEn": "dees-KOOL-peh",
+    "soundRu": "дис-ку́ль-пэ",
+    "context": "Чтобы обратиться к незнакомому или позвать официанта: {{Disculpe, ¿dónde está el baño?|дис-ку́ль-пэ, до́н-дэ эс-та́ эль ба́-ньо|извините, где туалет?}} На «ты» — {{disculpa|дис-ку́ль-па|извини}}.",
     "categories": [
       "politeness"
     ],
     "learnFirst": {
       "deck": "politeness",
-      "order": 5
+      "order": 15
+    },
+    "variants": {
+      "car": {
+        "ipa": "/dihˈkul.pe/",
+        "soundEn": "dee-KOOL-peh",
+        "soundRu": "дих-ку́ль-пэ"
+      },
+      "rio": {
+        "notes": "На «ты» в Аргентине и Уругвае — {{disculpá|дис-куль-па́|извини}}, с ударением на конце."
+      },
+      "cl": {
+        "ipa": "/dihˈkul.pe/",
+        "soundEn": "dee-KOOL-peh",
+        "soundRu": "дих-ку́ль-пэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/disculpe.es.mp3",
+      "mx": "audio/es/words/disculpe.mx.mp3",
+      "car": "audio/es/words/disculpe.car.mp3",
+      "and": "audio/es/words/disculpe.and.mp3",
+      "rio": "audio/es/words/disculpe.rio.mp3",
+      "cl": "audio/es/words/disculpe.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "con-permiso",
+    "text": "con permiso",
+    "en": "Excuse me (to get past)",
+    "ru": "Разрешите пройти",
+    "ipa": "/kon peɾˈmi.so/",
+    "soundEn": "kohn pehr-MEE-soh",
+    "soundRu": "кон пэр-ми́-со",
+    "context": "Говорят, когда нужно пройти мимо кого-то или выйти из-за стола. Очень распространено в Латинской Америке. В Испании чаще {{perdón|пэр-до́н|простите}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
     },
     "audio": {
       "es": "audio/es/words/con-permiso.es.mp3",
@@ -197,6 +607,347 @@
       "and": "audio/es/words/con-permiso.and.mp3",
       "rio": "audio/es/words/con-permiso.rio.mp3",
       "cl": "audio/es/words/con-permiso.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "lo-siento",
+    "text": "lo siento",
+    "en": "I'm sorry",
+    "ru": "Мне очень жаль / Простите",
+    "ipa": "/lo ˈsjen.to/",
+    "soundEn": "loh SYEN-toh",
+    "soundRu": "ло сье́н-то",
+    "context": "Настоящее извинение или сочувствие. Очень жаль — {{lo siento mucho|ло сье́н-то му́-чо|мне очень жаль}}. За мелочь достаточно {{perdón|пэр-до́н|простите}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "audio": {
+      "es": "audio/es/words/lo-siento.es.mp3",
+      "mx": "audio/es/words/lo-siento.mx.mp3",
+      "car": "audio/es/words/lo-siento.car.mp3",
+      "and": "audio/es/words/lo-siento.and.mp3",
+      "rio": "audio/es/words/lo-siento.rio.mp3",
+      "cl": "audio/es/words/lo-siento.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pardon",
+    "en": "Pardon? / Sorry, what?",
+    "ru": "Что? / Простите, не расслышал",
+    "context": "Переспросить, если не расслышали. Вежливо везде — {{¿perdón?|пэр-до́н|простите?}}. Просто {{¿qué?|кэ|что?}} звучит резковато.",
+    "categories": [
+      "politeness",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "variants": {
+      "es": {
+        "text": "¿cómo?",
+        "ipa": "/ˈko.mo/",
+        "soundEn": "KOH-moh",
+        "soundRu": "ко́-мо"
+      },
+      "mx": {
+        "text": "¿mande?",
+        "ipa": "/ˈman.de/",
+        "soundEn": "MAHN-deh",
+        "soundRu": "ма́н-дэ",
+        "notes": "Типично мексиканское вежливое «слушаю?», «что, простите?». Буквально «прикажите». В других странах не говорят."
+      },
+      "car": {
+        "text": "¿cómo?",
+        "ipa": "/ˈko.mo/",
+        "soundEn": "KOH-moh",
+        "soundRu": "ко́-мо"
+      },
+      "and": {
+        "text": "¿cómo?",
+        "ipa": "/ˈko.mo/",
+        "soundEn": "KOH-moh",
+        "soundRu": "ко́-мо"
+      },
+      "rio": {
+        "text": "¿cómo?",
+        "ipa": "/ˈko.mo/",
+        "soundEn": "KOH-moh",
+        "soundRu": "ко́-мо",
+        "notes": "Также {{¿qué?|кэ|что?}}, в разговоре это нормально."
+      },
+      "cl": {
+        "text": "¿cómo?",
+        "ipa": "/ˈko.mo/",
+        "soundEn": "KOH-moh",
+        "soundRu": "ко́-мо",
+        "notes": "Также {{¿qué?|кэ|что?}} и {{¿ah?|а|а?}}."
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/pardon.es.mp3",
+      "mx": "audio/es/words/pardon.mx.mp3",
+      "car": "audio/es/words/pardon.car.mp3",
+      "and": "audio/es/words/pardon.and.mp3",
+      "rio": "audio/es/words/pardon.rio.mp3",
+      "cl": "audio/es/words/pardon.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tu-usted-vos",
+    "en": "You (informal / polite)",
+    "ru": "Ты / Вы",
+    "context": "{{tú|ту|ты}} — с друзьями и ровесниками, {{usted|ус-тэ́д|вы}} — вежливо, с незнакомыми и старшими. Глагол меняется: {{tú tienes|ту тье́-нэс|у тебя есть}}, {{vos tenés|бос тэ-нэ́с|у тебя есть}}, {{usted tiene|ус-тэ́д тье́-нэ|у вас есть}}.",
+    "categories": [
+      "politeness",
+      "little-words",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "variants": {
+      "es": {
+        "text": "tú / usted",
+        "ipa": "/tu / usˈteð/",
+        "soundEn": "too / oos-TED",
+        "soundRu": "ту / ус-тэ́д"
+      },
+      "mx": {
+        "text": "tú / usted",
+        "ipa": "/tu / usˈteð/",
+        "soundEn": "too / oos-TED",
+        "soundRu": "ту / ус-тэ́д",
+        "notes": "В Центральной Америке (Гватемала, Никарагуа, Сальвадор) тоже говорят {{vos|бос|ты}}."
+      },
+      "car": {
+        "text": "tú / usted",
+        "ipa": "/tu / uhˈteð/",
+        "soundEn": "too / oo-TED",
+        "soundRu": "ту / ух-тэ́д"
+      },
+      "and": {
+        "text": "usted / tú",
+        "ipa": "/usˈteð / tu/",
+        "soundEn": "oos-TED / too",
+        "soundRu": "ус-тэ́д / ту",
+        "notes": "В Колумбии (особенно в Боготе) {{usted|ус-тэ́д|вы}} говорят даже друзьям и родным."
+      },
+      "rio": {
+        "text": "vos / usted",
+        "ipa": "/bos / usˈteð/",
+        "soundEn": "bohs / oos-TED",
+        "soundRu": "бос / ус-тэ́д",
+        "notes": "В Аргентине и Уругвае вместо {{tú|ту|ты}} — {{vos|бос|ты}}: {{vos sos|бос сос|ты есть}}, {{vos tenés|бос тэ-нэ́с|у тебя есть}}. В части Уругвая смешивают {{tú|ту|ты}} и {{vos|бос|ты}}."
+      },
+      "cl": {
+        "text": "tú / usted",
+        "ipa": "/tu / uhˈteð/",
+        "soundEn": "too / oo-TED",
+        "soundRu": "ту / ух-тэ́д",
+        "notes": "В разговоре глагол бывает как у {{vos|бос|ты}}: {{¿cómo estái?|ко́-мо эх-та́й|как дела?}}, но местоимение обычно {{tú|ту|ты}}."
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/tu-usted-vos.es.mp3",
+      "mx": "audio/es/words/tu-usted-vos.mx.mp3",
+      "car": "audio/es/words/tu-usted-vos.car.mp3",
+      "and": "audio/es/words/tu-usted-vos.and.mp3",
+      "rio": "audio/es/words/tu-usted-vos.rio.mp3",
+      "cl": "audio/es/words/tu-usted-vos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ustedes",
+    "en": "You (plural)",
+    "ru": "Вы (несколько человек)",
+    "context": "Когда обращаетесь к нескольким людям. В Латинской Америке всегда {{ustedes|ус-тэ́-дэс|вы}}.",
+    "categories": [
+      "politeness",
+      "little-words",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 20
+    },
+    "variants": {
+      "es": {
+        "text": "vosotros / ustedes",
+        "ipa": "/boˈso.tɾos / usˈte.ðes/",
+        "soundEn": "boh-SOH-trohs / oos-TEH-des",
+        "soundRu": "бо-со́-трос / ус-тэ́-дэс",
+        "notes": "В Испании {{vosotros|бо-со́-трос|вы}} — к друзьям, {{ustedes|ус-тэ́-дэс|вы}} — вежливо. Женская компания — {{vosotras|бо-со́-трас|вы}}."
+      },
+      "mx": {
+        "text": "ustedes",
+        "ipa": "/usˈte.ðes/",
+        "soundEn": "oos-TEH-des",
+        "soundRu": "ус-тэ́-дэс"
+      },
+      "car": {
+        "text": "ustedes",
+        "ipa": "/uhˈte.ðeh/",
+        "soundEn": "oo-TEH-deh",
+        "soundRu": "ух-тэ́-дэх"
+      },
+      "and": {
+        "text": "ustedes",
+        "ipa": "/usˈte.ðes/",
+        "soundEn": "oos-TEH-des",
+        "soundRu": "ус-тэ́-дэс"
+      },
+      "rio": {
+        "text": "ustedes",
+        "ipa": "/usˈte.ðes/",
+        "soundEn": "oos-TEH-des",
+        "soundRu": "ус-тэ́-дэс"
+      },
+      "cl": {
+        "text": "ustedes",
+        "ipa": "/uhˈte.ðeh/",
+        "soundEn": "oo-TEH-deh",
+        "soundRu": "ух-тэ́-дэх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/ustedes.es.mp3",
+      "mx": "audio/es/words/ustedes.mx.mp3",
+      "car": "audio/es/words/ustedes.car.mp3",
+      "and": "audio/es/words/ustedes.and.mp3",
+      "rio": "audio/es/words/ustedes.rio.mp3",
+      "cl": "audio/es/words/ustedes.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "senor",
+    "text": "señor",
+    "gender": "m",
+    "en": "Sir / Mr",
+    "ru": "Господин / Сеньор",
+    "ipa": "/seˈɲoɾ/",
+    "soundEn": "seh-NYOHR",
+    "soundRu": "сэ-ньо́р",
+    "context": "Вежливое обращение к мужчине: {{Perdone, señor|пэр-до́-нэ, сэ-ньо́р|простите, сеньор}}. С фамилией — {{el señor García|эль сэ-ньо́р гар-си́-а|сеньор Гарсия}}.",
+    "categories": [
+      "politeness",
+      "people"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 21
+    },
+    "audio": {
+      "es": "audio/es/words/senor.es.mp3",
+      "mx": "audio/es/words/senor.mx.mp3",
+      "car": "audio/es/words/senor.car.mp3",
+      "and": "audio/es/words/senor.and.mp3",
+      "rio": "audio/es/words/senor.rio.mp3",
+      "cl": "audio/es/words/senor.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "senora",
+    "text": "señora",
+    "gender": "f",
+    "en": "Madam / Mrs",
+    "ru": "Госпожа / Сеньора",
+    "ipa": "/seˈɲo.ɾa/",
+    "soundEn": "seh-NYOH-rah",
+    "soundRu": "сэ-ньо́-ра",
+    "context": "Вежливое обращение к взрослой женщине.",
+    "categories": [
+      "politeness",
+      "people"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 22
+    },
+    "audio": {
+      "es": "audio/es/words/senora.es.mp3",
+      "mx": "audio/es/words/senora.mx.mp3",
+      "car": "audio/es/words/senora.car.mp3",
+      "and": "audio/es/words/senora.and.mp3",
+      "rio": "audio/es/words/senora.rio.mp3",
+      "cl": "audio/es/words/senora.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "senorita",
+    "text": "señorita",
+    "gender": "f",
+    "en": "Miss",
+    "ru": "Девушка / Сеньорита",
+    "ipa": "/se.ɲoˈɾi.ta/",
+    "soundEn": "seh-nyoh-REE-tah",
+    "soundRu": "сэ-ньо-ри́-та",
+    "context": "К молодой незамужней женщине. Теперь часто говорят {{señora|сэ-ньо́-ра|сеньора}} всем взрослым женщинам. В Латинской Америке так зовут и официантку.",
+    "categories": [
+      "politeness",
+      "people"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 23
+    },
+    "audio": {
+      "es": "audio/es/words/senorita.es.mp3",
+      "mx": "audio/es/words/senorita.mx.mp3",
+      "car": "audio/es/words/senorita.car.mp3",
+      "and": "audio/es/words/senorita.and.mp3",
+      "rio": "audio/es/words/senorita.rio.mp3",
+      "cl": "audio/es/words/senorita.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mucho-gusto",
+    "text": "mucho gusto",
+    "en": "Nice to meet you",
+    "ru": "Очень приятно",
+    "ipa": "/ˈmu.tʃo ˈɣus.to/",
+    "soundEn": "MOO-choh GOOS-toh",
+    "soundRu": "му́-чо гу́с-то",
+    "context": "При знакомстве. Ещё говорят {{encantado|эн-кан-та́-до|очень приятно}} (женщина — {{encantada|эн-кан-та́-да|очень приятно}}), особенно в Испании.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 24
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈmu.tʃo ˈɣuh.to/",
+        "soundEn": "MOO-choh GOO-toh",
+        "soundRu": "му́-чо гу́х-то"
+      },
+      "cl": {
+        "ipa": "/ˈmu.tʃo ˈɣuh.to/",
+        "soundEn": "MOO-choh GOO-toh",
+        "soundRu": "му́-чо гу́х-то"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/mucho-gusto.es.mp3",
+      "mx": "audio/es/words/mucho-gusto.mx.mp3",
+      "car": "audio/es/words/mucho-gusto.car.mp3",
+      "and": "audio/es/words/mucho-gusto.and.mp3",
+      "rio": "audio/es/words/mucho-gusto.rio.mp3",
+      "cl": "audio/es/words/mucho-gusto.cl.mp3"
     },
     "verified": false
   }
