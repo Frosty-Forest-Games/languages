@@ -36,5 +36,494 @@
     },
     "audio": "audio/fr/words/combien.mp3",
     "verified": false
+  },
+  {
+    "id": "quoi",
+    "text": "quoi",
+    "en": "What",
+    "ru": "Что",
+    "ipa": "/kwa/",
+    "soundEn": "kwah",
+    "soundRu": "куа",
+    "context": "Отдельно или в конце вопроса: {{C'est quoi ?|сэ куа́|что это?}} Просто {{Quoi ?|куа|что?}} звучит грубовато; вежливо — {{Pardon ?|пар-до́ⁿ|простите?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 3
+    },
+    "audio": "audio/fr/words/quoi.mp3",
+    "verified": false
+  },
+  {
+    "id": "quest-ce-que",
+    "text": "qu'est-ce que",
+    "en": "What (at the start of a question)",
+    "ru": "Что (в начале вопроса)",
+    "ipa": "/kɛs.kə/",
+    "soundEn": "kes-KUH",
+    "soundRu": "кэс-кё́",
+    "context": "{{Qu'est-ce que c'est ?|кэс-кё сэ́|что это?}} Пишется длинно, а звучит коротко: «кэс-кё».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 4
+    },
+    "audio": "audio/fr/words/quest-ce-que.mp3",
+    "verified": false
+  },
+  {
+    "id": "quand",
+    "text": "quand",
+    "en": "When",
+    "ru": "Когда",
+    "ipa": "/kɑ̃/",
+    "soundEn": "kahⁿ",
+    "soundRu": "каⁿ",
+    "context": "{{d|д}} не читается, но перед гласной звучит как «т»: {{Quand est-ce que…|каⁿ-тэс-кё́|когда…}}",
+    "categories": [
+      "little-words",
+      "time-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 5
+    },
+    "audio": "audio/fr/words/quand.mp3",
+    "verified": false
+  },
+  {
+    "id": "qui",
+    "text": "qui",
+    "en": "Who",
+    "ru": "Кто",
+    "ipa": "/ki/",
+    "soundEn": "kee",
+    "soundRu": "ки",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 6
+    },
+    "audio": "audio/fr/words/qui.mp3",
+    "verified": false
+  },
+  {
+    "id": "pourquoi",
+    "text": "pourquoi",
+    "en": "Why",
+    "ru": "Почему",
+    "ipa": "/puʁ.kwa/",
+    "soundEn": "poor-KWAH",
+    "soundRu": "пур-куа́",
+    "context": "Ответ: {{parce que|парс-кё́|потому что}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 7
+    },
+    "audio": "audio/fr/words/pourquoi.mp3",
+    "verified": false
+  },
+  {
+    "id": "comment",
+    "text": "comment",
+    "en": "How",
+    "ru": "Как",
+    "ipa": "/kɔ.mɑ̃/",
+    "soundEn": "koh-MAHⁿ",
+    "soundRu": "ко-ма́ⁿ",
+    "context": "{{Comment ?|ко-ма́ⁿ|как? (не расслышал)}} — вежливая просьба повторить. {{Comment ça marche ?|ко-маⁿ са ма́рш|как это работает?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 8
+    },
+    "audio": "audio/fr/words/comment.mp3",
+    "verified": false
+  },
+  {
+    "id": "quel",
+    "text": "quel / quelle",
+    "en": "Which, what",
+    "ru": "Какой / какая",
+    "ipa": "/kɛl/",
+    "soundEn": "kel",
+    "soundRu": "кэль",
+    "context": "Мужской и женский род звучат одинаково. {{Quelle heure est-il ?|кэ-лё-рэ-ти́ль|который час?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 9
+    },
+    "audio": "audio/fr/words/quel.mp3",
+    "verified": false
+  },
+  {
+    "id": "ca",
+    "text": "ça",
+    "en": "That, it",
+    "ru": "Это, то",
+    "ipa": "/sa/",
+    "soundEn": "sah",
+    "soundRu": "са",
+    "context": "Очень частое слово: {{Ça va|са ва́|нормально}}, {{ça coûte combien ?|са кут коⁿ-бьэ́ⁿ|сколько стоит?}}, {{comme ça|ком са́|вот так}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 10
+    },
+    "audio": "audio/fr/words/ca.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest",
+    "text": "c'est",
+    "en": "It is, this is",
+    "ru": "Это (есть)",
+    "ipa": "/sɛ/",
+    "soundEn": "seh",
+    "soundRu": "сэ",
+    "context": "{{C'est bon|сэ бо́ⁿ|хорошо; вкусно}}, {{c'est tout|сэ ту́|это всё}}. Вопрос — с интонацией: {{C'est ici ?|сэ-ти-си́|это здесь?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 11
+    },
+    "audio": "audio/fr/words/cest.mp3",
+    "verified": false
+  },
+  {
+    "id": "je",
+    "text": "je",
+    "en": "I",
+    "ru": "Я",
+    "ipa": "/ʒə/",
+    "soundEn": "zhuh",
+    "soundRu": "жё",
+    "context": "Перед гласной — {{j'|ж}}: {{j'ai|жэ|у меня есть}}, {{j'aime|жэм|я люблю}}. Отдельно, после предлога — {{moi|муа|я, мне}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 12
+    },
+    "audio": "audio/fr/words/je.mp3",
+    "verified": false
+  },
+  {
+    "id": "il",
+    "text": "il",
+    "en": "He; it",
+    "ru": "Он",
+    "ipa": "/il/",
+    "soundEn": "eel",
+    "soundRu": "иль",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 13
+    },
+    "audio": "audio/fr/words/il.mp3",
+    "verified": false
+  },
+  {
+    "id": "elle",
+    "text": "elle",
+    "en": "She; it",
+    "ru": "Она",
+    "ipa": "/ɛl/",
+    "soundEn": "el",
+    "soundRu": "эль",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 14
+    },
+    "audio": "audio/fr/words/elle.mp3",
+    "verified": false
+  },
+  {
+    "id": "nous",
+    "text": "nous",
+    "en": "We",
+    "ru": "Мы",
+    "ipa": "/nu/",
+    "soundEn": "noo",
+    "soundRu": "ну",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 15
+    },
+    "audio": "audio/fr/words/nous.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-we",
+    "text": "on",
+    "en": "We (spoken); one, people",
+    "ru": "Мы (в разговоре); люди",
+    "ipa": "/ɔ̃/",
+    "soundEn": "ohⁿ",
+    "soundRu": "оⁿ",
+    "context": "В разговоре вместо {{nous|ну|мы}}: {{On y va ?|о-ни-ва́|пошли?}} Глагол — как с {{il|иль|он}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 16
+    },
+    "audio": "audio/fr/words/on-we.mp3",
+    "verified": false
+  },
+  {
+    "id": "et",
+    "text": "et",
+    "en": "And",
+    "ru": "И",
+    "ipa": "/e/",
+    "soundEn": "ay",
+    "soundRu": "э",
+    "context": "{{t|т}} не читается никогда, и после {{et|э|и}} нет связывания.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 17
+    },
+    "audio": "audio/fr/words/et.mp3",
+    "verified": false
+  },
+  {
+    "id": "mais",
+    "text": "mais",
+    "en": "But",
+    "ru": "Но",
+    "ipa": "/mɛ/",
+    "soundEn": "meh",
+    "soundRu": "мэ",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 18
+    },
+    "audio": "audio/fr/words/mais.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-or",
+    "text": "ou",
+    "en": "Or",
+    "ru": "Или",
+    "ipa": "/u/",
+    "soundEn": "oo",
+    "soundRu": "у",
+    "context": "Без значка — «или», со значком {{où|у|где}} — «где». Звучат одинаково.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 19
+    },
+    "audio": "audio/fr/words/ou-or.mp3",
+    "verified": false
+  },
+  {
+    "id": "ne-pas",
+    "text": "ne… pas",
+    "en": "Not",
+    "ru": "Не (отрицание)",
+    "ipa": "/nə … pa/",
+    "soundEn": "nuh … pah",
+    "soundRu": "нё … па",
+    "context": "Обнимает глагол: {{je ne sais pas|жё нё сэ па́|не знаю}}. Перед гласной — {{n'|н}}: {{je n'ai pas|жё нэ па́|у меня нет}}. В разговоре {{ne|нё|не}} обычно выпадает.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 20
+    },
+    "audio": "audio/fr/words/ne-pas.mp3",
+    "verified": false
+  },
+  {
+    "id": "avec",
+    "text": "avec",
+    "en": "With",
+    "ru": "С",
+    "ipa": "/a.vɛk/",
+    "soundEn": "ah-VEK",
+    "soundRu": "а-вэ́к",
+    "context": "{{un café avec du lait|эⁿ ка-фэ а-вэк дю лэ́|кофе с молоком}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 21
+    },
+    "audio": "audio/fr/words/avec.mp3",
+    "verified": false
+  },
+  {
+    "id": "sans",
+    "text": "sans",
+    "en": "Without",
+    "ru": "Без",
+    "ipa": "/sɑ̃/",
+    "soundEn": "sahⁿ",
+    "soundRu": "саⁿ",
+    "context": "{{sans sucre|саⁿ сю́кр|без сахара}}, {{sans gluten|саⁿ глю-тэ́н|без глютена}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 22
+    },
+    "audio": "audio/fr/words/sans.mp3",
+    "verified": false
+  },
+  {
+    "id": "pour",
+    "text": "pour",
+    "en": "For; in order to",
+    "ru": "Для; чтобы",
+    "ipa": "/puʁ/",
+    "soundEn": "poor",
+    "soundRu": "пур",
+    "context": "{{pour moi|пур муа́|для меня, мне}} — так заказывают: {{Pour moi, un café|пур муа́, эⁿ ка-фэ́|мне кофе}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 23
+    },
+    "audio": "audio/fr/words/pour.mp3",
+    "verified": false
+  },
+  {
+    "id": "tres",
+    "text": "très",
+    "en": "Very",
+    "ru": "Очень",
+    "ipa": "/tʁɛ/",
+    "soundEn": "treh",
+    "soundRu": "трэ",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 24
+    },
+    "audio": "audio/fr/words/tres.mp3",
+    "verified": false
+  },
+  {
+    "id": "aussi",
+    "text": "aussi",
+    "en": "Also, too",
+    "ru": "Тоже",
+    "ipa": "/o.si/",
+    "soundEn": "oh-SEE",
+    "soundRu": "о-си́",
+    "context": "{{Moi aussi|муа о-си́|я тоже}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 25
+    },
+    "audio": "audio/fr/words/aussi.mp3",
+    "verified": false
+  },
+  {
+    "id": "beaucoup",
+    "text": "beaucoup",
+    "en": "A lot; very much",
+    "ru": "Много; очень",
+    "ipa": "/bo.ku/",
+    "soundEn": "boh-KOO",
+    "soundRu": "бо-ку́",
+    "context": "{{Merci beaucoup|мэр-си бо-ку́|большое спасибо}}, {{beaucoup de monde|бо-ку дё мо́ⁿд|много народу}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 26
+    },
+    "audio": "audio/fr/words/beaucoup.mp3",
+    "verified": false
+  },
+  {
+    "id": "un-peu",
+    "text": "un peu",
+    "en": "A little",
+    "ru": "Немного",
+    "ipa": "/œ̃ pø/",
+    "soundEn": "aⁿ PUH",
+    "soundRu": "эⁿ пё́",
+    "context": "{{Je parle un peu français|жё парль эⁿ пё фраⁿ-сэ́|я немного говорю по-французски}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 27
+    },
+    "audio": "audio/fr/words/un-peu.mp3",
+    "verified": false
+  },
+  {
+    "id": "voila",
+    "text": "voilà",
+    "en": "Here it is; there you go",
+    "ru": "Вот (держите); вот и всё",
+    "ipa": "/vwa.la/",
+    "soundEn": "vwah-LAH",
+    "soundRu": "вуа-ла́",
+    "context": "Подавая вещь, отвечая «вот так», заканчивая: {{Et voilà !|э вуа-ла́|ну вот!}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 28
+    },
+    "audio": "audio/fr/words/voila.mp3",
+    "verified": false
   }
 ]

@@ -1,0 +1,451 @@
+[
+  {
+    "id": "je-voudrais",
+    "text": "je voudrais",
+    "en": "I'd like",
+    "ru": "Я бы хотел(а)",
+    "ipa": "/ʒə vu.dʁɛ/",
+    "soundEn": "zhuh voo-DREH",
+    "soundRu": "жё ву-дрэ́",
+    "context": "Вежливая просьба: {{Je voudrais un café|жё ву-дрэ эⁿ ка-фэ́|я бы хотел кофе}}. {{Je veux|жё вё́|я хочу}} звучит грубовато.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 2
+    },
+    "audio": "audio/fr/words/je-voudrais.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai",
+    "text": "j'ai",
+    "en": "I have",
+    "ru": "У меня есть",
+    "ipa": "/ʒe/",
+    "soundEn": "zheh",
+    "soundRu": "жэ",
+    "context": "От {{avoir|а-вуа́р|иметь}}. Голод и жажду «имеют»: {{j'ai faim|жэ фэ́ⁿ|я голоден}}, {{j'ai soif|жэ суа́ф|хочу пить}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 3
+    },
+    "audio": "audio/fr/words/jai.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-nai-pas",
+    "text": "je n'ai pas",
+    "en": "I don't have",
+    "ru": "У меня нет",
+    "ipa": "/ʒə ne pa/",
+    "soundEn": "zhuh neh PAH",
+    "soundRu": "жё нэ па́",
+    "context": "После отрицания — {{de|дё|(частица)}}: {{je n'ai pas de monnaie|жё нэ па дё мо-нэ́|у меня нет мелочи}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 4
+    },
+    "audio": "audio/fr/words/je-nai-pas.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-me-faut",
+    "text": "il me faut",
+    "en": "I need",
+    "ru": "Мне нужно",
+    "ipa": "/il mə fo/",
+    "soundEn": "eel muh FOH",
+    "soundRu": "иль мё фо́",
+    "context": "{{Il me faut un taxi|иль мё фо эⁿ так-си́|мне нужно такси}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 5
+    },
+    "audio": "audio/fr/words/il-me-faut.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-besoin-de",
+    "text": "j'ai besoin de",
+    "en": "I need",
+    "ru": "Мне нужен, нужно",
+    "ipa": "/ʒe bə.zwɛ̃ də/",
+    "soundEn": "zheh buh-zwaⁿ DUH",
+    "soundRu": "жэ бё-зуэⁿ дё́",
+    "context": "{{J'ai besoin d'aide|жэ бё-зуэⁿ дэ́д|мне нужна помощь}}, {{j'ai besoin d'un médecin|жэ бё-зуэⁿ дэⁿ мэд-сэ́ⁿ|мне нужен врач}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 6
+    },
+    "audio": "audio/fr/words/jai-besoin-de.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-comprends",
+    "text": "je comprends",
+    "en": "I understand",
+    "ru": "Я понимаю",
+    "ipa": "/ʒə kɔ̃.pʁɑ̃/",
+    "soundEn": "zhuh kohⁿ-PRAHⁿ",
+    "soundRu": "жё коⁿ-пра́ⁿ",
+    "context": "Не понимаю — {{je ne comprends pas|жё нё коⁿ-праⁿ па́|я не понимаю}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 7
+    },
+    "audio": "audio/fr/words/je-comprends.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-parle",
+    "text": "je parle",
+    "en": "I speak",
+    "ru": "Я говорю",
+    "ipa": "/ʒə paʁl/",
+    "soundEn": "zhuh PAHRL",
+    "soundRu": "жё па́рль",
+    "context": "{{Je parle russe|жё парль рю́с|я говорю по-русски}}, {{je parle anglais|жё парль аⁿ-глэ́|я говорю по-английски}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 8
+    },
+    "audio": "audio/fr/words/je-parle.mp3",
+    "verified": false
+  },
+  {
+    "id": "payer",
+    "text": "payer",
+    "en": "To pay",
+    "ru": "Платить",
+    "ipa": "/pe.je/",
+    "soundEn": "pay-YAY",
+    "soundRu": "пэ-йэ́",
+    "context": "{{Je peux payer par carte ?|жё пё пэ-йэ пар ка́рт|можно картой?}}",
+    "categories": [
+      "verbs",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 9
+    },
+    "audio": "audio/fr/words/payer.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-peux",
+    "text": "je peux",
+    "en": "I can; may I",
+    "ru": "Я могу; можно мне",
+    "ipa": "/ʒə pø/",
+    "soundEn": "zhuh PUH",
+    "soundRu": "жё пё́",
+    "context": "Вопрос с интонацией — вежливая просьба: {{Je peux entrer ?|жё пё аⁿ-трэ́|можно войти?}}",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 10
+    },
+    "audio": "audio/fr/words/je-peux.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-cherche",
+    "text": "je cherche",
+    "en": "I'm looking for",
+    "ru": "Я ищу",
+    "ipa": "/ʒə ʃɛʁʃ/",
+    "soundEn": "zhuh SHEHRSH",
+    "soundRu": "жё шэ́рш",
+    "context": "{{Je cherche la gare|жё шэрш ла га́р|я ищу вокзал}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 11
+    },
+    "audio": "audio/fr/words/je-cherche.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-vais",
+    "text": "je vais",
+    "en": "I'm going",
+    "ru": "Я иду, еду",
+    "ipa": "/ʒə vɛ/",
+    "soundEn": "zhuh VEH",
+    "soundRu": "жё вэ́",
+    "context": "{{Je vais à Paris|жё вэ-за па-ри́|я еду в Париж}}. Ещё значит «буду»: {{je vais payer|жё вэ пэ-йэ́|я заплачу}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 12
+    },
+    "audio": "audio/fr/words/je-vais.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-y-a",
+    "text": "il y a",
+    "en": "There is, there are",
+    "ru": "Есть, имеется",
+    "ipa": "/il.i.ja/",
+    "soundEn": "eel-ee-YAH",
+    "soundRu": "и-ли-я́",
+    "context": "{{Il y a un bus ?|и-ли-я эⁿ бю́с|есть автобус?}} В разговоре часто просто «я»: {{y a pas de problème|я па дё про-блэ́м|без проблем}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 13
+    },
+    "audio": "audio/fr/words/il-y-a.mp3",
+    "verified": false
+  },
+  {
+    "id": "manger",
+    "text": "manger",
+    "en": "To eat",
+    "ru": "Есть, кушать",
+    "ipa": "/mɑ̃.ʒe/",
+    "soundEn": "mahⁿ-ZHAY",
+    "soundRu": "маⁿ-жэ́",
+    "categories": [
+      "verbs",
+      "food"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 14
+    },
+    "audio": "audio/fr/words/manger.mp3",
+    "verified": false
+  },
+  {
+    "id": "boire",
+    "text": "boire",
+    "en": "To drink",
+    "ru": "Пить",
+    "ipa": "/bwaʁ/",
+    "soundEn": "bwahr",
+    "soundRu": "буар",
+    "categories": [
+      "verbs",
+      "food"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 15
+    },
+    "audio": "audio/fr/words/boire.mp3",
+    "verified": false
+  },
+  {
+    "id": "acheter",
+    "text": "acheter",
+    "en": "To buy",
+    "ru": "Покупать",
+    "ipa": "/aʃ.te/",
+    "soundEn": "ahsh-TAY",
+    "soundRu": "аш-тэ́",
+    "context": "Первая {{e|э}} выпадает: «аш-тэ».",
+    "categories": [
+      "verbs",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 16
+    },
+    "audio": "audio/fr/words/acheter.mp3",
+    "verified": false
+  },
+  {
+    "id": "argent",
+    "text": "l'argent",
+    "gender": "m",
+    "en": "Money",
+    "ru": "Деньги",
+    "ipa": "/laʁ.ʒɑ̃/",
+    "soundEn": "lahr-ZHAHⁿ",
+    "soundRu": "лар-жа́ⁿ",
+    "context": "Ещё значит «серебро». Всегда в единственном числе.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 17
+    },
+    "audio": "audio/fr/words/argent.mp3",
+    "verified": false
+  },
+  {
+    "id": "carte",
+    "text": "la carte",
+    "gender": "f",
+    "en": "Card (bank card); menu; map",
+    "ru": "Карта (банковская); меню; карта",
+    "ipa": "/la kaʁt/",
+    "soundEn": "lah KAHRT",
+    "soundRu": "ла ка́рт",
+    "context": "{{la carte bancaire|ла карт баⁿ-кэ́р|банковская карта}}. В ресторане {{la carte|ла ка́рт|меню}} — меню, а {{le menu|лё мё-ню́|комплексный обед}} — комплексное меню.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 18
+    },
+    "audio": "audio/fr/words/carte.mp3",
+    "verified": false
+  },
+  {
+    "id": "liquide",
+    "text": "le liquide",
+    "gender": "m",
+    "en": "Cash",
+    "ru": "Наличные",
+    "ipa": "/lə li.kid/",
+    "soundEn": "luh lee-KEED",
+    "soundRu": "лё ли-ки́д",
+    "context": "{{en liquide|аⁿ ли-ки́д|наличными}}. Ещё говорят {{en espèces|аⁿ-нэс-пэ́с|наличными}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 19
+    },
+    "audio": "audio/fr/words/liquide.mp3",
+    "verified": false
+  },
+  {
+    "id": "addition",
+    "text": "l'addition",
+    "gender": "f",
+    "en": "The bill",
+    "ru": "Счёт",
+    "ipa": "/la.di.sjɔ̃/",
+    "soundEn": "lah-dee-SYOHⁿ",
+    "soundRu": "ла-ди-сьо́ⁿ",
+    "context": "В кафе счёт не приносят, пока не попросите: {{L'addition, s'il vous plaît|ла-ди-сьо́ⁿ, силь ву плэ́|счёт, пожалуйста}}.",
+    "categories": [
+      "shopping",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 20
+    },
+    "audio": "audio/fr/words/addition.mp3",
+    "verified": false
+  },
+  {
+    "id": "monnaie",
+    "text": "la monnaie",
+    "gender": "f",
+    "en": "Change, coins",
+    "ru": "Мелочь, сдача",
+    "ipa": "/la mɔ.nɛ/",
+    "soundEn": "lah moh-NEH",
+    "soundRu": "ла мо-нэ́",
+    "context": "{{Vous avez de la monnaie ?|ву-за-вэ дё ла мо-нэ́|у вас есть мелочь?}}",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 21
+    },
+    "audio": "audio/fr/words/monnaie.mp3",
+    "verified": false
+  },
+  {
+    "id": "billet",
+    "text": "le billet",
+    "gender": "m",
+    "en": "Ticket; banknote",
+    "ru": "Билет; купюра",
+    "ipa": "/lə bi.jɛ/",
+    "soundEn": "luh bee-YEH",
+    "soundRu": "лё би-йэ́",
+    "context": "Билет на поезд, в кино, купюра. На метро и автобус — {{le ticket|лё ти-кэ́|билет}}.",
+    "categories": [
+      "transport",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 22
+    },
+    "audio": "audio/fr/words/billet.mp3",
+    "verified": false
+  },
+  {
+    "id": "medecin",
+    "text": "le médecin",
+    "gender": "m",
+    "en": "Doctor",
+    "ru": "Врач",
+    "ipa": "/lə med.sɛ̃/",
+    "soundEn": "luh mayd-SAⁿ",
+    "soundRu": "лё мэд-сэ́ⁿ",
+    "context": "Первая {{e|э}} не читается: «мэд-сэⁿ». В разговоре — {{le docteur|лё док-тё́р|доктор}}.",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 23
+    },
+    "audio": "audio/fr/words/medecin.mp3",
+    "verified": false
+  },
+  {
+    "id": "cle",
+    "text": "la clé",
+    "gender": "f",
+    "en": "Key",
+    "ru": "Ключ",
+    "ipa": "/la kle/",
+    "soundEn": "lah KLAY",
+    "soundRu": "ла клэ́",
+    "context": "Ещё пишут {{la clef|ла клэ́|ключ}}, звучит так же.",
+    "categories": [
+      "home"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 24
+    },
+    "audio": "audio/fr/words/cle.mp3",
+    "verified": false
+  }
+]
