@@ -1,0 +1,139 @@
+[
+  {
+    "id": "stress-last",
+    "pattern": "…",
+    "title": "Stress: on the last syllable of the phrase",
+    "soundEn": "even syllables, the last one a bit longer",
+    "soundRu": "ударение в конце",
+    "rule": "Во французском все слоги ровные, а ударение — лёгкое удлинение последнего слога всей фразы, а не каждого слова: {{merci beaucoup|мэр-си бо-ку́|большое спасибо}}. Поэтому в подсказках знак ударения стоит в конце фразы.",
+    "examples": [
+      {
+        "text": "un café, s'il vous plaît",
+        "ipa": "/œ̃ ka.fe sil vu plɛ/",
+        "soundRu": "эⁿ ка-фэ́, силь ву плэ́",
+        "en": "a coffee, please",
+        "ru": "кофе, пожалуйста",
+        "audio": "audio/fr/reading/un-cafe-s-il-vous-plait.mp3"
+      },
+      {
+        "text": "merci beaucoup",
+        "ipa": "/mɛʁ.si bo.ku/",
+        "soundRu": "мэр-си бо-ку́",
+        "en": "thanks a lot",
+        "ru": "большое спасибо",
+        "audio": "audio/fr/reading/merci-beaucoup.mp3"
+      },
+      {
+        "text": "c'est une bonne idée",
+        "ipa": "/sɛ.tyn bɔ.ni.de/",
+        "soundRu": "сэ-тюн бо-ни-дэ́",
+        "en": "it's a good idea",
+        "ru": "это хорошая идея",
+        "audio": "audio/fr/reading/c-est-une-bonne-idee.mp3"
+      }
+    ],
+    "categories": [
+      "rhythm"
+    ],
+    "audio": "audio/fr/reading/stress-last.mp3",
+    "say": "un café, s'il vous plaît | merci beaucoup | c'est une bonne idée",
+    "verified": false
+  },
+  {
+    "id": "dropped-e",
+    "pattern": "p'tit",
+    "title": "Dropped e in casual speech",
+    "soundEn": "the 'uh' sound often disappears",
+    "soundRu": "выпадает «ё»",
+    "rule": "В быстрой речи слабое «ё» выпадает: {{petit|пё-ти́|маленький}} → «пти», {{tu es|тю э́|ты есть}} → {{t'es|тэ|ты}}, {{je sais pas|жё сэ па́|не знаю}} → «шэ па». Так говорят все, но пишут обычно полностью.",
+    "examples": [
+      {
+        "text": "un p'tit café",
+        "ipa": "/œ̃ pti ka.fe/",
+        "soundRu": "эⁿ пти ка-фэ́",
+        "en": "a little coffee",
+        "ru": "кофейку",
+        "audio": "audio/fr/reading/un-p-tit-cafe.mp3"
+      },
+      {
+        "text": "t'es où ?",
+        "ipa": "/tɛ u/",
+        "soundRu": "тэ у́",
+        "en": "where are you?",
+        "ru": "ты где?",
+        "audio": "audio/fr/reading/t-es-ou.mp3"
+      },
+      {
+        "text": "j'sais pas",
+        "ipa": "/ʃɛ pa/",
+        "soundRu": "шэ па́",
+        "en": "dunno",
+        "ru": "не знаю",
+        "audio": "audio/fr/reading/j-sais-pas.mp3"
+      },
+      {
+        "text": "j'suis là",
+        "ipa": "/ʃɥi la/",
+        "soundRu": "шюи ла́",
+        "en": "I'm here",
+        "ru": "я здесь",
+        "audio": "audio/fr/reading/j-suis-la.mp3"
+      }
+    ],
+    "categories": [
+      "rhythm"
+    ],
+    "audio": "audio/fr/reading/dropped-e.mp3",
+    "say": "un p'tit café | t'es où ? | j'sais pas | j'suis là",
+    "verified": false,
+    "doubt": "Проверить, как синтезатор речи читает разговорные написания."
+  },
+  {
+    "id": "ne-dropped",
+    "pattern": "pas",
+    "title": "Spoken negatives drop ne",
+    "soundEn": "ne… pas becomes just pas",
+    "soundRu": "без «ne»",
+    "rule": "Отрицание пишется {{ne… pas|нё… па|не}}, но в разговоре {{ne|нё|не}} почти всегда выпадает: {{je comprends pas|жё коⁿ-праⁿ па́|не понимаю}}.",
+    "examples": [
+      {
+        "text": "c'est pas grave",
+        "ipa": "/sɛ pa ɡʁav/",
+        "soundRu": "сэ па гра́в",
+        "en": "it's no big deal",
+        "ru": "ничего страшного",
+        "audio": "audio/fr/reading/c-est-pas-grave.mp3"
+      },
+      {
+        "text": "je comprends pas",
+        "ipa": "/ʒə kɔ̃.pʁɑ̃ pa/",
+        "soundRu": "жё коⁿ-праⁿ па́",
+        "en": "I don't understand",
+        "ru": "не понимаю",
+        "audio": "audio/fr/reading/je-comprends-pas.mp3"
+      },
+      {
+        "text": "j'ai pas le temps",
+        "ipa": "/ʒe pa lə tɑ̃/",
+        "soundRu": "жэ па лё та́ⁿ",
+        "en": "I don't have time",
+        "ru": "нет времени",
+        "audio": "audio/fr/reading/j-ai-pas-le-temps.mp3"
+      },
+      {
+        "text": "y a pas de problème",
+        "ipa": "/ja pa də pʁɔ.blɛm/",
+        "soundRu": "я па дё про-блэ́м",
+        "en": "no problem",
+        "ru": "без проблем",
+        "audio": "audio/fr/reading/y-a-pas-de-probleme.mp3"
+      }
+    ],
+    "categories": [
+      "rhythm"
+    ],
+    "audio": "audio/fr/reading/ne-dropped.mp3",
+    "say": "c'est pas grave | je comprends pas | j'ai pas le temps | y a pas de problème",
+    "verified": false
+  }
+]

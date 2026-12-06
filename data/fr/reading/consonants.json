@@ -339,5 +339,54 @@
     "audio": "audio/fr/reading/ill.mp3",
     "say": "la fille | le travail | le soleil | la feuille | la bouteille",
     "verified": false
+  },
+  {
+    "id": "r",
+    "pattern": "r",
+    "title": "R: in the throat",
+    "ipa": "/ʁ/",
+    "soundEn": "a soft gargle at the back of the throat, never rolled",
+    "soundRu": "р (горловое)",
+    "rule": "Французское {{r|р}} — горловое, как будто тихо полоскать горло. Кончик языка не дрожит, он лежит за нижними зубами. В подсказках оно записано как «р».",
+    "examples": [
+      {
+        "text": "rouge",
+        "ipa": "/ʁuʒ/",
+        "soundRu": "руж",
+        "en": "red",
+        "ru": "красный",
+        "audio": "audio/fr/reading/rouge.mp3"
+      },
+      {
+        "text": "Paris",
+        "ipa": "/pa.ʁi/",
+        "soundRu": "па-ри́",
+        "en": "Paris",
+        "ru": "Париж",
+        "audio": "audio/fr/reading/paris.mp3"
+      },
+      {
+        "text": "merci",
+        "ipa": "/mɛʁ.si/",
+        "soundRu": "мэр-си́",
+        "en": "thank you",
+        "ru": "спасибо",
+        "audio": "audio/fr/reading/merci.mp3"
+      },
+      {
+        "text": "la rue",
+        "ipa": "/la ʁy/",
+        "soundRu": "ла рю́",
+        "en": "street",
+        "ru": "улица",
+        "audio": "audio/fr/reading/la-rue.mp3"
+      }
+    ],
+    "categories": [
+      "consonants"
+    ],
+    "audio": "audio/fr/reading/r.mp3",
+    "say": "rouge | Paris | merci | la rue",
+    "verified": false
   }
 ]

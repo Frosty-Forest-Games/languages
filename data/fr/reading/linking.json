@@ -1,0 +1,210 @@
+[
+  {
+    "id": "liaison",
+    "pattern": "les amis",
+    "title": "Liaison: the silent letter wakes up",
+    "soundEn": "a silent final consonant is said before a vowel",
+    "soundRu": "связывание",
+    "rule": "Немая конечная согласная звучит, если следующее слово начинается с гласной, и переходит к нему: {{les amis|лэ-за-ми́|друзья}}. {{s|с}} и {{x|кс}} звучат как «з», {{d|д}} — как «т», {{n|н}} — как «н».",
+    "examples": [
+      {
+        "text": "les amis",
+        "ipa": "/le.za.mi/",
+        "soundRu": "лэ-за-ми́",
+        "en": "friends",
+        "ru": "друзья",
+        "audio": "audio/fr/reading/les-amis.mp3"
+      },
+      {
+        "text": "vous avez",
+        "ipa": "/vu.za.ve/",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "у вас есть",
+        "audio": "audio/fr/reading/vous-avez.mp3"
+      },
+      {
+        "text": "un enfant",
+        "ipa": "/œ̃.nɑ̃.fɑ̃/",
+        "soundRu": "эⁿ-наⁿ-фа́ⁿ",
+        "en": "a child",
+        "ru": "ребёнок",
+        "audio": "audio/fr/reading/un-enfant.mp3"
+      },
+      {
+        "text": "deux euros",
+        "ipa": "/dø.zø.ʁo/",
+        "soundRu": "дё-зё-ро́",
+        "en": "two euros",
+        "ru": "два евро",
+        "audio": "audio/fr/reading/deux-euros.mp3"
+      },
+      {
+        "text": "un grand homme",
+        "ipa": "/œ̃ ɡʁɑ̃.tɔm/",
+        "soundRu": "эⁿ граⁿ-то́м",
+        "en": "a great man",
+        "ru": "великий человек",
+        "audio": "audio/fr/reading/un-grand-homme.mp3"
+      }
+    ],
+    "categories": [
+      "linking"
+    ],
+    "audio": "audio/fr/reading/liaison.mp3",
+    "say": "les amis | vous avez | un enfant | deux euros | un grand homme",
+    "verified": false
+  },
+  {
+    "id": "liaison-when",
+    "pattern": "et / un",
+    "title": "Liaison: must, may, never",
+    "soundEn": "always after les, un, vous…; never after et",
+    "soundRu": "когда",
+    "rule": "Обязательно: после артиклей и местоимений ({{les|лэ|(артикль)}}, {{un|эⁿ|один}}, {{vous|ву|вы}}, {{ils|иль|они}}) и коротких прилагательных перед словом. Можно: после {{c'est|сэ|это}}. Никогда: после {{et|э|и}}, перед «придыхательным» {{h|—}} и после существительного в единственном числе.",
+    "examples": [
+      {
+        "text": "les enfants",
+        "ipa": "/le.zɑ̃.fɑ̃/",
+        "soundRu": "лэ-заⁿ-фа́ⁿ",
+        "en": "the children (always)",
+        "ru": "дети (всегда)",
+        "audio": "audio/fr/reading/les-enfants.mp3"
+      },
+      {
+        "text": "c'est important",
+        "ipa": "/sɛ.tɛ̃.pɔʁ.tɑ̃/",
+        "soundRu": "сэ-тэⁿ-пор-та́ⁿ",
+        "en": "it's important (optional)",
+        "ru": "это важно (можно)",
+        "audio": "audio/fr/reading/c-est-important.mp3"
+      },
+      {
+        "text": "et après",
+        "ipa": "/e a.pʁɛ/",
+        "soundRu": "э а-прэ́",
+        "en": "and then (never)",
+        "ru": "а потом (никогда)",
+        "audio": "audio/fr/reading/et-apres.mp3"
+      },
+      {
+        "text": "les héros",
+        "ipa": "/le e.ʁo/",
+        "soundRu": "лэ э-ро́",
+        "en": "heroes (never)",
+        "ru": "герои (никогда)",
+        "audio": "audio/fr/reading/les-heros.mp3"
+      }
+    ],
+    "categories": [
+      "linking"
+    ],
+    "audio": "audio/fr/reading/liaison-when.mp3",
+    "say": "les enfants | c'est important | et après | les héros",
+    "verified": false
+  },
+  {
+    "id": "elision",
+    "pattern": "l' / j' / c'",
+    "title": "Élision: the apostrophe",
+    "soundEn": "the vowel drops before a vowel",
+    "soundRu": "выпадение гласной",
+    "rule": "Короткие слова теряют гласную перед гласной или немым {{h|—}}, вместо неё — апостроф: {{le|лё|(артикль)}} + {{eau|о|вода}} = {{l'eau|ло|вода}}. Так же {{je|жё|я}} → {{j'|ж}}, {{ce|сё|это}} → {{c'|с}}, {{de|дё|из}} → {{d'|д}}, {{que|кё|что}} → {{qu'|к}}, {{ne|нё|не}} → {{n'|н}}.",
+    "examples": [
+      {
+        "text": "l'eau",
+        "ipa": "/lo/",
+        "soundRu": "ло",
+        "en": "water",
+        "ru": "вода",
+        "audio": "audio/fr/reading/l-eau.mp3"
+      },
+      {
+        "text": "j'ai",
+        "ipa": "/ʒe/",
+        "soundRu": "жэ",
+        "en": "I have",
+        "ru": "у меня есть",
+        "audio": "audio/fr/reading/j-ai.mp3"
+      },
+      {
+        "text": "c'est",
+        "ipa": "/sɛ/",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это",
+        "audio": "audio/fr/reading/c-est.mp3"
+      },
+      {
+        "text": "d'accord",
+        "ipa": "/da.kɔʁ/",
+        "soundRu": "да-ко́р",
+        "en": "OK",
+        "ru": "хорошо, согласен",
+        "audio": "audio/fr/reading/d-accord.mp3"
+      },
+      {
+        "text": "je n'ai pas",
+        "ipa": "/ʒə ne pa/",
+        "soundRu": "жё нэ па́",
+        "en": "I don't have",
+        "ru": "у меня нет",
+        "audio": "audio/fr/reading/je-n-ai-pas.mp3"
+      }
+    ],
+    "categories": [
+      "linking"
+    ],
+    "audio": "audio/fr/reading/elision.mp3",
+    "say": "l'eau | j'ai | c'est | d'accord | je n'ai pas",
+    "verified": false
+  },
+  {
+    "id": "enchainement",
+    "pattern": "il a",
+    "title": "Enchaînement: words run together",
+    "soundEn": "a pronounced final consonant joins the next vowel",
+    "soundRu": "слитно",
+    "rule": "Согласная, которая и так читается, переходит к следующей гласной, и слова звучат слитно: {{il a|и-ла́|у него есть}}.",
+    "examples": [
+      {
+        "text": "il a",
+        "ipa": "/i.la/",
+        "soundRu": "и-ла́",
+        "en": "he has",
+        "ru": "у него есть",
+        "audio": "audio/fr/reading/il-a.mp3"
+      },
+      {
+        "text": "elle est",
+        "ipa": "/ɛ.lɛ/",
+        "soundRu": "э-лэ́",
+        "en": "she is",
+        "ru": "она (есть)",
+        "audio": "audio/fr/reading/elle-est.mp3"
+      },
+      {
+        "text": "avec elle",
+        "ipa": "/a.vɛ.kɛl/",
+        "soundRu": "а-вэ-кэ́ль",
+        "en": "with her",
+        "ru": "с ней",
+        "audio": "audio/fr/reading/avec-elle.mp3"
+      },
+      {
+        "text": "une amie",
+        "ipa": "/y.na.mi/",
+        "soundRu": "ю-на-ми́",
+        "en": "a friend (f)",
+        "ru": "подруга",
+        "audio": "audio/fr/reading/une-amie.mp3"
+      }
+    ],
+    "categories": [
+      "linking"
+    ],
+    "audio": "audio/fr/reading/enchainement.mp3",
+    "say": "il a | elle est | avec elle | une amie",
+    "verified": false
+  }
+]

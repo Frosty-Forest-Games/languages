@@ -1,0 +1,338 @@
+[
+  {
+    "id": "silent-final",
+    "pattern": "petit",
+    "title": "Final consonants are usually silent",
+    "soundEn": "the last consonant is usually not said",
+    "soundRu": "не читается",
+    "rule": "Согласная на конце слова обычно не читается.",
+    "examples": [
+      {
+        "text": "petit",
+        "ipa": "/pə.ti/",
+        "soundRu": "пё-ти́",
+        "en": "small",
+        "ru": "маленький",
+        "audio": "audio/fr/reading/petit.mp3"
+      },
+      {
+        "text": "beaucoup",
+        "ipa": "/bo.ku/",
+        "soundRu": "бо-ку́",
+        "en": "a lot",
+        "ru": "много",
+        "audio": "audio/fr/reading/beaucoup.mp3"
+      },
+      {
+        "text": "grand",
+        "ipa": "/ɡʁɑ̃/",
+        "soundRu": "граⁿ",
+        "en": "big",
+        "ru": "большой",
+        "audio": "audio/fr/reading/grand.mp3"
+      },
+      {
+        "text": "le prix",
+        "ipa": "/lə pʁi/",
+        "soundRu": "лё при́",
+        "en": "price",
+        "ru": "цена",
+        "audio": "audio/fr/reading/le-prix.mp3"
+      },
+      {
+        "text": "vous",
+        "ipa": "/vu/",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы",
+        "audio": "audio/fr/reading/vous.mp3"
+      }
+    ],
+    "categories": [
+      "silent"
+    ],
+    "audio": "audio/fr/reading/silent-final.mp3",
+    "say": "petit | beaucoup | grand | le prix | vous",
+    "verified": false
+  },
+  {
+    "id": "careful",
+    "pattern": "c, r, f, l",
+    "title": "CaReFuL: these final letters are often said",
+    "soundEn": "final c, r, f, l are usually pronounced",
+    "soundRu": "к, р, ф, ль",
+    "rule": "Запомните слово {{en:CaReFuL}}: {{c|к}}, {{r|р}}, {{f|ф}}, {{l|ль}} на конце обычно читаются.",
+    "examples": [
+      {
+        "text": "le sac",
+        "ipa": "/lə sak/",
+        "soundRu": "лё са́к",
+        "en": "bag",
+        "ru": "сумка",
+        "audio": "audio/fr/reading/le-sac.mp3"
+      },
+      {
+        "text": "bonjour",
+        "ipa": "/bɔ̃.ʒuʁ/",
+        "soundRu": "боⁿ-жу́р",
+        "en": "hello",
+        "ru": "здравствуйте",
+        "audio": "audio/fr/reading/bonjour.mp3"
+      },
+      {
+        "text": "neuf",
+        "ipa": "/nœf/",
+        "soundRu": "нёф",
+        "en": "nine; new",
+        "ru": "девять; новый",
+        "audio": "audio/fr/reading/neuf.mp3"
+      },
+      {
+        "text": "le sel",
+        "ipa": "/lə sɛl/",
+        "soundRu": "лё сэ́ль",
+        "en": "salt",
+        "ru": "соль",
+        "audio": "audio/fr/reading/le-sel.mp3"
+      },
+      {
+        "text": "avec",
+        "ipa": "/a.vɛk/",
+        "soundRu": "а-вэ́к",
+        "en": "with",
+        "ru": "с",
+        "audio": "audio/fr/reading/avec.mp3"
+      }
+    ],
+    "exceptions": [
+      "{{-er|э}} в глаголах: {{parler|пар-лэ́|говорить}}.",
+      "{{le tabac|лё та-ба́|табак}}, {{la clef|ла клэ́|ключ}}, {{le porc|лё по́р|свинина}}."
+    ],
+    "categories": [
+      "silent"
+    ],
+    "audio": "audio/fr/reading/careful.mp3",
+    "say": "le sac | bonjour | neuf | le sel | avec",
+    "verified": false
+  },
+  {
+    "id": "final-e",
+    "pattern": "-e",
+    "title": "The final e: silent, but it wakes up the consonant",
+    "soundEn": "the e is silent, the consonant before it is said",
+    "soundRu": "не читается",
+    "rule": "Конечная {{e|э}} не читается, но из-за неё звучит согласная перед ней. Так часто отличается мужской и женский род.",
+    "examples": [
+      {
+        "text": "petit",
+        "ipa": "/pə.ti/",
+        "soundRu": "пё-ти́",
+        "en": "small (m)",
+        "ru": "маленький",
+        "audio": "audio/fr/reading/petit.mp3"
+      },
+      {
+        "text": "petite",
+        "ipa": "/pə.tit/",
+        "soundRu": "пё-ти́т",
+        "en": "small (f)",
+        "ru": "маленькая",
+        "audio": "audio/fr/reading/petite.mp3"
+      },
+      {
+        "text": "grand",
+        "ipa": "/ɡʁɑ̃/",
+        "soundRu": "граⁿ",
+        "en": "big (m)",
+        "ru": "большой",
+        "audio": "audio/fr/reading/grand.mp3"
+      },
+      {
+        "text": "grande",
+        "ipa": "/ɡʁɑ̃d/",
+        "soundRu": "граⁿд",
+        "en": "big (f)",
+        "ru": "большая",
+        "audio": "audio/fr/reading/grande.mp3"
+      },
+      {
+        "text": "vert",
+        "ipa": "/vɛʁ/",
+        "soundRu": "вэр",
+        "en": "green (m)",
+        "ru": "зелёный",
+        "audio": "audio/fr/reading/vert.mp3"
+      },
+      {
+        "text": "verte",
+        "ipa": "/vɛʁt/",
+        "soundRu": "вэрт",
+        "en": "green (f)",
+        "ru": "зелёная",
+        "audio": "audio/fr/reading/verte.mp3"
+      }
+    ],
+    "categories": [
+      "silent"
+    ],
+    "audio": "audio/fr/reading/final-e.mp3",
+    "say": "petit | petite | grand | grande | vert | verte",
+    "verified": false
+  },
+  {
+    "id": "ent-verbs",
+    "pattern": "-ent",
+    "title": "-ENT in verbs is silent",
+    "soundEn": "ils parlent sounds like il parle",
+    "soundRu": "не читается",
+    "rule": "В глаголах окончание {{-ent|—|(они)}} не читается совсем: {{ils parlent|иль па́рль|они говорят}} звучит как {{il parle|иль па́рль|он говорит}}. В других словах {{-ent|аⁿ}} — носовое «аⁿ»: {{souvent|су-ва́ⁿ|часто}}.",
+    "examples": [
+      {
+        "text": "ils parlent",
+        "ipa": "/il paʁl/",
+        "soundRu": "иль па́рль",
+        "en": "they speak",
+        "ru": "они говорят",
+        "audio": "audio/fr/reading/ils-parlent.mp3"
+      },
+      {
+        "text": "elles mangent",
+        "ipa": "/ɛl mɑ̃ʒ/",
+        "soundRu": "эль ма́ⁿж",
+        "en": "they eat",
+        "ru": "они едят",
+        "audio": "audio/fr/reading/elles-mangent.mp3"
+      },
+      {
+        "text": "ils aiment",
+        "ipa": "/il.zɛm/",
+        "soundRu": "иль-зэ́м",
+        "en": "they love",
+        "ru": "они любят",
+        "audio": "audio/fr/reading/ils-aiment.mp3"
+      },
+      {
+        "text": "le vent",
+        "ipa": "/lə vɑ̃/",
+        "soundRu": "лё ва́ⁿ",
+        "en": "wind",
+        "ru": "ветер",
+        "audio": "audio/fr/reading/le-vent.mp3"
+      }
+    ],
+    "categories": [
+      "silent"
+    ],
+    "audio": "audio/fr/reading/ent-verbs.mp3",
+    "say": "ils parlent | elles mangent | ils aiment | le vent",
+    "verified": false
+  },
+  {
+    "id": "er-ez-et",
+    "pattern": "-er / -ez / -et",
+    "title": "-ER, -EZ, -ET: 'ay' / 'eh'",
+    "ipa": "/e/, /ɛ/",
+    "soundEn": "ay (the r, z, t are silent)",
+    "soundRu": "э",
+    "rule": "{{-er|э}} и {{-ez|э}} на конце — «э», согласная не читается. {{-et|э}} — тоже «э», чуть открытее.",
+    "examples": [
+      {
+        "text": "parler",
+        "ipa": "/paʁ.le/",
+        "soundRu": "пар-лэ́",
+        "en": "to speak",
+        "ru": "говорить",
+        "audio": "audio/fr/reading/parler.mp3"
+      },
+      {
+        "text": "vous parlez",
+        "ipa": "/vu paʁ.le/",
+        "soundRu": "ву пар-лэ́",
+        "en": "you speak",
+        "ru": "вы говорите",
+        "audio": "audio/fr/reading/vous-parlez.mp3"
+      },
+      {
+        "text": "le nez",
+        "ipa": "/lə ne/",
+        "soundRu": "лё нэ́",
+        "en": "nose",
+        "ru": "нос",
+        "audio": "audio/fr/reading/le-nez.mp3"
+      },
+      {
+        "text": "le billet",
+        "ipa": "/lə bi.jɛ/",
+        "soundRu": "лё би-йэ́",
+        "en": "ticket",
+        "ru": "билет",
+        "audio": "audio/fr/reading/le-billet.mp3"
+      },
+      {
+        "text": "et",
+        "ipa": "/e/",
+        "soundRu": "э",
+        "en": "and",
+        "ru": "и",
+        "audio": "audio/fr/reading/et.mp3"
+      }
+    ],
+    "exceptions": [
+      "{{-er|эр}} читается в коротких словах: {{la mer|ла мэ́р|море}}, {{cher|шэр|дорогой}}, {{hier|йэр|вчера}}, {{l'hiver|ли-вэ́р|зима}}."
+    ],
+    "categories": [
+      "silent"
+    ],
+    "audio": "audio/fr/reading/er-ez-et.mp3",
+    "say": "parler | vous parlez | le nez | le billet | et",
+    "verified": false
+  },
+  {
+    "id": "plural-silent",
+    "pattern": "-s / -x",
+    "title": "The plural -s and -x are silent",
+    "soundEn": "the plural is heard only in the article",
+    "soundRu": "не читаются",
+    "rule": "{{s|с}} и {{x|кс}} множественного числа не читаются. Множественное число слышно только в артикле: {{le chat|лё ша́|кошка}} — {{les chats|лэ ша́|кошки}}.",
+    "examples": [
+      {
+        "text": "le chat",
+        "ipa": "/lə ʃa/",
+        "soundRu": "лё ша́",
+        "en": "the cat",
+        "ru": "кошка",
+        "audio": "audio/fr/reading/le-chat.mp3"
+      },
+      {
+        "text": "les chats",
+        "ipa": "/le ʃa/",
+        "soundRu": "лэ ша́",
+        "en": "the cats",
+        "ru": "кошки",
+        "audio": "audio/fr/reading/les-chats.mp3"
+      },
+      {
+        "text": "les chevaux",
+        "ipa": "/le ʃə.vo/",
+        "soundRu": "лэ шё-во́",
+        "en": "horses",
+        "ru": "лошади",
+        "audio": "audio/fr/reading/les-chevaux.mp3"
+      },
+      {
+        "text": "les amis",
+        "ipa": "/le.za.mi/",
+        "soundRu": "лэ-за-ми́",
+        "en": "friends",
+        "ru": "друзья",
+        "audio": "audio/fr/reading/les-amis.mp3"
+      }
+    ],
+    "categories": [
+      "silent"
+    ],
+    "audio": "audio/fr/reading/plural-silent.mp3",
+    "say": "le chat | les chats | les chevaux | les amis",
+    "verified": false
+  }
+]

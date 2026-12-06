@@ -1,0 +1,342 @@
+[
+  {
+    "id": "e-acute",
+    "pattern": "é",
+    "title": "É: closed 'ay'",
+    "ipa": "/e/",
+    "soundEn": "ay, as in 'day' but short, without the y",
+    "soundRu": "э",
+    "rule": "{{é|э}} — закрытое «э», губы чуть растянуты в улыбку. Всегда читается.",
+    "examples": [
+      {
+        "text": "le café",
+        "ipa": "/lə ka.fe/",
+        "soundRu": "лё ка-фэ́",
+        "en": "coffee, café",
+        "ru": "кофе, кафе",
+        "audio": "audio/fr/reading/le-cafe.mp3"
+      },
+      {
+        "text": "l'été",
+        "ipa": "/le.te/",
+        "soundRu": "лэ-тэ́",
+        "en": "summer",
+        "ru": "лето",
+        "audio": "audio/fr/reading/l-ete.mp3"
+      },
+      {
+        "text": "écouter",
+        "ipa": "/e.ku.te/",
+        "soundRu": "э-ку-тэ́",
+        "en": "to listen",
+        "ru": "слушать",
+        "audio": "audio/fr/reading/ecouter.mp3"
+      },
+      {
+        "text": "la télé",
+        "ipa": "/la te.le/",
+        "soundRu": "ла тэ-лэ́",
+        "en": "TV",
+        "ru": "телевизор",
+        "audio": "audio/fr/reading/la-tele.mp3"
+      }
+    ],
+    "categories": [
+      "accents"
+    ],
+    "audio": "audio/fr/reading/e-acute.mp3",
+    "say": "le café | l'été | écouter | la télé",
+    "verified": false
+  },
+  {
+    "id": "e-grave",
+    "pattern": "è",
+    "title": "È: open 'eh'",
+    "ipa": "/ɛ/",
+    "soundEn": "eh, as in 'bed'",
+    "soundRu": "э",
+    "rule": "{{è|э}} — открытое «э», рот раскрыт шире, чем для {{é|э}}.",
+    "examples": [
+      {
+        "text": "la mère",
+        "ipa": "/la mɛʁ/",
+        "soundRu": "ла мэ́р",
+        "en": "mother",
+        "ru": "мать",
+        "audio": "audio/fr/reading/la-mere.mp3"
+      },
+      {
+        "text": "le père",
+        "ipa": "/lə pɛʁ/",
+        "soundRu": "лё пэ́р",
+        "en": "father",
+        "ru": "отец",
+        "audio": "audio/fr/reading/le-pere.mp3"
+      },
+      {
+        "text": "très",
+        "ipa": "/tʁɛ/",
+        "soundRu": "трэ",
+        "en": "very",
+        "ru": "очень",
+        "audio": "audio/fr/reading/tres.mp3"
+      },
+      {
+        "text": "la crème",
+        "ipa": "/la kʁɛm/",
+        "soundRu": "ла крэ́м",
+        "en": "cream",
+        "ru": "сливки, крем",
+        "audio": "audio/fr/reading/la-creme.mp3"
+      }
+    ],
+    "categories": [
+      "accents"
+    ],
+    "audio": "audio/fr/reading/e-grave.mp3",
+    "say": "la mère | le père | très | la crème",
+    "verified": false
+  },
+  {
+    "id": "e-circumflex",
+    "pattern": "ê",
+    "title": "Ê: open 'eh'",
+    "ipa": "/ɛ/",
+    "soundEn": "eh, as in 'bed'",
+    "soundRu": "э",
+    "rule": "{{ê|э}} звучит как {{è|э}}. Часто на месте «домика» когда-то была {{s|с}}: {{la forêt|ла фо-рэ́|лес}} — англ. {{en:forest}}, {{la fête|ла фэ́т|праздник}} — {{en:feast}}.",
+    "examples": [
+      {
+        "text": "la fête",
+        "ipa": "/la fɛt/",
+        "soundRu": "ла фэ́т",
+        "en": "party, holiday",
+        "ru": "праздник",
+        "audio": "audio/fr/reading/la-fete.mp3"
+      },
+      {
+        "text": "la forêt",
+        "ipa": "/la fɔ.ʁɛ/",
+        "soundRu": "ла фо-рэ́",
+        "en": "forest",
+        "ru": "лес",
+        "audio": "audio/fr/reading/la-foret.mp3"
+      },
+      {
+        "text": "la tête",
+        "ipa": "/la tɛt/",
+        "soundRu": "ла тэ́т",
+        "en": "head",
+        "ru": "голова",
+        "audio": "audio/fr/reading/la-tete.mp3"
+      },
+      {
+        "text": "être",
+        "ipa": "/ɛtʁ/",
+        "soundRu": "этр",
+        "en": "to be",
+        "ru": "быть",
+        "audio": "audio/fr/reading/etre.mp3"
+      }
+    ],
+    "categories": [
+      "accents"
+    ],
+    "audio": "audio/fr/reading/e-circumflex.mp3",
+    "say": "la fête | la forêt | la tête | être",
+    "verified": false
+  },
+  {
+    "id": "trema",
+    "pattern": "ë / ï",
+    "title": "Two dots: say the vowels separately",
+    "soundEn": "the vowel is said on its own, not joined to the one before",
+    "soundRu": "отдельно",
+    "rule": "Две точки над буквой значат: читать гласные раздельно, а не как сочетание. {{maïs|ма-и́с|кукуруза}} — не «мэ», а «ма-ис».",
+    "examples": [
+      {
+        "text": "Noël",
+        "ipa": "/nɔ.ɛl/",
+        "soundRu": "но-э́ль",
+        "en": "Christmas",
+        "ru": "Рождество",
+        "audio": "audio/fr/reading/noel.mp3"
+      },
+      {
+        "text": "le maïs",
+        "ipa": "/lə ma.is/",
+        "soundRu": "лё ма-и́с",
+        "en": "corn",
+        "ru": "кукуруза",
+        "audio": "audio/fr/reading/le-mais.mp3"
+      },
+      {
+        "text": "naïf",
+        "ipa": "/na.if/",
+        "soundRu": "на-и́ф",
+        "en": "naive",
+        "ru": "наивный",
+        "audio": "audio/fr/reading/naif.mp3"
+      }
+    ],
+    "categories": [
+      "accents"
+    ],
+    "audio": "audio/fr/reading/trema.mp3",
+    "say": "Noël | le maïs | naïf",
+    "verified": false
+  },
+  {
+    "id": "a-u-grave",
+    "pattern": "à / ù",
+    "title": "À, Ù: same sound, different word",
+    "soundEn": "the sound doesn't change",
+    "soundRu": "без изменений",
+    "rule": "{{à|а}} и {{ù|у}} звучат как без значка. Значок отличает одно слово от другого: {{a|а|имеет}} — {{à|а|в, к}}, {{ou|у|или}} — {{où|у|где}}, {{la|ла|(артикль)}} — {{là|ла|там}}.",
+    "examples": [
+      {
+        "text": "à Paris",
+        "ipa": "/a pa.ʁi/",
+        "soundRu": "а па-ри́",
+        "en": "in Paris, to Paris",
+        "ru": "в Париже, в Париж",
+        "audio": "audio/fr/reading/a-paris.mp3"
+      },
+      {
+        "text": "où",
+        "ipa": "/u/",
+        "soundRu": "у",
+        "en": "where",
+        "ru": "где, куда",
+        "audio": "audio/fr/reading/ou-where.mp3"
+      },
+      {
+        "text": "là",
+        "ipa": "/la/",
+        "soundRu": "ла",
+        "en": "there",
+        "ru": "там",
+        "audio": "audio/fr/reading/la-there.mp3"
+      },
+      {
+        "text": "déjà",
+        "ipa": "/de.ʒa/",
+        "soundRu": "дэ-жа́",
+        "en": "already",
+        "ru": "уже",
+        "audio": "audio/fr/reading/deja.mp3"
+      }
+    ],
+    "categories": [
+      "accents"
+    ],
+    "audio": "audio/fr/reading/a-u-grave.mp3",
+    "say": "à Paris | où | là | déjà",
+    "verified": false
+  },
+  {
+    "id": "circumflex",
+    "pattern": "â / î / ô / û",
+    "title": "The 'little roof' on a, i, o, u",
+    "soundEn": "almost no change; ô is a closed 'oh'",
+    "soundRu": "почти без изменений",
+    "rule": "Над {{a|а}}, {{i|и}}, {{u|ю}} «домик» почти не меняет звук. {{ô|о}} — закрытое «о». Часто это след исчезнувшей {{s|с}}: {{l'hôpital|ло-пи-та́ль|больница}} — англ. {{en:hospital}}.",
+    "examples": [
+      {
+        "text": "le château",
+        "ipa": "/lə ʃɑ.to/",
+        "soundRu": "лё ша-то́",
+        "en": "castle",
+        "ru": "замок",
+        "audio": "audio/fr/reading/le-chateau.mp3"
+      },
+      {
+        "text": "l'hôpital",
+        "ipa": "/lo.pi.tal/",
+        "soundRu": "ло-пи-та́ль",
+        "en": "hospital",
+        "ru": "больница",
+        "audio": "audio/fr/reading/l-hopital.mp3"
+      },
+      {
+        "text": "l'île",
+        "ipa": "/lil/",
+        "soundRu": "лиль",
+        "en": "island",
+        "ru": "остров",
+        "audio": "audio/fr/reading/l-ile.mp3"
+      },
+      {
+        "text": "sûr",
+        "ipa": "/syʁ/",
+        "soundRu": "сюр",
+        "en": "sure",
+        "ru": "уверен",
+        "audio": "audio/fr/reading/sur.mp3"
+      }
+    ],
+    "categories": [
+      "accents"
+    ],
+    "audio": "audio/fr/reading/circumflex.mp3",
+    "say": "le château | l'hôpital | l'île | sûr",
+    "verified": false
+  },
+  {
+    "id": "e-plain",
+    "pattern": "e",
+    "title": "E without an accent: silent, 'uh' or 'eh'",
+    "ipa": "/ə/, /ɛ/, —",
+    "soundEn": "silent at the end; 'uh' in short words; 'eh' before two consonants",
+    "soundRu": "не читается / ё / э",
+    "rule": "На конце слова {{e|э}} не читается: {{la table|ла та́бль|стол}}. В коротких словах и в открытом слоге — слабое «ё»: {{le|лё|(артикль)}}, {{petit|пё-ти́|маленький}}. Перед двумя согласными — «э»: {{belle|бэль|красивая}}, {{merci|мэр-си́|спасибо}}.",
+    "examples": [
+      {
+        "text": "la table",
+        "ipa": "/la tabl/",
+        "soundRu": "ла та́бль",
+        "en": "table",
+        "ru": "стол",
+        "audio": "audio/fr/reading/la-table.mp3"
+      },
+      {
+        "text": "le",
+        "ipa": "/lə/",
+        "soundRu": "лё",
+        "en": "the (m)",
+        "ru": "(артикль)",
+        "audio": "audio/fr/reading/le.mp3"
+      },
+      {
+        "text": "petit",
+        "ipa": "/pə.ti/",
+        "soundRu": "пё-ти́",
+        "en": "small",
+        "ru": "маленький",
+        "audio": "audio/fr/reading/petit.mp3"
+      },
+      {
+        "text": "belle",
+        "ipa": "/bɛl/",
+        "soundRu": "бэль",
+        "en": "beautiful (f)",
+        "ru": "красивая",
+        "audio": "audio/fr/reading/belle.mp3"
+      },
+      {
+        "text": "cette",
+        "ipa": "/sɛt/",
+        "soundRu": "сэт",
+        "en": "this (f)",
+        "ru": "эта",
+        "audio": "audio/fr/reading/cette.mp3"
+      }
+    ],
+    "categories": [
+      "accents"
+    ],
+    "audio": "audio/fr/reading/e-plain.mp3",
+    "say": "la table | le | petit | belle | cette",
+    "verified": false
+  }
+]
