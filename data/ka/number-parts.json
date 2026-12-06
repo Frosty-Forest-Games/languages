@@ -1,0 +1,402 @@
+{
+  "about": "Pieces the Number practice deck builds Georgian numbers from (src/numbers.ts). The same words as the number cards. Readings have no stress mark: the app puts it on the first syllable of each word, as on the cards. `ru` is what the piece means, shown in the word-by-word list. `npm run check-data` checks that numbers built from these pieces match the number cards.",
+  "system": "georgian",
+  "verified": false,
+  "units": [
+    {
+      "text": "ნული",
+      "ipa": "nuli",
+      "soundEn": "noo-lee",
+      "soundRu": "ну-ли",
+      "ru": "ноль"
+    },
+    {
+      "text": "ერთი",
+      "ipa": "ɛrtʰi",
+      "soundEn": "ehr-tee",
+      "soundRu": "эр-ти",
+      "ru": "один"
+    },
+    {
+      "text": "ორი",
+      "ipa": "ɔri",
+      "soundEn": "oh-ree",
+      "soundRu": "о-ри",
+      "ru": "два"
+    },
+    {
+      "text": "სამი",
+      "ipa": "sɑmi",
+      "soundEn": "sah-mee",
+      "soundRu": "са-ми",
+      "ru": "три"
+    },
+    {
+      "text": "ოთხი",
+      "ipa": "ɔtʰχi",
+      "soundEn": "oht-khee",
+      "soundRu": "от-хи",
+      "ru": "четыре"
+    },
+    {
+      "text": "ხუთი",
+      "ipa": "χutʰi",
+      "soundEn": "khoo-tee",
+      "soundRu": "ху-ти",
+      "ru": "пять"
+    },
+    {
+      "text": "ექვსი",
+      "ipa": "ɛkʰvsi",
+      "soundEn": "ehk-vsee",
+      "soundRu": "эк-вси",
+      "ru": "шесть"
+    },
+    {
+      "text": "შვიდი",
+      "ipa": "ʃvidi",
+      "soundEn": "shvee-dee",
+      "soundRu": "шви-ди",
+      "ru": "семь"
+    },
+    {
+      "text": "რვა",
+      "ipa": "rvɑ",
+      "soundEn": "rvah",
+      "soundRu": "рва",
+      "ru": "восемь"
+    },
+    {
+      "text": "ცხრა",
+      "ipa": "t͡sʰχrɑ",
+      "soundEn": "tskhrah",
+      "soundRu": "цхра",
+      "ru": "девять"
+    },
+    {
+      "text": "ათი",
+      "ipa": "ɑtʰi",
+      "soundEn": "ah-tee",
+      "soundRu": "а-ти",
+      "ru": "десять"
+    },
+    {
+      "text": "თერთმეტი",
+      "ipa": "tʰɛrtʰmɛtʼi",
+      "soundEn": "tehrt-meh-t'ee",
+      "soundRu": "тэрт-мэ-т'и",
+      "ru": "одиннадцать"
+    },
+    {
+      "text": "თორმეტი",
+      "ipa": "tʰɔrmɛtʼi",
+      "soundEn": "tohr-meh-t'ee",
+      "soundRu": "тор-мэ-т'и",
+      "ru": "двенадцать"
+    },
+    {
+      "text": "ცამეტი",
+      "ipa": "t͡sʰɑmɛtʼi",
+      "soundEn": "tsah-meh-t'ee",
+      "soundRu": "ца-мэ-т'и",
+      "ru": "тринадцать"
+    },
+    {
+      "text": "თოთხმეტი",
+      "ipa": "tʰɔtʰχmɛtʼi",
+      "soundEn": "tohtkh-meh-t'ee",
+      "soundRu": "тотх-мэ-т'и",
+      "ru": "четырнадцать"
+    },
+    {
+      "text": "თხუთმეტი",
+      "ipa": "tʰχutʰmɛtʼi",
+      "soundEn": "tkhoot-meh-t'ee",
+      "soundRu": "тхут-мэ-т'и",
+      "ru": "пятнадцать"
+    },
+    {
+      "text": "თექვსმეტი",
+      "ipa": "tʰɛkʰvsmɛtʼi",
+      "soundEn": "tehkvs-meh-t'ee",
+      "soundRu": "тэквс-мэ-т'и",
+      "ru": "шестнадцать"
+    },
+    {
+      "text": "ჩვიდმეტი",
+      "ipa": "t͡ʃʰvidmɛtʼi",
+      "soundEn": "chveed-meh-t'ee",
+      "soundRu": "чвид-мэ-т'и",
+      "ru": "семнадцать"
+    },
+    {
+      "text": "თვრამეტი",
+      "ipa": "tʰvrɑmɛtʼi",
+      "soundEn": "tvrah-meh-t'ee",
+      "soundRu": "твра-мэ-т'и",
+      "ru": "восемнадцать"
+    },
+    {
+      "text": "ცხრამეტი",
+      "ipa": "t͡sʰχrɑmɛtʼi",
+      "soundEn": "tskhrah-meh-t'ee",
+      "soundRu": "цхра-мэ-т'и",
+      "ru": "девятнадцать"
+    }
+  ],
+  "twenties": {
+    "20": {
+      "full": {
+        "text": "ოცი",
+        "ipa": "ɔt͡sʰi",
+        "soundEn": "oh-tsee",
+        "soundRu": "о-ци",
+        "ru": "двадцать"
+      },
+      "joined": {
+        "text": "ოცდა",
+        "ipa": "ɔt͡sʰdɑ",
+        "soundEn": "ohts-dah",
+        "soundRu": "оц-да",
+        "ru": "двадцать и"
+      }
+    },
+    "40": {
+      "full": {
+        "text": "ორმოცი",
+        "ipa": "ɔrmɔt͡sʰi",
+        "soundEn": "ohr-moh-tsee",
+        "soundRu": "ор-мо-ци",
+        "ru": "сорок"
+      },
+      "joined": {
+        "text": "ორმოცდა",
+        "ipa": "ɔrmɔt͡sʰdɑ",
+        "soundEn": "ohr-mohts-dah",
+        "soundRu": "ор-моц-да",
+        "ru": "сорок и"
+      }
+    },
+    "60": {
+      "full": {
+        "text": "სამოცი",
+        "ipa": "sɑmɔt͡sʰi",
+        "soundEn": "sah-moh-tsee",
+        "soundRu": "са-мо-ци",
+        "ru": "шестьдесят"
+      },
+      "joined": {
+        "text": "სამოცდა",
+        "ipa": "sɑmɔt͡sʰdɑ",
+        "soundEn": "sah-mohts-dah",
+        "soundRu": "са-моц-да",
+        "ru": "шестьдесят и"
+      }
+    },
+    "80": {
+      "full": {
+        "text": "ოთხმოცი",
+        "ipa": "ɔtʰχmɔt͡sʰi",
+        "soundEn": "ohtkh-moh-tsee",
+        "soundRu": "отх-мо-ци",
+        "ru": "восемьдесят"
+      },
+      "joined": {
+        "text": "ოთხმოცდა",
+        "ipa": "ɔtʰχmɔt͡sʰdɑ",
+        "soundEn": "ohtkh-mohts-dah",
+        "soundRu": "отх-моц-да",
+        "ru": "восемьдесят и"
+      }
+    }
+  },
+  "hundreds": {
+    "100": {
+      "full": {
+        "text": "ასი",
+        "ipa": "ɑsi",
+        "soundEn": "ah-see",
+        "soundRu": "а-си",
+        "ru": "сто"
+      },
+      "short": {
+        "text": "ას",
+        "ipa": "ɑs",
+        "soundEn": "ahs",
+        "soundRu": "ас",
+        "ru": "сто"
+      }
+    },
+    "200": {
+      "full": {
+        "text": "ორასი",
+        "ipa": "ɔrɑsi",
+        "soundEn": "oh-rah-see",
+        "soundRu": "о-ра-си",
+        "ru": "двести"
+      },
+      "short": {
+        "text": "ორას",
+        "ipa": "ɔrɑs",
+        "soundEn": "oh-rahs",
+        "soundRu": "о-рас",
+        "ru": "двести"
+      }
+    },
+    "300": {
+      "full": {
+        "text": "სამასი",
+        "ipa": "sɑmɑsi",
+        "soundEn": "sah-mah-see",
+        "soundRu": "са-ма-си",
+        "ru": "триста"
+      },
+      "short": {
+        "text": "სამას",
+        "ipa": "sɑmɑs",
+        "soundEn": "sah-mahs",
+        "soundRu": "са-мас",
+        "ru": "триста"
+      }
+    },
+    "400": {
+      "full": {
+        "text": "ოთხასი",
+        "ipa": "ɔtʰχɑsi",
+        "soundEn": "oht-khah-see",
+        "soundRu": "от-ха-си",
+        "ru": "четыреста"
+      },
+      "short": {
+        "text": "ოთხას",
+        "ipa": "ɔtʰχɑs",
+        "soundEn": "oht-khahs",
+        "soundRu": "от-хас",
+        "ru": "четыреста"
+      }
+    },
+    "500": {
+      "full": {
+        "text": "ხუთასი",
+        "ipa": "χutʰɑsi",
+        "soundEn": "khoo-tah-see",
+        "soundRu": "ху-та-си",
+        "ru": "пятьсот"
+      },
+      "short": {
+        "text": "ხუთას",
+        "ipa": "χutʰɑs",
+        "soundEn": "khoo-tahs",
+        "soundRu": "ху-тас",
+        "ru": "пятьсот"
+      }
+    },
+    "600": {
+      "full": {
+        "text": "ექვსასი",
+        "ipa": "ɛkʰvsɑsi",
+        "soundEn": "ehk-vsah-see",
+        "soundRu": "эк-вса-си",
+        "ru": "шестьсот"
+      },
+      "short": {
+        "text": "ექვსას",
+        "ipa": "ɛkʰvsɑs",
+        "soundEn": "ehk-vsahs",
+        "soundRu": "эк-всас",
+        "ru": "шестьсот"
+      }
+    },
+    "700": {
+      "full": {
+        "text": "შვიდასი",
+        "ipa": "ʃvidɑsi",
+        "soundEn": "shvee-dah-see",
+        "soundRu": "шви-да-си",
+        "ru": "семьсот"
+      },
+      "short": {
+        "text": "შვიდას",
+        "ipa": "ʃvidɑs",
+        "soundEn": "shvee-dahs",
+        "soundRu": "шви-дас",
+        "ru": "семьсот"
+      }
+    },
+    "800": {
+      "full": {
+        "text": "რვაასი",
+        "ipa": "rvɑɑsi",
+        "soundEn": "rvah-ah-see",
+        "soundRu": "рва-а-си",
+        "ru": "восемьсот"
+      },
+      "short": {
+        "text": "რვაას",
+        "ipa": "rvɑɑs",
+        "soundEn": "rvah-ahs",
+        "soundRu": "рва-ас",
+        "ru": "восемьсот"
+      }
+    },
+    "900": {
+      "full": {
+        "text": "ცხრაასი",
+        "ipa": "t͡sʰχrɑɑsi",
+        "soundEn": "tskhrah-ah-see",
+        "soundRu": "цхра-а-си",
+        "ru": "девятьсот"
+      },
+      "short": {
+        "text": "ცხრაას",
+        "ipa": "t͡sʰχrɑɑs",
+        "soundEn": "tskhrah-ahs",
+        "soundRu": "цхра-ас",
+        "ru": "девятьсот"
+      }
+    }
+  },
+  "thousand": {
+    "full": {
+      "text": "ათასი",
+      "ipa": "ɑtʰɑsi",
+      "soundEn": "ah-tah-see",
+      "soundRu": "а-та-си",
+      "ru": "тысяча"
+    },
+    "short": {
+      "text": "ათას",
+      "ipa": "ɑtʰɑs",
+      "soundEn": "ah-tahs",
+      "soundRu": "а-тас",
+      "ru": "тысяча"
+    }
+  },
+  "money": {
+    "sign": "₾",
+    "major": {
+      "text": "ლარი",
+      "ipa": "lɑri",
+      "soundEn": "lah-ree",
+      "soundRu": "ла-ри",
+      "ru": "лари",
+      "en": "lari (₾)"
+    },
+    "minor": {
+      "text": "თეთრი",
+      "ipa": "tʰɛtʰri",
+      "soundEn": "teht-ree",
+      "soundRu": "тэт-ри",
+      "ru": "тетри",
+      "en": "tetri (1/100 ₾)"
+    },
+    "and": {
+      "text": "და",
+      "ipa": "dɑ",
+      "soundEn": "dah",
+      "soundRu": "да",
+      "ru": "и",
+      "en": "and"
+    }
+  }
+}

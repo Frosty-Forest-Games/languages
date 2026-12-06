@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { LANG_ORDER, configs, loadLanguage, mergeCategories } from './data';
 import { getDeck, getMenu, learnFirstCards } from './decks';
 import { formsOf, glyphFor, letterForms } from './georgian';
+import { buildNumber, buildPrice, formula, practiceCards, stressRu, type NumberParts } from './numbers';
+import kaNumberParts from '../data/ka/number-parts.json';
 import { makeQuestion, makeRound, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -185,5 +187,66 @@ describe('shuffle', () => {
     const items = [1, 2, 3, 4, 5, 6, 7, 8];
     expect(shuffle(items, seededRandom(7))).toEqual(shuffle(items, seededRandom(7)));
     expect(shuffle(items, seededRandom(7)).sort()).toEqual(items);
+  });
+});
+
+describe('Georgian numbers', () => {
+  const parts = kaNumberParts as unknown as NumberParts;
+  const text = (n: number) => buildNumber(n, parts).text;
+
+  it('counts in twenties', () => {
+    expect(text(0)).toBe('ნული');
+    expect(text(20)).toBe('ოცი');
+    expect(text(30)).toBe('ოცდაათი');
+    expect(text(37)).toBe('ოცდაჩვიდმეტი');
+    expect(text(64)).toBe('სამოცდაოთხი');
+    expect(text(99)).toBe('ოთხმოცდაცხრამეტი');
+  });
+
+  it('drops the final -ი of hundreds and thousands before more', () => {
+    expect(text(100)).toBe('ასი');
+    expect(text(145)).toBe('ას ორმოცდახუთი');
+    expect(text(1000)).toBe('ათასი');
+    expect(text(1987)).toBe('ათას ცხრაას ოთხმოცდაშვიდი');
+    expect(text(2000)).toBe('ორი ათასი');
+    expect(text(2026)).toBe('ორი ათას ოცდაექვსი');
+    expect(text(120000)).toBe('ას ოცი ათასი');
+  });
+
+  it('builds readings with stress on the first syllable of each word', () => {
+    const n = buildNumber(1987, parts);
+    expect(n.soundRu).toBe('а́-тас цхра́-ас о́тх-моц-да-шви-ди');
+    expect(n.ipa).toBe('/ɑtʰɑs t͡sʰχrɑɑs ɔtʰχmɔt͡sʰdɑʃvidi/');
+    expect(n.breakdown.map((b) => b.en)).toEqual(['1000', '900', '80 +', '7']);
+    expect(stressRu('рва')).toBe('рва');
+  });
+
+  it('builds prices and formulas', () => {
+    expect(buildPrice(2, 20, parts).text).toBe('ორი ლარი და ოცი თეთრი');
+    expect(buildPrice(0, 50, parts).text).toBe('ორმოცდაათი თეთრი');
+    expect(buildPrice(5, 0, parts).text).toBe('ხუთი ლარი');
+    expect(formula(1987)).toBe('1987 = 1000 + 900 + 4 × 20 + 7');
+    expect(formula(64)).toBe('64 = 3 × 20 + 4');
+    expect(formula(7)).toBe('');
+  });
+
+  it('makes a practice deck: 40 different cards, the same for the same seed', () => {
+    const a = practiceCards(parts, 'ka', 5);
+    expect(a).toHaveLength(40);
+    expect(new Set(a.map((c) => c.id)).size).toBe(40);
+    expect(practiceCards(parts, 'ka', 5).map((c) => c.text)).toEqual(a.map((c) => c.text));
+    expect(practiceCards(parts, 'ka', 6).map((c) => c.id)).not.toEqual(a.map((c) => c.id));
+    expect(a.every((c) => c.generated && c.categories.includes('numbers-practice'))).toBe(true);
+  });
+
+  it('shows the practice deck in the Numbers menu and as a deck', async () => {
+    const ka = await loadLanguage('ka');
+    const menu = getMenu(ka, 'words', 'cat.numbers', all)!;
+    expect(menu.items.find((i) => i.key === 'cat.numbers-practice')?.cards).toHaveLength(40);
+    const deck = getDeck(ka, 'words', 'cat.numbers-practice', all)!;
+    expect(deck.generate).toBeTypeOf('function');
+    expect(deck.shuffleDefault).toBe(true);
+    // The Numbers "All" deck holds only the real cards, not the practice numbers.
+    expect(getDeck(ka, 'words', 'cat.numbers', all)!.cards.some((c) => c.generated)).toBe(false);
   });
 });

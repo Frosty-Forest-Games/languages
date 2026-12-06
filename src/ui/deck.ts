@@ -58,8 +58,20 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
   let face: Face = {};
   let faceFor: string | undefined;
 
+  // Number practice makes its cards from the seed: shuffling (a new seed) gives new numbers.
+  let madeFor: number | undefined;
+  let made: Card[] = [];
+  const deckCards = (): Card[] => {
+    if (!deck.generate) return deck.cards;
+    if (madeFor !== state.seed) {
+      made = deck.generate(state.seed);
+      madeFor = state.seed;
+    }
+    return made;
+  };
+
   const ordered = (): Card[] => {
-    const cards = deck.cards.filter(ctx.active);
+    const cards = deckCards().filter(ctx.active);
     return state.shuffle ? shuffle(cards, seededRandom(state.seed)) : cards;
   };
 
@@ -174,7 +186,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
   }
 
   function cardStage(direction?: 'next' | 'prev'): Child[] {
-    const all = deck.cards;
+    const all = deckCards();
     const cards = ordered();
     const archivedHere = all.filter((c) => ctx.archived.has(c.id)).length;
     const status = h('p', { class: 'deck-status' }, `${cards.length} ${cards.length === 1 ? 'card' : 'cards'}${archivedHere ? ` · ${archivedHere} archived` : ''}`);
@@ -195,7 +207,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
           h('p', { class: 'big-emoji' }, '🏁'),
           h('p', null, `You've gone through all ${cards.length} cards.`),
           h('button', { class: 'btn primary', onclick: () => { atEnd = false; show(cards[0], 'next'); } }, 'Start again'),
-          h('button', { class: 'btn', onclick: () => { atEnd = false; state.shuffle = true; state.seed = newSeed(); show(ordered()[0], 'next'); } }, 'Shuffle and start again')),
+          h('button', { class: 'btn', onclick: () => { atEnd = false; state.shuffle = true; state.seed = newSeed(); show(ordered()[0], 'next'); } }, deck.generate ? 'New numbers' : 'Shuffle and start again')),
         controls(undefined),
         status,
       ];
@@ -240,7 +252,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
       testFront
         ? h('button', { class: 'ctl primary wide', onclick: reveal }, icon('eye', 20), h('span', null, 'Reveal'))
         : h('button', { class: 'ctl primary wide', onclick: next, disabled: atEnd || !card }, h('span', null, 'Next'), icon('next', 20)),
-      card
+      card && !card.generated
         ? h('button', { class: 'ctl round labelled', 'aria-label': 'Archive this card', onclick: archiveCurrent }, icon('archive', 22), h('span', { class: 'ctl-label' }, 'Archive'))
         : h('span', { class: 'ctl-spacer' }),
     );
@@ -251,7 +263,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
   function quizEnv(): QuizEnv {
     const section = ctx.data.sections[route.section]!;
     return {
-      pool: deck.cards.filter(ctx.active),
+      pool: deckCards().filter(ctx.active),
       wider: sectionCards(section, ctx.active),
       enabled: (t) => !ctx.lang.quizOff.includes(t),
       variants: ctx.variants,
@@ -262,7 +274,11 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
   }
 
   function newRun(cards?: Card[]): QuizRun {
-    const questions = makeRound(cards ?? deck.cards.filter(ctx.active), quizEnv(), ctx.general.roundLength);
+    if (!cards && deck.generate) {
+      state.seed = newSeed(); // a new round of Number practice gets new numbers
+      save();
+    }
+    const questions = makeRound(cards ?? deckCards().filter(ctx.active), quizEnv(), ctx.general.roundLength);
     const run = { questions, i: 0, picked: questions.map(() => null) };
     quizRuns.set(runKey, run);
     return run;
@@ -283,7 +299,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     let run = quizRuns.get(runKey);
     if (!run) run = newRun();
     if (!run.questions.length) {
-      const enough = deck.cards.filter(ctx.active).length;
+      const enough = deckCards().filter(ctx.active).length;
       return [h('div', { class: 'stage empty-state' },
         h('p', null, enough ? 'No quiz questions fit these cards with the question types turned on.' : 'No cards to quiz.'),
         enough ? h('button', { class: 'btn', onclick: () => ctx.go(`#/${lang}/settings`) }, 'Quiz settings') : null)];
@@ -337,7 +353,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
         answered
           ? h('button', { class: 'ctl primary wide', onclick: nextQ }, h('span', null, r.i + 1 < r.questions.length ? 'Next question' : 'See score'), icon('next', 20))
           : h('span', { class: 'ctl-hint' }, `Score so far: ${score}`),
-        h('button', { class: 'ctl round labelled', 'aria-label': 'Archive this card', onclick: () => archive(q.card, () => { if (r.picked[r.i] === null) r.picked[r.i] = q.correct; nextQ(); }) }, icon('archive', 22), h('span', { class: 'ctl-label' }, 'Archive'))),
+        !q.card.generated && h('button', { class: 'ctl round labelled', 'aria-label': 'Archive this card', onclick: () => archive(q.card, () => { if (r.picked[r.i] === null) r.picked[r.i] = q.correct; nextQ(); }) }, icon('archive', 22), h('span', { class: 'ctl-label' }, 'Archive'))),
     ];
   }
 
@@ -372,7 +388,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
             state.shuffle = !state.shuffle;
             if (state.shuffle) state.seed = newSeed();
             save();
-            toast(state.shuffle ? 'Shuffled' : 'In order', undefined, 1500);
+            toast(state.shuffle ? (deck.generate ? 'New numbers' : 'Shuffled') : 'In order', undefined, 1500);
             draw();
           },
         }, icon(state.shuffle ? 'shuffle' : 'ordered', 22)),

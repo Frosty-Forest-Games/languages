@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseRich } from '../src/rich.ts';
+import { buildNumber, type NumberParts, type NumberPiece } from '../src/numbers.ts';
 
 const ROOT = new URL('../data/', import.meta.url).pathname;
 const problems: string[] = [];
@@ -64,6 +65,9 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
   if (config.code !== lang) warn(`${lang}/config.json`, `code "${config.code}" doesn't match the folder name`);
   const variantCodes = new Set((config.variants ?? []).map((v) => v.code));
   const ids = new Map<string, string>();
+  // Number words written on cards ("37" → ოცდაჩვიდმეტი), to compare with what Number practice builds.
+  const numberWords: { at: string; n: number; text: string; soundRu: string }[] = [];
+  const asNumber = (en: unknown) => (typeof en === 'string' && /^\d{1,3}(,\d{3})*$|^\d+$/.test(en) ? Number(en.replace(/,/g, '')) : null);
 
   for (const section of config.sections) {
     const cats = [...(section.sharedCategories ? shared[section.sharedCategories] ?? [] : []), ...(section.categories ?? [])];
@@ -103,6 +107,14 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         if (!categories.length && !lf) warn(at, 'is in no category and not in Learn First, so no deck will show it');
 
         checkNotes(at, lang, c);
+        if (categories.some((x) => x.startsWith('numbers-'))) {
+          const n = asNumber(c.en);
+          if (n !== null) numberWords.push({ at, n, text: String(c.text), soundRu: String(c.soundRu) });
+          for (const e of (c.examples as Record<string, unknown>[] | undefined) ?? []) {
+            const m = asNumber(e.en);
+            if (m !== null) numberWords.push({ at: `${at} example "${e.text}"`, n: m, text: String(e.text), soundRu: String(e.soundRu) });
+          }
+        }
         for (const [v, data] of Object.entries((c.variants ?? {}) as Record<string, Record<string, unknown>>)) checkNotes(`${at} (${v})`, lang, data);
         if (config.cardKind !== 'english') {
           for (const b of (c.breakdown as Record<string, unknown>[] | undefined) ?? [])
@@ -132,6 +144,34 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
           if (c.gender !== undefined && !['m', 'f', 'n'].includes(String(c.gender))) warn(at, 'gender must be "m", "f" or "n"');
         }
       }
+    }
+  }
+
+  // ---------- Number practice pieces ----------
+  let parts: NumberParts | undefined;
+  try {
+    parts = JSON.parse(readFileSync(join(ROOT, lang, 'number-parts.json'), 'utf8'));
+  } catch (e) {
+    if ((e as NodeJS.ErrnoException).code !== 'ENOENT') warn(`${lang}/number-parts.json`, `not valid JSON (${(e as Error).message})`);
+  }
+  if (parts) {
+    const where = `${lang}/number-parts.json`;
+    const pieces: [string, NumberPiece | undefined][] = [
+      ...parts.units.map((p, i): [string, NumberPiece] => [String(i), p]),
+      ...Object.entries(parts.twenties).flatMap(([k, v]): [string, NumberPiece][] => [[k, v.full], [`${k} joined`, v.joined]]),
+      ...Object.entries(parts.hundreds).flatMap(([k, v]): [string, NumberPiece][] => [[k, v.full], [`${k} short`, v.short]]),
+      ['1000', parts.thousand.full], ['1000 short', parts.thousand.short],
+      ['money major', parts.money.major], ['money minor', parts.money.minor], ['money and', parts.money.and],
+    ];
+    if (parts.units.length !== 20) warn(where, `"units" must list 0 to 19 (has ${parts.units.length})`);
+    for (const [name, p] of pieces)
+      for (const f of ['text', 'ipa', 'soundEn', 'soundRu', 'ru'] as const) if (!p?.[f]) warn(where, `${name}: missing "${f}"`);
+    // The practice deck must say numbers exactly as the cards do.
+    for (const w of numberWords) {
+      if (w.n >= 1_000_000) continue;
+      const built = buildNumber(w.n, parts);
+      if (built.text !== w.text) warn(w.at, `Number practice builds ${w.n} as "${built.text}", but the card says "${w.text}"`);
+      else if (built.soundRu !== w.soundRu) warn(w.at, `Number practice reads ${w.n} as "${built.soundRu}", but the card says "${w.soundRu}"`);
     }
   }
 }

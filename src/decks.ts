@@ -6,6 +6,7 @@
 //   wotd          English word of the day
 import type { Card, CategoryDef, SectionId, SubdeckDef } from './types';
 import type { LangData, SectionData } from './data';
+import { PRACTICE_DECK } from './numbers';
 
 export interface Deck {
   key: string;
@@ -13,6 +14,8 @@ export interface Deck {
   icon: string;
   cards: Card[];
   shuffleDefault: boolean;
+  /** Number practice: the cards are made by the app, a new set for each seed. */
+  generate?: (seed: number) => Card[];
 }
 
 export interface MenuItem {
@@ -46,6 +49,7 @@ export function categoryCards(section: SectionData, cat: CategoryDef, visible: V
 }
 
 function subdeckCards(section: SectionData, id: string, visible: Visible): Card[] {
+  if (id === PRACTICE_DECK && section.practice) return section.practice(1);
   return section.cards.filter((c) => visible(c) && c.categories.includes(id));
 }
 
@@ -116,12 +120,14 @@ export function getDeck(data: LangData, sectionId: SectionId, key: string, visib
     const found = findCategory(section, key.slice(4));
     if (!found) return null;
     const { cat, sub } = found;
+    const generate = sub?.id === PRACTICE_DECK ? section.practice : undefined;
     return {
       key,
       title: sub ? `${cat.name}: ${sub.name}` : cat.name,
       icon: sub?.icon ?? cat.icon,
       cards: sub ? subdeckCards(section, sub.id, visible) : categoryCards(section, cat, visible),
-      shuffleDefault: false,
+      shuffleDefault: !!generate,
+      generate,
     };
   }
   return null;

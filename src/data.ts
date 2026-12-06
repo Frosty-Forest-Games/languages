@@ -1,11 +1,14 @@
 // Loads language configs and card files from data/, and finds audio files in audio/.
 import type { Card, CategoryDef, LangCode, LangConfig, SectionConfig, SectionId } from './types';
 import sharedCategories from '../data/_shared/categories.json';
+import { PRACTICE_DECK, practiceCards, type NumberParts } from './numbers';
 
 // Configs are small and needed at start-up (language switcher), so they load right away.
 const configFiles = import.meta.glob<LangConfig>('../data/*/config.json', { eager: true, import: 'default' });
 // Card files load lazily, one language at a time: data/<lang>/<section>/<file>.json
 const cardFiles = import.meta.glob<unknown[]>('../data/*/*/*.json', { import: 'default' });
+// The pieces Number practice builds numbers from, for languages that have them.
+const numberPartFiles = import.meta.glob<NumberParts>('../data/*/number-parts.json', { import: 'default' });
 // Every MP3 in audio/ becomes a URL. A card whose audio file is missing simply has no audio button.
 const audioFiles = import.meta.glob<string>('../audio/**/*.mp3', { eager: true, query: '?url', import: 'default' });
 
@@ -19,6 +22,8 @@ export interface SectionData {
   config: SectionConfig;
   categories: CategoryDef[];
   cards: Card[];
+  /** Number practice: makes a set of number cards for a seed. Only when the language has number pieces. */
+  practice?: (seed: number) => Card[];
 }
 
 export interface LangData {
@@ -45,11 +50,20 @@ function kindOf(config: LangConfig, raw: Record<string, unknown>): Card['kind'] 
 }
 
 /** Builds a language's data from its loaded files. Files are taken in path order. */
-export function buildLangData(config: LangConfig, files: { section: SectionId; cards: unknown[] }[]): LangData {
+export function buildLangData(config: LangConfig, files: { section: SectionId; cards: unknown[] }[], numberParts?: NumberParts): LangData {
   const cards: Card[] = [];
   const byId = new Map<string, Card>();
   const sections: LangData['sections'] = {};
-  for (const s of config.sections) sections[s.id] = { config: s, categories: mergeCategories(s), cards: [] };
+  for (const s of config.sections) {
+    const categories = mergeCategories(s);
+    const practice = categories.some((c) => c.subdecks?.some((d) => d.id === PRACTICE_DECK));
+    sections[s.id] = {
+      config: s,
+      categories,
+      cards: [],
+      practice: practice && numberParts ? (seed) => practiceCards(numberParts, config.code, seed) : undefined,
+    };
+  }
 
   for (const file of files) {
     const section = sections[file.section];
@@ -83,7 +97,8 @@ export function loadLanguage(code: LangCode): Promise<LangData> {
           cards: await cardFiles[path](),
         })),
       );
-      return buildLangData(configs[code], files);
+      const parts = numberPartFiles[`${prefix}number-parts.json`];
+      return buildLangData(configs[code], files, parts ? await parts() : undefined);
     })();
     loaded.set(code, p);
   }

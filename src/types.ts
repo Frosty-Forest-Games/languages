@@ -109,6 +109,8 @@ interface CardCommon {
   verified: boolean;
   /** A doubt or question about this card's accuracy, for the native-speaker review. */
   doubt?: string;
+  /** Made by the app (Number practice), not read from a data file: it can't be archived. */
+  generated?: boolean;
 }
 
 export interface RawWordCard extends CardCommon, Partial<WordFields> {
