@@ -1,0 +1,328 @@
+[
+  {
+    "id": "saunter",
+    "text": "saunter",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈsɔːntə/",
+      "us": "/ˈsɔːntər/"
+    },
+    "definition": "To walk in a slow, relaxed way, without hurry or effort.",
+    "ru": "идти не спеша, прогуливаться",
+    "example": "He sauntered in twenty minutes late, coffee in hand.",
+    "notes": "Often suggests a casual, confident attitude, sometimes annoyingly so. Compare amble (relaxed, aimless) and stroll (a leisurely walk).",
+    "related": [
+      "amble",
+      "stroll",
+      "mosey"
+    ],
+    "categories": [
+      "precise-verbs",
+      "movement"
+    ],
+    "audio": "audio/en/words/saunter.mp3",
+    "verified": false
+  },
+  {
+    "id": "trudge",
+    "text": "trudge",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/trʌdʒ/",
+      "us": "/trʌdʒ/"
+    },
+    "definition": "To walk slowly and heavily, because you are tired or the way is hard.",
+    "ru": "тащиться, устало брести",
+    "example": "We trudged through the snow back to the car.",
+    "related": [
+      "saunter",
+      "amble",
+      "dawdle"
+    ],
+    "categories": [
+      "precise-verbs",
+      "movement"
+    ],
+    "audio": "audio/en/words/trudge.mp3",
+    "verified": false
+  },
+  {
+    "id": "amble",
+    "text": "amble",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈæmbəl/",
+      "us": "/ˈæmbəl/"
+    },
+    "definition": "To walk at a slow, relaxed pace, with no hurry.",
+    "ru": "идти неспешно, прогуливаться",
+    "example": "They ambled along the beach after lunch.",
+    "notes": "Close to 'saunter', but less of a confident swagger.",
+    "related": [
+      "saunter",
+      "trudge"
+    ],
+    "categories": [
+      "precise-verbs",
+      "movement"
+    ],
+    "audio": "audio/en/words/amble.mp3",
+    "verified": false
+  },
+  {
+    "id": "scurry",
+    "text": "scurry",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈskʌri/",
+      "us": "/ˈskɜːri/"
+    },
+    "definition": "To move quickly with short, hurried steps, like a small animal.",
+    "ru": "семенить, юркнуть, суетливо бежать",
+    "example": "A mouse scurried across the kitchen floor.",
+    "related": [
+      "scamper"
+    ],
+    "categories": [
+      "precise-verbs",
+      "movement"
+    ],
+    "audio": "audio/en/words/scurry.mp3",
+    "verified": false
+  },
+  {
+    "id": "loiter",
+    "text": "loiter",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈlɔɪtə/",
+      "us": "/ˈlɔɪtər/"
+    },
+    "definition": "To stand or wait around somewhere with no clear purpose.",
+    "ru": "слоняться, околачиваться",
+    "example": "Teenagers were loitering outside the shop.",
+    "notes": "Often suggests suspicion: signs say 'No loitering'.",
+    "related": [
+      "dawdle",
+      "skulk"
+    ],
+    "categories": [
+      "precise-verbs"
+    ],
+    "audio": "audio/en/words/loiter.mp3",
+    "verified": false
+  },
+  {
+    "id": "rummage",
+    "text": "rummage",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈrʌmɪdʒ/",
+      "us": "/ˈrʌmɪdʒ/"
+    },
+    "definition": "To search for something by moving things around untidily.",
+    "ru": "рыться, шарить",
+    "example": "She rummaged in her bag for her keys.",
+    "notes": "A 'rummage sale' (US) is a jumble sale, where second-hand goods are sold cheaply.",
+    "categories": [
+      "precise-verbs"
+    ],
+    "audio": "audio/en/words/rummage.mp3",
+    "verified": false
+  },
+  {
+    "id": "squint",
+    "text": "squint",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/skwɪnt/",
+      "us": "/skwɪnt/"
+    },
+    "definition": "To look with your eyes partly closed, to see better or because of bright light.",
+    "ru": "щуриться",
+    "example": "He squinted at the small print on the label.",
+    "notes": "As a noun in British English, 'a squint' is also a condition where the eyes look in different directions.",
+    "categories": [
+      "precise-verbs"
+    ],
+    "audio": "audio/en/words/squint.mp3",
+    "verified": false
+  },
+  {
+    "id": "glean",
+    "text": "glean",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ɡliːn/",
+      "us": "/ɡliːn/"
+    },
+    "definition": "To collect information slowly, a little at a time, from different places.",
+    "ru": "собирать по крупицам (сведения)",
+    "example": "From his few comments, I gleaned that the meeting had gone badly.",
+    "origin": "Originally: to gather the grain left in a field after the harvest.",
+    "categories": [
+      "precise-verbs"
+    ],
+    "audio": "audio/en/words/glean.mp3",
+    "verified": false
+  },
+  {
+    "id": "dawdle",
+    "text": "dawdle",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈdɔːdl/",
+      "us": "/ˈdɑːdəl/"
+    },
+    "definition": "To move slowly or waste time, taking longer than you should.",
+    "ru": "мешкать, копаться, плестись",
+    "example": "Don't dawdle, or we'll miss the train!",
+    "notes": "Often said by parents to children.",
+    "related": [
+      "loiter",
+      "trudge"
+    ],
+    "categories": [
+      "precise-verbs",
+      "movement"
+    ],
+    "audio": "audio/en/words/dawdle.mp3",
+    "verified": false
+  },
+  {
+    "id": "sidle",
+    "text": "sidle",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈsaɪdl/",
+      "us": "/ˈsaɪdəl/"
+    },
+    "definition": "To move somewhere slowly and quietly, often sideways, so as not to be noticed.",
+    "ru": "подходить бочком, подбираться",
+    "example": "He sidled up to the bar and ordered a drink.",
+    "notes": "Usually 'sidle up to' someone, often with a hidden motive.",
+    "related": [
+      "skulk"
+    ],
+    "categories": [
+      "precise-verbs",
+      "movement"
+    ],
+    "audio": "audio/en/words/sidle.mp3",
+    "verified": false
+  },
+  {
+    "id": "flinch",
+    "text": "flinch",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/flɪntʃ/",
+      "us": "/flɪntʃ/"
+    },
+    "definition": "To make a quick, small movement away from something because of pain or fear.",
+    "ru": "вздрогнуть, дёрнуться",
+    "example": "She didn't flinch when the nurse gave her the injection.",
+    "notes": "'Not flinch from' something means to face it bravely.",
+    "categories": [
+      "precise-verbs"
+    ],
+    "audio": "audio/en/words/flinch.mp3",
+    "verified": false
+  },
+  {
+    "id": "fumble",
+    "text": "fumble",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈfʌmbəl/",
+      "us": "/ˈfʌmbəl/"
+    },
+    "definition": "To handle something clumsily, or search for it with your hands awkwardly.",
+    "ru": "неловко шарить, возиться; выронить",
+    "example": "He fumbled with the lock in the dark.",
+    "notes": "In ball games, to drop or mishandle the ball. 'Fumble for words' means struggle to say something.",
+    "related": [
+      "rummage"
+    ],
+    "categories": [
+      "precise-verbs"
+    ],
+    "audio": "audio/en/words/fumble.mp3",
+    "verified": false
+  },
+  {
+    "id": "peruse",
+    "text": "peruse",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/pəˈruːz/",
+      "us": "/pəˈruːz/"
+    },
+    "definition": "To read something carefully and thoroughly.",
+    "ru": "внимательно изучать, читать",
+    "example": "She perused the contract before signing it.",
+    "notes": "Many people now use it to mean the opposite, 'to glance through'. Careful writers still use the traditional meaning, so the word can be ambiguous.",
+    "categories": [
+      "precise-verbs"
+    ],
+    "audio": "audio/en/words/peruse.mp3",
+    "verified": false
+  },
+  {
+    "id": "slather",
+    "text": "slather",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈslæðə/",
+      "us": "/ˈslæðər/"
+    },
+    "definition": "To spread a thick layer of something on generously.",
+    "ru": "щедро намазывать",
+    "example": "He slathered butter on his toast.",
+    "notes": "Informal.",
+    "categories": [
+      "precise-verbs"
+    ],
+    "audio": "audio/en/words/slather.mp3",
+    "verified": false
+  },
+  {
+    "id": "fidget",
+    "text": "fidget",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/ˈfɪdʒɪt/",
+      "us": "/ˈfɪdʒɪt/"
+    },
+    "definition": "To keep making small restless movements, because you are nervous or bored.",
+    "ru": "ёрзать, вертеться, теребить",
+    "example": "The children fidgeted through the long speech.",
+    "notes": "A 'fidget' is also a restless person; 'fidgety' is the adjective.",
+    "categories": [
+      "precise-verbs"
+    ],
+    "audio": "audio/en/words/fidget.mp3",
+    "verified": false
+  },
+  {
+    "id": "skulk",
+    "text": "skulk",
+    "pos": "verb",
+    "ipa": {
+      "uk": "/skʌlk/",
+      "us": "/skʌlk/"
+    },
+    "definition": "To hide or move around secretly, usually with bad intentions.",
+    "ru": "прятаться, красться, таиться",
+    "example": "A fox was skulking at the edge of the garden.",
+    "related": [
+      "loiter",
+      "sidle"
+    ],
+    "categories": [
+      "precise-verbs"
+    ],
+    "audio": "audio/en/words/skulk.mp3",
+    "verified": false
+  }
+]
