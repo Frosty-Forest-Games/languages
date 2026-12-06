@@ -46,7 +46,42 @@ export interface PolishParts {
   money: { sign: string; decimal: string; major: PluralForms; minor: PluralForms };
 }
 
-export type NumberParts = GeorgianParts | PolishParts;
+/** How a French number word sounds in one position. */
+export interface NumberSound {
+  ipa: string;
+  soundEn: string;
+  soundRu: string;
+}
+
+export interface FrenchPiece extends NumberPiece {
+  /** Before a consonant the last sound goes quiet: six → si, dix → di, huit → hui (six cents, dix mille). */
+  beforeConsonant?: NumberSound;
+  /** The liaison sound before a vowel: deux euros → dø-zø-ʁo, vingt et un → vɛ̃-te œ̃. */
+  link?: NumberSound;
+  /** Starts with a vowel that takes liaison (et, euros). Number words never do: cent un, cent huit. */
+  vowel?: boolean;
+}
+
+export interface FrenchParts {
+  system: 'french';
+  /** 0 to 19 (dix-sept, dix-huit, dix-neuf are single pieces). */
+  units: FrenchPiece[];
+  /** 20, 30, 40, 50, 60 said on their own or before "et". */
+  tens: Record<string, FrenchPiece>;
+  /** vingt in 22–29, where its t is said (vingt-deux). */
+  vingtJoined: FrenchPiece;
+  /** 80 at the end of a number (quatre-vingts), and in 81–99 or before mille (quatre-vingt). */
+  quatreVingts: FrenchPiece;
+  quatreVingt: FrenchPiece;
+  and: FrenchPiece;
+  /** cent; cents when multiplied and at the end (deux cents, but deux cent un, deux cent mille). */
+  hundred: FrenchPiece;
+  hundreds: FrenchPiece;
+  thousand: FrenchPiece;
+  money: { sign: string; decimal: string; major: { one: FrenchPiece; many: FrenchPiece }; minor: { one: FrenchPiece; many: FrenchPiece } };
+}
+
+export type NumberParts = GeorgianParts | PolishParts | FrenchParts;
 
 /** One piece of a built number, as it is said, with what it stands for. */
 interface Part {
@@ -120,6 +155,119 @@ function polish(n: number, p: PolishParts): Part[] {
   return r ? [...head, ...polish(r, p)] : head;
 }
 
+// ---------- French: 70 = 60 + 10, 80 = 4 × 20; sounds change with what follows ----------
+
+/** `end`: the number ends here, so cent and quatre-vingt take their plural -s (deux cents, but deux cent mille). */
+function french(n: number, p: FrenchParts, end = true): Part[] {
+  if (!Number.isInteger(n) || n < 0 || n >= 1_000_000) throw new RangeError(`Can't build ${n}`);
+  const unit = (k: number): Part => ({ piece: p.units[k], label: String(k) });
+  const and: Part = { piece: p.and, label: p.and.en ?? '+' };
+  if (n < 20) return [unit(n)];
+  if (n < 70) {
+    const t = Math.floor(n / 10) * 10;
+    const r = n % 10;
+    if (r === 0) return [{ piece: p.tens[t], label: String(t) }];
+    if (r === 1) return [{ piece: p.tens[t], label: String(t) }, and, unit(1)];
+    return [{ piece: t === 20 ? p.vingtJoined : p.tens[t], label: String(t), glued: true }, unit(r)];
+  }
+  if (n < 80) {
+    const sixty: Part = { piece: p.tens[60], label: '60' };
+    return n === 71 ? [sixty, and, unit(11)] : [{ ...sixty, glued: true }, unit(n - 60)];
+  }
+  if (n < 100) {
+    if (n === 80) return [{ piece: end ? p.quatreVingts : p.quatreVingt, label: '4 × 20' }];
+    return [{ piece: p.quatreVingt, label: '4 × 20', glued: true }, unit(n - 80)];
+  }
+  if (n < 1000) {
+    const h = Math.floor(n / 100);
+    const r = n % 100;
+    const head: Part[] = h === 1 ? [{ piece: p.hundred, label: '100' }] : [unit(h), { piece: r === 0 && end ? p.hundreds : p.hundred, label: '× 100' }];
+    return r ? [...head, ...french(r, p, end)] : head;
+  }
+  const k = Math.floor(n / 1000);
+  const r = n % 1000;
+  const head: Part[] = k === 1 ? [{ piece: p.thousand, label: '1000' }] : [...french(k, p, false), { piece: p.thousand, label: '× 1000' }];
+  return r ? [...head, ...french(r, p, end)] : head;
+}
+
+/** French stress: on the last syllable of the whole group, when it has more than one. */
+export function stressLast(reading: string): string {
+  const chunks = reading.split(/([-\s]+)/);
+  const syllables = chunks.filter((c, i) => i % 2 === 0 && RU_VOWELS.test(c));
+  if (syllables.length < 2) return reading;
+  for (let i = chunks.length - 1; i >= 0; i -= 2) {
+    if (!RU_VOWELS.test(chunks[i])) continue;
+    const last = [...chunks[i]].map((ch, j) => (RU_VOWELS.test(ch) ? j : -1)).filter((j) => j >= 0).pop()!;
+    const letters = [...chunks[i]];
+    letters.splice(last + 1, 0, '\u0301');
+    chunks[i] = letters.join('');
+    break;
+  }
+  return chunks.join('');
+}
+
+/** The same in the English sound-alike: the last syllable in capitals. */
+export function stressLastEn(reading: string): string {
+  const chunks = reading.split(/([-\s]+)/);
+  if (chunks.filter((c, i) => i % 2 === 0 && /[a-z]/i.test(c)).length < 2) return reading;
+  for (let i = chunks.length - 1; i >= 0; i -= 2) {
+    if (/[a-z]/i.test(chunks[i])) {
+      chunks[i] = chunks[i].toUpperCase();
+      break;
+    }
+  }
+  return chunks.join('');
+}
+
+/** Joins French pieces as they are said: the quiet consonants before a consonant, liaison before a vowel. */
+function assembleFrench(parts: Part[]): BuiltNumber {
+  let text = '';
+  let ipa = '';
+  let soundEn = '';
+  let soundRu = '';
+  let linked = false;
+  parts.forEach((part, i) => {
+    const piece = part.piece as FrenchPiece;
+    const next = parts[i + 1]?.piece as FrenchPiece | undefined;
+    const joined = i > 0 && parts[i - 1].glued;
+    text += (i === 0 ? '' : joined ? '-' : ' ') + piece.text;
+    const sep = i === 0 || linked ? '' : joined ? '-' : ' ';
+    const ipaSep = i === 0 || linked ? '' : joined ? '.' : ' ';
+    let sound: NumberSound = piece;
+    linked = false;
+    if (next && next.vowel && piece.link) {
+      sound = piece.beforeConsonant ?? piece;
+      linked = true;
+    } else if (next && !next.vowel && piece.beforeConsonant) {
+      sound = piece.beforeConsonant;
+    }
+    ipa += ipaSep + sound.ipa + (linked ? `.${piece.link!.ipa}` : '');
+    soundEn += sep + sound.soundEn + (linked ? `-${piece.link!.soundEn}` : '');
+    soundRu += sep + sound.soundRu + (linked ? `-${piece.link!.soundRu}` : '');
+  });
+  return {
+    text,
+    ipa: `/${ipa}/`,
+    soundEn: stressLastEn(soundEn),
+    soundRu: stressLast(soundRu),
+    breakdown: parts.map((part) => ({ text: part.piece.text, soundRu: stressLast(part.piece.soundRu), en: part.label, ru: part.piece.ru })),
+  };
+}
+
+/** "97 = 4 × 20 + 17": how a French number from 70 to 99 is put together. Empty for other numbers. */
+export function frenchFormula(n: number): string {
+  const r = n % 100;
+  if (r < 70) return '';
+  const terms: string[] = [];
+  const k = Math.floor(n / 1000);
+  const h = Math.floor((n % 1000) / 100);
+  if (k) terms.push(k === 1 ? '1000' : `${k} × 1000`);
+  if (h) terms.push(String(h * 100));
+  if (r < 80) terms.push('60', String(r - 60));
+  else terms.push('4 × 20', ...(r > 80 ? [String(r - 80)] : []));
+  return `${n} = ${terms.join(' + ')}`;
+}
+
 // ---------- Putting the pieces together ----------
 
 const RU_VOWELS = /[аэиоуыеёюя]/i;
@@ -158,12 +306,10 @@ function assemble(parts: Part[], addStress: boolean): BuiltNumber {
   };
 }
 
-function numberParts(n: number, parts: NumberParts): Part[] {
-  return parts.system === 'polish' ? polish(n, parts) : georgian(n, parts);
-}
-
 export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
-  return assemble(numberParts(n, parts), parts.system === 'georgian');
+  if (parts.system === 'french') return assembleFrench(french(n, parts));
+  if (parts.system === 'polish') return assemble(polish(n, parts), false);
+  return assemble(georgian(n, parts), true);
 }
 
 /**
@@ -172,6 +318,17 @@ export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
  */
 export function buildPrice(major: number, minor: number, parts: NumberParts): BuiltNumber {
   const list: Part[] = [];
+  if (parts.system === 'french') {
+    // deux euros cinquante; under one euro: cinquante centimes
+    const m = parts.money;
+    const word = (forms: { one: FrenchPiece; many: FrenchPiece }, n: number): Part => {
+      const piece = n === 1 ? forms.one : forms.many;
+      return { piece, label: piece.en ?? '' };
+    };
+    if (major) list.push(...french(major, parts), word(m.major, major));
+    if (minor) list.push(...french(minor, parts), ...(major ? [] : [word(m.minor, minor)]));
+    return assembleFrench(list);
+  }
   if (parts.system === 'polish') {
     const m = parts.money;
     const coin = (n: number, forms: PluralForms) => {
@@ -263,13 +420,13 @@ export function practiceCards(parts: NumberParts, lang: LangCode, seed: number, 
       const id = `practice-price-${major}-${minor}`;
       if (seen.has(id)) continue;
       seen.add(id);
-      const decimal = parts.system === 'polish' ? parts.money.decimal : '.';
+      const decimal = parts.system === 'georgian' ? '.' : parts.money.decimal;
       cards.push(practiceCard(lang, id, `${major}${decimal}${String(minor).padStart(2, '0')} ${parts.money.sign}`, buildPrice(major, minor, parts)));
     } else {
       const id = `practice-${v}`;
       if (seen.has(id)) continue;
       seen.add(id);
-      const context = parts.system === 'georgian' ? formula(v) || undefined : undefined;
+      const context = (parts.system === 'georgian' ? formula(v) : parts.system === 'french' ? frenchFormula(v) : '') || undefined;
       cards.push(practiceCard(lang, id, grouped(v), buildNumber(v, parts), context));
     }
   }

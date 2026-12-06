@@ -1,8 +1,23 @@
 [
   {
+    "id": "zero",
+    "text": "zéro",
+    "en": "0",
+    "ru": "Ноль",
+    "ipa": "/ze.ʁo/",
+    "soundEn": "zay-ROH",
+    "soundRu": "зэ-ро́",
+    "context": "Мобильный номер начинается с {{zéro|зэ-ро́|ноль}}: 06… или 07…",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/zero.mp3",
+    "verified": false
+  },
+  {
     "id": "un",
     "text": "un",
-    "en": "One",
+    "en": "1",
     "ru": "Один",
     "ipa": "/œ̃/",
     "soundEn": "aⁿ",
@@ -17,7 +32,7 @@
   {
     "id": "deux",
     "text": "deux",
-    "en": "Two",
+    "en": "2",
     "ru": "Два",
     "ipa": "/dø/",
     "soundEn": "duh",
@@ -32,16 +47,588 @@
   {
     "id": "trois",
     "text": "trois",
-    "en": "Three",
+    "en": "3",
     "ru": "Три",
     "ipa": "/tʁwa/",
-    "soundEn": "TRWAH",
-    "soundRu": "труа́",
+    "soundEn": "trwah",
+    "soundRu": "труа",
     "context": "Число 3. {{s|с}} в конце не читается.",
     "categories": [
       "numbers-0-20"
     ],
     "audio": "audio/fr/words/trois.mp3",
+    "verified": false
+  },
+  {
+    "id": "quatre",
+    "text": "quatre",
+    "en": "4",
+    "ru": "Четыре",
+    "ipa": "/katʁ/",
+    "soundEn": "kahtr",
+    "soundRu": "катр",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/quatre.mp3",
+    "verified": false
+  },
+  {
+    "id": "cinq",
+    "text": "cinq",
+    "en": "5",
+    "ru": "Пять",
+    "ipa": "/sɛ̃k/",
+    "soundEn": "saⁿk",
+    "soundRu": "сэⁿк",
+    "context": "{{q|к}} на конце обычно звучит: «сэⁿк».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/cinq.mp3",
+    "verified": false
+  },
+  {
+    "id": "six",
+    "text": "six",
+    "en": "6",
+    "ru": "Шесть",
+    "ipa": "/sis/",
+    "soundEn": "sees",
+    "soundRu": "сис",
+    "context": "Три произношения: отдельно «сис», перед согласной «си» ({{six cents|си са́ⁿ|600}}), перед гласной «сиз» ({{six euros|си-зё-ро́|6 евро}}).",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/six.mp3",
+    "verified": false
+  },
+  {
+    "id": "sept",
+    "text": "sept",
+    "en": "7",
+    "ru": "Семь",
+    "ipa": "/sɛt/",
+    "soundEn": "set",
+    "soundRu": "сэт",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/sept.mp3",
+    "verified": false
+  },
+  {
+    "id": "huit",
+    "text": "huit",
+    "en": "8",
+    "ru": "Восемь",
+    "ipa": "/ɥit/",
+    "soundEn": "weet",
+    "soundRu": "юит",
+    "context": "Отдельно «юит», перед согласной «юи»: {{huit cents|юи са́ⁿ|800}}. Перед ним нет сокращения: {{le huit mai|лё юи мэ́|8 мая}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/huit.mp3",
+    "verified": false
+  },
+  {
+    "id": "neuf",
+    "text": "neuf",
+    "en": "9",
+    "ru": "Девять",
+    "ipa": "/nœf/",
+    "soundEn": "nuhf",
+    "soundRu": "нёф",
+    "context": "Перед {{ans|аⁿ|лет}} и {{heures|ёр|часов}} {{f|ф}} звучит как «в»: {{neuf ans|нё-ва́ⁿ|девять лет}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/neuf.mp3",
+    "verified": false
+  },
+  {
+    "id": "dix",
+    "text": "dix",
+    "en": "10",
+    "ru": "Десять",
+    "ipa": "/dis/",
+    "soundEn": "dees",
+    "soundRu": "дис",
+    "context": "Как {{six|сис|6}}: отдельно «дис», перед согласной «ди» ({{dix mille|ди ми́ль|10 000}}), перед гласной «диз» ({{dix euros|ди-зё-ро́|10 евро}}).",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/dix.mp3",
+    "verified": false
+  },
+  {
+    "id": "onze",
+    "text": "onze",
+    "en": "11",
+    "ru": "Одиннадцать",
+    "ipa": "/ɔ̃z/",
+    "soundEn": "ohⁿz",
+    "soundRu": "оⁿз",
+    "context": "Перед {{onze|оⁿз|11}} нет связывания: {{le onze|лё о́ⁿз|одиннадцатое}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/onze.mp3",
+    "verified": false
+  },
+  {
+    "id": "douze",
+    "text": "douze",
+    "en": "12",
+    "ru": "Двенадцать",
+    "ipa": "/duz/",
+    "soundEn": "dooz",
+    "soundRu": "дуз",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/douze.mp3",
+    "verified": false
+  },
+  {
+    "id": "treize",
+    "text": "treize",
+    "en": "13",
+    "ru": "Тринадцать",
+    "ipa": "/tʁɛz/",
+    "soundEn": "trehz",
+    "soundRu": "трэз",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/treize.mp3",
+    "verified": false
+  },
+  {
+    "id": "quatorze",
+    "text": "quatorze",
+    "en": "14",
+    "ru": "Четырнадцать",
+    "ipa": "/ka.tɔʁz/",
+    "soundEn": "kah-TORZ",
+    "soundRu": "ка-то́рз",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/quatorze.mp3",
+    "verified": false
+  },
+  {
+    "id": "quinze",
+    "text": "quinze",
+    "en": "15",
+    "ru": "Пятнадцать",
+    "ipa": "/kɛ̃z/",
+    "soundEn": "kaⁿz",
+    "soundRu": "кэⁿз",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/quinze.mp3",
+    "verified": false
+  },
+  {
+    "id": "seize",
+    "text": "seize",
+    "en": "16",
+    "ru": "Шестнадцать",
+    "ipa": "/sɛz/",
+    "soundEn": "sehz",
+    "soundRu": "сэз",
+    "context": "Последнее «отдельное» число. Дальше 17 = 10 + 7.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/seize.mp3",
+    "verified": false
+  },
+  {
+    "id": "dix-sept",
+    "text": "dix-sept",
+    "en": "17",
+    "ru": "Семнадцать",
+    "ipa": "/di.sɛt/",
+    "soundEn": "dee-SET",
+    "soundRu": "ди-сэ́т",
+    "context": "17 = 10 + 7. {{x|кс}} не звучит.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/dix-sept.mp3",
+    "verified": false
+  },
+  {
+    "id": "dix-huit",
+    "text": "dix-huit",
+    "en": "18",
+    "ru": "Восемнадцать",
+    "ipa": "/di.zɥit/",
+    "soundEn": "dee-ZWEET",
+    "soundRu": "ди-зюи́т",
+    "context": "18 = 10 + 8. {{x|кс}} звучит как «з».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/dix-huit.mp3",
+    "verified": false
+  },
+  {
+    "id": "dix-neuf",
+    "text": "dix-neuf",
+    "en": "19",
+    "ru": "Девятнадцать",
+    "ipa": "/diz.nœf/",
+    "soundEn": "deez-NUHF",
+    "soundRu": "диз-нё́ф",
+    "context": "19 = 10 + 9. {{x|кс}} звучит как «з».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/fr/words/dix-neuf.mp3",
+    "verified": false
+  },
+  {
+    "id": "vingt",
+    "text": "vingt",
+    "en": "20",
+    "ru": "Двадцать",
+    "ipa": "/vɛ̃/",
+    "soundEn": "vaⁿ",
+    "soundRu": "вэⁿ",
+    "context": "Отдельно «вэⁿ». В 22–29 конечное {{t|т}} звучит: {{vingt-deux|вэⁿт-дё́|22}}. 21 — {{vingt et un|вэⁿ-тэ э́ⁿ|21}}.",
+    "categories": [
+      "numbers-0-20",
+      "numbers-tens"
+    ],
+    "audio": "audio/fr/words/vingt.mp3",
+    "verified": false
+  },
+  {
+    "id": "trente",
+    "text": "trente",
+    "en": "30",
+    "ru": "Тридцать",
+    "ipa": "/tʁɑ̃t/",
+    "soundEn": "trahⁿt",
+    "soundRu": "траⁿт",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/fr/words/trente.mp3",
+    "verified": false
+  },
+  {
+    "id": "quarante",
+    "text": "quarante",
+    "en": "40",
+    "ru": "Сорок",
+    "ipa": "/ka.ʁɑ̃t/",
+    "soundEn": "kah-RAHⁿT",
+    "soundRu": "ка-ра́ⁿт",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/fr/words/quarante.mp3",
+    "verified": false
+  },
+  {
+    "id": "cinquante",
+    "text": "cinquante",
+    "en": "50",
+    "ru": "Пятьдесят",
+    "ipa": "/sɛ̃.kɑ̃t/",
+    "soundEn": "saⁿ-KAHⁿT",
+    "soundRu": "сэⁿ-ка́ⁿт",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/fr/words/cinquante.mp3",
+    "verified": false
+  },
+  {
+    "id": "soixante",
+    "text": "soixante",
+    "en": "60",
+    "ru": "Шестьдесят",
+    "ipa": "/swa.sɑ̃t/",
+    "soundEn": "swah-SAHⁿT",
+    "soundRu": "суа-са́ⁿт",
+    "context": "{{x|кс}} звучит как «с».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/fr/words/soixante.mp3",
+    "verified": false
+  },
+  {
+    "id": "soixante-dix",
+    "text": "soixante-dix",
+    "en": "70",
+    "ru": "Семьдесят",
+    "ipa": "/swa.sɑ̃t.dis/",
+    "soundEn": "swah-sahⁿt-DEES",
+    "soundRu": "суа-саⁿт-ди́с",
+    "context": "70 = 60 + 10. Дальше {{soixante et onze|суа-саⁿт э о́ⁿз|71}}, {{soixante-douze|суа-саⁿт-ду́з|72}}… до {{soixante-dix-neuf|суа-саⁿт-диз-нё́ф|79}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/fr/words/soixante-dix.mp3",
+    "verified": false
+  },
+  {
+    "id": "quatre-vingts",
+    "text": "quatre-vingts",
+    "en": "80",
+    "ru": "Восемьдесят",
+    "ipa": "/ka.tʁə.vɛ̃/",
+    "soundEn": "kah-truh-VAⁿ",
+    "soundRu": "ка-трё-вэ́ⁿ",
+    "context": "80 = 4 × 20. {{s|с}} пишется, только когда число на этом кончается: {{quatre-vingt-un|ка-трё-вэⁿ-э́ⁿ|81}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/fr/words/quatre-vingts.mp3",
+    "verified": false
+  },
+  {
+    "id": "quatre-vingt-dix",
+    "text": "quatre-vingt-dix",
+    "en": "90",
+    "ru": "Девяносто",
+    "ipa": "/ka.tʁə.vɛ̃.dis/",
+    "soundEn": "kah-truh-vaⁿ-DEES",
+    "soundRu": "ка-трё-вэⁿ-ди́с",
+    "context": "90 = 4 × 20 + 10. В Бельгии и Швейцарии — {{nonante|но-на́ⁿт|90}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/fr/words/quatre-vingt-dix.mp3",
+    "verified": false
+  },
+  {
+    "id": "cent",
+    "text": "cent",
+    "en": "100",
+    "ru": "Сто",
+    "ipa": "/sɑ̃/",
+    "soundEn": "sahⁿ",
+    "soundRu": "саⁿ",
+    "context": "Без «один»: просто {{cent|саⁿ|100}}. 101 — {{cent un|саⁿ э́ⁿ|101}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/fr/words/cent.mp3",
+    "verified": false
+  },
+  {
+    "id": "deux-cents",
+    "text": "deux cents",
+    "en": "200",
+    "ru": "Двести",
+    "ipa": "/dø sɑ̃/",
+    "soundEn": "duh SAHⁿ",
+    "soundRu": "дё са́ⁿ",
+    "context": "{{s|с}} пишется только на конце числа: {{deux cent un|дё саⁿ э́ⁿ|201}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/fr/words/deux-cents.mp3",
+    "verified": false
+  },
+  {
+    "id": "trois-cents",
+    "text": "trois cents",
+    "en": "300",
+    "ru": "Триста",
+    "ipa": "/tʁwa sɑ̃/",
+    "soundEn": "trwah SAHⁿ",
+    "soundRu": "труа са́ⁿ",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/fr/words/trois-cents.mp3",
+    "verified": false
+  },
+  {
+    "id": "quatre-cents",
+    "text": "quatre cents",
+    "en": "400",
+    "ru": "Четыреста",
+    "ipa": "/katʁ sɑ̃/",
+    "soundEn": "kahtr SAHⁿ",
+    "soundRu": "катр са́ⁿ",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/fr/words/quatre-cents.mp3",
+    "verified": false
+  },
+  {
+    "id": "cinq-cents",
+    "text": "cinq cents",
+    "en": "500",
+    "ru": "Пятьсот",
+    "ipa": "/sɛ̃k sɑ̃/",
+    "soundEn": "saⁿk SAHⁿ",
+    "soundRu": "сэⁿк са́ⁿ",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/fr/words/cinq-cents.mp3",
+    "verified": false
+  },
+  {
+    "id": "six-cents",
+    "text": "six cents",
+    "en": "600",
+    "ru": "Шестьсот",
+    "ipa": "/si sɑ̃/",
+    "soundEn": "see SAHⁿ",
+    "soundRu": "си са́ⁿ",
+    "context": "{{x|кс}} перед согласной не звучит: «си саⁿ».",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/fr/words/six-cents.mp3",
+    "verified": false
+  },
+  {
+    "id": "sept-cents",
+    "text": "sept cents",
+    "en": "700",
+    "ru": "Семьсот",
+    "ipa": "/sɛt sɑ̃/",
+    "soundEn": "set SAHⁿ",
+    "soundRu": "сэт са́ⁿ",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/fr/words/sept-cents.mp3",
+    "verified": false
+  },
+  {
+    "id": "huit-cents",
+    "text": "huit cents",
+    "en": "800",
+    "ru": "Восемьсот",
+    "ipa": "/ɥi sɑ̃/",
+    "soundEn": "wee SAHⁿ",
+    "soundRu": "юи са́ⁿ",
+    "context": "{{t|т}} перед согласной не звучит: «юи саⁿ».",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/fr/words/huit-cents.mp3",
+    "verified": false
+  },
+  {
+    "id": "neuf-cents",
+    "text": "neuf cents",
+    "en": "900",
+    "ru": "Девятьсот",
+    "ipa": "/nœf sɑ̃/",
+    "soundEn": "nuhf SAHⁿ",
+    "soundRu": "нёф са́ⁿ",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/fr/words/neuf-cents.mp3",
+    "verified": false
+  },
+  {
+    "id": "mille",
+    "text": "mille",
+    "en": "1000",
+    "ru": "Тысяча",
+    "ipa": "/mil/",
+    "soundEn": "meel",
+    "soundRu": "миль",
+    "context": "Без «один» и не изменяется: {{deux mille|дё ми́ль|2000}}, без {{s|с}}. {{ll|л}} здесь читается как «л».",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/fr/words/mille.mp3",
+    "verified": false
+  },
+  {
+    "id": "deux-mille",
+    "text": "deux mille",
+    "en": "2000",
+    "ru": "Две тысячи",
+    "ipa": "/dø mil/",
+    "soundEn": "duh MEEL",
+    "soundRu": "дё ми́ль",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/fr/words/deux-mille.mp3",
+    "verified": false
+  },
+  {
+    "id": "dix-mille",
+    "text": "dix mille",
+    "en": "10000",
+    "ru": "Десять тысяч",
+    "ipa": "/di mil/",
+    "soundEn": "dee MEEL",
+    "soundRu": "ди ми́ль",
+    "context": "{{x|кс}} перед согласной не звучит: «ди миль».",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/fr/words/dix-mille.mp3",
+    "verified": false
+  },
+  {
+    "id": "cent-mille",
+    "text": "cent mille",
+    "en": "100000",
+    "ru": "Сто тысяч",
+    "ipa": "/sɑ̃ mil/",
+    "soundEn": "sahⁿ MEEL",
+    "soundRu": "саⁿ ми́ль",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/fr/words/cent-mille.mp3",
+    "verified": false
+  },
+  {
+    "id": "un-million",
+    "text": "un million",
+    "gender": "m",
+    "en": "1000000",
+    "ru": "Миллион",
+    "ipa": "/œ̃ mi.ljɔ̃/",
+    "soundEn": "aⁿ mee-LYOHⁿ",
+    "soundRu": "эⁿ ми-льо́ⁿ",
+    "context": "Это существительное, поэтому после него {{de|дё}}: {{un million d'euros|эⁿ ми-льоⁿ дё-ро́|миллион евро}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/fr/words/un-million.mp3",
+    "verified": false
+  },
+  {
+    "id": "un-milliard",
+    "text": "un milliard",
+    "gender": "m",
+    "en": "1000000000",
+    "ru": "Миллиард",
+    "ipa": "/œ̃ mi.ljaʁ/",
+    "soundEn": "aⁿ mee-LYAHR",
+    "soundRu": "эⁿ ми-лья́р",
+    "context": "Конечное {{d|д}} не звучит.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/fr/words/un-milliard.mp3",
     "verified": false
   }
 ]

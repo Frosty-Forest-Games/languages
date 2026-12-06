@@ -1,0 +1,352 @@
+{
+  "about": "Pieces the Number practice deck builds French numbers from (src/numbers.ts). The same words as the number cards. Readings have no stress mark: the app puts it on the last syllable of the whole number. `beforeConsonant` is how the word sounds before a consonant (six cents = si sɑ̃), `link` is the liaison sound before a vowel (deux euros = dø-zø-ʁo), and `vowel` marks words that take liaison (et, euros). `npm run check-data` checks that numbers built from these pieces match the number cards.",
+  "system": "french",
+  "verified": false,
+  "units": [
+    {
+      "text": "zéro",
+      "ipa": "ze.ʁo",
+      "soundEn": "zay-roh",
+      "soundRu": "зэ-ро",
+      "ru": "ноль"
+    },
+    {
+      "text": "un",
+      "ipa": "œ̃",
+      "soundEn": "aⁿ",
+      "soundRu": "эⁿ",
+      "ru": "один",
+      "link": {
+        "ipa": "n",
+        "soundEn": "n",
+        "soundRu": "н"
+      }
+    },
+    {
+      "text": "deux",
+      "ipa": "dø",
+      "soundEn": "duh",
+      "soundRu": "дё",
+      "ru": "два",
+      "link": {
+        "ipa": "z",
+        "soundEn": "z",
+        "soundRu": "з"
+      }
+    },
+    {
+      "text": "trois",
+      "ipa": "tʁwa",
+      "soundEn": "trwah",
+      "soundRu": "труа",
+      "ru": "три",
+      "link": {
+        "ipa": "z",
+        "soundEn": "z",
+        "soundRu": "з"
+      }
+    },
+    {
+      "text": "quatre",
+      "ipa": "katʁ",
+      "soundEn": "kahtr",
+      "soundRu": "катр",
+      "ru": "четыре"
+    },
+    {
+      "text": "cinq",
+      "ipa": "sɛ̃k",
+      "soundEn": "saⁿk",
+      "soundRu": "сэⁿк",
+      "ru": "пять"
+    },
+    {
+      "text": "six",
+      "ipa": "sis",
+      "soundEn": "sees",
+      "soundRu": "сис",
+      "ru": "шесть",
+      "beforeConsonant": {
+        "ipa": "si",
+        "soundEn": "see",
+        "soundRu": "си"
+      },
+      "link": {
+        "ipa": "z",
+        "soundEn": "z",
+        "soundRu": "з"
+      }
+    },
+    {
+      "text": "sept",
+      "ipa": "sɛt",
+      "soundEn": "set",
+      "soundRu": "сэт",
+      "ru": "семь"
+    },
+    {
+      "text": "huit",
+      "ipa": "ɥit",
+      "soundEn": "weet",
+      "soundRu": "юит",
+      "ru": "восемь",
+      "beforeConsonant": {
+        "ipa": "ɥi",
+        "soundEn": "wee",
+        "soundRu": "юи"
+      },
+      "link": {
+        "ipa": "t",
+        "soundEn": "t",
+        "soundRu": "т"
+      }
+    },
+    {
+      "text": "neuf",
+      "ipa": "nœf",
+      "soundEn": "nuhf",
+      "soundRu": "нёф",
+      "ru": "девять"
+    },
+    {
+      "text": "dix",
+      "ipa": "dis",
+      "soundEn": "dees",
+      "soundRu": "дис",
+      "ru": "десять",
+      "beforeConsonant": {
+        "ipa": "di",
+        "soundEn": "dee",
+        "soundRu": "ди"
+      },
+      "link": {
+        "ipa": "z",
+        "soundEn": "z",
+        "soundRu": "з"
+      }
+    },
+    {
+      "text": "onze",
+      "ipa": "ɔ̃z",
+      "soundEn": "ohⁿz",
+      "soundRu": "оⁿз",
+      "ru": "одиннадцать"
+    },
+    {
+      "text": "douze",
+      "ipa": "duz",
+      "soundEn": "dooz",
+      "soundRu": "дуз",
+      "ru": "двенадцать"
+    },
+    {
+      "text": "treize",
+      "ipa": "tʁɛz",
+      "soundEn": "trehz",
+      "soundRu": "трэз",
+      "ru": "тринадцать"
+    },
+    {
+      "text": "quatorze",
+      "ipa": "ka.tɔʁz",
+      "soundEn": "kah-torz",
+      "soundRu": "ка-торз",
+      "ru": "четырнадцать"
+    },
+    {
+      "text": "quinze",
+      "ipa": "kɛ̃z",
+      "soundEn": "kaⁿz",
+      "soundRu": "кэⁿз",
+      "ru": "пятнадцать"
+    },
+    {
+      "text": "seize",
+      "ipa": "sɛz",
+      "soundEn": "sehz",
+      "soundRu": "сэз",
+      "ru": "шестнадцать"
+    },
+    {
+      "text": "dix-sept",
+      "ipa": "di.sɛt",
+      "soundEn": "dee-set",
+      "soundRu": "ди-сэт",
+      "ru": "семнадцать (10 + 7)"
+    },
+    {
+      "text": "dix-huit",
+      "ipa": "di.zɥit",
+      "soundEn": "dee-zweet",
+      "soundRu": "ди-зюит",
+      "ru": "восемнадцать (10 + 8)",
+      "beforeConsonant": {
+        "ipa": "di.zɥi",
+        "soundEn": "dee-zwee",
+        "soundRu": "ди-зюи"
+      },
+      "link": {
+        "ipa": "t",
+        "soundEn": "t",
+        "soundRu": "т"
+      }
+    },
+    {
+      "text": "dix-neuf",
+      "ipa": "diz.nœf",
+      "soundEn": "deez-nuhf",
+      "soundRu": "диз-нёф",
+      "ru": "девятнадцать (10 + 9)"
+    }
+  ],
+  "tens": {
+    "20": {
+      "text": "vingt",
+      "ipa": "vɛ̃",
+      "soundEn": "vaⁿ",
+      "soundRu": "вэⁿ",
+      "ru": "двадцать",
+      "link": {
+        "ipa": "t",
+        "soundEn": "t",
+        "soundRu": "т"
+      }
+    },
+    "30": {
+      "text": "trente",
+      "ipa": "tʁɑ̃t",
+      "soundEn": "trahⁿt",
+      "soundRu": "траⁿт",
+      "ru": "тридцать"
+    },
+    "40": {
+      "text": "quarante",
+      "ipa": "ka.ʁɑ̃t",
+      "soundEn": "kah-rahⁿt",
+      "soundRu": "ка-раⁿт",
+      "ru": "сорок"
+    },
+    "50": {
+      "text": "cinquante",
+      "ipa": "sɛ̃.kɑ̃t",
+      "soundEn": "saⁿ-kahⁿt",
+      "soundRu": "сэⁿ-каⁿт",
+      "ru": "пятьдесят"
+    },
+    "60": {
+      "text": "soixante",
+      "ipa": "swa.sɑ̃t",
+      "soundEn": "swah-sahⁿt",
+      "soundRu": "суа-саⁿт",
+      "ru": "шестьдесят"
+    }
+  },
+  "vingtJoined": {
+    "text": "vingt",
+    "ipa": "vɛ̃t",
+    "soundEn": "vaⁿt",
+    "soundRu": "вэⁿт",
+    "ru": "двадцать (t звучит в 22–29)"
+  },
+  "quatreVingts": {
+    "text": "quatre-vingts",
+    "ipa": "ka.tʁə.vɛ̃",
+    "soundEn": "kah-truh-vaⁿ",
+    "soundRu": "ка-трё-вэⁿ",
+    "ru": "восемьдесят (четыре двадцатки)",
+    "link": {
+      "ipa": "z",
+      "soundEn": "z",
+      "soundRu": "з"
+    }
+  },
+  "quatreVingt": {
+    "text": "quatre-vingt",
+    "ipa": "ka.tʁə.vɛ̃",
+    "soundEn": "kah-truh-vaⁿ",
+    "soundRu": "ка-трё-вэⁿ",
+    "ru": "четыре двадцатки"
+  },
+  "and": {
+    "text": "et",
+    "ipa": "e",
+    "soundEn": "ay",
+    "soundRu": "э",
+    "ru": "и",
+    "en": "+",
+    "vowel": true
+  },
+  "hundred": {
+    "text": "cent",
+    "ipa": "sɑ̃",
+    "soundEn": "sahⁿ",
+    "soundRu": "саⁿ",
+    "ru": "сто",
+    "link": {
+      "ipa": "t",
+      "soundEn": "t",
+      "soundRu": "т"
+    }
+  },
+  "hundreds": {
+    "text": "cents",
+    "ipa": "sɑ̃",
+    "soundEn": "sahⁿ",
+    "soundRu": "саⁿ",
+    "ru": "сот (с -s на конце числа)",
+    "link": {
+      "ipa": "z",
+      "soundEn": "z",
+      "soundRu": "з"
+    }
+  },
+  "thousand": {
+    "text": "mille",
+    "ipa": "mil",
+    "soundEn": "meel",
+    "soundRu": "миль",
+    "ru": "тысяча"
+  },
+  "money": {
+    "sign": "€",
+    "decimal": ",",
+    "major": {
+      "one": {
+        "text": "euro",
+        "ipa": "ø.ʁo",
+        "soundEn": "uh-roh",
+        "soundRu": "ё-ро",
+        "ru": "евро",
+        "en": "€ (1)",
+        "vowel": true
+      },
+      "many": {
+        "text": "euros",
+        "ipa": "ø.ʁo",
+        "soundEn": "uh-roh",
+        "soundRu": "ё-ро",
+        "ru": "евро",
+        "en": "€",
+        "vowel": true
+      }
+    },
+    "minor": {
+      "one": {
+        "text": "centime",
+        "ipa": "sɑ̃.tim",
+        "soundEn": "sahⁿ-teem",
+        "soundRu": "саⁿ-тим",
+        "ru": "сантим",
+        "en": "cent (1)"
+      },
+      "many": {
+        "text": "centimes",
+        "ipa": "sɑ̃.tim",
+        "soundEn": "sahⁿ-teem",
+        "soundRu": "саⁿ-тим",
+        "ru": "сантимы",
+        "en": "cents"
+      }
+    }
+  }
+}

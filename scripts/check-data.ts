@@ -25,9 +25,9 @@ interface Section {
 // Letters of the language being learned, as they could appear in a Russian note.
 const FOREIGN: Record<string, RegExp> = {
   ka: /[\u10A0-\u10FF\u1C90-\u1CBF\u2D00-\u2D2F]+/,
-  pl: /[A-Za-zÀ-ž]+/,
-  fr: /[A-Za-zÀ-ž]+/,
-  es: /[A-Za-zÀ-ž]+/,
+  pl: /[A-Za-zÀ-ÖØ-öø-ž]+/, // × and ÷ sit in this range but are not letters
+  fr: /[A-Za-zÀ-ÖØ-öø-ž]+/,
+  es: /[A-Za-zÀ-ÖØ-öø-ž]+/,
 };
 const NOTE_FIELDS = ['context', 'rule', 'notes', 'doubt'];
 
@@ -164,6 +164,15 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
       const tens = [20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), parts.tens[t]]);
       const hundreds = [100, 200, 300, 400, 500, 600, 700, 800, 900].map((h): [string, NumberPiece | undefined] => [String(h), parts.hundreds[h]]);
       pieces = [...units, ...tens, ...hundreds, ...forms('1000', parts.thousand), ...forms('money major', parts.money.major), ...forms('money minor', parts.money.minor)];
+    } else if (parts.system === 'french') {
+      const p = parts;
+      pieces = [
+        ...units,
+        ...[20, 30, 40, 50, 60].map((t): [string, NumberPiece | undefined] => [String(t), p.tens[t]]),
+        ['vingt (22–29)', p.vingtJoined], ['quatre-vingts', p.quatreVingts], ['quatre-vingt', p.quatreVingt], ['et', p.and],
+        ['cent', p.hundred], ['cents', p.hundreds], ['mille', p.thousand],
+        ['euro', p.money.major.one], ['euros', p.money.major.many], ['centime', p.money.minor.one], ['centimes', p.money.minor.many],
+      ];
     } else {
       pieces = [
         ...units,

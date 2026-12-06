@@ -2,9 +2,10 @@ import { describe, expect, it } from 'vitest';
 import { LANG_ORDER, configs, loadLanguage, mergeCategories } from './data';
 import { getDeck, getMenu, learnFirstCards } from './decks';
 import { formsOf, glyphFor, letterForms } from './georgian';
-import { buildNumber, buildPrice, formula, pluralForm, practiceCards, stressRu, type NumberParts } from './numbers';
+import { buildNumber, buildPrice, formula, frenchFormula, pluralForm, practiceCards, stressRu, type NumberParts } from './numbers';
 import kaNumberParts from '../data/ka/number-parts.json';
 import plNumberParts from '../data/pl/number-parts.json';
+import frNumberParts from '../data/fr/number-parts.json';
 import { makeQuestion, makeRound, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -293,5 +294,46 @@ describe('Polish numbers', () => {
     const price = a.find((c) => c.id.startsWith('practice-price-'));
     expect(price?.en).toMatch(/^\d+,\d\d zł$/);
     expect(a.every((c) => !c.context)).toBe(true);
+  });
+});
+
+describe('French numbers', () => {
+  const parts = frNumberParts as unknown as NumberParts;
+  const text = (n: number) => buildNumber(n, parts).text;
+
+  it('builds 70–99 from 60 and 4 × 20, with et only in 21…71', () => {
+    expect(text(21)).toBe('vingt et un');
+    expect(text(22)).toBe('vingt-deux');
+    expect(text(71)).toBe('soixante et onze');
+    expect(text(77)).toBe('soixante-dix-sept');
+    expect(text(80)).toBe('quatre-vingts');
+    expect(text(81)).toBe('quatre-vingt-un');
+    expect(text(99)).toBe('quatre-vingt-dix-neuf');
+  });
+
+  it('puts the plural -s on cent and quatre-vingt only at the end', () => {
+    expect(text(200)).toBe('deux cents');
+    expect(text(201)).toBe('deux cent un');
+    expect(text(200000)).toBe('deux cent mille');
+    expect(text(80000)).toBe('quatre-vingt mille');
+    expect(text(1987)).toBe('mille neuf cent quatre-vingt-sept');
+  });
+
+  it('changes sounds before consonants and vowels, stress on the last syllable', () => {
+    expect(buildNumber(6, parts).soundRu).toBe('сис');
+    expect(buildNumber(600, parts).soundRu).toBe('си са́ⁿ');
+    expect(buildNumber(22, parts).soundRu).toBe('вэⁿт-дё́');
+    expect(buildNumber(21, parts).ipa).toBe('/vɛ̃.te œ̃/');
+    expect(buildPrice(6, 0, parts).soundRu).toBe('си-зё-ро́');
+    expect(buildPrice(2, 50, parts).text).toBe('deux euros cinquante');
+    expect(buildPrice(1, 0, parts).text).toBe('un euro');
+    expect(buildPrice(0, 10, parts).text).toBe('dix centimes');
+  });
+
+  it('explains 70–99 with a formula', () => {
+    expect(frenchFormula(97)).toBe('97 = 4 × 20 + 17');
+    expect(frenchFormula(1975)).toBe('1975 = 1000 + 900 + 60 + 15');
+    expect(frenchFormula(80)).toBe('80 = 4 × 20');
+    expect(frenchFormula(45)).toBe('');
   });
 });

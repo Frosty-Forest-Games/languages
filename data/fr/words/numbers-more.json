@@ -1,0 +1,655 @@
+[
+  {
+    "id": "premier",
+    "text": "premier",
+    "en": "1st",
+    "ru": "Первый",
+    "ipa": "/pʁə.mje/",
+    "soundEn": "pruh-MYAY",
+    "soundRu": "прё-мьэ́",
+    "context": "Женский род — {{première|прё-мьэ́р|первая}}. В датах порядковое только первое число: {{le premier mai|лё прё-мьэ мэ́|1 мая}}, но {{le deux mai|лё дё мэ́|2 мая}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/premier.mp3",
+    "verified": false
+  },
+  {
+    "id": "deuxieme",
+    "text": "deuxième",
+    "en": "2nd",
+    "ru": "Второй",
+    "ipa": "/dø.zjɛm/",
+    "soundEn": "duh-ZYEM",
+    "soundRu": "дё-зьэ́м",
+    "context": "Остальные порядковые — число + {{-ième|ьэм|-ый}}. Когда их всего два, ещё говорят {{second|сё-го́ⁿ|второй}} ({{c|к}} звучит как «г»).",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/deuxieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "troisieme",
+    "text": "troisième",
+    "en": "3rd",
+    "ru": "Третий",
+    "ipa": "/tʁwa.zjɛm/",
+    "soundEn": "trwah-ZYEM",
+    "soundRu": "труа-зьэ́м",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/troisieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "quatrieme",
+    "text": "quatrième",
+    "en": "4th",
+    "ru": "Четвёртый",
+    "ipa": "/ka.tʁi.jɛm/",
+    "soundEn": "kah-tree-YEM",
+    "soundRu": "ка-три-йэ́м",
+    "context": "{{e|э}} на конце {{quatre|катр|4}} пропадает.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/quatrieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "cinquieme",
+    "text": "cinquième",
+    "en": "5th",
+    "ru": "Пятый",
+    "ipa": "/sɛ̃.kjɛm/",
+    "soundEn": "saⁿ-KYEM",
+    "soundRu": "сэⁿ-кьэ́м",
+    "context": "После {{q|к}} добавляется {{u|ю}}, но не читается.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/cinquieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "sixieme",
+    "text": "sixième",
+    "en": "6th",
+    "ru": "Шестой",
+    "ipa": "/si.zjɛm/",
+    "soundEn": "see-ZYEM",
+    "soundRu": "си-зьэ́м",
+    "context": "{{x|кс}} звучит как «з».",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/sixieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "septieme",
+    "text": "septième",
+    "en": "7th",
+    "ru": "Седьмой",
+    "ipa": "/sɛ.tjɛm/",
+    "soundEn": "seh-TYEM",
+    "soundRu": "сэ-тьэ́м",
+    "context": "{{p|п}} не звучит.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/septieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "huitieme",
+    "text": "huitième",
+    "en": "8th",
+    "ru": "Восьмой",
+    "ipa": "/ɥi.tjɛm/",
+    "soundEn": "wee-TYEM",
+    "soundRu": "юи-тьэ́м",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/huitieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "neuvieme",
+    "text": "neuvième",
+    "en": "9th",
+    "ru": "Девятый",
+    "ipa": "/nœ.vjɛm/",
+    "soundEn": "nuh-VYEM",
+    "soundRu": "нё-вьэ́м",
+    "context": "{{f|ф}} превращается в {{v|в}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/neuvieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "dixieme",
+    "text": "dixième",
+    "en": "10th",
+    "ru": "Десятый",
+    "ipa": "/di.zjɛm/",
+    "soundEn": "dee-ZYEM",
+    "soundRu": "ди-зьэ́м",
+    "context": "{{x|кс}} звучит как «з».",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/dixieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "onzieme",
+    "text": "onzième",
+    "en": "11th",
+    "ru": "Одиннадцатый",
+    "ipa": "/ɔ̃.zjɛm/",
+    "soundEn": "ohⁿ-ZYEM",
+    "soundRu": "оⁿ-зьэ́м",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/onzieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "vingtieme",
+    "text": "vingtième",
+    "en": "20th",
+    "ru": "Двадцатый",
+    "ipa": "/vɛ̃.tjɛm/",
+    "soundEn": "vaⁿ-TYEM",
+    "soundRu": "вэⁿ-тьэ́м",
+    "context": "{{t|т}} здесь звучит.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/vingtieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "vingt-et-unieme",
+    "text": "vingt et unième",
+    "en": "21st",
+    "ru": "Двадцать первый",
+    "ipa": "/vɛ̃.te.y.njɛm/",
+    "soundEn": "vaⁿ-tay-ü-NYEM",
+    "soundRu": "вэⁿ-тэ-ю-ньэ́м",
+    "context": "Не {{premier|прё-мьэ́|первый}}: в составных числах 1 — {{unième|ю-ньэ́м|первый}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/vingt-et-unieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "centieme",
+    "text": "centième",
+    "en": "100th",
+    "ru": "Сотый",
+    "ipa": "/sɑ̃.tjɛm/",
+    "soundEn": "sahⁿ-TYEM",
+    "soundRu": "саⁿ-тьэ́м",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/centieme.mp3",
+    "verified": false
+  },
+  {
+    "id": "dernier",
+    "text": "dernier",
+    "en": "Last",
+    "ru": "Последний",
+    "ipa": "/dɛʁ.nje/",
+    "soundEn": "dehr-NYAY",
+    "soundRu": "дэр-ньэ́",
+    "context": "Женский род — {{dernière|дэр-ньэ́р|последняя}}. {{le dernier métro|лё дэр-ньэ мэ-тро́|последнее метро}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/dernier.mp3",
+    "verified": false
+  },
+  {
+    "id": "le-premier-etage",
+    "text": "le premier étage",
+    "gender": "m",
+    "en": "First floor (above ground)",
+    "ru": "Второй этаж",
+    "ipa": "/lə pʁə.mje.ʁe.taʒ/",
+    "soundEn": "luh pruh-myay-ray-TAHZH",
+    "soundRu": "лё прё-мьэ-рэ-та́ж",
+    "context": "Счёт этажей как в Европе: первый этаж — {{le rez-de-chaussée|лё рэд-шо-сэ́|первый этаж}}, а {{premier étage|прё-мьэ-рэ-та́ж|«первый» этаж}} — это русский второй. Связывание: {{r|р}} переходит к следующему слову.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/fr/words/le-premier-etage.mp3",
+    "verified": false
+  },
+  {
+    "id": "rule-seventy",
+    "pattern": "60 + 10",
+    "title": "70: sixty-ten",
+    "rule": "70 = 60 + 10: {{soixante-dix|суа-саⁿт-ди́с|70}}. Дальше 60 + 11, 60 + 12… до 60 + 19. 71 — с «и»: {{soixante et onze|суа-саⁿт э о́ⁿз|71}}.",
+    "examples": [
+      {
+        "text": "soixante-dix",
+        "ipa": "/swa.sɑ̃t.dis/",
+        "soundRu": "суа-саⁿт-ди́с",
+        "en": "70",
+        "ru": "семьдесят (60 + 10)",
+        "audio": "audio/fr/words/soixante-dix.mp3"
+      },
+      {
+        "text": "soixante et onze",
+        "ipa": "/swa.sɑ̃t e ɔ̃z/",
+        "soundRu": "суа-саⁿт э о́ⁿз",
+        "en": "71",
+        "ru": "семьдесят один (60 + 11)",
+        "audio": "audio/fr/words/soixante-et-onze.mp3"
+      },
+      {
+        "text": "soixante-quinze",
+        "ipa": "/swa.sɑ̃t.kɛ̃z/",
+        "soundRu": "суа-саⁿт-кэ́ⁿз",
+        "en": "75",
+        "ru": "семьдесят пять (60 + 15)",
+        "audio": "audio/fr/words/soixante-quinze.mp3"
+      },
+      {
+        "text": "soixante-dix-neuf",
+        "ipa": "/swa.sɑ̃t.diz.nœf/",
+        "soundRu": "суа-саⁿт-диз-нё́ф",
+        "en": "79",
+        "ru": "семьдесят девять (60 + 19)",
+        "audio": "audio/fr/words/soixante-dix-neuf.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-eighty-ninety",
+    "pattern": "4 × 20",
+    "title": "80 and 90: four twenties",
+    "rule": "80 = 4 × 20: {{quatre-vingts|ка-трё-вэ́ⁿ|80}}. 90 = 4 × 20 + 10: {{quatre-vingt-dix|ка-трё-вэⁿ-ди́с|90}}. После 80 нет «и»: {{quatre-vingt-un|ка-трё-вэⁿ-э́ⁿ|81}}.",
+    "examples": [
+      {
+        "text": "quatre-vingts",
+        "ipa": "/ka.tʁə.vɛ̃/",
+        "soundRu": "ка-трё-вэ́ⁿ",
+        "en": "80",
+        "ru": "восемьдесят (4 × 20)",
+        "audio": "audio/fr/words/quatre-vingts.mp3"
+      },
+      {
+        "text": "quatre-vingt-un",
+        "ipa": "/ka.tʁə.vɛ̃.œ̃/",
+        "soundRu": "ка-трё-вэⁿ-э́ⁿ",
+        "en": "81",
+        "ru": "восемьдесят один",
+        "audio": "audio/fr/words/quatre-vingt-un.mp3"
+      },
+      {
+        "text": "quatre-vingt-dix",
+        "ipa": "/ka.tʁə.vɛ̃.dis/",
+        "soundRu": "ка-трё-вэⁿ-ди́с",
+        "en": "90",
+        "ru": "девяносто (4 × 20 + 10)",
+        "audio": "audio/fr/words/quatre-vingt-dix.mp3"
+      },
+      {
+        "text": "quatre-vingt-dix-sept",
+        "ipa": "/ka.tʁə.vɛ̃.di.sɛt/",
+        "soundRu": "ка-трё-вэⁿ-ди-сэ́т",
+        "en": "97",
+        "ru": "девяносто семь (4 × 20 + 17)",
+        "audio": "audio/fr/words/quatre-vingt-dix-sept.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-et-un",
+    "pattern": "et un",
+    "title": "21, 31… 71: et un",
+    "rule": "В 21, 31, 41, 51, 61 и 71 единицу присоединяют через {{et|э|и}}: {{vingt et un|вэⁿ-тэ э́ⁿ|21}}. В 81 и 91 — без него, через дефис: {{quatre-vingt-un|ка-трё-вэⁿ-э́ⁿ|81}}, {{quatre-vingt-onze|ка-трё-вэⁿ-о́ⁿз|91}}. Остальные — через дефис: {{vingt-deux|вэⁿт-дё́|22}}.",
+    "examples": [
+      {
+        "text": "vingt et un",
+        "ipa": "/vɛ̃.te œ̃/",
+        "soundRu": "вэⁿ-тэ э́ⁿ",
+        "en": "21",
+        "ru": "двадцать один",
+        "audio": "audio/fr/words/vingt-et-un.mp3"
+      },
+      {
+        "text": "quarante et un",
+        "ipa": "/ka.ʁɑ̃t e œ̃/",
+        "soundRu": "ка-раⁿт э э́ⁿ",
+        "en": "41",
+        "ru": "сорок один",
+        "audio": "audio/fr/words/quarante-et-un.mp3"
+      },
+      {
+        "text": "soixante et onze",
+        "ipa": "/swa.sɑ̃t e ɔ̃z/",
+        "soundRu": "суа-саⁿт э о́ⁿз",
+        "en": "71",
+        "ru": "семьдесят один",
+        "audio": "audio/fr/words/soixante-et-onze.mp3"
+      },
+      {
+        "text": "quatre-vingt-onze",
+        "ipa": "/ka.tʁə.vɛ̃.ɔ̃z/",
+        "soundRu": "ка-трё-вэⁿ-о́ⁿз",
+        "en": "91",
+        "ru": "девяносто один",
+        "audio": "audio/fr/words/quatre-vingt-onze.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-hyphens-plural",
+    "title": "Hyphens and the plural -s",
+    "rule": "Дефис ставят между частями до 100 (кроме {{et|э|и}}): {{quatre-vingt-trois|ка-трё-вэⁿ-труа́|83}}. {{cent|саⁿ|сто}} и {{mille|миль|тысяча}} пишут отдельно. {{vingt|вэⁿ|двадцать}} и {{cent|саⁿ|сто}} получают {{s|с}}, только когда умножены и стоят в конце: {{quatre-vingts|ка-трё-вэ́ⁿ|80}}, {{deux cents|дё са́ⁿ|200}}, но {{quatre-vingt-trois|ка-трё-вэⁿ-труа́|83}}, {{deux cent un|дё саⁿ э́ⁿ|201}}. {{mille|миль|тысяча}} не изменяется никогда: {{deux mille|дё ми́ль|2000}}.",
+    "examples": [
+      {
+        "text": "quatre-vingts",
+        "ipa": "/ka.tʁə.vɛ̃/",
+        "soundRu": "ка-трё-вэ́ⁿ",
+        "en": "80",
+        "ru": "восемьдесят",
+        "audio": "audio/fr/words/quatre-vingts.mp3"
+      },
+      {
+        "text": "quatre-vingt-trois",
+        "ipa": "/ka.tʁə.vɛ̃.tʁwa/",
+        "soundRu": "ка-трё-вэⁿ-труа́",
+        "en": "83",
+        "ru": "восемьдесят три",
+        "audio": "audio/fr/words/quatre-vingt-trois.mp3"
+      },
+      {
+        "text": "deux cents",
+        "ipa": "/dø sɑ̃/",
+        "soundRu": "дё са́ⁿ",
+        "en": "200",
+        "ru": "двести",
+        "audio": "audio/fr/words/deux-cents.mp3"
+      },
+      {
+        "text": "deux cent un",
+        "ipa": "/dø sɑ̃ œ̃/",
+        "soundRu": "дё саⁿ э́ⁿ",
+        "en": "201",
+        "ru": "двести один",
+        "audio": "audio/fr/words/deux-cent-un.mp3"
+      },
+      {
+        "text": "deux mille",
+        "ipa": "/dø mil/",
+        "soundRu": "дё ми́ль",
+        "en": "2000",
+        "ru": "две тысячи",
+        "audio": "audio/fr/words/deux-mille.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Реформа 1990 года разрешает дефис везде ({{deux-cent-un|дё-саⁿ-э́ⁿ|201}}); здесь — традиционное написание."
+  },
+  {
+    "id": "rule-sound-changes",
+    "title": "six, dix, huit, cinq: three ways to say them",
+    "rule": "{{six|сис|6}}, {{dix|дис|10}}, {{huit|юит|8}} звучат по-разному. Отдельно и в конце — полностью: «сис», «дис», «юит». Перед согласной последний звук пропадает: {{six cents|си са́ⁿ|600}}, {{dix mille|ди ми́ль|10000}}, {{huit cents|юи са́ⁿ|800}}. Перед гласной — связывание: {{six euros|си-зё-ро́|6 евро}}. У {{cinq|сэⁿк|5}} {{q|к}} обычно звучит всегда. {{neuf|нёф|9}} перед {{ans|аⁿ|лет}} и {{heures|ёр|часов}}: {{neuf ans|нё-ва́ⁿ|девять лет}}.",
+    "examples": [
+      {
+        "text": "six",
+        "ipa": "/sis/",
+        "soundRu": "сис",
+        "en": "6",
+        "ru": "шесть (отдельно)",
+        "audio": "audio/fr/words/six.mp3"
+      },
+      {
+        "text": "six cents",
+        "ipa": "/si sɑ̃/",
+        "soundRu": "си са́ⁿ",
+        "en": "600",
+        "ru": "шестьсот (перед согласной)",
+        "audio": "audio/fr/words/six-cents.mp3"
+      },
+      {
+        "text": "six euros",
+        "ipa": "/si.zø.ʁo/",
+        "soundRu": "си-зё-ро́",
+        "en": "6,00 €",
+        "ru": "шесть евро (перед гласной)",
+        "audio": "audio/fr/words/six-euros.mp3"
+      },
+      {
+        "text": "dix mille",
+        "ipa": "/di mil/",
+        "soundRu": "ди ми́ль",
+        "en": "10000",
+        "ru": "десять тысяч",
+        "audio": "audio/fr/words/dix-mille.mp3"
+      },
+      {
+        "text": "huit cents",
+        "ipa": "/ɥi sɑ̃/",
+        "soundRu": "юи са́ⁿ",
+        "en": "800",
+        "ru": "восемьсот",
+        "audio": "audio/fr/words/huit-cents.mp3"
+      },
+      {
+        "text": "neuf ans",
+        "ipa": "/nœ.vɑ̃/",
+        "soundRu": "нё-ва́ⁿ",
+        "en": "nine years",
+        "ru": "девять лет",
+        "audio": "audio/fr/words/neuf-ans.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "{{cinq|сэⁿк|5}} перед согласной в старой норме без {{q|к}} ({{cinq cents|сэⁿ са́ⁿ|500}}); сейчас чаще с {{q|к}}. Проверить."
+  },
+  {
+    "id": "rule-belgian-swiss",
+    "title": "Belgium and Switzerland: septante, nonante",
+    "rule": "В Бельгии и Швейцарии 70 и 90 проще: {{septante|сэп-та́ⁿт|70}}, {{nonante|но-на́ⁿт|90}}. В части Швейцарии 80 — {{huitante|юи-та́ⁿт|80}}. Во Франции так не говорят, но поймут.",
+    "examples": [
+      {
+        "text": "septante",
+        "ipa": "/sɛp.tɑ̃t/",
+        "soundRu": "сэп-та́ⁿт",
+        "en": "70 (Belgium, Switzerland)",
+        "ru": "семьдесят",
+        "audio": "audio/fr/words/septante.mp3"
+      },
+      {
+        "text": "huitante",
+        "ipa": "/ɥi.tɑ̃t/",
+        "soundRu": "юи-та́ⁿт",
+        "en": "80 (parts of Switzerland)",
+        "ru": "восемьдесят",
+        "audio": "audio/fr/words/huitante.mp3"
+      },
+      {
+        "text": "nonante",
+        "ipa": "/nɔ.nɑ̃t/",
+        "soundRu": "но-на́ⁿт",
+        "en": "90 (Belgium, Switzerland)",
+        "ru": "девяносто",
+        "audio": "audio/fr/words/nonante.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-prices",
+    "title": "Prices: deux euros cinquante",
+    "rule": "Цена: число + {{euros|ё-ро́|евро}} + центы без слова «сантимы»: {{deux euros cinquante|дё-зё-ро сэⁿ-ка́ⁿт|2,50 €}}. Меньше евро — с ним: {{cinquante centimes|сэⁿ-каⁿт саⁿ-ти́м|50 центов}}. 1 — {{un euro|эⁿ-нё-ро́|1 евро}}, дальше {{euros|ё-ро́|евро}} с {{s|с}}, и перед ним связывание: {{vingt euros|вэⁿ-тё-ро́|20 евро}}. На ценнике пишут 2,50 €, дробь — через запятую.",
+    "examples": [
+      {
+        "text": "un euro",
+        "ipa": "/œ̃.nø.ʁo/",
+        "soundRu": "эⁿ-нё-ро́",
+        "en": "1,00 €",
+        "ru": "один евро",
+        "audio": "audio/fr/words/un-euro.mp3"
+      },
+      {
+        "text": "deux euros cinquante",
+        "ipa": "/dø.zø.ʁo sɛ̃.kɑ̃t/",
+        "soundRu": "дё-зё-ро сэⁿ-ка́ⁿт",
+        "en": "2,50 €",
+        "ru": "два евро пятьдесят",
+        "audio": "audio/fr/words/deux-euros-cinquante.mp3"
+      },
+      {
+        "text": "neuf euros quatre-vingt-dix-neuf",
+        "ipa": "/nœf ø.ʁo ka.tʁə.vɛ̃.diz.nœf/",
+        "soundRu": "нёф ё-ро ка-трё-вэⁿ-диз-нё́ф",
+        "en": "9,99 €",
+        "ru": "девять евро девяносто девять",
+        "audio": "audio/fr/words/neuf-euros-quatre-vingt-dix-neuf.mp3"
+      },
+      {
+        "text": "vingt euros",
+        "ipa": "/vɛ̃.tø.ʁo/",
+        "soundRu": "вэⁿ-тё-ро́",
+        "en": "20,00 €",
+        "ru": "двадцать евро",
+        "audio": "audio/fr/words/vingt-euros.mp3"
+      },
+      {
+        "text": "cinquante centimes",
+        "ipa": "/sɛ̃.kɑ̃t sɑ̃.tim/",
+        "soundRu": "сэⁿ-каⁿт саⁿ-ти́м",
+        "en": "0,50 €",
+        "ru": "пятьдесят центов",
+        "audio": "audio/fr/words/cinquante-centimes.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-years",
+    "title": "Years: like ordinary numbers",
+    "rule": "Год говорят как обычное число: {{mille neuf cent quatre-vingt-sept|миль нёф саⁿ ка-трё-вэⁿ-сэ́т|1987}}. Иногда — сотнями, как в английском: {{dix-neuf cent quatre-vingt-sept|диз-нёф саⁿ ка-трё-вэⁿ-сэ́т|1987}}. «В 2026 году» — {{en deux mille vingt-six|аⁿ дё миль вэⁿт-си́с|в 2026 году}}.",
+    "examples": [
+      {
+        "text": "mille neuf cent quatre-vingt-sept",
+        "ipa": "/mil nœf sɑ̃ ka.tʁə.vɛ̃.sɛt/",
+        "soundRu": "миль нёф саⁿ ка-трё-вэⁿ-сэ́т",
+        "en": "1987",
+        "ru": "тысяча девятьсот восемьдесят семь",
+        "audio": "audio/fr/words/mille-neuf-cent-quatre-vingt-sept.mp3"
+      },
+      {
+        "text": "deux mille vingt-six",
+        "ipa": "/dø mil vɛ̃t.sis/",
+        "soundRu": "дё миль вэⁿт-си́с",
+        "en": "2026",
+        "ru": "две тысячи двадцать шесть",
+        "audio": "audio/fr/words/deux-mille-vingt-six.mp3"
+      },
+      {
+        "text": "dix-neuf cent quatre-vingt-sept",
+        "ipa": "/diz.nœf sɑ̃ ka.tʁə.vɛ̃.sɛt/",
+        "soundRu": "диз-нёф саⁿ ка-трё-вэⁿ-сэ́т",
+        "en": "1987 (in hundreds)",
+        "ru": "девятнадцать сотен восемьдесят семь",
+        "audio": "audio/fr/words/dix-neuf-cent-quatre-vingt-sept.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-phone-numbers",
+    "title": "Phone numbers: in pairs",
+    "rule": "Номер из 10 цифр читают парами: 06 12 34 56 78 → {{zéro six|зэ-ро си́с|06}}, {{douze|дуз|12}}, {{trente-quatre|траⁿт-ка́тр|34}}, {{cinquante-six|сэⁿ-каⁿт-си́с|56}}, {{soixante-dix-huit|суа-саⁿт-ди-зюи́т|78}}. Мобильные начинаются с 06 или 07. Экстренный номер — 112.",
+    "examples": [
+      {
+        "text": "zéro six",
+        "ipa": "/ze.ʁo sis/",
+        "soundRu": "зэ-ро си́с",
+        "en": "06 (a mobile starts like this)",
+        "ru": "ноль шесть",
+        "audio": "audio/fr/words/zero-six.mp3"
+      },
+      {
+        "text": "douze",
+        "ipa": "/duz/",
+        "soundRu": "дуз",
+        "en": "12",
+        "ru": "двенадцать",
+        "audio": "audio/fr/words/douze.mp3"
+      },
+      {
+        "text": "trente-quatre",
+        "ipa": "/tʁɑ̃t.katʁ/",
+        "soundRu": "траⁿт-ка́тр",
+        "en": "34",
+        "ru": "тридцать четыре",
+        "audio": "audio/fr/words/trente-quatre.mp3"
+      },
+      {
+        "text": "cinquante-six",
+        "ipa": "/sɛ̃.kɑ̃t.sis/",
+        "soundRu": "сэⁿ-каⁿт-си́с",
+        "en": "56",
+        "ru": "пятьдесят шесть",
+        "audio": "audio/fr/words/cinquante-six.mp3"
+      },
+      {
+        "text": "soixante-dix-huit",
+        "ipa": "/swa.sɑ̃t.di.zɥit/",
+        "soundRu": "суа-саⁿт-ди-зюи́т",
+        "en": "78",
+        "ru": "семьдесят восемь",
+        "audio": "audio/fr/words/soixante-dix-huit.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  }
+]
