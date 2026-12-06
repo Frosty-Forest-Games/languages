@@ -56,5 +56,1544 @@
       "cl": "audio/es/words/juice.cl.mp3"
     },
     "verified": false
+  },
+  {
+    "id": "fruta",
+    "text": "la fruta",
+    "gender": "f",
+    "en": "Fruit",
+    "ru": "Фрукты",
+    "ipa": "/la ˈfɾu.ta/",
+    "soundEn": "lah FROO-tah",
+    "soundRu": "ла фру́-та",
+    "context": "Обычно в единственном числе: {{Me gusta la fruta|мэ гу́с-та ла фру́-та|я люблю фрукты}}. Фруктовая лавка — {{la frutería|ла фру-тэ-ри́-а|фруктовая лавка}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": {
+      "es": "audio/es/words/fruta.es.mp3",
+      "mx": "audio/es/words/fruta.mx.mp3",
+      "car": "audio/es/words/fruta.car.mp3",
+      "and": "audio/es/words/fruta.and.mp3",
+      "rio": "audio/es/words/fruta.rio.mp3",
+      "cl": "audio/es/words/fruta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "manzana",
+    "text": "la manzana",
+    "gender": "f",
+    "en": "Apple",
+    "ru": "Яблоко",
+    "ipa": "/la manˈsa.na/",
+    "soundEn": "lah mahn-SAH-nah",
+    "soundRu": "ла ман-са́-на",
+    "context": "То же слово значит «квартал» (городской блок): {{a dos manzanas|а дос ман-са́-нас|в двух кварталах}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/la manˈθa.na/",
+        "soundEn": "lah mahn-THAH-nah",
+        "soundRu": "ла ман-θа́-на"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/manzana.es.mp3",
+      "mx": "audio/es/words/manzana.mx.mp3",
+      "car": "audio/es/words/manzana.car.mp3",
+      "and": "audio/es/words/manzana.and.mp3",
+      "rio": "audio/es/words/manzana.rio.mp3",
+      "cl": "audio/es/words/manzana.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pera",
+    "text": "la pera",
+    "gender": "f",
+    "en": "Pear",
+    "ru": "Груша",
+    "ipa": "/la ˈpe.ɾa/",
+    "soundEn": "lah PEH-rah",
+    "soundRu": "ла пэ́-ра",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": {
+      "es": "audio/es/words/pera.es.mp3",
+      "mx": "audio/es/words/pera.mx.mp3",
+      "car": "audio/es/words/pera.car.mp3",
+      "and": "audio/es/words/pera.and.mp3",
+      "rio": "audio/es/words/pera.rio.mp3",
+      "cl": "audio/es/words/pera.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "naranja",
+    "text": "la naranja",
+    "gender": "f",
+    "en": "Orange",
+    "ru": "Апельсин",
+    "ipa": "/la naˈɾaŋ.xa/",
+    "soundEn": "lah nah-RAHN-hah",
+    "soundRu": "ла на-ра́н-ха",
+    "context": "Апельсиновый сок — {{el jugo de naranja|эль ху́-го дэ на-ра́н-ха|апельсиновый сок}} (в Испании {{el zumo de naranja|эль θу́-мо дэ на-ра́н-ха|апельсиновый сок}}).",
+    "categories": [
+      "food-fruit"
+    ],
+    "variants": {
+      "es": {
+        "soundEn": "lah nah-RAHN-khah"
+      },
+      "car": {
+        "ipa": "/la naˈɾan.ha/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/naranja.es.mp3",
+      "mx": "audio/es/words/naranja.mx.mp3",
+      "car": "audio/es/words/naranja.car.mp3",
+      "and": "audio/es/words/naranja.and.mp3",
+      "rio": "audio/es/words/naranja.rio.mp3",
+      "cl": "audio/es/words/naranja.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "limon",
+    "text": "el limón",
+    "gender": "m",
+    "en": "Lemon / lime",
+    "ru": "Лимон / лайм",
+    "ipa": "/el liˈmon/",
+    "soundEn": "el lee-MOHN",
+    "soundRu": "эль ли-мо́н",
+    "context": "В Мексике и Центральной Америке {{el limón|эль ли-мо́н|лимон}} — это зелёный лайм; жёлтый лимон там встречается реже.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": {
+      "es": "audio/es/words/limon.es.mp3",
+      "mx": "audio/es/words/limon.mx.mp3",
+      "car": "audio/es/words/limon.car.mp3",
+      "and": "audio/es/words/limon.and.mp3",
+      "rio": "audio/es/words/limon.rio.mp3",
+      "cl": "audio/es/words/limon.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "uvas",
+    "text": "las uvas",
+    "gender": "f",
+    "en": "Grapes",
+    "ru": "Виноград",
+    "ipa": "/las ˈu.βas/",
+    "soundEn": "lahs OO-bahs",
+    "soundRu": "лас у́-бас",
+    "context": "Во множественном числе. В Новый год в Испании и во многих странах Латинской Америки съедают двенадцать виноградин под бой часов — {{las doce uvas|лас до́-сэ у́-бас|двенадцать виноградин}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/lah ˈu.βah/",
+        "soundEn": "lah OO-bah",
+        "soundRu": "лах у́-бах"
+      },
+      "cl": {
+        "ipa": "/lah ˈu.βah/",
+        "soundEn": "lah OO-bah",
+        "soundRu": "лах у́-бах"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/uvas.es.mp3",
+      "mx": "audio/es/words/uvas.mx.mp3",
+      "car": "audio/es/words/uvas.car.mp3",
+      "and": "audio/es/words/uvas.and.mp3",
+      "rio": "audio/es/words/uvas.rio.mp3",
+      "cl": "audio/es/words/uvas.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cereza",
+    "text": "la cereza",
+    "gender": "f",
+    "en": "Cherry",
+    "ru": "Вишня, черешня",
+    "ipa": "/la seˈɾe.sa/",
+    "soundEn": "lah seh-REH-sah",
+    "soundRu": "ла сэ-рэ́-са",
+    "categories": [
+      "food-fruit"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/la θeˈɾe.θa/",
+        "soundEn": "lah theh-REH-thah",
+        "soundRu": "ла θэ-рэ́-θа"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cereza.es.mp3",
+      "mx": "audio/es/words/cereza.mx.mp3",
+      "car": "audio/es/words/cereza.car.mp3",
+      "and": "audio/es/words/cereza.and.mp3",
+      "rio": "audio/es/words/cereza.rio.mp3",
+      "cl": "audio/es/words/cereza.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sandia",
+    "text": "la sandía",
+    "gender": "f",
+    "en": "Watermelon",
+    "ru": "Арбуз",
+    "ipa": "/la sanˈdi.a/",
+    "soundEn": "lah sahn-DEE-ah",
+    "soundRu": "ла сан-ди́-а",
+    "context": "В Венесуэле и на побережье Колумбии — {{la patilla|ла па-ти́-я|арбуз}}, на Кубе также {{el melón de agua|эль мэ-ло́н дэ а́-гуа|арбуз}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": {
+      "es": "audio/es/words/sandia.es.mp3",
+      "mx": "audio/es/words/sandia.mx.mp3",
+      "car": "audio/es/words/sandia.car.mp3",
+      "and": "audio/es/words/sandia.and.mp3",
+      "rio": "audio/es/words/sandia.rio.mp3",
+      "cl": "audio/es/words/sandia.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "Проверить, насколько на Кубе употребительно {{melón de agua|мэ-ло́н дэ а́-гуа|арбуз}} по сравнению с {{sandía|сан-ди́-а|арбуз}}."
+  },
+  {
+    "id": "melocoton",
+    "gender": "m",
+    "en": "Peach",
+    "ru": "Персик",
+    "context": "В Испании и на Кубе — {{el melocotón|эль мэ-ло-ко-то́н|персик}}, в Мексике и Южной Америке — {{el durazno|эль ду-ра́с-но|персик}}.",
+    "categories": [
+      "food-fruit",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "el melocotón",
+        "ipa": "/el me.lo.koˈton/",
+        "soundEn": "el meh-loh-koh-TOHN",
+        "soundRu": "эль мэ-ло-ко-то́н"
+      },
+      "mx": {
+        "text": "el durazno",
+        "ipa": "/el duˈɾas.no/",
+        "soundEn": "el doo-RAHS-noh",
+        "soundRu": "эль ду-ра́с-но"
+      },
+      "car": {
+        "text": "el melocotón",
+        "ipa": "/el me.lo.koˈton/",
+        "soundEn": "el meh-loh-koh-TOHN",
+        "soundRu": "эль мэ-ло-ко-то́н"
+      },
+      "and": {
+        "text": "el durazno",
+        "ipa": "/el duˈɾas.no/",
+        "soundEn": "el doo-RAHS-noh",
+        "soundRu": "эль ду-ра́с-но"
+      },
+      "rio": {
+        "text": "el durazno",
+        "ipa": "/el duˈɾas.no/",
+        "soundEn": "el doo-RAHS-noh",
+        "soundRu": "эль ду-ра́с-но"
+      },
+      "cl": {
+        "text": "el durazno",
+        "ipa": "/el duˈɾas.no/",
+        "soundEn": "el doo-RAHS-noh",
+        "soundRu": "эль ду-ра́с-но"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/melocoton.es.mp3",
+      "mx": "audio/es/words/melocoton.mx.mp3",
+      "car": "audio/es/words/melocoton.car.mp3",
+      "and": "audio/es/words/melocoton.and.mp3",
+      "rio": "audio/es/words/melocoton.rio.mp3",
+      "cl": "audio/es/words/melocoton.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "fresa",
+    "gender": "f",
+    "en": "Strawberry",
+    "ru": "Клубника",
+    "context": "В Аргентине, Уругвае и Чили — {{la frutilla|ла фру-ти́-я|клубника}}; в остальных странах — {{la fresa|ла фрэ́-са|клубника}}.",
+    "categories": [
+      "food-fruit",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "la fresa",
+        "ipa": "/la ˈfɾe.sa/",
+        "soundEn": "lah FREH-sah",
+        "soundRu": "ла фрэ́-са"
+      },
+      "mx": {
+        "text": "la fresa",
+        "ipa": "/la ˈfɾe.sa/",
+        "soundEn": "lah FREH-sah",
+        "soundRu": "ла фрэ́-са"
+      },
+      "car": {
+        "text": "la fresa",
+        "ipa": "/la ˈfɾe.sa/",
+        "soundEn": "lah FREH-sah",
+        "soundRu": "ла фрэ́-са"
+      },
+      "and": {
+        "text": "la fresa",
+        "ipa": "/la ˈfɾe.sa/",
+        "soundEn": "lah FREH-sah",
+        "soundRu": "ла фрэ́-са"
+      },
+      "rio": {
+        "text": "la frutilla",
+        "ipa": "/la fɾuˈti.ʃa/",
+        "soundEn": "lah froo-TEE-shah",
+        "soundRu": "ла фру-ти́-ша"
+      },
+      "cl": {
+        "text": "la frutilla",
+        "ipa": "/la fɾuˈti.ʝa/",
+        "soundEn": "lah froo-TEE-yah",
+        "soundRu": "ла фру-ти́-я"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/fresa.es.mp3",
+      "mx": "audio/es/words/fresa.mx.mp3",
+      "car": "audio/es/words/fresa.car.mp3",
+      "and": "audio/es/words/fresa.and.mp3",
+      "rio": "audio/es/words/fresa.rio.mp3",
+      "cl": "audio/es/words/fresa.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "В Эквадоре и Боливии тоже говорят {{frutilla|фру-ти́-я|клубника}}; в карточке для андского варианта дано колумбийское {{fresa|фрэ́-са|клубника}}."
+  },
+  {
+    "id": "platano",
+    "en": "Banana",
+    "ru": "Банан",
+    "context": "В Испании, Мексике, на Кубе и в Чили — {{el plátano|эль пла́-та-но|банан}}, в Колумбии — {{el banano|эль ба-на́-но|банан}}, в Аргентине и Уругвае — {{la banana|ла ба-на́-на|банан}}. В Пуэрто-Рико и Доминиканской Республике — {{el guineo|эль ги-нэ́-о|банан}}. В Латинской Америке {{plátano|пла́-та-но|банан}} часто значит и большой банан для жарки (плантайн).",
+    "categories": [
+      "food-fruit",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "el plátano",
+        "ipa": "/el ˈpla.ta.no/",
+        "soundEn": "el PLAH-tah-noh",
+        "soundRu": "эль пла́-та-но"
+      },
+      "mx": {
+        "text": "el plátano",
+        "ipa": "/el ˈpla.ta.no/",
+        "soundEn": "el PLAH-tah-noh",
+        "soundRu": "эль пла́-та-но"
+      },
+      "car": {
+        "text": "el plátano",
+        "ipa": "/el ˈpla.ta.no/",
+        "soundEn": "el PLAH-tah-noh",
+        "soundRu": "эль пла́-та-но"
+      },
+      "and": {
+        "text": "el banano",
+        "ipa": "/el βaˈna.no/",
+        "soundEn": "el bah-NAH-noh",
+        "soundRu": "эль ба-на́-но"
+      },
+      "rio": {
+        "text": "la banana",
+        "ipa": "/la βaˈna.na/",
+        "soundEn": "lah bah-NAH-nah",
+        "soundRu": "ла ба-на́-на"
+      },
+      "cl": {
+        "text": "el plátano",
+        "ipa": "/el ˈpla.ta.no/",
+        "soundEn": "el PLAH-tah-noh",
+        "soundRu": "эль пла́-та-но"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/platano.es.mp3",
+      "mx": "audio/es/words/platano.mx.mp3",
+      "car": "audio/es/words/platano.car.mp3",
+      "and": "audio/es/words/platano.and.mp3",
+      "rio": "audio/es/words/platano.rio.mp3",
+      "cl": "audio/es/words/platano.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "В Перу говорят {{plátano|пла́-та-но|банан}}, а в карточке для андского варианта дано колумбийское {{banano|ба-на́-но|банан}}."
+  },
+  {
+    "id": "pina",
+    "en": "Pineapple",
+    "ru": "Ананас",
+    "context": "В Аргентине и Уругвае — {{el ananá|эль а-на-на́|ананас}}, в остальных странах — {{la piña|ла пи́-нья|ананас}}.",
+    "categories": [
+      "food-fruit",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "la piña",
+        "ipa": "/la ˈpi.ɲa/",
+        "soundEn": "lah PEE-nyah",
+        "soundRu": "ла пи́-нья"
+      },
+      "mx": {
+        "text": "la piña",
+        "ipa": "/la ˈpi.ɲa/",
+        "soundEn": "lah PEE-nyah",
+        "soundRu": "ла пи́-нья"
+      },
+      "car": {
+        "text": "la piña",
+        "ipa": "/la ˈpi.ɲa/",
+        "soundEn": "lah PEE-nyah",
+        "soundRu": "ла пи́-нья"
+      },
+      "and": {
+        "text": "la piña",
+        "ipa": "/la ˈpi.ɲa/",
+        "soundEn": "lah PEE-nyah",
+        "soundRu": "ла пи́-нья"
+      },
+      "rio": {
+        "text": "el ananá",
+        "ipa": "/el a.naˈna/",
+        "soundEn": "el ah-nah-NAH",
+        "soundRu": "эль а-на-на́"
+      },
+      "cl": {
+        "text": "la piña",
+        "ipa": "/la ˈpi.ɲa/",
+        "soundEn": "lah PEE-nyah",
+        "soundRu": "ла пи́-нья"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/pina.es.mp3",
+      "mx": "audio/es/words/pina.mx.mp3",
+      "car": "audio/es/words/pina.car.mp3",
+      "and": "audio/es/words/pina.and.mp3",
+      "rio": "audio/es/words/pina.rio.mp3",
+      "cl": "audio/es/words/pina.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "aguacate",
+    "en": "Avocado",
+    "ru": "Авокадо",
+    "context": "В Аргентине, Уругвае, Чили, а также в Перу и Боливии — {{la palta|ла па́ль-та|авокадо}}; в Испании, Мексике, на Карибах и в Колумбии — {{el aguacate|эль а-гуа-ка́-тэ|авокадо}} (из языка ацтеков).",
+    "categories": [
+      "food-fruit",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "el aguacate",
+        "ipa": "/el a.ɣwaˈka.te/",
+        "soundEn": "el ah-gwah-KAH-teh",
+        "soundRu": "эль а-гуа-ка́-тэ"
+      },
+      "mx": {
+        "text": "el aguacate",
+        "ipa": "/el a.ɣwaˈka.te/",
+        "soundEn": "el ah-gwah-KAH-teh",
+        "soundRu": "эль а-гуа-ка́-тэ"
+      },
+      "car": {
+        "text": "el aguacate",
+        "ipa": "/el a.ɣwaˈka.te/",
+        "soundEn": "el ah-gwah-KAH-teh",
+        "soundRu": "эль а-гуа-ка́-тэ"
+      },
+      "and": {
+        "text": "el aguacate",
+        "ipa": "/el a.ɣwaˈka.te/",
+        "soundEn": "el ah-gwah-KAH-teh",
+        "soundRu": "эль а-гуа-ка́-тэ"
+      },
+      "rio": {
+        "text": "la palta",
+        "ipa": "/la ˈpal.ta/",
+        "soundEn": "lah PAHL-tah",
+        "soundRu": "ла па́ль-та"
+      },
+      "cl": {
+        "text": "la palta",
+        "ipa": "/la ˈpal.ta/",
+        "soundEn": "lah PAHL-tah",
+        "soundRu": "ла па́ль-та"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/aguacate.es.mp3",
+      "mx": "audio/es/words/aguacate.mx.mp3",
+      "car": "audio/es/words/aguacate.car.mp3",
+      "and": "audio/es/words/aguacate.and.mp3",
+      "rio": "audio/es/words/aguacate.rio.mp3",
+      "cl": "audio/es/words/aguacate.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pomelo",
+    "en": "Grapefruit",
+    "ru": "Грейпфрут",
+    "context": "В Испании, Аргентине, Уругвае и Чили — {{el pomelo|эль по-мэ́-ло|грейпфрут}}, в Мексике, на Карибах и в Колумбии — {{la toronja|ла то-ро́н-ха|грейпфрут}}.",
+    "categories": [
+      "food-fruit",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "el pomelo",
+        "ipa": "/el poˈme.lo/",
+        "soundEn": "el poh-MEH-loh",
+        "soundRu": "эль по-мэ́-ло"
+      },
+      "mx": {
+        "text": "la toronja",
+        "ipa": "/la toˈɾoŋ.xa/",
+        "soundEn": "lah toh-ROHN-hah",
+        "soundRu": "ла то-ро́н-ха"
+      },
+      "car": {
+        "text": "la toronja",
+        "ipa": "/la toˈɾon.ha/",
+        "soundEn": "lah toh-ROHN-hah",
+        "soundRu": "ла то-ро́н-ха"
+      },
+      "and": {
+        "text": "la toronja",
+        "ipa": "/la toˈɾoŋ.xa/",
+        "soundEn": "lah toh-ROHN-hah",
+        "soundRu": "ла то-ро́н-ха"
+      },
+      "rio": {
+        "text": "el pomelo",
+        "ipa": "/el poˈme.lo/",
+        "soundEn": "el poh-MEH-loh",
+        "soundRu": "эль по-мэ́-ло"
+      },
+      "cl": {
+        "text": "el pomelo",
+        "ipa": "/el poˈme.lo/",
+        "soundEn": "el poh-MEH-loh",
+        "soundRu": "эль по-мэ́-ло"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/pomelo.es.mp3",
+      "mx": "audio/es/words/pomelo.mx.mp3",
+      "car": "audio/es/words/pomelo.car.mp3",
+      "and": "audio/es/words/pomelo.and.mp3",
+      "rio": "audio/es/words/pomelo.rio.mp3",
+      "cl": "audio/es/words/pomelo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "verduras",
+    "text": "las verduras",
+    "gender": "f",
+    "en": "Vegetables",
+    "ru": "Овощи",
+    "ipa": "/las βeɾˈðu.ɾas/",
+    "soundEn": "lahs behr-DOO-rahs",
+    "soundRu": "лас бэр-ду́-рас",
+    "context": "Во множественном числе. Также говорят {{los vegetales|лос бэ-хэ-та́-лес|овощи}}. Внимание: {{las legumbres|лас ле-гу́м-брэс|бобовые}} — это бобовые (фасоль, чечевица, нут).",
+    "categories": [
+      "food-vegetables"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/lah βeɾˈðu.ɾah/",
+        "soundEn": "lah behr-DOO-rah",
+        "soundRu": "лах бэр-ду́-рах"
+      },
+      "cl": {
+        "ipa": "/lah βeɾˈðu.ɾah/",
+        "soundEn": "lah behr-DOO-rah",
+        "soundRu": "лах бэр-ду́-рах"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/verduras.es.mp3",
+      "mx": "audio/es/words/verduras.mx.mp3",
+      "car": "audio/es/words/verduras.car.mp3",
+      "and": "audio/es/words/verduras.and.mp3",
+      "rio": "audio/es/words/verduras.rio.mp3",
+      "cl": "audio/es/words/verduras.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "papa",
+    "gender": "f",
+    "en": "Potato",
+    "ru": "Картофель",
+    "context": "В Испании — {{la patata|ла па-та́-та|картофель}}, во всей Латинской Америке — {{la papa|ла па́-па|картофель}} (слово из языка кечуа). Не путать с {{el Papa|эль па́-па|Папа Римский}} — Папа Римский. Картофель фри — {{las papas fritas|лас па́-пас фри́-тас|картофель фри}}, в Испании {{las patatas fritas|лас па-та́-тас фри́-тас|картофель фри}}.",
+    "categories": [
+      "food-vegetables",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "la patata",
+        "ipa": "/la paˈta.ta/",
+        "soundEn": "lah pah-TAH-tah",
+        "soundRu": "ла па-та́-та"
+      },
+      "mx": {
+        "text": "la papa",
+        "ipa": "/la ˈpa.pa/",
+        "soundEn": "lah PAH-pah",
+        "soundRu": "ла па́-па"
+      },
+      "car": {
+        "text": "la papa",
+        "ipa": "/la ˈpa.pa/",
+        "soundEn": "lah PAH-pah",
+        "soundRu": "ла па́-па"
+      },
+      "and": {
+        "text": "la papa",
+        "ipa": "/la ˈpa.pa/",
+        "soundEn": "lah PAH-pah",
+        "soundRu": "ла па́-па"
+      },
+      "rio": {
+        "text": "la papa",
+        "ipa": "/la ˈpa.pa/",
+        "soundEn": "lah PAH-pah",
+        "soundRu": "ла па́-па"
+      },
+      "cl": {
+        "text": "la papa",
+        "ipa": "/la ˈpa.pa/",
+        "soundEn": "lah PAH-pah",
+        "soundRu": "ла па́-па"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/papa.es.mp3",
+      "mx": "audio/es/words/papa.mx.mp3",
+      "car": "audio/es/words/papa.car.mp3",
+      "and": "audio/es/words/papa.and.mp3",
+      "rio": "audio/es/words/papa.rio.mp3",
+      "cl": "audio/es/words/papa.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tomate",
+    "gender": "m",
+    "en": "Tomato",
+    "ru": "Помидор",
+    "context": "В центральной Мексике красный помидор — {{el jitomate|эль хи-то-ма́-тэ|помидор}}, а {{el tomate|эль то-ма́-тэ|томатильо}} там — зелёный томатильо для соусов.",
+    "categories": [
+      "food-vegetables",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "el tomate",
+        "ipa": "/el toˈma.te/",
+        "soundEn": "el toh-MAH-teh",
+        "soundRu": "эль то-ма́-тэ"
+      },
+      "mx": {
+        "text": "el jitomate",
+        "ipa": "/el xi.toˈma.te/",
+        "soundEn": "el hee-toh-MAH-teh",
+        "soundRu": "эль хи-то-ма́-тэ"
+      },
+      "car": {
+        "text": "el tomate",
+        "ipa": "/el toˈma.te/",
+        "soundEn": "el toh-MAH-teh",
+        "soundRu": "эль то-ма́-тэ"
+      },
+      "and": {
+        "text": "el tomate",
+        "ipa": "/el toˈma.te/",
+        "soundEn": "el toh-MAH-teh",
+        "soundRu": "эль то-ма́-тэ"
+      },
+      "rio": {
+        "text": "el tomate",
+        "ipa": "/el toˈma.te/",
+        "soundEn": "el toh-MAH-teh",
+        "soundRu": "эль то-ма́-тэ"
+      },
+      "cl": {
+        "text": "el tomate",
+        "ipa": "/el toˈma.te/",
+        "soundEn": "el toh-MAH-teh",
+        "soundRu": "эль то-ма́-тэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/tomate.es.mp3",
+      "mx": "audio/es/words/tomate.mx.mp3",
+      "car": "audio/es/words/tomate.car.mp3",
+      "and": "audio/es/words/tomate.and.mp3",
+      "rio": "audio/es/words/tomate.rio.mp3",
+      "cl": "audio/es/words/tomate.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pepino",
+    "text": "el pepino",
+    "gender": "m",
+    "en": "Cucumber",
+    "ru": "Огурец",
+    "ipa": "/el peˈpi.no/",
+    "soundEn": "el peh-PEE-noh",
+    "soundRu": "эль пэ-пи́-но",
+    "context": "{{Me importa un pepino|мэ им-по́р-та ун пэ-пи́-но|мне всё равно}} — «мне всё равно» (дословно «мне важно как огурец»).",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": {
+      "es": "audio/es/words/pepino.es.mp3",
+      "mx": "audio/es/words/pepino.mx.mp3",
+      "car": "audio/es/words/pepino.car.mp3",
+      "and": "audio/es/words/pepino.and.mp3",
+      "rio": "audio/es/words/pepino.rio.mp3",
+      "cl": "audio/es/words/pepino.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cebolla",
+    "text": "la cebolla",
+    "gender": "f",
+    "en": "Onion",
+    "ru": "Лук (репчатый)",
+    "ipa": "/la seˈβo.ʝa/",
+    "soundEn": "lah seh-BOH-yah",
+    "soundRu": "ла сэ-бо́-я",
+    "categories": [
+      "food-vegetables"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/la θeˈβo.ʝa/",
+        "soundEn": "lah theh-BOH-yah",
+        "soundRu": "ла θэ-бо́-я"
+      },
+      "rio": {
+        "ipa": "/la seˈβo.ʃa/",
+        "soundEn": "lah seh-BOH-shah",
+        "soundRu": "ла сэ-бо́-ша"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cebolla.es.mp3",
+      "mx": "audio/es/words/cebolla.mx.mp3",
+      "car": "audio/es/words/cebolla.car.mp3",
+      "and": "audio/es/words/cebolla.and.mp3",
+      "rio": "audio/es/words/cebolla.rio.mp3",
+      "cl": "audio/es/words/cebolla.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ajo",
+    "text": "el ajo",
+    "gender": "m",
+    "en": "Garlic",
+    "ru": "Чеснок",
+    "ipa": "/el ˈa.xo/",
+    "soundEn": "el AH-hoh",
+    "soundRu": "эль а́-хо",
+    "context": "{{j|х}} — «х». Чесночный соус-майонез — {{el alioli|эль а-льо́-ли|алиоли}} (Испания).",
+    "categories": [
+      "food-vegetables"
+    ],
+    "variants": {
+      "es": {
+        "soundEn": "el AH-khoh"
+      },
+      "car": {
+        "ipa": "/el ˈa.ho/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/ajo.es.mp3",
+      "mx": "audio/es/words/ajo.mx.mp3",
+      "car": "audio/es/words/ajo.car.mp3",
+      "and": "audio/es/words/ajo.and.mp3",
+      "rio": "audio/es/words/ajo.rio.mp3",
+      "cl": "audio/es/words/ajo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zanahoria",
+    "text": "la zanahoria",
+    "gender": "f",
+    "en": "Carrot",
+    "ru": "Морковь",
+    "ipa": "/la sa.naˈo.ɾja/",
+    "soundEn": "lah sah-nah-OH-ryah",
+    "soundRu": "ла са-на-о́-рья",
+    "categories": [
+      "food-vegetables"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/la θa.naˈo.ɾja/",
+        "soundEn": "lah thah-nah-OH-ryah",
+        "soundRu": "ла θа-на-о́-рья"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/zanahoria.es.mp3",
+      "mx": "audio/es/words/zanahoria.mx.mp3",
+      "car": "audio/es/words/zanahoria.car.mp3",
+      "and": "audio/es/words/zanahoria.and.mp3",
+      "rio": "audio/es/words/zanahoria.rio.mp3",
+      "cl": "audio/es/words/zanahoria.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "lechuga",
+    "text": "la lechuga",
+    "gender": "f",
+    "en": "Lettuce",
+    "ru": "Салат (листья)",
+    "ipa": "/la leˈtʃu.ɣa/",
+    "soundEn": "lah leh-CHOO-gah",
+    "soundRu": "ла ле-чу́-га",
+    "context": "Салат как блюдо — {{la ensalada|ла эн-са-ла́-да|салат (блюдо)}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": {
+      "es": "audio/es/words/lechuga.es.mp3",
+      "mx": "audio/es/words/lechuga.mx.mp3",
+      "car": "audio/es/words/lechuga.car.mp3",
+      "and": "audio/es/words/lechuga.and.mp3",
+      "rio": "audio/es/words/lechuga.rio.mp3",
+      "cl": "audio/es/words/lechuga.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "maiz",
+    "gender": "m",
+    "en": "Corn (sweetcorn)",
+    "ru": "Кукуруза",
+    "context": "Сама кукуруза как растение и зерно везде {{el maíz|эль ма-и́с|кукуруза}}. Початок молодой кукурузы: в Мексике — {{el elote|эль э-ло́-тэ|початок кукурузы}}, в Аргентине, Чили, Перу — {{el choclo|эль чо́-кло|початок кукурузы}}, в Колумбии — {{la mazorca|ла ма-со́р-ка|початок}}.",
+    "categories": [
+      "food-vegetables",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "el maíz",
+        "ipa": "/el maˈiθ/",
+        "soundEn": "el mah-EETH",
+        "soundRu": "эль ма-и́θ"
+      },
+      "mx": {
+        "text": "el elote",
+        "ipa": "/el eˈlo.te/",
+        "soundEn": "el eh-LOH-teh",
+        "soundRu": "эль э-ло́-тэ"
+      },
+      "car": {
+        "text": "el maíz",
+        "ipa": "/el maˈis/",
+        "soundEn": "el mah-EES",
+        "soundRu": "эль ма-и́с"
+      },
+      "and": {
+        "text": "el maíz",
+        "ipa": "/el maˈis/",
+        "soundEn": "el mah-EES",
+        "soundRu": "эль ма-и́с"
+      },
+      "rio": {
+        "text": "el choclo",
+        "ipa": "/el ˈtʃo.klo/",
+        "soundEn": "el CHOH-kloh",
+        "soundRu": "эль чо́-кло"
+      },
+      "cl": {
+        "text": "el choclo",
+        "ipa": "/el ˈtʃo.klo/",
+        "soundEn": "el CHOH-kloh",
+        "soundRu": "эль чо́-кло"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/maiz.es.mp3",
+      "mx": "audio/es/words/maiz.mx.mp3",
+      "car": "audio/es/words/maiz.car.mp3",
+      "and": "audio/es/words/maiz.and.mp3",
+      "rio": "audio/es/words/maiz.rio.mp3",
+      "cl": "audio/es/words/maiz.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "Для андского варианта дано общее {{el maíz|эль ма-и́с|кукуруза}}: в Перу и Эквадоре чаще {{choclo|чо́-кло|початок}}, в Колумбии {{mazorca|ма-со́р-ка|початок}}."
+  },
+  {
+    "id": "frijoles",
+    "en": "Beans",
+    "ru": "Фасоль",
+    "context": "В Испании — {{las alubias|лас а-лу́-бьяс|фасоль}} или {{las judías|лас ху-ди́-ас|фасоль}}, в Мексике и на Карибах — {{los frijoles|лос фри-хо́-лес|фасоль}} (в Колумбии пишут {{fríjoles|фри́-хо-лес|фасоль}}, с ударением на первый слог), в Аргентине, Уругвае и Чили — {{los porotos|лос по-ро́-тос|фасоль}}. В Пуэрто-Рико — {{las habichuelas|лас а-би-чуэ́-лас|фасоль}}.",
+    "categories": [
+      "food-vegetables",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "las alubias",
+        "ipa": "/las aˈlu.βjas/",
+        "soundEn": "lahs ah-LOO-byahs",
+        "soundRu": "лас а-лу́-бьяс"
+      },
+      "mx": {
+        "text": "los frijoles",
+        "ipa": "/los fɾiˈxo.les/",
+        "soundEn": "lohs free-HOH-les",
+        "soundRu": "лос фри-хо́-лес"
+      },
+      "car": {
+        "text": "los frijoles",
+        "ipa": "/loh fɾiˈho.leh/",
+        "soundEn": "loh free-HOH-leh",
+        "soundRu": "лох фри-хо́-лех"
+      },
+      "and": {
+        "text": "los fríjoles",
+        "ipa": "/los ˈfɾi.xo.les/",
+        "soundEn": "lohs FREE-hoh-les",
+        "soundRu": "лос фри́-хо-лес"
+      },
+      "rio": {
+        "text": "los porotos",
+        "ipa": "/los poˈɾo.tos/",
+        "soundEn": "lohs poh-ROH-tohs",
+        "soundRu": "лос по-ро́-тос"
+      },
+      "cl": {
+        "text": "los porotos",
+        "ipa": "/loh poˈɾo.toh/",
+        "soundEn": "loh poh-ROH-toh",
+        "soundRu": "лох по-ро́-тох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/frijoles.es.mp3",
+      "mx": "audio/es/words/frijoles.mx.mp3",
+      "car": "audio/es/words/frijoles.car.mp3",
+      "and": "audio/es/words/frijoles.and.mp3",
+      "rio": "audio/es/words/frijoles.rio.mp3",
+      "cl": "audio/es/words/frijoles.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "Проверить ударение колумбийского {{fríjoles|фри́-хо-лес|фасоль}} и испанский выбор между {{alubias|а-лу́-бьяс|фасоль}} и {{judías|ху-ди́-ас|фасоль}}."
+  },
+  {
+    "id": "pimiento",
+    "gender": "m",
+    "en": "Bell pepper",
+    "ru": "Сладкий перец",
+    "context": "Сладкий перец называют по-разному: в Испании {{el pimiento|эль пи-мье́н-то|перец}}, в Мексике {{el pimiento morrón|эль пи-мье́н-то мо-рро́н|сладкий перец}}, на Кубе {{el ají|эль а-хи́|перец}}, в Колумбии и Чили {{el pimentón|эль пи-мэн-то́н|сладкий перец}}, в Аргентине {{el morrón|эль мо-рро́н|сладкий перец}}. В Испании {{el pimentón|эль пи-мэн-то́н|паприка}} — молотая паприка.",
+    "categories": [
+      "food-vegetables",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "el pimiento",
+        "ipa": "/el piˈmjen.to/",
+        "soundEn": "el pee-MYEN-toh",
+        "soundRu": "эль пи-мье́н-то"
+      },
+      "mx": {
+        "text": "el pimiento morrón",
+        "ipa": "/el piˈmjen.to moˈron/",
+        "soundEn": "el pee-MYEN-toh moh-RROHN",
+        "soundRu": "эль пи-мье́н-то мо-рро́н"
+      },
+      "car": {
+        "text": "el ají",
+        "ipa": "/el aˈhi/",
+        "soundEn": "el ah-HEE",
+        "soundRu": "эль а-хи́"
+      },
+      "and": {
+        "text": "el pimentón",
+        "ipa": "/el pi.menˈton/",
+        "soundEn": "el pee-men-TOHN",
+        "soundRu": "эль пи-мэн-то́н"
+      },
+      "rio": {
+        "text": "el morrón",
+        "ipa": "/el moˈron/",
+        "soundEn": "el moh-RROHN",
+        "soundRu": "эль мо-рро́н"
+      },
+      "cl": {
+        "text": "el pimentón",
+        "ipa": "/el pi.menˈton/",
+        "soundEn": "el pee-men-TOHN",
+        "soundRu": "эль пи-мэн-то́н"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/pimiento.es.mp3",
+      "mx": "audio/es/words/pimiento.mx.mp3",
+      "car": "audio/es/words/pimiento.car.mp3",
+      "and": "audio/es/words/pimiento.and.mp3",
+      "rio": "audio/es/words/pimiento.rio.mp3",
+      "cl": "audio/es/words/pimiento.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "Самая неуверенная карточка в колоде: названия сладкого перца сильно различаются внутри регионов — проверить каждое."
+  },
+  {
+    "id": "chile",
+    "en": "Chili pepper",
+    "ru": "Острый перец",
+    "context": "В Мексике — {{el chile|эль чи́-ле|острый перец}} (сотни сортов), в Южной Америке — {{el ají|эль а-хи́|острый перец}}, в Испании — {{la guindilla|ла гин-ди́-я|острый перец}}. «Острый» — {{picante|пи-ка́н-тэ|острый}}: {{¿Pica?|пи́-ка|острое?}}",
+    "categories": [
+      "food-vegetables",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "la guindilla",
+        "ipa": "/la ɣinˈdi.ʝa/",
+        "soundEn": "lah geen-DEE-yah",
+        "soundRu": "ла гин-ди́-я"
+      },
+      "mx": {
+        "text": "el chile",
+        "ipa": "/el ˈtʃi.le/",
+        "soundEn": "el CHEE-leh",
+        "soundRu": "эль чи́-ле"
+      },
+      "car": {
+        "text": "el ají picante",
+        "ipa": "/el aˈhi piˈkan.te/",
+        "soundEn": "el ah-HEE pee-KAHN-teh",
+        "soundRu": "эль а-хи́ пи-ка́н-тэ"
+      },
+      "and": {
+        "text": "el ají",
+        "ipa": "/el aˈxi/",
+        "soundEn": "el ah-HEE",
+        "soundRu": "эль а-хи́"
+      },
+      "rio": {
+        "text": "el ají",
+        "ipa": "/el aˈxi/",
+        "soundEn": "el ah-HEE",
+        "soundRu": "эль а-хи́"
+      },
+      "cl": {
+        "text": "el ají",
+        "ipa": "/el aˈxi/",
+        "soundEn": "el ah-HEE",
+        "soundRu": "эль а-хи́"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/chile.es.mp3",
+      "mx": "audio/es/words/chile.mx.mp3",
+      "car": "audio/es/words/chile.car.mp3",
+      "and": "audio/es/words/chile.and.mp3",
+      "rio": "audio/es/words/chile.rio.mp3",
+      "cl": "audio/es/words/chile.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "berenjena",
+    "text": "la berenjena",
+    "gender": "f",
+    "en": "Eggplant (aubergine)",
+    "ru": "Баклажан",
+    "ipa": "/la βe.ɾeŋˈxe.na/",
+    "soundEn": "lah beh-ren-HEH-nah",
+    "soundRu": "ла бэ-рэн-хэ́-на",
+    "categories": [
+      "food-vegetables"
+    ],
+    "variants": {
+      "es": {
+        "soundEn": "lah beh-ren-KHEH-nah"
+      },
+      "car": {
+        "ipa": "/la βe.ɾenˈhe.na/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/berenjena.es.mp3",
+      "mx": "audio/es/words/berenjena.mx.mp3",
+      "car": "audio/es/words/berenjena.car.mp3",
+      "and": "audio/es/words/berenjena.and.mp3",
+      "rio": "audio/es/words/berenjena.rio.mp3",
+      "cl": "audio/es/words/berenjena.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pan",
+    "text": "el pan",
+    "gender": "m",
+    "en": "Bread",
+    "ru": "Хлеб",
+    "ipa": "/el pan/",
+    "soundEn": "el pahn",
+    "soundRu": "эль пан",
+    "context": "Булочная — {{la panadería|ла па-на-дэ-ри́-а|булочная}}. В Испании длинный хлеб — {{la barra de pan|ла ба́-рра дэ пан|батон}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": {
+      "es": "audio/es/words/pan.es.mp3",
+      "mx": "audio/es/words/pan.mx.mp3",
+      "car": "audio/es/words/pan.car.mp3",
+      "and": "audio/es/words/pan.and.mp3",
+      "rio": "audio/es/words/pan.rio.mp3",
+      "cl": "audio/es/words/pan.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mantequilla",
+    "gender": "f",
+    "en": "Butter",
+    "ru": "Сливочное масло",
+    "context": "В Аргентине и Уругвае — {{la manteca|ла ман-тэ́-ка|сливочное масло}}; в других странах {{la manteca|ла ман-тэ́-ка|смалец}} — это смалец (свиной жир).",
+    "categories": [
+      "food-basics",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "la mantequilla",
+        "ipa": "/la man.teˈki.ʝa/",
+        "soundEn": "lah mahn-teh-KEE-yah",
+        "soundRu": "ла ман-тэ-ки́-я"
+      },
+      "mx": {
+        "text": "la mantequilla",
+        "ipa": "/la man.teˈki.ʝa/",
+        "soundEn": "lah mahn-teh-KEE-yah",
+        "soundRu": "ла ман-тэ-ки́-я"
+      },
+      "car": {
+        "text": "la mantequilla",
+        "ipa": "/la man.teˈki.ʝa/",
+        "soundEn": "lah mahn-teh-KEE-yah",
+        "soundRu": "ла ман-тэ-ки́-я"
+      },
+      "and": {
+        "text": "la mantequilla",
+        "ipa": "/la man.teˈki.ʝa/",
+        "soundEn": "lah mahn-teh-KEE-yah",
+        "soundRu": "ла ман-тэ-ки́-я"
+      },
+      "rio": {
+        "text": "la manteca",
+        "ipa": "/la manˈte.ka/",
+        "soundEn": "lah mahn-TEH-kah",
+        "soundRu": "ла ман-тэ́-ка"
+      },
+      "cl": {
+        "text": "la mantequilla",
+        "ipa": "/la man.teˈki.ʝa/",
+        "soundEn": "lah mahn-teh-KEE-yah",
+        "soundRu": "ла ман-тэ-ки́-я"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/mantequilla.es.mp3",
+      "mx": "audio/es/words/mantequilla.mx.mp3",
+      "car": "audio/es/words/mantequilla.car.mp3",
+      "and": "audio/es/words/mantequilla.and.mp3",
+      "rio": "audio/es/words/mantequilla.rio.mp3",
+      "cl": "audio/es/words/mantequilla.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "queso",
+    "text": "el queso",
+    "gender": "m",
+    "en": "Cheese",
+    "ru": "Сыр",
+    "ipa": "/el ˈke.so/",
+    "soundEn": "el KEH-soh",
+    "soundRu": "эль кэ́-со",
+    "context": "{{qu|к}} читается как «к», {{u|—}} немая.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": {
+      "es": "audio/es/words/queso.es.mp3",
+      "mx": "audio/es/words/queso.mx.mp3",
+      "car": "audio/es/words/queso.car.mp3",
+      "and": "audio/es/words/queso.and.mp3",
+      "rio": "audio/es/words/queso.rio.mp3",
+      "cl": "audio/es/words/queso.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "huevo",
+    "text": "el huevo",
+    "gender": "m",
+    "en": "Egg",
+    "ru": "Яйцо",
+    "ipa": "/el ˈwe.βo/",
+    "soundEn": "el WEH-boh",
+    "soundRu": "эль уэ́-бо",
+    "context": "{{h|—}} немая. Яичница — {{los huevos fritos|лос уэ́-бос фри́-тос|яичница}}, омлет — {{la tortilla|ла тор-ти́-я|омлет}} (но в Мексике {{la tortilla|ла тор-ти́-я|лепёшка}} — кукурузная лепёшка). В Мексике во множественном числе у слова есть и грубое значение, поэтому иногда говорят {{los blanquillos|лос блан-ки́-йос|яйца}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": {
+      "es": "audio/es/words/huevo.es.mp3",
+      "mx": "audio/es/words/huevo.mx.mp3",
+      "car": "audio/es/words/huevo.car.mp3",
+      "and": "audio/es/words/huevo.and.mp3",
+      "rio": "audio/es/words/huevo.rio.mp3",
+      "cl": "audio/es/words/huevo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sal",
+    "text": "la sal",
+    "gender": "f",
+    "en": "Salt",
+    "ru": "Соль",
+    "ipa": "/la sal/",
+    "soundEn": "lah sahl",
+    "soundRu": "ла саль",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": {
+      "es": "audio/es/words/sal.es.mp3",
+      "mx": "audio/es/words/sal.mx.mp3",
+      "car": "audio/es/words/sal.car.mp3",
+      "and": "audio/es/words/sal.and.mp3",
+      "rio": "audio/es/words/sal.rio.mp3",
+      "cl": "audio/es/words/sal.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "azucar",
+    "text": "el azúcar",
+    "gender": "m",
+    "en": "Sugar",
+    "ru": "Сахар",
+    "ipa": "/el aˈsu.kaɾ/",
+    "soundEn": "el ah-SOO-kahr",
+    "soundRu": "эль а-су́-кар",
+    "context": "Ударение на {{zú|су́}}. Без сахара — {{sin azúcar|син а-су́-кар|без сахара}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/el aˈθu.kaɾ/",
+        "soundEn": "el ah-THOO-kahr",
+        "soundRu": "эль а-θу́-кар"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/azucar.es.mp3",
+      "mx": "audio/es/words/azucar.mx.mp3",
+      "car": "audio/es/words/azucar.car.mp3",
+      "and": "audio/es/words/azucar.and.mp3",
+      "rio": "audio/es/words/azucar.rio.mp3",
+      "cl": "audio/es/words/azucar.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pimienta",
+    "text": "la pimienta",
+    "gender": "f",
+    "en": "Black pepper",
+    "ru": "Чёрный перец",
+    "ipa": "/la piˈmjen.ta/",
+    "soundEn": "lah pee-MYEN-tah",
+    "soundRu": "ла пи-мье́н-та",
+    "context": "Пряность. Овощ (сладкий перец) — другое слово, см. {{el pimiento|эль пи-мье́н-то|перец}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": {
+      "es": "audio/es/words/pimienta.es.mp3",
+      "mx": "audio/es/words/pimienta.mx.mp3",
+      "car": "audio/es/words/pimienta.car.mp3",
+      "and": "audio/es/words/pimienta.and.mp3",
+      "rio": "audio/es/words/pimienta.rio.mp3",
+      "cl": "audio/es/words/pimienta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "arroz",
+    "text": "el arroz",
+    "gender": "m",
+    "en": "Rice",
+    "ru": "Рис",
+    "ipa": "/el aˈros/",
+    "soundEn": "el ah-RROHS",
+    "soundRu": "эль а-рро́с",
+    "context": "{{rr|рр}} — раскатистое «р». Рис с курицей — {{arroz con pollo|а-рро́с кон по́-йо|рис с курицей}}, блюдо всей Латинской Америки.",
+    "categories": [
+      "food-basics"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/el aˈroθ/",
+        "soundEn": "el ah-RROHTH",
+        "soundRu": "эль а-рро́θ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/arroz.es.mp3",
+      "mx": "audio/es/words/arroz.mx.mp3",
+      "car": "audio/es/words/arroz.car.mp3",
+      "and": "audio/es/words/arroz.and.mp3",
+      "rio": "audio/es/words/arroz.rio.mp3",
+      "cl": "audio/es/words/arroz.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pasta",
+    "text": "la pasta",
+    "gender": "f",
+    "en": "Pasta",
+    "ru": "Макароны",
+    "ipa": "/la ˈpas.ta/",
+    "soundEn": "lah PAHS-tah",
+    "soundRu": "ла па́с-та",
+    "context": "Тонкая вермишель и лапша — {{los fideos|лос фи-дэ́-ос|лапша}}; в Аргентине так называют и всю пасту.",
+    "categories": [
+      "food-basics"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/la ˈpah.ta/",
+        "soundEn": "lah PAH-tah",
+        "soundRu": "ла па́х-та"
+      },
+      "cl": {
+        "ipa": "/la ˈpah.ta/",
+        "soundEn": "lah PAH-tah",
+        "soundRu": "ла па́х-та"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/pasta.es.mp3",
+      "mx": "audio/es/words/pasta.mx.mp3",
+      "car": "audio/es/words/pasta.car.mp3",
+      "and": "audio/es/words/pasta.and.mp3",
+      "rio": "audio/es/words/pasta.rio.mp3",
+      "cl": "audio/es/words/pasta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "harina",
+    "text": "la harina",
+    "gender": "f",
+    "en": "Flour",
+    "ru": "Мука",
+    "ipa": "/la aˈɾi.na/",
+    "soundEn": "lah ah-REE-nah",
+    "soundRu": "ла а-ри́-на",
+    "context": "{{h|—}} немая.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": {
+      "es": "audio/es/words/harina.es.mp3",
+      "mx": "audio/es/words/harina.mx.mp3",
+      "car": "audio/es/words/harina.car.mp3",
+      "and": "audio/es/words/harina.and.mp3",
+      "rio": "audio/es/words/harina.rio.mp3",
+      "cl": "audio/es/words/harina.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "miel",
+    "text": "la miel",
+    "gender": "f",
+    "en": "Honey",
+    "ru": "Мёд",
+    "ipa": "/la mjel/",
+    "soundEn": "lah myel",
+    "soundRu": "ла мьель",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": {
+      "es": "audio/es/words/miel.es.mp3",
+      "mx": "audio/es/words/miel.mx.mp3",
+      "car": "audio/es/words/miel.car.mp3",
+      "and": "audio/es/words/miel.and.mp3",
+      "rio": "audio/es/words/miel.rio.mp3",
+      "cl": "audio/es/words/miel.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "aceite",
+    "text": "el aceite",
+    "gender": "m",
+    "en": "Oil (cooking oil)",
+    "ru": "Растительное масло",
+    "ipa": "/el aˈsej.te/",
+    "soundEn": "el ah-SAY-teh",
+    "soundRu": "эль а-сэ́й-тэ",
+    "context": "Оливковое масло — {{el aceite de oliva|эль а-сэ́й-тэ дэ о-ли́-ба|оливковое масло}}. Сливочное — {{la mantequilla|ла ман-тэ-ки́-я|сливочное масло}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/el aˈθej.te/",
+        "soundEn": "el ah-THAY-teh",
+        "soundRu": "эль а-θэ́й-тэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/aceite.es.mp3",
+      "mx": "audio/es/words/aceite.mx.mp3",
+      "car": "audio/es/words/aceite.car.mp3",
+      "and": "audio/es/words/aceite.and.mp3",
+      "rio": "audio/es/words/aceite.rio.mp3",
+      "cl": "audio/es/words/aceite.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nata",
+    "gender": "f",
+    "en": "Cream",
+    "ru": "Сливки",
+    "context": "В Испании — {{la nata|ла на́-та|сливки}}, в Латинской Америке — {{la crema|ла крэ́-ма|сливки}}.",
+    "categories": [
+      "food-basics",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "la nata",
+        "ipa": "/la ˈna.ta/",
+        "soundEn": "lah NAH-tah",
+        "soundRu": "ла на́-та"
+      },
+      "mx": {
+        "text": "la crema",
+        "ipa": "/la ˈkɾe.ma/",
+        "soundEn": "lah KREH-mah",
+        "soundRu": "ла крэ́-ма"
+      },
+      "car": {
+        "text": "la crema",
+        "ipa": "/la ˈkɾe.ma/",
+        "soundEn": "lah KREH-mah",
+        "soundRu": "ла крэ́-ма"
+      },
+      "and": {
+        "text": "la crema",
+        "ipa": "/la ˈkɾe.ma/",
+        "soundEn": "lah KREH-mah",
+        "soundRu": "ла крэ́-ма"
+      },
+      "rio": {
+        "text": "la crema",
+        "ipa": "/la ˈkɾe.ma/",
+        "soundEn": "lah KREH-mah",
+        "soundRu": "ла крэ́-ма"
+      },
+      "cl": {
+        "text": "la crema",
+        "ipa": "/la ˈkɾe.ma/",
+        "soundEn": "lah KREH-mah",
+        "soundRu": "ла крэ́-ма"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/nata.es.mp3",
+      "mx": "audio/es/words/nata.mx.mp3",
+      "car": "audio/es/words/nata.car.mp3",
+      "and": "audio/es/words/nata.and.mp3",
+      "rio": "audio/es/words/nata.rio.mp3",
+      "cl": "audio/es/words/nata.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mermelada",
+    "text": "la mermelada",
+    "gender": "f",
+    "en": "Jam",
+    "ru": "Варенье, джем",
+    "ipa": "/la meɾ.meˈla.ða/",
+    "soundEn": "lah mehr-meh-LAH-dah",
+    "soundRu": "ла мэр-мэ-ла́-да",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": {
+      "es": "audio/es/words/mermelada.es.mp3",
+      "mx": "audio/es/words/mermelada.mx.mp3",
+      "car": "audio/es/words/mermelada.car.mp3",
+      "and": "audio/es/words/mermelada.and.mp3",
+      "rio": "audio/es/words/mermelada.rio.mp3",
+      "cl": "audio/es/words/mermelada.cl.mp3"
+    },
+    "verified": false
   }
 ]
