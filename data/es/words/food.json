@@ -1595,5 +1595,1081 @@
       "cl": "audio/es/words/mermelada.cl.mp3"
     },
     "verified": false
+  },
+  {
+    "id": "carne",
+    "text": "la carne",
+    "gender": "f",
+    "en": "Meat",
+    "ru": "Мясо",
+    "ipa": "/la ˈkaɾ.ne/",
+    "soundEn": "lah KAHR-neh",
+    "soundRu": "ла ка́р-нэ",
+    "context": "В Аргентине и Уругвае {{la carne|ла ка́р-нэ|мясо}} без уточнения — это говядина. Степень прожарки: {{poco hecha|по́-ко э́-ча|с кровью}} (Испания), {{jugoso|ху-го́-со|с кровью}} (Аргентина), {{término medio|тэ́р-ми-но мэ́-дьо|средней прожарки}} (Мексика, Колумбия).",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": {
+      "es": "audio/es/words/carne.es.mp3",
+      "mx": "audio/es/words/carne.mx.mp3",
+      "car": "audio/es/words/carne.car.mp3",
+      "and": "audio/es/words/carne.and.mp3",
+      "rio": "audio/es/words/carne.rio.mp3",
+      "cl": "audio/es/words/carne.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "Названия степеней прожарки сильно различаются по странам — проверить."
+  },
+  {
+    "id": "pollo",
+    "text": "el pollo",
+    "gender": "m",
+    "en": "Chicken",
+    "ru": "Курица",
+    "ipa": "/el ˈpo.ʝo/",
+    "soundEn": "el POH-yoh",
+    "soundRu": "эль по́-йо",
+    "context": "Рис с курицей — {{arroz con pollo|а-рро́с кон по́-йо|рис с курицей}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "variants": {
+      "rio": {
+        "ipa": "/el ˈpo.ʃo/",
+        "soundEn": "el POH-shoh",
+        "soundRu": "эль по́-шо"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/pollo.es.mp3",
+      "mx": "audio/es/words/pollo.mx.mp3",
+      "car": "audio/es/words/pollo.car.mp3",
+      "and": "audio/es/words/pollo.and.mp3",
+      "rio": "audio/es/words/pollo.rio.mp3",
+      "cl": "audio/es/words/pollo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cerdo",
+    "gender": "m",
+    "en": "Pork",
+    "ru": "Свинина",
+    "context": "Свинина — {{la carne de cerdo|ла ка́р-нэ дэ сэ́р-до|свинина}}; в Мексике и на Кубе чаще {{el puerco|эль пуэ́р-ко|свинина}}, в Чили и Перу в разговоре — {{el chancho|эль ча́н-чо|свинья, свинина}}.",
+    "categories": [
+      "food-meat-fish",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "el cerdo",
+        "ipa": "/el ˈθeɾ.ðo/",
+        "soundEn": "el THEHR-doh",
+        "soundRu": "эль θэ́р-до"
+      },
+      "mx": {
+        "text": "el puerco",
+        "ipa": "/el ˈpweɾ.ko/",
+        "soundEn": "el PWEHR-koh",
+        "soundRu": "эль пуэ́р-ко"
+      },
+      "car": {
+        "text": "el puerco",
+        "ipa": "/el ˈpweɾ.ko/",
+        "soundEn": "el PWEHR-koh",
+        "soundRu": "эль пуэ́р-ко"
+      },
+      "and": {
+        "text": "el cerdo",
+        "ipa": "/el ˈseɾ.ðo/",
+        "soundEn": "el SEHR-doh",
+        "soundRu": "эль сэ́р-до"
+      },
+      "rio": {
+        "text": "el cerdo",
+        "ipa": "/el ˈseɾ.ðo/",
+        "soundEn": "el SEHR-doh",
+        "soundRu": "эль сэ́р-до"
+      },
+      "cl": {
+        "text": "el cerdo",
+        "ipa": "/el ˈseɾ.ðo/",
+        "soundEn": "el SEHR-doh",
+        "soundRu": "эль сэ́р-до"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cerdo.es.mp3",
+      "mx": "audio/es/words/cerdo.mx.mp3",
+      "car": "audio/es/words/cerdo.car.mp3",
+      "and": "audio/es/words/cerdo.and.mp3",
+      "rio": "audio/es/words/cerdo.rio.mp3",
+      "cl": "audio/es/words/cerdo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "res",
+    "gender": "f",
+    "en": "Beef",
+    "ru": "Говядина",
+    "context": "В Испании в меню говядина — {{la ternera|ла тэр-нэ́-ра|говядина}}, в Мексике, на Карибах и в Колумбии — {{la carne de res|ла ка́р-нэ дэ ррэс|говядина}}, в Аргентине — {{la carne de vaca|ла ка́р-нэ дэ ба́-ка|говядина}} или просто {{la carne|ла ка́р-нэ|мясо}}, в Чили — {{la carne de vacuno|ла ка́р-нэ дэ ба-ку́-но|говядина}}.",
+    "categories": [
+      "food-meat-fish",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "la ternera",
+        "ipa": "/la teɾˈne.ɾa/",
+        "soundEn": "lah tehr-NEH-rah",
+        "soundRu": "ла тэр-нэ́-ра"
+      },
+      "mx": {
+        "text": "la carne de res",
+        "ipa": "/la ˈkaɾ.ne ðe res/",
+        "soundEn": "lah KAHR-neh deh rres",
+        "soundRu": "ла ка́р-нэ дэ ррэс"
+      },
+      "car": {
+        "text": "la carne de res",
+        "ipa": "/la ˈkaɾ.ne ðe reh/",
+        "soundEn": "lah KAHR-neh deh rreh",
+        "soundRu": "ла ка́р-нэ дэ ррэх"
+      },
+      "and": {
+        "text": "la carne de res",
+        "ipa": "/la ˈkaɾ.ne ðe res/",
+        "soundEn": "lah KAHR-neh deh rres",
+        "soundRu": "ла ка́р-нэ дэ ррэс"
+      },
+      "rio": {
+        "text": "la carne de vaca",
+        "ipa": "/la ˈkaɾ.ne ðe ˈβa.ka/",
+        "soundEn": "lah KAHR-neh deh BAH-kah",
+        "soundRu": "ла ка́р-нэ дэ ба́-ка"
+      },
+      "cl": {
+        "text": "la carne de vacuno",
+        "ipa": "/la ˈkaɾ.ne ðe βaˈku.no/",
+        "soundEn": "lah KAHR-neh deh bah-KOO-noh",
+        "soundRu": "ла ка́р-нэ дэ ба-ку́-но"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/res.es.mp3",
+      "mx": "audio/es/words/res.mx.mp3",
+      "car": "audio/es/words/res.car.mp3",
+      "and": "audio/es/words/res.and.mp3",
+      "rio": "audio/es/words/res.rio.mp3",
+      "cl": "audio/es/words/res.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "Проверить, насколько в Испании {{ternera|тэр-нэ́-ра|телятина}} покрывает всю говядину и в Чили — {{vacuno|ба-ку́-но|говядина}}."
+  },
+  {
+    "id": "jamon",
+    "text": "el jamón",
+    "gender": "m",
+    "en": "Ham",
+    "ru": "Ветчина, хамон",
+    "ipa": "/el xaˈmon/",
+    "soundEn": "el hah-MOHN",
+    "soundRu": "эль ха-мо́н",
+    "context": "{{j|х}} — «х». В Испании {{el jamón serrano|эль ха-мо́н сэ-рра́-но|хамон серрано}} и {{el jamón ibérico|эль ха-мо́н и-бэ́-ри-ко|хамон иберико}} — вяленый окорок; варёная ветчина — {{el jamón de York|эль ха-мо́н дэ йорк|варёная ветчина}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "variants": {
+      "es": {
+        "soundEn": "el khah-MOHN"
+      },
+      "car": {
+        "ipa": "/el haˈmon/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/jamon.es.mp3",
+      "mx": "audio/es/words/jamon.mx.mp3",
+      "car": "audio/es/words/jamon.car.mp3",
+      "and": "audio/es/words/jamon.and.mp3",
+      "rio": "audio/es/words/jamon.rio.mp3",
+      "cl": "audio/es/words/jamon.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pescado",
+    "text": "el pescado",
+    "gender": "m",
+    "en": "Fish",
+    "ru": "Рыба",
+    "ipa": "/el pesˈka.ðo/",
+    "soundEn": "el pes-KAH-doh",
+    "soundRu": "эль пэс-ка́-до",
+    "context": "Рыба как еда — {{el pescado|эль пэс-ка́-до|рыба (еда)}}, живая рыба в воде — {{el pez|эль пэс|рыба (живая)}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/el pehˈka.o/",
+        "soundEn": "el peh-KAH-oh",
+        "soundRu": "эль пэх-ка́-о"
+      },
+      "cl": {
+        "ipa": "/el pehˈka.ðo/",
+        "soundEn": "el peh-KAH-doh",
+        "soundRu": "эль пэх-ка́-до"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/pescado.es.mp3",
+      "mx": "audio/es/words/pescado.mx.mp3",
+      "car": "audio/es/words/pescado.car.mp3",
+      "and": "audio/es/words/pescado.and.mp3",
+      "rio": "audio/es/words/pescado.rio.mp3",
+      "cl": "audio/es/words/pescado.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "camaron",
+    "en": "Prawn / shrimp",
+    "ru": "Креветка",
+    "context": "В Испании — {{la gamba|ла га́м-ба|креветка}}, в Латинской Америке — {{el camarón|эль ка-ма-ро́н|креветка}}. Крупные креветки везде — {{los langostinos|лос лан-гос-ти́-нос|лангустины, крупные креветки}}.",
+    "categories": [
+      "food-meat-fish",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "la gamba",
+        "ipa": "/la ˈɣam.ba/",
+        "soundEn": "lah GAHM-bah",
+        "soundRu": "ла га́м-ба"
+      },
+      "mx": {
+        "text": "el camarón",
+        "ipa": "/el ka.maˈɾon/",
+        "soundEn": "el kah-mah-ROHN",
+        "soundRu": "эль ка-ма-ро́н"
+      },
+      "car": {
+        "text": "el camarón",
+        "ipa": "/el ka.maˈɾon/",
+        "soundEn": "el kah-mah-ROHN",
+        "soundRu": "эль ка-ма-ро́н"
+      },
+      "and": {
+        "text": "el camarón",
+        "ipa": "/el ka.maˈɾon/",
+        "soundEn": "el kah-mah-ROHN",
+        "soundRu": "эль ка-ма-ро́н"
+      },
+      "rio": {
+        "text": "el camarón",
+        "ipa": "/el ka.maˈɾon/",
+        "soundEn": "el kah-mah-ROHN",
+        "soundRu": "эль ка-ма-ро́н"
+      },
+      "cl": {
+        "text": "el camarón",
+        "ipa": "/el ka.maˈɾon/",
+        "soundEn": "el kah-mah-ROHN",
+        "soundRu": "эль ка-ма-ро́н"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/camaron.es.mp3",
+      "mx": "audio/es/words/camaron.mx.mp3",
+      "car": "audio/es/words/camaron.car.mp3",
+      "and": "audio/es/words/camaron.and.mp3",
+      "rio": "audio/es/words/camaron.rio.mp3",
+      "cl": "audio/es/words/camaron.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "В Аргентине для креветок в меню чаще встречается {{langostinos|лан-гос-ти́-нос|крупные креветки}} — проверить."
+  },
+  {
+    "id": "atun",
+    "text": "el atún",
+    "gender": "m",
+    "en": "Tuna",
+    "ru": "Тунец",
+    "ipa": "/el aˈtun/",
+    "soundEn": "el ah-TOON",
+    "soundRu": "эль а-ту́н",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": {
+      "es": "audio/es/words/atun.es.mp3",
+      "mx": "audio/es/words/atun.mx.mp3",
+      "car": "audio/es/words/atun.car.mp3",
+      "and": "audio/es/words/atun.and.mp3",
+      "rio": "audio/es/words/atun.rio.mp3",
+      "cl": "audio/es/words/atun.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "salmon",
+    "text": "el salmón",
+    "gender": "m",
+    "en": "Salmon",
+    "ru": "Лосось",
+    "ipa": "/el salˈmon/",
+    "soundEn": "el sahl-MOHN",
+    "soundRu": "эль саль-мо́н",
+    "context": "Чили — один из крупнейших в мире производителей лосося.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": {
+      "es": "audio/es/words/salmon.es.mp3",
+      "mx": "audio/es/words/salmon.mx.mp3",
+      "car": "audio/es/words/salmon.car.mp3",
+      "and": "audio/es/words/salmon.and.mp3",
+      "rio": "audio/es/words/salmon.rio.mp3",
+      "cl": "audio/es/words/salmon.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cordero",
+    "text": "el cordero",
+    "gender": "m",
+    "en": "Lamb",
+    "ru": "Баранина (ягнёнок)",
+    "ipa": "/el koɾˈðe.ɾo/",
+    "soundEn": "el kohr-DEH-roh",
+    "soundRu": "эль кор-дэ́-ро",
+    "context": "Патагонский ягнёнок на вертеле — {{el cordero al palo|эль кор-дэ́-ро аль па́-ло|ягнёнок на вертеле}} (Аргентина, Чили).",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": {
+      "es": "audio/es/words/cordero.es.mp3",
+      "mx": "audio/es/words/cordero.mx.mp3",
+      "car": "audio/es/words/cordero.car.mp3",
+      "and": "audio/es/words/cordero.and.mp3",
+      "rio": "audio/es/words/cordero.rio.mp3",
+      "cl": "audio/es/words/cordero.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "salchicha",
+    "text": "la salchicha",
+    "gender": "f",
+    "en": "Sausage",
+    "ru": "Сосиска",
+    "ipa": "/la salˈtʃi.tʃa/",
+    "soundEn": "lah sahl-CHEE-chah",
+    "soundRu": "ла саль-чи́-ча",
+    "context": "Острая копчёная колбаса — {{el chorizo|эль чо-ри́-со|чорисо}}; в Аргентине сэндвич с ним — {{el choripán|эль чо-ри-па́н|чорипан}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": {
+      "es": "audio/es/words/salchicha.es.mp3",
+      "mx": "audio/es/words/salchicha.mx.mp3",
+      "car": "audio/es/words/salchicha.car.mp3",
+      "and": "audio/es/words/salchicha.and.mp3",
+      "rio": "audio/es/words/salchicha.rio.mp3",
+      "cl": "audio/es/words/salchicha.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cafe",
+    "text": "el café",
+    "gender": "m",
+    "en": "Coffee",
+    "ru": "Кофе",
+    "ipa": "/el kaˈfe/",
+    "soundEn": "el kah-FEH",
+    "soundRu": "эль ка-фэ́",
+    "context": "{{café con leche|ка-фэ́ кон ле́-че|кофе с молоком}}; в Испании эспрессо с капелькой молока — {{un cortado|ун кор-та́-до|кортадо}}. В Колумбии {{un tinto|ун ти́н-то|чёрный кофе}} — это чашка чёрного кофе, а не вина!",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": {
+      "es": "audio/es/words/cafe.es.mp3",
+      "mx": "audio/es/words/cafe.mx.mp3",
+      "car": "audio/es/words/cafe.car.mp3",
+      "and": "audio/es/words/cafe.and.mp3",
+      "rio": "audio/es/words/cafe.rio.mp3",
+      "cl": "audio/es/words/cafe.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "te",
+    "text": "el té",
+    "gender": "m",
+    "en": "Tea",
+    "ru": "Чай",
+    "ipa": "/el te/",
+    "soundEn": "el teh",
+    "soundRu": "эль тэ",
+    "context": "Со знаком ударения, чтобы отличать от {{te|тэ|тебя}} — «тебя». Травяной чай — {{una infusión|у́-на ин-фу-сьо́н|травяной чай}}, в Латинской Америке также {{una agüita|у́-на а-гуи́-та|травяной чай}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": {
+      "es": "audio/es/words/te.es.mp3",
+      "mx": "audio/es/words/te.mx.mp3",
+      "car": "audio/es/words/te.car.mp3",
+      "and": "audio/es/words/te.and.mp3",
+      "rio": "audio/es/words/te.rio.mp3",
+      "cl": "audio/es/words/te.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "Проверить, насколько широко {{agüita|а-гуи́-та|травяной чай}} употребляется в этом значении (точно — в Чили)."
+  },
+  {
+    "id": "leche",
+    "text": "la leche",
+    "gender": "f",
+    "en": "Milk",
+    "ru": "Молоко",
+    "ipa": "/la ˈle.tʃe/",
+    "soundEn": "lah LEH-cheh",
+    "soundRu": "ла ле́-че",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": {
+      "es": "audio/es/words/leche.es.mp3",
+      "mx": "audio/es/words/leche.mx.mp3",
+      "car": "audio/es/words/leche.car.mp3",
+      "and": "audio/es/words/leche.and.mp3",
+      "rio": "audio/es/words/leche.rio.mp3",
+      "cl": "audio/es/words/leche.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vino",
+    "text": "el vino",
+    "gender": "m",
+    "en": "Wine",
+    "ru": "Вино",
+    "ipa": "/el ˈβi.no/",
+    "soundEn": "el BEE-noh",
+    "soundRu": "эль би́-но",
+    "context": "Красное вино — {{vino tinto|би́-но ти́н-то|красное вино}} (не {{rojo|рро́-хо|красный}}), белое — {{vino blanco|би́-но бла́н-ко|белое вино}}. Лучшие вина региона — из Испании, Аргентины и Чили.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": {
+      "es": "audio/es/words/vino.es.mp3",
+      "mx": "audio/es/words/vino.mx.mp3",
+      "car": "audio/es/words/vino.car.mp3",
+      "and": "audio/es/words/vino.and.mp3",
+      "rio": "audio/es/words/vino.rio.mp3",
+      "cl": "audio/es/words/vino.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cerveza",
+    "text": "la cerveza",
+    "gender": "f",
+    "en": "Beer",
+    "ru": "Пиво",
+    "ipa": "/la seɾˈβe.sa/",
+    "soundEn": "lah sehr-BEH-sah",
+    "soundRu": "ла сэр-бэ́-са",
+    "context": "В Испании маленький бокал разливного — {{una caña|у́-на ка́-нья|бокал пива}}; в Мексике в разговоре пиво — {{una chela|у́-на че́-ла|пиво}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/la θeɾˈβe.θa/",
+        "soundEn": "lah thehr-BEH-thah",
+        "soundRu": "ла θэр-бэ́-θа"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cerveza.es.mp3",
+      "mx": "audio/es/words/cerveza.mx.mp3",
+      "car": "audio/es/words/cerveza.car.mp3",
+      "and": "audio/es/words/cerveza.and.mp3",
+      "rio": "audio/es/words/cerveza.rio.mp3",
+      "cl": "audio/es/words/cerveza.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "{{chela|че́-ла|пиво}} — разговорное слово (Мексика, Перу, Чили) — проверить."
+  },
+  {
+    "id": "refresco",
+    "en": "Soft drink",
+    "ru": "Газировка, сладкий напиток",
+    "context": "В Испании, Мексике и на Карибах — {{el refresco|эль ррэ-фрэ́с-ко|газировка}}, в Колумбии, Перу и Аргентине — {{la gaseosa|ла га-сэ-о́-са|газировка}}, в Чили — {{la bebida|ла бэ-би́-да|газировка, напиток}}.",
+    "categories": [
+      "food-drinks",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "el refresco",
+        "ipa": "/el reˈfɾes.ko/",
+        "soundEn": "el rreh-FRES-koh",
+        "soundRu": "эль ррэ-фрэ́с-ко"
+      },
+      "mx": {
+        "text": "el refresco",
+        "ipa": "/el reˈfɾes.ko/",
+        "soundEn": "el rreh-FRES-koh",
+        "soundRu": "эль ррэ-фрэ́с-ко"
+      },
+      "car": {
+        "text": "el refresco",
+        "ipa": "/el reˈfɾeh.ko/",
+        "soundEn": "el rreh-FREH-koh",
+        "soundRu": "эль ррэ-фрэ́х-ко"
+      },
+      "and": {
+        "text": "la gaseosa",
+        "ipa": "/la ɣa.seˈo.sa/",
+        "soundEn": "lah gah-seh-OH-sah",
+        "soundRu": "ла га-сэ-о́-са"
+      },
+      "rio": {
+        "text": "la gaseosa",
+        "ipa": "/la ɣa.seˈo.sa/",
+        "soundEn": "lah gah-seh-OH-sah",
+        "soundRu": "ла га-сэ-о́-са"
+      },
+      "cl": {
+        "text": "la bebida",
+        "ipa": "/la βeˈβi.ða/",
+        "soundEn": "lah beh-BEE-dah",
+        "soundRu": "ла бэ-би́-да"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/refresco.es.mp3",
+      "mx": "audio/es/words/refresco.mx.mp3",
+      "car": "audio/es/words/refresco.car.mp3",
+      "and": "audio/es/words/refresco.and.mp3",
+      "rio": "audio/es/words/refresco.rio.mp3",
+      "cl": "audio/es/words/refresco.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mate",
+    "text": "el mate",
+    "gender": "m",
+    "en": "Mate",
+    "ru": "Мате",
+    "ipa": "/el ˈma.te/",
+    "soundEn": "el MAH-teh",
+    "soundRu": "эль ма́-тэ",
+    "context": "Травяной чай из листьев падуба, который пьют через металлическую трубочку ({{la bombilla|ла бом-би́-я|трубочка для мате}}) из тыковки — одно на компанию, по кругу. Предложенное мате принято не отказываться пробовать; «спасибо» значит «мне больше не надо».",
+    "onlyIn": [
+      "rio"
+    ],
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": {
+      "rio": "audio/es/words/mate.rio.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "horchata",
+    "text": "la horchata",
+    "gender": "f",
+    "en": "Horchata",
+    "ru": "Орчата (растительный напиток)",
+    "ipa": "/la oɾˈtʃa.ta/",
+    "soundEn": "lah ohr-CHAH-tah",
+    "soundRu": "ла ор-ча́-та",
+    "context": "Одно название — разные напитки: в Испании (Валенсия) — из клубней чуфы ({{la chufa|ла чу́-фа|чуфа, земляной миндаль}}), в Мексике — из риса с корицей.",
+    "onlyIn": [
+      "es",
+      "mx"
+    ],
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": {
+      "es": "audio/es/words/horchata.es.mp3",
+      "mx": "audio/es/words/horchata.mx.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "paella",
+    "text": "la paella",
+    "gender": "f",
+    "en": "Paella",
+    "ru": "Паэлья",
+    "ipa": "/la paˈe.ʝa/",
+    "soundEn": "lah pah-EH-yah",
+    "soundRu": "ла па-э́-я",
+    "context": "Рис с шафраном из Валенсии, готовится в широкой сковороде ({{la paellera|ла па-э-йе́-ра|сковорода для паэльи}}). Валенсийская — с курицей, кроликом и фасолью; морская — {{paella de marisco|па-э́-я дэ ма-ри́с-ко|паэлья с морепродуктами}}.",
+    "onlyIn": [
+      "es"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "es": "audio/es/words/paella.es.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tortilla-de-patatas",
+    "text": "la tortilla de patatas",
+    "gender": "f",
+    "en": "Spanish omelette",
+    "ru": "Испанская тортилья (омлет с картофелем)",
+    "ipa": "/la toɾˈti.ʝa ðe paˈta.tas/",
+    "soundEn": "lah tohr-TEE-yah deh pah-TAH-tahs",
+    "soundRu": "ла тор-ти́-я дэ па-та́-тас",
+    "context": "Толстый омлет с картофелем (и спорным луком). Не путать с мексиканской {{tortilla|тор-ти́-я|лепёшка}} — кукурузной лепёшкой.",
+    "onlyIn": [
+      "es"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "es": "audio/es/words/tortilla-de-patatas.es.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "gazpacho",
+    "text": "el gazpacho",
+    "gender": "m",
+    "en": "Gazpacho",
+    "ru": "Гаспачо",
+    "ipa": "/el ɣaθˈpa.tʃo/",
+    "soundEn": "el gahth-PAH-choh",
+    "soundRu": "эль гаθ-па́-чо",
+    "context": "Холодный суп из помидоров, перца, огурца и чеснока, Андалусия. Его густой родственник — {{el salmorejo|эль саль-мо-рэ́-хо|сальморехо}}.",
+    "onlyIn": [
+      "es"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "es": "audio/es/words/gazpacho.es.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tacos",
+    "text": "los tacos",
+    "gender": "m",
+    "en": "Tacos",
+    "ru": "Тако",
+    "ipa": "/los ˈta.kos/",
+    "soundEn": "lohs TAH-kohs",
+    "soundRu": "лос та́-кос",
+    "context": "Мягкие кукурузные лепёшки с начинкой. Самые известные — {{tacos al pastor|та́-кос аль пас-то́р|тако аль пастор}}: свинина с вертела с ананасом.",
+    "onlyIn": [
+      "mx"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "mx": "audio/es/words/tacos.mx.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mole",
+    "text": "el mole",
+    "gender": "m",
+    "en": "Mole",
+    "ru": "Моле (соус)",
+    "ipa": "/el ˈmo.le/",
+    "soundEn": "el MOH-leh",
+    "soundRu": "эль мо́-ле",
+    "context": "Густой соус из десятков ингредиентов: перцев, специй, орехов и шоколада. Самый известный — {{mole poblano|мо́-ле по-бла́-но|моле поблано}} из Пуэблы.",
+    "onlyIn": [
+      "mx"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "mx": "audio/es/words/mole.mx.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pozole",
+    "text": "el pozole",
+    "gender": "m",
+    "en": "Pozole",
+    "ru": "Посоле (суп)",
+    "ipa": "/el poˈso.le/",
+    "soundEn": "el poh-SOH-leh",
+    "soundRu": "эль по-со́-ле",
+    "context": "Праздничный суп из крупных зёрен кукурузы с мясом; его едят в День независимости.",
+    "onlyIn": [
+      "mx"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "mx": "audio/es/words/pozole.mx.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "guacamole",
+    "text": "el guacamole",
+    "gender": "m",
+    "en": "Guacamole",
+    "ru": "Гуакамоле",
+    "ipa": "/el ɣwa.kaˈmo.le/",
+    "soundEn": "el gwah-kah-MOH-leh",
+    "soundRu": "эль гуа-ка-мо́-ле",
+    "context": "Соус из авокадо, лайма, лука, кинзы и перца чили. Слово пришло из языка ацтеков.",
+    "onlyIn": [
+      "mx"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "mx": "audio/es/words/guacamole.mx.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ropa-vieja",
+    "text": "la ropa vieja",
+    "gender": "f",
+    "en": "Ropa vieja",
+    "ru": "Ропа вьеха (тушёная говядина)",
+    "ipa": "/la ˈro.pa ˈβje.ha/",
+    "soundEn": "lah RROH-pah BYEH-hah",
+    "soundRu": "ла рро́-па бье́-ха",
+    "context": "Дословно «старая одежда»: говядина, тушённая и разобранная на волокна, в томатном соусе. Национальное блюдо Кубы, с рисом и чёрной фасолью.",
+    "onlyIn": [
+      "car"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "car": "audio/es/words/ropa-vieja.car.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tostones",
+    "text": "los tostones",
+    "gender": "m",
+    "en": "Tostones (fried plantain)",
+    "ru": "Тостонес (жареный плантайн)",
+    "ipa": "/loh tohˈto.neh/",
+    "soundEn": "loh toh-TOH-neh",
+    "soundRu": "лох тох-то́-нэх",
+    "context": "Зелёный банан-плантайн, дважды обжаренный ломтиками. В Колумбии их называют {{patacones|па-та-ко́-нэс|жареный плантайн}}.",
+    "onlyIn": [
+      "car"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "car": "audio/es/words/tostones.car.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mofongo",
+    "text": "el mofongo",
+    "gender": "m",
+    "en": "Mofongo",
+    "ru": "Мофонго",
+    "ipa": "/el moˈfoŋ.ɡo/",
+    "soundEn": "el moh-FOHN-goh",
+    "soundRu": "эль мо-фо́н-го",
+    "context": "Жареный плантайн, растолчённый с чесноком и шкварками. Пуэрто-Рико и Доминиканская Республика.",
+    "onlyIn": [
+      "car"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "car": "audio/es/words/mofongo.car.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ceviche",
+    "text": "el ceviche",
+    "gender": "m",
+    "en": "Ceviche",
+    "ru": "Севиче",
+    "ipa": "/el seˈβi.tʃe/",
+    "soundEn": "el seh-BEE-cheh",
+    "soundRu": "эль сэ-би́-че",
+    "context": "Сырая рыба, «приготовленная» в соке лайма с луком и острым перцем. Национальное блюдо Перу; сок маринада — {{la leche de tigre|ла ле́-че дэ ти́-грэ|тигровое молоко}}.",
+    "onlyIn": [
+      "and"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "and": "audio/es/words/ceviche.and.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "arepa",
+    "text": "la arepa",
+    "gender": "f",
+    "en": "Arepa",
+    "ru": "Арепа (кукурузная лепёшка)",
+    "ipa": "/la aˈɾe.pa/",
+    "soundEn": "lah ah-REH-pah",
+    "soundRu": "ла а-рэ́-па",
+    "context": "Толстая лепёшка из кукурузной муки, Колумбия и Венесуэла. Её разрезают и начиняют сыром, мясом или фасолью.",
+    "onlyIn": [
+      "and",
+      "car"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "and": "audio/es/words/arepa.and.mp3",
+      "car": "audio/es/words/arepa.car.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ajiaco",
+    "text": "el ajiaco",
+    "gender": "m",
+    "en": "Ajiaco",
+    "ru": "Ахиако (суп)",
+    "ipa": "/el aˈxja.ko/",
+    "soundEn": "el ah-HYAH-koh",
+    "soundRu": "эль а-хья́-ко",
+    "context": "Густой суп из трёх видов картофеля с курицей и кукурузой, Богота. На Кубе {{ajiaco|а-хья́-ко|ахиако}} — другое блюдо, мясное рагу.",
+    "onlyIn": [
+      "and"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "and": "audio/es/words/ajiaco.and.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bandeja-paisa",
+    "text": "la bandeja paisa",
+    "gender": "f",
+    "en": "Bandeja paisa",
+    "ru": "Бандеха пайса",
+    "ipa": "/la βanˈde.xa ˈpaj.sa/",
+    "soundEn": "lah bahn-DEH-hah PAI-sah",
+    "soundRu": "ла бан-дэ́-ха па́й-са",
+    "context": "Огромное блюдо из Медельина: фасоль, рис, фарш, шкварка, колбаса, яйцо, плантайн, авокадо и арепа на одной тарелке.",
+    "onlyIn": [
+      "and"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "and": "audio/es/words/bandeja-paisa.and.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "asado",
+    "text": "el asado",
+    "gender": "m",
+    "en": "Asado (barbecue)",
+    "ru": "Асадо (мясо на углях)",
+    "ipa": "/el aˈsa.ðo/",
+    "soundEn": "el ah-SAH-doh",
+    "soundRu": "эль а-са́-до",
+    "context": "Мясо на углях и одновременно встреча семьи и друзей, обычно по выходным. Тот, кто жарит, — {{el asador|эль а-са-до́р|асадор, тот, кто жарит}}.",
+    "onlyIn": [
+      "rio",
+      "cl"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "rio": "audio/es/words/asado.rio.mp3",
+      "cl": "audio/es/words/asado.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dulce-de-leche",
+    "text": "el dulce de leche",
+    "gender": "m",
+    "en": "Dulce de leche",
+    "ru": "Дульсе де лече (варёная сгущёнка)",
+    "ipa": "/el ˈdul.se ðe ˈle.tʃe/",
+    "soundEn": "el DOOL-seh deh LEH-cheh",
+    "soundRu": "эль ду́ль-сэ дэ ле́-че",
+    "context": "Густая молочная карамель, как варёная сгущёнка. Её кладут во всё: в печенье, блины, торты.",
+    "onlyIn": [
+      "rio"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "rio": "audio/es/words/dulce-de-leche.rio.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "milanesa",
+    "text": "la milanesa",
+    "gender": "f",
+    "en": "Milanesa (breaded cutlet)",
+    "ru": "Миланеса (отбивная в панировке)",
+    "ipa": "/la mi.laˈne.sa/",
+    "soundEn": "lah mee-lah-NEH-sah",
+    "soundRu": "ла ми-ла-нэ́-са",
+    "context": "Тонкая отбивная в панировке. С ветчиной, сыром и томатным соусом сверху — {{a la napolitana|а ла на-по-ли-та́-на|по-неаполитански}}.",
+    "onlyIn": [
+      "rio"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "rio": "audio/es/words/milanesa.rio.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "chimichurri",
+    "text": "el chimichurri",
+    "gender": "m",
+    "en": "Chimichurri",
+    "ru": "Чимичурри (соус)",
+    "ipa": "/el tʃi.miˈtʃu.ri/",
+    "soundEn": "el chee-mee-CHOO-rree",
+    "soundRu": "эль чи-ми-чу́-рри",
+    "context": "Соус из петрушки, чеснока, орегано, уксуса и масла к мясу на углях.",
+    "onlyIn": [
+      "rio"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "rio": "audio/es/words/chimichurri.rio.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pastel-de-choclo",
+    "text": "el pastel de choclo",
+    "gender": "m",
+    "en": "Pastel de choclo (corn pie)",
+    "ru": "Пастель де чокло (запеканка из кукурузы)",
+    "ipa": "/el pahˈtel de ˈtʃo.klo/",
+    "soundEn": "el pah-TEL deh CHOH-kloh",
+    "soundRu": "эль пах-тэ́ль дэ чо́-кло",
+    "context": "Запеканка: мясо с луком, оливками и яйцом под слоем пюре из молодой кукурузы, в глиняной миске.",
+    "onlyIn": [
+      "cl"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "cl": "audio/es/words/pastel-de-choclo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "empanada-de-pino",
+    "text": "la empanada de pino",
+    "gender": "f",
+    "en": "Empanada de pino",
+    "ru": "Эмпанада с мясом",
+    "ipa": "/la em.paˈna.ða ðe ˈpi.no/",
+    "soundEn": "lah em-pah-NAH-dah deh PEE-noh",
+    "soundRu": "ла эм-па-на́-да дэ пи́-но",
+    "context": "Чилийский пирожок с начинкой {{pino|пи́-но|начинка из фарша}}: фарш с луком, яйцом и оливкой. Едят особенно в праздники {{Fiestas Patrias|фье́с-тас па́-трьяс|национальные праздники}} в сентябре.",
+    "onlyIn": [
+      "cl"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "cl": "audio/es/words/empanada-de-pino.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "completo",
+    "text": "el completo",
+    "gender": "m",
+    "en": "Completo (Chilean hot dog)",
+    "ru": "Комплето (чилийский хот-дог)",
+    "ipa": "/el komˈple.to/",
+    "soundEn": "el kohm-PLEH-toh",
+    "soundRu": "эль ком-пле́-то",
+    "context": "Хот-дог «с полным набором»: помидор, авокадо и много майонеза.",
+    "onlyIn": [
+      "cl"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "cl": "audio/es/words/completo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cazuela",
+    "text": "la cazuela",
+    "gender": "f",
+    "en": "Cazuela (stew)",
+    "ru": "Касуэла (суп с мясом)",
+    "ipa": "/la kaˈswe.la/",
+    "soundEn": "lah kah-SWEH-lah",
+    "soundRu": "ла ка-суэ́-ла",
+    "context": "Густой суп с куском мяса, картофелем, тыквой и кукурузой. В других странах {{la cazuela|ла ка-суэ́-ла|горшок}} — просто глиняный горшок.",
+    "onlyIn": [
+      "cl"
+    ],
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": {
+      "cl": "audio/es/words/cazuela.cl.mp3"
+    },
+    "verified": false
   }
 ]
