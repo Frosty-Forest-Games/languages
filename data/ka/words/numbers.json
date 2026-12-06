@@ -1,66 +1,663 @@
 [
   {
+    "id": "nuli",
+    "text": "ნული",
+    "en": "0",
+    "ru": "ноль",
+    "ipa": "/nuli/",
+    "soundEn": "NOO-lee",
+    "soundRu": "ну́-ли",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/nuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
     "id": "erti",
     "text": "ერთი",
-    "en": "One",
-    "ru": "Один",
+    "en": "1",
+    "ru": "один",
     "ipa": "/ɛrtʰi/",
     "soundEn": "EHR-tee",
     "soundRu": "э́р-ти",
-    "context": "Число 1. {{თ|т}} — «т» с лёгким придыханием.",
     "categories": [
       "numbers-0-20"
     ],
     "audio": "audio/ka/words/erti.mp3",
     "verified": false,
-    "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   },
   {
     "id": "ori",
     "text": "ორი",
-    "en": "Two",
-    "ru": "Два",
+    "en": "2",
+    "ru": "два",
     "ipa": "/ɔri/",
     "soundEn": "OH-ree",
     "soundRu": "о́-ри",
-    "context": "Число 2.",
     "categories": [
       "numbers-0-20"
     ],
     "audio": "audio/ka/words/ori.mp3",
     "verified": false,
-    "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   },
   {
     "id": "sami",
     "text": "სამი",
-    "en": "Three",
-    "ru": "Три",
+    "en": "3",
+    "ru": "три",
     "ipa": "/sɑmi/",
     "soundEn": "SAH-mee",
     "soundRu": "са́-ми",
-    "context": "Число 3.",
     "categories": [
       "numbers-0-20"
     ],
     "audio": "audio/ka/words/sami.mp3",
     "verified": false,
-    "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "otkhi",
+    "text": "ოთხი",
+    "en": "4",
+    "ru": "четыре",
+    "ipa": "/ɔtʰχi/",
+    "soundEn": "OHT-khee",
+    "soundRu": "о́т-хи",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/otkhi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khuti",
+    "text": "ხუთი",
+    "en": "5",
+    "ru": "пять",
+    "ipa": "/χutʰi/",
+    "soundEn": "KHOO-tee",
+    "soundRu": "ху́-ти",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/khuti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ekvsi",
+    "text": "ექვსი",
+    "en": "6",
+    "ru": "шесть",
+    "ipa": "/ɛkʰvsi/",
+    "soundEn": "EHK-vsee",
+    "soundRu": "э́к-вси",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/ekvsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shvidi",
+    "text": "შვიდი",
+    "en": "7",
+    "ru": "семь",
+    "ipa": "/ʃvidi/",
+    "soundEn": "SHVEE-dee",
+    "soundRu": "шви́-ди",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/shvidi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rva",
+    "text": "რვა",
+    "en": "8",
+    "ru": "восемь",
+    "ipa": "/rvɑ/",
+    "soundEn": "rvah",
+    "soundRu": "рва",
+    "context": "Начинается сразу с двух согласных, {{რვ|рв}}: не вставляйте между ними гласную.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/rva.mp3",
+    "verified": false
+  },
+  {
+    "id": "tskhra",
+    "text": "ცხრა",
+    "en": "9",
+    "ru": "девять",
+    "ipa": "/t͡sʰχrɑ/",
+    "soundEn": "tskhrah",
+    "soundRu": "цхра",
+    "context": "Три согласных подряд, {{ცხრ|цхр}}, и только потом гласная. Читайте их слитно.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/tskhra.mp3",
+    "verified": false
+  },
+  {
+    "id": "ati",
+    "text": "ათი",
+    "en": "10",
+    "ru": "десять",
+    "ipa": "/ɑtʰi/",
+    "soundEn": "AH-tee",
+    "soundRu": "а́-ти",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/ati.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tertmeti",
+    "text": "თერთმეტი",
+    "en": "11",
+    "ru": "одиннадцать",
+    "ipa": "/tʰɛrtʰmɛtʼi/",
+    "soundEn": "TEHRT-meh-t'ee",
+    "soundRu": "тэ́рт-мэ-т'и",
+    "context": "Все числа 11–19 кончаются на {{მეტი|мэ́-т'и|больше}}: примерно «десять и один сверх». На конце {{ტ|т'}} — абруптивный звук, с коротким щелчком.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/tertmeti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tormeti",
+    "text": "თორმეტი",
+    "en": "12",
+    "ru": "двенадцать",
+    "ipa": "/tʰɔrmɛtʼi/",
+    "soundEn": "TOHR-meh-t'ee",
+    "soundRu": "то́р-мэ-т'и",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/tormeti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsameti",
+    "text": "ცამეტი",
+    "en": "13",
+    "ru": "тринадцать",
+    "ipa": "/t͡sʰɑmɛtʼi/",
+    "soundEn": "TSAH-meh-t'ee",
+    "soundRu": "ца́-мэ-т'и",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/tsameti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "totkhmeti",
+    "text": "თოთხმეტი",
+    "en": "14",
+    "ru": "четырнадцать",
+    "ipa": "/tʰɔtʰχmɛtʼi/",
+    "soundEn": "TOHTKH-meh-t'ee",
+    "soundRu": "то́тх-мэ-т'и",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/totkhmeti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tkhutmeti",
+    "text": "თხუთმეტი",
+    "en": "15",
+    "ru": "пятнадцать",
+    "ipa": "/tʰχutʰmɛtʼi/",
+    "soundEn": "TKHOOT-meh-t'ee",
+    "soundRu": "тху́т-мэ-т'и",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/tkhutmeti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tekvsmeti",
+    "text": "თექვსმეტი",
+    "en": "16",
+    "ru": "шестнадцать",
+    "ipa": "/tʰɛkʰvsmɛtʼi/",
+    "soundEn": "TEHKVS-meh-t'ee",
+    "soundRu": "тэ́квс-мэ-т'и",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/tekvsmeti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chvidmeti",
+    "text": "ჩვიდმეტი",
+    "en": "17",
+    "ru": "семнадцать",
+    "ipa": "/t͡ʃʰvidmɛtʼi/",
+    "soundEn": "CHVEED-meh-t'ee",
+    "soundRu": "чви́д-мэ-т'и",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/chvidmeti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tvrameti",
+    "text": "თვრამეტი",
+    "en": "18",
+    "ru": "восемнадцать",
+    "ipa": "/tʰvrɑmɛtʼi/",
+    "soundEn": "TVRAH-meh-t'ee",
+    "soundRu": "твра́-мэ-т'и",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/tvrameti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tskhrameti",
+    "text": "ცხრამეტი",
+    "en": "19",
+    "ru": "девятнадцать",
+    "ipa": "/t͡sʰχrɑmɛtʼi/",
+    "soundEn": "TSKHRAH-meh-t'ee",
+    "soundRu": "цхра́-мэ-т'и",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/ka/words/tskhrameti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   },
   {
     "id": "otsi",
     "text": "ოცი",
-    "en": "Twenty",
-    "ru": "Двадцать",
+    "en": "20",
+    "ru": "двадцать",
     "ipa": "/ɔt͡sʰi/",
     "soundEn": "OH-tsee",
     "soundRu": "о́-ци",
     "context": "Число 20 — основа грузинского счёта двадцатками: 40 = {{ორმოცი|о́р-мо-ци|сорок, букв. «два-двадцать»}}, 60 = {{სამოცი|са́-мо-ци|шестьдесят, букв. «три-двадцать»}}.",
     "categories": [
+      "numbers-0-20",
       "numbers-tens"
     ],
     "audio": "audio/ka/words/otsi.mp3",
     "verified": false,
-    "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "otsdaati",
+    "text": "ოცდაათი",
+    "en": "30",
+    "ru": "тридцать",
+    "ipa": "/ɔt͡sʰdɑɑtʰi/",
+    "soundEn": "OHTS-dah-ah-tee",
+    "soundRu": "о́ц-да-а-ти",
+    "context": "20 + 10: дословно «двадцать и десять». {{და|да|и}} пишется слитно с числом.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/ka/words/otsdaati.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ormotsi",
+    "text": "ორმოცი",
+    "en": "40",
+    "ru": "сорок",
+    "ipa": "/ɔrmɔt͡sʰi/",
+    "soundEn": "OHR-moh-tsee",
+    "soundRu": "о́р-мо-ци",
+    "context": "2 × 20: {{ორ|ор|два}} + {{ოცი|о́-ци|двадцать}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/ka/words/ormotsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ormotsdaati",
+    "text": "ორმოცდაათი",
+    "en": "50",
+    "ru": "пятьдесят",
+    "ipa": "/ɔrmɔt͡sʰdɑɑtʰi/",
+    "soundEn": "OHR-mohts-dah-ah-tee",
+    "soundRu": "о́р-моц-да-а-ти",
+    "context": "40 + 10: дословно «сорок и десять».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/ka/words/ormotsdaati.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "samotsi",
+    "text": "სამოცი",
+    "en": "60",
+    "ru": "шестьдесят",
+    "ipa": "/sɑmɔt͡sʰi/",
+    "soundEn": "SAH-moh-tsee",
+    "soundRu": "са́-мо-ци",
+    "context": "3 × 20: {{სამ|сам|три}} + {{ოცი|о́-ци|двадцать}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/ka/words/samotsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "samotsdaati",
+    "text": "სამოცდაათი",
+    "en": "70",
+    "ru": "семьдесят",
+    "ipa": "/sɑmɔt͡sʰdɑɑtʰi/",
+    "soundEn": "SAH-mohts-dah-ah-tee",
+    "soundRu": "са́-моц-да-а-ти",
+    "context": "60 + 10: дословно «шестьдесят и десять».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/ka/words/samotsdaati.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "otkhmotsi",
+    "text": "ოთხმოცი",
+    "en": "80",
+    "ru": "восемьдесят",
+    "ipa": "/ɔtʰχmɔt͡sʰi/",
+    "soundEn": "OHTKH-moh-tsee",
+    "soundRu": "о́тх-мо-ци",
+    "context": "4 × 20: {{ოთხ|отх|четыре}} + {{ოცი|о́-ци|двадцать}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/ka/words/otkhmotsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "otkhmotsdaati",
+    "text": "ოთხმოცდაათი",
+    "en": "90",
+    "ru": "девяносто",
+    "ipa": "/ɔtʰχmɔt͡sʰdɑɑtʰi/",
+    "soundEn": "OHTKH-mohts-dah-ah-tee",
+    "soundRu": "о́тх-моц-да-а-ти",
+    "context": "80 + 10: дословно «восемьдесят и десять».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/ka/words/otkhmotsdaati.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "asi",
+    "text": "ასი",
+    "en": "100",
+    "ru": "сто",
+    "ipa": "/ɑsi/",
+    "soundEn": "AH-see",
+    "soundRu": "а́-си",
+    "context": "Перед другим числом {{ასი|а́-си|сто}} теряет {{ი|и}} на конце и пишется отдельно: {{ას ერთი|ас э́р-ти|101}}, {{ას ორმოცდახუთი|ас о́р-моц-да-ху-ти|145}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/ka/words/asi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "orasi",
+    "text": "ორასი",
+    "en": "200",
+    "ru": "двести",
+    "ipa": "/ɔrɑsi/",
+    "soundEn": "OH-rah-see",
+    "soundRu": "о́-ра-си",
+    "context": "{{ორ|ор|два}} + {{ასი|а́-си|сто}}. Так же строятся все сотни: число + {{ასი|а́-си|сто}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/ka/words/orasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "samasi",
+    "text": "სამასი",
+    "en": "300",
+    "ru": "триста",
+    "ipa": "/sɑmɑsi/",
+    "soundEn": "SAH-mah-see",
+    "soundRu": "са́-ма-си",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/ka/words/samasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "otkhasi",
+    "text": "ოთხასი",
+    "en": "400",
+    "ru": "четыреста",
+    "ipa": "/ɔtʰχɑsi/",
+    "soundEn": "OHT-khah-see",
+    "soundRu": "о́т-ха-си",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/ka/words/otkhasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khutasi",
+    "text": "ხუთასი",
+    "en": "500",
+    "ru": "пятьсот",
+    "ipa": "/χutʰɑsi/",
+    "soundEn": "KHOO-tah-see",
+    "soundRu": "ху́-та-си",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/ka/words/khutasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ekvsasi",
+    "text": "ექვსასი",
+    "en": "600",
+    "ru": "шестьсот",
+    "ipa": "/ɛkʰvsɑsi/",
+    "soundEn": "EHK-vsah-see",
+    "soundRu": "э́к-вса-си",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/ka/words/ekvsasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shvidasi",
+    "text": "შვიდასი",
+    "en": "700",
+    "ru": "семьсот",
+    "ipa": "/ʃvidɑsi/",
+    "soundEn": "SHVEE-dah-see",
+    "soundRu": "шви́-да-си",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/ka/words/shvidasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rvaasi",
+    "text": "რვაასი",
+    "en": "800",
+    "ru": "восемьсот",
+    "ipa": "/rvɑɑsi/",
+    "soundEn": "RVAH-ah-see",
+    "soundRu": "рва́-а-си",
+    "context": "Две {{ა|а}} подряд: произносятся обе, {{რვა|рва|восемь}} + {{ასი|а́-си|сто}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/ka/words/rvaasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tskhraasi",
+    "text": "ცხრაასი",
+    "en": "900",
+    "ru": "девятьсот",
+    "ipa": "/t͡sʰχrɑɑsi/",
+    "soundEn": "TSKHRAH-ah-see",
+    "soundRu": "цхра́-а-си",
+    "context": "Две {{ა|а}} подряд: произносятся обе, {{ცხრა|цхра|девять}} + {{ასი|а́-си|сто}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/ka/words/tskhraasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "atasi",
+    "text": "ათასი",
+    "en": "1,000",
+    "ru": "тысяча",
+    "ipa": "/ɑtʰɑsi/",
+    "soundEn": "AH-tah-see",
+    "soundRu": "а́-та-си",
+    "context": "Тысяча — просто {{ათასი|а́-та-си|тысяча}}, без «один». Перед другим числом теряет {{ი|и}}: {{ათას ცხრაას ოთხმოცდაშვიდი|а́-тас цхра́-ас о́тх-моц-да-шви-ди|1987}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/ka/words/atasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ori-atasi",
+    "text": "ორი ათასი",
+    "en": "2,000",
+    "ru": "две тысячи",
+    "ipa": "/ɔri ɑtʰɑsi/",
+    "soundEn": "OH-ree AH-tah-see",
+    "soundRu": "о́-ри а́-та-си",
+    "context": "Сначала сколько тысяч, потом {{ათასი|а́-та-си|тысяча}}: {{ხუთი ათასი|ху́-ти а́-та-си|5000}}. Год 2026: {{ორი ათას ოცდაექვსი|о́-ри а́-тас о́ц-да-эк-вси|2026}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/ka/words/ori-atasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ati-atasi",
+    "text": "ათი ათასი",
+    "en": "10,000",
+    "ru": "десять тысяч",
+    "ipa": "/ɑtʰi ɑtʰɑsi/",
+    "soundEn": "AH-tee AH-tah-see",
+    "soundRu": "а́-ти а́-та-си",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/ka/words/ati-atasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "asi-atasi",
+    "text": "ასი ათასი",
+    "en": "100,000",
+    "ru": "сто тысяч",
+    "ipa": "/ɑsi ɑtʰɑsi/",
+    "soundEn": "AH-see AH-tah-see",
+    "soundRu": "а́-си а́-та-си",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/ka/words/asi-atasi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "milioni",
+    "text": "მილიონი",
+    "en": "1,000,000",
+    "ru": "миллион",
+    "ipa": "/miliɔni/",
+    "soundEn": "MEE-lee-oh-nee",
+    "soundRu": "ми́-ли-о-ни",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/ka/words/milioni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "miliardi",
+    "text": "მილიარდი",
+    "en": "1,000,000,000",
+    "ru": "миллиард",
+    "ipa": "/miliɑrdi/",
+    "soundEn": "MEE-lee-ahr-dee",
+    "soundRu": "ми́-ли-ар-ди",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/ka/words/miliardi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   }
 ]
