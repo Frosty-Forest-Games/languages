@@ -1,0 +1,613 @@
+[
+  {
+    "id": "romel-saatze-ikhsneba",
+    "text": "რომელ საათზე იხსნება?",
+    "en": "What time does it open?",
+    "ru": "Во сколько открывается?",
+    "ipa": "/rɔmɛl sɑɑtʰzɛ ixsnɛbɑ/",
+    "soundEn": "ROH-mehl SAH-aht-zeh EEKH-sneh-bah",
+    "soundRu": "ро́-мэл са́-ат-зэ и́х-снэ-ба",
+    "breakdown": [
+      {
+        "text": "რომელ",
+        "soundRu": "ро́-мэл",
+        "en": "which",
+        "ru": "который"
+      },
+      {
+        "text": "საათზე",
+        "soundRu": "са́-ат-зэ",
+        "en": "at … o'clock",
+        "ru": "в … часов"
+      },
+      {
+        "text": "იხსნება",
+        "soundRu": "и́х-снэ-ба",
+        "en": "opens",
+        "ru": "открывается"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/romel-saatze-ikhsneba.mp3",
+    "verified": false,
+    "doubt": "Проверить {{იხსნება|и́х-снэ-ба|открывается}}. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "romel-saatze-iketeba",
+    "text": "რომელ საათზე იკეტება?",
+    "en": "What time does it close?",
+    "ru": "Во сколько закрывается?",
+    "ipa": "/rɔmɛl sɑɑtʰzɛ ikʼɛtʼɛbɑ/",
+    "soundEn": "ROH-mehl SAH-aht-zeh EE-k'eh-t'eh-bah",
+    "soundRu": "ро́-мэл са́-ат-зэ и́-к'э-т'э-ба",
+    "context": "Тот же корень, что в {{დაკეტილია|да́-к'э-т'и-ли-а|закрыто}} на вывесках.",
+    "breakdown": [
+      {
+        "text": "რომელ",
+        "soundRu": "ро́-мэл",
+        "en": "which",
+        "ru": "который"
+      },
+      {
+        "text": "საათზე",
+        "soundRu": "са́-ат-зэ",
+        "en": "at … o'clock",
+        "ru": "в … часов"
+      },
+      {
+        "text": "იკეტება",
+        "soundRu": "и́-к'э-т'э-ба",
+        "en": "closes",
+        "ru": "закрывается"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/romel-saatze-iketeba.mp3",
+    "verified": false,
+    "doubt": "Проверить {{იკეტება|и́-к'э-т'э-ба|закрывается}}. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sami-saatia",
+    "text": "სამი საათია",
+    "en": "It's three o'clock",
+    "ru": "Три часа",
+    "ipa": "/sɑmi sɑɑtʰiɑ/",
+    "soundEn": "SAH-mee SAH-ah-tee-ah",
+    "soundRu": "са́-ми са́-а-ти-а",
+    "breakdown": [
+      {
+        "text": "სამი",
+        "soundRu": "са́-ми",
+        "en": "three",
+        "ru": "три"
+      },
+      {
+        "text": "საათია",
+        "soundRu": "са́-а-ти-а",
+        "en": "it's … o'clock",
+        "ru": "час (есть)"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/sami-saatia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sam-saatze",
+    "text": "სამ საათზე",
+    "en": "At three o'clock",
+    "ru": "В три часа",
+    "ipa": "/sɑm sɑɑtʰzɛ/",
+    "soundEn": "sahm SAH-aht-zeh",
+    "soundRu": "сам са́-ат-зэ",
+    "context": "Число теряет {{ი|и}} на конце: {{სამი|са́-ми|три}} → {{სამ|сам|три}}.",
+    "breakdown": [
+      {
+        "text": "სამ",
+        "soundRu": "сам",
+        "en": "three",
+        "ru": "три"
+      },
+      {
+        "text": "საათზე",
+        "soundRu": "са́-ат-зэ",
+        "en": "at … o'clock",
+        "ru": "в … часов"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/sam-saatze.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ra-dghea-dghes",
+    "text": "რა დღეა დღეს?",
+    "en": "What day is it today?",
+    "ru": "Какой сегодня день?",
+    "ipa": "/rɑ dɣɛɑ dɣɛs/",
+    "soundEn": "rah DGHEH-ah dghehs",
+    "soundRu": "ра дгхэ́-а дгхэс",
+    "breakdown": [
+      {
+        "text": "რა",
+        "soundRu": "ра",
+        "en": "what",
+        "ru": "что, какой"
+      },
+      {
+        "text": "დღეა",
+        "soundRu": "дгхэ́-а",
+        "en": "day is",
+        "ru": "день (есть)"
+      },
+      {
+        "text": "დღეს",
+        "soundRu": "дгхэс",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/ra-dghea-dghes.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dghes-orshabatia",
+    "text": "დღეს ორშაბათია",
+    "en": "Today is Monday",
+    "ru": "Сегодня понедельник",
+    "ipa": "/dɣɛs ɔrʃɑbɑtʰiɑ/",
+    "soundEn": "dghehs OHR-shah-bah-tee-ah",
+    "soundRu": "дгхэс о́р-ша-ба-ти-а",
+    "breakdown": [
+      {
+        "text": "დღეს",
+        "soundRu": "дгхэс",
+        "en": "today",
+        "ru": "сегодня"
+      },
+      {
+        "text": "ორშაბათია",
+        "soundRu": "о́р-ша-ба-ти-а",
+        "en": "is Monday",
+        "ru": "понедельник (есть)"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/dghes-orshabatia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ra-ritskhvia-dghes",
+    "text": "რა რიცხვია დღეს?",
+    "en": "What's the date today?",
+    "ru": "Какое сегодня число?",
+    "ipa": "/rɑ rit͡sʰχviɑ dɣɛs/",
+    "soundEn": "rah REETS-khvee-ah dghehs",
+    "soundRu": "ра ри́ц-хви-а дгхэс",
+    "breakdown": [
+      {
+        "text": "რა",
+        "soundRu": "ра",
+        "en": "what",
+        "ru": "какое"
+      },
+      {
+        "text": "რიცხვია",
+        "soundRu": "ри́ц-хви-а",
+        "en": "date is",
+        "ru": "число (есть)"
+      },
+      {
+        "text": "დღეს",
+        "soundRu": "дгхэс",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/ra-ritskhvia-dghes.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "erti-tsuti",
+    "text": "ერთი წუთი!",
+    "en": "Just a minute!",
+    "ru": "Минутку!",
+    "ipa": "/ɛrtʰi t͡sʼutʰi/",
+    "soundEn": "EHR-tee TS'OO-tee",
+    "soundRu": "э́р-ти ц'у́-ти",
+    "breakdown": [
+      {
+        "text": "ერთი",
+        "soundRu": "э́р-ти",
+        "en": "one",
+        "ru": "одна"
+      },
+      {
+        "text": "წუთი",
+        "soundRu": "ц'у́-ти",
+        "en": "minute",
+        "ru": "минута"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/erti-tsuti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsota-khanshi",
+    "text": "ცოტა ხანში",
+    "en": "In a little while",
+    "ru": "Скоро, через некоторое время",
+    "ipa": "/t͡sʰɔtʼɑ χɑnʃi/",
+    "soundEn": "TSOH-t'ah KHAHN-shee",
+    "soundRu": "цо́-т'а ха́н-ши",
+    "breakdown": [
+      {
+        "text": "ცოტა",
+        "soundRu": "цо́-т'а",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "ხანში",
+        "soundRu": "ха́н-ши",
+        "en": "in (a) while",
+        "ru": "через (время)"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/tsota-khanshi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khval-dilit",
+    "text": "ხვალ დილით",
+    "en": "Tomorrow morning",
+    "ru": "Завтра утром",
+    "ipa": "/χvɑl dilitʰ/",
+    "soundEn": "khvahl DEE-leet",
+    "soundRu": "хвал ди́-лит",
+    "breakdown": [
+      {
+        "text": "ხვალ",
+        "soundRu": "хвал",
+        "en": "tomorrow",
+        "ru": "завтра"
+      },
+      {
+        "text": "დილით",
+        "soundRu": "ди́-лит",
+        "en": "in the morning",
+        "ru": "утром"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/khval-dilit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khvalamde",
+    "text": "ხვალამდე!",
+    "en": "See you tomorrow!",
+    "ru": "До завтра!",
+    "ipa": "/χvɑlɑmdɛ/",
+    "soundEn": "KHVAH-lahm-deh",
+    "soundRu": "хва́-лам-дэ",
+    "context": "{{ხვალ|хвал|завтра}} + {{ამდე|а́м-дэ|до}}: «до завтра».",
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/khvalamde.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ukve-gviania",
+    "text": "უკვე გვიანია",
+    "en": "It's already late",
+    "ru": "Уже поздно",
+    "ipa": "/ukʼvɛ ɡviɑniɑ/",
+    "soundEn": "OOK'-veh GVEE-ah-nee-ah",
+    "soundRu": "у́к'-вэ гви́-а-ни-а",
+    "breakdown": [
+      {
+        "text": "უკვე",
+        "soundRu": "у́к'-вэ",
+        "en": "already",
+        "ru": "уже"
+      },
+      {
+        "text": "გვიანია",
+        "soundRu": "гви́-а-ни-а",
+        "en": "it's late",
+        "ru": "поздно (есть)"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/ka/phrases/ukve-gviania.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ramdeni-tslis-khart",
+    "text": "რამდენი წლის ხართ?",
+    "en": "How old are you?",
+    "ru": "Сколько вам лет?",
+    "ipa": "/rɑmdɛni t͡sʼlis χɑrtʰ/",
+    "soundEn": "RAHM-deh-nee ts'lees khahrt",
+    "soundRu": "ра́м-дэ-ни ц'лис харт",
+    "context": "На «ты»: {{რამდენი წლის ხარ?|ра́м-дэ-ни ц'лис хар|сколько тебе лет?}}",
+    "breakdown": [
+      {
+        "text": "რამდენი",
+        "soundRu": "ра́м-дэ-ни",
+        "en": "how many",
+        "ru": "сколько"
+      },
+      {
+        "text": "წლის",
+        "soundRu": "ц'лис",
+        "en": "of years (old)",
+        "ru": "лет"
+      },
+      {
+        "text": "ხართ",
+        "soundRu": "харт",
+        "en": "you are (polite)",
+        "ru": "вы (есть)"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/ka/phrases/ramdeni-tslis-khart.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "otsdaati-tslis-var",
+    "text": "ოცდაათი წლის ვარ",
+    "en": "I'm thirty",
+    "ru": "Мне тридцать лет",
+    "ipa": "/ɔt͡sʰdɑɑtʰi t͡sʼlis vɑr/",
+    "soundEn": "OHTS-dah-ah-tee ts'lees vahr",
+    "soundRu": "о́ц-да-а-ти ц'лис вар",
+    "context": "Дословно «тридцати лет я есть».",
+    "breakdown": [
+      {
+        "text": "ოცდაათი",
+        "soundRu": "о́ц-да-а-ти",
+        "en": "thirty",
+        "ru": "тридцать"
+      },
+      {
+        "text": "წლის",
+        "soundRu": "ц'лис",
+        "en": "of years (old)",
+        "ru": "лет"
+      },
+      {
+        "text": "ვარ",
+        "soundRu": "вар",
+        "en": "I am",
+        "ru": "я (есть)"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/ka/phrases/otsdaati-tslis-var.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ori-qava-tu-sheidzleba",
+    "text": "ორი ყავა, თუ შეიძლება",
+    "en": "Two coffees, please",
+    "ru": "Два кофе, пожалуйста",
+    "ipa": "/ɔri qʼɑvɑ tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "OH-ree Q'AH-vah, too SHEH-eedz-leh-bah",
+    "soundRu": "о́-ри къа́-ва, ту шэ́-идз-лэ-ба",
+    "context": "После числа слово остаётся в единственном числе.",
+    "breakdown": [
+      {
+        "text": "ორი",
+        "soundRu": "о́-ри",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "ყავა",
+        "soundRu": "къа́-ва",
+        "en": "coffee",
+        "ru": "кофе"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/ka/phrases/ori-qava-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kidev-erti",
+    "text": "კიდევ ერთი, თუ შეიძლება",
+    "en": "One more, please",
+    "ru": "Ещё один, пожалуйста",
+    "ipa": "/kʼidɛv ɛrtʰi tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "K'EE-dehv EHR-tee, too SHEH-eedz-leh-bah",
+    "soundRu": "к'и́-дэв э́р-ти, ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "კიდევ",
+        "soundRu": "к'и́-дэв",
+        "en": "more, again",
+        "ru": "ещё"
+      },
+      {
+        "text": "ერთი",
+        "soundRu": "э́р-ти",
+        "en": "one",
+        "ru": "один"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/ka/phrases/kidev-erti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ori-bileti",
+    "text": "ორი ბილეთი, თუ შეიძლება",
+    "en": "Two tickets, please",
+    "ru": "Два билета, пожалуйста",
+    "ipa": "/ɔri bilɛtʰi tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "OH-ree BEE-leh-tee, too SHEH-eedz-leh-bah",
+    "soundRu": "о́-ри би́-лэ-ти, ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "ორი",
+        "soundRu": "о́-ри",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "ბილეთი",
+        "soundRu": "би́-лэ-ти",
+        "en": "ticket",
+        "ru": "билет"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/ka/phrases/ori-bileti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ra-aris-tkveni-nomeri",
+    "text": "რა არის თქვენი ნომერი?",
+    "en": "What's your number?",
+    "ru": "Какой у вас номер?",
+    "ipa": "/rɑ ɑris tʰkʰvɛni nɔmɛri/",
+    "soundEn": "rah AH-rees TKVEH-nee NOH-meh-ree",
+    "soundRu": "ра а́-рис тквэ́-ни но́-мэ-ри",
+    "context": "Так спрашивают номер телефона.",
+    "breakdown": [
+      {
+        "text": "რა",
+        "soundRu": "ра",
+        "en": "what",
+        "ru": "что, какой"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "თქვენი",
+        "soundRu": "тквэ́-ни",
+        "en": "your (polite)",
+        "ru": "ваш"
+      },
+      {
+        "text": "ნომერი",
+        "soundRu": "но́-мэ-ри",
+        "en": "number",
+        "ru": "номер"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/ka/phrases/ra-aris-tkveni-nomeri.mp3",
+    "verified": false,
+    "doubt": "Проверить, как обычно диктуют номер телефона: по одной цифре или группами. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mesame-sartulze",
+    "text": "მესამე სართულზე",
+    "en": "On the third floor",
+    "ru": "На третьем этаже",
+    "ipa": "/mɛsɑmɛ sɑrtʰulzɛ/",
+    "soundEn": "MEH-sah-meh SAHR-tool-zeh",
+    "soundRu": "мэ́-са-мэ са́р-тул-зэ",
+    "context": "{{სართული|са́р-ту-ли|этаж}} + {{ზე|зэ}} «на».",
+    "breakdown": [
+      {
+        "text": "მესამე",
+        "soundRu": "мэ́-са-мэ",
+        "en": "third",
+        "ru": "третий"
+      },
+      {
+        "text": "სართულზე",
+        "soundRu": "са́р-тул-зэ",
+        "en": "on the floor",
+        "ru": "на этаже"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/ka/phrases/mesame-sartulze.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]
