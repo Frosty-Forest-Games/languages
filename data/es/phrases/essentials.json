@@ -1,41 +1,815 @@
 [
   {
-    "id": "cuanto-cuesta",
-    "text": "¿Cuánto cuesta?",
-    "en": "How much is it?",
-    "ru": "Сколько стоит?",
-    "ipa": "/ˈkwan.to ˈkwes.ta/",
-    "soundEn": "KWAHN-toh KWEHS-tah",
-    "soundRu": "куа́н-то куэ́с-та",
-    "context": "Самый нужный вопрос в магазине.",
+    "id": "hola-que-tal",
+    "text": "Hola, ¿qué tal?",
+    "en": "Hi, how's it going?",
+    "ru": "Привет, как дела?",
+    "ipa": "/ˈo.la ke tal/",
+    "soundEn": "OH-lah, keh tahl",
+    "soundRu": "о́-ла, кэ таль",
+    "context": "Лёгкое приветствие, подходит почти для всех. Ответить можно просто: {{bien|бьен|хорошо}}.",
     "breakdown": [
       {
-        "text": "cuánto",
-        "soundRu": "куа́н-то",
-        "en": "how much",
-        "ru": "сколько"
+        "text": "hola",
+        "soundRu": "о́-ла",
+        "en": "hi",
+        "ru": "привет"
       },
       {
-        "text": "cuesta",
-        "soundRu": "куэ́с-та",
-        "en": "costs",
-        "ru": "стоит"
+        "text": "qué",
+        "soundRu": "кэ",
+        "en": "what",
+        "ru": "как"
+      },
+      {
+        "text": "tal",
+        "soundRu": "таль",
+        "en": "such",
+        "ru": "так"
       }
     ],
     "categories": [
-      "shopping"
+      "small-talk"
     ],
     "learnFirst": {
       "deck": "essentials",
       "order": 1
     },
     "audio": {
-      "es": "audio/es/phrases/cuanto-cuesta.es.mp3",
-      "mx": "audio/es/phrases/cuanto-cuesta.mx.mp3",
-      "car": "audio/es/phrases/cuanto-cuesta.car.mp3",
-      "and": "audio/es/phrases/cuanto-cuesta.and.mp3",
-      "rio": "audio/es/phrases/cuanto-cuesta.rio.mp3",
-      "cl": "audio/es/phrases/cuanto-cuesta.cl.mp3"
+      "es": "audio/es/phrases/hola-que-tal.es.mp3",
+      "mx": "audio/es/phrases/hola-que-tal.mx.mp3",
+      "car": "audio/es/phrases/hola-que-tal.car.mp3",
+      "and": "audio/es/phrases/hola-que-tal.and.mp3",
+      "rio": "audio/es/phrases/hola-que-tal.rio.mp3",
+      "cl": "audio/es/phrases/hola-que-tal.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "como-estas",
+    "text": "¿Cómo estás?",
+    "en": "How are you?",
+    "ru": "Как дела? / Как ты?",
+    "ipa": "/ˈko.mo esˈtas/",
+    "soundEn": "KOH-moh es-TAHS",
+    "soundRu": "ко́-мо эс-та́с",
+    "context": "На «ты». Вежливо, на «вы» — {{¿Cómo está?|ко́-мо эс-та́|как вы?}} В Аргентине и Уругвае форма та же: {{vos estás|бос эс-та́с|ты есть}}.",
+    "breakdown": [
+      {
+        "text": "cómo",
+        "soundRu": "ко́-мо",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "estás",
+        "soundRu": "эс-та́с",
+        "en": "you are",
+        "ru": "ты (поживаешь)"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 2
+    },
+    "variants": {
+      "mx": {
+        "notes": "С друзьями — {{¿Qué onda?|кэ о́н-да|как оно?}}"
+      },
+      "car": {
+        "ipa": "/ˈko.mo ehˈtah/",
+        "soundEn": "KOH-moh eh-TAH",
+        "soundRu": "ко́-мо эх-та́х",
+        "breakdown": [
+          {
+            "text": "cómo",
+            "soundRu": "ко́-мо",
+            "en": "how",
+            "ru": "как"
+          },
+          {
+            "text": "estás",
+            "soundRu": "эх-та́х",
+            "en": "you are",
+            "ru": "ты (поживаешь)"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ˈko.mo ehˈtah/",
+        "soundEn": "KOH-moh eh-TAH",
+        "soundRu": "ко́-мо эх-та́х",
+        "notes": "С друзьями в Чили — {{¿cómo estái?|ко́-мо эх-та́й|как дела?}}",
+        "breakdown": [
+          {
+            "text": "cómo",
+            "soundRu": "ко́-мо",
+            "en": "how",
+            "ru": "как"
+          },
+          {
+            "text": "estás",
+            "soundRu": "эх-та́х",
+            "en": "you are",
+            "ru": "ты (поживаешь)"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/como-estas.es.mp3",
+      "mx": "audio/es/phrases/como-estas.mx.mp3",
+      "car": "audio/es/phrases/como-estas.car.mp3",
+      "and": "audio/es/phrases/como-estas.and.mp3",
+      "rio": "audio/es/phrases/como-estas.rio.mp3",
+      "cl": "audio/es/phrases/como-estas.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bien-gracias",
+    "en": "Fine, thanks. And you?",
+    "ru": "Хорошо, спасибо. А ты?",
+    "context": "Вежливо — {{¿y usted?|и ус-тэ́д|а вы?}}",
+    "breakdown": [
+      {
+        "text": "bien",
+        "soundRu": "бьен",
+        "en": "well",
+        "ru": "хорошо"
+      },
+      {
+        "text": "gracias",
+        "soundRu": "гра́-сьях",
+        "en": "thank you",
+        "ru": "спасибо"
+      },
+      {
+        "text": "y",
+        "soundRu": "и",
+        "en": "and",
+        "ru": "а"
+      },
+      {
+        "text": "tú",
+        "soundRu": "ту",
+        "en": "you",
+        "ru": "ты"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 3
+    },
+    "variants": {
+      "es": {
+        "text": "Bien, gracias, ¿y tú?",
+        "ipa": "/bjen ˈɡɾa.θjas i tu/",
+        "soundEn": "byen, GRAH-thyahs, ee too",
+        "soundRu": "бьен, гра́-θьяс, и ту",
+        "breakdown": [
+          {
+            "text": "bien",
+            "soundRu": "бьен",
+            "en": "well",
+            "ru": "хорошо"
+          },
+          {
+            "text": "gracias",
+            "soundRu": "гра́-θьяс",
+            "en": "thank you",
+            "ru": "спасибо"
+          },
+          {
+            "text": "y",
+            "soundRu": "и",
+            "en": "and",
+            "ru": "а"
+          },
+          {
+            "text": "tú",
+            "soundRu": "ту",
+            "en": "you",
+            "ru": "ты"
+          }
+        ]
+      },
+      "mx": {
+        "text": "Bien, gracias, ¿y tú?",
+        "ipa": "/bjen ˈɡɾa.sjas i tu/",
+        "soundEn": "byen, GRAH-syahs, ee too",
+        "soundRu": "бьен, гра́-сьяс, и ту",
+        "breakdown": [
+          {
+            "text": "bien",
+            "soundRu": "бьен",
+            "en": "well",
+            "ru": "хорошо"
+          },
+          {
+            "text": "gracias",
+            "soundRu": "гра́-сьяс",
+            "en": "thank you",
+            "ru": "спасибо"
+          },
+          {
+            "text": "y",
+            "soundRu": "и",
+            "en": "and",
+            "ru": "а"
+          },
+          {
+            "text": "tú",
+            "soundRu": "ту",
+            "en": "you",
+            "ru": "ты"
+          }
+        ]
+      },
+      "car": {
+        "text": "Bien, gracias, ¿y tú?",
+        "ipa": "/bjen ˈɡɾa.sjah i tu/",
+        "soundEn": "byen, GRAH-syah, ee too",
+        "soundRu": "бьен, гра́-сьях, и ту"
+      },
+      "and": {
+        "text": "Bien, gracias, ¿y usted?",
+        "ipa": "/bjen ˈɡɾa.sjas i usˈteð/",
+        "soundEn": "byen, GRAH-syahs, ee oos-TED",
+        "soundRu": "бьен, гра́-сьяс, и ус-тэ́д",
+        "notes": "В Колумбии {{usted|ус-тэ́д|вы}} говорят и знакомым.",
+        "breakdown": [
+          {
+            "text": "bien",
+            "soundRu": "бьен",
+            "en": "well",
+            "ru": "хорошо"
+          },
+          {
+            "text": "gracias",
+            "soundRu": "гра́-сьяс",
+            "en": "thank you",
+            "ru": "спасибо"
+          },
+          {
+            "text": "y",
+            "soundRu": "и",
+            "en": "and",
+            "ru": "а"
+          },
+          {
+            "text": "usted",
+            "soundRu": "ус-тэ́д",
+            "en": "you (polite)",
+            "ru": "вы"
+          }
+        ]
+      },
+      "rio": {
+        "text": "Bien, gracias, ¿y vos?",
+        "ipa": "/bjen ˈɡɾa.sjas i βos/",
+        "soundEn": "byen, GRAH-syahs, ee bohs",
+        "soundRu": "бьен, гра́-сьяс, и бос",
+        "breakdown": [
+          {
+            "text": "bien",
+            "soundRu": "бьен",
+            "en": "well",
+            "ru": "хорошо"
+          },
+          {
+            "text": "gracias",
+            "soundRu": "гра́-сьяс",
+            "en": "thank you",
+            "ru": "спасибо"
+          },
+          {
+            "text": "y",
+            "soundRu": "и",
+            "en": "and",
+            "ru": "а"
+          },
+          {
+            "text": "vos",
+            "soundRu": "бос",
+            "en": "you",
+            "ru": "ты"
+          }
+        ]
+      },
+      "cl": {
+        "text": "Bien, gracias, ¿y tú?",
+        "ipa": "/bjen ˈɡɾa.sjah i tu/",
+        "soundEn": "byen, GRAH-syah, ee too",
+        "soundRu": "бьен, гра́-сьях, и ту"
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/bien-gracias.es.mp3",
+      "mx": "audio/es/phrases/bien-gracias.mx.mp3",
+      "car": "audio/es/phrases/bien-gracias.car.mp3",
+      "and": "audio/es/phrases/bien-gracias.and.mp3",
+      "rio": "audio/es/phrases/bien-gracias.rio.mp3",
+      "cl": "audio/es/phrases/bien-gracias.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "me-llamo",
+    "text": "Me llamo…",
+    "en": "My name is…",
+    "ru": "Меня зовут…",
+    "ipa": "/me ˈʝa.mo/",
+    "soundEn": "meh YAH-moh",
+    "soundRu": "мэ я́-мо",
+    "context": "Буквально «я себя зову». Проще: {{Soy Ana|сой а́-на|я Ана}}.",
+    "breakdown": [
+      {
+        "text": "me",
+        "soundRu": "мэ",
+        "en": "myself",
+        "ru": "себя"
+      },
+      {
+        "text": "llamo",
+        "soundRu": "я́-мо",
+        "en": "I call",
+        "ru": "зову"
+      }
+    ],
+    "say": "Me llamo Ana",
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 4
+    },
+    "variants": {
+      "rio": {
+        "ipa": "/me ˈʃa.mo/",
+        "soundEn": "meh SHAH-moh",
+        "soundRu": "мэ ша́-мо",
+        "breakdown": [
+          {
+            "text": "me",
+            "soundRu": "мэ",
+            "en": "myself",
+            "ru": "себя"
+          },
+          {
+            "text": "llamo",
+            "soundRu": "ша́-мо",
+            "en": "I call",
+            "ru": "зову"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/me-llamo.es.mp3",
+      "mx": "audio/es/phrases/me-llamo.mx.mp3",
+      "car": "audio/es/phrases/me-llamo.car.mp3",
+      "and": "audio/es/phrases/me-llamo.and.mp3",
+      "rio": "audio/es/phrases/me-llamo.rio.mp3",
+      "cl": "audio/es/phrases/me-llamo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "como-te-llamas",
+    "en": "What's your name?",
+    "ru": "Как тебя зовут?",
+    "context": "На «вы» — {{¿Cómo se llama?|ко́-мо сэ я́-ма|как вас зовут?}}",
+    "breakdown": [
+      {
+        "text": "cómo",
+        "soundRu": "ко́-мо",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "te",
+        "soundRu": "тэ",
+        "en": "yourself",
+        "ru": "себя"
+      },
+      {
+        "text": "llamas",
+        "soundRu": "я́-мас",
+        "en": "you call",
+        "ru": "зовёшь"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 5
+    },
+    "variants": {
+      "es": {
+        "text": "¿Cómo te llamas?",
+        "ipa": "/ˈko.mo te ˈʝa.mas/",
+        "soundEn": "KOH-moh teh YAH-mahs",
+        "soundRu": "ко́-мо тэ я́-мас"
+      },
+      "mx": {
+        "text": "¿Cómo te llamas?",
+        "ipa": "/ˈko.mo te ˈʝa.mas/",
+        "soundEn": "KOH-moh teh YAH-mahs",
+        "soundRu": "ко́-мо тэ я́-мас"
+      },
+      "car": {
+        "text": "¿Cómo te llamas?",
+        "ipa": "/ˈko.mo te ˈʝa.mah/",
+        "soundEn": "KOH-moh teh YAH-mah",
+        "soundRu": "ко́-мо тэ я́-мах",
+        "breakdown": [
+          {
+            "text": "cómo",
+            "soundRu": "ко́-мо",
+            "en": "how",
+            "ru": "как"
+          },
+          {
+            "text": "te",
+            "soundRu": "тэ",
+            "en": "yourself",
+            "ru": "себя"
+          },
+          {
+            "text": "llamas",
+            "soundRu": "я́-мах",
+            "en": "you call",
+            "ru": "зовёшь"
+          }
+        ]
+      },
+      "and": {
+        "text": "¿Cómo te llamas?",
+        "ipa": "/ˈko.mo te ˈʝa.mas/",
+        "soundEn": "KOH-moh teh YAH-mahs",
+        "soundRu": "ко́-мо тэ я́-мас"
+      },
+      "rio": {
+        "text": "¿Cómo te llamás?",
+        "ipa": "/ˈko.mo te ʃaˈmas/",
+        "soundEn": "KOH-moh teh shah-MAHS",
+        "soundRu": "ко́-мо тэ ша-ма́с",
+        "notes": "Форма для {{vos|бос|ты}}: ударение на последний слог.",
+        "breakdown": [
+          {
+            "text": "cómo",
+            "soundRu": "ко́-мо",
+            "en": "how",
+            "ru": "как"
+          },
+          {
+            "text": "te",
+            "soundRu": "тэ",
+            "en": "yourself",
+            "ru": "себя"
+          },
+          {
+            "text": "llamás",
+            "soundRu": "ша-ма́с",
+            "en": "you call",
+            "ru": "зовёшь"
+          }
+        ]
+      },
+      "cl": {
+        "text": "¿Cómo te llamas?",
+        "ipa": "/ˈko.mo te ˈʝa.mah/",
+        "soundEn": "KOH-moh teh YAH-mah",
+        "soundRu": "ко́-мо тэ я́-мах",
+        "breakdown": [
+          {
+            "text": "cómo",
+            "soundRu": "ко́-мо",
+            "en": "how",
+            "ru": "как"
+          },
+          {
+            "text": "te",
+            "soundRu": "тэ",
+            "en": "yourself",
+            "ru": "себя"
+          },
+          {
+            "text": "llamas",
+            "soundRu": "я́-мах",
+            "en": "you call",
+            "ru": "зовёшь"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/como-te-llamas.es.mp3",
+      "mx": "audio/es/phrases/como-te-llamas.mx.mp3",
+      "car": "audio/es/phrases/como-te-llamas.car.mp3",
+      "and": "audio/es/phrases/como-te-llamas.and.mp3",
+      "rio": "audio/es/phrases/como-te-llamas.rio.mp3",
+      "cl": "audio/es/phrases/como-te-llamas.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "soy-de-rusia",
+    "text": "Soy de Rusia",
+    "en": "I'm from Russia",
+    "ru": "Я из России",
+    "ipa": "/soj ðe ˈru.sja/",
+    "soundEn": "soy deh RROO-syah",
+    "soundRu": "сой дэ рру́-сья",
+    "context": "Я русский — {{soy ruso|сой рру́-со|я русский}}, я русская — {{soy rusa|сой рру́-са|я русская}}. Вопрос: {{¿De dónde eres?|дэ до́н-дэ э́-рэс|откуда ты?}}",
+    "breakdown": [
+      {
+        "text": "soy",
+        "soundRu": "сой",
+        "en": "I am",
+        "ru": "я есть"
+      },
+      {
+        "text": "de",
+        "soundRu": "дэ",
+        "en": "from",
+        "ru": "из"
+      },
+      {
+        "text": "Rusia",
+        "soundRu": "рру́-сья",
+        "en": "Russia",
+        "ru": "России"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 6
+    },
+    "audio": {
+      "es": "audio/es/phrases/soy-de-rusia.es.mp3",
+      "mx": "audio/es/phrases/soy-de-rusia.mx.mp3",
+      "car": "audio/es/phrases/soy-de-rusia.car.mp3",
+      "and": "audio/es/phrases/soy-de-rusia.and.mp3",
+      "rio": "audio/es/phrases/soy-de-rusia.rio.mp3",
+      "cl": "audio/es/phrases/soy-de-rusia.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "habla-ingles",
+    "text": "¿Habla inglés?",
+    "en": "Do you speak English?",
+    "ru": "Вы говорите по-английски?",
+    "ipa": "/ˈa.βla iŋˈɡles/",
+    "soundEn": "AH-blah een-GLES",
+    "soundRu": "а́-бла ин-гле́с",
+    "context": "На «вы», так спрашивают незнакомых. На «ты» — {{¿Hablas inglés?|а́-блас ин-гле́с|ты говоришь по-английски?}}",
+    "breakdown": [
+      {
+        "text": "habla",
+        "soundRu": "а́-бла",
+        "en": "you speak (polite)",
+        "ru": "вы говорите"
+      },
+      {
+        "text": "inglés",
+        "soundRu": "ин-гле́с",
+        "en": "English",
+        "ru": "по-английски"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 7
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈa.βla iŋˈɡleh/",
+        "soundEn": "AH-blah een-GLEH",
+        "soundRu": "а́-бла ин-гле́х",
+        "breakdown": [
+          {
+            "text": "habla",
+            "soundRu": "а́-бла",
+            "en": "you speak (polite)",
+            "ru": "вы говорите"
+          },
+          {
+            "text": "inglés",
+            "soundRu": "ин-гле́х",
+            "en": "English",
+            "ru": "по-английски"
+          }
+        ]
+      },
+      "rio": {
+        "notes": "На «ты» в Аргентине и Уругвае — {{¿Hablás inglés?|а-бла́с ин-гле́с|ты говоришь по-английски?}}"
+      },
+      "cl": {
+        "ipa": "/ˈa.βla iŋˈɡleh/",
+        "soundEn": "AH-blah een-GLEH",
+        "soundRu": "а́-бла ин-гле́х",
+        "breakdown": [
+          {
+            "text": "habla",
+            "soundRu": "а́-бла",
+            "en": "you speak (polite)",
+            "ru": "вы говорите"
+          },
+          {
+            "text": "inglés",
+            "soundRu": "ин-гле́х",
+            "en": "English",
+            "ru": "по-английски"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/habla-ingles.es.mp3",
+      "mx": "audio/es/phrases/habla-ingles.mx.mp3",
+      "car": "audio/es/phrases/habla-ingles.car.mp3",
+      "and": "audio/es/phrases/habla-ingles.and.mp3",
+      "rio": "audio/es/phrases/habla-ingles.rio.mp3",
+      "cl": "audio/es/phrases/habla-ingles.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "habla-ruso",
+    "text": "¿Habla ruso?",
+    "en": "Do you speak Russian?",
+    "ru": "Вы говорите по-русски?",
+    "ipa": "/ˈa.βla ˈru.so/",
+    "soundEn": "AH-blah RROO-soh",
+    "soundRu": "а́-бла рру́-со",
+    "context": "На «ты» — {{¿Hablas ruso?|а́-блас рру́-со|ты говоришь по-русски?}}",
+    "breakdown": [
+      {
+        "text": "habla",
+        "soundRu": "а́-бла",
+        "en": "you speak (polite)",
+        "ru": "вы говорите"
+      },
+      {
+        "text": "ruso",
+        "soundRu": "рру́-со",
+        "en": "Russian",
+        "ru": "по-русски"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 8
+    },
+    "variants": {
+      "rio": {
+        "notes": "На «ты» в Аргентине и Уругвае — {{¿Hablás ruso?|а-бла́с рру́-со|ты говоришь по-русски?}}"
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/habla-ruso.es.mp3",
+      "mx": "audio/es/phrases/habla-ruso.mx.mp3",
+      "car": "audio/es/phrases/habla-ruso.car.mp3",
+      "and": "audio/es/phrases/habla-ruso.and.mp3",
+      "rio": "audio/es/phrases/habla-ruso.rio.mp3",
+      "cl": "audio/es/phrases/habla-ruso.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hablo-un-poco",
+    "text": "Hablo un poco de español",
+    "en": "I speak a little Spanish",
+    "ru": "Я немного говорю по-испански",
+    "ipa": "/ˈa.βlo un ˈpo.ko ðe es.paˈɲol/",
+    "soundEn": "AH-bloh oon POH-koh deh es-pah-NYOHL",
+    "soundRu": "а́-бло ун по́-ко дэ эс-па-ньо́ль",
+    "context": "Испанский язык — {{el español|эль эс-па-ньо́ль|испанский язык}}. В Испании и части Латинской Америки его ещё называют {{el castellano|эль кас-тэ-я́-но|кастильский}}.",
+    "breakdown": [
+      {
+        "text": "hablo",
+        "soundRu": "а́-бло",
+        "en": "I speak",
+        "ru": "я говорю"
+      },
+      {
+        "text": "un poco",
+        "soundRu": "ун по́-ко",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "de",
+        "soundRu": "дэ",
+        "en": "of",
+        "ru": "(предлог)"
+      },
+      {
+        "text": "español",
+        "soundRu": "эс-па-ньо́ль",
+        "en": "Spanish",
+        "ru": "испанский"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 9
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈa.βlo un ˈpo.ko ðe eh.paˈɲol/",
+        "soundEn": "AH-bloh oon POH-koh deh eh-pah-NYOHL",
+        "soundRu": "а́-бло ун по́-ко дэ эх-па-ньо́ль",
+        "breakdown": [
+          {
+            "text": "hablo",
+            "soundRu": "а́-бло",
+            "en": "I speak",
+            "ru": "я говорю"
+          },
+          {
+            "text": "un poco",
+            "soundRu": "ун по́-ко",
+            "en": "a little",
+            "ru": "немного"
+          },
+          {
+            "text": "de",
+            "soundRu": "дэ",
+            "en": "of",
+            "ru": "(предлог)"
+          },
+          {
+            "text": "español",
+            "soundRu": "эх-па-ньо́ль",
+            "en": "Spanish",
+            "ru": "испанский"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ˈa.βlo un ˈpo.ko ðe eh.paˈɲol/",
+        "soundEn": "AH-bloh oon POH-koh deh eh-pah-NYOHL",
+        "soundRu": "а́-бло ун по́-ко дэ эх-па-ньо́ль",
+        "breakdown": [
+          {
+            "text": "hablo",
+            "soundRu": "а́-бло",
+            "en": "I speak",
+            "ru": "я говорю"
+          },
+          {
+            "text": "un poco",
+            "soundRu": "ун по́-ко",
+            "en": "a little",
+            "ru": "немного"
+          },
+          {
+            "text": "de",
+            "soundRu": "дэ",
+            "en": "of",
+            "ru": "(предлог)"
+          },
+          {
+            "text": "español",
+            "soundRu": "эх-па-ньо́ль",
+            "en": "Spanish",
+            "ru": "испанский"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/hablo-un-poco.es.mp3",
+      "mx": "audio/es/phrases/hablo-un-poco.mx.mp3",
+      "car": "audio/es/phrases/hablo-un-poco.car.mp3",
+      "and": "audio/es/phrases/hablo-un-poco.and.mp3",
+      "rio": "audio/es/phrases/hablo-un-poco.rio.mp3",
+      "cl": "audio/es/phrases/hablo-un-poco.cl.mp3"
     },
     "verified": false
   },
@@ -45,9 +819,9 @@
     "en": "I don't understand",
     "ru": "Я не понимаю",
     "ipa": "/no enˈtjen.do/",
-    "soundEn": "noh en-TYEHN-doh",
+    "soundEn": "noh en-TYEN-doh",
     "soundRu": "но эн-тье́н-до",
-    "context": "Чтобы сказать «я понимаю» — {{entiendo|эн-тье́н-до|понимаю}}.",
+    "context": "Понимаю — {{entiendo|эн-тье́н-до|понимаю}}. Ещё говорят {{no comprendo|но ком-прэ́н-до|не понимаю}}.",
     "breakdown": [
       {
         "text": "no",
@@ -67,7 +841,7 @@
     ],
     "learnFirst": {
       "deck": "essentials",
-      "order": 2
+      "order": 10
     },
     "audio": {
       "es": "audio/es/phrases/no-entiendo.es.mp3",
@@ -80,14 +854,483 @@
     "verified": false
   },
   {
+    "id": "mas-despacio",
+    "text": "Más despacio, por favor",
+    "en": "Slower, please",
+    "ru": "Помедленнее, пожалуйста",
+    "ipa": "/mas ðesˈpa.sjo poɾ faˈβoɾ/",
+    "soundEn": "mahs des-PAH-syoh, pohr fah-BOHR",
+    "soundRu": "мас дэс-па́-сьо, пор фа-бо́р",
+    "context": "Если говорят слишком быстро. Можно добавить {{Hable más despacio|а́-бле мас дэс-па́-сьо|говорите медленнее}}.",
+    "breakdown": [
+      {
+        "text": "más",
+        "soundRu": "мас",
+        "en": "more",
+        "ru": "более"
+      },
+      {
+        "text": "despacio",
+        "soundRu": "дэс-па́-сьо",
+        "en": "slowly",
+        "ru": "медленно"
+      },
+      {
+        "text": "por favor",
+        "soundRu": "пор фа-бо́р",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 11
+    },
+    "variants": {
+      "es": {
+        "ipa": "/mas ðesˈpa.θjo poɾ faˈβoɾ/",
+        "soundEn": "mahs des-PAH-thyoh, pohr fah-BOHR",
+        "soundRu": "мас дэс-па́-θьо, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "más",
+            "soundRu": "мас",
+            "en": "more",
+            "ru": "более"
+          },
+          {
+            "text": "despacio",
+            "soundRu": "дэс-па́-θьо",
+            "en": "slowly",
+            "ru": "медленно"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      },
+      "car": {
+        "ipa": "/mah ðehˈpa.sjo poɾ faˈβoɾ/",
+        "soundEn": "mah deh-PAH-syoh, pohr fah-BOHR",
+        "soundRu": "мах дэх-па́-сьо, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "más",
+            "soundRu": "мах",
+            "en": "more",
+            "ru": "более"
+          },
+          {
+            "text": "despacio",
+            "soundRu": "дэх-па́-сьо",
+            "en": "slowly",
+            "ru": "медленно"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/mah ðehˈpa.sjo poɾ faˈβoɾ/",
+        "soundEn": "mah deh-PAH-syoh, pohr fah-BOHR",
+        "soundRu": "мах дэх-па́-сьо, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "más",
+            "soundRu": "мах",
+            "en": "more",
+            "ru": "более"
+          },
+          {
+            "text": "despacio",
+            "soundRu": "дэх-па́-сьо",
+            "en": "slowly",
+            "ru": "медленно"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/mas-despacio.es.mp3",
+      "mx": "audio/es/phrases/mas-despacio.mx.mp3",
+      "car": "audio/es/phrases/mas-despacio.car.mp3",
+      "and": "audio/es/phrases/mas-despacio.and.mp3",
+      "rio": "audio/es/phrases/mas-despacio.rio.mp3",
+      "cl": "audio/es/phrases/mas-despacio.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "puede-repetir",
+    "text": "¿Puede repetir, por favor?",
+    "en": "Could you repeat that, please?",
+    "ru": "Повторите, пожалуйста",
+    "ipa": "/ˈpwe.ðe re.peˈtiɾ poɾ faˈβoɾ/",
+    "soundEn": "PWEH-deh rreh-peh-TEER, pohr fah-BOHR",
+    "soundRu": "пуэ́-дэ ррэ-пэ-ти́р, пор фа-бо́р",
+    "context": "На «ты» — {{¿Puedes repetir?|пуэ́-дэс ррэ-пэ-ти́р|можешь повторить?}}",
+    "breakdown": [
+      {
+        "text": "puede",
+        "soundRu": "пуэ́-дэ",
+        "en": "you can (polite)",
+        "ru": "вы можете"
+      },
+      {
+        "text": "repetir",
+        "soundRu": "ррэ-пэ-ти́р",
+        "en": "repeat",
+        "ru": "повторить"
+      },
+      {
+        "text": "por favor",
+        "soundRu": "пор фа-бо́р",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 12
+    },
+    "variants": {
+      "rio": {
+        "notes": "На «ты» — {{¿Podés repetir?|по-дэ́с ррэ-пэ-ти́р|можешь повторить?}}"
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/puede-repetir.es.mp3",
+      "mx": "audio/es/phrases/puede-repetir.mx.mp3",
+      "car": "audio/es/phrases/puede-repetir.car.mp3",
+      "and": "audio/es/phrases/puede-repetir.and.mp3",
+      "rio": "audio/es/phrases/puede-repetir.rio.mp3",
+      "cl": "audio/es/phrases/puede-repetir.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "como-se-dice",
+    "text": "¿Cómo se dice…?",
+    "en": "How do you say…?",
+    "ru": "Как сказать…?",
+    "ipa": "/ˈko.mo se ˈði.se/",
+    "soundEn": "KOH-moh seh DEE-seh",
+    "soundRu": "ко́-мо сэ ди́-сэ",
+    "context": "{{¿Cómo se dice «gracias» en ruso?|ко́-мо сэ ди́-сэ гра́-сьяс эн рру́-со|как сказать «спасибо» по-русски?}}",
+    "breakdown": [
+      {
+        "text": "cómo",
+        "soundRu": "ко́-мо",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "se",
+        "soundRu": "сэ",
+        "en": "(one)",
+        "ru": "себя"
+      },
+      {
+        "text": "dice",
+        "soundRu": "ди́-сэ",
+        "en": "says",
+        "ru": "говорит"
+      }
+    ],
+    "say": "¿Cómo se dice?",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 13
+    },
+    "variants": {
+      "es": {
+        "ipa": "/ˈko.mo se ˈði.θe/",
+        "soundEn": "KOH-moh seh DEE-theh",
+        "soundRu": "ко́-мо сэ ди́-θэ",
+        "breakdown": [
+          {
+            "text": "cómo",
+            "soundRu": "ко́-мо",
+            "en": "how",
+            "ru": "как"
+          },
+          {
+            "text": "se",
+            "soundRu": "сэ",
+            "en": "(one)",
+            "ru": "себя"
+          },
+          {
+            "text": "dice",
+            "soundRu": "ди́-θэ",
+            "en": "says",
+            "ru": "говорит"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/como-se-dice.es.mp3",
+      "mx": "audio/es/phrases/como-se-dice.mx.mp3",
+      "car": "audio/es/phrases/como-se-dice.car.mp3",
+      "and": "audio/es/phrases/como-se-dice.and.mp3",
+      "rio": "audio/es/phrases/como-se-dice.rio.mp3",
+      "cl": "audio/es/phrases/como-se-dice.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "que-significa",
+    "text": "¿Qué significa…?",
+    "en": "What does … mean?",
+    "ru": "Что значит…?",
+    "ipa": "/ke siɣ.niˈfi.ka/",
+    "soundEn": "keh seeg-nee-FEE-kah",
+    "soundRu": "кэ сиг-ни-фи́-ка",
+    "context": "Ещё: {{¿Qué quiere decir…?|кэ кье́-рэ дэ-си́р|что значит…?}}",
+    "breakdown": [
+      {
+        "text": "qué",
+        "soundRu": "кэ",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "significa",
+        "soundRu": "сиг-ни-фи́-ка",
+        "en": "means",
+        "ru": "значит"
+      }
+    ],
+    "say": "¿Qué significa?",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 14
+    },
+    "audio": {
+      "es": "audio/es/phrases/que-significa.es.mp3",
+      "mx": "audio/es/phrases/que-significa.mx.mp3",
+      "car": "audio/es/phrases/que-significa.car.mp3",
+      "and": "audio/es/phrases/que-significa.and.mp3",
+      "rio": "audio/es/phrases/que-significa.rio.mp3",
+      "cl": "audio/es/phrases/que-significa.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "no-se",
+    "text": "No sé",
+    "en": "I don't know",
+    "ru": "Я не знаю",
+    "ipa": "/no se/",
+    "soundEn": "noh seh",
+    "soundRu": "но сэ",
+    "context": "{{sé|сэ|знаю}} со знаком — «знаю». Без знака {{se|сэ|себя}} — другое слово.",
+    "breakdown": [
+      {
+        "text": "no",
+        "soundRu": "но",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "sé",
+        "soundRu": "сэ",
+        "en": "I know",
+        "ru": "знаю"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 15
+    },
+    "audio": {
+      "es": "audio/es/phrases/no-se.es.mp3",
+      "mx": "audio/es/phrases/no-se.mx.mp3",
+      "car": "audio/es/phrases/no-se.car.mp3",
+      "and": "audio/es/phrases/no-se.and.mp3",
+      "rio": "audio/es/phrases/no-se.rio.mp3",
+      "cl": "audio/es/phrases/no-se.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuanto-cuesta",
+    "text": "¿Cuánto cuesta?",
+    "en": "How much is it?",
+    "ru": "Сколько стоит?",
+    "ipa": "/ˈkwan.to ˈkwes.ta/",
+    "soundEn": "KWAHN-toh KWES-tah",
+    "soundRu": "куа́н-то куэ́с-та",
+    "context": "Самый нужный вопрос в магазине. Ещё: {{¿Cuánto es?|куа́н-то эс|сколько с меня?}} — «Сколько с меня?»",
+    "breakdown": [
+      {
+        "text": "cuánto",
+        "soundRu": "куа́н-то",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "cuesta",
+        "soundRu": "куэ́с-та",
+        "en": "costs",
+        "ru": "стоит"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 16
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈkwan.to ˈkweh.ta/",
+        "soundEn": "KWAHN-toh KWEH-tah",
+        "soundRu": "куа́н-то куэ́х-та",
+        "breakdown": [
+          {
+            "text": "cuánto",
+            "soundRu": "куа́н-то",
+            "en": "how much",
+            "ru": "сколько"
+          },
+          {
+            "text": "cuesta",
+            "soundRu": "куэ́х-та",
+            "en": "costs",
+            "ru": "стоит"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ˈkwan.to ˈkweh.ta/",
+        "soundEn": "KWAHN-toh KWEH-tah",
+        "soundRu": "куа́н-то куэ́х-та",
+        "breakdown": [
+          {
+            "text": "cuánto",
+            "soundRu": "куа́н-то",
+            "en": "how much",
+            "ru": "сколько"
+          },
+          {
+            "text": "cuesta",
+            "soundRu": "куэ́х-та",
+            "en": "costs",
+            "ru": "стоит"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/cuanto-cuesta.es.mp3",
+      "mx": "audio/es/phrases/cuanto-cuesta.mx.mp3",
+      "car": "audio/es/phrases/cuanto-cuesta.car.mp3",
+      "and": "audio/es/phrases/cuanto-cuesta.and.mp3",
+      "rio": "audio/es/phrases/cuanto-cuesta.rio.mp3",
+      "cl": "audio/es/phrases/cuanto-cuesta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "puedo-pagar-con-tarjeta",
+    "text": "¿Puedo pagar con tarjeta?",
+    "en": "Can I pay by card?",
+    "ru": "Можно оплатить картой?",
+    "ipa": "/ˈpwe.ðo paˈɣaɾ kon taɾˈxe.ta/",
+    "soundEn": "PWEH-doh pah-GAHR kohn tahr-HEH-tah",
+    "soundRu": "пуэ́-до па-га́р кон тар-хэ́-та",
+    "context": "Наличными — {{en efectivo|эн э-фэк-ти́-бо|наличными}}.",
+    "breakdown": [
+      {
+        "text": "puedo",
+        "soundRu": "пуэ́-до",
+        "en": "I can",
+        "ru": "могу"
+      },
+      {
+        "text": "pagar",
+        "soundRu": "па-га́р",
+        "en": "pay",
+        "ru": "заплатить"
+      },
+      {
+        "text": "con",
+        "soundRu": "кон",
+        "en": "with",
+        "ru": "с"
+      },
+      {
+        "text": "tarjeta",
+        "soundRu": "тар-хэ́-та",
+        "en": "card",
+        "ru": "карта"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 17
+    },
+    "variants": {
+      "es": {
+        "soundEn": "PWEH-doh pah-GAHR kohn tahr-KHEH-tah"
+      },
+      "car": {
+        "ipa": "/ˈpwe.ðo paˈɣaɾ kon taɾˈhe.ta/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/puedo-pagar-con-tarjeta.es.mp3",
+      "mx": "audio/es/phrases/puedo-pagar-con-tarjeta.mx.mp3",
+      "car": "audio/es/phrases/puedo-pagar-con-tarjeta.car.mp3",
+      "and": "audio/es/phrases/puedo-pagar-con-tarjeta.and.mp3",
+      "rio": "audio/es/phrases/puedo-pagar-con-tarjeta.rio.mp3",
+      "cl": "audio/es/phrases/puedo-pagar-con-tarjeta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
     "id": "la-cuenta",
     "text": "La cuenta, por favor",
     "en": "The bill, please",
     "ru": "Счёт, пожалуйста",
     "ipa": "/la ˈkwen.ta poɾ faˈβoɾ/",
-    "soundEn": "lah KWEHN-tah, pohr fah-VOHR",
-    "soundRu": "ла куэ́н-та, пор фа-во́р",
-    "context": "Так просят счёт везде. В Испании часто просто: {{¿Me cobras?|мэ ко́-брас|рассчитаете меня?}}",
+    "soundEn": "lah KWEN-tah, pohr fah-BOHR",
+    "soundRu": "ла куэ́н-та, пор фа-бо́р",
+    "context": "Так просят счёт везде.",
     "breakdown": [
       {
         "text": "la cuenta",
@@ -97,7 +1340,7 @@
       },
       {
         "text": "por favor",
-        "soundRu": "пор фа-во́р",
+        "soundRu": "пор фа-бо́р",
         "en": "please",
         "ru": "пожалуйста"
       }
@@ -107,7 +1350,12 @@
     ],
     "learnFirst": {
       "deck": "essentials",
-      "order": 3
+      "order": 18
+    },
+    "variants": {
+      "es": {
+        "notes": "В Испании часто просто {{¿Me cobras?|мэ ко́-брас|рассчитаете меня?}}"
+      }
     },
     "audio": {
       "es": "audio/es/phrases/la-cuenta.es.mp3",
@@ -120,6 +1368,241 @@
     "verified": false
   },
   {
+    "id": "mesa-para-dos",
+    "text": "Una mesa para dos, por favor",
+    "en": "A table for two, please",
+    "ru": "Столик на двоих, пожалуйста",
+    "ipa": "/ˈu.na ˈme.sa ˈpa.ɾa ðos poɾ faˈβoɾ/",
+    "soundEn": "OO-nah MEH-sah PAH-rah dohs, pohr fah-BOHR",
+    "soundRu": "у́-на мэ́-са па́-ра дос, пор фа-бо́р",
+    "breakdown": [
+      {
+        "text": "una",
+        "soundRu": "у́-на",
+        "en": "a",
+        "ru": "один"
+      },
+      {
+        "text": "mesa",
+        "soundRu": "мэ́-са",
+        "en": "table",
+        "ru": "стол"
+      },
+      {
+        "text": "para",
+        "soundRu": "па́-ра",
+        "en": "for",
+        "ru": "для"
+      },
+      {
+        "text": "dos",
+        "soundRu": "дос",
+        "en": "two",
+        "ru": "двоих"
+      },
+      {
+        "text": "por favor",
+        "soundRu": "пор фа-бо́р",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 19
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈu.na ˈme.sa ˈpa.ɾa ðoh poɾ faˈβoɾ/",
+        "soundEn": "OO-nah MEH-sah PAH-rah doh, pohr fah-BOHR",
+        "soundRu": "у́-на мэ́-са па́-ра дох, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "una",
+            "soundRu": "у́-на",
+            "en": "a",
+            "ru": "один"
+          },
+          {
+            "text": "mesa",
+            "soundRu": "мэ́-са",
+            "en": "table",
+            "ru": "стол"
+          },
+          {
+            "text": "para",
+            "soundRu": "па́-ра",
+            "en": "for",
+            "ru": "для"
+          },
+          {
+            "text": "dos",
+            "soundRu": "дох",
+            "en": "two",
+            "ru": "двоих"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ˈu.na ˈme.sa ˈpa.ɾa ðoh poɾ faˈβoɾ/",
+        "soundEn": "OO-nah MEH-sah PAH-rah doh, pohr fah-BOHR",
+        "soundRu": "у́-на мэ́-са па́-ра дох, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "una",
+            "soundRu": "у́-на",
+            "en": "a",
+            "ru": "один"
+          },
+          {
+            "text": "mesa",
+            "soundRu": "мэ́-са",
+            "en": "table",
+            "ru": "стол"
+          },
+          {
+            "text": "para",
+            "soundRu": "па́-ра",
+            "en": "for",
+            "ru": "для"
+          },
+          {
+            "text": "dos",
+            "soundRu": "дох",
+            "en": "two",
+            "ru": "двоих"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/mesa-para-dos.es.mp3",
+      "mx": "audio/es/phrases/mesa-para-dos.mx.mp3",
+      "car": "audio/es/phrases/mesa-para-dos.car.mp3",
+      "and": "audio/es/phrases/mesa-para-dos.and.mp3",
+      "rio": "audio/es/phrases/mesa-para-dos.rio.mp3",
+      "cl": "audio/es/phrases/mesa-para-dos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "la-carta",
+    "text": "La carta, por favor",
+    "en": "The menu, please",
+    "ru": "Меню, пожалуйста",
+    "ipa": "/la ˈkaɾ.ta poɾ faˈβoɾ/",
+    "soundEn": "lah KAHR-tah, pohr fah-BOHR",
+    "soundRu": "ла ка́р-та, пор фа-бо́р",
+    "context": "Меню — {{la carta|ла ка́р-та|меню}}. {{el menú|эль мэ-ну́|меню}} тоже понимают везде.",
+    "breakdown": [
+      {
+        "text": "la carta",
+        "soundRu": "ла ка́р-та",
+        "en": "the menu",
+        "ru": "меню"
+      },
+      {
+        "text": "por favor",
+        "soundRu": "пор фа-бо́р",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 20
+    },
+    "variants": {
+      "es": {
+        "notes": "{{el menú del día|эль мэ-ну́ дэль ди́-а|бизнес-ланч}} — в Испании комплексный обед по фиксированной цене."
+      },
+      "mx": {
+        "notes": "В Мексике чаще {{el menú|эль мэ-ну́|меню}}."
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/la-carta.es.mp3",
+      "mx": "audio/es/phrases/la-carta.mx.mp3",
+      "car": "audio/es/phrases/la-carta.car.mp3",
+      "and": "audio/es/phrases/la-carta.and.mp3",
+      "rio": "audio/es/phrases/la-carta.rio.mp3",
+      "cl": "audio/es/phrases/la-carta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "un-cafe",
+    "text": "Un café, por favor",
+    "en": "A coffee, please",
+    "ru": "Кофе, пожалуйста",
+    "ipa": "/un kaˈfe poɾ faˈβoɾ/",
+    "soundEn": "oon kah-FEH, pohr fah-BOHR",
+    "soundRu": "ун ка-фэ́, пор фа-бо́р",
+    "context": "С молоком — {{café con leche|ка-фэ́ кон ле́-че|кофе с молоком}}.",
+    "breakdown": [
+      {
+        "text": "un",
+        "soundRu": "ун",
+        "en": "a",
+        "ru": "один"
+      },
+      {
+        "text": "café",
+        "soundRu": "ка-фэ́",
+        "en": "coffee",
+        "ru": "кофе"
+      },
+      {
+        "text": "por favor",
+        "soundRu": "пор фа-бо́р",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 21
+    },
+    "variants": {
+      "es": {
+        "notes": "Эспрессо — {{un café solo|ун ка-фэ́ со́-ло|чёрный кофе}}, с каплей молока — {{un cortado|ун кор-та́-до|кортадо}}."
+      },
+      "and": {
+        "notes": "В Колумбии маленький чёрный кофе — {{un tinto|ун ти́н-то|чёрный кофе}} (а не красное вино!)."
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/un-cafe.es.mp3",
+      "mx": "audio/es/phrases/un-cafe.mx.mp3",
+      "car": "audio/es/phrases/un-cafe.car.mp3",
+      "and": "audio/es/phrases/un-cafe.and.mp3",
+      "rio": "audio/es/phrases/un-cafe.rio.mp3",
+      "cl": "audio/es/phrases/un-cafe.cl.mp3"
+    },
+    "verified": false
+  },
+  {
     "id": "donde-esta",
     "text": "¿Dónde está…?",
     "en": "Where is…?",
@@ -127,7 +1610,7 @@
     "ipa": "/ˈdon.de esˈta/",
     "soundEn": "DOHN-deh es-TAH",
     "soundRu": "до́н-дэ эс-та́",
-    "context": "Добавьте нужное слово: {{¿Dónde está el baño?|до́н-дэ эс-та́ эль ба́-ньо|где туалет?}}",
+    "context": "Добавьте нужное слово: {{¿Dónde está el hotel?|до́н-дэ эс-та́ эль о-тэ́ль|где гостиница?}}",
     "breakdown": [
       {
         "text": "dónde",
@@ -142,12 +1625,53 @@
         "ru": "находится"
       }
     ],
+    "say": "¿Dónde está?",
     "categories": [
       "transport"
     ],
     "learnFirst": {
       "deck": "essentials",
-      "order": 4
+      "order": 22
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈdon.de ehˈta/",
+        "soundEn": "DOHN-deh eh-TAH",
+        "soundRu": "до́н-дэ эх-та́",
+        "breakdown": [
+          {
+            "text": "dónde",
+            "soundRu": "до́н-дэ",
+            "en": "where",
+            "ru": "где"
+          },
+          {
+            "text": "está",
+            "soundRu": "эх-та́",
+            "en": "is (located)",
+            "ru": "находится"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ˈdon.de ehˈta/",
+        "soundEn": "DOHN-deh eh-TAH",
+        "soundRu": "до́н-дэ эх-та́",
+        "breakdown": [
+          {
+            "text": "dónde",
+            "soundRu": "до́н-дэ",
+            "en": "where",
+            "ru": "где"
+          },
+          {
+            "text": "está",
+            "soundRu": "эх-та́",
+            "en": "is (located)",
+            "ru": "находится"
+          }
+        ]
+      }
     },
     "audio": {
       "es": "audio/es/phrases/donde-esta.es.mp3",
@@ -156,6 +1680,1207 @@
       "and": "audio/es/phrases/donde-esta.and.mp3",
       "rio": "audio/es/phrases/donde-esta.rio.mp3",
       "cl": "audio/es/phrases/donde-esta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "donde-esta-el-bano",
+    "text": "¿Dónde está el baño?",
+    "en": "Where is the toilet?",
+    "ru": "Где туалет?",
+    "ipa": "/ˈdon.de esˈta el ˈβa.ɲo/",
+    "soundEn": "DOHN-deh es-TAH el BAH-nyoh",
+    "soundRu": "до́н-дэ эс-та́ эль ба́-ньо",
+    "context": "Понимают везде.",
+    "breakdown": [
+      {
+        "text": "dónde",
+        "soundRu": "до́н-дэ",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "está",
+        "soundRu": "эс-та́",
+        "en": "is",
+        "ru": "находится"
+      },
+      {
+        "text": "el baño",
+        "soundRu": "эль ба́-ньо",
+        "en": "the bathroom",
+        "ru": "туалет"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 23
+    },
+    "variants": {
+      "es": {
+        "notes": "В Испании ещё: {{¿Dónde están los servicios?|до́н-дэ эс-та́н лос сэр-би́-θьос|где туалет?}}"
+      },
+      "car": {
+        "ipa": "/ˈdon.de ehˈta el ˈβa.ɲo/",
+        "soundEn": "DOHN-deh eh-TAH el BAH-nyoh",
+        "soundRu": "до́н-дэ эх-та́ эль ба́-ньо",
+        "breakdown": [
+          {
+            "text": "dónde",
+            "soundRu": "до́н-дэ",
+            "en": "where",
+            "ru": "где"
+          },
+          {
+            "text": "está",
+            "soundRu": "эх-та́",
+            "en": "is",
+            "ru": "находится"
+          },
+          {
+            "text": "el baño",
+            "soundRu": "эль ба́-ньо",
+            "en": "the bathroom",
+            "ru": "туалет"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ˈdon.de ehˈta el ˈβa.ɲo/",
+        "soundEn": "DOHN-deh eh-TAH el BAH-nyoh",
+        "soundRu": "до́н-дэ эх-та́ эль ба́-ньо",
+        "breakdown": [
+          {
+            "text": "dónde",
+            "soundRu": "до́н-дэ",
+            "en": "where",
+            "ru": "где"
+          },
+          {
+            "text": "está",
+            "soundRu": "эх-та́",
+            "en": "is",
+            "ru": "находится"
+          },
+          {
+            "text": "el baño",
+            "soundRu": "эль ба́-ньо",
+            "en": "the bathroom",
+            "ru": "туалет"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/donde-esta-el-bano.es.mp3",
+      "mx": "audio/es/phrases/donde-esta-el-bano.mx.mp3",
+      "car": "audio/es/phrases/donde-esta-el-bano.car.mp3",
+      "and": "audio/es/phrases/donde-esta-el-bano.and.mp3",
+      "rio": "audio/es/phrases/donde-esta-el-bano.rio.mp3",
+      "cl": "audio/es/phrases/donde-esta-el-bano.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "a-que-hora-abre",
+    "text": "¿A qué hora abre?",
+    "en": "What time does it open?",
+    "ru": "Во сколько открывается?",
+    "ipa": "/a ke ˈo.ɾa ˈa.βɾe/",
+    "soundEn": "ah keh OH-rah AH-breh",
+    "soundRu": "а кэ о́-ра а́-брэ",
+    "context": "Закрывается — {{cierra|сье́-рра|закрывается}}: {{¿A qué hora cierra?|а кэ о́-ра сье́-рра|во сколько закрывается?}}",
+    "breakdown": [
+      {
+        "text": "a qué hora",
+        "soundRu": "а кэ о́-ра",
+        "en": "at what time",
+        "ru": "во сколько"
+      },
+      {
+        "text": "abre",
+        "soundRu": "а́-брэ",
+        "en": "opens",
+        "ru": "открывается"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 24
+    },
+    "audio": {
+      "es": "audio/es/phrases/a-que-hora-abre.es.mp3",
+      "mx": "audio/es/phrases/a-que-hora-abre.mx.mp3",
+      "car": "audio/es/phrases/a-que-hora-abre.car.mp3",
+      "and": "audio/es/phrases/a-que-hora-abre.and.mp3",
+      "rio": "audio/es/phrases/a-que-hora-abre.rio.mp3",
+      "cl": "audio/es/phrases/a-que-hora-abre.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tiene",
+    "text": "¿Tiene…?",
+    "en": "Do you have…?",
+    "ru": "У вас есть…?",
+    "ipa": "/ˈtje.ne/",
+    "soundEn": "TYEH-neh",
+    "soundRu": "тье́-нэ",
+    "context": "В магазине и кафе: {{¿Tiene agua?|тье́-нэ а́-гуа|у вас есть вода?}}",
+    "breakdown": [
+      {
+        "text": "tiene",
+        "soundRu": "тье́-нэ",
+        "en": "you have (polite)",
+        "ru": "у вас есть"
+      }
+    ],
+    "say": "¿Tiene?",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 25
+    },
+    "audio": {
+      "es": "audio/es/phrases/tiene.es.mp3",
+      "mx": "audio/es/phrases/tiene.mx.mp3",
+      "car": "audio/es/phrases/tiene.car.mp3",
+      "and": "audio/es/phrases/tiene.and.mp3",
+      "rio": "audio/es/phrases/tiene.rio.mp3",
+      "cl": "audio/es/phrases/tiene.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quiero-ir-a",
+    "text": "Quiero ir a…",
+    "en": "I want to go to…",
+    "ru": "Я хочу поехать в…",
+    "ipa": "/ˈkje.ɾo iɾ a/",
+    "soundEn": "KYEH-roh eer ah",
+    "soundRu": "кье́-ро ир а",
+    "context": "{{Quiero ir al aeropuerto|кье́-ро ир аль а-э-ро-пуэ́р-то|мне нужно в аэропорт}}. {{a el|а эль|в}} сливается в {{al|аль|в}}.",
+    "breakdown": [
+      {
+        "text": "quiero",
+        "soundRu": "кье́-ро",
+        "en": "I want",
+        "ru": "я хочу"
+      },
+      {
+        "text": "ir",
+        "soundRu": "ир",
+        "en": "go",
+        "ru": "пойти, поехать"
+      },
+      {
+        "text": "a",
+        "soundRu": "а",
+        "en": "to",
+        "ru": "в"
+      }
+    ],
+    "say": "Quiero ir a la playa",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 26
+    },
+    "audio": {
+      "es": "audio/es/phrases/quiero-ir-a.es.mp3",
+      "mx": "audio/es/phrases/quiero-ir-a.mx.mp3",
+      "car": "audio/es/phrases/quiero-ir-a.car.mp3",
+      "and": "audio/es/phrases/quiero-ir-a.and.mp3",
+      "rio": "audio/es/phrases/quiero-ir-a.rio.mp3",
+      "cl": "audio/es/phrases/quiero-ir-a.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "a-esta-direccion",
+    "text": "A esta dirección, por favor",
+    "en": "To this address, please",
+    "ru": "По этому адресу, пожалуйста",
+    "ipa": "/a ˈes.ta ði.ɾekˈsjon poɾ faˈβoɾ/",
+    "soundEn": "ah ES-tah dee-rek-SYOHN, pohr fah-BOHR",
+    "soundRu": "а э́с-та ди-рэк-сьо́н, пор фа-бо́р",
+    "context": "Таксисту, показывая адрес на телефоне.",
+    "breakdown": [
+      {
+        "text": "a",
+        "soundRu": "а",
+        "en": "to",
+        "ru": "по"
+      },
+      {
+        "text": "esta",
+        "soundRu": "э́с-та",
+        "en": "this",
+        "ru": "этому"
+      },
+      {
+        "text": "dirección",
+        "soundRu": "ди-рэк-сьо́н",
+        "en": "address",
+        "ru": "адрес"
+      },
+      {
+        "text": "por favor",
+        "soundRu": "пор фа-бо́р",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 27
+    },
+    "variants": {
+      "es": {
+        "ipa": "/a ˈes.ta ði.ɾekˈθjon poɾ faˈβoɾ/",
+        "soundEn": "ah ES-tah dee-rek-THYOHN, pohr fah-BOHR",
+        "soundRu": "а э́с-та ди-рэк-θьо́н, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "a",
+            "soundRu": "а",
+            "en": "to",
+            "ru": "по"
+          },
+          {
+            "text": "esta",
+            "soundRu": "э́с-та",
+            "en": "this",
+            "ru": "этому"
+          },
+          {
+            "text": "dirección",
+            "soundRu": "ди-рэк-θьо́н",
+            "en": "address",
+            "ru": "адрес"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      },
+      "car": {
+        "ipa": "/a ˈeh.ta ði.ɾekˈsjon poɾ faˈβoɾ/",
+        "soundEn": "ah EH-tah dee-rek-SYOHN, pohr fah-BOHR",
+        "soundRu": "а э́х-та ди-рэк-сьо́н, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "a",
+            "soundRu": "а",
+            "en": "to",
+            "ru": "по"
+          },
+          {
+            "text": "esta",
+            "soundRu": "э́х-та",
+            "en": "this",
+            "ru": "этому"
+          },
+          {
+            "text": "dirección",
+            "soundRu": "ди-рэк-сьо́н",
+            "en": "address",
+            "ru": "адрес"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/a ˈeh.ta ði.ɾekˈsjon poɾ faˈβoɾ/",
+        "soundEn": "ah EH-tah dee-rek-SYOHN, pohr fah-BOHR",
+        "soundRu": "а э́х-та ди-рэк-сьо́н, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "a",
+            "soundRu": "а",
+            "en": "to",
+            "ru": "по"
+          },
+          {
+            "text": "esta",
+            "soundRu": "э́х-та",
+            "en": "this",
+            "ru": "этому"
+          },
+          {
+            "text": "dirección",
+            "soundRu": "ди-рэк-сьо́н",
+            "en": "address",
+            "ru": "адрес"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/a-esta-direccion.es.mp3",
+      "mx": "audio/es/phrases/a-esta-direccion.mx.mp3",
+      "car": "audio/es/phrases/a-esta-direccion.car.mp3",
+      "and": "audio/es/phrases/a-esta-direccion.and.mp3",
+      "rio": "audio/es/phrases/a-esta-direccion.rio.mp3",
+      "cl": "audio/es/phrases/a-esta-direccion.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "esta-lejos",
+    "text": "¿Está lejos?",
+    "en": "Is it far?",
+    "ru": "Это далеко?",
+    "ipa": "/esˈta ˈle.xos/",
+    "soundEn": "es-TAH LEH-hohs",
+    "soundRu": "эс-та́ ле́-хос",
+    "context": "Близко — {{cerca|сэ́р-ка|близко}}: {{Está cerca|эс-та́ сэ́р-ка|это близко}}.",
+    "breakdown": [
+      {
+        "text": "está",
+        "soundRu": "эс-та́",
+        "en": "it is",
+        "ru": "находится"
+      },
+      {
+        "text": "lejos",
+        "soundRu": "ле́-хос",
+        "en": "far",
+        "ru": "далеко"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 28
+    },
+    "variants": {
+      "es": {
+        "soundEn": "es-TAH LEH-khohs"
+      },
+      "car": {
+        "ipa": "/ehˈta ˈle.hoh/",
+        "soundEn": "eh-TAH LEH-hoh",
+        "soundRu": "эх-та́ ле́-хох",
+        "breakdown": [
+          {
+            "text": "está",
+            "soundRu": "эх-та́",
+            "en": "it is",
+            "ru": "находится"
+          },
+          {
+            "text": "lejos",
+            "soundRu": "ле́-хох",
+            "en": "far",
+            "ru": "далеко"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ehˈta ˈle.xoh/",
+        "soundEn": "eh-TAH LEH-hoh",
+        "soundRu": "эх-та́ ле́-хох",
+        "breakdown": [
+          {
+            "text": "está",
+            "soundRu": "эх-та́",
+            "en": "it is",
+            "ru": "находится"
+          },
+          {
+            "text": "lejos",
+            "soundRu": "ле́-хох",
+            "en": "far",
+            "ru": "далеко"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/esta-lejos.es.mp3",
+      "mx": "audio/es/phrases/esta-lejos.mx.mp3",
+      "car": "audio/es/phrases/esta-lejos.car.mp3",
+      "and": "audio/es/phrases/esta-lejos.and.mp3",
+      "rio": "audio/es/phrases/esta-lejos.rio.mp3",
+      "cl": "audio/es/phrases/esta-lejos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "me-puede-ayudar",
+    "text": "¿Me puede ayudar?",
+    "en": "Can you help me?",
+    "ru": "Вы можете мне помочь?",
+    "ipa": "/me ˈpwe.ðe a.ʝuˈðaɾ/",
+    "soundEn": "meh PWEH-deh ah-yoo-DAHR",
+    "soundRu": "мэ пуэ́-дэ а-ю-да́р",
+    "context": "Вежливо, к незнакомому. На «ты» — {{¿Me puedes ayudar?|мэ пуэ́-дэс а-ю-да́р|можешь мне помочь?}}",
+    "breakdown": [
+      {
+        "text": "me",
+        "soundRu": "мэ",
+        "en": "me",
+        "ru": "мне"
+      },
+      {
+        "text": "puede",
+        "soundRu": "пуэ́-дэ",
+        "en": "you can",
+        "ru": "вы можете"
+      },
+      {
+        "text": "ayudar",
+        "soundRu": "а-ю-да́р",
+        "en": "help",
+        "ru": "помочь"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 29
+    },
+    "variants": {
+      "rio": {
+        "ipa": "/me ˈpwe.ðe a.ʃuˈðaɾ/",
+        "soundEn": "meh PWEH-deh ah-shoo-DAHR",
+        "soundRu": "мэ пуэ́-дэ а-шу-да́р",
+        "breakdown": [
+          {
+            "text": "me",
+            "soundRu": "мэ",
+            "en": "me",
+            "ru": "мне"
+          },
+          {
+            "text": "puede",
+            "soundRu": "пуэ́-дэ",
+            "en": "you can",
+            "ru": "вы можете"
+          },
+          {
+            "text": "ayudar",
+            "soundRu": "а-шу-да́р",
+            "en": "help",
+            "ru": "помочь"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/me-puede-ayudar.es.mp3",
+      "mx": "audio/es/phrases/me-puede-ayudar.mx.mp3",
+      "car": "audio/es/phrases/me-puede-ayudar.car.mp3",
+      "and": "audio/es/phrases/me-puede-ayudar.and.mp3",
+      "rio": "audio/es/phrases/me-puede-ayudar.rio.mp3",
+      "cl": "audio/es/phrases/me-puede-ayudar.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ayuda",
+    "text": "¡Ayuda!",
+    "en": "Help!",
+    "ru": "Помогите!",
+    "ipa": "/aˈʝu.ða/",
+    "soundEn": "ah-YOO-dah",
+    "soundRu": "а-ю́-да",
+    "context": "Крик о помощи. Ещё {{¡Socorro!|со-ко́-рро|на помощь!}}, особенно в Испании.",
+    "breakdown": [
+      {
+        "text": "ayuda",
+        "soundRu": "а-ю́-да",
+        "en": "help",
+        "ru": "помощь"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 30
+    },
+    "variants": {
+      "rio": {
+        "ipa": "/aˈʃu.ða/",
+        "soundEn": "ah-SHOO-dah",
+        "soundRu": "а-шу́-да",
+        "breakdown": [
+          {
+            "text": "ayuda",
+            "soundRu": "а-шу́-да",
+            "en": "help",
+            "ru": "помощь"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/ayuda.es.mp3",
+      "mx": "audio/es/phrases/ayuda.mx.mp3",
+      "car": "audio/es/phrases/ayuda.car.mp3",
+      "and": "audio/es/phrases/ayuda.and.mp3",
+      "rio": "audio/es/phrases/ayuda.rio.mp3",
+      "cl": "audio/es/phrases/ayuda.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "llame-a-la-policia",
+    "text": "¡Llame a la policía!",
+    "en": "Call the police!",
+    "ru": "Вызовите полицию!",
+    "ipa": "/ˈʝa.me a la po.liˈsi.a/",
+    "soundEn": "YAH-meh ah lah poh-lee-SEE-ah",
+    "soundRu": "я́-мэ а ла по-ли-си́-а",
+    "context": "Единый номер экстренных служб в Испании — 112, в Мексике — 911, в Аргентине — 911, в Чили полиция — 133.",
+    "breakdown": [
+      {
+        "text": "llame",
+        "soundRu": "я́-мэ",
+        "en": "call (polite)",
+        "ru": "вызовите"
+      },
+      {
+        "text": "a la",
+        "soundRu": "а ла",
+        "en": "the",
+        "ru": "(предлог)"
+      },
+      {
+        "text": "policía",
+        "soundRu": "по-ли-си́-а",
+        "en": "police",
+        "ru": "полиция"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 31
+    },
+    "variants": {
+      "es": {
+        "ipa": "/ˈʝa.me a la po.liˈθi.a/",
+        "soundEn": "YAH-meh ah lah poh-lee-THEE-ah",
+        "soundRu": "я́-мэ а ла по-ли-θи́-а",
+        "breakdown": [
+          {
+            "text": "llame",
+            "soundRu": "я́-мэ",
+            "en": "call (polite)",
+            "ru": "вызовите"
+          },
+          {
+            "text": "a la",
+            "soundRu": "а ла",
+            "en": "the",
+            "ru": "(предлог)"
+          },
+          {
+            "text": "policía",
+            "soundRu": "по-ли-θи́-а",
+            "en": "police",
+            "ru": "полиция"
+          }
+        ]
+      },
+      "rio": {
+        "ipa": "/ˈʃa.me a la po.liˈsi.a/",
+        "soundEn": "SHAH-meh ah lah poh-lee-SEE-ah",
+        "soundRu": "ша́-мэ а ла по-ли-си́-а",
+        "breakdown": [
+          {
+            "text": "llame",
+            "soundRu": "ша́-мэ",
+            "en": "call (polite)",
+            "ru": "вызовите"
+          },
+          {
+            "text": "a la",
+            "soundRu": "а ла",
+            "en": "the",
+            "ru": "(предлог)"
+          },
+          {
+            "text": "policía",
+            "soundRu": "по-ли-си́-а",
+            "en": "police",
+            "ru": "полиция"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/llame-a-la-policia.es.mp3",
+      "mx": "audio/es/phrases/llame-a-la-policia.mx.mp3",
+      "car": "audio/es/phrases/llame-a-la-policia.car.mp3",
+      "and": "audio/es/phrases/llame-a-la-policia.and.mp3",
+      "rio": "audio/es/phrases/llame-a-la-policia.rio.mp3",
+      "cl": "audio/es/phrases/llame-a-la-policia.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "necesito-un-medico",
+    "text": "Necesito un médico",
+    "en": "I need a doctor",
+    "ru": "Мне нужен врач",
+    "ipa": "/ne.seˈsi.to un ˈme.ði.ko/",
+    "soundEn": "neh-seh-SEE-toh oon MEH-dee-koh",
+    "soundRu": "нэ-сэ-си́-то ун мэ́-ди-ко",
+    "context": "Скорая помощь — {{una ambulancia|у́-на ам-бу-ла́н-сья|скорая помощь}}.",
+    "breakdown": [
+      {
+        "text": "necesito",
+        "soundRu": "нэ-сэ-си́-то",
+        "en": "I need",
+        "ru": "мне нужен"
+      },
+      {
+        "text": "un",
+        "soundRu": "ун",
+        "en": "a",
+        "ru": "(артикль)"
+      },
+      {
+        "text": "médico",
+        "soundRu": "мэ́-ди-ко",
+        "en": "doctor",
+        "ru": "врач"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 32
+    },
+    "variants": {
+      "es": {
+        "ipa": "/ne.θeˈsi.to un ˈme.ði.ko/",
+        "soundEn": "neh-theh-SEE-toh oon MEH-dee-koh",
+        "soundRu": "нэ-θэ-си́-то ун мэ́-ди-ко",
+        "breakdown": [
+          {
+            "text": "necesito",
+            "soundRu": "нэ-θэ-си́-то",
+            "en": "I need",
+            "ru": "мне нужен"
+          },
+          {
+            "text": "un",
+            "soundRu": "ун",
+            "en": "a",
+            "ru": "(артикль)"
+          },
+          {
+            "text": "médico",
+            "soundRu": "мэ́-ди-ко",
+            "en": "doctor",
+            "ru": "врач"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/necesito-un-medico.es.mp3",
+      "mx": "audio/es/phrases/necesito-un-medico.mx.mp3",
+      "car": "audio/es/phrases/necesito-un-medico.car.mp3",
+      "and": "audio/es/phrases/necesito-un-medico.and.mp3",
+      "rio": "audio/es/phrases/necesito-un-medico.rio.mp3",
+      "cl": "audio/es/phrases/necesito-un-medico.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "estoy-perdido",
+    "text": "Estoy perdido",
+    "en": "I'm lost",
+    "ru": "Я заблудился",
+    "ipa": "/esˈtoj peɾˈði.ðo/",
+    "soundEn": "es-TOY pehr-DEE-doh",
+    "soundRu": "эс-то́й пэр-ди́-до",
+    "context": "Женщина говорит {{Estoy perdida|эс-то́й пэр-ди́-да|я заблудилась}}.",
+    "breakdown": [
+      {
+        "text": "estoy",
+        "soundRu": "эс-то́й",
+        "en": "I am",
+        "ru": "я"
+      },
+      {
+        "text": "perdido",
+        "soundRu": "пэр-ди́-до",
+        "en": "lost",
+        "ru": "заблудившийся"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 33
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ehˈtoj peɾˈði.ðo/",
+        "soundEn": "eh-TOY pehr-DEE-doh",
+        "soundRu": "эх-то́й пэр-ди́-до",
+        "breakdown": [
+          {
+            "text": "estoy",
+            "soundRu": "эх-то́й",
+            "en": "I am",
+            "ru": "я"
+          },
+          {
+            "text": "perdido",
+            "soundRu": "пэр-ди́-до",
+            "en": "lost",
+            "ru": "заблудившийся"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ehˈtoj peɾˈði.ðo/",
+        "soundEn": "eh-TOY pehr-DEE-doh",
+        "soundRu": "эх-то́й пэр-ди́-до",
+        "breakdown": [
+          {
+            "text": "estoy",
+            "soundRu": "эх-то́й",
+            "en": "I am",
+            "ru": "я"
+          },
+          {
+            "text": "perdido",
+            "soundRu": "пэр-ди́-до",
+            "en": "lost",
+            "ru": "заблудившийся"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/estoy-perdido.es.mp3",
+      "mx": "audio/es/phrases/estoy-perdido.mx.mp3",
+      "car": "audio/es/phrases/estoy-perdido.car.mp3",
+      "and": "audio/es/phrases/estoy-perdido.and.mp3",
+      "rio": "audio/es/phrases/estoy-perdido.rio.mp3",
+      "cl": "audio/es/phrases/estoy-perdido.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "perdon-no-hablo",
+    "text": "Perdón, no hablo español",
+    "en": "Sorry, I don't speak Spanish",
+    "ru": "Простите, я не говорю по-испански",
+    "ipa": "/peɾˈðon no ˈa.βlo es.paˈɲol/",
+    "soundEn": "pehr-DOHN, noh AH-bloh es-pah-NYOHL",
+    "soundRu": "пэр-до́н, но а́-бло эс-па-ньо́ль",
+    "breakdown": [
+      {
+        "text": "perdón",
+        "soundRu": "пэр-до́н",
+        "en": "sorry",
+        "ru": "простите"
+      },
+      {
+        "text": "no",
+        "soundRu": "но",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "hablo",
+        "soundRu": "а́-бло",
+        "en": "I speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "español",
+        "soundRu": "эс-па-ньо́ль",
+        "en": "Spanish",
+        "ru": "по-испански"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 34
+    },
+    "variants": {
+      "car": {
+        "ipa": "/peɾˈðon no ˈa.βlo eh.paˈɲol/",
+        "soundEn": "pehr-DOHN, noh AH-bloh eh-pah-NYOHL",
+        "soundRu": "пэр-до́н, но а́-бло эх-па-ньо́ль",
+        "breakdown": [
+          {
+            "text": "perdón",
+            "soundRu": "пэр-до́н",
+            "en": "sorry",
+            "ru": "простите"
+          },
+          {
+            "text": "no",
+            "soundRu": "но",
+            "en": "not",
+            "ru": "не"
+          },
+          {
+            "text": "hablo",
+            "soundRu": "а́-бло",
+            "en": "I speak",
+            "ru": "говорю"
+          },
+          {
+            "text": "español",
+            "soundRu": "эх-па-ньо́ль",
+            "en": "Spanish",
+            "ru": "по-испански"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/peɾˈðon no ˈa.βlo eh.paˈɲol/",
+        "soundEn": "pehr-DOHN, noh AH-bloh eh-pah-NYOHL",
+        "soundRu": "пэр-до́н, но а́-бло эх-па-ньо́ль",
+        "breakdown": [
+          {
+            "text": "perdón",
+            "soundRu": "пэр-до́н",
+            "en": "sorry",
+            "ru": "простите"
+          },
+          {
+            "text": "no",
+            "soundRu": "но",
+            "en": "not",
+            "ru": "не"
+          },
+          {
+            "text": "hablo",
+            "soundRu": "а́-бло",
+            "en": "I speak",
+            "ru": "говорю"
+          },
+          {
+            "text": "español",
+            "soundRu": "эх-па-ньо́ль",
+            "en": "Spanish",
+            "ru": "по-испански"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/perdon-no-hablo.es.mp3",
+      "mx": "audio/es/phrases/perdon-no-hablo.mx.mp3",
+      "car": "audio/es/phrases/perdon-no-hablo.car.mp3",
+      "and": "audio/es/phrases/perdon-no-hablo.and.mp3",
+      "rio": "audio/es/phrases/perdon-no-hablo.rio.mp3",
+      "cl": "audio/es/phrases/perdon-no-hablo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "claro",
+    "text": "¡Claro!",
+    "en": "Of course!",
+    "ru": "Конечно!",
+    "ipa": "/ˈkla.ɾo/",
+    "soundEn": "KLAH-roh",
+    "soundRu": "кла́-ро",
+    "context": "Ещё {{¡Por supuesto!|пор су-пуэ́с-то|разумеется!}}. В Испании часто {{¡Claro que sí!|кла́-ро кэ си|ну конечно!}}.",
+    "breakdown": [
+      {
+        "text": "claro",
+        "soundRu": "кла́-ро",
+        "en": "clear",
+        "ru": "ясно, конечно"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 35
+    },
+    "audio": {
+      "es": "audio/es/phrases/claro.es.mp3",
+      "mx": "audio/es/phrases/claro.mx.mp3",
+      "car": "audio/es/phrases/claro.car.mp3",
+      "and": "audio/es/phrases/claro.and.mp3",
+      "rio": "audio/es/phrases/claro.rio.mp3",
+      "cl": "audio/es/phrases/claro.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "no-problem",
+    "en": "No problem / It's fine",
+    "ru": "Ничего страшного / Без проблем",
+    "context": "Ответ на извинение или просьбу. Ещё везде: {{No te preocupes|но тэ прэ-о-ку́-пэс|не волнуйся}}.",
+    "breakdown": [
+      {
+        "text": "no",
+        "soundRu": "но",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "text": "hay",
+        "soundRu": "ай",
+        "en": "there is",
+        "ru": "есть"
+      },
+      {
+        "text": "problema",
+        "soundRu": "про-бле́-ма",
+        "en": "problem",
+        "ru": "проблема"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 36
+    },
+    "variants": {
+      "es": {
+        "text": "No pasa nada",
+        "ipa": "/no ˈpa.sa ˈna.ða/",
+        "soundEn": "noh PAH-sah NAH-dah",
+        "soundRu": "но па́-са на́-да",
+        "notes": "Буквально «ничего не происходит». Очень частая фраза в Испании.",
+        "breakdown": [
+          {
+            "text": "no",
+            "soundRu": "но",
+            "en": "not",
+            "ru": "не"
+          },
+          {
+            "text": "pasa",
+            "soundRu": "па́-са",
+            "en": "happens",
+            "ru": "происходит"
+          },
+          {
+            "text": "nada",
+            "soundRu": "на́-да",
+            "en": "nothing",
+            "ru": "ничего"
+          }
+        ]
+      },
+      "mx": {
+        "text": "No hay problema",
+        "ipa": "/no aj pɾoˈβle.ma/",
+        "soundEn": "noh eye proh-BLEH-mah",
+        "soundRu": "но ай про-бле́-ма",
+        "notes": "Также {{no pasa nada|но па́-са на́-да|ничего страшного}}; разговорное — {{no hay bronca|но ай бро́н-ка|без проблем}}."
+      },
+      "car": {
+        "text": "No hay problema",
+        "ipa": "/no aj pɾoˈβle.ma/",
+        "soundEn": "noh eye proh-BLEH-mah",
+        "soundRu": "но ай про-бле́-ма"
+      },
+      "and": {
+        "text": "No hay problema",
+        "ipa": "/no aj pɾoˈβle.ma/",
+        "soundEn": "noh eye proh-BLEH-mah",
+        "soundRu": "но ай про-бле́-ма"
+      },
+      "rio": {
+        "text": "No hay problema",
+        "ipa": "/no aj pɾoˈβle.ma/",
+        "soundEn": "noh eye proh-BLEH-mah",
+        "soundRu": "но ай про-бле́-ма",
+        "notes": "Также {{no pasa nada|но па́-са на́-да|ничего страшного}} и {{no hay drama|но ай дра́-ма|без проблем}}."
+      },
+      "cl": {
+        "text": "No hay problema",
+        "ipa": "/no aj pɾoˈβle.ma/",
+        "soundEn": "noh eye proh-BLEH-mah",
+        "soundRu": "но ай про-бле́-ма"
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/no-problem.es.mp3",
+      "mx": "audio/es/phrases/no-problem.mx.mp3",
+      "car": "audio/es/phrases/no-problem.car.mp3",
+      "and": "audio/es/phrases/no-problem.and.mp3",
+      "rio": "audio/es/phrases/no-problem.rio.mp3",
+      "cl": "audio/es/phrases/no-problem.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "salud",
+    "text": "¡Salud!",
+    "en": "Cheers! / Bless you!",
+    "ru": "За здоровье! / Будьте здоровы!",
+    "ipa": "/saˈluð/",
+    "soundEn": "sah-LOOD",
+    "soundRu": "са-лу́д",
+    "context": "И тост, и ответ на чихание.",
+    "breakdown": [
+      {
+        "text": "salud",
+        "soundRu": "са-лу́д",
+        "en": "health",
+        "ru": "здоровье"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 37
+    },
+    "audio": {
+      "es": "audio/es/phrases/salud.es.mp3",
+      "mx": "audio/es/phrases/salud.mx.mp3",
+      "car": "audio/es/phrases/salud.car.mp3",
+      "and": "audio/es/phrases/salud.and.mp3",
+      "rio": "audio/es/phrases/salud.rio.mp3",
+      "cl": "audio/es/phrases/salud.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "buen-provecho",
+    "en": "Enjoy your meal!",
+    "ru": "Приятного аппетита!",
+    "context": "Говорят тем, кто ест, даже незнакомым в кафе.",
+    "breakdown": [
+      {
+        "text": "buen",
+        "soundRu": "буэн",
+        "en": "good",
+        "ru": "хорошей"
+      },
+      {
+        "text": "provecho",
+        "soundRu": "про-бэ́-чо",
+        "en": "benefit",
+        "ru": "пользы"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 38
+    },
+    "variants": {
+      "es": {
+        "text": "¡Que aproveche!",
+        "ipa": "/ke a.pɾoˈβe.tʃe/",
+        "soundEn": "keh ah-proh-BEH-cheh",
+        "soundRu": "кэ а-про-бэ́-че",
+        "notes": "В Испании говорят и {{¡Buen provecho!|буэн про-бэ́-чо|приятного аппетита!}}",
+        "breakdown": [
+          {
+            "text": "que",
+            "soundRu": "кэ",
+            "en": "may",
+            "ru": "пусть"
+          },
+          {
+            "text": "aproveche",
+            "soundRu": "а-про-бэ́-че",
+            "en": "it do good",
+            "ru": "пойдёт на пользу"
+          }
+        ]
+      },
+      "mx": {
+        "text": "¡Buen provecho!",
+        "ipa": "/bwen pɾoˈβe.tʃo/",
+        "soundEn": "bwen proh-BEH-choh",
+        "soundRu": "буэн про-бэ́-чо"
+      },
+      "car": {
+        "text": "¡Buen provecho!",
+        "ipa": "/bwen pɾoˈβe.tʃo/",
+        "soundEn": "bwen proh-BEH-choh",
+        "soundRu": "буэн про-бэ́-чо"
+      },
+      "and": {
+        "text": "¡Buen provecho!",
+        "ipa": "/bwen pɾoˈβe.tʃo/",
+        "soundEn": "bwen proh-BEH-choh",
+        "soundRu": "буэн про-бэ́-чо"
+      },
+      "rio": {
+        "text": "¡Buen provecho!",
+        "ipa": "/bwen pɾoˈβe.tʃo/",
+        "soundEn": "bwen proh-BEH-choh",
+        "soundRu": "буэн про-бэ́-чо"
+      },
+      "cl": {
+        "text": "¡Buen provecho!",
+        "ipa": "/bwen pɾoˈβe.tʃo/",
+        "soundEn": "bwen proh-BEH-choh",
+        "soundRu": "буэн про-бэ́-чо"
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/buen-provecho.es.mp3",
+      "mx": "audio/es/phrases/buen-provecho.mx.mp3",
+      "car": "audio/es/phrases/buen-provecho.car.mp3",
+      "and": "audio/es/phrases/buen-provecho.and.mp3",
+      "rio": "audio/es/phrases/buen-provecho.rio.mp3",
+      "cl": "audio/es/phrases/buen-provecho.cl.mp3"
     },
     "verified": false
   }
