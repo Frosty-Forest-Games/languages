@@ -28,7 +28,7 @@
     "ipa": "/la sɔʁ.ti/",
     "soundEn": "lah sor-TEE",
     "soundRu": "ла сор-ти́",
-    "context": "Надпись над выходом. Аварийный выход — {{sortie de secours|сор-ти́ дё сё-ку́р|аварийный выход}}.",
+    "context": "Надпись над выходом. Аварийный выход — {{sortie de secours|сор-ти дё сё-ку́р|аварийный выход}}.",
     "categories": [
       "city"
     ],
@@ -75,6 +75,453 @@
       "order": 4
     },
     "audio": "audio/fr/words/ferme.mp3",
+    "verified": false
+  },
+  {
+    "id": "poussez",
+    "text": "poussez",
+    "en": "Push",
+    "ru": "От себя",
+    "ipa": "/pu.se/",
+    "soundEn": "poo-SAY",
+    "soundRu": "пу-сэ́",
+    "context": "Надпись на двери.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 5
+    },
+    "audio": "audio/fr/words/poussez.mp3",
+    "verified": false
+  },
+  {
+    "id": "tirez",
+    "text": "tirez",
+    "en": "Pull",
+    "ru": "На себя",
+    "ipa": "/ti.ʁe/",
+    "soundEn": "tee-RAY",
+    "soundRu": "ти-рэ́",
+    "context": "Надпись на двери.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 6
+    },
+    "audio": "audio/fr/words/tirez.mp3",
+    "verified": false
+  },
+  {
+    "id": "toilettes",
+    "text": "les toilettes",
+    "gender": "f",
+    "en": "Toilets",
+    "ru": "Туалет",
+    "ipa": "/le twa.lɛt/",
+    "soundEn": "lay twah-LET",
+    "soundRu": "лэ туа-лэ́т",
+    "context": "Всегда во множественном числе. Ещё пишут {{WC|вэ-сэ́|туалет}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 7
+    },
+    "audio": "audio/fr/words/toilettes.mp3",
+    "verified": false
+  },
+  {
+    "id": "hommes",
+    "text": "hommes",
+    "gender": "m",
+    "en": "Men (toilets)",
+    "ru": "Мужчины (туалет)",
+    "ipa": "/ɔm/",
+    "soundEn": "ohm",
+    "soundRu": "ом",
+    "context": "{{h|—}} не читается. Ещё пишут {{messieurs|мэ-сьё́|господа}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 8
+    },
+    "audio": "audio/fr/words/hommes.mp3",
+    "verified": false
+  },
+  {
+    "id": "femmes",
+    "text": "femmes",
+    "gender": "f",
+    "en": "Women (toilets)",
+    "ru": "Женщины (туалет)",
+    "ipa": "/fam/",
+    "soundEn": "fahm",
+    "soundRu": "фам",
+    "context": "Читается «фам», не «фэм». Ещё пишут {{dames|дам|дамы}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 9
+    },
+    "audio": "audio/fr/words/femmes.mp3",
+    "verified": false
+  },
+  {
+    "id": "sortie-de-secours",
+    "text": "la sortie de secours",
+    "gender": "f",
+    "en": "Emergency exit",
+    "ru": "Запасной выход",
+    "ipa": "/la sɔʁ.ti də sə.kuʁ/",
+    "soundEn": "lah sor-tee duh suh-KOOR",
+    "soundRu": "ла сор-ти дё сё-ку́р",
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 10
+    },
+    "audio": "audio/fr/words/sortie-de-secours.mp3",
+    "verified": false
+  },
+  {
+    "id": "interdit",
+    "text": "interdit",
+    "en": "Forbidden",
+    "ru": "Запрещено",
+    "ipa": "/ɛ̃.tɛʁ.di/",
+    "soundEn": "aⁿ-tehr-DEE",
+    "soundRu": "эⁿ-тэр-ди́",
+    "context": "{{Entrée interdite|аⁿ-трэ эⁿ-тэр-ди́т|вход воспрещён}}, {{interdit de fumer|эⁿ-тэр-ди дё фю-мэ́|курить запрещено}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 11
+    },
+    "audio": "audio/fr/words/interdit.mp3",
+    "verified": false
+  },
+  {
+    "id": "defense-de",
+    "text": "défense de…",
+    "en": "No … (it is forbidden to…)",
+    "ru": "Запрещается…",
+    "ipa": "/de.fɑ̃s də/",
+    "soundEn": "day-fahⁿs DUH",
+    "soundRu": "дэ-фаⁿс дё́",
+    "context": "Старый стиль запретов: {{défense de fumer|дэ-фаⁿс дё фю-мэ́|не курить}}, {{défense d'entrer|дэ-фаⁿс даⁿ-трэ́|вход воспрещён}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 12
+    },
+    "audio": "audio/fr/words/defense-de.mp3",
+    "verified": false
+  },
+  {
+    "id": "caisse",
+    "text": "la caisse",
+    "gender": "f",
+    "en": "Checkout, till",
+    "ru": "Касса",
+    "ipa": "/la kɛs/",
+    "soundEn": "lah KEHS",
+    "soundRu": "ла кэ́с",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 13
+    },
+    "audio": "audio/fr/words/caisse.mp3",
+    "verified": false
+  },
+  {
+    "id": "pharmacie",
+    "text": "la pharmacie",
+    "gender": "f",
+    "en": "Pharmacy",
+    "ru": "Аптека",
+    "ipa": "/la faʁ.ma.si/",
+    "soundEn": "lah fahr-mah-SEE",
+    "soundRu": "ла фар-ма-си́",
+    "context": "Ищите зелёный крест. Ночью работает {{la pharmacie de garde|ла фар-ма-си дё га́рд|дежурная аптека}}.",
+    "categories": [
+      "shopping",
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 14
+    },
+    "audio": "audio/fr/words/pharmacie.mp3",
+    "verified": false
+  },
+  {
+    "id": "arret",
+    "text": "l'arrêt",
+    "gender": "m",
+    "en": "Stop (bus, tram)",
+    "ru": "Остановка",
+    "ipa": "/la.ʁɛ/",
+    "soundEn": "lah-REH",
+    "soundRu": "ла-рэ́",
+    "context": "{{l'arrêt de bus|ла-рэ дё бю́с|автобусная остановка}}. Дорожный знак — {{STOP|стоп|стоп}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 15
+    },
+    "audio": "audio/fr/words/arret.mp3",
+    "verified": false
+  },
+  {
+    "id": "gare",
+    "text": "la gare",
+    "gender": "f",
+    "en": "Railway station",
+    "ru": "Вокзал",
+    "ipa": "/la ɡaʁ/",
+    "soundEn": "lah GAHR",
+    "soundRu": "ла га́р",
+    "context": "Автовокзал — {{la gare routière|ла гар ру-тьэ́р|автовокзал}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 16
+    },
+    "audio": "audio/fr/words/gare.mp3",
+    "verified": false
+  },
+  {
+    "id": "soldes",
+    "text": "les soldes",
+    "gender": "m",
+    "en": "Sale",
+    "ru": "Распродажа",
+    "ipa": "/le sɔld/",
+    "soundEn": "lay SOLD",
+    "soundRu": "лэ со́льд",
+    "context": "Во Франции две большие распродажи: в январе и летом.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 17
+    },
+    "audio": "audio/fr/words/soldes.mp3",
+    "verified": false
+  },
+  {
+    "id": "complet",
+    "text": "complet",
+    "en": "Full, no vacancies",
+    "ru": "Мест нет",
+    "ipa": "/kɔ̃.plɛ/",
+    "soundEn": "kohⁿ-PLEH",
+    "soundRu": "коⁿ-плэ́",
+    "context": "В отеле, на парковке, в зале. {{t|т}} не читается.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 18
+    },
+    "audio": "audio/fr/words/complet.mp3",
+    "verified": false
+  },
+  {
+    "id": "libre",
+    "text": "libre",
+    "en": "Free, vacant",
+    "ru": "Свободно",
+    "ipa": "/libʁ/",
+    "soundEn": "leebr",
+    "soundRu": "либр",
+    "context": "Не «бесплатно»! Бесплатно — {{gratuit|гра-тюи́|бесплатно}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 19
+    },
+    "audio": "audio/fr/words/libre.mp3",
+    "verified": false
+  },
+  {
+    "id": "occupe",
+    "text": "occupé",
+    "en": "Occupied, busy",
+    "ru": "Занято",
+    "ipa": "/ɔ.ky.pe/",
+    "soundEn": "oh-kü-PAY",
+    "soundRu": "о-кю-пэ́",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 20
+    },
+    "audio": "audio/fr/words/occupe.mp3",
+    "verified": false
+  },
+  {
+    "id": "accueil",
+    "text": "l'accueil",
+    "gender": "m",
+    "en": "Reception",
+    "ru": "Приёмная, ресепшн",
+    "ipa": "/la.kœj/",
+    "soundEn": "lah-KUHY",
+    "soundRu": "ла-кё́й",
+    "context": "В отеле, музее, офисе. {{ueil|ёй|(буквы)}} после {{c|к}} читается «ёй».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 21
+    },
+    "audio": "audio/fr/words/accueil.mp3",
+    "verified": false
+  },
+  {
+    "id": "renseignements",
+    "text": "les renseignements",
+    "gender": "m",
+    "en": "Information desk",
+    "ru": "Справочная",
+    "ipa": "/le ʁɑ̃.sɛɲ.mɑ̃/",
+    "soundEn": "lay rahⁿ-sehn-yuh-MAHⁿ",
+    "soundRu": "лэ раⁿ-сэнь-ма́ⁿ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 22
+    },
+    "audio": "audio/fr/words/renseignements.mp3",
+    "verified": false
+  },
+  {
+    "id": "attention",
+    "text": "attention",
+    "en": "Caution, watch out",
+    "ru": "Внимание, осторожно",
+    "ipa": "/a.tɑ̃.sjɔ̃/",
+    "soundEn": "ah-tahⁿ-SYOHⁿ",
+    "soundRu": "а-таⁿ-сьо́ⁿ",
+    "context": "{{Attention à la marche|а-таⁿ-сьоⁿ а ла ма́рш|осторожно, ступенька}}.",
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 23
+    },
+    "audio": "audio/fr/words/attention.mp3",
+    "verified": false
+  },
+  {
+    "id": "prive",
+    "text": "privé",
+    "en": "Private",
+    "ru": "Частное, посторонним вход воспрещён",
+    "ipa": "/pʁi.ve/",
+    "soundEn": "pree-VAY",
+    "soundRu": "при-вэ́",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 24
+    },
+    "audio": "audio/fr/words/prive.mp3",
+    "verified": false
+  },
+  {
+    "id": "horaires",
+    "text": "les horaires d'ouverture",
+    "gender": "m",
+    "en": "Opening hours",
+    "ru": "Часы работы",
+    "ipa": "/le.zɔ.ʁɛʁ du.vɛʁ.tyʁ/",
+    "soundEn": "lay-zoh-rehr doo-vehr-TÜR",
+    "soundRu": "лэ-зо-рэр ду-вэр-тю́р",
+    "context": "Часто: {{fermé le lundi|фэр-мэ лё лэⁿ-ди́|закрыто по понедельникам}}. Многие магазины закрыты в обед и в воскресенье.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 25
+    },
+    "audio": "audio/fr/words/horaires.mp3",
+    "verified": false
+  },
+  {
+    "id": "peage",
+    "text": "le péage",
+    "gender": "m",
+    "en": "Toll",
+    "ru": "Платная дорога, пункт оплаты",
+    "ipa": "/lə pe.aʒ/",
+    "soundEn": "luh pay-AHZH",
+    "soundRu": "лё пэ-а́ж",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 26
+    },
+    "audio": "audio/fr/words/peage.mp3",
+    "verified": false
+  },
+  {
+    "id": "en-panne",
+    "text": "en panne",
+    "en": "Out of order",
+    "ru": "Не работает",
+    "ipa": "/ɑ̃ pan/",
+    "soundEn": "ahⁿ PAHN",
+    "soundRu": "аⁿ па́н",
+    "context": "На лифте, автомате, банкомате.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 27
+    },
+    "audio": "audio/fr/words/en-panne.mp3",
     "verified": false
   }
 ]

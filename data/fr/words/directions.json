@@ -55,5 +55,307 @@
     },
     "audio": "audio/fr/words/tout-droit.mp3",
     "verified": false
+  },
+  {
+    "id": "en-face",
+    "text": "en face",
+    "en": "Opposite",
+    "ru": "Напротив",
+    "ipa": "/ɑ̃ fas/",
+    "soundEn": "ahⁿ FAHS",
+    "soundRu": "аⁿ фа́с",
+    "context": "{{en face de la gare|аⁿ фас дё ла га́р|напротив вокзала}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "audio": "audio/fr/words/en-face.mp3",
+    "verified": false
+  },
+  {
+    "id": "derriere",
+    "text": "derrière",
+    "en": "Behind",
+    "ru": "Позади, за",
+    "ipa": "/dɛ.ʁjɛʁ/",
+    "soundEn": "deh-RYEHR",
+    "soundRu": "дэ-рьэ́р",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "audio": "audio/fr/words/derriere.mp3",
+    "verified": false
+  },
+  {
+    "id": "devant",
+    "text": "devant",
+    "en": "In front (of)",
+    "ru": "Перед, впереди",
+    "ipa": "/də.vɑ̃/",
+    "soundEn": "duh-VAHⁿ",
+    "soundRu": "дё-ва́ⁿ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": "audio/fr/words/devant.mp3",
+    "verified": false
+  },
+  {
+    "id": "ici",
+    "text": "ici",
+    "en": "Here",
+    "ru": "Здесь, сюда",
+    "ipa": "/i.si/",
+    "soundEn": "ee-SEE",
+    "soundRu": "и-си́",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "audio": "audio/fr/words/ici.mp3",
+    "verified": false
+  },
+  {
+    "id": "la",
+    "text": "là",
+    "en": "There (also: here)",
+    "ru": "Там (в разговоре и «здесь»)",
+    "ipa": "/la/",
+    "soundEn": "lah",
+    "soundRu": "ла",
+    "context": "В разговоре часто значит и «здесь»: {{Je suis là|жё сюи ла́|я здесь}}.",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": "audio/fr/words/la.mp3",
+    "verified": false
+  },
+  {
+    "id": "la-bas",
+    "text": "là-bas",
+    "en": "Over there",
+    "ru": "Вон там",
+    "ipa": "/la.ba/",
+    "soundEn": "lah-BAH",
+    "soundRu": "ла-ба́",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "audio": "audio/fr/words/la-bas.mp3",
+    "verified": false
+  },
+  {
+    "id": "pres",
+    "text": "près",
+    "en": "Near",
+    "ru": "Близко",
+    "ipa": "/pʁɛ/",
+    "soundEn": "preh",
+    "soundRu": "прэ",
+    "context": "{{près d'ici|прэ ди-си́|недалеко отсюда}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "audio": "audio/fr/words/pres.mp3",
+    "verified": false
+  },
+  {
+    "id": "loin",
+    "text": "loin",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/lwɛ̃/",
+    "soundEn": "lwaⁿ",
+    "soundRu": "луэⁿ",
+    "context": "{{C'est loin ?|сэ луэ́ⁿ|это далеко?}}",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "audio": "audio/fr/words/loin.mp3",
+    "verified": false
+  },
+  {
+    "id": "en-haut",
+    "text": "en haut",
+    "en": "Up, upstairs",
+    "ru": "Наверху, наверх",
+    "ipa": "/ɑ̃ o/",
+    "soundEn": "ahⁿ OH",
+    "soundRu": "аⁿ о́",
+    "context": "{{h|—}} здесь «придыхательное», поэтому нет связывания.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": "audio/fr/words/en-haut.mp3",
+    "verified": false
+  },
+  {
+    "id": "en-bas",
+    "text": "en bas",
+    "en": "Down, downstairs",
+    "ru": "Внизу, вниз",
+    "ipa": "/ɑ̃ ba/",
+    "soundEn": "ahⁿ BAH",
+    "soundRu": "аⁿ ба́",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 13
+    },
+    "audio": "audio/fr/words/en-bas.mp3",
+    "verified": false
+  },
+  {
+    "id": "a-cote",
+    "text": "à côté",
+    "en": "Next to, nearby",
+    "ru": "Рядом",
+    "ipa": "/a ko.te/",
+    "soundEn": "ah koh-TAY",
+    "soundRu": "а ко-тэ́",
+    "context": "{{à côté de l'hôtel|а ко-тэ дё ло-тэ́ль|рядом с отелем}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 14
+    },
+    "audio": "audio/fr/words/a-cote.mp3",
+    "verified": false
+  },
+  {
+    "id": "au-coin",
+    "text": "au coin",
+    "en": "On the corner",
+    "ru": "На углу",
+    "ipa": "/o kwɛ̃/",
+    "soundEn": "oh KWAⁿ",
+    "soundRu": "о куэ́ⁿ",
+    "context": "{{au coin de la rue|о куэⁿ дё ла рю́|на углу улицы}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 15
+    },
+    "audio": "audio/fr/words/au-coin.mp3",
+    "verified": false
+  },
+  {
+    "id": "tournez",
+    "text": "tournez",
+    "en": "Turn",
+    "ru": "Поверните",
+    "ipa": "/tuʁ.ne/",
+    "soundEn": "toor-NAY",
+    "soundRu": "тур-нэ́",
+    "context": "{{Tournez à gauche|тур-нэ а го́ш|поверните налево}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 16
+    },
+    "audio": "audio/fr/words/tournez.mp3",
+    "verified": false
+  },
+  {
+    "id": "jusqua",
+    "text": "jusqu'à",
+    "en": "Until, as far as",
+    "ru": "До",
+    "ipa": "/ʒys.ka/",
+    "soundEn": "zhüs-KAH",
+    "soundRu": "жюс-ка́",
+    "context": "{{jusqu'au feu|жюс-ко фё́|до светофора}}. {{à|а}} + {{le|лё}} = {{au|о}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 17
+    },
+    "audio": "audio/fr/words/jusqua.mp3",
+    "verified": false
+  },
+  {
+    "id": "rue",
+    "text": "la rue",
+    "gender": "f",
+    "en": "Street",
+    "ru": "Улица",
+    "ipa": "/la ʁy/",
+    "soundEn": "lah RÜ",
+    "soundRu": "ла рю́",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 18
+    },
+    "audio": "audio/fr/words/rue.mp3",
+    "verified": false
+  },
+  {
+    "id": "carrefour",
+    "text": "le carrefour",
+    "gender": "m",
+    "en": "Crossroads",
+    "ru": "Перекрёсток",
+    "ipa": "/lə kaʁ.fuʁ/",
+    "soundEn": "luh kahr-FOOR",
+    "soundRu": "лё кар-фу́р",
+    "context": "Так же называется сеть супермаркетов.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 19
+    },
+    "audio": "audio/fr/words/carrefour.mp3",
+    "verified": false
   }
 ]

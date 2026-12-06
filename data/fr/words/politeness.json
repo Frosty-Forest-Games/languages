@@ -19,14 +19,14 @@
     "verified": false
   },
   {
-    "id": "merci",
-    "text": "merci",
-    "en": "Thank you",
-    "ru": "Спасибо",
-    "ipa": "/mɛʁ.si/",
-    "soundEn": "mehr-SEE",
-    "soundRu": "мэр-си́",
-    "context": "Обычное «спасибо». Большое спасибо — {{merci beaucoup|мэр-си́ бо-ку́|большое спасибо}}.",
+    "id": "bonsoir",
+    "text": "bonsoir",
+    "en": "Good evening",
+    "ru": "Добрый вечер",
+    "ipa": "/bɔ̃.swaʁ/",
+    "soundEn": "bohⁿ-SWAHR",
+    "soundRu": "боⁿ-суа́р",
+    "context": "Вместо {{bonjour|боⁿ-жу́р|здравствуйте}} примерно с шести вечера. Тоже говорят, входя в магазин.",
     "categories": [
       "politeness"
     ],
@@ -34,18 +34,18 @@
       "deck": "politeness",
       "order": 2
     },
-    "audio": "audio/fr/words/merci.mp3",
+    "audio": "audio/fr/words/bonsoir.mp3",
     "verified": false
   },
   {
-    "id": "excusez-moi",
-    "text": "excusez-moi",
-    "en": "Excuse me",
-    "ru": "Извините",
-    "ipa": "/ɛk.sky.ze mwa/",
-    "soundEn": "ex-kü-ZAY MWAH",
-    "soundRu": "экс-кю-зэ́ муа́",
-    "context": "Чтобы привлечь внимание, обратиться с вопросом или перебить. Чтобы пройти мимо кого-то, чаще говорят {{pardon|пар-до́ⁿ|простите}}. Для настоящего извинения — {{désolé(e)|дэ-зо-лэ́|мне жаль, простите}}. С друзьями: {{excuse-moi|экс-кю́з муа́|извини}}.",
+    "id": "salut",
+    "text": "salut",
+    "en": "Hi / Bye (informal)",
+    "ru": "Привет / Пока",
+    "ipa": "/sa.ly/",
+    "soundEn": "sah-LÜ",
+    "soundRu": "са-лю́",
+    "context": "И «привет», и «пока», только с друзьями и знакомыми. {{t|т}} на конце не читается.",
     "categories": [
       "politeness"
     ],
@@ -53,18 +53,18 @@
       "deck": "politeness",
       "order": 3
     },
-    "audio": "audio/fr/words/excusez-moi.mp3",
+    "audio": "audio/fr/words/salut.mp3",
     "verified": false
   },
   {
-    "id": "pardon",
-    "text": "pardon",
-    "en": "Sorry / Excuse me / Pardon?",
-    "ru": "Простите / Извините / Что, простите?",
-    "ipa": "/paʁ.dɔ̃/",
-    "soundEn": "pahr-DOHⁿ",
-    "soundRu": "пар-до́ⁿ",
-    "context": "Чтобы пройти мимо кого-то, после лёгкого толчка или как «простите?», если не расслышали. Для серьёзного извинения — {{désolé(e)|дэ-зо-лэ́|мне жаль, простите}}.",
+    "id": "au-revoir",
+    "text": "au revoir",
+    "en": "Goodbye",
+    "ru": "До свидания",
+    "ipa": "/o ʁə.vwaʁ/",
+    "soundEn": "oh ruh-VWAHR",
+    "soundRu": "о рё-вуа́р",
+    "context": "Говорят, уходя из магазина или кафе. В быстрой речи — «ор-вуар».",
     "categories": [
       "politeness"
     ],
@@ -72,7 +72,64 @@
       "deck": "politeness",
       "order": 4
     },
-    "audio": "audio/fr/words/pardon.mp3",
+    "audio": "audio/fr/words/au-revoir.mp3",
+    "verified": false
+  },
+  {
+    "id": "bonne-journee",
+    "text": "bonne journée",
+    "en": "Have a nice day",
+    "ru": "Хорошего дня",
+    "ipa": "/bɔn ʒuʁ.ne/",
+    "soundEn": "bon zhoor-NAY",
+    "soundRu": "бон жур-нэ́",
+    "context": "Пожелание на прощание. Вечером — {{bonne soirée|бон суа-рэ́|хорошего вечера}}. Ответ: {{vous aussi|ву-зо-си́|вам тоже}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "audio": "audio/fr/words/bonne-journee.mp3",
+    "verified": false
+  },
+  {
+    "id": "merci",
+    "text": "merci",
+    "en": "Thank you",
+    "ru": "Спасибо",
+    "ipa": "/mɛʁ.si/",
+    "soundEn": "mehr-SEE",
+    "soundRu": "мэр-си́",
+    "context": "Обычное «спасибо». Большое спасибо — {{merci beaucoup|мэр-си бо-ку́|большое спасибо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "audio": "audio/fr/words/merci.mp3",
+    "verified": false
+  },
+  {
+    "id": "sil-vous-plait",
+    "text": "s'il vous plaît",
+    "en": "Please",
+    "ru": "Пожалуйста (в просьбе)",
+    "ipa": "/sil vu plɛ/",
+    "soundEn": "seel voo PLEH",
+    "soundRu": "силь ву плэ́",
+    "context": "«Пожалуйста» в просьбе, вежливо. На «ты» — {{s'il te plaît|силь тё плэ́|пожалуйста}}. В ответ на «спасибо» говорят другое: {{de rien|дё рьэ́ⁿ|не за что}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 7
+    },
+    "audio": "audio/fr/words/sil-vous-plait.mp3",
     "verified": false
   },
   {
@@ -90,7 +147,7 @@
     ],
     "learnFirst": {
       "deck": "politeness",
-      "order": 5
+      "order": 8
     },
     "audio": "audio/fr/words/oui.mp3",
     "verified": false
@@ -110,9 +167,321 @@
     ],
     "learnFirst": {
       "deck": "politeness",
-      "order": 6
+      "order": 9
     },
     "audio": "audio/fr/words/non.mp3",
+    "verified": false
+  },
+  {
+    "id": "daccord",
+    "text": "d'accord",
+    "en": "OK, agreed",
+    "ru": "Хорошо, согласен",
+    "ipa": "/da.kɔʁ/",
+    "soundEn": "dah-KOR",
+    "soundRu": "да-ко́р",
+    "context": "Согласие: «хорошо», «договорились». {{d|д}} на конце не читается.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "audio": "audio/fr/words/daccord.mp3",
+    "verified": false
+  },
+  {
+    "id": "excusez-moi",
+    "text": "excusez-moi",
+    "en": "Excuse me",
+    "ru": "Извините",
+    "ipa": "/ɛk.sky.ze mwa/",
+    "soundEn": "ex-kü-zay MWAH",
+    "soundRu": "экс-кю-зэ муа́",
+    "context": "Чтобы привлечь внимание, обратиться с вопросом или перебить. Чтобы пройти мимо кого-то, чаще говорят {{pardon|пар-до́ⁿ|простите}}. Для настоящего извинения — {{désolé(e)|дэ-зо-лэ́|мне жаль, простите}}. С друзьями: {{excuse-moi|экс-кюз муа́|извини}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "audio": "audio/fr/words/excusez-moi.mp3",
+    "verified": false
+  },
+  {
+    "id": "pardon",
+    "text": "pardon",
+    "en": "Sorry / Excuse me / Pardon?",
+    "ru": "Простите / Извините / Что, простите?",
+    "ipa": "/paʁ.dɔ̃/",
+    "soundEn": "pahr-DOHⁿ",
+    "soundRu": "пар-до́ⁿ",
+    "context": "Чтобы пройти мимо кого-то, после лёгкого толчка или как «простите?», если не расслышали. Для серьёзного извинения — {{désolé(e)|дэ-зо-лэ́|мне жаль, простите}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "audio": "audio/fr/words/pardon.mp3",
+    "verified": false
+  },
+  {
+    "id": "desole",
+    "text": "désolé",
+    "en": "I'm sorry",
+    "ru": "Мне очень жаль, извините",
+    "ipa": "/de.zɔ.le/",
+    "soundEn": "day-zoh-LAY",
+    "soundRu": "дэ-зо-лэ́",
+    "context": "Настоящее извинение. Женщина пишет {{désolée|дэ-зо-лэ́|извините}}, звучит так же.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 13
+    },
+    "audio": "audio/fr/words/desole.mp3",
+    "verified": false
+  },
+  {
+    "id": "monsieur",
+    "text": "monsieur",
+    "gender": "m",
+    "en": "Sir (to a man)",
+    "ru": "Месье (обращение к мужчине)",
+    "ipa": "/mə.sjø/",
+    "soundEn": "muh-SYUH",
+    "soundRu": "мё-сьё́",
+    "context": "Добавляйте к приветствию: {{Bonjour, monsieur|боⁿ-жу́р, мё-сьё́|здравствуйте}}. Без обращения звучит суховато. {{on|оⁿ}} здесь читается как «ё».",
+    "categories": [
+      "politeness",
+      "people"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 14
+    },
+    "audio": "audio/fr/words/monsieur.mp3",
+    "verified": false
+  },
+  {
+    "id": "madame",
+    "text": "madame",
+    "gender": "f",
+    "en": "Madam (to a woman)",
+    "ru": "Мадам (обращение к женщине)",
+    "ipa": "/ma.dam/",
+    "soundEn": "mah-DAHM",
+    "soundRu": "ма-да́м",
+    "context": "К любой взрослой женщине. {{Mademoiselle|мад-муа-зэ́ль|девушка}} сейчас звучит старомодно.",
+    "categories": [
+      "politeness",
+      "people"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 15
+    },
+    "audio": "audio/fr/words/madame.mp3",
+    "verified": false
+  },
+  {
+    "id": "de-rien",
+    "text": "de rien",
+    "en": "You're welcome",
+    "ru": "Не за что",
+    "ipa": "/də ʁjɛ̃/",
+    "soundEn": "duh RYAⁿ",
+    "soundRu": "дё рьэ́ⁿ",
+    "context": "Ответ на «спасибо». Вежливее — {{je vous en prie|жё ву-заⁿ при́|пожалуйста, не за что}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
+    },
+    "audio": "audio/fr/words/de-rien.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-vous-en-prie",
+    "text": "je vous en prie",
+    "en": "You're welcome (polite) / Please, go ahead",
+    "ru": "Пожалуйста; прошу вас",
+    "ipa": "/ʒə vu.zɑ̃ pʁi/",
+    "soundEn": "zhuh voo-zahⁿ PREE",
+    "soundRu": "жё ву-заⁿ при́",
+    "context": "Вежливое «не за что», а ещё «прошу, проходите / садитесь». Связывание: {{vous en|ву-за́ⁿ|вас}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "audio": "audio/fr/words/je-vous-en-prie.mp3",
+    "verified": false
+  },
+  {
+    "id": "enchante",
+    "text": "enchanté",
+    "en": "Nice to meet you",
+    "ru": "Очень приятно",
+    "ipa": "/ɑ̃.ʃɑ̃.te/",
+    "soundEn": "ahⁿ-shahⁿ-TAY",
+    "soundRu": "аⁿ-шаⁿ-тэ́",
+    "context": "При знакомстве. Женщина пишет {{enchantée|аⁿ-шаⁿ-тэ́|очень приятно}}, звучит так же.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "audio": "audio/fr/words/enchante.mp3",
+    "verified": false
+  },
+  {
+    "id": "ca-va",
+    "text": "ça va ?",
+    "en": "How are you? / Fine",
+    "ru": "Как дела? / Нормально",
+    "ipa": "/sa va/",
+    "soundEn": "sah VAH",
+    "soundRu": "са ва́",
+    "context": "Вопрос и ответ одинаковые: {{Ça va ?|са ва́|как дела?}} — {{Ça va.|са ва́|нормально}}. Вежливо: {{Comment allez-vous ?|ко-маⁿ-та-лэ-ву́|как поживаете?}}",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "audio": "audio/fr/words/ca-va.mp3",
+    "verified": false
+  },
+  {
+    "id": "bonne-nuit",
+    "text": "bonne nuit",
+    "en": "Good night",
+    "ru": "Спокойной ночи",
+    "ipa": "/bɔn nɥi/",
+    "soundEn": "bon NWEE",
+    "soundRu": "бон нюи́",
+    "context": "Только перед сном. Просто вечером на прощание — {{bonne soirée|бон суа-рэ́|хорошего вечера}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 20
+    },
+    "audio": "audio/fr/words/bonne-nuit.mp3",
+    "verified": false
+  },
+  {
+    "id": "a-bientot",
+    "text": "à bientôt",
+    "en": "See you soon",
+    "ru": "До скорого",
+    "ipa": "/a bjɛ̃.to/",
+    "soundEn": "ah byaⁿ-TOH",
+    "soundRu": "а бьэⁿ-то́",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 21
+    },
+    "audio": "audio/fr/words/a-bientot.mp3",
+    "verified": false
+  },
+  {
+    "id": "bon-appetit",
+    "text": "bon appétit",
+    "en": "Enjoy your meal",
+    "ru": "Приятного аппетита",
+    "ipa": "/bɔ.na.pe.ti/",
+    "soundEn": "boh-nah-pay-TEE",
+    "soundRu": "бо-на-пэ-ти́",
+    "context": "Связывание: {{n|н}} переходит к следующему слову, и {{bon|боⁿ|хороший}} теряет носовой звук.",
+    "categories": [
+      "politeness",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 22
+    },
+    "audio": "audio/fr/words/bon-appetit.mp3",
+    "verified": false
+  },
+  {
+    "id": "sante",
+    "text": "santé !",
+    "en": "Cheers!",
+    "ru": "За здоровье!",
+    "ipa": "/sɑ̃.te/",
+    "soundEn": "sahⁿ-TAY",
+    "soundRu": "саⁿ-тэ́",
+    "context": "Тост. Ещё говорят {{à la vôtre|а ла во́тр|за ваше здоровье}}. Смотрят в глаза, когда чокаются.",
+    "categories": [
+      "politeness",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 23
+    },
+    "audio": "audio/fr/words/sante.mp3",
+    "verified": false
+  },
+  {
+    "id": "tu",
+    "text": "tu",
+    "en": "You (informal)",
+    "ru": "Ты",
+    "ipa": "/ty/",
+    "soundEn": "tü",
+    "soundRu": "тю",
+    "context": "С друзьями, детьми, родными и молодёжью. С незнакомыми взрослыми — {{vous|ву|вы}}. Перейти на «ты»: {{On se tutoie ?|оⁿ сё тю-туа́|давай на «ты»?}}",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 24
+    },
+    "audio": "audio/fr/words/tu.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous",
+    "text": "vous",
+    "en": "You (polite; plural)",
+    "ru": "Вы",
+    "ipa": "/vu/",
+    "soundEn": "voo",
+    "soundRu": "ву",
+    "context": "Вежливо одному человеку и всем, когда людей несколько. Перед гласной — связывание: {{vous avez|ву-за-вэ́|у вас есть}}.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 25
+    },
+    "audio": "audio/fr/words/vous.mp3",
     "verified": false
   }
 ]
