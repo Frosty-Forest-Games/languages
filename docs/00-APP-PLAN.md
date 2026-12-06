@@ -346,7 +346,10 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   thousands (6), ordinals (16), 8 rule cards, and Number practice (40 random numbers and prices,
   new ones on every shuffle or quiz round). Time: days (7), months (12), seasons (4), time words (34),
   clock time (11 incl. 5 rule cards), dates (8 incl. 2 rule cards). Phrases: numbers 7, time 13.
-- [ ] **Phase 6: Audio pipeline** and audio for everything so far
+- [x] **Phase 6: Audio pipeline** and audio for everything so far: 1,292 files (646 items × female
+  and male voice, Azure `ka-GE-EkaNeural` / `ka-GE-GiorgiNeural` for Georgian), about 18 MB. A sample was
+  checked by running it back through Azure speech recognition. Polish and French pattern cards
+  (cz, sz, ł, ou, oi, ill) have no audio yet: they need a `say` in their own phases.
 - [ ] **Phase 7: Polish:** Reading, Learn First, Numbers, Time
 - [ ] **Phase 8: French:** Reading, Learn First, Numbers, Time
 - [ ] **Phase 9: Spanish:** variant settings and comparison layout, Reading, Learn First, Numbers, Time
