@@ -1,12 +1,61 @@
 [
   {
+    "id": "ch",
+    "pattern": "ch",
+    "title": "CH: kh",
+    "ipa": "/x/",
+    "soundEn": "'kh', as in Scottish 'loch'",
+    "soundRu": "«х»",
+    "rule": "{{ch|х}} — обычное русское «х». Так же звучит и {{h|х}}: {{chleb|хлеп|хлеб}}, {{herbata|хэр-ба́-та|чай}}.",
+    "examples": [
+      {
+        "text": "chleb",
+        "ipa": "/xlɛp/",
+        "soundRu": "хлеп",
+        "en": "bread",
+        "ru": "хлеб",
+        "audio": "audio/pl/reading/chleb.mp3"
+      },
+      {
+        "text": "chcę",
+        "ipa": "/xt͡sɛ/",
+        "soundRu": "хцэ",
+        "en": "I want",
+        "ru": "я хочу",
+        "audio": "audio/pl/reading/chce.mp3"
+      },
+      {
+        "text": "ucho",
+        "ipa": "/ˈuxɔ/",
+        "soundRu": "у́-хо",
+        "en": "ear",
+        "ru": "ухо",
+        "audio": "audio/pl/reading/ucho.mp3"
+      },
+      {
+        "text": "chodź",
+        "ipa": "/xɔt͡ɕ/",
+        "soundRu": "хочь",
+        "en": "come (here)!",
+        "ru": "иди сюда!",
+        "audio": "audio/pl/reading/chodz.mp3"
+      }
+    ],
+    "categories": [
+      "combinations"
+    ],
+    "audio": "audio/pl/reading/ch.mp3",
+    "say": "chleb | chcę | ucho | chodź",
+    "verified": false
+  },
+  {
     "id": "cz",
     "pattern": "cz",
-    "title": "CZ: hard ch",
+    "title": "CZ: a hard ch",
     "ipa": "/t͡ʂ/",
-    "soundEn": "a hard 'ch', like in 'church' but with the tongue further back",
+    "soundEn": "a hard 'ch', as in 'church' but with the tongue further back",
     "soundRu": "твёрдое «ч» (в русском «ч» всегда мягкое)",
-    "rule": "Сочетание {{cz|ч}} всегда читается как твёрдое «ч». Не путайте с {{ć / ci|чь}} — мягким «ч».",
+    "rule": "{{cz|ч}} — твёрдое «ч», язык дальше назад. В русском «ч» всегда мягкое, поэтому польское {{cz|ч}} звучит «грубее», и после него {{y|ы}}: {{czy|чы|ли (вопрос)}}. Не путайте с {{ć|чь}} / {{ci|ч}} — мягким «ч».",
     "examples": [
       {
         "text": "czas",
@@ -31,22 +80,31 @@
         "en": "four",
         "ru": "четыре",
         "audio": "audio/pl/reading/cztery.mp3"
+      },
+      {
+        "text": "czwartek",
+        "ipa": "/ˈt͡ʂfartɛk/",
+        "soundRu": "чфа́р-тэк",
+        "en": "Thursday",
+        "ru": "четверг",
+        "audio": "audio/pl/reading/czwartek.mp3"
       }
     ],
     "categories": [
       "combinations"
     ],
     "audio": "audio/pl/reading/cz.mp3",
+    "say": "czas | czekolada | cztery | czwartek",
     "verified": false
   },
   {
     "id": "sz",
     "pattern": "sz",
-    "title": "SZ: hard sh",
+    "title": "SZ: a hard sh",
     "ipa": "/ʂ/",
     "soundEn": "'sh', with the tongue further back",
     "soundRu": "твёрдое «ш»",
-    "rule": "Сочетание {{sz|ш}} всегда читается как твёрдое «ш». Не путайте с {{ś / si|сь}} — мягким «сь».",
+    "rule": "{{sz|ш}} — твёрдое «ш», как в русском. Не путайте с {{ś|сь}} / {{si|сь}} — мягким «сь».",
     "examples": [
       {
         "text": "szafa",
@@ -61,8 +119,16 @@
         "ipa": "/ˈkaʂa/",
         "soundRu": "ка́-ша",
         "en": "groats, porridge",
-        "ru": "каша, крупа",
+        "ru": "каша",
         "audio": "audio/pl/reading/kasza.mp3"
+      },
+      {
+        "text": "szkoła",
+        "ipa": "/ˈʂkɔwa/",
+        "soundRu": "шко́-у̯а",
+        "en": "school",
+        "ru": "школа",
+        "audio": "audio/pl/reading/szkola.mp3"
       },
       {
         "text": "proszę",
@@ -77,6 +143,298 @@
       "combinations"
     ],
     "audio": "audio/pl/reading/sz.mp3",
+    "say": "szafa | kasza | szkoła | proszę",
+    "verified": false
+  },
+  {
+    "id": "rz",
+    "pattern": "rz",
+    "title": "RZ: zh",
+    "ipa": "/ʐ/",
+    "soundEn": "'zh', as in 'measure'",
+    "soundRu": "«ж» (после глухих — «ш»)",
+    "rule": "{{rz|ж}} — не «р» + «з», а один звук «ж», такой же, как {{ż|ж}}. После глухих согласных ({{p|п}}, {{t|т}}, {{k|к}}, {{ch|х}}) оглушается в «ш»: {{przepraszam|пше-пра́-шам|извините}}, {{trzy|тшы|три}}.",
+    "examples": [
+      {
+        "text": "rzeka",
+        "ipa": "/ˈʐɛka/",
+        "soundRu": "жэ́-ка",
+        "en": "river",
+        "ru": "река",
+        "audio": "audio/pl/reading/rzeka.mp3"
+      },
+      {
+        "text": "morze",
+        "ipa": "/ˈmɔʐɛ/",
+        "soundRu": "мо́-жэ",
+        "en": "sea",
+        "ru": "море",
+        "audio": "audio/pl/reading/morze.mp3"
+      },
+      {
+        "text": "przepraszam",
+        "ipa": "/pʂɛˈpraʂam/",
+        "soundRu": "пше-пра́-шам",
+        "en": "sorry, excuse me",
+        "ru": "извините",
+        "audio": "audio/pl/reading/przepraszam.mp3"
+      },
+      {
+        "text": "trzy",
+        "ipa": "/tʂɨ/",
+        "soundRu": "тшы",
+        "en": "three",
+        "ru": "три",
+        "audio": "audio/pl/reading/trzy.mp3"
+      }
+    ],
+    "categories": [
+      "combinations"
+    ],
+    "audio": "audio/pl/reading/rz.mp3",
+    "say": "rzeka | morze | przepraszam | trzy",
+    "verified": false
+  },
+  {
+    "id": "dz",
+    "pattern": "dz",
+    "title": "DZ: dz",
+    "ipa": "/d͡z/",
+    "soundEn": "'dz', as in 'adze', one sound",
+    "soundRu": "«дз», слитно",
+    "rule": "{{dz|дз}} — слитное «дз», один звук, как в итальянском или в «дзинь».",
+    "examples": [
+      {
+        "text": "bardzo",
+        "ipa": "/ˈbard͡zɔ/",
+        "soundRu": "ба́р-дзо",
+        "en": "very",
+        "ru": "очень",
+        "audio": "audio/pl/reading/bardzo.mp3"
+      },
+      {
+        "text": "dzwon",
+        "ipa": "/d͡zvɔn/",
+        "soundRu": "дзвон",
+        "en": "bell",
+        "ru": "колокол",
+        "audio": "audio/pl/reading/dzwon.mp3"
+      },
+      {
+        "text": "pieniądze",
+        "ipa": "/pjɛˈɲɔnd͡zɛ/",
+        "soundRu": "пье-нён-дзэ",
+        "en": "money",
+        "ru": "деньги",
+        "audio": "audio/pl/reading/pieniadze.mp3"
+      },
+      {
+        "text": "dzwonić",
+        "ipa": "/ˈd͡zvɔɲit͡ɕ/",
+        "soundRu": "дзво́-ничь",
+        "en": "to call, to ring",
+        "ru": "звонить",
+        "audio": "audio/pl/reading/dzwonic.mp3"
+      }
+    ],
+    "categories": [
+      "combinations"
+    ],
+    "audio": "audio/pl/reading/dz.mp3",
+    "say": "bardzo | dzwon | pieniądze | dzwonić",
+    "verified": false
+  },
+  {
+    "id": "dz-acute",
+    "pattern": "dź / dzi",
+    "title": "DŹ / DZI: a soft j",
+    "ipa": "/d͡ʑ/",
+    "soundEn": "a soft 'j', as in 'jeep'",
+    "soundRu": "мягкое «дж»",
+    "rule": "{{dź|джь}} — мягкое «дж». Перед гласной пишется {{dzi|дж}}: {{dzień|джень|день}}, {{gdzie|гдже|где}}. На конце слова оглушается в мягкое «чь»: {{chodź|хочь|иди сюда}}.",
+    "examples": [
+      {
+        "text": "dziecko",
+        "ipa": "/ˈd͡ʑɛt͡skɔ/",
+        "soundRu": "дже́ц-ко",
+        "en": "child",
+        "ru": "ребёнок",
+        "audio": "audio/pl/reading/dziecko.mp3"
+      },
+      {
+        "text": "dzisiaj",
+        "ipa": "/ˈd͡ʑiɕaj/",
+        "soundRu": "джи́-сяй",
+        "en": "today",
+        "ru": "сегодня",
+        "audio": "audio/pl/reading/dzisiaj.mp3"
+      },
+      {
+        "text": "gdzie",
+        "ipa": "/ɡd͡ʑɛ/",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где",
+        "audio": "audio/pl/reading/gdzie.mp3"
+      },
+      {
+        "text": "dźwięk",
+        "ipa": "/d͡ʑvjɛŋk/",
+        "soundRu": "джьвьенк",
+        "en": "sound",
+        "ru": "звук",
+        "audio": "audio/pl/reading/dzwiek.mp3"
+      }
+    ],
+    "categories": [
+      "combinations"
+    ],
+    "audio": "audio/pl/reading/dz-acute.mp3",
+    "say": "dziecko | dzisiaj | gdzie | dźwięk",
+    "verified": false
+  },
+  {
+    "id": "dz-dot",
+    "pattern": "dż",
+    "title": "DŻ: a hard j",
+    "ipa": "/d͡ʐ/",
+    "soundEn": "a hard 'j', as in 'jungle'",
+    "soundRu": "твёрдое «дж»",
+    "rule": "{{dż|дж}} — твёрдое «дж». Встречается редко, в основном в заимствованных словах.",
+    "examples": [
+      {
+        "text": "dżem",
+        "ipa": "/d͡ʐɛm/",
+        "soundRu": "джэм",
+        "en": "jam",
+        "ru": "джем",
+        "audio": "audio/pl/reading/dzem.mp3"
+      },
+      {
+        "text": "dżungla",
+        "ipa": "/ˈd͡ʐuŋɡla/",
+        "soundRu": "джу́н-гла",
+        "en": "jungle",
+        "ru": "джунгли",
+        "audio": "audio/pl/reading/dzungla.mp3"
+      },
+      {
+        "text": "dżinsy",
+        "ipa": "/ˈd͡ʐinsɨ/",
+        "soundRu": "джи́н-сы",
+        "en": "jeans",
+        "ru": "джинсы",
+        "audio": "audio/pl/reading/dzinsy.mp3"
+      }
+    ],
+    "categories": [
+      "combinations"
+    ],
+    "audio": "audio/pl/reading/dz-dot.mp3",
+    "say": "dżem | dżungla | dżinsy",
+    "verified": false
+  },
+  {
+    "id": "szcz",
+    "pattern": "szcz",
+    "title": "SZCZ: sh + ch",
+    "ipa": "/ʂt͡ʂ/",
+    "soundEn": "'sh-ch', as in 'fresh cheese'",
+    "soundRu": "«шч», почти «щ»",
+    "rule": "{{szcz|шч|«ш» + «ч»}} — твёрдое «ш» и твёрдое «ч», слитно. Похоже на русское «щ», но твёрже и с ясным «ч» в конце.",
+    "examples": [
+      {
+        "text": "szczęście",
+        "ipa": "/ˈʂt͡ʂɛ̃ɕt͡ɕɛ/",
+        "soundRu": "шчэ́нь-сьче",
+        "en": "happiness, luck",
+        "ru": "счастье",
+        "audio": "audio/pl/reading/szczescie.mp3"
+      },
+      {
+        "text": "jeszcze",
+        "ipa": "/ˈjɛʂt͡ʂɛ/",
+        "soundRu": "е́ш-чэ",
+        "en": "still, more",
+        "ru": "ещё",
+        "audio": "audio/pl/reading/jeszcze.mp3"
+      },
+      {
+        "text": "Szczecin",
+        "ipa": "/ˈʂt͡ʂɛt͡ɕin/",
+        "soundRu": "шчэ́-чин",
+        "en": "Szczecin (city)",
+        "ru": "Щецин",
+        "audio": "audio/pl/reading/szczecin.mp3"
+      },
+      {
+        "text": "barszcz",
+        "ipa": "/barʂt͡ʂ/",
+        "soundRu": "баршч",
+        "en": "beetroot soup",
+        "ru": "борщ",
+        "audio": "audio/pl/reading/barszcz.mp3"
+      }
+    ],
+    "categories": [
+      "combinations"
+    ],
+    "audio": "audio/pl/reading/szcz.mp3",
+    "say": "szczęście | jeszcze | Szczecin | barszcz",
+    "verified": false
+  },
+  {
+    "id": "i-softening",
+    "pattern": "ci / si / zi / ni / dzi",
+    "title": "I after a consonant: softening",
+    "rule": "Буква {{i|и}} после согласной делает её мягкой: {{ci|ч}}, {{si|сь}}, {{zi|зь}}, {{ni|нь}}, {{dzi|дж}}. Если после {{i|и}} идёт ещё гласная, само {{i|и}} не читается, оно только смягчает: {{nie|нье|нет}} читается как {{ńe|нье}}, {{siostra|сё́ст-ра|сестра}} — как {{śostra|сё́ст-ра|так звучит}}. Если гласной дальше нет, {{i|и}} читается как «и»: {{zima|зи́-ма|зима}}.",
+    "examples": [
+      {
+        "text": "nie",
+        "ipa": "/ɲɛ/",
+        "soundRu": "нье",
+        "en": "no, not",
+        "ru": "нет, не",
+        "audio": "audio/pl/reading/nie.mp3"
+      },
+      {
+        "text": "siostra",
+        "ipa": "/ˈɕɔstra/",
+        "soundRu": "сё́ст-ра",
+        "en": "sister",
+        "ru": "сестра",
+        "audio": "audio/pl/reading/siostra.mp3"
+      },
+      {
+        "text": "ciasto",
+        "ipa": "/ˈt͡ɕastɔ/",
+        "soundRu": "ча́с-то",
+        "en": "cake",
+        "ru": "пирог, торт",
+        "audio": "audio/pl/reading/ciasto.mp3"
+      },
+      {
+        "text": "niebo",
+        "ipa": "/ˈɲɛbɔ/",
+        "soundRu": "нье́-бо",
+        "en": "sky",
+        "ru": "небо",
+        "audio": "audio/pl/reading/niebo.mp3"
+      },
+      {
+        "text": "zima",
+        "ipa": "/ˈʑima/",
+        "soundRu": "зи́-ма",
+        "en": "winter",
+        "ru": "зима",
+        "audio": "audio/pl/reading/zima.mp3"
+      }
+    ],
+    "categories": [
+      "combinations"
+    ],
+    "audio": "audio/pl/reading/i-softening.mp3",
+    "say": "nie | siostra | ciasto | niebo | zima",
     "verified": false
   }
 ]
