@@ -28,7 +28,7 @@
     "ipa": "/ˈvɨjɕt͡ɕɛ/",
     "soundEn": "VIY-shcheh",
     "soundRu": "вы́й-сьче",
-    "context": "Надпись над выходом. Ещё бывает {{wyjście awaryjne|вы́й-сьче а-ва-ры́й-нэ|аварийный выход}}.",
+    "context": "Надпись над выходом.",
     "categories": [
       "city"
     ],
@@ -75,6 +75,447 @@
       "order": 4
     },
     "audio": "audio/pl/words/zamkniete.mp3",
+    "verified": false
+  },
+  {
+    "id": "toaleta",
+    "text": "toaleta",
+    "gender": "f",
+    "en": "Toilet",
+    "ru": "Туалет",
+    "ipa": "/tɔaˈlɛta/",
+    "soundEn": "toh-ah-LEH-tah",
+    "soundRu": "то-а-ле́-та",
+    "context": "Часто пишут просто {{WC|ву-цэ}}. На дверях: кружок ○ — женский, треугольник ▽ — мужской. Или надписи {{damska|да́м-ска|женский}} и {{męska|мэ́н-ска|мужской}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 5
+    },
+    "audio": "audio/pl/words/toaleta.mp3",
+    "verified": false
+  },
+  {
+    "id": "damska",
+    "text": "damska",
+    "en": "Women's (toilet)",
+    "ru": "Женский (туалет)",
+    "ipa": "/ˈdamska/",
+    "soundEn": "DAHM-skah",
+    "soundRu": "да́м-ска",
+    "context": "На двери туалета. Знак — кружок ○.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 6
+    },
+    "audio": "audio/pl/words/damska.mp3",
+    "verified": false
+  },
+  {
+    "id": "meska",
+    "text": "męska",
+    "en": "Men's (toilet)",
+    "ru": "Мужской (туалет)",
+    "ipa": "/ˈmɛ̃ska/",
+    "soundEn": "MEN-skah",
+    "soundRu": "мэ́н-ска",
+    "context": "На двери туалета. Знак — треугольник ▽.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 7
+    },
+    "audio": "audio/pl/words/meska.mp3",
+    "verified": false
+  },
+  {
+    "id": "pchac",
+    "text": "pchać",
+    "en": "Push",
+    "ru": "От себя",
+    "ipa": "/pxat͡ɕ/",
+    "soundEn": "pkhahch",
+    "soundRu": "пхачь",
+    "context": "На двери: толкать от себя. Противоположное — {{ciągnąć|чо́нг-нончь|на себя}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 8
+    },
+    "audio": "audio/pl/words/pchac.mp3",
+    "verified": false
+  },
+  {
+    "id": "ciagnac",
+    "text": "ciągnąć",
+    "en": "Pull",
+    "ru": "На себя",
+    "ipa": "/ˈt͡ɕɔŋɡnɔɲt͡ɕ/",
+    "soundEn": "CHONG-nonch",
+    "soundRu": "чо́нг-нончь",
+    "context": "На двери: тянуть на себя.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 9
+    },
+    "audio": "audio/pl/words/ciagnac.mp3",
+    "verified": false
+  },
+  {
+    "id": "apteka",
+    "text": "apteka",
+    "gender": "f",
+    "en": "Pharmacy",
+    "ru": "Аптека",
+    "ipa": "/apˈtɛka/",
+    "soundEn": "ahp-TEH-kah",
+    "soundRu": "ап-тэ́-ка",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 10
+    },
+    "audio": "audio/pl/words/apteka.mp3",
+    "verified": false
+  },
+  {
+    "id": "kasa",
+    "text": "kasa",
+    "gender": "f",
+    "en": "Cash desk, checkout",
+    "ru": "Касса",
+    "ipa": "/ˈkasa/",
+    "soundEn": "KAH-sah",
+    "soundRu": "ка́-са",
+    "context": "В разговоре {{kasa|ка́-са|касса}} значит ещё и «деньги».",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 11
+    },
+    "audio": "audio/pl/words/kasa.mp3",
+    "verified": false
+  },
+  {
+    "id": "czynne",
+    "text": "czynne",
+    "en": "Open (working)",
+    "ru": "Работает",
+    "ipa": "/ˈt͡ʂɨnnɛ/",
+    "soundEn": "CHIN-neh",
+    "soundRu": "чы́н-нэ",
+    "context": "На вывесках с часами работы: {{czynne 8–20|чы́н-нэ|работает с 8 до 20}}. Двойное {{nn|нн}} произносится чуть дольше.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 12
+    },
+    "audio": "audio/pl/words/czynne.mp3",
+    "verified": false
+  },
+  {
+    "id": "nieczynne",
+    "text": "nieczynne",
+    "en": "Closed / Out of order",
+    "ru": "Не работает",
+    "ipa": "/ɲɛˈt͡ʂɨnnɛ/",
+    "soundEn": "nyeh-CHIN-neh",
+    "soundRu": "нье-чы́н-нэ",
+    "context": "Закрыто или сломано: на двери, на автомате, на кассе.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 13
+    },
+    "audio": "audio/pl/words/nieczynne.mp3",
+    "verified": false
+  },
+  {
+    "id": "wstep-wzbroniony",
+    "text": "wstęp wzbroniony",
+    "en": "No entry",
+    "ru": "Вход воспрещён",
+    "ipa": "/fstɛmp vzbrɔˈɲɔnɨ/",
+    "soundEn": "fstemp vzbroh-NYOH-nih",
+    "soundRu": "фстэмп взбро-нё́-ны",
+    "context": "{{wzbroniony|взбро-нё́-ны|запрещён}} встречается и на других табличках: {{palenie wzbronione|па-ле́-нье взбро-нё́-нье|курить запрещено}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 14
+    },
+    "audio": "audio/pl/words/wstep-wzbroniony.mp3",
+    "verified": false
+  },
+  {
+    "id": "wyjscie-awaryjne",
+    "text": "wyjście awaryjne",
+    "gender": "n",
+    "en": "Emergency exit",
+    "ru": "Аварийный выход",
+    "ipa": "/ˈvɨjɕt͡ɕɛ avaˈrɨjnɛ/",
+    "soundEn": "VIY-shcheh ah-vah-RIY-neh",
+    "soundRu": "вы́й-сьче а-ва-ры́й-нэ",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 15
+    },
+    "audio": "audio/pl/words/wyjscie-awaryjne.mp3",
+    "verified": false
+  },
+  {
+    "id": "przystanek",
+    "text": "przystanek",
+    "gender": "m",
+    "en": "Bus or tram stop",
+    "ru": "Остановка",
+    "ipa": "/pʂɨˈstanɛk/",
+    "soundEn": "pshih-STAH-nek",
+    "soundRu": "пшы-ста́-нэк",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 16
+    },
+    "audio": "audio/pl/words/przystanek.mp3",
+    "verified": false
+  },
+  {
+    "id": "dworzec",
+    "text": "dworzec",
+    "gender": "m",
+    "en": "Station",
+    "ru": "Вокзал",
+    "ipa": "/ˈdvɔʐɛt͡s/",
+    "soundEn": "DVOH-zhets",
+    "soundRu": "дво́-жэц",
+    "context": "Ложный друг: это «вокзал», а не «дворец». Дворец — {{pałac|па́-у̯ац|дворец}}. Автовокзал — {{dworzec autobusowy|дво́-жэц ау̯-то-бу-со́-вы|автовокзал}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 17
+    },
+    "audio": "audio/pl/words/dworzec.mp3",
+    "verified": false
+  },
+  {
+    "id": "kantor",
+    "text": "kantor",
+    "gender": "m",
+    "en": "Currency exchange",
+    "ru": "Обмен валют",
+    "ipa": "/ˈkantɔr/",
+    "soundEn": "KAHN-tohr",
+    "soundRu": "ка́н-тор",
+    "context": "Обменный пункт. Курс обычно выгоднее, чем в банке или в аэропорту.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 18
+    },
+    "audio": "audio/pl/words/kantor.mp3",
+    "verified": false
+  },
+  {
+    "id": "bankomat",
+    "text": "bankomat",
+    "gender": "m",
+    "en": "Cash machine, ATM",
+    "ru": "Банкомат",
+    "ipa": "/baŋˈkɔmat/",
+    "soundEn": "bahn-KOH-maht",
+    "soundRu": "бан-ко́-мат",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 19
+    },
+    "audio": "audio/pl/words/bankomat.mp3",
+    "verified": false
+  },
+  {
+    "id": "promocja",
+    "text": "promocja",
+    "gender": "f",
+    "en": "Special offer",
+    "ru": "Акция, скидка",
+    "ipa": "/prɔˈmɔt͡sja/",
+    "soundEn": "proh-MOH-tsyah",
+    "soundRu": "про-мо́-цья",
+    "context": "Ценник в магазине. Распродажа — {{wyprzedaż|вы-пшэ́-даш|распродажа}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 20
+    },
+    "audio": "audio/pl/words/promocja.mp3",
+    "verified": false
+  },
+  {
+    "id": "wyprzedaz",
+    "text": "wyprzedaż",
+    "gender": "f",
+    "en": "Sale",
+    "ru": "Распродажа",
+    "ipa": "/vɨˈpʂɛdaʂ/",
+    "soundEn": "vih-PSHEH-dahsh",
+    "soundRu": "вы-пшэ́-даш",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 21
+    },
+    "audio": "audio/pl/words/wyprzedaz.mp3",
+    "verified": false
+  },
+  {
+    "id": "uwaga",
+    "text": "uwaga",
+    "gender": "f",
+    "en": "Caution! / Attention",
+    "ru": "Внимание! / Осторожно",
+    "ipa": "/uˈvaga/",
+    "soundEn": "oo-VAH-gah",
+    "soundRu": "у-ва́-га",
+    "context": "Ложный друг: не «уважение», а «внимание». Уважение — {{szacunek|ша-цу́-нэк|уважение}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 22
+    },
+    "audio": "audio/pl/words/uwaga.mp3",
+    "verified": false
+  },
+  {
+    "id": "informacja",
+    "text": "informacja",
+    "gender": "f",
+    "en": "Information (desk)",
+    "ru": "Справочная",
+    "ipa": "/infɔrˈmat͡sja/",
+    "soundEn": "een-fohr-MAH-tsyah",
+    "soundRu": "ин-фор-ма́-цья",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 23
+    },
+    "audio": "audio/pl/words/informacja.mp3",
+    "verified": false
+  },
+  {
+    "id": "szpital",
+    "text": "szpital",
+    "gender": "m",
+    "en": "Hospital",
+    "ru": "Больница",
+    "ipa": "/ˈʂpital/",
+    "soundEn": "SHPEE-tahl",
+    "soundRu": "шпи́-тал",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 24
+    },
+    "audio": "audio/pl/words/szpital.mp3",
+    "verified": false
+  },
+  {
+    "id": "godziny-otwarcia",
+    "text": "godziny otwarcia",
+    "en": "Opening hours",
+    "ru": "Часы работы",
+    "ipa": "/ɡɔˈd͡ʑinɨ ɔtˈfart͡ɕa/",
+    "soundEn": "goh-JEE-nih oht-FAR-chah",
+    "soundRu": "го-джи́-ны от-фа́р-ча",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 25
+    },
+    "audio": "audio/pl/words/godziny-otwarcia.mp3",
+    "verified": false
+  },
+  {
+    "id": "wolne",
+    "text": "wolne",
+    "en": "Free / Vacant",
+    "ru": "Свободно",
+    "ipa": "/ˈvɔlnɛ/",
+    "soundEn": "VOHL-neh",
+    "soundRu": "во́л-нэ",
+    "context": "На туалете, на табличке у столика или парковочного места. Занято — {{zajęte|за-е́н-тэ|занято}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 26
+    },
+    "audio": "audio/pl/words/wolne.mp3",
+    "verified": false
+  },
+  {
+    "id": "zajete",
+    "text": "zajęte",
+    "en": "Occupied / Taken",
+    "ru": "Занято",
+    "ipa": "/zaˈjɛntɛ/",
+    "soundEn": "zah-YEN-teh",
+    "soundRu": "за-е́н-тэ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 27
+    },
+    "audio": "audio/pl/words/zajete.mp3",
     "verified": false
   }
 ]

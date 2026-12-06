@@ -26,7 +26,7 @@
     "ipa": "/d͡ʑɛ̃ˈkujɛ/",
     "soundEn": "jen-KOO-yeh",
     "soundRu": "джен-ку́-е",
-    "context": "Обычное «спасибо». {{ę|эн}} перед {{k|к}} читается как «эн», а {{ę|э}} на конце слова — почти как простое «э».",
+    "context": "Обычное «спасибо». С друзьями короче: {{dzięki|дже́н-ки|спасибо}}.",
     "categories": [
       "politeness"
     ],
@@ -64,7 +64,7 @@
     "ipa": "/pʂɛˈpraʂam/",
     "soundEn": "psheh-PRAH-shahm",
     "soundRu": "пше-пра́-шам",
-    "context": "Универсальное «извините»: и чтобы извиниться, и чтобы привлечь внимание или пройти. Обратите внимание: {{prz|пш}} — здесь {{rz|ж}} после глухой согласной оглушается до «ш».",
+    "context": "Универсальное «извините»: и чтобы извиниться, и чтобы привлечь внимание или пройти. {{prz|пш}}: здесь {{rz|ж}} после глухой согласной оглушается до «ш».",
     "categories": [
       "politeness"
     ],
@@ -113,6 +113,309 @@
       "order": 6
     },
     "audio": "audio/pl/words/nie.mp3",
+    "verified": false
+  },
+  {
+    "id": "czesc",
+    "text": "cześć",
+    "en": "Hi / Bye (informal)",
+    "ru": "Привет / Пока",
+    "ipa": "/t͡ʂɛɕt͡ɕ/",
+    "soundEn": "cheshch",
+    "soundRu": "чэсьчь",
+    "context": "Неформальное «привет» и «пока» — с друзьями, ровесниками, молодёжью. Продавцу или незнакомому человеку старше вас говорят {{dzień dobry|джень до́-бры|здравствуйте}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 7
+    },
+    "audio": "audio/pl/words/czesc.mp3",
+    "verified": false
+  },
+  {
+    "id": "do-widzenia",
+    "text": "do widzenia",
+    "en": "Goodbye",
+    "ru": "До свидания",
+    "ipa": "/dɔ viˈd͡zɛɲa/",
+    "soundEn": "doh vee-DZEH-nyah",
+    "soundRu": "до ви-дзэ́-ня",
+    "context": "Вежливое прощание: в магазине, с незнакомыми. С друзьями — {{cześć|чэсьчь|пока}} или {{na razie|на ра́-зе|пока}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 8
+    },
+    "audio": "audio/pl/words/do-widzenia.mp3",
+    "verified": false
+  },
+  {
+    "id": "slucham",
+    "text": "słucham?",
+    "en": "Pardon? / Yes? (on the phone)",
+    "ru": "Простите? / Слушаю",
+    "ipa": "/ˈswuxam/",
+    "soundEn": "SWOO-khahm",
+    "soundRu": "су̯у́-хам",
+    "context": "Дословно «слушаю». Вежливо переспросить, если не расслышали, и ответить на звонок.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 9
+    },
+    "audio": "audio/pl/words/slucham.mp3",
+    "verified": false
+  },
+  {
+    "id": "dobrze",
+    "text": "dobrze",
+    "en": "Good / OK / Fine",
+    "ru": "Хорошо / Ладно",
+    "ipa": "/ˈdɔbʐɛ/",
+    "soundEn": "DOHB-zheh",
+    "soundRu": "до́б-жэ",
+    "context": "«Хорошо», «ладно», «договорились». {{rz|ж}} после {{b|б}} не оглушается.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "audio": "audio/pl/words/dobrze.mp3",
+    "verified": false
+  },
+  {
+    "id": "w-porzadku",
+    "text": "w porządku",
+    "en": "All right / It's fine",
+    "ru": "В порядке / Всё нормально",
+    "ipa": "/f pɔˈʐɔntku/",
+    "soundEn": "fpoh-ZHOHNT-koo",
+    "soundRu": "фпо-жо́нт-ку",
+    "context": "«Всё в порядке», «ничего страшного» — например, в ответ на {{przepraszam|пше-пра́-шам|извините}}. {{w|в}} перед {{p|п}} звучит как «ф».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "audio": "audio/pl/words/w-porzadku.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-ma-za-co",
+    "text": "nie ma za co",
+    "en": "You're welcome / Don't mention it",
+    "ru": "Не за что",
+    "ipa": "/ˈɲɛ ma ˈza t͡sɔ/",
+    "soundEn": "NYEH mah ZAH tsoh",
+    "soundRu": "нье ма за цо",
+    "context": "Ответ на {{dziękuję|джен-ку́-е|спасибо}}. Можно ответить и просто {{proszę|про́-шэ|пожалуйста}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "audio": "audio/pl/words/nie-ma-za-co.mp3",
+    "verified": false
+  },
+  {
+    "id": "pan",
+    "text": "pan",
+    "gender": "m",
+    "en": "You (to a man, polite) / Sir / Mr",
+    "ru": "Вы (мужчине) / господин / пан",
+    "ipa": "/pan/",
+    "soundEn": "pahn",
+    "soundRu": "пан",
+    "context": "Вежливое «вы» к мужчине. Глагол при этом — в третьем лице, как будто говорите «он»: {{Czy pan mówi po angielsku?|чы пан му́-ви по ан-гье́л-ску|вы говорите по-английски?}}, дословно «говорит ли пан…». Обращение по имени: {{panie Tomku|па́-нье то́м-ку|пан Томек}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 13
+    },
+    "audio": "audio/pl/words/pan.mp3",
+    "verified": false
+  },
+  {
+    "id": "pani",
+    "text": "pani",
+    "gender": "f",
+    "en": "You (to a woman, polite) / Madam / Mrs",
+    "ru": "Вы (женщине) / госпожа / пани",
+    "ipa": "/ˈpaɲi/",
+    "soundEn": "PAH-nee",
+    "soundRu": "па́-ни",
+    "context": "Вежливое «вы» к женщине, с глаголом в третьем лице: {{Czy pani wie…?|чы па́-ни вье|вы не знаете…?}}, дословно «знает ли пани…».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 14
+    },
+    "audio": "audio/pl/words/pani.mp3",
+    "verified": false
+  },
+  {
+    "id": "panstwo",
+    "text": "Państwo",
+    "en": "You (to several people, polite) / Ladies and gentlemen",
+    "ru": "Вы (нескольким людям, вежливо) / дамы и господа",
+    "ipa": "/ˈpaɲstfɔ/",
+    "soundEn": "PAHNY-stfoh",
+    "soundRu": "па́нь-стфо",
+    "context": "Вежливое «вы» к нескольким людям или к паре: {{Czy Państwo mają rezerwację?|чы па́нь-стфо ма́-йон рэ-зэр-ва́-цье|у вас есть бронь?}} Внимание: {{wy|вы}} в польском — только «вы» к друзьям, не вежливое обращение.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 15
+    },
+    "audio": "audio/pl/words/panstwo.mp3",
+    "verified": false
+  },
+  {
+    "id": "dzieki",
+    "text": "dzięki",
+    "en": "Thanks (informal)",
+    "ru": "Спасибо (неформально)",
+    "ipa": "/ˈd͡ʑɛŋki/",
+    "soundEn": "JEN-kee",
+    "soundRu": "дже́н-ки",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
+    },
+    "audio": "audio/pl/words/dzieki.mp3",
+    "verified": false
+  },
+  {
+    "id": "dobry-wieczor",
+    "text": "dobry wieczór",
+    "en": "Good evening",
+    "ru": "Добрый вечер",
+    "ipa": "/ˈdɔbrɨ ˈvjɛt͡ʂur/",
+    "soundEn": "DOH-brih VYEH-choor",
+    "soundRu": "до́-бры вье́-чур",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "audio": "audio/pl/words/dobry-wieczor.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-razie",
+    "text": "na razie",
+    "en": "Bye / See you (informal)",
+    "ru": "Пока",
+    "ipa": "/na ˈraʑɛ/",
+    "soundEn": "nah RAH-zheh",
+    "soundRu": "на ра́-зе",
+    "context": "Дословно «пока что, на данный момент». Неформальное прощание.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "audio": "audio/pl/words/na-razie.mp3",
+    "verified": false
+  },
+  {
+    "id": "dobranoc",
+    "text": "dobranoc",
+    "en": "Good night",
+    "ru": "Спокойной ночи",
+    "ipa": "/dɔˈbranɔt͡s/",
+    "soundEn": "doh-BRAH-nohts",
+    "soundRu": "до-бра́-ноц",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "audio": "audio/pl/words/dobranoc.mp3",
+    "verified": false
+  },
+  {
+    "id": "smacznego",
+    "text": "smacznego",
+    "en": "Enjoy your meal",
+    "ru": "Приятного аппетита",
+    "ipa": "/smat͡ʂˈnɛɡɔ/",
+    "soundEn": "smahch-NEH-goh",
+    "soundRu": "смач-нэ́-го",
+    "context": "Говорят перед едой — и официант, и друг за столом. Ответ: {{dziękuję, nawzajem|джен-ку́-е, на-вза́-ем|спасибо, и вам}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 20
+    },
+    "audio": "audio/pl/words/smacznego.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-zdrowie",
+    "text": "na zdrowie",
+    "en": "Cheers! / Bless you!",
+    "ru": "Ваше здоровье! / Будьте здоровы!",
+    "ipa": "/na ˈzdrɔvjɛ/",
+    "soundEn": "nah ZDROH-vyeh",
+    "soundRu": "на здро́-вье",
+    "context": "Тост и пожелание, когда кто-то чихнул.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 21
+    },
+    "audio": "audio/pl/words/na-zdrowie.mp3",
+    "verified": false
+  },
+  {
+    "id": "witam",
+    "text": "witam",
+    "en": "Hello (welcoming)",
+    "ru": "Приветствую",
+    "ipa": "/ˈvitam/",
+    "soundEn": "VEE-tahm",
+    "soundRu": "ви́-там",
+    "context": "Дословно «приветствую». Так здороваются хозяева, продавцы, часто — в начале письма. Самому лучше говорить {{dzień dobry|джень до́-бры|здравствуйте}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 22
+    },
+    "audio": "audio/pl/words/witam.mp3",
     "verified": false
   }
 ]
