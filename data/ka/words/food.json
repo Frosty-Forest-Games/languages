@@ -651,5 +651,418 @@
     "audio": "audio/ka/words/kakali.mp3",
     "verified": false,
     "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить. Проверить разницу между {{კაკალი|к'а́-к'а-ли|орех}} и {{ნიგოზი|ни́-го-зи|грецкий орех}} в обиходе."
+  },
+  {
+    "id": "khortsi",
+    "text": "ხორცი",
+    "en": "Meat",
+    "ru": "Мясо",
+    "ipa": "/χɔrt͡sʰi/",
+    "soundEn": "KHOHR-tsee",
+    "soundRu": "хо́р-ци",
+    "context": "Виды мяса называют через «чьё мясо»: {{ღორის ხორცი|гхо́-рис хо́р-ци|свинина}}, {{ძროხის ხორცი|дзро́-хис хо́р-ци|говядина}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/ka/words/khortsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "katami",
+    "text": "ქათამი",
+    "en": "Chicken",
+    "ru": "Курица",
+    "ipa": "/kʰɑtʰɑmi/",
+    "soundEn": "KAH-tah-mee",
+    "soundRu": "ка́-та-ми",
+    "context": "{{ქ|к}} и {{თ|т}} — с придыханием, не абруптивы.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/ka/words/katami.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ghoris-khortsi",
+    "text": "ღორის ხორცი",
+    "en": "Pork",
+    "ru": "Свинина",
+    "ipa": "/ɣɔris χɔrt͡sʰi/",
+    "soundEn": "GHOH-rees KHOHR-tsee",
+    "soundRu": "гхо́-рис хо́р-ци",
+    "context": "Дословно «мясо свиньи»: {{ღორი|гхо́-ри|свинья}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/ka/words/ghoris-khortsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dzrokhis-khortsi",
+    "text": "ძროხის ხორცი",
+    "en": "Beef",
+    "ru": "Говядина",
+    "ipa": "/d͡zrɔχis χɔrt͡sʰi/",
+    "soundEn": "DZROH-khees KHOHR-tsee",
+    "soundRu": "дзро́-хис хо́р-ци",
+    "context": "Дословно «мясо коровы»: {{ძროხა|дзро́-ха|корова}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/ka/words/dzrokhis-khortsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tskhvris-khortsi",
+    "text": "ცხვრის ხორცი",
+    "en": "Lamb / mutton",
+    "ru": "Баранина",
+    "ipa": "/t͡sʰχvris χɔrt͡sʰi/",
+    "soundEn": "TSKHVREES KHOHR-tsee",
+    "soundRu": "цхврис хо́р-ци",
+    "context": "Дословно «мясо овцы»: {{ცხვარი|цхва́-ри|овца}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/ka/words/tskhvris-khortsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tevzi",
+    "text": "თევზი",
+    "en": "Fish",
+    "ru": "Рыба",
+    "ipa": "/tʰɛvzi/",
+    "soundEn": "TEHV-zee",
+    "soundRu": "тэ́в-зи",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/ka/words/tevzi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kalmakhi",
+    "text": "კალმახი",
+    "en": "Trout",
+    "ru": "Форель",
+    "ipa": "/kʼɑlmɑχi/",
+    "soundEn": "K'AHL-mah-khee",
+    "soundRu": "к'а́л-ма-хи",
+    "context": "Горная форель — одно из любимых блюд в Грузии. {{კ|к'}} — абруптив.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/ka/words/kalmakhi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dzekhvi",
+    "text": "ძეხვი",
+    "en": "Sausage",
+    "ru": "Колбаса",
+    "ipa": "/d͡zɛχvi/",
+    "soundEn": "DZEHKH-vee",
+    "soundRu": "дзэ́х-ви",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/ka/words/dzekhvi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "qava",
+    "text": "ყავა",
+    "en": "Coffee",
+    "ru": "Кофе",
+    "ipa": "/qʼɑvɑ/",
+    "soundEn": "Q'AH-vah",
+    "soundRu": "къа́-ва",
+    "context": "{{ყ|къ}} — глубокий гортанный абруптив. Кофе по-турецки, сваренный в джезве, — {{თურქული ყავა|ту́р-ку-ли къа́-ва|кофе по-турецки}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/qava.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chai",
+    "text": "ჩაი",
+    "en": "Tea",
+    "ru": "Чай",
+    "ipa": "/t͡ʃʰɑi/",
+    "soundEn": "CHAH-ee",
+    "soundRu": "ча́-и",
+    "context": "Два слога: {{ჩა|ча}}-{{ი|и}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/chai.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ludi",
+    "text": "ლუდი",
+    "en": "Beer",
+    "ru": "Пиво",
+    "ipa": "/ludi/",
+    "soundEn": "LOO-dee",
+    "soundRu": "лу́-ди",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/ludi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsveni",
+    "text": "წვენი",
+    "en": "Juice",
+    "ru": "Сок",
+    "ipa": "/t͡sʼvɛni/",
+    "soundEn": "TS'VEH-nee",
+    "soundRu": "ц'вэ́-ни",
+    "context": "{{წ|ц'}} — абруптивное «ц».",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/tsveni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chacha",
+    "text": "ჭაჭა",
+    "en": "Chacha (grape brandy)",
+    "ru": "Чача (виноградная водка)",
+    "ipa": "/t͡ʃʼɑt͡ʃʼɑ/",
+    "soundEn": "CH'AH-ch'ah",
+    "soundRu": "ч'а́-ч'а",
+    "context": "Крепкий напиток из виноградных выжимок. {{ჭ|ч'}} — абруптивное «ч».",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/chacha.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mineraluri-tsqali",
+    "text": "მინერალური წყალი",
+    "en": "Mineral water",
+    "ru": "Минеральная вода",
+    "ipa": "/minɛrɑluri t͡sʼqʼɑli/",
+    "soundEn": "MEE-neh-rah-loo-ree TS'Q'AH-lee",
+    "soundRu": "ми́-нэ-ра-лу-ри ц'къа́-ли",
+    "context": "Самые известные грузинские минеральные воды — {{ბორჯომი|бо́р-джо-ми|Боржоми}} и {{ნაბეღლავი|на́-бэгх-ла-ви|Набеглави}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/mineraluri-tsqali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "limonati",
+    "text": "ლიმონათი",
+    "en": "Lemonade (flavoured soda)",
+    "ru": "Лимонад",
+    "ipa": "/limɔnɑtʰi/",
+    "soundEn": "LEE-moh-nah-tee",
+    "soundRu": "ли́-мо-на-ти",
+    "context": "Грузинские лимонады бывают с тархуном ({{ტარხუნა|т'а́р-ху-на|тархун}}), грушей, сливочным вкусом. Самые известные — «Воды Лагидзе».",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/limonati.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khachapuri",
+    "text": "ხაჭაპური",
+    "en": "Khachapuri (cheese bread)",
+    "ru": "Хачапури",
+    "ipa": "/χɑt͡ʃʼɑpʼuri/",
+    "soundEn": "KHAH-ch'ah-p'oo-ree",
+    "soundRu": "ха́-ч'а-п'у-ри",
+    "context": "Хлеб с сыром. Круглый — {{იმერული|и́-мэ-ру-ли|имеретинский}}; лодочкой с яйцом и маслом — {{აჭარული|а́-ч'а-ру-ли|аджарский}}. Название — от {{ხაჭო|ха́-ч'о|творог}} и {{პური|п'у́-ри|хлеб}}.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/khachapuri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khinkali",
+    "text": "ხინკალი",
+    "en": "Khinkali (dumplings)",
+    "ru": "Хинкали",
+    "ipa": "/χinkʼɑli/",
+    "soundEn": "KHEEN-k'ah-lee",
+    "soundRu": "хи́н-к'а-ли",
+    "context": "Большие пельмени с бульоном внутри. Едят руками: держат за хвостик, надкусывают и выпивают бульон; хвостик обычно не едят.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/khinkali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mtsvadi",
+    "text": "მწვადი",
+    "en": "Mtsvadi (grilled meat)",
+    "ru": "Мцвади (шашлык)",
+    "ipa": "/mt͡sʼvɑdi/",
+    "soundEn": "MTS'VAH-dee",
+    "soundRu": "мц'ва́-ди",
+    "context": "Мясо на шампурах, традиционно на углях от виноградной лозы. {{წ|ц'}} — абруптив.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/mtsvadi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "churchkhela",
+    "text": "ჩურჩხელა",
+    "en": "Churchkhela (nut and grape sweet)",
+    "ru": "Чурчхела",
+    "ipa": "/t͡ʃʰurt͡ʃʰχɛlɑ/",
+    "soundEn": "CHOOR-chkheh-lah",
+    "soundRu": "чу́р-чхэ-ла",
+    "context": "Орехи на нитке, много раз обмакнутые в загущённый виноградный сок и высушенные.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/churchkhela.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "lobiani",
+    "text": "ლობიანი",
+    "en": "Lobiani (bean-filled bread)",
+    "ru": "Лобиани (хлеб с фасолью)",
+    "ipa": "/lɔbiɑni/",
+    "soundEn": "LOH-bee-ah-nee",
+    "soundRu": "ло́-би-а-ни",
+    "context": "Как хачапури, но с начинкой из фасоли ({{ლობიო|ло́-би-о|фасоль}}). Особенно известен рачинский.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/lobiani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pkhali",
+    "text": "ფხალი",
+    "en": "Pkhali (vegetable and walnut balls)",
+    "ru": "Пхали",
+    "ipa": "/pʰχɑli/",
+    "soundEn": "PKHAH-lee",
+    "soundRu": "пха́-ли",
+    "context": "Мелко рубленые овощи (шпинат, свёкла, лук-порей) с орехами и специями, скатанные в шарики.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/pkhali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "satsivi",
+    "text": "საცივი",
+    "en": "Satsivi (poultry in walnut sauce)",
+    "ru": "Сациви",
+    "ipa": "/sɑt͡sʰivi/",
+    "soundEn": "SAH-tsee-vee",
+    "soundRu": "са́-ци-ви",
+    "context": "Индейка или курица в холодном ореховом соусе; обязательное блюдо на Новый год. От {{ცივი|ци́-ви|холодный}}.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/satsivi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tqemali",
+    "text": "ტყემალი",
+    "en": "Tkemali (sour plum sauce)",
+    "ru": "Ткемали (соус из алычи)",
+    "ipa": "/tʼqʼɛmɑli/",
+    "soundEn": "T'Q'EH-mah-lee",
+    "soundRu": "т'къэ́-ма-ли",
+    "context": "И сама кислая слива, и соус из неё — к мясу и картошке. Два абруптива подряд: {{ტ|т'}} и {{ყ|къ}}.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/tqemali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chakapuli",
+    "text": "ჩაქაფული",
+    "en": "Chakapuli (lamb stew with tarragon)",
+    "ru": "Чакапули",
+    "ipa": "/t͡ʃʰɑkʰɑpʰuli/",
+    "soundEn": "CHAH-kah-poo-lee",
+    "soundRu": "ча́-ка-пу-ли",
+    "context": "Весеннее блюдо: молодая баранина или телятина, тушённая с тархуном и белым вином.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/chakapuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mchadi",
+    "text": "მჭადი",
+    "en": "Mchadi (cornbread)",
+    "ru": "Мчади (кукурузная лепёшка)",
+    "ipa": "/mt͡ʃʼɑdi/",
+    "soundEn": "MCH'AH-dee",
+    "soundRu": "мч'а́-ди",
+    "context": "Лепёшка из кукурузной муки, особенно в Западной Грузии. Хорошо с сыром и лобио. {{ჭ|ч'}} — абруптив.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/mchadi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "badrijani-nigvzit",
+    "text": "ბადრიჯანი ნიგვზით",
+    "en": "Eggplant rolls with walnut paste",
+    "ru": "Баклажаны с ореховой пастой",
+    "ipa": "/bɑdrid͡ʒɑni nigvzitʰ/",
+    "soundEn": "BAHD-ree-jah-nee NEEGV-zeet",
+    "soundRu": "ба́д-ри-джа-ни ни́гв-зит",
+    "context": "Обжаренные ломтики баклажана, свёрнутые с ореховой пастой и посыпанные гранатом. {{ნიგვზით|ни́гв-зит|с орехами}} — «с орехом»: окончание {{-ით|ит}} значит «с, при помощи».",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/badrijani-nigvzit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   }
 ]
