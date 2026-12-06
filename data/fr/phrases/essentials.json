@@ -7,7 +7,7 @@
     "ipa": "/sɛ kɔ̃.bjɛ̃/",
     "soundEn": "seh kohⁿ-BYAⁿ",
     "soundRu": "сэ коⁿ-бьэ́ⁿ",
-    "context": "Разговорный вопрос о цене. Вежливее — {{Combien ça coûte ?|коⁿ-бьэ́ⁿ са ку́т|сколько это стоит?}}",
+    "context": "Разговорный вопрос о цене. Вежливее — {{Combien ça coûte ?|коⁿ-бьэⁿ са ку́т|сколько это стоит?}}",
     "breakdown": [
       {
         "text": "c'est",
@@ -56,7 +56,7 @@
       },
       {
         "text": "comprends",
-        "soundRu": "коⁿ-праⁿ",
+        "soundRu": "коⁿ-пра́ⁿ",
         "en": "understand",
         "ru": "понимаю"
       }
@@ -135,6 +135,1499 @@
       "order": 4
     },
     "audio": "audio/fr/phrases/ou-est.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-parlez-anglais",
+    "text": "Vous parlez anglais ?",
+    "en": "Do you speak English?",
+    "ru": "Вы говорите по-английски?",
+    "ipa": "/vu paʁ.le ɑ̃.ɡlɛ/",
+    "soundEn": "voo pahr-lay ahⁿ-GLEH",
+    "soundRu": "ву пар-лэ аⁿ-глэ́",
+    "context": "Вопрос можно задать одной интонацией, без перестановки слов.",
+    "breakdown": [
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы"
+      },
+      {
+        "text": "parlez",
+        "soundRu": "пар-лэ́",
+        "en": "speak",
+        "ru": "говорите"
+      },
+      {
+        "text": "anglais",
+        "soundRu": "аⁿ-глэ́",
+        "en": "English",
+        "ru": "английский"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 5
+    },
+    "audio": "audio/fr/phrases/vous-parlez-anglais.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-parlez-russe",
+    "text": "Vous parlez russe ?",
+    "en": "Do you speak Russian?",
+    "ru": "Вы говорите по-русски?",
+    "ipa": "/vu paʁ.le ʁys/",
+    "soundEn": "voo pahr-lay RÜS",
+    "soundRu": "ву пар-лэ рю́с",
+    "breakdown": [
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы"
+      },
+      {
+        "text": "parlez",
+        "soundRu": "пар-лэ́",
+        "en": "speak",
+        "ru": "говорите"
+      },
+      {
+        "text": "russe",
+        "soundRu": "рюс",
+        "en": "Russian",
+        "ru": "русский"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 6
+    },
+    "audio": "audio/fr/phrases/vous-parlez-russe.mp3",
+    "verified": false
+  },
+  {
+    "id": "plus-lentement",
+    "text": "Plus lentement, s'il vous plaît",
+    "en": "More slowly, please",
+    "ru": "Помедленнее, пожалуйста",
+    "ipa": "/ply lɑ̃t.mɑ̃ sil vu plɛ/",
+    "soundEn": "plü lahⁿt-MAHⁿ, seel voo PLEH",
+    "soundRu": "плю лаⁿт-ма́ⁿ, силь ву плэ́",
+    "context": "{{s|с}} в {{plus|плю|более}} здесь не читается.",
+    "breakdown": [
+      {
+        "text": "plus",
+        "soundRu": "плю",
+        "en": "more",
+        "ru": "более"
+      },
+      {
+        "text": "lentement",
+        "soundRu": "лаⁿт-ма́ⁿ",
+        "en": "slowly",
+        "ru": "медленно"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 7
+    },
+    "audio": "audio/fr/phrases/plus-lentement.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-pouvez-repeter",
+    "text": "Vous pouvez répéter ?",
+    "en": "Could you repeat?",
+    "ru": "Повторите, пожалуйста?",
+    "ipa": "/vu pu.ve ʁe.pe.te/",
+    "soundEn": "voo poo-vay ray-pay-TAY",
+    "soundRu": "ву пу-вэ рэ-пэ-тэ́",
+    "breakdown": [
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы"
+      },
+      {
+        "text": "pouvez",
+        "soundRu": "пу-вэ́",
+        "en": "can (you)",
+        "ru": "можете"
+      },
+      {
+        "text": "répéter",
+        "soundRu": "рэ-пэ-тэ́",
+        "en": "repeat",
+        "ru": "повторить"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 8
+    },
+    "audio": "audio/fr/phrases/vous-pouvez-repeter.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-peux-payer-par-carte",
+    "text": "Je peux payer par carte ?",
+    "en": "Can I pay by card?",
+    "ru": "Можно заплатить картой?",
+    "ipa": "/ʒə pø pe.je paʁ kaʁt/",
+    "soundEn": "zhuh puh pay-yay pahr KAHRT",
+    "soundRu": "жё пё пэ-йэ пар ка́рт",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "peux",
+        "soundRu": "пё",
+        "en": "can",
+        "ru": "могу"
+      },
+      {
+        "text": "payer",
+        "soundRu": "пэ-йэ́",
+        "en": "pay",
+        "ru": "платить"
+      },
+      {
+        "text": "par",
+        "soundRu": "пар",
+        "en": "by",
+        "ru": "через"
+      },
+      {
+        "text": "carte",
+        "soundRu": "карт",
+        "en": "card",
+        "ru": "карта"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 9
+    },
+    "audio": "audio/fr/phrases/je-peux-payer-par-carte.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-sont-les-toilettes",
+    "text": "Où sont les toilettes ?",
+    "en": "Where are the toilets?",
+    "ru": "Где туалет?",
+    "ipa": "/u sɔ̃ le twa.lɛt/",
+    "soundEn": "oo sohⁿ lay twah-LET",
+    "soundRu": "у соⁿ лэ туа-лэ́т",
+    "context": "{{toilettes|туа-лэ́т|туалет}} — всегда во множественном, поэтому {{sont|соⁿ|находятся}}.",
+    "breakdown": [
+      {
+        "text": "où",
+        "soundRu": "у",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "sont",
+        "soundRu": "соⁿ",
+        "en": "are",
+        "ru": "находятся"
+      },
+      {
+        "text": "les toilettes",
+        "soundRu": "лэ туа-лэ́т",
+        "en": "the toilets",
+        "ru": "туалет"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 10
+    },
+    "audio": "audio/fr/phrases/ou-sont-les-toilettes.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-voudrais-ca",
+    "text": "Je voudrais ça, s'il vous plaît",
+    "en": "I'd like this, please",
+    "ru": "Дайте вот это, пожалуйста",
+    "ipa": "/ʒə vu.dʁɛ sa sil vu plɛ/",
+    "soundEn": "zhuh voo-dreh SAH, seel voo PLEH",
+    "soundRu": "жё ву-дрэ са́, силь ву плэ́",
+    "context": "Покажите и скажите. Удобно в булочной и на рынке.",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "voudrais",
+        "soundRu": "ву-дрэ́",
+        "en": "would like",
+        "ru": "хотел бы"
+      },
+      {
+        "text": "ça",
+        "soundRu": "са",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 11
+    },
+    "audio": "audio/fr/phrases/je-voudrais-ca.mp3",
+    "verified": false
+  },
+  {
+    "id": "quest-ce-que-cest",
+    "text": "Qu'est-ce que c'est ?",
+    "en": "What is this?",
+    "ru": "Что это?",
+    "ipa": "/kɛs.kə sɛ/",
+    "soundEn": "kes-kuh SEH",
+    "soundRu": "кэс-кё сэ́",
+    "context": "В разговоре проще: {{C'est quoi ?|сэ куа́|что это?}}",
+    "breakdown": [
+      {
+        "text": "qu'est-ce que",
+        "soundRu": "кэс-кё́",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 12
+    },
+    "audio": "audio/fr/phrases/quest-ce-que-cest.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-ne-sais-pas",
+    "text": "Je ne sais pas",
+    "en": "I don't know",
+    "ru": "Я не знаю",
+    "ipa": "/ʒə nə sɛ pa/",
+    "soundEn": "zhuh nuh seh PAH",
+    "soundRu": "жё нё сэ па́",
+    "context": "В быстрой речи звучит как «шэ па».",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "ne… pas",
+        "soundRu": "нё… па",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "sais",
+        "soundRu": "сэ",
+        "en": "know",
+        "ru": "знаю"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 13
+    },
+    "audio": "audio/fr/phrases/je-ne-sais-pas.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-ne-parle-pas-francais",
+    "text": "Je ne parle pas français",
+    "en": "I don't speak French",
+    "ru": "Я не говорю по-французски",
+    "ipa": "/ʒə nə paʁl pa fʁɑ̃.sɛ/",
+    "soundEn": "zhuh nuh pahrl pah frahⁿ-SEH",
+    "soundRu": "жё нё парль па фраⁿ-сэ́",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "ne… pas",
+        "soundRu": "нё… па",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "parle",
+        "soundRu": "парль",
+        "en": "speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "français",
+        "soundRu": "фраⁿ-сэ́",
+        "en": "French",
+        "ru": "французский"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 14
+    },
+    "audio": "audio/fr/phrases/je-ne-parle-pas-francais.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-parle-un-peu-francais",
+    "text": "Je parle un peu français",
+    "en": "I speak a little French",
+    "ru": "Я немного говорю по-французски",
+    "ipa": "/ʒə paʁl œ̃ pø fʁɑ̃.sɛ/",
+    "soundEn": "zhuh pahrl aⁿ puh frahⁿ-SEH",
+    "soundRu": "жё парль эⁿ пё фраⁿ-сэ́",
+    "context": "Французы очень ценят попытку говорить по-французски, даже пару слов.",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "parle",
+        "soundRu": "парль",
+        "en": "speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "un peu",
+        "soundRu": "эⁿ пё́",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "français",
+        "soundRu": "фраⁿ-сэ́",
+        "en": "French",
+        "ru": "французский"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 15
+    },
+    "audio": "audio/fr/phrases/je-parle-un-peu-francais.mp3",
+    "verified": false
+  },
+  {
+    "id": "comment-allez-vous",
+    "text": "Comment allez-vous ?",
+    "en": "How are you? (polite)",
+    "ru": "Как поживаете?",
+    "ipa": "/kɔ.mɑ̃.ta.le.vu/",
+    "soundEn": "koh-mahⁿ-tah-lay-VOO",
+    "soundRu": "ко-маⁿ-та-лэ-ву́",
+    "context": "Связывание: {{t|т}} переходит к {{allez|а-лэ́|идёте}}. С друзьями — {{Ça va ?|са ва́|как дела?}}",
+    "breakdown": [
+      {
+        "text": "comment",
+        "soundRu": "ко-ма́ⁿ",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "allez",
+        "soundRu": "а-лэ́",
+        "en": "go",
+        "ru": "идёте"
+      },
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 16
+    },
+    "audio": "audio/fr/phrases/comment-allez-vous.mp3",
+    "verified": false
+  },
+  {
+    "id": "tres-bien-merci",
+    "text": "Très bien, merci. Et vous ?",
+    "en": "Very well, thanks. And you?",
+    "ru": "Очень хорошо, спасибо. А вы?",
+    "ipa": "/tʁɛ bjɛ̃ mɛʁ.si e vu/",
+    "soundEn": "treh BYAⁿ, mehr-see. ay VOO",
+    "soundRu": "трэ бьэ́ⁿ, мэр-си. э ву́",
+    "breakdown": [
+      {
+        "text": "très",
+        "soundRu": "трэ",
+        "en": "very",
+        "ru": "очень"
+      },
+      {
+        "text": "bien",
+        "soundRu": "бьэⁿ",
+        "en": "well",
+        "ru": "хорошо"
+      },
+      {
+        "text": "merci",
+        "soundRu": "мэр-си́",
+        "en": "thank you",
+        "ru": "спасибо"
+      },
+      {
+        "text": "et",
+        "soundRu": "э",
+        "en": "and",
+        "ru": "а, и"
+      },
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 17
+    },
+    "audio": "audio/fr/phrases/tres-bien-merci.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-mappelle",
+    "text": "Je m'appelle…",
+    "en": "My name is…",
+    "ru": "Меня зовут…",
+    "ipa": "/ʒə ma.pɛl/",
+    "soundEn": "zhuh mah-PEL",
+    "soundRu": "жё ма-пэ́ль",
+    "context": "Дословно «я себя зову».",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "m'appelle",
+        "soundRu": "ма-пэ́ль",
+        "en": "call myself",
+        "ru": "зовусь"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 18
+    },
+    "audio": "audio/fr/phrases/je-mappelle.mp3",
+    "verified": false
+  },
+  {
+    "id": "comment-vous-appelez-vous",
+    "text": "Comment vous appelez-vous ?",
+    "en": "What's your name?",
+    "ru": "Как вас зовут?",
+    "ipa": "/kɔ.mɑ̃ vu.za.ple.vu/",
+    "soundEn": "koh-mahⁿ voo-zah-play-VOO",
+    "soundRu": "ко-маⁿ ву-за-плэ-ву́",
+    "context": "На «ты»: {{Tu t'appelles comment ?|тю та-пэль ко-ма́ⁿ|как тебя зовут?}}",
+    "breakdown": [
+      {
+        "text": "comment",
+        "soundRu": "ко-ма́ⁿ",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы"
+      },
+      {
+        "text": "appelez",
+        "soundRu": "а-плэ́",
+        "en": "call",
+        "ru": "зовёте"
+      },
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 19
+    },
+    "audio": "audio/fr/phrases/comment-vous-appelez-vous.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-suis-russe",
+    "text": "Je suis russe",
+    "en": "I'm Russian",
+    "ru": "Я русский / русская",
+    "ipa": "/ʒə sɥi ʁys/",
+    "soundEn": "zhuh swee RÜS",
+    "soundRu": "жё сюи рю́с",
+    "context": "Мужчина и женщина говорят одинаково. Национальности пишутся с маленькой буквы.",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "suis",
+        "soundRu": "сюи",
+        "en": "am",
+        "ru": "(я) есть"
+      },
+      {
+        "text": "russe",
+        "soundRu": "рюс",
+        "en": "Russian",
+        "ru": "русский"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 20
+    },
+    "audio": "audio/fr/phrases/je-suis-russe.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-venez-dou",
+    "text": "Vous venez d'où ?",
+    "en": "Where are you from?",
+    "ru": "Откуда вы?",
+    "ipa": "/vu və.ne du/",
+    "soundEn": "voo vuh-nay DOO",
+    "soundRu": "ву вё-нэ ду́",
+    "context": "Ответ: {{Je viens de Russie|жё вьэⁿ дё рю-си́|я из России}}.",
+    "breakdown": [
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы"
+      },
+      {
+        "text": "venez",
+        "soundRu": "вё-нэ́",
+        "en": "come",
+        "ru": "приходите"
+      },
+      {
+        "text": "d'où",
+        "soundRu": "ду",
+        "en": "from where",
+        "ru": "откуда"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 21
+    },
+    "audio": "audio/fr/phrases/vous-venez-dou.mp3",
+    "verified": false
+  },
+  {
+    "id": "la-carte-svp",
+    "text": "La carte, s'il vous plaît",
+    "en": "The menu, please",
+    "ru": "Меню, пожалуйста",
+    "ipa": "/la kaʁt sil vu plɛ/",
+    "soundEn": "lah KAHRT, seel voo PLEH",
+    "soundRu": "ла ка́рт, силь ву плэ́",
+    "context": "{{le menu|лё мё-ню́|комплексный обед}} — это комплексный обед по фиксированной цене.",
+    "breakdown": [
+      {
+        "text": "la carte",
+        "soundRu": "ла ка́рт",
+        "en": "the menu",
+        "ru": "меню"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 22
+    },
+    "audio": "audio/fr/phrases/la-carte-svp.mp3",
+    "verified": false
+  },
+  {
+    "id": "un-cafe-svp",
+    "text": "Un café, s'il vous plaît",
+    "en": "A coffee, please",
+    "ru": "Кофе, пожалуйста",
+    "ipa": "/œ̃ ka.fe sil vu plɛ/",
+    "soundEn": "aⁿ kah-FAY, seel voo PLEH",
+    "soundRu": "эⁿ ка-фэ́, силь ву плэ́",
+    "context": "Это эспрессо. С молоком — {{un café crème|эⁿ ка-фэ крэ́м|кофе со сливками}}.",
+    "breakdown": [
+      {
+        "text": "un",
+        "soundRu": "эⁿ",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "café",
+        "soundRu": "ка-фэ́",
+        "en": "coffee",
+        "ru": "кофе"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 23
+    },
+    "audio": "audio/fr/phrases/un-cafe-svp.mp3",
+    "verified": false
+  },
+  {
+    "id": "une-carafe-deau",
+    "text": "Une carafe d'eau, s'il vous plaît",
+    "en": "A jug of tap water, please",
+    "ru": "Графин воды, пожалуйста",
+    "ipa": "/yn ka.ʁaf do sil vu plɛ/",
+    "soundEn": "ün kah-rahf DOH, seel voo PLEH",
+    "soundRu": "юн ка-раф до́, силь ву плэ́",
+    "context": "Вода из-под крана в графине в ресторанах бесплатна.",
+    "breakdown": [
+      {
+        "text": "une",
+        "soundRu": "юн",
+        "en": "a, one",
+        "ru": "одна"
+      },
+      {
+        "text": "carafe",
+        "soundRu": "ка-ра́ф",
+        "en": "jug",
+        "ru": "графин"
+      },
+      {
+        "text": "d'eau",
+        "soundRu": "до",
+        "en": "of water",
+        "ru": "воды"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 24
+    },
+    "audio": "audio/fr/phrases/une-carafe-deau.mp3",
+    "verified": false
+  },
+  {
+    "id": "encore-un-svp",
+    "text": "Encore un, s'il vous plaît",
+    "en": "One more, please",
+    "ru": "Ещё один, пожалуйста",
+    "ipa": "/ɑ̃.kɔ.ʁœ̃ sil vu plɛ/",
+    "soundEn": "ahⁿ-koh-RAⁿ, seel voo PLEH",
+    "soundRu": "аⁿ-ко-рэ́ⁿ, силь ву плэ́",
+    "context": "Женский род — {{encore une|аⁿ-ко-рю́н|ещё одну}}. {{r|р}} переходит к следующему слову.",
+    "breakdown": [
+      {
+        "text": "encore",
+        "soundRu": "аⁿ-ко́р",
+        "en": "again, more",
+        "ru": "ещё"
+      },
+      {
+        "text": "un",
+        "soundRu": "эⁿ",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 25
+    },
+    "audio": "audio/fr/phrases/encore-un-svp.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-delicieux",
+    "text": "C'est délicieux",
+    "en": "It's delicious",
+    "ru": "Очень вкусно",
+    "ipa": "/sɛ de.li.sjø/",
+    "soundEn": "seh day-lee-SYUH",
+    "soundRu": "сэ дэ-ли-сьё́",
+    "context": "Проще — {{C'est très bon|сэ трэ бо́ⁿ|очень вкусно}}.",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "délicieux",
+        "soundRu": "дэ-ли-сьё́",
+        "en": "delicious",
+        "ru": "восхитительный"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 26
+    },
+    "audio": "audio/fr/phrases/cest-delicieux.mp3",
+    "verified": false
+  },
+  {
+    "id": "non-merci",
+    "text": "Non, merci",
+    "en": "No, thank you",
+    "ru": "Нет, спасибо",
+    "ipa": "/nɔ̃ mɛʁ.si/",
+    "soundEn": "nohⁿ, mehr-SEE",
+    "soundRu": "ноⁿ, мэр-си́",
+    "breakdown": [
+      {
+        "text": "non",
+        "soundRu": "ноⁿ",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "text": "merci",
+        "soundRu": "мэр-си́",
+        "en": "thank you",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 27
+    },
+    "audio": "audio/fr/phrases/non-merci.mp3",
+    "verified": false
+  },
+  {
+    "id": "un-moment-svp",
+    "text": "Un moment, s'il vous plaît",
+    "en": "Just a moment, please",
+    "ru": "Минутку, пожалуйста",
+    "ipa": "/œ̃ mɔ.mɑ̃ sil vu plɛ/",
+    "soundEn": "aⁿ moh-MAHⁿ, seel voo PLEH",
+    "soundRu": "эⁿ мо-ма́ⁿ, силь ву плэ́",
+    "breakdown": [
+      {
+        "text": "un",
+        "soundRu": "эⁿ",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "moment",
+        "soundRu": "мо-ма́ⁿ",
+        "en": "moment",
+        "ru": "момент"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 28
+    },
+    "audio": "audio/fr/phrases/un-moment-svp.mp3",
+    "verified": false
+  },
+  {
+    "id": "ca-me-plait",
+    "text": "Ça me plaît",
+    "en": "I like it",
+    "ru": "Мне нравится",
+    "ipa": "/sa mə plɛ/",
+    "soundEn": "sah muh PLEH",
+    "soundRu": "са мё плэ́",
+    "context": "О еде чаще говорят {{C'est bon|сэ бо́ⁿ|вкусно}}.",
+    "breakdown": [
+      {
+        "text": "ça",
+        "soundRu": "са",
+        "en": "that",
+        "ru": "это"
+      },
+      {
+        "text": "me",
+        "soundRu": "мё",
+        "en": "to me",
+        "ru": "мне"
+      },
+      {
+        "text": "plaît",
+        "soundRu": "плэ",
+        "en": "pleases",
+        "ru": "нравится"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 29
+    },
+    "audio": "audio/fr/phrases/ca-me-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-nai-pas-de-monnaie",
+    "text": "Je n'ai pas de monnaie",
+    "en": "I don't have change",
+    "ru": "У меня нет мелочи",
+    "ipa": "/ʒə ne pa də mɔ.nɛ/",
+    "soundEn": "zhuh neh pah duh moh-NEH",
+    "soundRu": "жё нэ па дё мо-нэ́",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "n'ai pas",
+        "soundRu": "нэ па́",
+        "en": "don't have",
+        "ru": "не имею"
+      },
+      {
+        "text": "de",
+        "soundRu": "дё",
+        "en": "(any)",
+        "ru": "(частица)"
+      },
+      {
+        "text": "monnaie",
+        "soundRu": "мо-нэ́",
+        "en": "change",
+        "ru": "мелочь"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 30
+    },
+    "audio": "audio/fr/phrases/je-nai-pas-de-monnaie.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-tout",
+    "text": "C'est tout",
+    "en": "That's all",
+    "ru": "Это всё",
+    "ipa": "/sɛ tu/",
+    "soundEn": "seh TOO",
+    "soundRu": "сэ ту́",
+    "context": "Говорят у кассы и при заказе.",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "tout",
+        "soundRu": "ту",
+        "en": "all",
+        "ru": "всё"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 31
+    },
+    "audio": "audio/fr/phrases/cest-tout.mp3",
+    "verified": false
+  },
+  {
+    "id": "pour-aller-au-centre",
+    "text": "Pour aller au centre-ville ?",
+    "en": "How do I get to the town centre?",
+    "ru": "Как пройти в центр?",
+    "ipa": "/puʁ a.le o sɑ̃.tʁə.vil/",
+    "soundEn": "poo-rah-lay oh sahⁿ-truh-VEEL",
+    "soundRu": "пу-ра-лэ о саⁿ-трё-ви́ль",
+    "context": "Начните с {{Excusez-moi|экс-кю-зэ муа́|извините}}. Вместо {{centre-ville|саⁿ-трё-ви́ль|центр}} подставьте нужное место: {{Pour aller à la gare ?|пу-ра-лэ а ла га́р|как пройти к вокзалу?}}",
+    "breakdown": [
+      {
+        "text": "pour",
+        "soundRu": "пур",
+        "en": "for, to",
+        "ru": "чтобы"
+      },
+      {
+        "text": "aller",
+        "soundRu": "а-лэ́",
+        "en": "go",
+        "ru": "идти"
+      },
+      {
+        "text": "au",
+        "soundRu": "о",
+        "en": "to the",
+        "ru": "в"
+      },
+      {
+        "text": "centre-ville",
+        "soundRu": "саⁿ-трё-ви́ль",
+        "en": "town centre",
+        "ru": "центр города"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 32
+    },
+    "audio": "audio/fr/phrases/pour-aller-au-centre.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-loin",
+    "text": "C'est loin ?",
+    "en": "Is it far?",
+    "ru": "Это далеко?",
+    "ipa": "/sɛ lwɛ̃/",
+    "soundEn": "seh LWAⁿ",
+    "soundRu": "сэ луэ́ⁿ",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "loin",
+        "soundRu": "луэⁿ",
+        "en": "far",
+        "ru": "далеко"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 33
+    },
+    "audio": "audio/fr/phrases/cest-loin.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-pouvez-vous-arreter-ici",
+    "text": "Vous pouvez vous arrêter ici ?",
+    "en": "Can you stop here?",
+    "ru": "Остановите здесь, пожалуйста",
+    "ipa": "/vu pu.ve vu.za.ʁɛ.te i.si/",
+    "soundEn": "voo poo-vay voo-zah-reh-tay ee-SEE",
+    "soundRu": "ву пу-вэ ву-за-рэ-тэ и-си́",
+    "context": "В такси.",
+    "breakdown": [
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы"
+      },
+      {
+        "text": "pouvez",
+        "soundRu": "пу-вэ́",
+        "en": "can (you)",
+        "ru": "можете"
+      },
+      {
+        "text": "vous arrêter",
+        "soundRu": "ву-за-рэ-тэ́",
+        "en": "stop (yourself)",
+        "ru": "остановиться"
+      },
+      {
+        "text": "ici",
+        "soundRu": "и-си́",
+        "en": "here",
+        "ru": "здесь"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 34
+    },
+    "audio": "audio/fr/phrases/vous-pouvez-vous-arreter-ici.mp3",
+    "verified": false
+  },
+  {
+    "id": "excusez-moi-de-vous-deranger",
+    "text": "Excusez-moi de vous déranger",
+    "en": "Sorry to bother you",
+    "ru": "Извините, что беспокою",
+    "ipa": "/ɛk.sky.ze.mwa də vu de.ʁɑ̃.ʒe/",
+    "soundEn": "ex-kü-zay-mwah duh voo day-rahⁿ-ZHAY",
+    "soundRu": "экс-кю-зэ-муа дё ву дэ-раⁿ-жэ́",
+    "breakdown": [
+      {
+        "text": "excusez-moi",
+        "soundRu": "экс-кю-зэ муа́",
+        "en": "excuse me",
+        "ru": "извините"
+      },
+      {
+        "text": "de",
+        "soundRu": "дё",
+        "en": "for",
+        "ru": "что"
+      },
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вас"
+      },
+      {
+        "text": "déranger",
+        "soundRu": "дэ-раⁿ-жэ́",
+        "en": "disturb",
+        "ru": "беспокоить"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 35
+    },
+    "audio": "audio/fr/phrases/excusez-moi-de-vous-deranger.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-pouvez-maider",
+    "text": "Vous pouvez m'aider ?",
+    "en": "Can you help me?",
+    "ru": "Вы можете мне помочь?",
+    "ipa": "/vu pu.ve me.de/",
+    "soundEn": "voo poo-vay meh-DAY",
+    "soundRu": "ву пу-вэ мэ-дэ́",
+    "breakdown": [
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you",
+        "ru": "вы"
+      },
+      {
+        "text": "pouvez",
+        "soundRu": "пу-вэ́",
+        "en": "can (you)",
+        "ru": "можете"
+      },
+      {
+        "text": "m'aider",
+        "soundRu": "мэ-дэ́",
+        "en": "help me",
+        "ru": "помочь мне"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 36
+    },
+    "audio": "audio/fr/phrases/vous-pouvez-maider.mp3",
+    "verified": false
+  },
+  {
+    "id": "au-secours",
+    "text": "Au secours !",
+    "en": "Help!",
+    "ru": "Помогите!",
+    "ipa": "/o sə.kuʁ/",
+    "soundEn": "oh suh-KOOR",
+    "soundRu": "о сё-ку́р",
+    "context": "Единый экстренный номер — 112. Скорая — 15, полиция — 17, пожарные — 18.",
+    "breakdown": [
+      {
+        "text": "au secours",
+        "soundRu": "о сё-ку́р",
+        "en": "help",
+        "ru": "на помощь"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 37
+    },
+    "audio": "audio/fr/phrases/au-secours.mp3",
+    "verified": false
+  },
+  {
+    "id": "appelez-un-medecin",
+    "text": "Appelez un médecin !",
+    "en": "Call a doctor!",
+    "ru": "Вызовите врача!",
+    "ipa": "/a.ple.zœ̃ med.sɛ̃/",
+    "soundEn": "ah-play-zaⁿ mayd-SAⁿ",
+    "soundRu": "а-плэ-зэⁿ мэд-сэ́ⁿ",
+    "context": "Скорая — {{une ambulance|ю-наⁿ-бю-ла́ⁿс|скорая}}, или {{le SAMU|лё са-мю́|скорая помощь}}: 15.",
+    "breakdown": [
+      {
+        "text": "appelez",
+        "soundRu": "а-плэ́",
+        "en": "call",
+        "ru": "позовите"
+      },
+      {
+        "text": "un",
+        "soundRu": "эⁿ",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "médecin",
+        "soundRu": "мэд-сэ́ⁿ",
+        "en": "doctor",
+        "ru": "врач"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 38
+    },
+    "audio": "audio/fr/phrases/appelez-un-medecin.mp3",
+    "verified": false
+  },
+  {
+    "id": "appelez-la-police",
+    "text": "Appelez la police !",
+    "en": "Call the police!",
+    "ru": "Вызовите полицию!",
+    "ipa": "/a.ple la pɔ.lis/",
+    "soundEn": "ah-play lah poh-LEES",
+    "soundRu": "а-плэ ла по-ли́с",
+    "breakdown": [
+      {
+        "text": "appelez",
+        "soundRu": "а-плэ́",
+        "en": "call",
+        "ru": "позовите"
+      },
+      {
+        "text": "la police",
+        "soundRu": "ла по-ли́с",
+        "en": "the police",
+        "ru": "полиция"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 39
+    },
+    "audio": "audio/fr/phrases/appelez-la-police.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-suis-perdu",
+    "text": "Je suis perdu / perdue",
+    "en": "I'm lost (man / woman)",
+    "ru": "Я заблудился / заблудилась",
+    "ipa": "/ʒə sɥi pɛʁ.dy/",
+    "soundEn": "zhuh swee pehr-DÜ",
+    "soundRu": "жё сюи пэр-дю́",
+    "context": "Женщина пишет {{perdue|пэр-дю́|потерялась}}, звучит так же.",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "suis",
+        "soundRu": "сюи",
+        "en": "am",
+        "ru": "(я) есть"
+      },
+      {
+        "text": "perdu",
+        "soundRu": "пэр-дю́",
+        "en": "lost",
+        "ru": "потерянный"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 40
+    },
+    "audio": "audio/fr/phrases/je-suis-perdu.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-ne-me-sens-pas-bien",
+    "text": "Je ne me sens pas bien",
+    "en": "I don't feel well",
+    "ru": "Мне плохо",
+    "ipa": "/ʒə nə mə sɑ̃ pa bjɛ̃/",
+    "soundEn": "zhuh nuh muh sahⁿ pah BYAⁿ",
+    "soundRu": "жё нё мё саⁿ па бьэ́ⁿ",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "ne… pas",
+        "soundRu": "нё… па",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "me sens",
+        "soundRu": "мё са́ⁿ",
+        "en": "feel",
+        "ru": "чувствую себя"
+      },
+      {
+        "text": "bien",
+        "soundRu": "бьэⁿ",
+        "en": "well",
+        "ru": "хорошо"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 41
+    },
+    "audio": "audio/fr/phrases/je-ne-me-sens-pas-bien.mp3",
+    "verified": false
+  },
+  {
+    "id": "quelle-heure-est-il",
+    "text": "Quelle heure est-il ?",
+    "en": "What time is it?",
+    "ru": "Который час?",
+    "ipa": "/kɛ.lœ.ʁɛ.til/",
+    "soundEn": "keh-luh-reh-TEEL",
+    "soundRu": "кэ-лё-рэ-ти́ль",
+    "context": "Ответ: {{Il est trois heures|и-лэ труа-зё́р|три часа}} — см. колоду «{{en:Clock time}}». Всё сливается: «кэ-лё-рэ-тиль».",
+    "breakdown": [
+      {
+        "text": "quelle",
+        "soundRu": "кэль",
+        "en": "which",
+        "ru": "который"
+      },
+      {
+        "text": "heure",
+        "soundRu": "ёр",
+        "en": "hour",
+        "ru": "час"
+      },
+      {
+        "text": "est-il",
+        "soundRu": "э-ти́ль",
+        "en": "is it",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 42
+    },
+    "audio": "audio/fr/phrases/quelle-heure-est-il.mp3",
     "verified": false
   }
 ]
