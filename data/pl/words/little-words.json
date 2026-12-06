@@ -7,7 +7,7 @@
     "ipa": "/ɡd͡ʑɛ/",
     "soundEn": "gjeh",
     "soundRu": "гдже",
-    "context": "Вопросительное «где?». {{Gdzie jest…?|гдже ест|где находится…?}}",
+    "context": "Вопросительное «где?». {{Gdzie jest…?|гдже ест|где находится…?}} «Куда?» — {{dokąd?|до́-конт|куда?}}",
     "categories": [
       "little-words"
     ],
@@ -35,6 +35,432 @@
       "order": 2
     },
     "audio": "audio/pl/words/ile.mp3",
+    "verified": false
+  },
+  {
+    "id": "co",
+    "text": "co",
+    "en": "What",
+    "ru": "Что",
+    "ipa": "/t͡sɔ/",
+    "soundEn": "tsoh",
+    "soundRu": "цо",
+    "context": "Читается «цо», а не «ко». {{Co to jest?|цо то ест|что это?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 3
+    },
+    "audio": "audio/pl/words/co.mp3",
+    "verified": false
+  },
+  {
+    "id": "kiedy",
+    "text": "kiedy",
+    "en": "When",
+    "ru": "Когда",
+    "ipa": "/ˈkjɛdɨ/",
+    "soundEn": "KYEH-dih",
+    "soundRu": "ке́-ды",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 4
+    },
+    "audio": "audio/pl/words/kiedy.mp3",
+    "verified": false
+  },
+  {
+    "id": "kto",
+    "text": "kto",
+    "en": "Who",
+    "ru": "Кто",
+    "ipa": "/ktɔ/",
+    "soundEn": "ktoh",
+    "soundRu": "кто",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 5
+    },
+    "audio": "audio/pl/words/kto.mp3",
+    "verified": false
+  },
+  {
+    "id": "jak",
+    "text": "jak",
+    "en": "How",
+    "ru": "Как",
+    "ipa": "/jak/",
+    "soundEn": "yahk",
+    "soundRu": "як",
+    "context": "{{Jak się masz?|як сье маш|как дела?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 6
+    },
+    "audio": "audio/pl/words/jak.mp3",
+    "verified": false
+  },
+  {
+    "id": "dlaczego",
+    "text": "dlaczego",
+    "en": "Why",
+    "ru": "Почему",
+    "ipa": "/dlaˈt͡ʂɛɡɔ/",
+    "soundEn": "dlah-CHEH-goh",
+    "soundRu": "дла-чэ́-го",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 7
+    },
+    "audio": "audio/pl/words/dlaczego.mp3",
+    "verified": false
+  },
+  {
+    "id": "ktory",
+    "text": "który",
+    "en": "Which",
+    "ru": "Который, какой",
+    "ipa": "/ˈkturɨ/",
+    "soundEn": "KTOO-rih",
+    "soundRu": "кту́-ры",
+    "context": "{{Który autobus?|кту́-ры ау̯-то́-бус|какой автобус?}} Женский род — {{która|кту́-ра|которая}}, средний — {{które|кту́-рэ|которое}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 8
+    },
+    "audio": "audio/pl/words/ktory.mp3",
+    "verified": false
+  },
+  {
+    "id": "to",
+    "text": "to",
+    "en": "This / It",
+    "ru": "Это",
+    "ipa": "/tɔ/",
+    "soundEn": "toh",
+    "soundRu": "то",
+    "context": "{{To jest…|то ест|это…}}: {{To jest mój bilet|то ест муй би́-лэт|это мой билет}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 9
+    },
+    "audio": "audio/pl/words/to.mp3",
+    "verified": false
+  },
+  {
+    "id": "tamto",
+    "text": "tamto",
+    "en": "That (over there)",
+    "ru": "То (вон то)",
+    "ipa": "/ˈtamtɔ/",
+    "soundEn": "TAHM-toh",
+    "soundRu": "та́м-то",
+    "context": "Показывая в магазине: {{to|то|это}} — рядом, {{tamto|та́м-то|вон то}} — подальше.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 10
+    },
+    "audio": "audio/pl/words/tamto.mp3",
+    "verified": false
+  },
+  {
+    "id": "ja",
+    "text": "ja",
+    "en": "I",
+    "ru": "Я",
+    "ipa": "/ja/",
+    "soundEn": "yah",
+    "soundRu": "я",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 11
+    },
+    "audio": "audio/pl/words/ja.mp3",
+    "verified": false
+  },
+  {
+    "id": "ty",
+    "text": "ty",
+    "en": "You (informal)",
+    "ru": "Ты",
+    "ipa": "/tɨ/",
+    "soundEn": "tih",
+    "soundRu": "ты",
+    "context": "Только с друзьями и детьми. Вежливо — {{pan|пан|вы (мужчине)}} или {{pani|па́-ни|вы (женщине)}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 12
+    },
+    "audio": "audio/pl/words/ty.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-ona",
+    "text": "on / ona",
+    "en": "He / She",
+    "ru": "Он / Она",
+    "ipa": "/ɔn ˈɔna/",
+    "soundEn": "ohn / OH-nah",
+    "soundRu": "он / о́-на",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 13
+    },
+    "audio": "audio/pl/words/on-ona.mp3",
+    "verified": false
+  },
+  {
+    "id": "my",
+    "text": "my",
+    "en": "We",
+    "ru": "Мы",
+    "ipa": "/mɨ/",
+    "soundEn": "mih",
+    "soundRu": "мы",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 14
+    },
+    "audio": "audio/pl/words/my.mp3",
+    "verified": false
+  },
+  {
+    "id": "wy",
+    "text": "wy",
+    "en": "You (plural, informal)",
+    "ru": "Вы (многим, неформально)",
+    "ipa": "/vɨ/",
+    "soundEn": "vih",
+    "soundRu": "вы",
+    "context": "Внимание: это «вы» только к нескольким друзьям. Вежливое «вы» в польском — {{pan|пан|вы (мужчине)}}, {{pani|па́-ни|вы (женщине)}} или {{Państwo|па́нь-стфо|вы (многим)}}. К незнакомому человеку на {{wy|вы}} не обращаются.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 15
+    },
+    "audio": "audio/pl/words/wy.mp3",
+    "verified": false
+  },
+  {
+    "id": "i",
+    "text": "i",
+    "en": "And",
+    "ru": "И",
+    "ipa": "/i/",
+    "soundEn": "ee",
+    "soundRu": "и",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 16
+    },
+    "audio": "audio/pl/words/i.mp3",
+    "verified": false
+  },
+  {
+    "id": "a",
+    "text": "a",
+    "en": "And / But (contrast)",
+    "ru": "А",
+    "ipa": "/a/",
+    "soundEn": "ah",
+    "soundRu": "а",
+    "context": "Как русское «а»: {{ja tak, a ty?|я так, а ты|я да, а ты?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 17
+    },
+    "audio": "audio/pl/words/a.mp3",
+    "verified": false
+  },
+  {
+    "id": "ale",
+    "text": "ale",
+    "en": "But",
+    "ru": "Но",
+    "ipa": "/ˈalɛ/",
+    "soundEn": "AH-leh",
+    "soundRu": "а́-лэ",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 18
+    },
+    "audio": "audio/pl/words/ale.mp3",
+    "verified": false
+  },
+  {
+    "id": "albo",
+    "text": "albo",
+    "en": "Or",
+    "ru": "Или",
+    "ipa": "/ˈalbɔ/",
+    "soundEn": "AHL-boh",
+    "soundRu": "а́л-бо",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 19
+    },
+    "audio": "audio/pl/words/albo.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy",
+    "text": "czy",
+    "en": "Question word / Or",
+    "ru": "Ли / или",
+    "ipa": "/t͡ʂɨ/",
+    "soundEn": "chih",
+    "soundRu": "чы",
+    "context": "Начинает вопрос, на который отвечают «да» или «нет»: {{Czy jest woda?|чы ест во́-да|есть вода?}} И значит «или» в вопросе: {{kawa czy herbata?|ка́-ва чы хэр-ба́-та|кофе или чай?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 20
+    },
+    "audio": "audio/pl/words/czy.mp3",
+    "verified": false
+  },
+  {
+    "id": "tez",
+    "text": "też",
+    "en": "Also, too",
+    "ru": "Тоже",
+    "ipa": "/tɛʂ/",
+    "soundEn": "tesh",
+    "soundRu": "тэш",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 21
+    },
+    "audio": "audio/pl/words/tez.mp3",
+    "verified": false
+  },
+  {
+    "id": "bardzo",
+    "text": "bardzo",
+    "en": "Very",
+    "ru": "Очень",
+    "ipa": "/ˈbard͡zɔ/",
+    "soundEn": "BAHR-dzoh",
+    "soundRu": "ба́р-дзо",
+    "context": "{{Dziękuję bardzo|джен-ку́-е ба́р-дзо|большое спасибо}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 22
+    },
+    "audio": "audio/pl/words/bardzo.mp3",
+    "verified": false
+  },
+  {
+    "id": "tylko",
+    "text": "tylko",
+    "en": "Only",
+    "ru": "Только",
+    "ipa": "/ˈtɨlkɔ/",
+    "soundEn": "TIL-koh",
+    "soundRu": "ты́л-ко",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 23
+    },
+    "audio": "audio/pl/words/tylko.mp3",
+    "verified": false
+  },
+  {
+    "id": "jest",
+    "text": "jest",
+    "en": "Is / There is",
+    "ru": "Есть, находится",
+    "ipa": "/jɛst/",
+    "soundEn": "yest",
+    "soundRu": "ест",
+    "context": "{{Gdzie jest…?|гдже ест|где…?}}, {{Czy jest…?|чы ест|есть ли…?}} Нет — {{nie ma|нье ма|нету}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 24
+    },
+    "audio": "audio/pl/words/jest.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-ma",
+    "text": "nie ma",
+    "en": "There isn't / There's none",
+    "ru": "Нет, нету",
+    "ipa": "/ˈɲɛ ma/",
+    "soundEn": "NYEH mah",
+    "soundRu": "нье ма",
+    "context": "«Нет в наличии», «нет на месте»: {{Nie ma chleba|нье ма хле́-ба|хлеба нет}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 25
+    },
+    "audio": "audio/pl/words/nie-ma.mp3",
     "verified": false
   }
 ]

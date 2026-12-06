@@ -1,0 +1,427 @@
+[
+  {
+    "id": "chce",
+    "text": "chcę",
+    "en": "I want",
+    "ru": "Я хочу",
+    "ipa": "/xt͡sɛ/",
+    "soundEn": "khtseh",
+    "soundRu": "хцэ",
+    "context": "Прямо и немного резко. В кафе и магазине вежливее {{poproszę|по-про́-шэ|дайте, пожалуйста}} или {{chciałbym|хча́у̯-бым|я бы хотел}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 2
+    },
+    "audio": "audio/pl/words/chce.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze",
+    "text": "poproszę",
+    "en": "I'd like… (ordering)",
+    "ru": "Дайте, пожалуйста…",
+    "ipa": "/pɔˈprɔʂɛ/",
+    "soundEn": "poh-PROH-sheh",
+    "soundRu": "по-про́-шэ",
+    "context": "Главное слово в кафе и магазине: {{Poproszę kawę|по-про́-шэ ка́-вэ|кофе, пожалуйста}}. После него слово меняет окончание: {{kawa|ка́-ва|кофе}} → {{kawę|ка́-вэ|кофе}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 3
+    },
+    "audio": "audio/pl/words/poprosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "chcialbym",
+    "text": "chciałbym / chciałabym",
+    "en": "I'd like (man / woman)",
+    "ru": "Я бы хотел / хотела",
+    "ipa": "/ˈxt͡ɕawbɨm ‖ xt͡ɕaˈwabɨm/",
+    "soundEn": "KHCHOW-bim / khchah-WAH-bim",
+    "soundRu": "хча́у̯-бым / хча-у̯а́-бым",
+    "context": "Мужчина говорит {{chciałbym|хча́у̯-бым|я бы хотел}}, женщина — {{chciałabym|хча-у̯а́-бым|я бы хотела}}. Очень вежливо.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 4
+    },
+    "audio": "audio/pl/words/chcialbym.mp3",
+    "verified": false,
+    "doubt": "Ударение в {{chciałabym|хча-у̯а́-бым|я бы хотела}}: по норме на третьем слоге с конца ({{chcia|хча|первый слог}}), в разговоре часто на предпоследнем. Проверить, как писать подсказку."
+  },
+  {
+    "id": "mam",
+    "text": "mam",
+    "en": "I have",
+    "ru": "У меня есть",
+    "ipa": "/mam/",
+    "soundEn": "mahm",
+    "soundRu": "мам",
+    "context": "{{Nie mam|нье мам|у меня нет}}. {{Mam pytanie|мам пы-та́-нье|у меня вопрос}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 5
+    },
+    "audio": "audio/pl/words/mam.mp3",
+    "verified": false
+  },
+  {
+    "id": "potrzebuje",
+    "text": "potrzebuję",
+    "en": "I need",
+    "ru": "Мне нужно",
+    "ipa": "/pɔtʂɛˈbujɛ/",
+    "soundEn": "poh-tsheh-BOO-yeh",
+    "soundRu": "по-тшэ-бу́-е",
+    "context": "{{Potrzebuję lekarza|по-тшэ-бу́-е ле-ка́-жа|мне нужен врач}}. {{trz|тш}}: {{rz|ж}} после {{t|т}} — «ш».",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 6
+    },
+    "audio": "audio/pl/words/potrzebuje.mp3",
+    "verified": false
+  },
+  {
+    "id": "rozumiem",
+    "text": "rozumiem",
+    "en": "I understand",
+    "ru": "Я понимаю",
+    "ipa": "/rɔˈzumjɛm/",
+    "soundEn": "roh-ZOO-myem",
+    "soundRu": "ро-зу́-мьем",
+    "context": "{{Nie rozumiem|нье ро-зу́-мьем|я не понимаю}} — одна из самых нужных фраз.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 7
+    },
+    "audio": "audio/pl/words/rozumiem.mp3",
+    "verified": false
+  },
+  {
+    "id": "mowie",
+    "text": "mówię",
+    "en": "I speak",
+    "ru": "Я говорю",
+    "ipa": "/ˈmuvjɛ/",
+    "soundEn": "MOO-vyeh",
+    "soundRu": "му́-вье",
+    "context": "{{Mówię po rosyjsku|му́-вье по ро-сы́й-ску|я говорю по-русски}}. {{Nie mówię po polsku|нье му́-вье по по́л-ску|я не говорю по-польски}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 8
+    },
+    "audio": "audio/pl/words/mowie.mp3",
+    "verified": false
+  },
+  {
+    "id": "place",
+    "text": "płacę",
+    "en": "I'm paying / I'll pay",
+    "ru": "Я плачу",
+    "ipa": "/ˈpwat͡sɛ/",
+    "soundEn": "PWAH-tseh",
+    "soundRu": "пу̯а́-цэ",
+    "context": "{{Płacę kartą|пу̯а́-цэ ка́р-тон|плачу картой}}, {{płacę gotówką|пу̯а́-цэ го-ту́ф-кон|плачу наличными}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 9
+    },
+    "audio": "audio/pl/words/place.mp3",
+    "verified": false
+  },
+  {
+    "id": "moge",
+    "text": "mogę",
+    "en": "I can / May I",
+    "ru": "Я могу / можно",
+    "ipa": "/ˈmɔɡɛ/",
+    "soundEn": "MOH-geh",
+    "soundRu": "мо́-гэ",
+    "context": "Спросить разрешения: {{Czy mogę…?|чы мо́-гэ|можно мне…?}}",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 10
+    },
+    "audio": "audio/pl/words/moge.mp3",
+    "verified": false
+  },
+  {
+    "id": "wiem",
+    "text": "wiem",
+    "en": "I know",
+    "ru": "Я знаю",
+    "ipa": "/vjɛm/",
+    "soundEn": "vyem",
+    "soundRu": "вьем",
+    "context": "{{Nie wiem|нье вьем|я не знаю}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 11
+    },
+    "audio": "audio/pl/words/wiem.mp3",
+    "verified": false
+  },
+  {
+    "id": "szukam",
+    "text": "szukam",
+    "en": "I'm looking for",
+    "ru": "Я ищу",
+    "ipa": "/ˈʂukam/",
+    "soundEn": "SHOO-kahm",
+    "soundRu": "шу́-кам",
+    "context": "{{Szukam dworca|шу́-кам дво́р-ца|я ищу вокзал}}: после {{szukam|шу́-кам|ищу}} слово меняет окончание, но вас поймут и без этого.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 12
+    },
+    "audio": "audio/pl/words/szukam.mp3",
+    "verified": false
+  },
+  {
+    "id": "pomocy",
+    "text": "pomocy!",
+    "en": "Help!",
+    "ru": "Помогите!",
+    "ipa": "/pɔˈmɔt͡sɨ/",
+    "soundEn": "poh-MOH-tsih",
+    "soundRu": "по-мо́-цы",
+    "context": "Крик о помощи. Номер экстренной службы в Польше и во всём ЕС — 112.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 13
+    },
+    "audio": "audio/pl/words/pomocy.mp3",
+    "verified": false
+  },
+  {
+    "id": "pieniadze",
+    "text": "pieniądze",
+    "en": "Money",
+    "ru": "Деньги",
+    "ipa": "/pjɛˈɲɔnd͡zɛ/",
+    "soundEn": "pyeh-NYOHN-dzeh",
+    "soundRu": "пье-нё́н-дзэ",
+    "context": "Слово только во множественном числе.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 14
+    },
+    "audio": "audio/pl/words/pieniadze.mp3",
+    "verified": false
+  },
+  {
+    "id": "karta",
+    "text": "karta",
+    "gender": "f",
+    "en": "Card",
+    "ru": "Карта",
+    "ipa": "/ˈkarta/",
+    "soundEn": "KAHR-tah",
+    "soundRu": "ка́р-та",
+    "context": "{{Kartą|ка́р-тон|картой}}: {{Czy mogę zapłacić kartą?|чы мо́-гэ за-пу̯а́-чичь ка́р-тон|можно картой?}}",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 15
+    },
+    "audio": "audio/pl/words/karta.mp3",
+    "verified": false
+  },
+  {
+    "id": "gotowka",
+    "text": "gotówka",
+    "gender": "f",
+    "en": "Cash",
+    "ru": "Наличные",
+    "ipa": "/ɡɔˈtufka/",
+    "soundEn": "goh-TOOF-kah",
+    "soundRu": "го-ту́ф-ка",
+    "context": "{{w|в}} перед {{k|к}} звучит как «ф».",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 16
+    },
+    "audio": "audio/pl/words/gotowka.mp3",
+    "verified": false
+  },
+  {
+    "id": "rachunek",
+    "text": "rachunek",
+    "gender": "m",
+    "en": "The bill",
+    "ru": "Счёт",
+    "ipa": "/raˈxunɛk/",
+    "soundEn": "rah-KHOO-nek",
+    "soundRu": "ра-ху́-нэк",
+    "context": "{{Poproszę rachunek|по-про́-шэ ра-ху́-нэк|счёт, пожалуйста}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 17
+    },
+    "audio": "audio/pl/words/rachunek.mp3",
+    "verified": false
+  },
+  {
+    "id": "zloty",
+    "text": "złoty",
+    "gender": "m",
+    "en": "Zloty (Polish money)",
+    "ru": "Злотый",
+    "ipa": "/ˈzwɔtɨ/",
+    "soundEn": "ZWOH-tih",
+    "soundRu": "зу̯о́-ты",
+    "context": "В злотом 100 {{groszy|гро́-шы|грошей}}. Пишут {{zł|зу̯о́-ты|злотых}} или {{PLN|пэ-эль-эн}}. Форма меняется после числа: см. карточку правил о ценах.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 18
+    },
+    "audio": "audio/pl/words/zloty.mp3",
+    "verified": false
+  },
+  {
+    "id": "bilet",
+    "text": "bilet",
+    "gender": "m",
+    "en": "Ticket",
+    "ru": "Билет",
+    "ipa": "/ˈbilɛt/",
+    "soundEn": "BEE-let",
+    "soundRu": "би́-лэт",
+    "context": "В автобусе и трамвае билет нужно прокомпостировать: {{skasować bilet|ска-со́-вачь би́-лэт|пробить билет}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 19
+    },
+    "audio": "audio/pl/words/bilet.mp3",
+    "verified": false
+  },
+  {
+    "id": "jedzenie",
+    "text": "jedzenie",
+    "gender": "n",
+    "en": "Food",
+    "ru": "Еда",
+    "ipa": "/jɛˈd͡zɛɲɛ/",
+    "soundEn": "yeh-DZEH-nyeh",
+    "soundRu": "е-дзэ́-нье",
+    "categories": [
+      "food-basics"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 20
+    },
+    "audio": "audio/pl/words/jedzenie.mp3",
+    "verified": false
+  },
+  {
+    "id": "lekarz",
+    "text": "lekarz",
+    "gender": "m",
+    "en": "Doctor",
+    "ru": "Врач",
+    "ipa": "/ˈlɛkaʂ/",
+    "soundEn": "LEH-kahsh",
+    "soundRu": "ле́-каш",
+    "context": "Ложный друг для русских: это не «лекарь», а обычный «врач». Лекарство — {{lekarstwo|ле-ка́р-стфо|лекарство}}.",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 21
+    },
+    "audio": "audio/pl/words/lekarz.mp3",
+    "verified": false
+  },
+  {
+    "id": "policja",
+    "text": "policja",
+    "gender": "f",
+    "en": "Police",
+    "ru": "Полиция",
+    "ipa": "/pɔˈlit͡sja/",
+    "soundEn": "poh-LEE-tsyah",
+    "soundRu": "по-ли́-цья",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 22
+    },
+    "audio": "audio/pl/words/policja.mp3",
+    "verified": false
+  },
+  {
+    "id": "klucz",
+    "text": "klucz",
+    "gender": "m",
+    "en": "Key",
+    "ru": "Ключ",
+    "ipa": "/klut͡ʂ/",
+    "soundEn": "klooch",
+    "soundRu": "клуч",
+    "categories": [
+      "home"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 23
+    },
+    "audio": "audio/pl/words/klucz.mp3",
+    "verified": false
+  }
+]

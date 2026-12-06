@@ -10,9 +10,13 @@
     "soundRu": "склеп",
     "context": "Ложный друг: это «магазин», а не «склеп».",
     "categories": [
-      "false-friends",
-      "shopping"
+      "shopping",
+      "false-friends"
     ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 24
+    },
     "audio": "audio/pl/words/sklep.mp3",
     "verified": false
   }

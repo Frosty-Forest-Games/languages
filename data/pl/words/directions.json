@@ -55,5 +55,247 @@
     },
     "audio": "audio/pl/words/prosto.mp3",
     "verified": false
+  },
+  {
+    "id": "z-powrotem",
+    "text": "z powrotem",
+    "en": "Back",
+    "ru": "Обратно, назад",
+    "ipa": "/s pɔˈvrɔtɛm/",
+    "soundEn": "spoh-VROH-tem",
+    "soundRu": "спо-вро́-тэм",
+    "context": "{{z|з}} перед глухим {{p|п}} звучит как «с». Билет туда и обратно — {{bilet w obie strony|би́-лэт во́-бье стро́-ны|билет в обе стороны}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "audio": "audio/pl/words/z-powrotem.mp3",
+    "verified": false
+  },
+  {
+    "id": "tutaj",
+    "text": "tutaj",
+    "en": "Here",
+    "ru": "Здесь, сюда",
+    "ipa": "/ˈtutaj/",
+    "soundEn": "TOO-tie",
+    "soundRu": "ту́-тай",
+    "context": "Короче — {{tu|ту|здесь}}.",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "audio": "audio/pl/words/tutaj.mp3",
+    "verified": false
+  },
+  {
+    "id": "tam",
+    "text": "tam",
+    "en": "There",
+    "ru": "Там, туда",
+    "ipa": "/tam/",
+    "soundEn": "tahm",
+    "soundRu": "там",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": "audio/pl/words/tam.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-lewo",
+    "text": "na lewo",
+    "en": "On the left",
+    "ru": "Слева",
+    "ipa": "/na ˈlɛvɔ/",
+    "soundEn": "nah LEH-voh",
+    "soundRu": "на ле́-во",
+    "context": "Где находится: {{na lewo|на ле́-во|слева}}. Куда идти: {{w lewo|вле́-во|налево}}. В речи их часто смешивают.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "audio": "audio/pl/words/na-lewo.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-prawo",
+    "text": "na prawo",
+    "en": "On the right",
+    "ru": "Справа",
+    "ipa": "/na ˈpravɔ/",
+    "soundEn": "nah PRAH-voh",
+    "soundRu": "на пра́-во",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": "audio/pl/words/na-prawo.mp3",
+    "verified": false
+  },
+  {
+    "id": "blisko",
+    "text": "blisko",
+    "en": "Near, close by",
+    "ru": "Близко",
+    "ipa": "/ˈbliskɔ/",
+    "soundEn": "BLEES-koh",
+    "soundRu": "бли́с-ко",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "audio": "audio/pl/words/blisko.mp3",
+    "verified": false
+  },
+  {
+    "id": "daleko",
+    "text": "daleko",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/daˈlɛkɔ/",
+    "soundEn": "dah-LEH-koh",
+    "soundRu": "да-ле́-ко",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "audio": "audio/pl/words/daleko.mp3",
+    "verified": false
+  },
+  {
+    "id": "obok",
+    "text": "obok",
+    "en": "Next to",
+    "ru": "Рядом",
+    "ipa": "/ˈɔbɔk/",
+    "soundEn": "OH-bohk",
+    "soundRu": "о́-бок",
+    "context": "{{obok hotelu|о́-бок хо-тэ́-лу|рядом с гостиницей}}. Ложный друг: не «сбоку», а «рядом».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "audio": "audio/pl/words/obok.mp3",
+    "verified": false
+  },
+  {
+    "id": "naprzeciwko",
+    "text": "naprzeciwko",
+    "en": "Opposite",
+    "ru": "Напротив",
+    "ipa": "/napʂɛˈt͡ɕifkɔ/",
+    "soundEn": "nah-psheh-CHEEF-koh",
+    "soundRu": "на-пше-чи́ф-ко",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": "audio/pl/words/naprzeciwko.mp3",
+    "verified": false
+  },
+  {
+    "id": "za-rogiem",
+    "text": "za rogiem",
+    "en": "Around the corner",
+    "ru": "За углом",
+    "ipa": "/za ˈrɔɡjɛm/",
+    "soundEn": "zah ROH-gyem",
+    "soundRu": "за ро́-гьем",
+    "context": "Угол — {{róg|рук|угол}}, отсюда {{za rogiem|за ро́-гьем|за углом}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 13
+    },
+    "audio": "audio/pl/words/za-rogiem.mp3",
+    "verified": false
+  },
+  {
+    "id": "w-gore",
+    "text": "w górę",
+    "en": "Up",
+    "ru": "Вверх, наверх",
+    "ipa": "/ˈvɡurɛ/",
+    "soundEn": "VGOO-reh",
+    "soundRu": "вгу́-рэ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 14
+    },
+    "audio": "audio/pl/words/w-gore.mp3",
+    "verified": false
+  },
+  {
+    "id": "w-dol",
+    "text": "w dół",
+    "en": "Down",
+    "ru": "Вниз",
+    "ipa": "/vduw/",
+    "soundEn": "vdoow",
+    "soundRu": "вдуу̯",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 15
+    },
+    "audio": "audio/pl/words/w-dol.mp3",
+    "verified": false
+  },
+  {
+    "id": "skrzyzowanie",
+    "text": "skrzyżowanie",
+    "gender": "n",
+    "en": "Crossroads, junction",
+    "ru": "Перекрёсток",
+    "ipa": "/skʂɨʐɔˈvaɲɛ/",
+    "soundEn": "skshih-zhoh-VAH-nyeh",
+    "soundRu": "скшы-жо-ва́-нье",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 16
+    },
+    "audio": "audio/pl/words/skrzyzowanie.mp3",
+    "verified": false
   }
 ]
