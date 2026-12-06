@@ -356,7 +356,12 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   (7), ordinals (16), 9 rule cards, Number practice in Polish. Time: days (7), months (12), seasons (4),
   time words (27), 6 clock and 2 date rule cards. Phrases: numbers 9, time 10. Reading conventions
   in `02-polish.md` §1.
-- [ ] **Phase 8: French:** Reading, Learn First, Numbers, Time
+- [x] **Phase 8: French:** Reading 49 cards (vowels 8, nasals 6, consonants 8 incl. the French R,
+  letters that change 7, accents 7, silent letters 6, linking 4, rhythm 3). Learn First: 123 words
+  (politeness 25, signs 27, directions 19, little words 28, verbs and needs 24) and 42 phrases.
+  Numbers: 0–20 (21), tens (8), hundreds (9), thousands (6), ordinals (16), 9 rule cards, Number
+  practice in French. Time: days (7), months (12), seasons (4), time words (31), 6 clock and 2 date
+  rule cards. Phrases: numbers 9, time 10. Conventions in `03-french.md` §1.
 - [ ] **Phase 9: Spanish:** variant settings and comparison layout, Reading, Learn First, Numbers, Time
 - [ ] **Phase 10: English:** structure and first decks
 - [ ] **Phase 11+: Categories** for every language, a few at a time, plus the unverified-cards list
@@ -397,12 +402,14 @@ audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No fi
 - Phrase Learn First has no sub-decks; its cards use `"learnFirst": { "deck": "essentials", … }`.
 - **Number practice** (decided in Phase 5): `data/<lang>/number-parts.json` holds the number words
   (0–19, the tens or twenties, hundreds, thousand, money). `src/numbers.ts` puts them together, one
-  builder per counting system (`"system"`: `georgian` or `polish`), and makes 40 cards: mostly 21–99,
+  builder per counting system (`"system"`: `georgian`, `polish` or `french`), and makes 40 cards: mostly 21–99,
   then hundreds, years, bigger numbers and prices. Georgian pieces have readings *without* stress
   marks (the builder stresses the first syllable of each word). Polish pieces carry their stress, and
   the thousands and money words come in three forms (`one` 1, `few` 2–4 but not 12–14, `many` the
   rest), so the builder picks tysiąc / tysiące / tysięcy and złoty / złote / złotych. Prices use the
-  language's decimal sign (2,50 zł). Cards have a word-by-word list (Georgian also a formula, "64 = 3 × 20 + 4"),
+  language's decimal sign (2,50 zł). French pieces have no stress marks (the builder stresses the
+  last syllable of the whole number) and carry `beforeConsonant` and `link` sounds, so six cents,
+  six euros and vingt et un are read as they are said. Cards have a word-by-word list (Georgian also a formula, "64 = 3 × 20 + 4"),
   no audio, and no Archive button. A new seed (shuffle, "New numbers", a new quiz round) gives new
   numbers. `npm run check-data` checks that every number card and rule example says the number
   exactly as the builder does, so the two can't drift apart. Number cards show the digits as `en`.

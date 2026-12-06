@@ -26,6 +26,23 @@ gender is always visible, even for l' words. `context` is in Russian.
 - **Phrases:** show the liaisons and dropped sounds as they're actually spoken, for example
   les amis → `lay-za-MEE` / `ле-за-ми́`.
 
+**Decided in Phase 8** (keep these the same in every card):
+- **Stress mark:** one per phrase group, on its last syllable, and only when the group has more than
+  one syllable: `мэр-си бо-ку́`, `ла-ди-сьо́ⁿ, силь ву плэ́`, but `дё`, `труа`. Commas, `/`, `?` and `…`
+  start a new group. The generator scripts write readings without stress and add it by this rule;
+  `src/numbers.ts` (`stressLast`) does the same for numbers.
+- **Weak e [ə]** = `ё` / `uh` (je жё, le лё, petit пё-ти). **ui [ɥi]** = `юи` (huit юит, nuit нюи).
+  **oi** = `уа`, **oin** = `уэⁿ`, **ien** = `ьэⁿ`, **-ill-** = `й`, **gn** = `нь`.
+- **IPA** uses syllable dots and no stress mark (`/bɔ̃.ʒuʁ/`).
+- **Days and months** are written without an article (lundi, janvier: they are used without one,
+  "lundi" = on Monday), with `gender: "m"`. Seasons keep it (le printemps, l'été).
+- **Liaison in readings:** the linking consonant moves to the next syllable (deux euros дё-зё-ро́,
+  vingt et un вэⁿ-тэ э́ⁿ).
+- **Numbers:** Number practice builds French numbers from `data/fr/number-parts.json` (see master
+  plan §11): 70 = soixante-dix, 80 = quatre-vingts, et in 21–71, the plural -s of cents and
+  quatre-vingts only at the end, traditional hyphens, and sound changes (six cents си саⁿ, six euros
+  си-зё-ро). Prices: deux euros cinquante; under one euro, cinquante centimes.
+
 ---
 
 ## 2. 🗣 Reading section
@@ -112,6 +129,7 @@ pronunciation; pattern → pick a word that contains that sound; 🔊 → pick t
   vowel, and when said on their own. Show examples with audio.
 - Belgian / Swiss: septante, nonante (Swiss: huitante)
 - Prices (euros, centimes), years, phone numbers (said in pairs: 06 12 34 56 78)
+- Done in Phase 8 as 9 rule cards (`data/fr/words/numbers-more.json`).
 
 ### Grammar notes for `context`
 - Always show the gender, with the article
