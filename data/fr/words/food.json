@@ -34,5 +34,616 @@
     ],
     "audio": "audio/fr/words/pain.mp3",
     "verified": false
+  },
+  {
+    "id": "fruits",
+    "text": "les fruits",
+    "gender": "m",
+    "en": "Fruit",
+    "ru": "Фрукты",
+    "ipa": "/le.fʁɥi/",
+    "soundEn": "lay FRWEE",
+    "soundRu": "ле фрюи́",
+    "context": "Обычно во множественном числе; {{s|с}} на конце не читается. Один фрукт — {{un fruit|эⁿ фрюи́|фрукт}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/fruits.mp3",
+    "verified": false
+  },
+  {
+    "id": "pomme",
+    "text": "la pomme",
+    "gender": "f",
+    "en": "Apple",
+    "ru": "Яблоко",
+    "ipa": "/la.pɔm/",
+    "soundEn": "lah POHM",
+    "soundRu": "ла по́м",
+    "context": "Не путать с {{la pomme de terre|ла пом дё тэ́р|картофель}} — «земляное яблоко».",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/pomme.mp3",
+    "verified": false
+  },
+  {
+    "id": "poire",
+    "text": "la poire",
+    "gender": "f",
+    "en": "Pear",
+    "ru": "Груша",
+    "ipa": "/la.pwaʁ/",
+    "soundEn": "lah PWAHR",
+    "soundRu": "ла пуа́р",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/poire.mp3",
+    "verified": false
+  },
+  {
+    "id": "peche",
+    "text": "la pêche",
+    "gender": "f",
+    "en": "Peach",
+    "ru": "Персик",
+    "ipa": "/la.pɛʃ/",
+    "soundEn": "lah PEHSH",
+    "soundRu": "ла пэ́ш",
+    "context": "То же слово значит «рыбалка». {{avoir la pêche|а-вуар ла пэ́ш|быть в отличной форме}} — разговорное «быть полным сил».",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/peche.mp3",
+    "verified": false
+  },
+  {
+    "id": "cerise",
+    "text": "la cerise",
+    "gender": "f",
+    "en": "Cherry",
+    "ru": "Вишня, черешня",
+    "ipa": "/la.sə.ʁiz/",
+    "soundEn": "lah suh-REEZ",
+    "soundRu": "ла сё-ри́з",
+    "context": "Одно слово и для вишни, и для черешни. {{la cerise sur le gâteau|ла сё-риз сюр лё га-то́|вишенка на торте}} — как и по-русски.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/cerise.mp3",
+    "verified": false
+  },
+  {
+    "id": "fraise",
+    "text": "la fraise",
+    "gender": "f",
+    "en": "Strawberry",
+    "ru": "Клубника",
+    "ipa": "/la.fʁɛz/",
+    "soundEn": "lah FREHZ",
+    "soundRu": "ла фрэ́з",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/fraise.mp3",
+    "verified": false
+  },
+  {
+    "id": "framboise",
+    "text": "la framboise",
+    "gender": "f",
+    "en": "Raspberry",
+    "ru": "Малина",
+    "ipa": "/la.fʁɑ̃.bwaz/",
+    "soundEn": "lah frahⁿ-BWAHZ",
+    "soundRu": "ла фраⁿ-буа́з",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/framboise.mp3",
+    "verified": false
+  },
+  {
+    "id": "raisin",
+    "text": "le raisin",
+    "gender": "m",
+    "en": "Grapes",
+    "ru": "Виноград",
+    "ipa": "/lə.ʁɛ.zɛ̃/",
+    "soundEn": "luh reh-ZAⁿ",
+    "soundRu": "лё рэ-зэ́ⁿ",
+    "context": "Внимание: {{le raisin|лё рэ-зэ́ⁿ|виноград}} — свежий виноград (в единственном числе), а изюм — {{les raisins secs|ле рэ-зэⁿ сэ́к|изюм}}, «сухой виноград».",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/raisin.mp3",
+    "verified": false
+  },
+  {
+    "id": "orange",
+    "text": "l'orange",
+    "gender": "f",
+    "en": "Orange",
+    "ru": "Апельсин",
+    "ipa": "/lɔ.ʁɑ̃ʒ/",
+    "soundEn": "loh-RAHⁿZH",
+    "soundRu": "ло-ра́ⁿж",
+    "context": "Женского рода. Апельсиновый сок — {{le jus d'orange|лё жю до-ра́ⁿж|апельсиновый сок}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/orange.mp3",
+    "verified": false
+  },
+  {
+    "id": "citron",
+    "text": "le citron",
+    "gender": "m",
+    "en": "Lemon",
+    "ru": "Лимон",
+    "ipa": "/lə.si.tʁɔ̃/",
+    "soundEn": "luh see-TROHⁿ",
+    "soundRu": "лё си-тро́ⁿ",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/citron.mp3",
+    "verified": false
+  },
+  {
+    "id": "banane",
+    "text": "la banane",
+    "gender": "f",
+    "en": "Banana",
+    "ru": "Банан",
+    "ipa": "/la.ba.nan/",
+    "soundEn": "lah bah-NAHN",
+    "soundRu": "ла ба-на́н",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/banane.mp3",
+    "verified": false
+  },
+  {
+    "id": "melon",
+    "text": "le melon",
+    "gender": "m",
+    "en": "Melon",
+    "ru": "Дыня",
+    "ipa": "/lə.mə.lɔ̃/",
+    "soundEn": "luh muh-LOHⁿ",
+    "soundRu": "лё мё-ло́ⁿ",
+    "context": "Это дыня, а не арбуз. Арбуз — {{la pastèque|ла пас-тэ́к|арбуз}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/melon.mp3",
+    "verified": false
+  },
+  {
+    "id": "abricot",
+    "text": "l'abricot",
+    "gender": "m",
+    "en": "Apricot",
+    "ru": "Абрикос",
+    "ipa": "/la.bʁi.ko/",
+    "soundEn": "lah-bree-KOH",
+    "soundRu": "ла-бри-ко́",
+    "context": "Мужского рода, {{t|т}} на конце не читается.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/abricot.mp3",
+    "verified": false
+  },
+  {
+    "id": "legumes",
+    "text": "les légumes",
+    "gender": "m",
+    "en": "Vegetables",
+    "ru": "Овощи",
+    "ipa": "/le.le.ɡym/",
+    "soundEn": "lay lay-GÜM",
+    "soundRu": "ле ле-гю́м",
+    "context": "Мужского рода, хотя оканчивается на {{-e|ё}}: {{un légume|эⁿ ле-гю́м|овощ}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/legumes.mp3",
+    "verified": false
+  },
+  {
+    "id": "pomme-de-terre",
+    "text": "la pomme de terre",
+    "gender": "f",
+    "en": "Potato",
+    "ru": "Картофель",
+    "ipa": "/la.pɔm.də.tɛʁ/",
+    "soundEn": "lah pohm duh TEHR",
+    "soundRu": "ла пом дё тэ́р",
+    "context": "Дословно «земляное яблоко». В разговоре — {{la patate|ла па-та́т|картошка}}. Картошка фри — {{les frites|ле фри́т|картофель фри}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/pomme-de-terre.mp3",
+    "verified": false
+  },
+  {
+    "id": "tomate",
+    "text": "la tomate",
+    "gender": "f",
+    "en": "Tomato",
+    "ru": "Помидор",
+    "ipa": "/la.tɔ.mat/",
+    "soundEn": "lah toh-MAHT",
+    "soundRu": "ла то-ма́т",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/tomate.mp3",
+    "verified": false
+  },
+  {
+    "id": "concombre",
+    "text": "le concombre",
+    "gender": "m",
+    "en": "Cucumber",
+    "ru": "Огурец",
+    "ipa": "/lə.kɔ̃.kɔ̃bʁ/",
+    "soundEn": "luh kohⁿ-KOHⁿBR",
+    "soundRu": "лё коⁿ-ко́ⁿбр",
+    "context": "Маленький маринованный огурчик — {{le cornichon|лё кор-ни-шо́ⁿ|корнишон}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/concombre.mp3",
+    "verified": false
+  },
+  {
+    "id": "oignon",
+    "text": "l'oignon",
+    "gender": "m",
+    "en": "Onion",
+    "ru": "Лук (репчатый)",
+    "ipa": "/lɔ.ɲɔ̃/",
+    "soundEn": "loh-NYOHⁿ",
+    "soundRu": "ло-ньо́ⁿ",
+    "context": "Исключение: {{oi|о}} здесь читается как «о», а не «уа». {{gn|нь}} — «нь».",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/oignon.mp3",
+    "verified": false
+  },
+  {
+    "id": "ail",
+    "text": "l'ail",
+    "gender": "m",
+    "en": "Garlic",
+    "ru": "Чеснок",
+    "ipa": "/laj/",
+    "soundEn": "lie",
+    "soundRu": "лай",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/ail.mp3",
+    "verified": false
+  },
+  {
+    "id": "carotte",
+    "text": "la carotte",
+    "gender": "f",
+    "en": "Carrot",
+    "ru": "Морковь",
+    "ipa": "/la.ka.ʁɔt/",
+    "soundEn": "lah kah-ROHT",
+    "soundRu": "ла ка-ро́т",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/carotte.mp3",
+    "verified": false
+  },
+  {
+    "id": "chou",
+    "text": "le chou",
+    "gender": "m",
+    "en": "Cabbage",
+    "ru": "Капуста",
+    "ipa": "/lə.ʃu/",
+    "soundEn": "luh SHOO",
+    "soundRu": "лё шу́",
+    "context": "{{mon chou|моⁿ шу́|моя капусточка}} — ласковое «милый, дорогой». Цветная капуста — {{le chou-fleur|лё шу-флё́р|цветная капуста}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/chou.mp3",
+    "verified": false
+  },
+  {
+    "id": "poivron",
+    "text": "le poivron",
+    "gender": "m",
+    "en": "Bell pepper",
+    "ru": "Сладкий перец",
+    "ipa": "/lə.pwa.vʁɔ̃/",
+    "soundEn": "luh pwah-VROHⁿ",
+    "soundRu": "лё пуа-вро́ⁿ",
+    "context": "Чёрный перец (специя) — {{le poivre|лё пуа́вр|перец}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/poivron.mp3",
+    "verified": false
+  },
+  {
+    "id": "aubergine",
+    "text": "l'aubergine",
+    "gender": "f",
+    "en": "Eggplant (aubergine)",
+    "ru": "Баклажан",
+    "ipa": "/lo.bɛʁ.ʒin/",
+    "soundEn": "loh-behr-ZHEEN",
+    "soundRu": "ло-бэр-жи́н",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/aubergine.mp3",
+    "verified": false
+  },
+  {
+    "id": "haricots-verts",
+    "text": "les haricots verts",
+    "gender": "m",
+    "en": "Green beans",
+    "ru": "Стручковая фасоль",
+    "ipa": "/le.a.ʁi.ko.vɛʁ/",
+    "soundEn": "lay ah-ree-koh VEHR",
+    "soundRu": "ле а-ри-ко вэ́р",
+    "context": "{{h|—}} в {{haricot|а-ри-ко́|фасоль}} — «придыхательное»: связки нет, говорят {{les haricots|ле а-ри-ко́|фасоль}}, а не «ле-за-ри-ко». Белая фасоль — {{les haricots blancs|ле а-ри-ко бла́ⁿ|белая фасоль}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/haricots-verts.mp3",
+    "verified": false
+  },
+  {
+    "id": "champignon",
+    "text": "le champignon",
+    "gender": "m",
+    "en": "Mushroom",
+    "ru": "Гриб",
+    "ipa": "/lə.ʃɑ̃.pi.ɲɔ̃/",
+    "soundEn": "luh shahⁿ-pee-NYOHⁿ",
+    "soundRu": "лё шаⁿ-пи-ньо́ⁿ",
+    "context": "Отсюда русское «шампиньон», но по-французски это любой гриб.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/champignon.mp3",
+    "verified": false
+  },
+  {
+    "id": "salade",
+    "text": "la salade",
+    "gender": "f",
+    "en": "Lettuce / salad",
+    "ru": "Салат (листья и блюдо)",
+    "ipa": "/la.sa.lad/",
+    "soundEn": "lah sah-LAHD",
+    "soundRu": "ла са-ла́д",
+    "context": "И листовой салат, и блюдо. Салат «Нисуаз» — {{la salade niçoise|ла са-лад ни-суа́з|салат нисуаз}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/salade.mp3",
+    "verified": false
+  },
+  {
+    "id": "beurre",
+    "text": "le beurre",
+    "gender": "m",
+    "en": "Butter",
+    "ru": "Сливочное масло",
+    "ipa": "/lə.bœʁ/",
+    "soundEn": "luh BUHR",
+    "soundRu": "лё бё́р",
+    "context": "{{eu|ё}} — округлённое «ё». Растительное масло — {{l'huile|люиль|масло (растительное)}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/beurre.mp3",
+    "verified": false
+  },
+  {
+    "id": "fromage",
+    "text": "le fromage",
+    "gender": "m",
+    "en": "Cheese",
+    "ru": "Сыр",
+    "ipa": "/lə.fʁɔ.maʒ/",
+    "soundEn": "luh froh-MAHZH",
+    "soundRu": "лё фро-ма́ж",
+    "context": "Во Франции сыр подают после основного блюда и перед десертом.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/fromage.mp3",
+    "verified": false
+  },
+  {
+    "id": "oeuf",
+    "text": "l'œuf",
+    "gender": "m",
+    "en": "Egg",
+    "ru": "Яйцо",
+    "ipa": "/lœf/",
+    "soundEn": "luhf",
+    "soundRu": "лёф",
+    "context": "Во множественном числе {{f|ф}} не читается: {{les œufs|ле-зё́|яйца}}. Яичница-глазунья — {{les œufs au plat|ле-зё о пла́|глазунья}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/oeuf.mp3",
+    "verified": false
+  },
+  {
+    "id": "sel",
+    "text": "le sel",
+    "gender": "m",
+    "en": "Salt",
+    "ru": "Соль",
+    "ipa": "/lə.sɛl/",
+    "soundEn": "luh SEHL",
+    "soundRu": "лё сэ́ль",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/sel.mp3",
+    "verified": false
+  },
+  {
+    "id": "sucre",
+    "text": "le sucre",
+    "gender": "m",
+    "en": "Sugar",
+    "ru": "Сахар",
+    "ipa": "/lə.sykʁ/",
+    "soundEn": "luh SÜKR",
+    "soundRu": "лё сю́кр",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/sucre.mp3",
+    "verified": false
+  },
+  {
+    "id": "poivre",
+    "text": "le poivre",
+    "gender": "m",
+    "en": "Black pepper",
+    "ru": "Перец (чёрный)",
+    "ipa": "/lə.pwavʁ/",
+    "soundEn": "luh PWAHVR",
+    "soundRu": "лё пуа́вр",
+    "context": "Овощ (сладкий перец) — {{le poivron|лё пуа-вро́ⁿ|сладкий перец}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/poivre.mp3",
+    "verified": false
+  },
+  {
+    "id": "riz",
+    "text": "le riz",
+    "gender": "m",
+    "en": "Rice",
+    "ru": "Рис",
+    "ipa": "/lə.ʁi/",
+    "soundEn": "luh REE",
+    "soundRu": "лё ри́",
+    "context": "{{z|з}} на конце не читается.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/riz.mp3",
+    "verified": false
+  },
+  {
+    "id": "pates",
+    "text": "les pâtes",
+    "gender": "f",
+    "en": "Pasta",
+    "ru": "Макароны",
+    "ipa": "/le.pɑt/",
+    "soundEn": "lay PAHT",
+    "soundRu": "ле па́т",
+    "context": "Всегда во множественном числе. Не путать с {{le pâté|лё па-тэ́|паштет}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/pates.mp3",
+    "verified": false
+  },
+  {
+    "id": "farine",
+    "text": "la farine",
+    "gender": "f",
+    "en": "Flour",
+    "ru": "Мука",
+    "ipa": "/la.fa.ʁin/",
+    "soundEn": "lah fah-REEN",
+    "soundRu": "ла фа-ри́н",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/farine.mp3",
+    "verified": false
+  },
+  {
+    "id": "miel",
+    "text": "le miel",
+    "gender": "m",
+    "en": "Honey",
+    "ru": "Мёд",
+    "ipa": "/lə.mjɛl/",
+    "soundEn": "luh MYEHL",
+    "soundRu": "лё мьэ́ль",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/miel.mp3",
+    "verified": false
+  },
+  {
+    "id": "huile",
+    "text": "l'huile",
+    "gender": "f",
+    "en": "Oil (cooking oil)",
+    "ru": "Растительное масло",
+    "ipa": "/lɥil/",
+    "soundEn": "lweel",
+    "soundRu": "люиль",
+    "context": "{{h|—}} немая, {{ui|юи}} — «юи». Оливковое масло — {{l'huile d'olive|люиль до-ли́в|оливковое масло}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/huile.mp3",
+    "verified": false
+  },
+  {
+    "id": "yaourt",
+    "text": "le yaourt",
+    "gender": "m",
+    "en": "Yogurt",
+    "ru": "Йогурт",
+    "ipa": "/lə.ja.uʁt/",
+    "soundEn": "luh yah-OORT",
+    "soundRu": "лё я-у́рт",
+    "context": "Три слога: {{ya|я}}-{{ou|у}}-{{rt|рт}}. Пишут и {{yogourt|йо-гу́рт|йогурт}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/yaourt.mp3",
+    "verified": false,
+    "doubt": "Конечное {{t|т}} в {{yaourt|я-у́рт|йогурт}} многие не произносят ([ja.uʁ]) — проверить."
+  },
+  {
+    "id": "confiture",
+    "text": "la confiture",
+    "gender": "f",
+    "en": "Jam",
+    "ru": "Варенье, джем",
+    "ipa": "/la.kɔ̃.fi.tyʁ/",
+    "soundEn": "lah kohⁿ-fee-TÜR",
+    "soundRu": "ла коⁿ-фи-тю́р",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/confiture.mp3",
+    "verified": false
   }
 ]
