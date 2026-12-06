@@ -1,0 +1,680 @@
+[
+  {
+    "id": "a-quelle-heure",
+    "text": "À quelle heure ?",
+    "en": "At what time?",
+    "ru": "Во сколько?",
+    "ipa": "/a kɛ.lœʁ/",
+    "soundEn": "ah keh-LUHR",
+    "soundRu": "а кэ-лё́р",
+    "context": "Ответ: {{à trois heures|а труа-зё́р|в три часа}}.",
+    "breakdown": [
+      {
+        "text": "à",
+        "soundRu": "а",
+        "en": "at",
+        "ru": "в"
+      },
+      {
+        "text": "quelle",
+        "soundRu": "кэль",
+        "en": "which",
+        "ru": "который"
+      },
+      {
+        "text": "heure",
+        "soundRu": "ёр",
+        "en": "hour",
+        "ru": "час"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/a-quelle-heure.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-est-le-combien",
+    "text": "On est le combien aujourd'hui ?",
+    "en": "What's the date today?",
+    "ru": "Какое сегодня число?",
+    "ipa": "/ɔ̃.nɛ lə kɔ̃.bjɛ̃ o.ʒuʁ.dɥi/",
+    "soundEn": "ohⁿ-neh luh kohⁿ-byaⁿ oh-zhoor-DWEE",
+    "soundRu": "о-нэ лё коⁿ-бьэⁿ о-жур-дюи́",
+    "context": "Ответ: {{On est le six décembre|о-нэ лё си дэ-са́ⁿбр|сегодня шестое декабря}}.",
+    "breakdown": [
+      {
+        "text": "on est",
+        "soundRu": "о-нэ́",
+        "en": "we are",
+        "ru": "мы есть"
+      },
+      {
+        "text": "le combien",
+        "soundRu": "лё коⁿ-бьэ́ⁿ",
+        "en": "the how-many",
+        "ru": "какое число"
+      },
+      {
+        "text": "aujourd'hui",
+        "soundRu": "о-жур-дюи́",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/on-est-le-combien.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-ouvert-jusqua-quelle-heure",
+    "text": "C'est ouvert jusqu'à quelle heure ?",
+    "en": "Until what time is it open?",
+    "ru": "До скольки открыто?",
+    "ipa": "/sɛ.tu.vɛʁ ʒys.ka kɛ.lœʁ/",
+    "soundEn": "seh-too-vehr zhüs-kah keh-LUHR",
+    "soundRu": "сэ-ту-вэр жюс-ка кэ-лё́р",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "ouvert",
+        "soundRu": "у-вэ́р",
+        "en": "open",
+        "ru": "открыто"
+      },
+      {
+        "text": "jusqu'à",
+        "soundRu": "жюс-ка́",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "quelle heure",
+        "soundRu": "кэ-лё́р",
+        "en": "what time",
+        "ru": "какого часа"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/cest-ouvert-jusqua-quelle-heure.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-se-retrouve-a-six-heures",
+    "text": "On se retrouve à six heures ?",
+    "en": "Shall we meet at six?",
+    "ru": "Встретимся в шесть?",
+    "ipa": "/ɔ̃ sə ʁə.tʁuv a si.zœʁ/",
+    "soundEn": "ohⁿ suh ruh-troov ah see-ZUHR",
+    "soundRu": "оⁿ сё рё-трув а си-зё́р",
+    "breakdown": [
+      {
+        "text": "on",
+        "soundRu": "оⁿ",
+        "en": "we",
+        "ru": "мы"
+      },
+      {
+        "text": "se retrouve",
+        "soundRu": "сё рё-тру́в",
+        "en": "meet",
+        "ru": "встречаемся"
+      },
+      {
+        "text": "à",
+        "soundRu": "а",
+        "en": "at",
+        "ru": "в"
+      },
+      {
+        "text": "six heures",
+        "soundRu": "си-зё́р",
+        "en": "six o'clock",
+        "ru": "шесть часов"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/on-se-retrouve-a-six-heures.mp3",
+    "verified": false
+  },
+  {
+    "id": "dans-cinq-minutes",
+    "text": "Dans cinq minutes",
+    "en": "In five minutes",
+    "ru": "Через пять минут",
+    "ipa": "/dɑ̃ sɛ̃k mi.nyt/",
+    "soundEn": "dahⁿ saⁿk mee-NÜT",
+    "soundRu": "даⁿ сэⁿк ми-ню́т",
+    "context": "{{dans|даⁿ|через}} = «через»: {{dans une heure|даⁿ-зю-нё́р|через час}}.",
+    "breakdown": [
+      {
+        "text": "dans",
+        "soundRu": "даⁿ",
+        "en": "in (time)",
+        "ru": "через"
+      },
+      {
+        "text": "cinq",
+        "soundRu": "сэⁿк",
+        "en": "five",
+        "ru": "пять"
+      },
+      {
+        "text": "minutes",
+        "soundRu": "ми-ню́т",
+        "en": "minutes",
+        "ru": "минут"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/dans-cinq-minutes.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-suis-en-retard",
+    "text": "Je suis en retard",
+    "en": "I'm late",
+    "ru": "Я опаздываю",
+    "ipa": "/ʒə sɥi.zɑ̃ ʁə.taʁ/",
+    "soundEn": "zhuh swee-zahⁿ ruh-TAHR",
+    "soundRu": "жё сюи-заⁿ рё-та́р",
+    "context": "Извиниться: {{Désolé, je suis en retard|дэ-зо-лэ́, жё сюи-заⁿ рё-та́р|извините, я опоздал}}.",
+    "breakdown": [
+      {
+        "text": "je suis",
+        "soundRu": "жё сюи́",
+        "en": "I am",
+        "ru": "я есть"
+      },
+      {
+        "text": "en retard",
+        "soundRu": "аⁿ рё-та́р",
+        "en": "late",
+        "ru": "с опозданием"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/je-suis-en-retard.mp3",
+    "verified": false
+  },
+  {
+    "id": "ca-prend-combien-de-temps",
+    "text": "Ça prend combien de temps ?",
+    "en": "How long does it take?",
+    "ru": "Сколько это займёт?",
+    "ipa": "/sa pʁɑ̃ kɔ̃.bjɛ̃ də tɑ̃/",
+    "soundEn": "sah prahⁿ kohⁿ-byaⁿ duh TAHⁿ",
+    "soundRu": "са праⁿ коⁿ-бьэⁿ дё та́ⁿ",
+    "breakdown": [
+      {
+        "text": "ça",
+        "soundRu": "са",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "prend",
+        "soundRu": "праⁿ",
+        "en": "takes",
+        "ru": "берёт"
+      },
+      {
+        "text": "combien de",
+        "soundRu": "коⁿ-бьэⁿ дё́",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "temps",
+        "soundRu": "таⁿ",
+        "en": "time",
+        "ru": "времени"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/ca-prend-combien-de-temps.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-nai-pas-le-temps",
+    "text": "Je n'ai pas le temps",
+    "en": "I don't have time",
+    "ru": "У меня нет времени",
+    "ipa": "/ʒə ne pa lə tɑ̃/",
+    "soundEn": "zhuh neh pah luh TAHⁿ",
+    "soundRu": "жё нэ па лё та́ⁿ",
+    "context": "{{le temps|лё та́ⁿ|время; погода}} — и «время», и «погода».",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "n'ai pas",
+        "soundRu": "нэ па́",
+        "en": "don't have",
+        "ru": "не имею"
+      },
+      {
+        "text": "le temps",
+        "soundRu": "лё та́ⁿ",
+        "en": "the time",
+        "ru": "время"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/je-nai-pas-le-temps.mp3",
+    "verified": false
+  },
+  {
+    "id": "a-demain",
+    "text": "À demain !",
+    "en": "See you tomorrow!",
+    "ru": "До завтра!",
+    "ipa": "/a də.mɛ̃/",
+    "soundEn": "ah duh-MAⁿ",
+    "soundRu": "а дё-мэ́ⁿ",
+    "context": "Так же: {{À lundi !|а лэⁿ-ди́|до понедельника!}}, {{À ce soir !|а сё суа́р|до вечера!}}",
+    "breakdown": [
+      {
+        "text": "à",
+        "soundRu": "а",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "demain",
+        "soundRu": "дё-мэ́ⁿ",
+        "en": "tomorrow",
+        "ru": "завтра"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/a-demain.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-est-trois-heures-et-demie",
+    "text": "Il est trois heures et demie",
+    "en": "It's half past three",
+    "ru": "Сейчас половина четвёртого",
+    "ipa": "/i.lɛ tʁwa.zœʁ e də.mi/",
+    "soundEn": "ee-leh trwah-zuhr ay duh-MEE",
+    "soundRu": "и-лэ труа-зёр э дё-ми́",
+    "breakdown": [
+      {
+        "text": "il est",
+        "soundRu": "и-лэ́",
+        "en": "it is",
+        "ru": "сейчас"
+      },
+      {
+        "text": "trois heures",
+        "soundRu": "труа-зё́р",
+        "en": "three hours",
+        "ru": "три часа"
+      },
+      {
+        "text": "et demie",
+        "soundRu": "э дё-ми́",
+        "en": "and a half",
+        "ru": "с половиной"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/il-est-trois-heures-et-demie.mp3",
+    "verified": false
+  },
+  {
+    "id": "combien-coute-un-billet",
+    "text": "Combien coûte un billet ?",
+    "en": "How much is a ticket?",
+    "ru": "Сколько стоит билет?",
+    "ipa": "/kɔ̃.bjɛ̃ kut œ̃ bi.jɛ/",
+    "soundEn": "kohⁿ-byaⁿ koot aⁿ bee-YEH",
+    "soundRu": "коⁿ-бьэⁿ кут эⁿ би-йэ́",
+    "context": "На метро — {{un ticket|эⁿ ти-кэ́|билет}}.",
+    "breakdown": [
+      {
+        "text": "combien",
+        "soundRu": "коⁿ-бьэ́ⁿ",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "coûte",
+        "soundRu": "кут",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "un",
+        "soundRu": "эⁿ",
+        "en": "a",
+        "ru": "один"
+      },
+      {
+        "text": "billet",
+        "soundRu": "би-йэ́",
+        "en": "ticket",
+        "ru": "билет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/combien-coute-un-billet.mp3",
+    "verified": false
+  },
+  {
+    "id": "deux-billets-svp",
+    "text": "Deux billets, s'il vous plaît",
+    "en": "Two tickets, please",
+    "ru": "Два билета, пожалуйста",
+    "ipa": "/dø bi.jɛ sil vu plɛ/",
+    "soundEn": "duh bee-YEH, seel voo PLEH",
+    "soundRu": "дё би-йэ́, силь ву плэ́",
+    "context": "Во множественном {{s|с}} не слышно: {{billet|би-йэ́|билет}} и {{billets|би-йэ́|билеты}} звучат одинаково.",
+    "breakdown": [
+      {
+        "text": "deux",
+        "soundRu": "дё",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "billets",
+        "soundRu": "би-йэ́",
+        "en": "tickets",
+        "ru": "билеты"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/deux-billets-svp.mp3",
+    "verified": false
+  },
+  {
+    "id": "une-table-pour-deux",
+    "text": "Une table pour deux, s'il vous plaît",
+    "en": "A table for two, please",
+    "ru": "Столик на двоих, пожалуйста",
+    "ipa": "/yn tabl puʁ dø sil vu plɛ/",
+    "soundEn": "ün tahbl poor DUH, seel voo PLEH",
+    "soundRu": "юн табль пур дё́, силь ву плэ́",
+    "breakdown": [
+      {
+        "text": "une table",
+        "soundRu": "юн та́бль",
+        "en": "a table",
+        "ru": "столик"
+      },
+      {
+        "text": "pour",
+        "soundRu": "пур",
+        "en": "for",
+        "ru": "для"
+      },
+      {
+        "text": "deux",
+        "soundRu": "дё",
+        "en": "two",
+        "ru": "двоих"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/une-table-pour-deux.mp3",
+    "verified": false
+  },
+  {
+    "id": "quel-est-votre-numero",
+    "text": "Quel est votre numéro de téléphone ?",
+    "en": "What's your phone number?",
+    "ru": "Какой у вас номер телефона?",
+    "ipa": "/kɛ.lɛ vɔtʁ ny.me.ʁo də te.le.fɔn/",
+    "soundEn": "keh-leh votr nü-may-roh duh tay-lay-FON",
+    "soundRu": "кэ-лэ вотр ню-мэ-ро дё тэ-лэ-фо́н",
+    "context": "На «ты»: {{C'est quoi ton numéro ?|сэ куа тоⁿ ню-мэ-ро́|какой у тебя номер?}}",
+    "breakdown": [
+      {
+        "text": "quel est",
+        "soundRu": "кэ-лэ́",
+        "en": "what is",
+        "ru": "какой"
+      },
+      {
+        "text": "votre",
+        "soundRu": "вотр",
+        "en": "your",
+        "ru": "ваш"
+      },
+      {
+        "text": "numéro",
+        "soundRu": "ню-мэ-ро́",
+        "en": "number",
+        "ru": "номер"
+      },
+      {
+        "text": "de téléphone",
+        "soundRu": "дё тэ-лэ-фо́н",
+        "en": "of phone",
+        "ru": "телефона"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/quel-est-votre-numero.mp3",
+    "verified": false
+  },
+  {
+    "id": "mon-numero-cest",
+    "text": "Mon numéro, c'est le…",
+    "en": "My number is…",
+    "ru": "Мой номер…",
+    "ipa": "/mɔ̃ ny.me.ʁo sɛ lə/",
+    "soundEn": "mohⁿ nü-may-ROH, seh LUH",
+    "soundRu": "моⁿ ню-мэ-ро́, сэ лё́",
+    "context": "Дальше номер парами цифр: см. карточку правил о номерах.",
+    "breakdown": [
+      {
+        "text": "mon",
+        "soundRu": "моⁿ",
+        "en": "my",
+        "ru": "мой"
+      },
+      {
+        "text": "numéro",
+        "soundRu": "ню-мэ-ро́",
+        "en": "number",
+        "ru": "номер"
+      },
+      {
+        "text": "c'est le",
+        "soundRu": "сэ лё́",
+        "en": "it is the",
+        "ru": "это"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/mon-numero-cest.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-avez-quel-age",
+    "text": "Vous avez quel âge ?",
+    "en": "How old are you?",
+    "ru": "Сколько вам лет?",
+    "ipa": "/vu.za.ve kɛ.laʒ/",
+    "soundEn": "voo-zah-vay keh-LAHZH",
+    "soundRu": "ву-за-вэ кэ-ла́ж",
+    "context": "Дословно «какой возраст вы имеете?».",
+    "breakdown": [
+      {
+        "text": "vous avez",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "у вас есть"
+      },
+      {
+        "text": "quel",
+        "soundRu": "кэль",
+        "en": "what",
+        "ru": "какой"
+      },
+      {
+        "text": "âge",
+        "soundRu": "аж",
+        "en": "age",
+        "ru": "возраст"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/vous-avez-quel-age.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-trente-ans",
+    "text": "J'ai trente ans",
+    "en": "I'm thirty",
+    "ru": "Мне тридцать лет",
+    "ipa": "/ʒe tʁɑ̃.tɑ̃/",
+    "soundEn": "zheh trahⁿ-TAHⁿ",
+    "soundRu": "жэ траⁿ-та́ⁿ",
+    "context": "Возраст «имеют»: {{avoir|а-вуа́р|иметь}}. Перед {{ans|аⁿ|лет}} всегда связывание: {{deux ans|дё-за́ⁿ|два года}}, {{neuf ans|нё-ва́ⁿ|девять лет}}.",
+    "breakdown": [
+      {
+        "text": "j'ai",
+        "soundRu": "жэ",
+        "en": "I have",
+        "ru": "у меня есть"
+      },
+      {
+        "text": "trente",
+        "soundRu": "траⁿт",
+        "en": "thirty",
+        "ru": "тридцать"
+      },
+      {
+        "text": "ans",
+        "soundRu": "аⁿ",
+        "en": "years",
+        "ru": "лет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/jai-trente-ans.mp3",
+    "verified": false
+  },
+  {
+    "id": "ca-fait-combien",
+    "text": "Ça fait combien ?",
+    "en": "How much is that altogether?",
+    "ru": "Сколько с меня?",
+    "ipa": "/sa fɛ kɔ̃.bjɛ̃/",
+    "soundEn": "sah feh kohⁿ-BYAⁿ",
+    "soundRu": "са фэ коⁿ-бьэ́ⁿ",
+    "context": "Говорят у кассы, когда всё выбрано.",
+    "breakdown": [
+      {
+        "text": "ça",
+        "soundRu": "са",
+        "en": "that",
+        "ru": "это"
+      },
+      {
+        "text": "fait",
+        "soundRu": "фэ",
+        "en": "makes",
+        "ru": "делает"
+      },
+      {
+        "text": "combien",
+        "soundRu": "коⁿ-бьэ́ⁿ",
+        "en": "how much",
+        "ru": "сколько"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/ca-fait-combien.mp3",
+    "verified": false
+  },
+  {
+    "id": "gardez-la-monnaie",
+    "text": "Gardez la monnaie",
+    "en": "Keep the change",
+    "ru": "Сдачи не надо",
+    "ipa": "/ɡaʁ.de la mɔ.nɛ/",
+    "soundEn": "gahr-day lah moh-NEH",
+    "soundRu": "гар-дэ ла мо-нэ́",
+    "context": "Чаевые во Франции не обязательны: обслуживание уже в счёте.",
+    "breakdown": [
+      {
+        "text": "gardez",
+        "soundRu": "гар-дэ́",
+        "en": "keep",
+        "ru": "оставьте"
+      },
+      {
+        "text": "la monnaie",
+        "soundRu": "ла мо-нэ́",
+        "en": "the change",
+        "ru": "сдачу"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/gardez-la-monnaie.mp3",
+    "verified": false
+  }
+]

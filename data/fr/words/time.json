@@ -28,5 +28,758 @@
     ],
     "audio": "audio/fr/words/demain.mp3",
     "verified": false
+  },
+  {
+    "id": "hier",
+    "text": "hier",
+    "en": "Yesterday",
+    "ru": "Вчера",
+    "ipa": "/jɛʁ/",
+    "soundEn": "yehr",
+    "soundRu": "йэр",
+    "context": "{{r|р}} на конце читается.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/hier.mp3",
+    "verified": false
+  },
+  {
+    "id": "avant-hier",
+    "text": "avant-hier",
+    "en": "The day before yesterday",
+    "ru": "Позавчера",
+    "ipa": "/a.vɑ̃.tjɛʁ/",
+    "soundEn": "ah-vahⁿ-TYEHR",
+    "soundRu": "а-ваⁿ-тьэ́р",
+    "context": "Связывание: {{t|т}} звучит.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/avant-hier.mp3",
+    "verified": false
+  },
+  {
+    "id": "apres-demain",
+    "text": "après-demain",
+    "en": "The day after tomorrow",
+    "ru": "Послезавтра",
+    "ipa": "/a.pʁɛ.də.mɛ̃/",
+    "soundEn": "ah-preh-duh-MAⁿ",
+    "soundRu": "а-прэ-дё-мэ́ⁿ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/apres-demain.mp3",
+    "verified": false
+  },
+  {
+    "id": "maintenant",
+    "text": "maintenant",
+    "en": "Now",
+    "ru": "Сейчас",
+    "ipa": "/mɛ̃t.nɑ̃/",
+    "soundEn": "maⁿt-NAHⁿ",
+    "soundRu": "мэⁿт-на́ⁿ",
+    "context": "Средняя {{e|э}} выпадает: «мэⁿт-наⁿ».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/maintenant.mp3",
+    "verified": false
+  },
+  {
+    "id": "tout-de-suite",
+    "text": "tout de suite",
+    "en": "Right away",
+    "ru": "Сейчас же, сразу",
+    "ipa": "/tut.sɥit/",
+    "soundEn": "toot-SWEET",
+    "soundRu": "тут-сюи́т",
+    "context": "Официант скажет: {{J'arrive tout de suite|жа-рив тут-сюи́т|сейчас подойду}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/tout-de-suite.mp3",
+    "verified": false
+  },
+  {
+    "id": "plus-tard",
+    "text": "plus tard",
+    "en": "Later",
+    "ru": "Позже",
+    "ipa": "/ply taʁ/",
+    "soundEn": "plü TAHR",
+    "soundRu": "плю та́р",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/plus-tard.mp3",
+    "verified": false
+  },
+  {
+    "id": "tot",
+    "text": "tôt",
+    "en": "Early",
+    "ru": "Рано",
+    "ipa": "/to/",
+    "soundEn": "toh",
+    "soundRu": "то",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/tot.mp3",
+    "verified": false
+  },
+  {
+    "id": "tard",
+    "text": "tard",
+    "en": "Late",
+    "ru": "Поздно",
+    "ipa": "/taʁ/",
+    "soundEn": "tahr",
+    "soundRu": "тар",
+    "context": "Опоздать — {{être en retard|этр аⁿ рё-та́р|опаздывать}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/tard.mp3",
+    "verified": false
+  },
+  {
+    "id": "deja",
+    "text": "déjà",
+    "en": "Already",
+    "ru": "Уже",
+    "ipa": "/de.ʒa/",
+    "soundEn": "day-ZHAH",
+    "soundRu": "дэ-жа́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/deja.mp3",
+    "verified": false
+  },
+  {
+    "id": "encore",
+    "text": "encore",
+    "en": "Still; again; more",
+    "ru": "Ещё",
+    "ipa": "/ɑ̃.kɔʁ/",
+    "soundEn": "ahⁿ-KOR",
+    "soundRu": "аⁿ-ко́р",
+    "context": "{{pas encore|па-заⁿ-ко́р|ещё нет}}, {{encore une fois|аⁿ-кор юн фуа́|ещё раз}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/encore.mp3",
+    "verified": false
+  },
+  {
+    "id": "toujours",
+    "text": "toujours",
+    "en": "Always; still",
+    "ru": "Всегда; всё ещё",
+    "ipa": "/tu.ʒuʁ/",
+    "soundEn": "too-ZHOOR",
+    "soundRu": "ту-жу́р",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/toujours.mp3",
+    "verified": false
+  },
+  {
+    "id": "jamais",
+    "text": "jamais",
+    "en": "Never",
+    "ru": "Никогда",
+    "ipa": "/ʒa.mɛ/",
+    "soundEn": "zhah-MEH",
+    "soundRu": "жа-мэ́",
+    "context": "С {{ne|нё|не}}: {{je ne bois jamais|жё нё буа жа-мэ́|я никогда не пью}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/jamais.mp3",
+    "verified": false
+  },
+  {
+    "id": "souvent",
+    "text": "souvent",
+    "en": "Often",
+    "ru": "Часто",
+    "ipa": "/su.vɑ̃/",
+    "soundEn": "soo-VAHⁿ",
+    "soundRu": "су-ва́ⁿ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/souvent.mp3",
+    "verified": false
+  },
+  {
+    "id": "parfois",
+    "text": "parfois",
+    "en": "Sometimes",
+    "ru": "Иногда",
+    "ipa": "/paʁ.fwa/",
+    "soundEn": "pahr-FWAH",
+    "soundRu": "пар-фуа́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/parfois.mp3",
+    "verified": false
+  },
+  {
+    "id": "bientot",
+    "text": "bientôt",
+    "en": "Soon",
+    "ru": "Скоро",
+    "ipa": "/bjɛ̃.to/",
+    "soundEn": "byaⁿ-TOH",
+    "soundRu": "бьэⁿ-то́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/bientot.mp3",
+    "verified": false
+  },
+  {
+    "id": "matin",
+    "text": "le matin",
+    "gender": "m",
+    "en": "Morning; in the morning",
+    "ru": "Утро; утром",
+    "ipa": "/lə ma.tɛ̃/",
+    "soundEn": "luh mah-TAⁿ",
+    "soundRu": "лё ма-тэ́ⁿ",
+    "context": "{{ce matin|сё ма-тэ́ⁿ|сегодня утром}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/matin.mp3",
+    "verified": false
+  },
+  {
+    "id": "apres-midi",
+    "text": "l'après-midi",
+    "gender": "m",
+    "en": "Afternoon",
+    "ru": "Время после полудня",
+    "ipa": "/la.pʁɛ.mi.di/",
+    "soundEn": "lah-preh-mee-DEE",
+    "soundRu": "ла-прэ-ми-ди́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/apres-midi.mp3",
+    "verified": false
+  },
+  {
+    "id": "soir",
+    "text": "le soir",
+    "gender": "m",
+    "en": "Evening; in the evening",
+    "ru": "Вечер; вечером",
+    "ipa": "/lə swaʁ/",
+    "soundEn": "luh SWAHR",
+    "soundRu": "лё суа́р",
+    "context": "{{ce soir|сё суа́р|сегодня вечером}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/soir.mp3",
+    "verified": false
+  },
+  {
+    "id": "nuit",
+    "text": "la nuit",
+    "gender": "f",
+    "en": "Night",
+    "ru": "Ночь",
+    "ipa": "/la nɥi/",
+    "soundEn": "lah NWEE",
+    "soundRu": "ла нюи́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/nuit.mp3",
+    "verified": false
+  },
+  {
+    "id": "midi",
+    "text": "midi",
+    "gender": "m",
+    "en": "Noon",
+    "ru": "Полдень",
+    "ipa": "/mi.di/",
+    "soundEn": "mee-DEE",
+    "soundRu": "ми-ди́",
+    "context": "Ещё значит «юг»: {{le Midi|лё ми-ди́|юг Франции}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/midi.mp3",
+    "verified": false
+  },
+  {
+    "id": "minuit",
+    "text": "minuit",
+    "gender": "m",
+    "en": "Midnight",
+    "ru": "Полночь",
+    "ipa": "/mi.nɥi/",
+    "soundEn": "mee-NWEE",
+    "soundRu": "ми-нюи́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/minuit.mp3",
+    "verified": false
+  },
+  {
+    "id": "jour",
+    "text": "le jour",
+    "gender": "m",
+    "en": "Day",
+    "ru": "День",
+    "ipa": "/lə ʒuʁ/",
+    "soundEn": "luh ZHOOR",
+    "soundRu": "лё жу́р",
+    "context": "Весь день целиком — {{la journée|ла жур-нэ́|день}}: {{Bonne journée !|бон жур-нэ́|хорошего дня!}}",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/jour.mp3",
+    "verified": false
+  },
+  {
+    "id": "semaine",
+    "text": "la semaine",
+    "gender": "f",
+    "en": "Week",
+    "ru": "Неделя",
+    "ipa": "/la sə.mɛn/",
+    "soundEn": "lah suh-MEN",
+    "soundRu": "ла сё-мэ́н",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/semaine.mp3",
+    "verified": false
+  },
+  {
+    "id": "mois",
+    "text": "le mois",
+    "gender": "m",
+    "en": "Month",
+    "ru": "Месяц",
+    "ipa": "/lə mwa/",
+    "soundEn": "luh MWAH",
+    "soundRu": "лё муа́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/mois.mp3",
+    "verified": false
+  },
+  {
+    "id": "annee",
+    "text": "l'année",
+    "gender": "f",
+    "en": "Year",
+    "ru": "Год",
+    "ipa": "/la.ne/",
+    "soundEn": "lah-NAY",
+    "soundRu": "ла-нэ́",
+    "context": "С числами — {{an|аⁿ|год}}: {{trois ans|труа-за́ⁿ|три года}}. {{l'année|ла-нэ́|год}} — год как период: {{Bonne année !|бо-на-нэ́|с Новым годом!}}",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/annee.mp3",
+    "verified": false
+  },
+  {
+    "id": "week-end",
+    "text": "le week-end",
+    "gender": "m",
+    "en": "Weekend",
+    "ru": "Выходные",
+    "ipa": "/lə wi.kɛnd/",
+    "soundEn": "luh wee-KEND",
+    "soundRu": "лё уи-кэ́нд",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/week-end.mp3",
+    "verified": false
+  },
+  {
+    "id": "heure",
+    "text": "l'heure",
+    "gender": "f",
+    "en": "Hour; time (on the clock)",
+    "ru": "Час; время",
+    "ipa": "/lœʁ/",
+    "soundEn": "luhr",
+    "soundRu": "лёр",
+    "context": "{{à l'heure|а лё́р|вовремя}}. {{h|—}} немое, поэтому {{l'|л}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/heure.mp3",
+    "verified": false
+  },
+  {
+    "id": "minute",
+    "text": "la minute",
+    "gender": "f",
+    "en": "Minute",
+    "ru": "Минута",
+    "ipa": "/la mi.nyt/",
+    "soundEn": "lah mee-NÜT",
+    "soundRu": "ла ми-ню́т",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/minute.mp3",
+    "verified": false
+  },
+  {
+    "id": "quart-dheure",
+    "text": "un quart d'heure",
+    "gender": "m",
+    "en": "A quarter of an hour",
+    "ru": "Четверть часа",
+    "ipa": "/œ̃ kaʁ dœʁ/",
+    "soundEn": "aⁿ kahr DUHR",
+    "soundRu": "эⁿ кар дё́р",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/quart-dheure.mp3",
+    "verified": false
+  },
+  {
+    "id": "rule-clock-hours",
+    "title": "What time is it? Il est … heures",
+    "rule": "Спросить: {{Quelle heure est-il ?|кэ-лё-рэ-ти́ль|который час?}} Ответ: {{il est|и-лэ́|сейчас}} + число + {{heures|ёр|часов}}. Перед {{heures|ёр|часов}} — связывание: {{deux heures|дё-зё́р|два часа}}. Час — {{une heure|ю-нё́р|час}}, женский род. Полдень и полночь — {{midi|ми-ди́|полдень}} и {{minuit|ми-нюи́|полночь}}, без {{heures|ёр|часов}}.",
+    "examples": [
+      {
+        "text": "Il est une heure",
+        "ipa": "/i.lɛ.ty.nœʁ/",
+        "soundRu": "и-лэ-тю-нё́р",
+        "en": "It's one o'clock",
+        "ru": "Час",
+        "audio": "audio/fr/words/il-est-une-heure.mp3"
+      },
+      {
+        "text": "Il est deux heures",
+        "ipa": "/i.lɛ dø.zœʁ/",
+        "soundRu": "и-лэ дё-зё́р",
+        "en": "It's two o'clock",
+        "ru": "Два часа",
+        "audio": "audio/fr/words/il-est-deux-heures.mp3"
+      },
+      {
+        "text": "Il est six heures",
+        "ipa": "/i.lɛ si.zœʁ/",
+        "soundRu": "и-лэ си-зё́р",
+        "en": "It's six o'clock",
+        "ru": "Шесть часов",
+        "audio": "audio/fr/words/il-est-six-heures.mp3"
+      },
+      {
+        "text": "Il est midi",
+        "ipa": "/i.lɛ mi.di/",
+        "soundRu": "и-лэ ми-ди́",
+        "en": "It's noon",
+        "ru": "Полдень",
+        "audio": "audio/fr/words/il-est-midi.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-clock-at",
+    "title": "At … o'clock: à … heures",
+    "rule": "«В три часа» — {{à|а}} + время: {{à trois heures|а труа-зё́р|в три часа}}. Спросить: {{À quelle heure ?|а кэ-лё́р|во сколько?}} Слушайте связывание: {{neuf heures|нё-вё́р|девять часов}} — {{f|ф}} звучит как «в».",
+    "examples": [
+      {
+        "text": "à trois heures",
+        "ipa": "/a tʁwa.zœʁ/",
+        "soundRu": "а труа-зё́р",
+        "en": "at three o'clock",
+        "ru": "в три часа",
+        "audio": "audio/fr/words/a-trois-heures.mp3"
+      },
+      {
+        "text": "à huit heures",
+        "ipa": "/a ɥi.tœʁ/",
+        "soundRu": "а юи-тё́р",
+        "en": "at eight o'clock",
+        "ru": "в восемь часов",
+        "audio": "audio/fr/words/a-huit-heures.mp3"
+      },
+      {
+        "text": "à neuf heures",
+        "ipa": "/a nœ.vœʁ/",
+        "soundRu": "а нё-вё́р",
+        "en": "at nine o'clock",
+        "ru": "в девять часов",
+        "audio": "audio/fr/words/a-neuf-heures.mp3"
+      },
+      {
+        "text": "à dix heures",
+        "ipa": "/a di.zœʁ/",
+        "soundRu": "а ди-зё́р",
+        "en": "at ten o'clock",
+        "ru": "в десять часов",
+        "audio": "audio/fr/words/a-dix-heures.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-clock-half-quarter",
+    "title": "Half and quarter: et demie, et quart, moins le quart",
+    "rule": "Половина — {{et demie|э дё-ми́|с половиной}}, четверть после — {{et quart|э ка́р|с четвертью}}, без четверти — {{moins le quart|муэⁿ лё ка́р|без четверти}} (к следующему часу). После {{midi|ми-ди́|полдень}} и {{minuit|ми-нюи́|полночь}} пишут {{demi|дё-ми́|половина}} без {{e|э}}.",
+    "examples": [
+      {
+        "text": "trois heures et demie",
+        "ipa": "/tʁwa.zœʁ e də.mi/",
+        "soundRu": "труа-зёр э дё-ми́",
+        "en": "3:30",
+        "ru": "половина четвёртого",
+        "audio": "audio/fr/words/trois-heures-et-demie.mp3"
+      },
+      {
+        "text": "trois heures et quart",
+        "ipa": "/tʁwa.zœʁ e kaʁ/",
+        "soundRu": "труа-зёр э ка́р",
+        "en": "3:15",
+        "ru": "четверть четвёртого",
+        "audio": "audio/fr/words/trois-heures-et-quart.mp3"
+      },
+      {
+        "text": "quatre heures moins le quart",
+        "ipa": "/ka.tʁœʁ mwɛ̃ lə kaʁ/",
+        "soundRu": "ка-трёр муэⁿ лё ка́р",
+        "en": "3:45",
+        "ru": "без четверти четыре",
+        "audio": "audio/fr/words/quatre-heures-moins-le-quart.mp3"
+      },
+      {
+        "text": "midi et demi",
+        "ipa": "/mi.di e də.mi/",
+        "soundRu": "ми-ди э дё-ми́",
+        "en": "12:30",
+        "ru": "половина первого",
+        "audio": "audio/fr/words/midi-et-demi.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-clock-minutes",
+    "title": "Minutes: after the hour, or moins",
+    "rule": "Минуты просто добавляют после часа: {{trois heures dix|труа-зёр ди́с|3:10}}. До следующего часа — {{moins|муэⁿ|минус}}: {{quatre heures moins dix|ка-трёр муэⁿ ди́с|без десяти четыре}}.",
+    "examples": [
+      {
+        "text": "trois heures dix",
+        "ipa": "/tʁwa.zœʁ dis/",
+        "soundRu": "труа-зёр ди́с",
+        "en": "3:10",
+        "ru": "три часа десять минут",
+        "audio": "audio/fr/words/trois-heures-dix.mp3"
+      },
+      {
+        "text": "quatre heures moins dix",
+        "ipa": "/ka.tʁœʁ mwɛ̃ dis/",
+        "soundRu": "ка-трёр муэⁿ ди́с",
+        "en": "3:50",
+        "ru": "без десяти четыре",
+        "audio": "audio/fr/words/quatre-heures-moins-dix.mp3"
+      },
+      {
+        "text": "sept heures vingt",
+        "ipa": "/sɛ.tœʁ vɛ̃/",
+        "soundRu": "сэ-тёр вэ́ⁿ",
+        "en": "7:20",
+        "ru": "семь двадцать",
+        "audio": "audio/fr/words/sept-heures-vingt.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-clock-24h",
+    "title": "Timetables: the 24-hour clock",
+    "rule": "На вокзале, в расписаниях и часто в разговоре время говорят по 24 часам: {{seize heures trente|сэ-зёр тра́ⁿт|16:30}}. Тогда без {{et demie|э дё-ми́|с половиной}} — просто минуты.",
+    "examples": [
+      {
+        "text": "seize heures trente",
+        "ipa": "/sɛ.zœʁ tʁɑ̃t/",
+        "soundRu": "сэ-зёр тра́ⁿт",
+        "en": "16:30",
+        "ru": "шестнадцать тридцать",
+        "audio": "audio/fr/words/seize-heures-trente.mp3"
+      },
+      {
+        "text": "vingt et une heures",
+        "ipa": "/vɛ̃.te.y.nœʁ/",
+        "soundRu": "вэⁿ-тэ-ю-нё́р",
+        "en": "21:00",
+        "ru": "двадцать один час",
+        "audio": "audio/fr/words/vingt-et-une-heures.mp3"
+      },
+      {
+        "text": "dix-huit heures quinze",
+        "ipa": "/di.zɥi.tœʁ kɛ̃z/",
+        "soundRu": "ди-зюи-тёр кэ́ⁿз",
+        "en": "18:15",
+        "ru": "восемнадцать пятнадцать",
+        "audio": "audio/fr/words/dix-huit-heures-quinze.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-clock-day-parts",
+    "title": "Morning, afternoon, evening",
+    "rule": "По 12 часам добавляют: {{du matin|дю ма-тэ́ⁿ|утра}}, {{de l'après-midi|дё ла-прэ-ми-ди́|дня}}, {{du soir|дю суа́р|вечера}}.",
+    "examples": [
+      {
+        "text": "huit heures du matin",
+        "ipa": "/ɥi.tœʁ dy ma.tɛ̃/",
+        "soundRu": "юи-тёр дю ма-тэ́ⁿ",
+        "en": "8 a.m.",
+        "ru": "восемь утра",
+        "audio": "audio/fr/words/huit-heures-du-matin.mp3"
+      },
+      {
+        "text": "trois heures de l'après-midi",
+        "ipa": "/tʁwa.zœʁ də la.pʁɛ.mi.di/",
+        "soundRu": "труа-зёр дё ла-прэ-ми-ди́",
+        "en": "3 p.m.",
+        "ru": "три часа дня",
+        "audio": "audio/fr/words/trois-heures-de-l-apres-midi.mp3"
+      },
+      {
+        "text": "neuf heures du soir",
+        "ipa": "/nœ.vœʁ dy swaʁ/",
+        "soundRu": "нё-вёр дю суа́р",
+        "en": "9 p.m.",
+        "ru": "девять вечера",
+        "audio": "audio/fr/words/neuf-heures-du-soir.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-dates",
+    "title": "Dates: le + number + month",
+    "rule": "Дата — {{le|лё|(артикль)}} + обычное число + месяц: {{le six décembre|лё си дэ-са́ⁿбр|6 декабря}}. Только первое число — порядковое: {{le premier mai|лё прё-мьэ мэ́|1 мая}}. Перед {{huit|юит|8}} и {{onze|оⁿз|11}} нет {{l'|л}}: {{le huit mai|лё юи мэ́|8 мая}}. Спросить: {{On est le combien ?|о-нэ лё коⁿ-бьэ́ⁿ|какое сегодня число?}}",
+    "examples": [
+      {
+        "text": "le premier janvier",
+        "ipa": "/lə pʁə.mje ʒɑ̃.vje/",
+        "soundRu": "лё прё-мьэ жаⁿ-вьэ́",
+        "en": "1 January",
+        "ru": "1 января",
+        "audio": "audio/fr/words/le-premier-janvier.mp3"
+      },
+      {
+        "text": "le quatorze juillet",
+        "ipa": "/lə ka.tɔʁz ʒɥi.jɛ/",
+        "soundRu": "лё ка-торз жюи-йэ́",
+        "en": "14 July (Bastille Day)",
+        "ru": "14 июля (национальный праздник)",
+        "audio": "audio/fr/words/le-quatorze-juillet.mp3"
+      },
+      {
+        "text": "le huit mai",
+        "ipa": "/lə ɥi mɛ/",
+        "soundRu": "лё юи мэ́",
+        "en": "8 May (Victory in Europe Day)",
+        "ru": "8 мая (День победы)",
+        "audio": "audio/fr/words/le-huit-mai.mp3"
+      },
+      {
+        "text": "le vingt-cinq décembre",
+        "ipa": "/lə vɛ̃t.sɛ̃k de.sɑ̃bʁ/",
+        "soundRu": "лё вэⁿт-сэⁿк дэ-са́ⁿбр",
+        "en": "25 December (Christmas)",
+        "ru": "25 декабря (Рождество)",
+        "audio": "audio/fr/words/le-vingt-cinq-decembre.mp3"
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-on-a-day",
+    "title": "On Monday, in May",
+    "rule": "«В понедельник» — без предлога: {{lundi|лэⁿ-ди́|в понедельник}}. С артиклем — «каждый»: {{le lundi|лё лэⁿ-ди́|по понедельникам}}. Месяцы и годы — с {{en|аⁿ|в}}: {{en mai|аⁿ мэ́|в мае}}, {{en deux mille vingt-six|аⁿ дё миль вэⁿт-си́с|в 2026 году}}.",
+    "examples": [
+      {
+        "text": "lundi",
+        "ipa": "/lɛ̃.di/",
+        "soundRu": "лэⁿ-ди́",
+        "en": "on Monday",
+        "ru": "в понедельник",
+        "audio": "audio/fr/words/lundi.mp3"
+      },
+      {
+        "text": "le lundi",
+        "ipa": "/lə lɛ̃.di/",
+        "soundRu": "лё лэⁿ-ди́",
+        "en": "on Mondays",
+        "ru": "по понедельникам",
+        "audio": "audio/fr/words/le-lundi.mp3"
+      },
+      {
+        "text": "en mai",
+        "ipa": "/ɑ̃ mɛ/",
+        "soundRu": "аⁿ мэ́",
+        "en": "in May",
+        "ru": "в мае",
+        "audio": "audio/fr/words/en-mai.mp3"
+      },
+      {
+        "text": "en janvier",
+        "ipa": "/ɑ̃ ʒɑ̃.vje/",
+        "soundRu": "аⁿ жаⁿ-вьэ́",
+        "en": "in January",
+        "ru": "в январе",
+        "audio": "audio/fr/words/en-janvier.mp3"
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
   }
 ]

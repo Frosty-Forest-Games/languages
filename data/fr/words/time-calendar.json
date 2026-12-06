@@ -1,0 +1,367 @@
+[
+  {
+    "id": "lundi",
+    "text": "lundi",
+    "gender": "m",
+    "en": "Monday",
+    "ru": "Понедельник",
+    "ipa": "/lɛ̃.di/",
+    "soundEn": "laⁿ-DEE",
+    "soundRu": "лэⁿ-ди́",
+    "context": "«В понедельник» — просто {{lundi|лэⁿ-ди́|в понедельник}}, без предлога. {{le lundi|лё лэⁿ-ди́|по понедельникам}} — каждый понедельник. Дни недели пишут с маленькой буквы.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/fr/words/lundi.mp3",
+    "verified": false
+  },
+  {
+    "id": "mardi",
+    "text": "mardi",
+    "gender": "m",
+    "en": "Tuesday",
+    "ru": "Вторник",
+    "ipa": "/maʁ.di/",
+    "soundEn": "mahr-DEE",
+    "soundRu": "мар-ди́",
+    "context": "День Марса, {{Mars|марс|Марс}}. {{Mardi gras|мар-ди гра́|Масленица}} — «жирный вторник».",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/fr/words/mardi.mp3",
+    "verified": false
+  },
+  {
+    "id": "mercredi",
+    "text": "mercredi",
+    "gender": "m",
+    "en": "Wednesday",
+    "ru": "Среда",
+    "ipa": "/mɛʁ.kʁə.di/",
+    "soundEn": "mehr-kruh-DEE",
+    "soundRu": "мэр-крё-ди́",
+    "context": "День Меркурия.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/fr/words/mercredi.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeudi",
+    "text": "jeudi",
+    "gender": "m",
+    "en": "Thursday",
+    "ru": "Четверг",
+    "ipa": "/ʒø.di/",
+    "soundEn": "zhuh-DEE",
+    "soundRu": "жё-ди́",
+    "context": "День Юпитера.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/fr/words/jeudi.mp3",
+    "verified": false
+  },
+  {
+    "id": "vendredi",
+    "text": "vendredi",
+    "gender": "m",
+    "en": "Friday",
+    "ru": "Пятница",
+    "ipa": "/vɑ̃.dʁə.di/",
+    "soundEn": "vahⁿ-druh-DEE",
+    "soundRu": "ваⁿ-дрё-ди́",
+    "context": "День Венеры. Мужского рода, в отличие от русского.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/fr/words/vendredi.mp3",
+    "verified": false
+  },
+  {
+    "id": "samedi",
+    "text": "samedi",
+    "gender": "m",
+    "en": "Saturday",
+    "ru": "Суббота",
+    "ipa": "/sam.di/",
+    "soundEn": "sahm-DEE",
+    "soundRu": "сам-ди́",
+    "context": "{{e|э}} в середине выпадает: «сам-ди».",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/fr/words/samedi.mp3",
+    "verified": false
+  },
+  {
+    "id": "dimanche",
+    "text": "dimanche",
+    "gender": "m",
+    "en": "Sunday",
+    "ru": "Воскресенье",
+    "ipa": "/di.mɑ̃ʃ/",
+    "soundEn": "dee-MAHⁿSH",
+    "soundRu": "ди-ма́ⁿш",
+    "context": "{{Le dimanche|лё ди-ма́ⁿш|по воскресеньям}} многие магазины закрыты.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/fr/words/dimanche.mp3",
+    "verified": false
+  },
+  {
+    "id": "janvier",
+    "text": "janvier",
+    "gender": "m",
+    "en": "January",
+    "ru": "Январь",
+    "ipa": "/ʒɑ̃.vje/",
+    "soundEn": "zhahⁿ-VYAY",
+    "soundRu": "жаⁿ-вьэ́",
+    "context": "«В январе» — {{en janvier|аⁿ жаⁿ-вьэ́|в январе}}. Месяцы пишут с маленькой буквы.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/janvier.mp3",
+    "verified": false
+  },
+  {
+    "id": "fevrier",
+    "text": "février",
+    "gender": "m",
+    "en": "February",
+    "ru": "Февраль",
+    "ipa": "/fe.vʁi.je/",
+    "soundEn": "fay-vree-YAY",
+    "soundRu": "фэ-ври-йэ́",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/fevrier.mp3",
+    "verified": false
+  },
+  {
+    "id": "mars",
+    "text": "mars",
+    "gender": "m",
+    "en": "March",
+    "ru": "Март",
+    "ipa": "/maʁs/",
+    "soundEn": "mahrs",
+    "soundRu": "марс",
+    "context": "{{s|с}} на конце читается.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/mars.mp3",
+    "verified": false
+  },
+  {
+    "id": "avril",
+    "text": "avril",
+    "gender": "m",
+    "en": "April",
+    "ru": "Апрель",
+    "ipa": "/a.vʁil/",
+    "soundEn": "ah-VREEL",
+    "soundRu": "а-ври́ль",
+    "context": "{{le premier avril|лё прё-мьэ-ра-ври́ль|1 апреля}}: шутки и бумажные рыбки на спине — {{poisson d'avril|пуа-соⁿ да-ври́ль|первоапрельская шутка}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/avril.mp3",
+    "verified": false
+  },
+  {
+    "id": "mai",
+    "text": "mai",
+    "gender": "m",
+    "en": "May",
+    "ru": "Май",
+    "ipa": "/mɛ/",
+    "soundEn": "meh",
+    "soundRu": "мэ",
+    "context": "{{le premier mai|лё прё-мьэ мэ́|1 мая}} — праздник труда, дарят ландыши.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/mai.mp3",
+    "verified": false
+  },
+  {
+    "id": "juin",
+    "text": "juin",
+    "gender": "m",
+    "en": "June",
+    "ru": "Июнь",
+    "ipa": "/ʒɥɛ̃/",
+    "soundEn": "zhwaⁿ",
+    "soundRu": "жюэⁿ",
+    "context": "Не путайте {{juin|жюэⁿ|июнь}} и {{juillet|жюи-йэ́|июль}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/juin.mp3",
+    "verified": false
+  },
+  {
+    "id": "juillet",
+    "text": "juillet",
+    "gender": "m",
+    "en": "July",
+    "ru": "Июль",
+    "ipa": "/ʒɥi.jɛ/",
+    "soundEn": "zhwee-YEH",
+    "soundRu": "жюи-йэ́",
+    "context": "{{le quatorze juillet|лё ка-торз жюи-йэ́|14 июля}} — национальный праздник Франции.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/juillet.mp3",
+    "verified": false
+  },
+  {
+    "id": "aout",
+    "text": "août",
+    "gender": "m",
+    "en": "August",
+    "ru": "Август",
+    "ipa": "/ut/",
+    "soundEn": "oot",
+    "soundRu": "ут",
+    "context": "Чаще говорят «ут», иногда «у». В августе многие французы в отпуске, и часть магазинов закрыта.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/aout.mp3",
+    "verified": false,
+    "doubt": "«ут» или «у» — оба произношения встречаются; проверить, что чаще."
+  },
+  {
+    "id": "septembre",
+    "text": "septembre",
+    "gender": "m",
+    "en": "September",
+    "ru": "Сентябрь",
+    "ipa": "/sɛp.tɑ̃bʁ/",
+    "soundEn": "sep-TAHⁿBR",
+    "soundRu": "сэп-та́ⁿбр",
+    "context": "{{p|п}} читается.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/septembre.mp3",
+    "verified": false
+  },
+  {
+    "id": "octobre",
+    "text": "octobre",
+    "gender": "m",
+    "en": "October",
+    "ru": "Октябрь",
+    "ipa": "/ɔk.tɔbʁ/",
+    "soundEn": "ok-TOBR",
+    "soundRu": "ок-то́бр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/octobre.mp3",
+    "verified": false
+  },
+  {
+    "id": "novembre",
+    "text": "novembre",
+    "gender": "m",
+    "en": "November",
+    "ru": "Ноябрь",
+    "ipa": "/nɔ.vɑ̃bʁ/",
+    "soundEn": "noh-VAHⁿBR",
+    "soundRu": "но-ва́ⁿбр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/novembre.mp3",
+    "verified": false
+  },
+  {
+    "id": "decembre",
+    "text": "décembre",
+    "gender": "m",
+    "en": "December",
+    "ru": "Декабрь",
+    "ipa": "/de.sɑ̃bʁ/",
+    "soundEn": "day-SAHⁿBR",
+    "soundRu": "дэ-са́ⁿбр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/fr/words/decembre.mp3",
+    "verified": false
+  },
+  {
+    "id": "printemps",
+    "text": "le printemps",
+    "gender": "m",
+    "en": "Spring",
+    "ru": "Весна",
+    "ipa": "/lə pʁɛ̃.tɑ̃/",
+    "soundEn": "luh praⁿ-TAHⁿ",
+    "soundRu": "лё прэⁿ-та́ⁿ",
+    "context": "«Весной» — {{au printemps|о прэⁿ-та́ⁿ|весной}}: единственный сезон с {{au|о}}, остальные с {{en|аⁿ}}.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/fr/words/printemps.mp3",
+    "verified": false
+  },
+  {
+    "id": "ete",
+    "text": "l'été",
+    "gender": "m",
+    "en": "Summer",
+    "ru": "Лето",
+    "ipa": "/le.te/",
+    "soundEn": "lay-TAY",
+    "soundRu": "лэ-тэ́",
+    "context": "«Летом» — {{en été|аⁿ-нэ-тэ́|летом}}.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/fr/words/ete.mp3",
+    "verified": false
+  },
+  {
+    "id": "automne",
+    "text": "l'automne",
+    "gender": "m",
+    "en": "Autumn",
+    "ru": "Осень",
+    "ipa": "/lo.tɔn/",
+    "soundEn": "loh-TON",
+    "soundRu": "ло-то́н",
+    "context": "{{m|м}} не читается. «Осенью» — {{en automne|аⁿ-но-то́н|осенью}}.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/fr/words/automne.mp3",
+    "verified": false
+  },
+  {
+    "id": "hiver",
+    "text": "l'hiver",
+    "gender": "m",
+    "en": "Winter",
+    "ru": "Зима",
+    "ipa": "/li.vɛʁ/",
+    "soundEn": "lee-VEHR",
+    "soundRu": "ли-вэ́р",
+    "context": "«Зимой» — {{en hiver|аⁿ-ни-вэ́р|зимой}}.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/fr/words/hiver.mp3",
+    "verified": false
+  }
+]
