@@ -292,6 +292,30 @@ Categories are defined in each language's config file, so adding one later is ea
   into the folder.
 - If an audio file is missing, hide the button. Never show a broken button.
 
+### How it works (decided in Phase 6)
+
+- **Commands:** `npm run audio` makes what's missing or changed; `npm run audio -- --dry` only lists
+  it and counts the characters; `--lang ka`, `--limit 5` and `--voice female` narrow it down.
+- **`.env` settings:** `AUDIO_PROVIDER` (`azure`, default, or `elevenlabs`), `AZURE_SPEECH_KEY`,
+  `AZURE_SPEECH_REGION`, `AUDIO_RATE` (default `-10%`, slightly slow for learners). ElevenLabs needs
+  `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_FEMALE` and `ELEVENLABS_VOICE_MALE`. **The ElevenLabs path
+  has not been tried yet.**
+- **Two voices:** every item gets `<name>.mp3` (female, the path written in the data) and
+  `<name>.male.mp3`. The app plays the male file when Settings → Voice is Male, and falls back to the
+  female file if there is no male one.
+- **What is said:** a card's `text` (Spanish: the variant's text, in the variant's voice; English: the
+  voice of the card's `region`, else the first accent). Reading-card examples say their own `text`.
+  An optional **`say`** field on any card or example overrides it; ` | ` inside `say` is a short pause.
+  Number practice cards have no audio.
+- **Georgian letters** say the letter's name, a pause, then the example word (`"say": "ბან | ბოდიში"`).
+  A TTS voice can't reliably say a consonant sound on its own, so the sound is heard in the word.
+  A human recording of the bare sound can replace the file.
+- **`audio/manifest.json`** (committed) remembers, for each file, what was asked for and a fingerprint
+  of the file. A file whose text, voice or speed changed is made again. A file that isn't the one
+  the script made (a human recording dropped in) is left alone for good; delete it to get TTS back.
+- If the service says "too many requests", the script waits and tries again, so the free tier's
+  speed limit doesn't matter. Stopping halfway loses nothing; run it again to continue.
+
 ---
 
 ## 9. Content accuracy

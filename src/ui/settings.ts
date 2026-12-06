@@ -89,7 +89,7 @@ export function settingsScreen(ctx: Ctx, back: string, applyTheme: () => void): 
     h('h2', { class: 'section-title' }, 'All languages'),
     group(
       row('Theme', segmented([{ value: 'auto', label: 'Auto' }, { value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }], g.theme, (v) => { setG({ theme: v }); applyTheme(); })),
-      toggle('Play audio automatically', g.autoplay, (v) => setG({ autoplay: v }), 'Audio files come in a later phase. Until then there is no audio button.'),
+      toggle('Play audio automatically', g.autoplay, (v) => setG({ autoplay: v }), 'Plays the card as it appears in Learn mode, and after Reveal or an answer.'),
       row('Voice', segmented([{ value: 'female', label: 'Female' }, { value: 'male', label: 'Male' }], g.voice, (v) => setG({ voice: v }))),
       row('Questions per quiz', segmented([5, 10, 15, 20].map((n) => ({ value: n, label: String(n) })), g.roundLength, (v) => setG({ roundLength: v })))),
 

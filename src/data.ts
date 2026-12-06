@@ -2,6 +2,7 @@
 import type { Card, CategoryDef, LangCode, LangConfig, SectionConfig, SectionId } from './types';
 import sharedCategories from '../data/_shared/categories.json';
 import { PRACTICE_DECK, practiceCards, type NumberParts } from './numbers';
+import { getGeneral } from './storage';
 
 // Configs are small and needed at start-up (language switcher), so they load right away.
 const configFiles = import.meta.glob<LangConfig>('../data/*/config.json', { eager: true, import: 'default' });
@@ -105,8 +106,17 @@ export function loadLanguage(code: LangCode): Promise<LangData> {
   return p;
 }
 
-/** URL of an audio file, or undefined when the file doesn't exist (then the button is hidden). */
+/**
+ * URL of an audio file, or undefined when the file doesn't exist (then the button is hidden).
+ * The data names the female-voice file (x.mp3); with the male voice chosen in Settings, x.male.mp3
+ * is played when it exists.
+ */
 export function audioUrl(path: string | undefined): string | undefined {
   if (!path) return undefined;
-  return audioFiles[`../${path.replace(/^\/+/, '')}`];
+  const file = `../${path.replace(/^\/+/, '')}`;
+  if (getGeneral().voice === 'male') {
+    const male = audioFiles[file.replace(/\.mp3$/, '.male.mp3')];
+    if (male) return male;
+  }
+  return audioFiles[file];
 }
