@@ -81,7 +81,59 @@ export interface FrenchParts {
   money: { sign: string; decimal: string; major: { one: FrenchPiece; many: FrenchPiece }; minor: { one: FrenchPiece; many: FrenchPiece } };
 }
 
-export type NumberParts = GeorgianParts | PolishParts | FrenchParts;
+/** A Spanish number word: the same spelling everywhere, a different sound in each regional variant. */
+export interface SpanishPiece {
+  text: string;
+  ru: string;
+  en?: string;
+  /** How it sounds in each variant (es, mx, car, and, rio, cl), stress marked, as on the cards. */
+  sounds: Record<string, NumberSound>;
+}
+
+/** How prices are written and said in one variant. */
+export interface SpanishMoney {
+  /** "€" after the amount (2,50 €) or "$" before it ($2.50). */
+  sign: string;
+  signBefore?: boolean;
+  /** Decimal mark: "," (3,5) or "." (3.5). */
+  decimal: string;
+  /** Thousands mark in a price: "." ($2.500) or "," ($2,500). */
+  group: string;
+  major: { one: SpanishPiece; many: SpanishPiece };
+  /** The small coins, when the country still uses them. */
+  minor?: { one: SpanishPiece; many: SpanishPiece };
+  /** "con" between the two: dos euros con cincuenta. */
+  and?: SpanishPiece;
+  /** Say the small-coin word after a whole amount too: dos pesos con cincuenta centavos (but dos euros con cincuenta). */
+  minorAfterMajor?: boolean;
+  /**
+   * Where small coins aren't used and prices run into thousands (Colombia, Argentina, Chile), a
+   * practice price of 2,50 becomes $2.500: major × scale + minor × scale / 100.
+   */
+  scale?: number;
+}
+
+export interface SpanishParts {
+  system: 'spanish';
+  /** 0 to 29: up to veintinueve every number is one word. */
+  units: SpanishPiece[];
+  /** 1 and 21 before a noun or "mil": un, veintiún (un euro, veintiún mil). */
+  un: SpanishPiece;
+  veintiun: SpanishPiece;
+  /** 30, 40… 90. */
+  tens: Record<string, SpanishPiece>;
+  /** "y" between tens and units from 31 on: treinta y uno. */
+  and: SpanishPiece;
+  /** cien: exactly 100 (and cien mil). */
+  hundred: SpanishPiece;
+  /** 100 = ciento (in 101–199), 200 doscientos … 900 novecientos. */
+  hundreds: Record<string, SpanishPiece>;
+  thousand: SpanishPiece;
+  /** Money per variant. */
+  money: Record<string, SpanishMoney>;
+}
+
+export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts;
 
 /** One piece of a built number, as it is said, with what it stands for. */
 interface Part {
@@ -98,6 +150,18 @@ export interface BuiltNumber {
   soundEn: string;
   soundRu: string;
   breakdown: TextWithMeaning[];
+  /** Spanish: the same number in each regional variant (prices also differ in wording). */
+  variants?: Record<string, VariantNumber>;
+}
+
+export interface VariantNumber {
+  text: string;
+  ipa: string;
+  soundEn: string;
+  soundRu: string;
+  breakdown: TextWithMeaning[];
+  /** How the amount is written there (prices only): 2,50 € or $2.50. */
+  label?: string;
 }
 
 // ---------- Georgian: counting in twenties ----------
@@ -268,6 +332,103 @@ export function frenchFormula(n: number): string {
   return `${n} = ${terms.join(' + ')}`;
 }
 
+// ---------- Spanish: one word up to 29, then "y"; un/veintiún before mil and nouns ----------
+
+interface SpanishPart {
+  piece: SpanishPiece;
+  label: string;
+}
+
+/** `short`: the number stands before a noun or "mil", so 1 and 21 lose their ending (un, veintiún, treinta y un). */
+function spanish(n: number, p: SpanishParts, short = false): SpanishPart[] {
+  if (!Number.isInteger(n) || n < 0 || n >= 1_000_000) throw new RangeError(`Can't build ${n}`);
+  const unit = (k: number): SpanishPart => ({ piece: short && k === 1 ? p.un : short && k === 21 ? p.veintiun : p.units[k], label: String(k) });
+  if (n < 30) return [unit(n)];
+  if (n < 100) {
+    const t = Math.floor(n / 10) * 10;
+    const r = n % 10;
+    const tens: SpanishPart = { piece: p.tens[t], label: String(t) };
+    return r ? [tens, { piece: p.and, label: p.and.en ?? '+' }, unit(r)] : [tens];
+  }
+  if (n < 1000) {
+    if (n === 100) return [{ piece: p.hundred, label: '100' }];
+    const hd = Math.floor(n / 100) * 100;
+    const r = n % 100;
+    return [{ piece: p.hundreds[hd], label: String(hd) }, ...(r ? spanish(r, p, short) : [])];
+  }
+  const k = Math.floor(n / 1000);
+  const r = n % 1000;
+  const mil: SpanishPart = { piece: p.thousand, label: k === 1 ? '1000' : '× 1000' };
+  const head = k === 1 ? [mil] : [...spanish(k, p, true), mil];
+  return r ? [...head, ...spanish(r, p, short)] : head;
+}
+
+const IPA_STOPS: Record<string, string> = { b: 'β', d: 'ð', ɡ: 'ɣ' };
+
+/** b, d, g stay hard after a pause or a nasal (and d after l); after anything else they soften: treinta y dos = …i ˈðos. */
+function softenStart(ipa: string, before: string): string {
+  const m = /^(ˈ?)([bdɡ])/.exec(ipa);
+  if (!m || !before) return ipa;
+  const last = before.replace(/[ˈ.]/g, '').slice(-1);
+  if ('mnɲŋ'.includes(last) || (m[2] === 'd' && last === 'l')) return ipa;
+  return m[1] + IPA_STOPS[m[2]] + ipa.slice(m[0].length);
+}
+
+function assembleSpanish(parts: SpanishPart[], variants: string[]): BuiltNumber {
+  const text = parts.map((x) => x.piece.text).join(' ');
+  const out: Record<string, VariantNumber> = {};
+  for (const v of variants) {
+    const ipa: string[] = [];
+    for (const part of parts) {
+      const sound = part.piece.sounds[v];
+      ipa.push(softenStart(sound.ipa, ipa[ipa.length - 1] ?? ''));
+    }
+    out[v] = {
+      text,
+      ipa: `/${ipa.join(' ')}/`,
+      soundEn: parts.map((x) => x.piece.sounds[v].soundEn).join(' '),
+      soundRu: parts.map((x) => x.piece.sounds[v].soundRu).join(' '),
+      breakdown: parts.map((x) => ({ text: x.piece.text, soundRu: x.piece.sounds[v].soundRu, en: x.label, ru: x.piece.ru })),
+    };
+  }
+  const first = out[variants[0]];
+  return { text: first.text, ipa: first.ipa, soundEn: first.soundEn, soundRu: first.soundRu, breakdown: first.breakdown, variants: out };
+}
+
+const spanishVariants = (p: SpanishParts) => Object.keys(p.units[0].sounds);
+
+/** A Spanish price in each variant: dos euros con cincuenta, dos pesos con cincuenta centavos, dos mil quinientos pesos. */
+function spanishPrice(major: number, minor: number, p: SpanishParts): BuiltNumber {
+  const vs = spanishVariants(p);
+  const built: Record<string, VariantNumber> = {};
+  for (const v of vs) {
+    const m = p.money[v];
+    const coin = (forms: { one: SpanishPiece; many: SpanishPiece }, n: number): SpanishPart => {
+      const piece = n === 1 ? forms.one : forms.many;
+      return { piece, label: piece.en ?? '' };
+    };
+    let list: SpanishPart[] = [];
+    let label: string;
+    if (m.scale || !m.minor) {
+      const scale = m.scale ?? 1;
+      const amount = major * scale + Math.round((minor * scale) / 100);
+      list = [...spanish(amount, p, true), coin(m.major, amount)];
+      const digits = amount >= 1000 ? `${Math.floor(amount / 1000)}${m.group}${String(amount % 1000).padStart(3, '0')}` : String(amount);
+      label = m.signBefore ? `${m.sign}${digits}` : `${digits} ${m.sign}`;
+    } else {
+      if (major) list.push(...spanish(major, p, true), coin(m.major, major));
+      if (major && minor && m.and) list.push({ piece: m.and, label: m.and.en ?? '+' });
+      const coinWord = !major || m.minorAfterMajor; // dos euros con cincuenta: no coin word, so "con uno", not "con un"
+      if (minor) list.push(...spanish(minor, p, coinWord), ...(coinWord ? [coin(m.minor, minor)] : []));
+      const digits = `${major}${m.decimal}${String(minor).padStart(2, '0')}`;
+      label = m.signBefore ? `${m.sign}${digits}` : `${digits} ${m.sign}`;
+    }
+    built[v] = { ...assembleSpanish(list, [v]).variants![v], label };
+  }
+  const first = built[vs[0]];
+  return { text: first.text, ipa: first.ipa, soundEn: first.soundEn, soundRu: first.soundRu, breakdown: first.breakdown, variants: built };
+}
+
 // ---------- Putting the pieces together ----------
 
 const RU_VOWELS = /[аэиоуыеёюя]/i;
@@ -307,6 +468,7 @@ function assemble(parts: Part[], addStress: boolean): BuiltNumber {
 }
 
 export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
+  if (parts.system === 'spanish') return assembleSpanish(spanish(n, parts), spanishVariants(parts));
   if (parts.system === 'french') return assembleFrench(french(n, parts));
   if (parts.system === 'polish') return assemble(polish(n, parts), false);
   return assemble(georgian(n, parts), true);
@@ -317,6 +479,7 @@ export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
  * out; under 1, only the small coins.
  */
 export function buildPrice(major: number, minor: number, parts: NumberParts): BuiltNumber {
+  if (parts.system === 'spanish') return spanishPrice(major, minor, parts);
   const list: Part[] = [];
   if (parts.system === 'french') {
     // deux euros cinquante; under one euro: cinquante centimes
@@ -373,7 +536,7 @@ export function formula(n: number): string {
 const grouped = (n: number) => (n >= 10_000 ? n.toLocaleString('en-US') : String(n));
 
 function practiceCard(lang: LangCode, id: string, label: string, built: BuiltNumber, context?: string): WordCard {
-  return {
+  const card: WordCard = {
     id,
     kind: 'word',
     lang,
@@ -390,6 +553,13 @@ function practiceCard(lang: LangCode, id: string, label: string, built: BuiltNum
     verified: false,
     generated: true,
   };
+  if (built.variants) {
+    card.variants = Object.fromEntries(Object.entries(built.variants).map(([v, b]) => [
+      v,
+      { text: b.text, ipa: b.ipa, soundEn: b.soundEn, soundRu: b.soundRu, breakdown: b.breakdown, ...(b.label ? { en: b.label } : {}) },
+    ]));
+  }
+  return card;
 }
 
 /**
@@ -420,14 +590,21 @@ export function practiceCards(parts: NumberParts, lang: LangCode, seed: number, 
       const id = `practice-price-${major}-${minor}`;
       if (seen.has(id)) continue;
       seen.add(id);
-      const decimal = parts.system === 'georgian' ? '.' : parts.money.decimal;
-      cards.push(practiceCard(lang, id, `${major}${decimal}${String(minor).padStart(2, '0')} ${parts.money.sign}`, buildPrice(major, minor, parts)));
+      const built = buildPrice(major, minor, parts);
+      const label = parts.system === 'spanish'
+        ? built.variants![Object.keys(built.variants!)[0]].label!
+        : `${major}${parts.system === 'georgian' ? '.' : parts.money.decimal}${String(minor).padStart(2, '0')} ${parts.money.sign}`;
+      cards.push(practiceCard(lang, id, label, built));
     } else {
       const id = `practice-${v}`;
       if (seen.has(id)) continue;
       seen.add(id);
       const context = (parts.system === 'georgian' ? formula(v) : parts.system === 'french' ? frenchFormula(v) : '') || undefined;
-      cards.push(practiceCard(lang, id, grouped(v), buildNumber(v, parts), context));
+      const card = practiceCard(lang, id, grouped(v), buildNumber(v, parts), context);
+      // Spanish thousands: 12.345 in Spain and the south, 12,345 in Mexico and the Caribbean.
+      if (parts.system === 'spanish' && v >= 10_000 && card.variants)
+        for (const [code, data] of Object.entries(card.variants)) data.en = grouped(v).replace(',', parts.money[code]?.group ?? ',');
+      cards.push(card);
     }
   }
   return cards;

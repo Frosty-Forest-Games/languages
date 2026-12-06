@@ -1,0 +1,844 @@
+[
+  {
+    "id": "rule-16-29",
+    "title": "16 to 29: one word",
+    "rule": "От 16 до 29 число пишется одним словом: {{dieciséis|дье-си-сэ́йс|16}}, {{diecinueve|дье-си-нуэ́-бэ|19}}, {{veintiuno|бэйн-тью́-но|21}}, {{veintitrés|бэйн-ти-трэ́с|23}}. Буквально «десять-и-шесть», «двадцать-и-три». Слова на {{-s|с}} с ударением на конце пишутся со знаком: {{veintidós|бэйн-ти-до́с|22}}, {{veintiséis|бэйн-ти-сэ́йс|26}}.",
+    "examples": [
+      {
+        "text": "dieciséis",
+        "ipa": "/dje.siˈsejs/",
+        "soundRu": "дье-си-сэ́йс",
+        "en": "16",
+        "ru": "шестнадцать",
+        "variants": {
+          "es": {
+            "ipa": "/dje.θiˈsejs/",
+            "soundRu": "дье-θи-сэ́йс"
+          },
+          "car": {
+            "ipa": "/dje.siˈsejh/",
+            "soundRu": "дье-си-сэ́йх"
+          },
+          "cl": {
+            "ipa": "/dje.siˈsejh/",
+            "soundRu": "дье-си-сэ́йх"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/dieciseis.es.mp3",
+          "mx": "audio/es/words/dieciseis.mx.mp3",
+          "car": "audio/es/words/dieciseis.car.mp3",
+          "and": "audio/es/words/dieciseis.and.mp3",
+          "rio": "audio/es/words/dieciseis.rio.mp3",
+          "cl": "audio/es/words/dieciseis.cl.mp3"
+        }
+      },
+      {
+        "text": "veintiuno",
+        "ipa": "/bejnˈtju.no/",
+        "soundRu": "бэйн-тью́-но",
+        "en": "21",
+        "ru": "двадцать один",
+        "audio": {
+          "es": "audio/es/words/veintiuno.es.mp3",
+          "mx": "audio/es/words/veintiuno.mx.mp3",
+          "car": "audio/es/words/veintiuno.car.mp3",
+          "and": "audio/es/words/veintiuno.and.mp3",
+          "rio": "audio/es/words/veintiuno.rio.mp3",
+          "cl": "audio/es/words/veintiuno.cl.mp3"
+        }
+      },
+      {
+        "text": "veintitrés",
+        "ipa": "/bejn.tiˈtɾes/",
+        "soundRu": "бэйн-ти-трэ́с",
+        "en": "23",
+        "ru": "двадцать три",
+        "variants": {
+          "car": {
+            "ipa": "/bejn.tiˈtɾeh/",
+            "soundRu": "бэйн-ти-трэ́х"
+          },
+          "cl": {
+            "ipa": "/bejn.tiˈtɾeh/",
+            "soundRu": "бэйн-ти-трэ́х"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/veintitres.es.mp3",
+          "mx": "audio/es/words/veintitres.mx.mp3",
+          "car": "audio/es/words/veintitres.car.mp3",
+          "and": "audio/es/words/veintitres.and.mp3",
+          "rio": "audio/es/words/veintitres.rio.mp3",
+          "cl": "audio/es/words/veintitres.cl.mp3"
+        }
+      },
+      {
+        "text": "veintiséis",
+        "ipa": "/bejn.tiˈsejs/",
+        "soundRu": "бэйн-ти-сэ́йс",
+        "en": "26",
+        "ru": "двадцать шесть",
+        "variants": {
+          "car": {
+            "ipa": "/bejn.tiˈsejh/",
+            "soundRu": "бэйн-ти-сэ́йх"
+          },
+          "cl": {
+            "ipa": "/bejn.tiˈsejh/",
+            "soundRu": "бэйн-ти-сэ́йх"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/veintiseis.es.mp3",
+          "mx": "audio/es/words/veintiseis.mx.mp3",
+          "car": "audio/es/words/veintiseis.car.mp3",
+          "and": "audio/es/words/veintiseis.and.mp3",
+          "rio": "audio/es/words/veintiseis.rio.mp3",
+          "cl": "audio/es/words/veintiseis.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-y",
+    "title": "From 31: tens + y + units",
+    "rule": "С 31 до 99 — три слова: десятки, {{y|и|и}}, единицы: {{treinta y uno|трэ́йн-та и у́-но|31}}, {{cuarenta y cinco|куа-рэ́н-та и си́н-ко|45}}, {{noventa y nueve|но-бэ́н-та и нуэ́-бэ|99}}. {{y|и|и}} ставится только здесь, после сотен и тысяч его нет: {{ciento cinco|сье́н-то си́н-ко|105}}.",
+    "examples": [
+      {
+        "text": "treinta y uno",
+        "ipa": "/ˈtɾejn.ta i ˈu.no/",
+        "soundRu": "трэ́йн-та и у́-но",
+        "en": "31",
+        "ru": "тридцать один",
+        "audio": {
+          "es": "audio/es/words/treinta-y-uno.es.mp3",
+          "mx": "audio/es/words/treinta-y-uno.mx.mp3",
+          "car": "audio/es/words/treinta-y-uno.car.mp3",
+          "and": "audio/es/words/treinta-y-uno.and.mp3",
+          "rio": "audio/es/words/treinta-y-uno.rio.mp3",
+          "cl": "audio/es/words/treinta-y-uno.cl.mp3"
+        }
+      },
+      {
+        "text": "cuarenta y cinco",
+        "ipa": "/kwaˈɾen.ta i ˈsiŋ.ko/",
+        "soundRu": "куа-рэ́н-та и си́н-ко",
+        "en": "45",
+        "ru": "сорок пять",
+        "variants": {
+          "es": {
+            "ipa": "/kwaˈɾen.ta i ˈθiŋ.ko/",
+            "soundRu": "куа-рэ́н-та и θи́н-ко"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/cuarenta-y-cinco.es.mp3",
+          "mx": "audio/es/words/cuarenta-y-cinco.mx.mp3",
+          "car": "audio/es/words/cuarenta-y-cinco.car.mp3",
+          "and": "audio/es/words/cuarenta-y-cinco.and.mp3",
+          "rio": "audio/es/words/cuarenta-y-cinco.rio.mp3",
+          "cl": "audio/es/words/cuarenta-y-cinco.cl.mp3"
+        }
+      },
+      {
+        "text": "noventa y nueve",
+        "ipa": "/noˈβen.ta i ˈnwe.βe/",
+        "soundRu": "но-бэ́н-та и нуэ́-бэ",
+        "en": "99",
+        "ru": "девяносто девять",
+        "audio": {
+          "es": "audio/es/words/noventa-y-nueve.es.mp3",
+          "mx": "audio/es/words/noventa-y-nueve.mx.mp3",
+          "car": "audio/es/words/noventa-y-nueve.car.mp3",
+          "and": "audio/es/words/noventa-y-nueve.and.mp3",
+          "rio": "audio/es/words/noventa-y-nueve.rio.mp3",
+          "cl": "audio/es/words/noventa-y-nueve.cl.mp3"
+        }
+      },
+      {
+        "text": "ciento cinco",
+        "ipa": "/ˈsjen.to ˈsiŋ.ko/",
+        "soundRu": "сье́н-то си́н-ко",
+        "en": "105",
+        "ru": "сто пять",
+        "variants": {
+          "es": {
+            "ipa": "/ˈθjen.to ˈθiŋ.ko/",
+            "soundRu": "θье́н-то θи́н-ко"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/ciento-cinco.es.mp3",
+          "mx": "audio/es/words/ciento-cinco.mx.mp3",
+          "car": "audio/es/words/ciento-cinco.car.mp3",
+          "and": "audio/es/words/ciento-cinco.and.mp3",
+          "rio": "audio/es/words/ciento-cinco.rio.mp3",
+          "cl": "audio/es/words/ciento-cinco.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-cien-ciento",
+    "title": "cien or ciento?",
+    "rule": "Ровно 100 — {{cien|сьен|100}}, и так же перед {{mil|миль|тысяча}} и существительным: {{cien mil|сьен миль|100 000}}, {{cien euros|сьен э́у-рос|100 евро}}. Если дальше идёт число — {{ciento|сье́н-то|сто}}: {{ciento uno|сье́н-то у́-но|101}}, {{ciento cincuenta|сье́н-то син-куэ́н-та|150}}. «Сто процентов» — {{cien por cien|сьен пор сьен|сто процентов}} или {{ciento por ciento|сье́н-то пор сье́н-то|сто процентов}}.",
+    "examples": [
+      {
+        "text": "cien",
+        "ipa": "/sjen/",
+        "soundRu": "сьен",
+        "en": "100",
+        "ru": "сто",
+        "variants": {
+          "es": {
+            "ipa": "/θjen/",
+            "soundRu": "θьен"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/cien.es.mp3",
+          "mx": "audio/es/words/cien.mx.mp3",
+          "car": "audio/es/words/cien.car.mp3",
+          "and": "audio/es/words/cien.and.mp3",
+          "rio": "audio/es/words/cien.rio.mp3",
+          "cl": "audio/es/words/cien.cl.mp3"
+        }
+      },
+      {
+        "text": "ciento uno",
+        "ipa": "/ˈsjen.to ˈu.no/",
+        "soundRu": "сье́н-то у́-но",
+        "en": "101",
+        "ru": "сто один",
+        "variants": {
+          "es": {
+            "ipa": "/ˈθjen.to ˈu.no/",
+            "soundRu": "θье́н-то у́-но"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/ciento-uno.es.mp3",
+          "mx": "audio/es/words/ciento-uno.mx.mp3",
+          "car": "audio/es/words/ciento-uno.car.mp3",
+          "and": "audio/es/words/ciento-uno.and.mp3",
+          "rio": "audio/es/words/ciento-uno.rio.mp3",
+          "cl": "audio/es/words/ciento-uno.cl.mp3"
+        }
+      },
+      {
+        "text": "ciento cincuenta",
+        "ipa": "/ˈsjen.to siŋˈkwen.ta/",
+        "soundRu": "сье́н-то син-куэ́н-та",
+        "en": "150",
+        "ru": "сто пятьдесят",
+        "variants": {
+          "es": {
+            "ipa": "/ˈθjen.to θiŋˈkwen.ta/",
+            "soundRu": "θье́н-то θин-куэ́н-та"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/ciento-cincuenta.es.mp3",
+          "mx": "audio/es/words/ciento-cincuenta.mx.mp3",
+          "car": "audio/es/words/ciento-cincuenta.car.mp3",
+          "and": "audio/es/words/ciento-cincuenta.and.mp3",
+          "rio": "audio/es/words/ciento-cincuenta.rio.mp3",
+          "cl": "audio/es/words/ciento-cincuenta.cl.mp3"
+        }
+      },
+      {
+        "text": "cien mil",
+        "ipa": "/sjen mil/",
+        "soundRu": "сьен миль",
+        "en": "100000",
+        "ru": "сто тысяч",
+        "variants": {
+          "es": {
+            "ipa": "/θjen mil/",
+            "soundRu": "θьен миль"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/cien-mil.es.mp3",
+          "mx": "audio/es/words/cien-mil.mx.mp3",
+          "car": "audio/es/words/cien-mil.car.mp3",
+          "and": "audio/es/words/cien-mil.and.mp3",
+          "rio": "audio/es/words/cien-mil.rio.mp3",
+          "cl": "audio/es/words/cien-mil.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-hundreds",
+    "title": "Hundreds: three irregular ones",
+    "rule": "Сотни — одно слово: {{doscientos|дос-сье́н-тос|200}}, {{trescientos|трэс-сье́н-тос|300}}. Неправильные: {{quinientos|ки-нье́н-тос|500}}, {{setecientos|сэ-тэ-сье́н-тос|700}}, {{novecientos|но-бэ-сье́н-тос|900}}. С женским родом окончание меняется: {{doscientas personas|дос-сье́н-тас пэр-со́-нас|двести человек}}, {{quinientas libras|ки-нье́н-тас ли́-брас|пятьсот фунтов}}.",
+    "examples": [
+      {
+        "text": "quinientos",
+        "ipa": "/kiˈnjen.tos/",
+        "soundRu": "ки-нье́н-тос",
+        "en": "500",
+        "ru": "пятьсот",
+        "variants": {
+          "car": {
+            "ipa": "/kiˈnjen.toh/",
+            "soundRu": "ки-нье́н-тох"
+          },
+          "cl": {
+            "ipa": "/kiˈnjen.toh/",
+            "soundRu": "ки-нье́н-тох"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/quinientos.es.mp3",
+          "mx": "audio/es/words/quinientos.mx.mp3",
+          "car": "audio/es/words/quinientos.car.mp3",
+          "and": "audio/es/words/quinientos.and.mp3",
+          "rio": "audio/es/words/quinientos.rio.mp3",
+          "cl": "audio/es/words/quinientos.cl.mp3"
+        }
+      },
+      {
+        "text": "setecientos",
+        "ipa": "/se.teˈsjen.tos/",
+        "soundRu": "сэ-тэ-сье́н-тос",
+        "en": "700",
+        "ru": "семьсот",
+        "variants": {
+          "es": {
+            "ipa": "/se.teˈθjen.tos/",
+            "soundRu": "сэ-тэ-θье́н-тос"
+          },
+          "car": {
+            "ipa": "/se.teˈsjen.toh/",
+            "soundRu": "сэ-тэ-сье́н-тох"
+          },
+          "cl": {
+            "ipa": "/se.teˈsjen.toh/",
+            "soundRu": "сэ-тэ-сье́н-тох"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/setecientos.es.mp3",
+          "mx": "audio/es/words/setecientos.mx.mp3",
+          "car": "audio/es/words/setecientos.car.mp3",
+          "and": "audio/es/words/setecientos.and.mp3",
+          "rio": "audio/es/words/setecientos.rio.mp3",
+          "cl": "audio/es/words/setecientos.cl.mp3"
+        }
+      },
+      {
+        "text": "novecientos",
+        "ipa": "/no.βeˈsjen.tos/",
+        "soundRu": "но-бэ-сье́н-тос",
+        "en": "900",
+        "ru": "девятьсот",
+        "variants": {
+          "es": {
+            "ipa": "/no.βeˈθjen.tos/",
+            "soundRu": "но-бэ-θье́н-тос"
+          },
+          "car": {
+            "ipa": "/no.βeˈsjen.toh/",
+            "soundRu": "но-бэ-сье́н-тох"
+          },
+          "cl": {
+            "ipa": "/no.βeˈsjen.toh/",
+            "soundRu": "но-бэ-сье́н-тох"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/novecientos.es.mp3",
+          "mx": "audio/es/words/novecientos.mx.mp3",
+          "car": "audio/es/words/novecientos.car.mp3",
+          "and": "audio/es/words/novecientos.and.mp3",
+          "rio": "audio/es/words/novecientos.rio.mp3",
+          "cl": "audio/es/words/novecientos.cl.mp3"
+        }
+      },
+      {
+        "text": "doscientas personas",
+        "ipa": "/dosˈsjen.tas peɾˈso.nas/",
+        "soundRu": "дос-сье́н-тас пэр-со́-нас",
+        "en": "200 people",
+        "ru": "двести человек",
+        "variants": {
+          "es": {
+            "ipa": "/dosˈθjen.tas peɾˈso.nas/",
+            "soundRu": "дос-θье́н-тас пэр-со́-нас"
+          },
+          "car": {
+            "ipa": "/dohˈsjen.tah peɾˈso.nah/",
+            "soundRu": "дох-сье́н-тах пэр-со́-нах"
+          },
+          "cl": {
+            "ipa": "/dohˈsjen.tah peɾˈso.nah/",
+            "soundRu": "дох-сье́н-тах пэр-со́-нах"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/doscientas-personas.es.mp3",
+          "mx": "audio/es/words/doscientas-personas.mx.mp3",
+          "car": "audio/es/words/doscientas-personas.car.mp3",
+          "and": "audio/es/words/doscientas-personas.and.mp3",
+          "rio": "audio/es/words/doscientas-personas.rio.mp3",
+          "cl": "audio/es/words/doscientas-personas.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-un-una",
+    "title": "uno, un, una",
+    "rule": "«Один» меняется: перед существительным мужского рода — {{un|ун|один}}, женского — {{una|у́-на|одна}}, без существительного — {{uno|у́-но|один}}. Так же в конце больших чисел: {{veintiún euros|бэйн-тью́н э́у-рос|21 евро}}, {{treinta y una mesas|трэ́йн-та и у́-на мэ́-сас|31 стол}}, и перед {{mil|миль|тысяча}}: {{veintiún mil|бэйн-тью́н миль|21 000}}.",
+    "examples": [
+      {
+        "text": "un euro",
+        "ipa": "/un ˈew.ɾo/",
+        "soundRu": "ун э́у-ро",
+        "en": "1 euro",
+        "ru": "один евро",
+        "audio": {
+          "es": "audio/es/words/un-euro.es.mp3",
+          "mx": "audio/es/words/un-euro.mx.mp3",
+          "car": "audio/es/words/un-euro.car.mp3",
+          "and": "audio/es/words/un-euro.and.mp3",
+          "rio": "audio/es/words/un-euro.rio.mp3",
+          "cl": "audio/es/words/un-euro.cl.mp3"
+        }
+      },
+      {
+        "text": "una cerveza",
+        "ipa": "/ˈu.na seɾˈβe.sa/",
+        "soundRu": "у́-на сэр-бэ́-са",
+        "en": "1 beer",
+        "ru": "одно пиво",
+        "variants": {
+          "es": {
+            "ipa": "/ˈu.na θeɾˈβe.θa/",
+            "soundRu": "у́-на θэр-бэ́-θа"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/una-cerveza.es.mp3",
+          "mx": "audio/es/words/una-cerveza.mx.mp3",
+          "car": "audio/es/words/una-cerveza.car.mp3",
+          "and": "audio/es/words/una-cerveza.and.mp3",
+          "rio": "audio/es/words/una-cerveza.rio.mp3",
+          "cl": "audio/es/words/una-cerveza.cl.mp3"
+        }
+      },
+      {
+        "text": "veintiún mil",
+        "ipa": "/bejnˈtjun mil/",
+        "soundRu": "бэйн-тью́н миль",
+        "en": "21000",
+        "ru": "двадцать одна тысяча",
+        "audio": {
+          "es": "audio/es/words/veintiun-mil.es.mp3",
+          "mx": "audio/es/words/veintiun-mil.mx.mp3",
+          "car": "audio/es/words/veintiun-mil.car.mp3",
+          "and": "audio/es/words/veintiun-mil.and.mp3",
+          "rio": "audio/es/words/veintiun-mil.rio.mp3",
+          "cl": "audio/es/words/veintiun-mil.cl.mp3"
+        }
+      },
+      {
+        "text": "treinta y un mil",
+        "ipa": "/ˈtɾejn.ta i un mil/",
+        "soundRu": "трэ́йн-та и ун миль",
+        "en": "31000",
+        "ru": "тридцать одна тысяча",
+        "audio": {
+          "es": "audio/es/words/treinta-y-un-mil.es.mp3",
+          "mx": "audio/es/words/treinta-y-un-mil.mx.mp3",
+          "car": "audio/es/words/treinta-y-un-mil.car.mp3",
+          "and": "audio/es/words/treinta-y-un-mil.and.mp3",
+          "rio": "audio/es/words/treinta-y-un-mil.rio.mp3",
+          "cl": "audio/es/words/treinta-y-un-mil.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-mil-millon",
+    "title": "mil, un millón, mil millones",
+    "rule": "{{mil|миль|тысяча}} — без «один» и не изменяется: {{dos mil|дос миль|2000}}. {{un millón|ун ми-йо́н|миллион}} — существительное, после него {{de|дэ|предлог}}: {{un millón de personas|ун ми-йо́н дэ пэр-со́-нас|миллион человек}}. Миллиард — {{mil millones|миль ми-йо́-нэс|тысяча миллионов}}. {{un billón|ун би-йо́н|триллион}} — это триллион, а не миллиард!",
+    "examples": [
+      {
+        "text": "mil",
+        "ipa": "/mil/",
+        "soundRu": "миль",
+        "en": "1000",
+        "ru": "тысяча",
+        "audio": {
+          "es": "audio/es/words/mil.es.mp3",
+          "mx": "audio/es/words/mil.mx.mp3",
+          "car": "audio/es/words/mil.car.mp3",
+          "and": "audio/es/words/mil.and.mp3",
+          "rio": "audio/es/words/mil.rio.mp3",
+          "cl": "audio/es/words/mil.cl.mp3"
+        }
+      },
+      {
+        "text": "dos mil",
+        "ipa": "/dos mil/",
+        "soundRu": "дос миль",
+        "en": "2000",
+        "ru": "две тысячи",
+        "variants": {
+          "car": {
+            "ipa": "/doh mil/",
+            "soundRu": "дох миль"
+          },
+          "cl": {
+            "ipa": "/doh mil/",
+            "soundRu": "дох миль"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/dos-mil.es.mp3",
+          "mx": "audio/es/words/dos-mil.mx.mp3",
+          "car": "audio/es/words/dos-mil.car.mp3",
+          "and": "audio/es/words/dos-mil.and.mp3",
+          "rio": "audio/es/words/dos-mil.rio.mp3",
+          "cl": "audio/es/words/dos-mil.cl.mp3"
+        }
+      },
+      {
+        "text": "un millón de personas",
+        "ipa": "/un miˈʝon de peɾˈso.nas/",
+        "soundRu": "ун ми-йо́н дэ пэр-со́-нас",
+        "en": "a million people",
+        "ru": "миллион человек",
+        "variants": {
+          "car": {
+            "ipa": "/un miˈʝon de peɾˈso.nah/",
+            "soundRu": "ун ми-йо́н дэ пэр-со́-нах"
+          },
+          "rio": {
+            "ipa": "/un miˈʃon de peɾˈso.nas/",
+            "soundRu": "ун ми-шо́н дэ пэр-со́-нас"
+          },
+          "cl": {
+            "ipa": "/un miˈʝon de peɾˈso.nah/",
+            "soundRu": "ун ми-йо́н дэ пэр-со́-нах"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/un-millon-de-personas.es.mp3",
+          "mx": "audio/es/words/un-millon-de-personas.mx.mp3",
+          "car": "audio/es/words/un-millon-de-personas.car.mp3",
+          "and": "audio/es/words/un-millon-de-personas.and.mp3",
+          "rio": "audio/es/words/un-millon-de-personas.rio.mp3",
+          "cl": "audio/es/words/un-millon-de-personas.cl.mp3"
+        }
+      },
+      {
+        "text": "mil millones",
+        "ipa": "/mil miˈʝo.nes/",
+        "soundRu": "миль ми-йо́-нэс",
+        "en": "1,000,000,000",
+        "ru": "миллиард",
+        "variants": {
+          "car": {
+            "ipa": "/mil miˈʝo.neh/",
+            "soundRu": "миль ми-йо́-нэх"
+          },
+          "rio": {
+            "ipa": "/mil miˈʃo.nes/",
+            "soundRu": "миль ми-шо́-нэс"
+          },
+          "cl": {
+            "ipa": "/mil miˈʝo.neh/",
+            "soundRu": "миль ми-йо́-нэх"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/mil-millones.es.mp3",
+          "mx": "audio/es/words/mil-millones.mx.mp3",
+          "car": "audio/es/words/mil-millones.car.mp3",
+          "and": "audio/es/words/mil-millones.and.mp3",
+          "rio": "audio/es/words/mil-millones.rio.mp3",
+          "cl": "audio/es/words/mil-millones.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-decimal",
+    "title": "Decimal comma or point?",
+    "rule": "В Испании, Аргентине, Чили, Колумбии дробь пишут через запятую, а тысячи — через точку: 3,5 и 2.500. В Мексике, Пуэрто-Рико и Доминиканской Республике наоборот, как в английском: 3.5 и 2,500. Вслух — {{coma|ко́-ма|запятая}} или {{punto|пу́н-то|точка}}: {{tres coma cinco|трэс ко́-ма си́н-ко|3,5}}, {{tres punto cinco|трэс пу́н-то си́н-ко|3.5}}.",
+    "examples": [
+      {
+        "text": "tres coma cinco",
+        "ipa": "/tɾes ˈko.ma ˈsiŋ.ko/",
+        "soundRu": "трэс ко́-ма си́н-ко",
+        "en": "3,5 (Spain, South America)",
+        "ru": "три целых пять десятых",
+        "variants": {
+          "es": {
+            "ipa": "/tɾes ˈko.ma ˈθiŋ.ko/",
+            "soundRu": "трэс ко́-ма θи́н-ко"
+          },
+          "cl": {
+            "ipa": "/tɾeh ˈko.ma ˈsiŋ.ko/",
+            "soundRu": "трэх ко́-ма си́н-ко"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/tres-coma-cinco.es.mp3",
+          "and": "audio/es/words/tres-coma-cinco.and.mp3",
+          "rio": "audio/es/words/tres-coma-cinco.rio.mp3",
+          "cl": "audio/es/words/tres-coma-cinco.cl.mp3"
+        }
+      },
+      {
+        "text": "tres punto cinco",
+        "ipa": "/tɾes ˈpun.to ˈsiŋ.ko/",
+        "soundRu": "трэс пу́н-то си́н-ко",
+        "en": "3.5 (Mexico, Caribbean)",
+        "ru": "три целых пять десятых",
+        "variants": {
+          "car": {
+            "ipa": "/tɾeh ˈpun.to ˈsiŋ.ko/",
+            "soundRu": "трэх пу́н-то си́н-ко"
+          }
+        },
+        "audio": {
+          "mx": "audio/es/words/tres-punto-cinco.mx.mp3",
+          "car": "audio/es/words/tres-punto-cinco.car.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Куба официально пишет дробь через запятую, Пуэрто-Рико и Доминиканская Республика — через точку; на Карибах показана точка."
+  },
+  {
+    "id": "rule-money",
+    "title": "Money: euros, pesos and slang",
+    "rule": "В Испании — {{euros|э́у-рос|евро}} и {{céntimos|θэ́н-ти-мос|центы}}: {{dos euros con cincuenta|дос э́у-рос кон θин-куэ́н-та|2,50 €}}. В Мексике, на Кубе, в Колумбии, Аргентине, Уругвае, Чили — {{pesos|пэ́-сос|песо}}; в Перу — {{soles|со́-лес|соли}}, в Боливии — {{bolivianos|бо-ли-бья́-нос|боливиано}}, в Коста-Рике — {{colones|ко-ло́-нэс|колоны}}. В Колумбии, Аргентине и Чили цены в тысячах, без сентаво: {{dos mil quinientos pesos|дос миль ки-нье́н-тос пэ́-сос|$2.500}}. Разговорное: {{pavos|па́-бос|евро}} (Испания), {{varos|ба́-рос|песо}} (Мексика), {{lucas|лу́-ках|тысячи песо}} (Чили, Аргентина — тысячи).",
+    "examples": [
+      {
+        "text": "dos euros con cincuenta",
+        "ipa": "/dos ˈew.ɾos kon θiŋˈkwen.ta/",
+        "soundRu": "дос э́у-рос кон θин-куэ́н-та",
+        "en": "2,50 €",
+        "ru": "два евро пятьдесят",
+        "audio": {
+          "es": "audio/es/words/dos-euros-con-cincuenta.es.mp3"
+        }
+      },
+      {
+        "text": "dos pesos con cincuenta centavos",
+        "ipa": "/dos ˈpe.sos kon siŋˈkwen.ta senˈta.βos/",
+        "soundRu": "дос пэ́-сос кон син-куэ́н-та сэн-та́-бос",
+        "en": "$2.50 (Mexico)",
+        "ru": "два песо пятьдесят сентаво",
+        "variants": {
+          "car": {
+            "ipa": "/doh ˈpe.soh kon siŋˈkwen.ta senˈta.βoh/",
+            "soundRu": "дох пэ́-сох кон син-куэ́н-та сэн-та́-бох"
+          }
+        },
+        "audio": {
+          "mx": "audio/es/words/dos-pesos-con-cincuenta-centavos.mx.mp3",
+          "car": "audio/es/words/dos-pesos-con-cincuenta-centavos.car.mp3"
+        }
+      },
+      {
+        "text": "dos mil quinientos pesos",
+        "ipa": "/dos mil kiˈnjen.tos ˈpe.sos/",
+        "soundRu": "дос миль ки-нье́н-тос пэ́-сос",
+        "en": "$2.500 (Colombia, Argentina, Chile)",
+        "ru": "две тысячи пятьсот песо",
+        "variants": {
+          "cl": {
+            "ipa": "/doh mil kiˈnjen.toh ˈpe.soh/",
+            "soundRu": "дох миль ки-нье́н-тох пэ́-сох"
+          }
+        },
+        "audio": {
+          "and": "audio/es/words/dos-mil-quinientos-pesos.and.mp3",
+          "rio": "audio/es/words/dos-mil-quinientos-pesos.rio.mp3",
+          "cl": "audio/es/words/dos-mil-quinientos-pesos.cl.mp3"
+        }
+      },
+      {
+        "text": "cinco lucas",
+        "ipa": "/ˈsiŋ.ko ˈlu.kas/",
+        "soundRu": "си́н-ко лу́-кас",
+        "en": "5,000 pesos (Chile, Argentina; slang)",
+        "ru": "пять тысяч песо (сленг)",
+        "variants": {
+          "cl": {
+            "ipa": "/ˈsiŋ.ko ˈlu.kah/",
+            "soundRu": "си́н-ко лу́-ках"
+          }
+        },
+        "audio": {
+          "rio": "audio/es/words/cinco-lucas.rio.mp3",
+          "cl": "audio/es/words/cinco-lucas.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-years",
+    "title": "Years: like ordinary numbers",
+    "rule": "Год — обычное число: {{mil novecientos ochenta y siete|миль но-бэ-сье́н-тос о-че́н-та и сье́-тэ|1987}}, {{dos mil veintiséis|дос миль бэйн-ти-сэ́йс|2026}}. «В 2026 году» — {{en dos mil veintiséis|эн дос миль бэйн-ти-сэ́йс|в 2026 году}} или {{en el dos mil veintiséis|эн эль дос миль бэйн-ти-сэ́йс|в 2026 году}}.",
+    "examples": [
+      {
+        "text": "mil novecientos ochenta y siete",
+        "ipa": "/mil no.βeˈsjen.tos oˈtʃen.ta i ˈsje.te/",
+        "soundRu": "миль но-бэ-сье́н-тос о-че́н-та и сье́-тэ",
+        "en": "1987",
+        "ru": "тысяча девятьсот восемьдесят седьмой",
+        "variants": {
+          "es": {
+            "ipa": "/mil no.βeˈθjen.tos oˈtʃen.ta i ˈsje.te/",
+            "soundRu": "миль но-бэ-θье́н-тос о-че́н-та и сье́-тэ"
+          },
+          "car": {
+            "ipa": "/mil no.βeˈsjen.toh oˈtʃen.ta i ˈsje.te/",
+            "soundRu": "миль но-бэ-сье́н-тох о-че́н-та и сье́-тэ"
+          },
+          "cl": {
+            "ipa": "/mil no.βeˈsjen.toh oˈtʃen.ta i ˈsje.te/",
+            "soundRu": "миль но-бэ-сье́н-тох о-че́н-та и сье́-тэ"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/mil-novecientos-ochenta-y-siete.es.mp3",
+          "mx": "audio/es/words/mil-novecientos-ochenta-y-siete.mx.mp3",
+          "car": "audio/es/words/mil-novecientos-ochenta-y-siete.car.mp3",
+          "and": "audio/es/words/mil-novecientos-ochenta-y-siete.and.mp3",
+          "rio": "audio/es/words/mil-novecientos-ochenta-y-siete.rio.mp3",
+          "cl": "audio/es/words/mil-novecientos-ochenta-y-siete.cl.mp3"
+        }
+      },
+      {
+        "text": "dos mil veintiséis",
+        "ipa": "/dos mil βejn.tiˈsejs/",
+        "soundRu": "дос миль бэйн-ти-сэ́йс",
+        "en": "2026",
+        "ru": "две тысячи двадцать шестой",
+        "variants": {
+          "car": {
+            "ipa": "/doh mil βejn.tiˈsejh/",
+            "soundRu": "дох миль бэйн-ти-сэ́йх"
+          },
+          "cl": {
+            "ipa": "/doh mil βejn.tiˈsejh/",
+            "soundRu": "дох миль бэйн-ти-сэ́йх"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/dos-mil-veintiseis.es.mp3",
+          "mx": "audio/es/words/dos-mil-veintiseis.mx.mp3",
+          "car": "audio/es/words/dos-mil-veintiseis.car.mp3",
+          "and": "audio/es/words/dos-mil-veintiseis.and.mp3",
+          "rio": "audio/es/words/dos-mil-veintiseis.rio.mp3",
+          "cl": "audio/es/words/dos-mil-veintiseis.cl.mp3"
+        }
+      },
+      {
+        "text": "dos mil",
+        "ipa": "/dos mil/",
+        "soundRu": "дос миль",
+        "en": "2000",
+        "ru": "двухтысячный",
+        "variants": {
+          "car": {
+            "ipa": "/doh mil/",
+            "soundRu": "дох миль"
+          },
+          "cl": {
+            "ipa": "/doh mil/",
+            "soundRu": "дох миль"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/dos-mil.es.mp3",
+          "mx": "audio/es/words/dos-mil.mx.mp3",
+          "car": "audio/es/words/dos-mil.car.mp3",
+          "and": "audio/es/words/dos-mil.and.mp3",
+          "rio": "audio/es/words/dos-mil.rio.mp3",
+          "cl": "audio/es/words/dos-mil.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-phone",
+    "title": "Phone numbers and emergencies",
+    "rule": "Номер телефона диктуют по одной цифре или группами по две-три: 612 34 56 78 — {{seis doce, treinta y cuatro…|сэйс до́-сэ, трэ́йн-та и куа́-тро|шесть, двенадцать, тридцать четыре…}}. Экстренные номера: 112 в Испании, 911 в Мексике, Аргентине и многих других странах.",
+    "examples": [
+      {
+        "text": "uno, uno, dos",
+        "ipa": "/ˈu.no ˈu.no dos/",
+        "soundRu": "у́-но, у́-но, дос",
+        "en": "112 (Spain)",
+        "ru": "сто двенадцать (Испания)",
+        "audio": {
+          "es": "audio/es/words/uno-uno-dos.es.mp3"
+        }
+      },
+      {
+        "text": "nueve, uno, uno",
+        "ipa": "/ˈnwe.βe ˈu.no ˈu.no/",
+        "soundRu": "нуэ́-бэ, у́-но, у́-но",
+        "en": "911 (Mexico, Argentina, many others)",
+        "ru": "девять-один-один",
+        "audio": {
+          "mx": "audio/es/words/nueve-uno-uno.mx.mp3",
+          "car": "audio/es/words/nueve-uno-uno.car.mp3",
+          "and": "audio/es/words/nueve-uno-uno.and.mp3",
+          "rio": "audio/es/words/nueve-uno-uno.rio.mp3",
+          "cl": "audio/es/words/nueve-uno-uno.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  }
+]

@@ -1,13 +1,42 @@
 [
   {
+    "id": "cero",
+    "text": "cero",
+    "en": "0",
+    "ru": "Ноль",
+    "ipa": "/ˈse.ɾo/",
+    "soundEn": "SEH-roh",
+    "soundRu": "сэ́-ро",
+    "context": "В Испании {{c|θ}} — как английское {{en:th}}: «θэ́-ро».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/ˈθe.ɾo/",
+        "soundEn": "THEH-roh",
+        "soundRu": "θэ́-ро"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cero.es.mp3",
+      "mx": "audio/es/words/cero.mx.mp3",
+      "car": "audio/es/words/cero.car.mp3",
+      "and": "audio/es/words/cero.and.mp3",
+      "rio": "audio/es/words/cero.rio.mp3",
+      "cl": "audio/es/words/cero.cl.mp3"
+    },
+    "verified": false
+  },
+  {
     "id": "uno",
     "text": "uno",
-    "en": "One",
+    "en": "1",
     "ru": "Один",
     "ipa": "/ˈu.no/",
     "soundEn": "OO-noh",
     "soundRu": "у́-но",
-    "context": "Число 1. Перед существительным мужского рода — {{un|ун}} ({{un café|ун ка-фэ́|один кофе}}), женского — {{una|у́-на|одна}}.",
+    "context": "Перед существительным мужского рода — {{un|ун|один}}: {{un café|ун ка-фэ́|один кофе}}. Женского — {{una|у́-на|одна}}: {{una cerveza|у́-на сэр-бэ́-са|одно пиво}}.",
     "categories": [
       "numbers-0-20"
     ],
@@ -24,15 +53,26 @@
   {
     "id": "dos",
     "text": "dos",
-    "en": "Two",
+    "en": "2",
     "ru": "Два",
     "ipa": "/dos/",
     "soundEn": "dohs",
     "soundRu": "дос",
-    "context": "Число 2.",
     "categories": [
       "numbers-0-20"
     ],
+    "variants": {
+      "car": {
+        "ipa": "/doh/",
+        "soundEn": "doh",
+        "soundRu": "дох"
+      },
+      "cl": {
+        "ipa": "/doh/",
+        "soundEn": "doh",
+        "soundRu": "дох"
+      }
+    },
     "audio": {
       "es": "audio/es/words/dos.es.mp3",
       "mx": "audio/es/words/dos.mx.mp3",
@@ -46,15 +86,27 @@
   {
     "id": "tres",
     "text": "tres",
-    "en": "Three",
+    "en": "3",
     "ru": "Три",
     "ipa": "/tɾes/",
-    "soundEn": "trehs",
+    "soundEn": "tres",
     "soundRu": "трэс",
-    "context": "Число 3. {{r|р}} после {{t|т}} — одно касание языка.",
+    "context": "{{r|р}} после {{t|т}} — одно касание языка.",
     "categories": [
       "numbers-0-20"
     ],
+    "variants": {
+      "car": {
+        "ipa": "/tɾeh/",
+        "soundEn": "treh",
+        "soundRu": "трэх"
+      },
+      "cl": {
+        "ipa": "/tɾeh/",
+        "soundEn": "treh",
+        "soundRu": "трэх"
+      }
+    },
     "audio": {
       "es": "audio/es/words/tres.es.mp3",
       "mx": "audio/es/words/tres.mx.mp3",
@@ -62,6 +114,1483 @@
       "and": "audio/es/words/tres.and.mp3",
       "rio": "audio/es/words/tres.rio.mp3",
       "cl": "audio/es/words/tres.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuatro",
+    "text": "cuatro",
+    "en": "4",
+    "ru": "Четыре",
+    "ipa": "/ˈkwa.tɾo/",
+    "soundEn": "KWAH-troh",
+    "soundRu": "куа́-тро",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "es": "audio/es/words/cuatro.es.mp3",
+      "mx": "audio/es/words/cuatro.mx.mp3",
+      "car": "audio/es/words/cuatro.car.mp3",
+      "and": "audio/es/words/cuatro.and.mp3",
+      "rio": "audio/es/words/cuatro.rio.mp3",
+      "cl": "audio/es/words/cuatro.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cinco",
+    "text": "cinco",
+    "en": "5",
+    "ru": "Пять",
+    "ipa": "/ˈsiŋ.ko/",
+    "soundEn": "SEEN-koh",
+    "soundRu": "си́н-ко",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/ˈθiŋ.ko/",
+        "soundEn": "THEEN-koh",
+        "soundRu": "θи́н-ко"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cinco.es.mp3",
+      "mx": "audio/es/words/cinco.mx.mp3",
+      "car": "audio/es/words/cinco.car.mp3",
+      "and": "audio/es/words/cinco.and.mp3",
+      "rio": "audio/es/words/cinco.rio.mp3",
+      "cl": "audio/es/words/cinco.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "seis",
+    "text": "seis",
+    "en": "6",
+    "ru": "Шесть",
+    "ipa": "/sejs/",
+    "soundEn": "says",
+    "soundRu": "сэйс",
+    "context": "{{ei|эй}} — один слог: «сэйс».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/sejh/",
+        "soundEn": "say",
+        "soundRu": "сэйх"
+      },
+      "cl": {
+        "ipa": "/sejh/",
+        "soundEn": "say",
+        "soundRu": "сэйх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/seis.es.mp3",
+      "mx": "audio/es/words/seis.mx.mp3",
+      "car": "audio/es/words/seis.car.mp3",
+      "and": "audio/es/words/seis.and.mp3",
+      "rio": "audio/es/words/seis.rio.mp3",
+      "cl": "audio/es/words/seis.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "siete",
+    "text": "siete",
+    "en": "7",
+    "ru": "Семь",
+    "ipa": "/ˈsje.te/",
+    "soundEn": "SYEH-teh",
+    "soundRu": "сье́-тэ",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "es": "audio/es/words/siete.es.mp3",
+      "mx": "audio/es/words/siete.mx.mp3",
+      "car": "audio/es/words/siete.car.mp3",
+      "and": "audio/es/words/siete.and.mp3",
+      "rio": "audio/es/words/siete.rio.mp3",
+      "cl": "audio/es/words/siete.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ocho",
+    "text": "ocho",
+    "en": "8",
+    "ru": "Восемь",
+    "ipa": "/ˈo.tʃo/",
+    "soundEn": "OH-choh",
+    "soundRu": "о́-чо",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "es": "audio/es/words/ocho.es.mp3",
+      "mx": "audio/es/words/ocho.mx.mp3",
+      "car": "audio/es/words/ocho.car.mp3",
+      "and": "audio/es/words/ocho.and.mp3",
+      "rio": "audio/es/words/ocho.rio.mp3",
+      "cl": "audio/es/words/ocho.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nueve",
+    "text": "nueve",
+    "en": "9",
+    "ru": "Девять",
+    "ipa": "/ˈnwe.βe/",
+    "soundEn": "NWEH-beh",
+    "soundRu": "нуэ́-бэ",
+    "context": "Похоже на {{nuevo|нуэ́-бо|новый}} — «новый».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "es": "audio/es/words/nueve.es.mp3",
+      "mx": "audio/es/words/nueve.mx.mp3",
+      "car": "audio/es/words/nueve.car.mp3",
+      "and": "audio/es/words/nueve.and.mp3",
+      "rio": "audio/es/words/nueve.rio.mp3",
+      "cl": "audio/es/words/nueve.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "diez",
+    "text": "diez",
+    "en": "10",
+    "ru": "Десять",
+    "ipa": "/djes/",
+    "soundEn": "dyes",
+    "soundRu": "дьес",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/djeθ/",
+        "soundEn": "dyeth",
+        "soundRu": "дьеθ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/diez.es.mp3",
+      "mx": "audio/es/words/diez.mx.mp3",
+      "car": "audio/es/words/diez.car.mp3",
+      "and": "audio/es/words/diez.and.mp3",
+      "rio": "audio/es/words/diez.rio.mp3",
+      "cl": "audio/es/words/diez.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "once",
+    "text": "once",
+    "en": "11",
+    "ru": "Одиннадцать",
+    "ipa": "/ˈon.se/",
+    "soundEn": "OHN-seh",
+    "soundRu": "о́н-сэ",
+    "context": "Не путайте с английским {{en:once}}. В Чили {{la once|ла о́н-сэ|полдник}} — ещё и вечерний чай с бутербродами.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/ˈon.θe/",
+        "soundEn": "OHN-theh",
+        "soundRu": "о́н-θэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/once.es.mp3",
+      "mx": "audio/es/words/once.mx.mp3",
+      "car": "audio/es/words/once.car.mp3",
+      "and": "audio/es/words/once.and.mp3",
+      "rio": "audio/es/words/once.rio.mp3",
+      "cl": "audio/es/words/once.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "doce",
+    "text": "doce",
+    "en": "12",
+    "ru": "Двенадцать",
+    "ipa": "/ˈdo.se/",
+    "soundEn": "DOH-seh",
+    "soundRu": "до́-сэ",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/ˈdo.θe/",
+        "soundEn": "DOH-theh",
+        "soundRu": "до́-θэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/doce.es.mp3",
+      "mx": "audio/es/words/doce.mx.mp3",
+      "car": "audio/es/words/doce.car.mp3",
+      "and": "audio/es/words/doce.and.mp3",
+      "rio": "audio/es/words/doce.rio.mp3",
+      "cl": "audio/es/words/doce.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "trece",
+    "text": "trece",
+    "en": "13",
+    "ru": "Тринадцать",
+    "ipa": "/ˈtɾe.se/",
+    "soundEn": "TREH-seh",
+    "soundRu": "трэ́-сэ",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/ˈtɾe.θe/",
+        "soundEn": "TREH-theh",
+        "soundRu": "трэ́-θэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/trece.es.mp3",
+      "mx": "audio/es/words/trece.mx.mp3",
+      "car": "audio/es/words/trece.car.mp3",
+      "and": "audio/es/words/trece.and.mp3",
+      "rio": "audio/es/words/trece.rio.mp3",
+      "cl": "audio/es/words/trece.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "catorce",
+    "text": "catorce",
+    "en": "14",
+    "ru": "Четырнадцать",
+    "ipa": "/kaˈtoɾ.se/",
+    "soundEn": "kah-TOHR-seh",
+    "soundRu": "ка-то́р-сэ",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/kaˈtoɾ.θe/",
+        "soundEn": "kah-TOHR-theh",
+        "soundRu": "ка-то́р-θэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/catorce.es.mp3",
+      "mx": "audio/es/words/catorce.mx.mp3",
+      "car": "audio/es/words/catorce.car.mp3",
+      "and": "audio/es/words/catorce.and.mp3",
+      "rio": "audio/es/words/catorce.rio.mp3",
+      "cl": "audio/es/words/catorce.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quince",
+    "text": "quince",
+    "en": "15",
+    "ru": "Пятнадцать",
+    "ipa": "/ˈkin.se/",
+    "soundEn": "KEEN-seh",
+    "soundRu": "ки́н-сэ",
+    "context": "{{una quinceañera|у́-на кин-сэ-а-нье́-ра|праздник 15-летия}} — в Латинской Америке пышный праздник пятнадцатилетия девушки.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/ˈkin.θe/",
+        "soundEn": "KEEN-theh",
+        "soundRu": "ки́н-θэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/quince.es.mp3",
+      "mx": "audio/es/words/quince.mx.mp3",
+      "car": "audio/es/words/quince.car.mp3",
+      "and": "audio/es/words/quince.and.mp3",
+      "rio": "audio/es/words/quince.rio.mp3",
+      "cl": "audio/es/words/quince.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dieciseis",
+    "text": "dieciséis",
+    "en": "16",
+    "ru": "Шестнадцать",
+    "ipa": "/dje.siˈsejs/",
+    "soundEn": "dyeh-see-SAYS",
+    "soundRu": "дье-си-сэ́йс",
+    "context": "С 16 до 19 — одно слово: {{diez y seis|дьес и сэйс|десять и шесть}} сливается в {{dieciséis|дье-си-сэ́йс|шестнадцать}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/dje.θiˈsejs/",
+        "soundEn": "dyeh-thee-SAYS",
+        "soundRu": "дье-θи-сэ́йс"
+      },
+      "car": {
+        "ipa": "/dje.siˈsejh/",
+        "soundEn": "dyeh-see-SAY",
+        "soundRu": "дье-си-сэ́йх"
+      },
+      "cl": {
+        "ipa": "/dje.siˈsejh/",
+        "soundEn": "dyeh-see-SAY",
+        "soundRu": "дье-си-сэ́йх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/dieciseis.es.mp3",
+      "mx": "audio/es/words/dieciseis.mx.mp3",
+      "car": "audio/es/words/dieciseis.car.mp3",
+      "and": "audio/es/words/dieciseis.and.mp3",
+      "rio": "audio/es/words/dieciseis.rio.mp3",
+      "cl": "audio/es/words/dieciseis.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "diecisiete",
+    "text": "diecisiete",
+    "en": "17",
+    "ru": "Семнадцать",
+    "ipa": "/dje.siˈsje.te/",
+    "soundEn": "dyeh-see-SYEH-teh",
+    "soundRu": "дье-си-сье́-тэ",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/dje.θiˈsje.te/",
+        "soundEn": "dyeh-thee-SYEH-teh",
+        "soundRu": "дье-θи-сье́-тэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/diecisiete.es.mp3",
+      "mx": "audio/es/words/diecisiete.mx.mp3",
+      "car": "audio/es/words/diecisiete.car.mp3",
+      "and": "audio/es/words/diecisiete.and.mp3",
+      "rio": "audio/es/words/diecisiete.rio.mp3",
+      "cl": "audio/es/words/diecisiete.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dieciocho",
+    "text": "dieciocho",
+    "en": "18",
+    "ru": "Восемнадцать",
+    "ipa": "/djeˈsjo.tʃo/",
+    "soundEn": "dyeh-SYOH-choh",
+    "soundRu": "дье-сьо́-чо",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/djeˈθjo.tʃo/",
+        "soundEn": "dyeh-THYOH-choh",
+        "soundRu": "дье-θьо́-чо"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/dieciocho.es.mp3",
+      "mx": "audio/es/words/dieciocho.mx.mp3",
+      "car": "audio/es/words/dieciocho.car.mp3",
+      "and": "audio/es/words/dieciocho.and.mp3",
+      "rio": "audio/es/words/dieciocho.rio.mp3",
+      "cl": "audio/es/words/dieciocho.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "diecinueve",
+    "text": "diecinueve",
+    "en": "19",
+    "ru": "Девятнадцать",
+    "ipa": "/dje.siˈnwe.βe/",
+    "soundEn": "dyeh-see-NWEH-beh",
+    "soundRu": "дье-си-нуэ́-бэ",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/dje.θiˈnwe.βe/",
+        "soundEn": "dyeh-thee-NWEH-beh",
+        "soundRu": "дье-θи-нуэ́-бэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/diecinueve.es.mp3",
+      "mx": "audio/es/words/diecinueve.mx.mp3",
+      "car": "audio/es/words/diecinueve.car.mp3",
+      "and": "audio/es/words/diecinueve.and.mp3",
+      "rio": "audio/es/words/diecinueve.rio.mp3",
+      "cl": "audio/es/words/diecinueve.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "veinte",
+    "text": "veinte",
+    "en": "20",
+    "ru": "Двадцать",
+    "ipa": "/ˈbejn.te/",
+    "soundEn": "BAYN-teh",
+    "soundRu": "бэ́йн-тэ",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "es": "audio/es/words/veinte.es.mp3",
+      "mx": "audio/es/words/veinte.mx.mp3",
+      "car": "audio/es/words/veinte.car.mp3",
+      "and": "audio/es/words/veinte.and.mp3",
+      "rio": "audio/es/words/veinte.rio.mp3",
+      "cl": "audio/es/words/veinte.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "veintiuno",
+    "text": "veintiuno",
+    "en": "21",
+    "ru": "Двадцать один",
+    "ipa": "/bejnˈtju.no/",
+    "soundEn": "bayn-TYOO-noh",
+    "soundRu": "бэйн-тью́-но",
+    "context": "От 21 до 29 — одно слово. Перед существительным мужского рода — {{veintiún|бэйн-тью́н|двадцать один}}: {{veintiún años|бэйн-тью́н а́-ньос|двадцать один год}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "es": "audio/es/words/veintiuno.es.mp3",
+      "mx": "audio/es/words/veintiuno.mx.mp3",
+      "car": "audio/es/words/veintiuno.car.mp3",
+      "and": "audio/es/words/veintiuno.and.mp3",
+      "rio": "audio/es/words/veintiuno.rio.mp3",
+      "cl": "audio/es/words/veintiuno.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "veintidos",
+    "text": "veintidós",
+    "en": "22",
+    "ru": "Двадцать два",
+    "ipa": "/bejn.tiˈðos/",
+    "soundEn": "bayn-tee-DOHS",
+    "soundRu": "бэйн-ти-до́с",
+    "context": "Знак ударения нужен: слово кончается на {{s|с}}, а ударение на последнем слоге.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/bejn.tiˈðoh/",
+        "soundEn": "bayn-tee-DOH",
+        "soundRu": "бэйн-ти-до́х"
+      },
+      "cl": {
+        "ipa": "/bejn.tiˈðoh/",
+        "soundEn": "bayn-tee-DOH",
+        "soundRu": "бэйн-ти-до́х"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/veintidos.es.mp3",
+      "mx": "audio/es/words/veintidos.mx.mp3",
+      "car": "audio/es/words/veintidos.car.mp3",
+      "and": "audio/es/words/veintidos.and.mp3",
+      "rio": "audio/es/words/veintidos.rio.mp3",
+      "cl": "audio/es/words/veintidos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "treinta",
+    "text": "treinta",
+    "en": "30",
+    "ru": "Тридцать",
+    "ipa": "/ˈtɾejn.ta/",
+    "soundEn": "TRAYN-tah",
+    "soundRu": "трэ́йн-та",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "es": "audio/es/words/treinta.es.mp3",
+      "mx": "audio/es/words/treinta.mx.mp3",
+      "car": "audio/es/words/treinta.car.mp3",
+      "and": "audio/es/words/treinta.and.mp3",
+      "rio": "audio/es/words/treinta.rio.mp3",
+      "cl": "audio/es/words/treinta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "treinta-y-uno",
+    "text": "treinta y uno",
+    "en": "31",
+    "ru": "Тридцать один",
+    "ipa": "/ˈtɾejn.ta i ˈu.no/",
+    "soundEn": "TRAYN-tah ee OO-noh",
+    "soundRu": "трэ́йн-та и у́-но",
+    "context": "С 31 — три слова через {{y|и|и}}: {{treinta y uno|трэ́йн-та и у́-но|тридцать один}}, {{cuarenta y dos|куа-рэ́н-та и дос|сорок два}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "es": "audio/es/words/treinta-y-uno.es.mp3",
+      "mx": "audio/es/words/treinta-y-uno.mx.mp3",
+      "car": "audio/es/words/treinta-y-uno.car.mp3",
+      "and": "audio/es/words/treinta-y-uno.and.mp3",
+      "rio": "audio/es/words/treinta-y-uno.rio.mp3",
+      "cl": "audio/es/words/treinta-y-uno.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuarenta",
+    "text": "cuarenta",
+    "en": "40",
+    "ru": "Сорок",
+    "ipa": "/kwaˈɾen.ta/",
+    "soundEn": "kwah-REN-tah",
+    "soundRu": "куа-рэ́н-та",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "es": "audio/es/words/cuarenta.es.mp3",
+      "mx": "audio/es/words/cuarenta.mx.mp3",
+      "car": "audio/es/words/cuarenta.car.mp3",
+      "and": "audio/es/words/cuarenta.and.mp3",
+      "rio": "audio/es/words/cuarenta.rio.mp3",
+      "cl": "audio/es/words/cuarenta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cincuenta",
+    "text": "cincuenta",
+    "en": "50",
+    "ru": "Пятьдесят",
+    "ipa": "/siŋˈkwen.ta/",
+    "soundEn": "seen-KWEN-tah",
+    "soundRu": "син-куэ́н-та",
+    "categories": [
+      "numbers-tens"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/θiŋˈkwen.ta/",
+        "soundEn": "theen-KWEN-tah",
+        "soundRu": "θин-куэ́н-та"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cincuenta.es.mp3",
+      "mx": "audio/es/words/cincuenta.mx.mp3",
+      "car": "audio/es/words/cincuenta.car.mp3",
+      "and": "audio/es/words/cincuenta.and.mp3",
+      "rio": "audio/es/words/cincuenta.rio.mp3",
+      "cl": "audio/es/words/cincuenta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sesenta",
+    "text": "sesenta",
+    "en": "60",
+    "ru": "Шестьдесят",
+    "ipa": "/seˈsen.ta/",
+    "soundEn": "seh-SEN-tah",
+    "soundRu": "сэ-сэ́н-та",
+    "context": "Не путайте с {{setenta|сэ-тэ́н-та|семьдесят}} — 70.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "es": "audio/es/words/sesenta.es.mp3",
+      "mx": "audio/es/words/sesenta.mx.mp3",
+      "car": "audio/es/words/sesenta.car.mp3",
+      "and": "audio/es/words/sesenta.and.mp3",
+      "rio": "audio/es/words/sesenta.rio.mp3",
+      "cl": "audio/es/words/sesenta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "setenta",
+    "text": "setenta",
+    "en": "70",
+    "ru": "Семьдесят",
+    "ipa": "/seˈten.ta/",
+    "soundEn": "seh-TEN-tah",
+    "soundRu": "сэ-тэ́н-та",
+    "context": "Не путайте с {{sesenta|сэ-сэ́н-та|шестьдесят}} — 60.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "es": "audio/es/words/setenta.es.mp3",
+      "mx": "audio/es/words/setenta.mx.mp3",
+      "car": "audio/es/words/setenta.car.mp3",
+      "and": "audio/es/words/setenta.and.mp3",
+      "rio": "audio/es/words/setenta.rio.mp3",
+      "cl": "audio/es/words/setenta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ochenta",
+    "text": "ochenta",
+    "en": "80",
+    "ru": "Восемьдесят",
+    "ipa": "/oˈtʃen.ta/",
+    "soundEn": "oh-CHEN-tah",
+    "soundRu": "о-че́н-та",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "es": "audio/es/words/ochenta.es.mp3",
+      "mx": "audio/es/words/ochenta.mx.mp3",
+      "car": "audio/es/words/ochenta.car.mp3",
+      "and": "audio/es/words/ochenta.and.mp3",
+      "rio": "audio/es/words/ochenta.rio.mp3",
+      "cl": "audio/es/words/ochenta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "noventa",
+    "text": "noventa",
+    "en": "90",
+    "ru": "Девяносто",
+    "ipa": "/noˈβen.ta/",
+    "soundEn": "noh-BEN-tah",
+    "soundRu": "но-бэ́н-та",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "es": "audio/es/words/noventa.es.mp3",
+      "mx": "audio/es/words/noventa.mx.mp3",
+      "car": "audio/es/words/noventa.car.mp3",
+      "and": "audio/es/words/noventa.and.mp3",
+      "rio": "audio/es/words/noventa.rio.mp3",
+      "cl": "audio/es/words/noventa.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cien",
+    "text": "cien",
+    "en": "100",
+    "ru": "Сто",
+    "ipa": "/sjen/",
+    "soundEn": "syen",
+    "soundRu": "сьен",
+    "context": "Ровно сто — {{cien|сьен|сто}}. От 101 до 199 — {{ciento|сье́н-то|сто}}: {{ciento uno|сье́н-то у́-но|сто один}}. Сто тысяч — {{cien mil|сьен миль|сто тысяч}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/θjen/",
+        "soundEn": "thyen",
+        "soundRu": "θьен"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cien.es.mp3",
+      "mx": "audio/es/words/cien.mx.mp3",
+      "car": "audio/es/words/cien.car.mp3",
+      "and": "audio/es/words/cien.and.mp3",
+      "rio": "audio/es/words/cien.rio.mp3",
+      "cl": "audio/es/words/cien.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ciento-uno",
+    "text": "ciento uno",
+    "en": "101",
+    "ru": "Сто один",
+    "ipa": "/ˈsjen.to ˈu.no/",
+    "soundEn": "SYEN-toh OO-noh",
+    "soundRu": "сье́н-то у́-но",
+    "context": "Сотня и остальное — без {{y|и|и}}: {{ciento uno|сье́н-то у́-но|сто один}}, {{ciento veinte|сье́н-то бэ́йн-тэ|сто двадцать}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/ˈθjen.to ˈu.no/",
+        "soundEn": "THYEN-toh OO-noh",
+        "soundRu": "θье́н-то у́-но"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/ciento-uno.es.mp3",
+      "mx": "audio/es/words/ciento-uno.mx.mp3",
+      "car": "audio/es/words/ciento-uno.car.mp3",
+      "and": "audio/es/words/ciento-uno.and.mp3",
+      "rio": "audio/es/words/ciento-uno.rio.mp3",
+      "cl": "audio/es/words/ciento-uno.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "doscientos",
+    "text": "doscientos",
+    "en": "200",
+    "ru": "Двести",
+    "ipa": "/dosˈsjen.tos/",
+    "soundEn": "dohs-SYEN-tohs",
+    "soundRu": "дос-сье́н-тос",
+    "context": "Сотни согласуются в роде: {{doscientas personas|дос-сье́н-тас пэр-со́-нас|двести человек}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/dosˈθjen.tos/",
+        "soundEn": "dohs-THYEN-tohs",
+        "soundRu": "дос-θье́н-тос"
+      },
+      "car": {
+        "ipa": "/dohˈsjen.toh/",
+        "soundEn": "doh-SYEN-toh",
+        "soundRu": "дох-сье́н-тох"
+      },
+      "cl": {
+        "ipa": "/dohˈsjen.toh/",
+        "soundEn": "doh-SYEN-toh",
+        "soundRu": "дох-сье́н-тох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/doscientos.es.mp3",
+      "mx": "audio/es/words/doscientos.mx.mp3",
+      "car": "audio/es/words/doscientos.car.mp3",
+      "and": "audio/es/words/doscientos.and.mp3",
+      "rio": "audio/es/words/doscientos.rio.mp3",
+      "cl": "audio/es/words/doscientos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "trescientos",
+    "text": "trescientos",
+    "en": "300",
+    "ru": "Триста",
+    "ipa": "/tɾesˈsjen.tos/",
+    "soundEn": "tres-SYEN-tohs",
+    "soundRu": "трэс-сье́н-тос",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/tɾesˈθjen.tos/",
+        "soundEn": "tres-THYEN-tohs",
+        "soundRu": "трэс-θье́н-тос"
+      },
+      "car": {
+        "ipa": "/tɾehˈsjen.toh/",
+        "soundEn": "treh-SYEN-toh",
+        "soundRu": "трэх-сье́н-тох"
+      },
+      "cl": {
+        "ipa": "/tɾehˈsjen.toh/",
+        "soundEn": "treh-SYEN-toh",
+        "soundRu": "трэх-сье́н-тох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/trescientos.es.mp3",
+      "mx": "audio/es/words/trescientos.mx.mp3",
+      "car": "audio/es/words/trescientos.car.mp3",
+      "and": "audio/es/words/trescientos.and.mp3",
+      "rio": "audio/es/words/trescientos.rio.mp3",
+      "cl": "audio/es/words/trescientos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuatrocientos",
+    "text": "cuatrocientos",
+    "en": "400",
+    "ru": "Четыреста",
+    "ipa": "/kwa.tɾoˈsjen.tos/",
+    "soundEn": "kwah-troh-SYEN-tohs",
+    "soundRu": "куа-тро-сье́н-тос",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/kwa.tɾoˈθjen.tos/",
+        "soundEn": "kwah-troh-THYEN-tohs",
+        "soundRu": "куа-тро-θье́н-тос"
+      },
+      "car": {
+        "ipa": "/kwa.tɾoˈsjen.toh/",
+        "soundEn": "kwah-troh-SYEN-toh",
+        "soundRu": "куа-тро-сье́н-тох"
+      },
+      "cl": {
+        "ipa": "/kwa.tɾoˈsjen.toh/",
+        "soundEn": "kwah-troh-SYEN-toh",
+        "soundRu": "куа-тро-сье́н-тох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cuatrocientos.es.mp3",
+      "mx": "audio/es/words/cuatrocientos.mx.mp3",
+      "car": "audio/es/words/cuatrocientos.car.mp3",
+      "and": "audio/es/words/cuatrocientos.and.mp3",
+      "rio": "audio/es/words/cuatrocientos.rio.mp3",
+      "cl": "audio/es/words/cuatrocientos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quinientos",
+    "text": "quinientos",
+    "en": "500",
+    "ru": "Пятьсот",
+    "ipa": "/kiˈnjen.tos/",
+    "soundEn": "kee-NYEN-tohs",
+    "soundRu": "ки-нье́н-тос",
+    "context": "Неправильная форма: не «{{cincocientos|син-ко-сье́н-тос|неправильно}}», а {{quinientos|ки-нье́н-тос|пятьсот}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/kiˈnjen.toh/",
+        "soundEn": "kee-NYEN-toh",
+        "soundRu": "ки-нье́н-тох"
+      },
+      "cl": {
+        "ipa": "/kiˈnjen.toh/",
+        "soundEn": "kee-NYEN-toh",
+        "soundRu": "ки-нье́н-тох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/quinientos.es.mp3",
+      "mx": "audio/es/words/quinientos.mx.mp3",
+      "car": "audio/es/words/quinientos.car.mp3",
+      "and": "audio/es/words/quinientos.and.mp3",
+      "rio": "audio/es/words/quinientos.rio.mp3",
+      "cl": "audio/es/words/quinientos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "seiscientos",
+    "text": "seiscientos",
+    "en": "600",
+    "ru": "Шестьсот",
+    "ipa": "/sejsˈsjen.tos/",
+    "soundEn": "says-SYEN-tohs",
+    "soundRu": "сэйс-сье́н-тос",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/sejsˈθjen.tos/",
+        "soundEn": "says-THYEN-tohs",
+        "soundRu": "сэйс-θье́н-тос"
+      },
+      "car": {
+        "ipa": "/sejhˈsjen.toh/",
+        "soundEn": "say-SYEN-toh",
+        "soundRu": "сэйх-сье́н-тох"
+      },
+      "cl": {
+        "ipa": "/sejhˈsjen.toh/",
+        "soundEn": "say-SYEN-toh",
+        "soundRu": "сэйх-сье́н-тох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/seiscientos.es.mp3",
+      "mx": "audio/es/words/seiscientos.mx.mp3",
+      "car": "audio/es/words/seiscientos.car.mp3",
+      "and": "audio/es/words/seiscientos.and.mp3",
+      "rio": "audio/es/words/seiscientos.rio.mp3",
+      "cl": "audio/es/words/seiscientos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "setecientos",
+    "text": "setecientos",
+    "en": "700",
+    "ru": "Семьсот",
+    "ipa": "/se.teˈsjen.tos/",
+    "soundEn": "seh-teh-SYEN-tohs",
+    "soundRu": "сэ-тэ-сье́н-тос",
+    "context": "Неправильная форма: из {{siete|сье́-тэ|семь}} пропадает {{i|и}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/se.teˈθjen.tos/",
+        "soundEn": "seh-teh-THYEN-tohs",
+        "soundRu": "сэ-тэ-θье́н-тос"
+      },
+      "car": {
+        "ipa": "/se.teˈsjen.toh/",
+        "soundEn": "seh-teh-SYEN-toh",
+        "soundRu": "сэ-тэ-сье́н-тох"
+      },
+      "cl": {
+        "ipa": "/se.teˈsjen.toh/",
+        "soundEn": "seh-teh-SYEN-toh",
+        "soundRu": "сэ-тэ-сье́н-тох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/setecientos.es.mp3",
+      "mx": "audio/es/words/setecientos.mx.mp3",
+      "car": "audio/es/words/setecientos.car.mp3",
+      "and": "audio/es/words/setecientos.and.mp3",
+      "rio": "audio/es/words/setecientos.rio.mp3",
+      "cl": "audio/es/words/setecientos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ochocientos",
+    "text": "ochocientos",
+    "en": "800",
+    "ru": "Восемьсот",
+    "ipa": "/o.tʃoˈsjen.tos/",
+    "soundEn": "oh-choh-SYEN-tohs",
+    "soundRu": "о-чо-сье́н-тос",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/o.tʃoˈθjen.tos/",
+        "soundEn": "oh-choh-THYEN-tohs",
+        "soundRu": "о-чо-θье́н-тос"
+      },
+      "car": {
+        "ipa": "/o.tʃoˈsjen.toh/",
+        "soundEn": "oh-choh-SYEN-toh",
+        "soundRu": "о-чо-сье́н-тох"
+      },
+      "cl": {
+        "ipa": "/o.tʃoˈsjen.toh/",
+        "soundEn": "oh-choh-SYEN-toh",
+        "soundRu": "о-чо-сье́н-тох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/ochocientos.es.mp3",
+      "mx": "audio/es/words/ochocientos.mx.mp3",
+      "car": "audio/es/words/ochocientos.car.mp3",
+      "and": "audio/es/words/ochocientos.and.mp3",
+      "rio": "audio/es/words/ochocientos.rio.mp3",
+      "cl": "audio/es/words/ochocientos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "novecientos",
+    "text": "novecientos",
+    "en": "900",
+    "ru": "Девятьсот",
+    "ipa": "/no.βeˈsjen.tos/",
+    "soundEn": "noh-beh-SYEN-tohs",
+    "soundRu": "но-бэ-сье́н-тос",
+    "context": "Неправильная форма: в {{nueve|нуэ́-бэ|девять}} {{ue|уэ}}, а здесь {{o|о}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/no.βeˈθjen.tos/",
+        "soundEn": "noh-beh-THYEN-tohs",
+        "soundRu": "но-бэ-θье́н-тос"
+      },
+      "car": {
+        "ipa": "/no.βeˈsjen.toh/",
+        "soundEn": "noh-beh-SYEN-toh",
+        "soundRu": "но-бэ-сье́н-тох"
+      },
+      "cl": {
+        "ipa": "/no.βeˈsjen.toh/",
+        "soundEn": "noh-beh-SYEN-toh",
+        "soundRu": "но-бэ-сье́н-тох"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/novecientos.es.mp3",
+      "mx": "audio/es/words/novecientos.mx.mp3",
+      "car": "audio/es/words/novecientos.car.mp3",
+      "and": "audio/es/words/novecientos.and.mp3",
+      "rio": "audio/es/words/novecientos.rio.mp3",
+      "cl": "audio/es/words/novecientos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mil",
+    "text": "mil",
+    "en": "1000",
+    "ru": "Тысяча",
+    "ipa": "/mil/",
+    "soundEn": "meel",
+    "soundRu": "миль",
+    "context": "Просто {{mil|миль|тысяча}}, без «один». Не изменяется: {{dos mil|дос миль|две тысячи}}, {{diez mil|дьес миль|десять тысяч}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "es": "audio/es/words/mil.es.mp3",
+      "mx": "audio/es/words/mil.mx.mp3",
+      "car": "audio/es/words/mil.car.mp3",
+      "and": "audio/es/words/mil.and.mp3",
+      "rio": "audio/es/words/mil.rio.mp3",
+      "cl": "audio/es/words/mil.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dos-mil",
+    "text": "dos mil",
+    "en": "2000",
+    "ru": "Две тысячи",
+    "ipa": "/dos mil/",
+    "soundEn": "dohs meel",
+    "soundRu": "дос миль",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/doh mil/",
+        "soundEn": "doh meel",
+        "soundRu": "дох миль"
+      },
+      "cl": {
+        "ipa": "/doh mil/",
+        "soundEn": "doh meel",
+        "soundRu": "дох миль"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/dos-mil.es.mp3",
+      "mx": "audio/es/words/dos-mil.mx.mp3",
+      "car": "audio/es/words/dos-mil.car.mp3",
+      "and": "audio/es/words/dos-mil.and.mp3",
+      "rio": "audio/es/words/dos-mil.rio.mp3",
+      "cl": "audio/es/words/dos-mil.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "diez-mil",
+    "text": "diez mil",
+    "en": "10000",
+    "ru": "Десять тысяч",
+    "ipa": "/djes mil/",
+    "soundEn": "dyes meel",
+    "soundRu": "дьес миль",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/djeθ mil/",
+        "soundEn": "dyeth meel",
+        "soundRu": "дьеθ миль"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/diez-mil.es.mp3",
+      "mx": "audio/es/words/diez-mil.mx.mp3",
+      "car": "audio/es/words/diez-mil.car.mp3",
+      "and": "audio/es/words/diez-mil.and.mp3",
+      "rio": "audio/es/words/diez-mil.rio.mp3",
+      "cl": "audio/es/words/diez-mil.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cien-mil",
+    "text": "cien mil",
+    "en": "100000",
+    "ru": "Сто тысяч",
+    "ipa": "/sjen mil/",
+    "soundEn": "syen meel",
+    "soundRu": "сьен миль",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/θjen mil/",
+        "soundEn": "thyen meel",
+        "soundRu": "θьен миль"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cien-mil.es.mp3",
+      "mx": "audio/es/words/cien-mil.mx.mp3",
+      "car": "audio/es/words/cien-mil.car.mp3",
+      "and": "audio/es/words/cien-mil.and.mp3",
+      "rio": "audio/es/words/cien-mil.rio.mp3",
+      "cl": "audio/es/words/cien-mil.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "un-millon",
+    "text": "un millón",
+    "gender": "m",
+    "en": "1000000",
+    "ru": "Миллион",
+    "ipa": "/un miˈʝon/",
+    "soundEn": "oon mee-YOHN",
+    "soundRu": "ун ми-йо́н",
+    "context": "Это существительное: {{un millón de euros|ун ми-йо́н дэ э́у-рос|миллион евро}}, {{dos millones|дос ми-йо́-нэс|два миллиона}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "variants": {
+      "rio": {
+        "ipa": "/un miˈʃon/",
+        "soundEn": "oon mee-SHOHN",
+        "soundRu": "ун ми-шо́н"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/un-millon.es.mp3",
+      "mx": "audio/es/words/un-millon.mx.mp3",
+      "car": "audio/es/words/un-millon.car.mp3",
+      "and": "audio/es/words/un-millon.and.mp3",
+      "rio": "audio/es/words/un-millon.rio.mp3",
+      "cl": "audio/es/words/un-millon.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mil-millones",
+    "text": "mil millones",
+    "en": "1000000000",
+    "ru": "Миллиард",
+    "ipa": "/mil miˈʝo.nes/",
+    "soundEn": "meel mee-YOH-nes",
+    "soundRu": "миль ми-йо́-нэс",
+    "context": "Осторожно: {{un billón|ун би-йо́н|триллион}} — это не миллиард, а триллион (миллион миллионов).",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/mil miˈʝo.neh/",
+        "soundEn": "meel mee-YOH-neh",
+        "soundRu": "миль ми-йо́-нэх"
+      },
+      "rio": {
+        "ipa": "/mil miˈʃo.nes/",
+        "soundEn": "meel mee-SHOH-nes",
+        "soundRu": "миль ми-шо́-нэс"
+      },
+      "cl": {
+        "ipa": "/mil miˈʝo.neh/",
+        "soundEn": "meel mee-YOH-neh",
+        "soundRu": "миль ми-йо́-нэх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/mil-millones.es.mp3",
+      "mx": "audio/es/words/mil-millones.mx.mp3",
+      "car": "audio/es/words/mil-millones.car.mp3",
+      "and": "audio/es/words/mil-millones.and.mp3",
+      "rio": "audio/es/words/mil-millones.rio.mp3",
+      "cl": "audio/es/words/mil-millones.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "primero",
+    "text": "primero",
+    "en": "1st",
+    "ru": "Первый",
+    "ipa": "/pɾiˈme.ɾo/",
+    "soundEn": "pree-MEH-roh",
+    "soundRu": "при-мэ́-ро",
+    "context": "Перед существительным мужского рода — {{primer|при-мэ́р|первый}}: {{el primer piso|эль при-мэ́р пи́-со|первый этаж}}. Женский род — {{primera|при-мэ́-ра|первая}}. В датах: {{el primero de mayo|эль при-мэ́-ро дэ ма́-йо|первое мая}} (в Испании чаще {{el uno de mayo|эль у́-но дэ ма́-йо|первое мая}}).",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "es": "audio/es/words/primero.es.mp3",
+      "mx": "audio/es/words/primero.mx.mp3",
+      "car": "audio/es/words/primero.car.mp3",
+      "and": "audio/es/words/primero.and.mp3",
+      "rio": "audio/es/words/primero.rio.mp3",
+      "cl": "audio/es/words/primero.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "segundo",
+    "text": "segundo",
+    "en": "2nd",
+    "ru": "Второй",
+    "ipa": "/seˈɣun.do/",
+    "soundEn": "seh-GOON-doh",
+    "soundRu": "сэ-гу́н-до",
+    "context": "Ещё значит «секунда»: {{un segundo|ун сэ-гу́н-до|секунду}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "es": "audio/es/words/segundo.es.mp3",
+      "mx": "audio/es/words/segundo.mx.mp3",
+      "car": "audio/es/words/segundo.car.mp3",
+      "and": "audio/es/words/segundo.and.mp3",
+      "rio": "audio/es/words/segundo.rio.mp3",
+      "cl": "audio/es/words/segundo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tercero",
+    "text": "tercero",
+    "en": "3rd",
+    "ru": "Третий",
+    "ipa": "/teɾˈse.ɾo/",
+    "soundEn": "tehr-SEH-roh",
+    "soundRu": "тэр-сэ́-ро",
+    "context": "Перед существительным мужского рода — {{tercer|тэр-сэ́р|третий}}: {{el tercer día|эль тэр-сэ́р ди́-а|третий день}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/teɾˈθe.ɾo/",
+        "soundEn": "tehr-THEH-roh",
+        "soundRu": "тэр-θэ́-ро"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/tercero.es.mp3",
+      "mx": "audio/es/words/tercero.mx.mp3",
+      "car": "audio/es/words/tercero.car.mp3",
+      "and": "audio/es/words/tercero.and.mp3",
+      "rio": "audio/es/words/tercero.rio.mp3",
+      "cl": "audio/es/words/tercero.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuarto",
+    "text": "cuarto",
+    "en": "4th",
+    "ru": "Четвёртый",
+    "ipa": "/ˈkwaɾ.to/",
+    "soundEn": "KWAHR-toh",
+    "soundRu": "куа́р-то",
+    "context": "Ещё значит «четверть» и «комната»: {{las tres y cuarto|лас трэс и куа́р-то|четверть четвёртого}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "es": "audio/es/words/cuarto.es.mp3",
+      "mx": "audio/es/words/cuarto.mx.mp3",
+      "car": "audio/es/words/cuarto.car.mp3",
+      "and": "audio/es/words/cuarto.and.mp3",
+      "rio": "audio/es/words/cuarto.rio.mp3",
+      "cl": "audio/es/words/cuarto.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quinto",
+    "text": "quinto",
+    "en": "5th",
+    "ru": "Пятый",
+    "ipa": "/ˈkin.to/",
+    "soundEn": "KEEN-toh",
+    "soundRu": "ки́н-то",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "es": "audio/es/words/quinto.es.mp3",
+      "mx": "audio/es/words/quinto.mx.mp3",
+      "car": "audio/es/words/quinto.car.mp3",
+      "and": "audio/es/words/quinto.and.mp3",
+      "rio": "audio/es/words/quinto.rio.mp3",
+      "cl": "audio/es/words/quinto.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sexto",
+    "text": "sexto",
+    "en": "6th",
+    "ru": "Шестой",
+    "ipa": "/ˈseks.to/",
+    "soundEn": "SEKS-toh",
+    "soundRu": "сэ́кс-то",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/ˈseh.to/",
+        "soundEn": "SEH-toh",
+        "soundRu": "сэ́х-то"
+      },
+      "cl": {
+        "ipa": "/ˈseh.to/",
+        "soundEn": "SEH-toh",
+        "soundRu": "сэ́х-то"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/sexto.es.mp3",
+      "mx": "audio/es/words/sexto.mx.mp3",
+      "car": "audio/es/words/sexto.car.mp3",
+      "and": "audio/es/words/sexto.and.mp3",
+      "rio": "audio/es/words/sexto.rio.mp3",
+      "cl": "audio/es/words/sexto.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "septimo",
+    "text": "séptimo",
+    "en": "7th",
+    "ru": "Седьмой",
+    "ipa": "/ˈsep.ti.mo/",
+    "soundEn": "SEP-tee-moh",
+    "soundRu": "сэ́п-ти-мо",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "es": "audio/es/words/septimo.es.mp3",
+      "mx": "audio/es/words/septimo.mx.mp3",
+      "car": "audio/es/words/septimo.car.mp3",
+      "and": "audio/es/words/septimo.and.mp3",
+      "rio": "audio/es/words/septimo.rio.mp3",
+      "cl": "audio/es/words/septimo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "octavo",
+    "text": "octavo",
+    "en": "8th",
+    "ru": "Восьмой",
+    "ipa": "/okˈta.βo/",
+    "soundEn": "ohk-TAH-boh",
+    "soundRu": "ок-та́-бо",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "es": "audio/es/words/octavo.es.mp3",
+      "mx": "audio/es/words/octavo.mx.mp3",
+      "car": "audio/es/words/octavo.car.mp3",
+      "and": "audio/es/words/octavo.and.mp3",
+      "rio": "audio/es/words/octavo.rio.mp3",
+      "cl": "audio/es/words/octavo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "noveno",
+    "text": "noveno",
+    "en": "9th",
+    "ru": "Девятый",
+    "ipa": "/noˈβe.no/",
+    "soundEn": "noh-BEH-noh",
+    "soundRu": "но-бэ́-но",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "es": "audio/es/words/noveno.es.mp3",
+      "mx": "audio/es/words/noveno.mx.mp3",
+      "car": "audio/es/words/noveno.car.mp3",
+      "and": "audio/es/words/noveno.and.mp3",
+      "rio": "audio/es/words/noveno.rio.mp3",
+      "cl": "audio/es/words/noveno.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "decimo",
+    "text": "décimo",
+    "en": "10th",
+    "ru": "Десятый",
+    "ipa": "/ˈde.si.mo/",
+    "soundEn": "DEH-see-moh",
+    "soundRu": "дэ́-си-мо",
+    "context": "Дальше обычно говорят просто число: {{el piso once|эль пи́-со о́н-сэ|одиннадцатый этаж}}, {{el siglo veinte|эль си́-гло бэ́йн-тэ|двадцатый век}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/ˈde.θi.mo/",
+        "soundEn": "DEH-thee-moh",
+        "soundRu": "дэ́-θи-мо"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/decimo.es.mp3",
+      "mx": "audio/es/words/decimo.mx.mp3",
+      "car": "audio/es/words/decimo.car.mp3",
+      "and": "audio/es/words/decimo.and.mp3",
+      "rio": "audio/es/words/decimo.rio.mp3",
+      "cl": "audio/es/words/decimo.cl.mp3"
     },
     "verified": false
   }

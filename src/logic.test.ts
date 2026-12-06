@@ -6,6 +6,7 @@ import { buildNumber, buildPrice, formula, frenchFormula, pluralForm, practiceCa
 import kaNumberParts from '../data/ka/number-parts.json';
 import plNumberParts from '../data/pl/number-parts.json';
 import frNumberParts from '../data/fr/number-parts.json';
+import esNumberParts from '../data/es/number-parts.json';
 import { makeQuestion, makeRound, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -294,6 +295,40 @@ describe('Polish numbers', () => {
     const price = a.find((c) => c.id.startsWith('practice-price-'));
     expect(price?.en).toMatch(/^\d+,\d\d zł$/);
     expect(a.every((c) => !c.context)).toBe(true);
+  });
+});
+
+describe('Spanish numbers', () => {
+  const parts = esNumberParts as unknown as NumberParts;
+  const text = (n: number) => buildNumber(n, parts).text;
+
+  it('writes 16–29 as one word, then tens + y + units; cien vs ciento; un before mil', () => {
+    expect(text(16)).toBe('dieciséis');
+    expect(text(29)).toBe('veintinueve');
+    expect(text(31)).toBe('treinta y uno');
+    expect(text(100)).toBe('cien');
+    expect(text(101)).toBe('ciento uno');
+    expect(text(1000)).toBe('mil');
+    expect(text(21000)).toBe('veintiún mil');
+    expect(text(100000)).toBe('cien mil');
+    expect(text(1987)).toBe('mil novecientos ochenta y siete');
+  });
+
+  it('reads each variant its own way and softens b, d, g after a vowel', () => {
+    const b = buildNumber(200, parts).variants!;
+    expect(b.es.soundRu).toBe('дос-θье́н-тос');
+    expect(b.mx.soundRu).toBe('дос-сье́н-тос');
+    expect(b.car.soundRu).toBe('дох-сье́н-тох');
+    expect(buildNumber(32, parts).variants!.mx.ipa).toBe('/ˈtɾejn.ta i ðos/');
+  });
+
+  it('says prices in euros, pesos with centavos, or whole thousands of pesos', () => {
+    const p = buildPrice(2, 50, parts).variants!;
+    expect([p.es.text, p.es.label]).toEqual(['dos euros con cincuenta', '2,50 €']);
+    expect([p.mx.text, p.mx.label]).toEqual(['dos pesos con cincuenta centavos', '$2.50']);
+    expect([p.cl.text, p.cl.label]).toEqual(['dos mil quinientos pesos', '$2.500']);
+    expect(buildPrice(21, 0, parts).variants!.es.text).toBe('veintiún euros');
+    expect(practiceCards(parts, 'es', 1).every((c) => c.variants && Object.keys(c.variants).length === 6)).toBe(true);
   });
 });
 

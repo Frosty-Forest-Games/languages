@@ -1,0 +1,2685 @@
+{
+  "about": "Pieces the Number practice deck builds Spanish numbers from (src/numbers.ts). Every piece has its sound in each of the six variants, with the stress marked, as on the number cards. Up to 29 every number is one word; 'un' and 'veintiún' are used before 'mil' and before nouns; 'cien' is exactly 100, 'ciento' is 100 in 101–199. Money is per variant: Spain says euros and céntimos with a decimal comma; Mexico and the Caribbean say pesos and centavos with a decimal point; Colombia, Argentina and Chile use no small coins, so a practice price of 2,50 becomes $2.500 (scale 1000). `npm run check-data` checks that numbers built from these pieces match the number cards in every variant.",
+  "system": "spanish",
+  "verified": false,
+  "units": [
+    {
+      "text": "cero",
+      "ru": "ноль",
+      "sounds": {
+        "es": {
+          "ipa": "ˈθe.ɾo",
+          "soundEn": "THEH-roh",
+          "soundRu": "θэ́-ро"
+        },
+        "mx": {
+          "ipa": "ˈse.ɾo",
+          "soundEn": "SEH-roh",
+          "soundRu": "сэ́-ро"
+        },
+        "car": {
+          "ipa": "ˈse.ɾo",
+          "soundEn": "SEH-roh",
+          "soundRu": "сэ́-ро"
+        },
+        "and": {
+          "ipa": "ˈse.ɾo",
+          "soundEn": "SEH-roh",
+          "soundRu": "сэ́-ро"
+        },
+        "rio": {
+          "ipa": "ˈse.ɾo",
+          "soundEn": "SEH-roh",
+          "soundRu": "сэ́-ро"
+        },
+        "cl": {
+          "ipa": "ˈse.ɾo",
+          "soundEn": "SEH-roh",
+          "soundRu": "сэ́-ро"
+        }
+      }
+    },
+    {
+      "text": "uno",
+      "ru": "один",
+      "sounds": {
+        "es": {
+          "ipa": "ˈu.no",
+          "soundEn": "OO-noh",
+          "soundRu": "у́-но"
+        },
+        "mx": {
+          "ipa": "ˈu.no",
+          "soundEn": "OO-noh",
+          "soundRu": "у́-но"
+        },
+        "car": {
+          "ipa": "ˈu.no",
+          "soundEn": "OO-noh",
+          "soundRu": "у́-но"
+        },
+        "and": {
+          "ipa": "ˈu.no",
+          "soundEn": "OO-noh",
+          "soundRu": "у́-но"
+        },
+        "rio": {
+          "ipa": "ˈu.no",
+          "soundEn": "OO-noh",
+          "soundRu": "у́-но"
+        },
+        "cl": {
+          "ipa": "ˈu.no",
+          "soundEn": "OO-noh",
+          "soundRu": "у́-но"
+        }
+      }
+    },
+    {
+      "text": "dos",
+      "ru": "два",
+      "sounds": {
+        "es": {
+          "ipa": "dos",
+          "soundEn": "dohs",
+          "soundRu": "дос"
+        },
+        "mx": {
+          "ipa": "dos",
+          "soundEn": "dohs",
+          "soundRu": "дос"
+        },
+        "car": {
+          "ipa": "doh",
+          "soundEn": "doh",
+          "soundRu": "дох"
+        },
+        "and": {
+          "ipa": "dos",
+          "soundEn": "dohs",
+          "soundRu": "дос"
+        },
+        "rio": {
+          "ipa": "dos",
+          "soundEn": "dohs",
+          "soundRu": "дос"
+        },
+        "cl": {
+          "ipa": "doh",
+          "soundEn": "doh",
+          "soundRu": "дох"
+        }
+      }
+    },
+    {
+      "text": "tres",
+      "ru": "три",
+      "sounds": {
+        "es": {
+          "ipa": "tɾes",
+          "soundEn": "tres",
+          "soundRu": "трэс"
+        },
+        "mx": {
+          "ipa": "tɾes",
+          "soundEn": "tres",
+          "soundRu": "трэс"
+        },
+        "car": {
+          "ipa": "tɾeh",
+          "soundEn": "treh",
+          "soundRu": "трэх"
+        },
+        "and": {
+          "ipa": "tɾes",
+          "soundEn": "tres",
+          "soundRu": "трэс"
+        },
+        "rio": {
+          "ipa": "tɾes",
+          "soundEn": "tres",
+          "soundRu": "трэс"
+        },
+        "cl": {
+          "ipa": "tɾeh",
+          "soundEn": "treh",
+          "soundRu": "трэх"
+        }
+      }
+    },
+    {
+      "text": "cuatro",
+      "ru": "четыре",
+      "sounds": {
+        "es": {
+          "ipa": "ˈkwa.tɾo",
+          "soundEn": "KWAH-troh",
+          "soundRu": "куа́-тро"
+        },
+        "mx": {
+          "ipa": "ˈkwa.tɾo",
+          "soundEn": "KWAH-troh",
+          "soundRu": "куа́-тро"
+        },
+        "car": {
+          "ipa": "ˈkwa.tɾo",
+          "soundEn": "KWAH-troh",
+          "soundRu": "куа́-тро"
+        },
+        "and": {
+          "ipa": "ˈkwa.tɾo",
+          "soundEn": "KWAH-troh",
+          "soundRu": "куа́-тро"
+        },
+        "rio": {
+          "ipa": "ˈkwa.tɾo",
+          "soundEn": "KWAH-troh",
+          "soundRu": "куа́-тро"
+        },
+        "cl": {
+          "ipa": "ˈkwa.tɾo",
+          "soundEn": "KWAH-troh",
+          "soundRu": "куа́-тро"
+        }
+      }
+    },
+    {
+      "text": "cinco",
+      "ru": "пять",
+      "sounds": {
+        "es": {
+          "ipa": "ˈθiŋ.ko",
+          "soundEn": "THEEN-koh",
+          "soundRu": "θи́н-ко"
+        },
+        "mx": {
+          "ipa": "ˈsiŋ.ko",
+          "soundEn": "SEEN-koh",
+          "soundRu": "си́н-ко"
+        },
+        "car": {
+          "ipa": "ˈsiŋ.ko",
+          "soundEn": "SEEN-koh",
+          "soundRu": "си́н-ко"
+        },
+        "and": {
+          "ipa": "ˈsiŋ.ko",
+          "soundEn": "SEEN-koh",
+          "soundRu": "си́н-ко"
+        },
+        "rio": {
+          "ipa": "ˈsiŋ.ko",
+          "soundEn": "SEEN-koh",
+          "soundRu": "си́н-ко"
+        },
+        "cl": {
+          "ipa": "ˈsiŋ.ko",
+          "soundEn": "SEEN-koh",
+          "soundRu": "си́н-ко"
+        }
+      }
+    },
+    {
+      "text": "seis",
+      "ru": "шесть",
+      "sounds": {
+        "es": {
+          "ipa": "sejs",
+          "soundEn": "says",
+          "soundRu": "сэйс"
+        },
+        "mx": {
+          "ipa": "sejs",
+          "soundEn": "says",
+          "soundRu": "сэйс"
+        },
+        "car": {
+          "ipa": "sejh",
+          "soundEn": "say",
+          "soundRu": "сэйх"
+        },
+        "and": {
+          "ipa": "sejs",
+          "soundEn": "says",
+          "soundRu": "сэйс"
+        },
+        "rio": {
+          "ipa": "sejs",
+          "soundEn": "says",
+          "soundRu": "сэйс"
+        },
+        "cl": {
+          "ipa": "sejh",
+          "soundEn": "say",
+          "soundRu": "сэйх"
+        }
+      }
+    },
+    {
+      "text": "siete",
+      "ru": "семь",
+      "sounds": {
+        "es": {
+          "ipa": "ˈsje.te",
+          "soundEn": "SYEH-teh",
+          "soundRu": "сье́-тэ"
+        },
+        "mx": {
+          "ipa": "ˈsje.te",
+          "soundEn": "SYEH-teh",
+          "soundRu": "сье́-тэ"
+        },
+        "car": {
+          "ipa": "ˈsje.te",
+          "soundEn": "SYEH-teh",
+          "soundRu": "сье́-тэ"
+        },
+        "and": {
+          "ipa": "ˈsje.te",
+          "soundEn": "SYEH-teh",
+          "soundRu": "сье́-тэ"
+        },
+        "rio": {
+          "ipa": "ˈsje.te",
+          "soundEn": "SYEH-teh",
+          "soundRu": "сье́-тэ"
+        },
+        "cl": {
+          "ipa": "ˈsje.te",
+          "soundEn": "SYEH-teh",
+          "soundRu": "сье́-тэ"
+        }
+      }
+    },
+    {
+      "text": "ocho",
+      "ru": "восемь",
+      "sounds": {
+        "es": {
+          "ipa": "ˈo.tʃo",
+          "soundEn": "OH-choh",
+          "soundRu": "о́-чо"
+        },
+        "mx": {
+          "ipa": "ˈo.tʃo",
+          "soundEn": "OH-choh",
+          "soundRu": "о́-чо"
+        },
+        "car": {
+          "ipa": "ˈo.tʃo",
+          "soundEn": "OH-choh",
+          "soundRu": "о́-чо"
+        },
+        "and": {
+          "ipa": "ˈo.tʃo",
+          "soundEn": "OH-choh",
+          "soundRu": "о́-чо"
+        },
+        "rio": {
+          "ipa": "ˈo.tʃo",
+          "soundEn": "OH-choh",
+          "soundRu": "о́-чо"
+        },
+        "cl": {
+          "ipa": "ˈo.tʃo",
+          "soundEn": "OH-choh",
+          "soundRu": "о́-чо"
+        }
+      }
+    },
+    {
+      "text": "nueve",
+      "ru": "девять",
+      "sounds": {
+        "es": {
+          "ipa": "ˈnwe.βe",
+          "soundEn": "NWEH-beh",
+          "soundRu": "нуэ́-бэ"
+        },
+        "mx": {
+          "ipa": "ˈnwe.βe",
+          "soundEn": "NWEH-beh",
+          "soundRu": "нуэ́-бэ"
+        },
+        "car": {
+          "ipa": "ˈnwe.βe",
+          "soundEn": "NWEH-beh",
+          "soundRu": "нуэ́-бэ"
+        },
+        "and": {
+          "ipa": "ˈnwe.βe",
+          "soundEn": "NWEH-beh",
+          "soundRu": "нуэ́-бэ"
+        },
+        "rio": {
+          "ipa": "ˈnwe.βe",
+          "soundEn": "NWEH-beh",
+          "soundRu": "нуэ́-бэ"
+        },
+        "cl": {
+          "ipa": "ˈnwe.βe",
+          "soundEn": "NWEH-beh",
+          "soundRu": "нуэ́-бэ"
+        }
+      }
+    },
+    {
+      "text": "diez",
+      "ru": "десять",
+      "sounds": {
+        "es": {
+          "ipa": "djeθ",
+          "soundEn": "dyeth",
+          "soundRu": "дьеθ"
+        },
+        "mx": {
+          "ipa": "djes",
+          "soundEn": "dyes",
+          "soundRu": "дьес"
+        },
+        "car": {
+          "ipa": "djes",
+          "soundEn": "dyes",
+          "soundRu": "дьес"
+        },
+        "and": {
+          "ipa": "djes",
+          "soundEn": "dyes",
+          "soundRu": "дьес"
+        },
+        "rio": {
+          "ipa": "djes",
+          "soundEn": "dyes",
+          "soundRu": "дьес"
+        },
+        "cl": {
+          "ipa": "djes",
+          "soundEn": "dyes",
+          "soundRu": "дьес"
+        }
+      }
+    },
+    {
+      "text": "once",
+      "ru": "одиннадцать",
+      "sounds": {
+        "es": {
+          "ipa": "ˈon.θe",
+          "soundEn": "OHN-theh",
+          "soundRu": "о́н-θэ"
+        },
+        "mx": {
+          "ipa": "ˈon.se",
+          "soundEn": "OHN-seh",
+          "soundRu": "о́н-сэ"
+        },
+        "car": {
+          "ipa": "ˈon.se",
+          "soundEn": "OHN-seh",
+          "soundRu": "о́н-сэ"
+        },
+        "and": {
+          "ipa": "ˈon.se",
+          "soundEn": "OHN-seh",
+          "soundRu": "о́н-сэ"
+        },
+        "rio": {
+          "ipa": "ˈon.se",
+          "soundEn": "OHN-seh",
+          "soundRu": "о́н-сэ"
+        },
+        "cl": {
+          "ipa": "ˈon.se",
+          "soundEn": "OHN-seh",
+          "soundRu": "о́н-сэ"
+        }
+      }
+    },
+    {
+      "text": "doce",
+      "ru": "двенадцать",
+      "sounds": {
+        "es": {
+          "ipa": "ˈdo.θe",
+          "soundEn": "DOH-theh",
+          "soundRu": "до́-θэ"
+        },
+        "mx": {
+          "ipa": "ˈdo.se",
+          "soundEn": "DOH-seh",
+          "soundRu": "до́-сэ"
+        },
+        "car": {
+          "ipa": "ˈdo.se",
+          "soundEn": "DOH-seh",
+          "soundRu": "до́-сэ"
+        },
+        "and": {
+          "ipa": "ˈdo.se",
+          "soundEn": "DOH-seh",
+          "soundRu": "до́-сэ"
+        },
+        "rio": {
+          "ipa": "ˈdo.se",
+          "soundEn": "DOH-seh",
+          "soundRu": "до́-сэ"
+        },
+        "cl": {
+          "ipa": "ˈdo.se",
+          "soundEn": "DOH-seh",
+          "soundRu": "до́-сэ"
+        }
+      }
+    },
+    {
+      "text": "trece",
+      "ru": "тринадцать",
+      "sounds": {
+        "es": {
+          "ipa": "ˈtɾe.θe",
+          "soundEn": "TREH-theh",
+          "soundRu": "трэ́-θэ"
+        },
+        "mx": {
+          "ipa": "ˈtɾe.se",
+          "soundEn": "TREH-seh",
+          "soundRu": "трэ́-сэ"
+        },
+        "car": {
+          "ipa": "ˈtɾe.se",
+          "soundEn": "TREH-seh",
+          "soundRu": "трэ́-сэ"
+        },
+        "and": {
+          "ipa": "ˈtɾe.se",
+          "soundEn": "TREH-seh",
+          "soundRu": "трэ́-сэ"
+        },
+        "rio": {
+          "ipa": "ˈtɾe.se",
+          "soundEn": "TREH-seh",
+          "soundRu": "трэ́-сэ"
+        },
+        "cl": {
+          "ipa": "ˈtɾe.se",
+          "soundEn": "TREH-seh",
+          "soundRu": "трэ́-сэ"
+        }
+      }
+    },
+    {
+      "text": "catorce",
+      "ru": "четырнадцать",
+      "sounds": {
+        "es": {
+          "ipa": "kaˈtoɾ.θe",
+          "soundEn": "kah-TOHR-theh",
+          "soundRu": "ка-то́р-θэ"
+        },
+        "mx": {
+          "ipa": "kaˈtoɾ.se",
+          "soundEn": "kah-TOHR-seh",
+          "soundRu": "ка-то́р-сэ"
+        },
+        "car": {
+          "ipa": "kaˈtoɾ.se",
+          "soundEn": "kah-TOHR-seh",
+          "soundRu": "ка-то́р-сэ"
+        },
+        "and": {
+          "ipa": "kaˈtoɾ.se",
+          "soundEn": "kah-TOHR-seh",
+          "soundRu": "ка-то́р-сэ"
+        },
+        "rio": {
+          "ipa": "kaˈtoɾ.se",
+          "soundEn": "kah-TOHR-seh",
+          "soundRu": "ка-то́р-сэ"
+        },
+        "cl": {
+          "ipa": "kaˈtoɾ.se",
+          "soundEn": "kah-TOHR-seh",
+          "soundRu": "ка-то́р-сэ"
+        }
+      }
+    },
+    {
+      "text": "quince",
+      "ru": "пятнадцать",
+      "sounds": {
+        "es": {
+          "ipa": "ˈkin.θe",
+          "soundEn": "KEEN-theh",
+          "soundRu": "ки́н-θэ"
+        },
+        "mx": {
+          "ipa": "ˈkin.se",
+          "soundEn": "KEEN-seh",
+          "soundRu": "ки́н-сэ"
+        },
+        "car": {
+          "ipa": "ˈkin.se",
+          "soundEn": "KEEN-seh",
+          "soundRu": "ки́н-сэ"
+        },
+        "and": {
+          "ipa": "ˈkin.se",
+          "soundEn": "KEEN-seh",
+          "soundRu": "ки́н-сэ"
+        },
+        "rio": {
+          "ipa": "ˈkin.se",
+          "soundEn": "KEEN-seh",
+          "soundRu": "ки́н-сэ"
+        },
+        "cl": {
+          "ipa": "ˈkin.se",
+          "soundEn": "KEEN-seh",
+          "soundRu": "ки́н-сэ"
+        }
+      }
+    },
+    {
+      "text": "dieciséis",
+      "ru": "шестнадцать",
+      "sounds": {
+        "es": {
+          "ipa": "dje.θiˈsejs",
+          "soundEn": "dyeh-thee-SAYS",
+          "soundRu": "дье-θи-сэ́йс"
+        },
+        "mx": {
+          "ipa": "dje.siˈsejs",
+          "soundEn": "dyeh-see-SAYS",
+          "soundRu": "дье-си-сэ́йс"
+        },
+        "car": {
+          "ipa": "dje.siˈsejh",
+          "soundEn": "dyeh-see-SAY",
+          "soundRu": "дье-си-сэ́йх"
+        },
+        "and": {
+          "ipa": "dje.siˈsejs",
+          "soundEn": "dyeh-see-SAYS",
+          "soundRu": "дье-си-сэ́йс"
+        },
+        "rio": {
+          "ipa": "dje.siˈsejs",
+          "soundEn": "dyeh-see-SAYS",
+          "soundRu": "дье-си-сэ́йс"
+        },
+        "cl": {
+          "ipa": "dje.siˈsejh",
+          "soundEn": "dyeh-see-SAY",
+          "soundRu": "дье-си-сэ́йх"
+        }
+      }
+    },
+    {
+      "text": "diecisiete",
+      "ru": "семнадцать",
+      "sounds": {
+        "es": {
+          "ipa": "dje.θiˈsje.te",
+          "soundEn": "dyeh-thee-SYEH-teh",
+          "soundRu": "дье-θи-сье́-тэ"
+        },
+        "mx": {
+          "ipa": "dje.siˈsje.te",
+          "soundEn": "dyeh-see-SYEH-teh",
+          "soundRu": "дье-си-сье́-тэ"
+        },
+        "car": {
+          "ipa": "dje.siˈsje.te",
+          "soundEn": "dyeh-see-SYEH-teh",
+          "soundRu": "дье-си-сье́-тэ"
+        },
+        "and": {
+          "ipa": "dje.siˈsje.te",
+          "soundEn": "dyeh-see-SYEH-teh",
+          "soundRu": "дье-си-сье́-тэ"
+        },
+        "rio": {
+          "ipa": "dje.siˈsje.te",
+          "soundEn": "dyeh-see-SYEH-teh",
+          "soundRu": "дье-си-сье́-тэ"
+        },
+        "cl": {
+          "ipa": "dje.siˈsje.te",
+          "soundEn": "dyeh-see-SYEH-teh",
+          "soundRu": "дье-си-сье́-тэ"
+        }
+      }
+    },
+    {
+      "text": "dieciocho",
+      "ru": "восемнадцать",
+      "sounds": {
+        "es": {
+          "ipa": "djeˈθjo.tʃo",
+          "soundEn": "dyeh-THYOH-choh",
+          "soundRu": "дье-θьо́-чо"
+        },
+        "mx": {
+          "ipa": "djeˈsjo.tʃo",
+          "soundEn": "dyeh-SYOH-choh",
+          "soundRu": "дье-сьо́-чо"
+        },
+        "car": {
+          "ipa": "djeˈsjo.tʃo",
+          "soundEn": "dyeh-SYOH-choh",
+          "soundRu": "дье-сьо́-чо"
+        },
+        "and": {
+          "ipa": "djeˈsjo.tʃo",
+          "soundEn": "dyeh-SYOH-choh",
+          "soundRu": "дье-сьо́-чо"
+        },
+        "rio": {
+          "ipa": "djeˈsjo.tʃo",
+          "soundEn": "dyeh-SYOH-choh",
+          "soundRu": "дье-сьо́-чо"
+        },
+        "cl": {
+          "ipa": "djeˈsjo.tʃo",
+          "soundEn": "dyeh-SYOH-choh",
+          "soundRu": "дье-сьо́-чо"
+        }
+      }
+    },
+    {
+      "text": "diecinueve",
+      "ru": "девятнадцать",
+      "sounds": {
+        "es": {
+          "ipa": "dje.θiˈnwe.βe",
+          "soundEn": "dyeh-thee-NWEH-beh",
+          "soundRu": "дье-θи-нуэ́-бэ"
+        },
+        "mx": {
+          "ipa": "dje.siˈnwe.βe",
+          "soundEn": "dyeh-see-NWEH-beh",
+          "soundRu": "дье-си-нуэ́-бэ"
+        },
+        "car": {
+          "ipa": "dje.siˈnwe.βe",
+          "soundEn": "dyeh-see-NWEH-beh",
+          "soundRu": "дье-си-нуэ́-бэ"
+        },
+        "and": {
+          "ipa": "dje.siˈnwe.βe",
+          "soundEn": "dyeh-see-NWEH-beh",
+          "soundRu": "дье-си-нуэ́-бэ"
+        },
+        "rio": {
+          "ipa": "dje.siˈnwe.βe",
+          "soundEn": "dyeh-see-NWEH-beh",
+          "soundRu": "дье-си-нуэ́-бэ"
+        },
+        "cl": {
+          "ipa": "dje.siˈnwe.βe",
+          "soundEn": "dyeh-see-NWEH-beh",
+          "soundRu": "дье-си-нуэ́-бэ"
+        }
+      }
+    },
+    {
+      "text": "veinte",
+      "ru": "двадцать",
+      "sounds": {
+        "es": {
+          "ipa": "ˈbejn.te",
+          "soundEn": "BAYN-teh",
+          "soundRu": "бэ́йн-тэ"
+        },
+        "mx": {
+          "ipa": "ˈbejn.te",
+          "soundEn": "BAYN-teh",
+          "soundRu": "бэ́йн-тэ"
+        },
+        "car": {
+          "ipa": "ˈbejn.te",
+          "soundEn": "BAYN-teh",
+          "soundRu": "бэ́йн-тэ"
+        },
+        "and": {
+          "ipa": "ˈbejn.te",
+          "soundEn": "BAYN-teh",
+          "soundRu": "бэ́йн-тэ"
+        },
+        "rio": {
+          "ipa": "ˈbejn.te",
+          "soundEn": "BAYN-teh",
+          "soundRu": "бэ́йн-тэ"
+        },
+        "cl": {
+          "ipa": "ˈbejn.te",
+          "soundEn": "BAYN-teh",
+          "soundRu": "бэ́йн-тэ"
+        }
+      }
+    },
+    {
+      "text": "veintiuno",
+      "ru": "двадцать один",
+      "sounds": {
+        "es": {
+          "ipa": "bejnˈtju.no",
+          "soundEn": "bayn-TYOO-noh",
+          "soundRu": "бэйн-тью́-но"
+        },
+        "mx": {
+          "ipa": "bejnˈtju.no",
+          "soundEn": "bayn-TYOO-noh",
+          "soundRu": "бэйн-тью́-но"
+        },
+        "car": {
+          "ipa": "bejnˈtju.no",
+          "soundEn": "bayn-TYOO-noh",
+          "soundRu": "бэйн-тью́-но"
+        },
+        "and": {
+          "ipa": "bejnˈtju.no",
+          "soundEn": "bayn-TYOO-noh",
+          "soundRu": "бэйн-тью́-но"
+        },
+        "rio": {
+          "ipa": "bejnˈtju.no",
+          "soundEn": "bayn-TYOO-noh",
+          "soundRu": "бэйн-тью́-но"
+        },
+        "cl": {
+          "ipa": "bejnˈtju.no",
+          "soundEn": "bayn-TYOO-noh",
+          "soundRu": "бэйн-тью́-но"
+        }
+      }
+    },
+    {
+      "text": "veintidós",
+      "ru": "двадцать два",
+      "sounds": {
+        "es": {
+          "ipa": "bejn.tiˈðos",
+          "soundEn": "bayn-tee-DOHS",
+          "soundRu": "бэйн-ти-до́с"
+        },
+        "mx": {
+          "ipa": "bejn.tiˈðos",
+          "soundEn": "bayn-tee-DOHS",
+          "soundRu": "бэйн-ти-до́с"
+        },
+        "car": {
+          "ipa": "bejn.tiˈðoh",
+          "soundEn": "bayn-tee-DOH",
+          "soundRu": "бэйн-ти-до́х"
+        },
+        "and": {
+          "ipa": "bejn.tiˈðos",
+          "soundEn": "bayn-tee-DOHS",
+          "soundRu": "бэйн-ти-до́с"
+        },
+        "rio": {
+          "ipa": "bejn.tiˈðos",
+          "soundEn": "bayn-tee-DOHS",
+          "soundRu": "бэйн-ти-до́с"
+        },
+        "cl": {
+          "ipa": "bejn.tiˈðoh",
+          "soundEn": "bayn-tee-DOH",
+          "soundRu": "бэйн-ти-до́х"
+        }
+      }
+    },
+    {
+      "text": "veintitrés",
+      "ru": "двадцать три",
+      "sounds": {
+        "es": {
+          "ipa": "bejn.tiˈtɾes",
+          "soundEn": "bayn-tee-TRES",
+          "soundRu": "бэйн-ти-трэ́с"
+        },
+        "mx": {
+          "ipa": "bejn.tiˈtɾes",
+          "soundEn": "bayn-tee-TRES",
+          "soundRu": "бэйн-ти-трэ́с"
+        },
+        "car": {
+          "ipa": "bejn.tiˈtɾeh",
+          "soundEn": "bayn-tee-TREH",
+          "soundRu": "бэйн-ти-трэ́х"
+        },
+        "and": {
+          "ipa": "bejn.tiˈtɾes",
+          "soundEn": "bayn-tee-TRES",
+          "soundRu": "бэйн-ти-трэ́с"
+        },
+        "rio": {
+          "ipa": "bejn.tiˈtɾes",
+          "soundEn": "bayn-tee-TRES",
+          "soundRu": "бэйн-ти-трэ́с"
+        },
+        "cl": {
+          "ipa": "bejn.tiˈtɾeh",
+          "soundEn": "bayn-tee-TREH",
+          "soundRu": "бэйн-ти-трэ́х"
+        }
+      }
+    },
+    {
+      "text": "veinticuatro",
+      "ru": "двадцать четыре",
+      "sounds": {
+        "es": {
+          "ipa": "bejn.tiˈkwa.tɾo",
+          "soundEn": "bayn-tee-KWAH-troh",
+          "soundRu": "бэйн-ти-куа́-тро"
+        },
+        "mx": {
+          "ipa": "bejn.tiˈkwa.tɾo",
+          "soundEn": "bayn-tee-KWAH-troh",
+          "soundRu": "бэйн-ти-куа́-тро"
+        },
+        "car": {
+          "ipa": "bejn.tiˈkwa.tɾo",
+          "soundEn": "bayn-tee-KWAH-troh",
+          "soundRu": "бэйн-ти-куа́-тро"
+        },
+        "and": {
+          "ipa": "bejn.tiˈkwa.tɾo",
+          "soundEn": "bayn-tee-KWAH-troh",
+          "soundRu": "бэйн-ти-куа́-тро"
+        },
+        "rio": {
+          "ipa": "bejn.tiˈkwa.tɾo",
+          "soundEn": "bayn-tee-KWAH-troh",
+          "soundRu": "бэйн-ти-куа́-тро"
+        },
+        "cl": {
+          "ipa": "bejn.tiˈkwa.tɾo",
+          "soundEn": "bayn-tee-KWAH-troh",
+          "soundRu": "бэйн-ти-куа́-тро"
+        }
+      }
+    },
+    {
+      "text": "veinticinco",
+      "ru": "двадцать пять",
+      "sounds": {
+        "es": {
+          "ipa": "bejn.tiˈθiŋ.ko",
+          "soundEn": "bayn-tee-THEEN-koh",
+          "soundRu": "бэйн-ти-θи́н-ко"
+        },
+        "mx": {
+          "ipa": "bejn.tiˈsiŋ.ko",
+          "soundEn": "bayn-tee-SEEN-koh",
+          "soundRu": "бэйн-ти-си́н-ко"
+        },
+        "car": {
+          "ipa": "bejn.tiˈsiŋ.ko",
+          "soundEn": "bayn-tee-SEEN-koh",
+          "soundRu": "бэйн-ти-си́н-ко"
+        },
+        "and": {
+          "ipa": "bejn.tiˈsiŋ.ko",
+          "soundEn": "bayn-tee-SEEN-koh",
+          "soundRu": "бэйн-ти-си́н-ко"
+        },
+        "rio": {
+          "ipa": "bejn.tiˈsiŋ.ko",
+          "soundEn": "bayn-tee-SEEN-koh",
+          "soundRu": "бэйн-ти-си́н-ко"
+        },
+        "cl": {
+          "ipa": "bejn.tiˈsiŋ.ko",
+          "soundEn": "bayn-tee-SEEN-koh",
+          "soundRu": "бэйн-ти-си́н-ко"
+        }
+      }
+    },
+    {
+      "text": "veintiséis",
+      "ru": "двадцать шесть",
+      "sounds": {
+        "es": {
+          "ipa": "bejn.tiˈsejs",
+          "soundEn": "bayn-tee-SAYS",
+          "soundRu": "бэйн-ти-сэ́йс"
+        },
+        "mx": {
+          "ipa": "bejn.tiˈsejs",
+          "soundEn": "bayn-tee-SAYS",
+          "soundRu": "бэйн-ти-сэ́йс"
+        },
+        "car": {
+          "ipa": "bejn.tiˈsejh",
+          "soundEn": "bayn-tee-SAY",
+          "soundRu": "бэйн-ти-сэ́йх"
+        },
+        "and": {
+          "ipa": "bejn.tiˈsejs",
+          "soundEn": "bayn-tee-SAYS",
+          "soundRu": "бэйн-ти-сэ́йс"
+        },
+        "rio": {
+          "ipa": "bejn.tiˈsejs",
+          "soundEn": "bayn-tee-SAYS",
+          "soundRu": "бэйн-ти-сэ́йс"
+        },
+        "cl": {
+          "ipa": "bejn.tiˈsejh",
+          "soundEn": "bayn-tee-SAY",
+          "soundRu": "бэйн-ти-сэ́йх"
+        }
+      }
+    },
+    {
+      "text": "veintisiete",
+      "ru": "двадцать семь",
+      "sounds": {
+        "es": {
+          "ipa": "bejn.tiˈsje.te",
+          "soundEn": "bayn-tee-SYEH-teh",
+          "soundRu": "бэйн-ти-сье́-тэ"
+        },
+        "mx": {
+          "ipa": "bejn.tiˈsje.te",
+          "soundEn": "bayn-tee-SYEH-teh",
+          "soundRu": "бэйн-ти-сье́-тэ"
+        },
+        "car": {
+          "ipa": "bejn.tiˈsje.te",
+          "soundEn": "bayn-tee-SYEH-teh",
+          "soundRu": "бэйн-ти-сье́-тэ"
+        },
+        "and": {
+          "ipa": "bejn.tiˈsje.te",
+          "soundEn": "bayn-tee-SYEH-teh",
+          "soundRu": "бэйн-ти-сье́-тэ"
+        },
+        "rio": {
+          "ipa": "bejn.tiˈsje.te",
+          "soundEn": "bayn-tee-SYEH-teh",
+          "soundRu": "бэйн-ти-сье́-тэ"
+        },
+        "cl": {
+          "ipa": "bejn.tiˈsje.te",
+          "soundEn": "bayn-tee-SYEH-teh",
+          "soundRu": "бэйн-ти-сье́-тэ"
+        }
+      }
+    },
+    {
+      "text": "veintiocho",
+      "ru": "двадцать восемь",
+      "sounds": {
+        "es": {
+          "ipa": "bejnˈtjo.tʃo",
+          "soundEn": "bayn-TYOH-choh",
+          "soundRu": "бэйн-тьо́-чо"
+        },
+        "mx": {
+          "ipa": "bejnˈtjo.tʃo",
+          "soundEn": "bayn-TYOH-choh",
+          "soundRu": "бэйн-тьо́-чо"
+        },
+        "car": {
+          "ipa": "bejnˈtjo.tʃo",
+          "soundEn": "bayn-TYOH-choh",
+          "soundRu": "бэйн-тьо́-чо"
+        },
+        "and": {
+          "ipa": "bejnˈtjo.tʃo",
+          "soundEn": "bayn-TYOH-choh",
+          "soundRu": "бэйн-тьо́-чо"
+        },
+        "rio": {
+          "ipa": "bejnˈtjo.tʃo",
+          "soundEn": "bayn-TYOH-choh",
+          "soundRu": "бэйн-тьо́-чо"
+        },
+        "cl": {
+          "ipa": "bejnˈtjo.tʃo",
+          "soundEn": "bayn-TYOH-choh",
+          "soundRu": "бэйн-тьо́-чо"
+        }
+      }
+    },
+    {
+      "text": "veintinueve",
+      "ru": "двадцать девять",
+      "sounds": {
+        "es": {
+          "ipa": "bejn.tiˈnwe.βe",
+          "soundEn": "bayn-tee-NWEH-beh",
+          "soundRu": "бэйн-ти-нуэ́-бэ"
+        },
+        "mx": {
+          "ipa": "bejn.tiˈnwe.βe",
+          "soundEn": "bayn-tee-NWEH-beh",
+          "soundRu": "бэйн-ти-нуэ́-бэ"
+        },
+        "car": {
+          "ipa": "bejn.tiˈnwe.βe",
+          "soundEn": "bayn-tee-NWEH-beh",
+          "soundRu": "бэйн-ти-нуэ́-бэ"
+        },
+        "and": {
+          "ipa": "bejn.tiˈnwe.βe",
+          "soundEn": "bayn-tee-NWEH-beh",
+          "soundRu": "бэйн-ти-нуэ́-бэ"
+        },
+        "rio": {
+          "ipa": "bejn.tiˈnwe.βe",
+          "soundEn": "bayn-tee-NWEH-beh",
+          "soundRu": "бэйн-ти-нуэ́-бэ"
+        },
+        "cl": {
+          "ipa": "bejn.tiˈnwe.βe",
+          "soundEn": "bayn-tee-NWEH-beh",
+          "soundRu": "бэйн-ти-нуэ́-бэ"
+        }
+      }
+    }
+  ],
+  "un": {
+    "text": "un",
+    "ru": "один (перед словом)",
+    "sounds": {
+      "es": {
+        "ipa": "un",
+        "soundEn": "oon",
+        "soundRu": "ун"
+      },
+      "mx": {
+        "ipa": "un",
+        "soundEn": "oon",
+        "soundRu": "ун"
+      },
+      "car": {
+        "ipa": "un",
+        "soundEn": "oon",
+        "soundRu": "ун"
+      },
+      "and": {
+        "ipa": "un",
+        "soundEn": "oon",
+        "soundRu": "ун"
+      },
+      "rio": {
+        "ipa": "un",
+        "soundEn": "oon",
+        "soundRu": "ун"
+      },
+      "cl": {
+        "ipa": "un",
+        "soundEn": "oon",
+        "soundRu": "ун"
+      }
+    }
+  },
+  "veintiun": {
+    "text": "veintiún",
+    "ru": "двадцать один (перед словом)",
+    "sounds": {
+      "es": {
+        "ipa": "bejnˈtjun",
+        "soundEn": "bayn-TYOON",
+        "soundRu": "бэйн-тью́н"
+      },
+      "mx": {
+        "ipa": "bejnˈtjun",
+        "soundEn": "bayn-TYOON",
+        "soundRu": "бэйн-тью́н"
+      },
+      "car": {
+        "ipa": "bejnˈtjun",
+        "soundEn": "bayn-TYOON",
+        "soundRu": "бэйн-тью́н"
+      },
+      "and": {
+        "ipa": "bejnˈtjun",
+        "soundEn": "bayn-TYOON",
+        "soundRu": "бэйн-тью́н"
+      },
+      "rio": {
+        "ipa": "bejnˈtjun",
+        "soundEn": "bayn-TYOON",
+        "soundRu": "бэйн-тью́н"
+      },
+      "cl": {
+        "ipa": "bejnˈtjun",
+        "soundEn": "bayn-TYOON",
+        "soundRu": "бэйн-тью́н"
+      }
+    }
+  },
+  "tens": {
+    "30": {
+      "text": "treinta",
+      "ru": "тридцать",
+      "sounds": {
+        "es": {
+          "ipa": "ˈtɾejn.ta",
+          "soundEn": "TRAYN-tah",
+          "soundRu": "трэ́йн-та"
+        },
+        "mx": {
+          "ipa": "ˈtɾejn.ta",
+          "soundEn": "TRAYN-tah",
+          "soundRu": "трэ́йн-та"
+        },
+        "car": {
+          "ipa": "ˈtɾejn.ta",
+          "soundEn": "TRAYN-tah",
+          "soundRu": "трэ́йн-та"
+        },
+        "and": {
+          "ipa": "ˈtɾejn.ta",
+          "soundEn": "TRAYN-tah",
+          "soundRu": "трэ́йн-та"
+        },
+        "rio": {
+          "ipa": "ˈtɾejn.ta",
+          "soundEn": "TRAYN-tah",
+          "soundRu": "трэ́йн-та"
+        },
+        "cl": {
+          "ipa": "ˈtɾejn.ta",
+          "soundEn": "TRAYN-tah",
+          "soundRu": "трэ́йн-та"
+        }
+      }
+    },
+    "40": {
+      "text": "cuarenta",
+      "ru": "сорок",
+      "sounds": {
+        "es": {
+          "ipa": "kwaˈɾen.ta",
+          "soundEn": "kwah-REN-tah",
+          "soundRu": "куа-рэ́н-та"
+        },
+        "mx": {
+          "ipa": "kwaˈɾen.ta",
+          "soundEn": "kwah-REN-tah",
+          "soundRu": "куа-рэ́н-та"
+        },
+        "car": {
+          "ipa": "kwaˈɾen.ta",
+          "soundEn": "kwah-REN-tah",
+          "soundRu": "куа-рэ́н-та"
+        },
+        "and": {
+          "ipa": "kwaˈɾen.ta",
+          "soundEn": "kwah-REN-tah",
+          "soundRu": "куа-рэ́н-та"
+        },
+        "rio": {
+          "ipa": "kwaˈɾen.ta",
+          "soundEn": "kwah-REN-tah",
+          "soundRu": "куа-рэ́н-та"
+        },
+        "cl": {
+          "ipa": "kwaˈɾen.ta",
+          "soundEn": "kwah-REN-tah",
+          "soundRu": "куа-рэ́н-та"
+        }
+      }
+    },
+    "50": {
+      "text": "cincuenta",
+      "ru": "пятьдесят",
+      "sounds": {
+        "es": {
+          "ipa": "θiŋˈkwen.ta",
+          "soundEn": "theen-KWEN-tah",
+          "soundRu": "θин-куэ́н-та"
+        },
+        "mx": {
+          "ipa": "siŋˈkwen.ta",
+          "soundEn": "seen-KWEN-tah",
+          "soundRu": "син-куэ́н-та"
+        },
+        "car": {
+          "ipa": "siŋˈkwen.ta",
+          "soundEn": "seen-KWEN-tah",
+          "soundRu": "син-куэ́н-та"
+        },
+        "and": {
+          "ipa": "siŋˈkwen.ta",
+          "soundEn": "seen-KWEN-tah",
+          "soundRu": "син-куэ́н-та"
+        },
+        "rio": {
+          "ipa": "siŋˈkwen.ta",
+          "soundEn": "seen-KWEN-tah",
+          "soundRu": "син-куэ́н-та"
+        },
+        "cl": {
+          "ipa": "siŋˈkwen.ta",
+          "soundEn": "seen-KWEN-tah",
+          "soundRu": "син-куэ́н-та"
+        }
+      }
+    },
+    "60": {
+      "text": "sesenta",
+      "ru": "шестьдесят",
+      "sounds": {
+        "es": {
+          "ipa": "seˈsen.ta",
+          "soundEn": "seh-SEN-tah",
+          "soundRu": "сэ-сэ́н-та"
+        },
+        "mx": {
+          "ipa": "seˈsen.ta",
+          "soundEn": "seh-SEN-tah",
+          "soundRu": "сэ-сэ́н-та"
+        },
+        "car": {
+          "ipa": "seˈsen.ta",
+          "soundEn": "seh-SEN-tah",
+          "soundRu": "сэ-сэ́н-та"
+        },
+        "and": {
+          "ipa": "seˈsen.ta",
+          "soundEn": "seh-SEN-tah",
+          "soundRu": "сэ-сэ́н-та"
+        },
+        "rio": {
+          "ipa": "seˈsen.ta",
+          "soundEn": "seh-SEN-tah",
+          "soundRu": "сэ-сэ́н-та"
+        },
+        "cl": {
+          "ipa": "seˈsen.ta",
+          "soundEn": "seh-SEN-tah",
+          "soundRu": "сэ-сэ́н-та"
+        }
+      }
+    },
+    "70": {
+      "text": "setenta",
+      "ru": "семьдесят",
+      "sounds": {
+        "es": {
+          "ipa": "seˈten.ta",
+          "soundEn": "seh-TEN-tah",
+          "soundRu": "сэ-тэ́н-та"
+        },
+        "mx": {
+          "ipa": "seˈten.ta",
+          "soundEn": "seh-TEN-tah",
+          "soundRu": "сэ-тэ́н-та"
+        },
+        "car": {
+          "ipa": "seˈten.ta",
+          "soundEn": "seh-TEN-tah",
+          "soundRu": "сэ-тэ́н-та"
+        },
+        "and": {
+          "ipa": "seˈten.ta",
+          "soundEn": "seh-TEN-tah",
+          "soundRu": "сэ-тэ́н-та"
+        },
+        "rio": {
+          "ipa": "seˈten.ta",
+          "soundEn": "seh-TEN-tah",
+          "soundRu": "сэ-тэ́н-та"
+        },
+        "cl": {
+          "ipa": "seˈten.ta",
+          "soundEn": "seh-TEN-tah",
+          "soundRu": "сэ-тэ́н-та"
+        }
+      }
+    },
+    "80": {
+      "text": "ochenta",
+      "ru": "восемьдесят",
+      "sounds": {
+        "es": {
+          "ipa": "oˈtʃen.ta",
+          "soundEn": "oh-CHEN-tah",
+          "soundRu": "о-че́н-та"
+        },
+        "mx": {
+          "ipa": "oˈtʃen.ta",
+          "soundEn": "oh-CHEN-tah",
+          "soundRu": "о-че́н-та"
+        },
+        "car": {
+          "ipa": "oˈtʃen.ta",
+          "soundEn": "oh-CHEN-tah",
+          "soundRu": "о-че́н-та"
+        },
+        "and": {
+          "ipa": "oˈtʃen.ta",
+          "soundEn": "oh-CHEN-tah",
+          "soundRu": "о-че́н-та"
+        },
+        "rio": {
+          "ipa": "oˈtʃen.ta",
+          "soundEn": "oh-CHEN-tah",
+          "soundRu": "о-че́н-та"
+        },
+        "cl": {
+          "ipa": "oˈtʃen.ta",
+          "soundEn": "oh-CHEN-tah",
+          "soundRu": "о-че́н-та"
+        }
+      }
+    },
+    "90": {
+      "text": "noventa",
+      "ru": "девяносто",
+      "sounds": {
+        "es": {
+          "ipa": "noˈβen.ta",
+          "soundEn": "noh-BEN-tah",
+          "soundRu": "но-бэ́н-та"
+        },
+        "mx": {
+          "ipa": "noˈβen.ta",
+          "soundEn": "noh-BEN-tah",
+          "soundRu": "но-бэ́н-та"
+        },
+        "car": {
+          "ipa": "noˈβen.ta",
+          "soundEn": "noh-BEN-tah",
+          "soundRu": "но-бэ́н-та"
+        },
+        "and": {
+          "ipa": "noˈβen.ta",
+          "soundEn": "noh-BEN-tah",
+          "soundRu": "но-бэ́н-та"
+        },
+        "rio": {
+          "ipa": "noˈβen.ta",
+          "soundEn": "noh-BEN-tah",
+          "soundRu": "но-бэ́н-та"
+        },
+        "cl": {
+          "ipa": "noˈβen.ta",
+          "soundEn": "noh-BEN-tah",
+          "soundRu": "но-бэ́н-та"
+        }
+      }
+    }
+  },
+  "and": {
+    "text": "y",
+    "ru": "и",
+    "en": "+",
+    "sounds": {
+      "es": {
+        "ipa": "i",
+        "soundEn": "ee",
+        "soundRu": "и"
+      },
+      "mx": {
+        "ipa": "i",
+        "soundEn": "ee",
+        "soundRu": "и"
+      },
+      "car": {
+        "ipa": "i",
+        "soundEn": "ee",
+        "soundRu": "и"
+      },
+      "and": {
+        "ipa": "i",
+        "soundEn": "ee",
+        "soundRu": "и"
+      },
+      "rio": {
+        "ipa": "i",
+        "soundEn": "ee",
+        "soundRu": "и"
+      },
+      "cl": {
+        "ipa": "i",
+        "soundEn": "ee",
+        "soundRu": "и"
+      }
+    }
+  },
+  "hundred": {
+    "text": "cien",
+    "ru": "сто",
+    "sounds": {
+      "es": {
+        "ipa": "θjen",
+        "soundEn": "thyen",
+        "soundRu": "θьен"
+      },
+      "mx": {
+        "ipa": "sjen",
+        "soundEn": "syen",
+        "soundRu": "сьен"
+      },
+      "car": {
+        "ipa": "sjen",
+        "soundEn": "syen",
+        "soundRu": "сьен"
+      },
+      "and": {
+        "ipa": "sjen",
+        "soundEn": "syen",
+        "soundRu": "сьен"
+      },
+      "rio": {
+        "ipa": "sjen",
+        "soundEn": "syen",
+        "soundRu": "сьен"
+      },
+      "cl": {
+        "ipa": "sjen",
+        "soundEn": "syen",
+        "soundRu": "сьен"
+      }
+    }
+  },
+  "hundreds": {
+    "100": {
+      "text": "ciento",
+      "ru": "сто",
+      "sounds": {
+        "es": {
+          "ipa": "ˈθjen.to",
+          "soundEn": "THYEN-toh",
+          "soundRu": "θье́н-то"
+        },
+        "mx": {
+          "ipa": "ˈsjen.to",
+          "soundEn": "SYEN-toh",
+          "soundRu": "сье́н-то"
+        },
+        "car": {
+          "ipa": "ˈsjen.to",
+          "soundEn": "SYEN-toh",
+          "soundRu": "сье́н-то"
+        },
+        "and": {
+          "ipa": "ˈsjen.to",
+          "soundEn": "SYEN-toh",
+          "soundRu": "сье́н-то"
+        },
+        "rio": {
+          "ipa": "ˈsjen.to",
+          "soundEn": "SYEN-toh",
+          "soundRu": "сье́н-то"
+        },
+        "cl": {
+          "ipa": "ˈsjen.to",
+          "soundEn": "SYEN-toh",
+          "soundRu": "сье́н-то"
+        }
+      }
+    },
+    "200": {
+      "text": "doscientos",
+      "ru": "двести",
+      "sounds": {
+        "es": {
+          "ipa": "dosˈθjen.tos",
+          "soundEn": "dohs-THYEN-tohs",
+          "soundRu": "дос-θье́н-тос"
+        },
+        "mx": {
+          "ipa": "dosˈsjen.tos",
+          "soundEn": "dohs-SYEN-tohs",
+          "soundRu": "дос-сье́н-тос"
+        },
+        "car": {
+          "ipa": "dohˈsjen.toh",
+          "soundEn": "doh-SYEN-toh",
+          "soundRu": "дох-сье́н-тох"
+        },
+        "and": {
+          "ipa": "dosˈsjen.tos",
+          "soundEn": "dohs-SYEN-tohs",
+          "soundRu": "дос-сье́н-тос"
+        },
+        "rio": {
+          "ipa": "dosˈsjen.tos",
+          "soundEn": "dohs-SYEN-tohs",
+          "soundRu": "дос-сье́н-тос"
+        },
+        "cl": {
+          "ipa": "dohˈsjen.toh",
+          "soundEn": "doh-SYEN-toh",
+          "soundRu": "дох-сье́н-тох"
+        }
+      }
+    },
+    "300": {
+      "text": "trescientos",
+      "ru": "триста",
+      "sounds": {
+        "es": {
+          "ipa": "tɾesˈθjen.tos",
+          "soundEn": "tres-THYEN-tohs",
+          "soundRu": "трэс-θье́н-тос"
+        },
+        "mx": {
+          "ipa": "tɾesˈsjen.tos",
+          "soundEn": "tres-SYEN-tohs",
+          "soundRu": "трэс-сье́н-тос"
+        },
+        "car": {
+          "ipa": "tɾehˈsjen.toh",
+          "soundEn": "treh-SYEN-toh",
+          "soundRu": "трэх-сье́н-тох"
+        },
+        "and": {
+          "ipa": "tɾesˈsjen.tos",
+          "soundEn": "tres-SYEN-tohs",
+          "soundRu": "трэс-сье́н-тос"
+        },
+        "rio": {
+          "ipa": "tɾesˈsjen.tos",
+          "soundEn": "tres-SYEN-tohs",
+          "soundRu": "трэс-сье́н-тос"
+        },
+        "cl": {
+          "ipa": "tɾehˈsjen.toh",
+          "soundEn": "treh-SYEN-toh",
+          "soundRu": "трэх-сье́н-тох"
+        }
+      }
+    },
+    "400": {
+      "text": "cuatrocientos",
+      "ru": "четыреста",
+      "sounds": {
+        "es": {
+          "ipa": "kwa.tɾoˈθjen.tos",
+          "soundEn": "kwah-troh-THYEN-tohs",
+          "soundRu": "куа-тро-θье́н-тос"
+        },
+        "mx": {
+          "ipa": "kwa.tɾoˈsjen.tos",
+          "soundEn": "kwah-troh-SYEN-tohs",
+          "soundRu": "куа-тро-сье́н-тос"
+        },
+        "car": {
+          "ipa": "kwa.tɾoˈsjen.toh",
+          "soundEn": "kwah-troh-SYEN-toh",
+          "soundRu": "куа-тро-сье́н-тох"
+        },
+        "and": {
+          "ipa": "kwa.tɾoˈsjen.tos",
+          "soundEn": "kwah-troh-SYEN-tohs",
+          "soundRu": "куа-тро-сье́н-тос"
+        },
+        "rio": {
+          "ipa": "kwa.tɾoˈsjen.tos",
+          "soundEn": "kwah-troh-SYEN-tohs",
+          "soundRu": "куа-тро-сье́н-тос"
+        },
+        "cl": {
+          "ipa": "kwa.tɾoˈsjen.toh",
+          "soundEn": "kwah-troh-SYEN-toh",
+          "soundRu": "куа-тро-сье́н-тох"
+        }
+      }
+    },
+    "500": {
+      "text": "quinientos",
+      "ru": "пятьсот",
+      "sounds": {
+        "es": {
+          "ipa": "kiˈnjen.tos",
+          "soundEn": "kee-NYEN-tohs",
+          "soundRu": "ки-нье́н-тос"
+        },
+        "mx": {
+          "ipa": "kiˈnjen.tos",
+          "soundEn": "kee-NYEN-tohs",
+          "soundRu": "ки-нье́н-тос"
+        },
+        "car": {
+          "ipa": "kiˈnjen.toh",
+          "soundEn": "kee-NYEN-toh",
+          "soundRu": "ки-нье́н-тох"
+        },
+        "and": {
+          "ipa": "kiˈnjen.tos",
+          "soundEn": "kee-NYEN-tohs",
+          "soundRu": "ки-нье́н-тос"
+        },
+        "rio": {
+          "ipa": "kiˈnjen.tos",
+          "soundEn": "kee-NYEN-tohs",
+          "soundRu": "ки-нье́н-тос"
+        },
+        "cl": {
+          "ipa": "kiˈnjen.toh",
+          "soundEn": "kee-NYEN-toh",
+          "soundRu": "ки-нье́н-тох"
+        }
+      }
+    },
+    "600": {
+      "text": "seiscientos",
+      "ru": "шестьсот",
+      "sounds": {
+        "es": {
+          "ipa": "sejsˈθjen.tos",
+          "soundEn": "says-THYEN-tohs",
+          "soundRu": "сэйс-θье́н-тос"
+        },
+        "mx": {
+          "ipa": "sejsˈsjen.tos",
+          "soundEn": "says-SYEN-tohs",
+          "soundRu": "сэйс-сье́н-тос"
+        },
+        "car": {
+          "ipa": "sejhˈsjen.toh",
+          "soundEn": "say-SYEN-toh",
+          "soundRu": "сэйх-сье́н-тох"
+        },
+        "and": {
+          "ipa": "sejsˈsjen.tos",
+          "soundEn": "says-SYEN-tohs",
+          "soundRu": "сэйс-сье́н-тос"
+        },
+        "rio": {
+          "ipa": "sejsˈsjen.tos",
+          "soundEn": "says-SYEN-tohs",
+          "soundRu": "сэйс-сье́н-тос"
+        },
+        "cl": {
+          "ipa": "sejhˈsjen.toh",
+          "soundEn": "say-SYEN-toh",
+          "soundRu": "сэйх-сье́н-тох"
+        }
+      }
+    },
+    "700": {
+      "text": "setecientos",
+      "ru": "семьсот",
+      "sounds": {
+        "es": {
+          "ipa": "se.teˈθjen.tos",
+          "soundEn": "seh-teh-THYEN-tohs",
+          "soundRu": "сэ-тэ-θье́н-тос"
+        },
+        "mx": {
+          "ipa": "se.teˈsjen.tos",
+          "soundEn": "seh-teh-SYEN-tohs",
+          "soundRu": "сэ-тэ-сье́н-тос"
+        },
+        "car": {
+          "ipa": "se.teˈsjen.toh",
+          "soundEn": "seh-teh-SYEN-toh",
+          "soundRu": "сэ-тэ-сье́н-тох"
+        },
+        "and": {
+          "ipa": "se.teˈsjen.tos",
+          "soundEn": "seh-teh-SYEN-tohs",
+          "soundRu": "сэ-тэ-сье́н-тос"
+        },
+        "rio": {
+          "ipa": "se.teˈsjen.tos",
+          "soundEn": "seh-teh-SYEN-tohs",
+          "soundRu": "сэ-тэ-сье́н-тос"
+        },
+        "cl": {
+          "ipa": "se.teˈsjen.toh",
+          "soundEn": "seh-teh-SYEN-toh",
+          "soundRu": "сэ-тэ-сье́н-тох"
+        }
+      }
+    },
+    "800": {
+      "text": "ochocientos",
+      "ru": "восемьсот",
+      "sounds": {
+        "es": {
+          "ipa": "o.tʃoˈθjen.tos",
+          "soundEn": "oh-choh-THYEN-tohs",
+          "soundRu": "о-чо-θье́н-тос"
+        },
+        "mx": {
+          "ipa": "o.tʃoˈsjen.tos",
+          "soundEn": "oh-choh-SYEN-tohs",
+          "soundRu": "о-чо-сье́н-тос"
+        },
+        "car": {
+          "ipa": "o.tʃoˈsjen.toh",
+          "soundEn": "oh-choh-SYEN-toh",
+          "soundRu": "о-чо-сье́н-тох"
+        },
+        "and": {
+          "ipa": "o.tʃoˈsjen.tos",
+          "soundEn": "oh-choh-SYEN-tohs",
+          "soundRu": "о-чо-сье́н-тос"
+        },
+        "rio": {
+          "ipa": "o.tʃoˈsjen.tos",
+          "soundEn": "oh-choh-SYEN-tohs",
+          "soundRu": "о-чо-сье́н-тос"
+        },
+        "cl": {
+          "ipa": "o.tʃoˈsjen.toh",
+          "soundEn": "oh-choh-SYEN-toh",
+          "soundRu": "о-чо-сье́н-тох"
+        }
+      }
+    },
+    "900": {
+      "text": "novecientos",
+      "ru": "девятьсот",
+      "sounds": {
+        "es": {
+          "ipa": "no.βeˈθjen.tos",
+          "soundEn": "noh-beh-THYEN-tohs",
+          "soundRu": "но-бэ-θье́н-тос"
+        },
+        "mx": {
+          "ipa": "no.βeˈsjen.tos",
+          "soundEn": "noh-beh-SYEN-tohs",
+          "soundRu": "но-бэ-сье́н-тос"
+        },
+        "car": {
+          "ipa": "no.βeˈsjen.toh",
+          "soundEn": "noh-beh-SYEN-toh",
+          "soundRu": "но-бэ-сье́н-тох"
+        },
+        "and": {
+          "ipa": "no.βeˈsjen.tos",
+          "soundEn": "noh-beh-SYEN-tohs",
+          "soundRu": "но-бэ-сье́н-тос"
+        },
+        "rio": {
+          "ipa": "no.βeˈsjen.tos",
+          "soundEn": "noh-beh-SYEN-tohs",
+          "soundRu": "но-бэ-сье́н-тос"
+        },
+        "cl": {
+          "ipa": "no.βeˈsjen.toh",
+          "soundEn": "noh-beh-SYEN-toh",
+          "soundRu": "но-бэ-сье́н-тох"
+        }
+      }
+    }
+  },
+  "thousand": {
+    "text": "mil",
+    "ru": "тысяча",
+    "sounds": {
+      "es": {
+        "ipa": "mil",
+        "soundEn": "meel",
+        "soundRu": "миль"
+      },
+      "mx": {
+        "ipa": "mil",
+        "soundEn": "meel",
+        "soundRu": "миль"
+      },
+      "car": {
+        "ipa": "mil",
+        "soundEn": "meel",
+        "soundRu": "миль"
+      },
+      "and": {
+        "ipa": "mil",
+        "soundEn": "meel",
+        "soundRu": "миль"
+      },
+      "rio": {
+        "ipa": "mil",
+        "soundEn": "meel",
+        "soundRu": "миль"
+      },
+      "cl": {
+        "ipa": "mil",
+        "soundEn": "meel",
+        "soundRu": "миль"
+      }
+    }
+  },
+  "money": {
+    "es": {
+      "sign": "€",
+      "decimal": ",",
+      "group": ".",
+      "major": {
+        "one": {
+          "text": "euro",
+          "ru": "евро",
+          "en": "euro",
+          "sounds": {
+            "es": {
+              "ipa": "ˈew.ɾo",
+              "soundEn": "EH-OO-roh",
+              "soundRu": "э́у-ро"
+            },
+            "mx": {
+              "ipa": "ˈew.ɾo",
+              "soundEn": "EH-OO-roh",
+              "soundRu": "э́у-ро"
+            },
+            "car": {
+              "ipa": "ˈew.ɾo",
+              "soundEn": "EH-OO-roh",
+              "soundRu": "э́у-ро"
+            },
+            "and": {
+              "ipa": "ˈew.ɾo",
+              "soundEn": "EH-OO-roh",
+              "soundRu": "э́у-ро"
+            },
+            "rio": {
+              "ipa": "ˈew.ɾo",
+              "soundEn": "EH-OO-roh",
+              "soundRu": "э́у-ро"
+            },
+            "cl": {
+              "ipa": "ˈew.ɾo",
+              "soundEn": "EH-OO-roh",
+              "soundRu": "э́у-ро"
+            }
+          }
+        },
+        "many": {
+          "text": "euros",
+          "ru": "евро",
+          "en": "euros",
+          "sounds": {
+            "es": {
+              "ipa": "ˈew.ɾos",
+              "soundEn": "EH-OO-rohs",
+              "soundRu": "э́у-рос"
+            },
+            "mx": {
+              "ipa": "ˈew.ɾos",
+              "soundEn": "EH-OO-rohs",
+              "soundRu": "э́у-рос"
+            },
+            "car": {
+              "ipa": "ˈew.ɾoh",
+              "soundEn": "EH-OO-roh",
+              "soundRu": "э́у-рох"
+            },
+            "and": {
+              "ipa": "ˈew.ɾos",
+              "soundEn": "EH-OO-rohs",
+              "soundRu": "э́у-рос"
+            },
+            "rio": {
+              "ipa": "ˈew.ɾos",
+              "soundEn": "EH-OO-rohs",
+              "soundRu": "э́у-рос"
+            },
+            "cl": {
+              "ipa": "ˈew.ɾoh",
+              "soundEn": "EH-OO-roh",
+              "soundRu": "э́у-рох"
+            }
+          }
+        }
+      },
+      "minor": {
+        "one": {
+          "text": "céntimo",
+          "ru": "сентимо (цент)",
+          "en": "cent",
+          "sounds": {
+            "es": {
+              "ipa": "ˈθen.ti.mo",
+              "soundEn": "THEN-tee-moh",
+              "soundRu": "θэ́н-ти-мо"
+            },
+            "mx": {
+              "ipa": "ˈsen.ti.mo",
+              "soundEn": "SEN-tee-moh",
+              "soundRu": "сэ́н-ти-мо"
+            },
+            "car": {
+              "ipa": "ˈsen.ti.mo",
+              "soundEn": "SEN-tee-moh",
+              "soundRu": "сэ́н-ти-мо"
+            },
+            "and": {
+              "ipa": "ˈsen.ti.mo",
+              "soundEn": "SEN-tee-moh",
+              "soundRu": "сэ́н-ти-мо"
+            },
+            "rio": {
+              "ipa": "ˈsen.ti.mo",
+              "soundEn": "SEN-tee-moh",
+              "soundRu": "сэ́н-ти-мо"
+            },
+            "cl": {
+              "ipa": "ˈsen.ti.mo",
+              "soundEn": "SEN-tee-moh",
+              "soundRu": "сэ́н-ти-мо"
+            }
+          }
+        },
+        "many": {
+          "text": "céntimos",
+          "ru": "сентимо (центы)",
+          "en": "cents",
+          "sounds": {
+            "es": {
+              "ipa": "ˈθen.ti.mos",
+              "soundEn": "THEN-tee-mohs",
+              "soundRu": "θэ́н-ти-мос"
+            },
+            "mx": {
+              "ipa": "ˈsen.ti.mos",
+              "soundEn": "SEN-tee-mohs",
+              "soundRu": "сэ́н-ти-мос"
+            },
+            "car": {
+              "ipa": "ˈsen.ti.moh",
+              "soundEn": "SEN-tee-moh",
+              "soundRu": "сэ́н-ти-мох"
+            },
+            "and": {
+              "ipa": "ˈsen.ti.mos",
+              "soundEn": "SEN-tee-mohs",
+              "soundRu": "сэ́н-ти-мос"
+            },
+            "rio": {
+              "ipa": "ˈsen.ti.mos",
+              "soundEn": "SEN-tee-mohs",
+              "soundRu": "сэ́н-ти-мос"
+            },
+            "cl": {
+              "ipa": "ˈsen.ti.moh",
+              "soundEn": "SEN-tee-moh",
+              "soundRu": "сэ́н-ти-мох"
+            }
+          }
+        }
+      },
+      "and": {
+        "text": "con",
+        "ru": "и (буквально «с»)",
+        "en": "with",
+        "sounds": {
+          "es": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "mx": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "car": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "and": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "rio": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "cl": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          }
+        }
+      }
+    },
+    "mx": {
+      "sign": "$",
+      "signBefore": true,
+      "decimal": ".",
+      "group": ",",
+      "major": {
+        "one": {
+          "text": "peso",
+          "ru": "песо",
+          "en": "peso",
+          "sounds": {
+            "es": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "mx": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "car": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "and": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "rio": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "cl": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            }
+          }
+        },
+        "many": {
+          "text": "pesos",
+          "ru": "песо",
+          "en": "pesos",
+          "sounds": {
+            "es": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "mx": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "car": {
+              "ipa": "ˈpe.soh",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-сох"
+            },
+            "and": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "rio": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "cl": {
+              "ipa": "ˈpe.soh",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-сох"
+            }
+          }
+        }
+      },
+      "minor": {
+        "one": {
+          "text": "centavo",
+          "ru": "сентаво",
+          "en": "centavo",
+          "sounds": {
+            "es": {
+              "ipa": "θenˈta.βo",
+              "soundEn": "then-TAH-boh",
+              "soundRu": "θэн-та́-бо"
+            },
+            "mx": {
+              "ipa": "senˈta.βo",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бо"
+            },
+            "car": {
+              "ipa": "senˈta.βo",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бо"
+            },
+            "and": {
+              "ipa": "senˈta.βo",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бо"
+            },
+            "rio": {
+              "ipa": "senˈta.βo",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бо"
+            },
+            "cl": {
+              "ipa": "senˈta.βo",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бо"
+            }
+          }
+        },
+        "many": {
+          "text": "centavos",
+          "ru": "сентаво",
+          "en": "centavos",
+          "sounds": {
+            "es": {
+              "ipa": "θenˈta.βos",
+              "soundEn": "then-TAH-bohs",
+              "soundRu": "θэн-та́-бос"
+            },
+            "mx": {
+              "ipa": "senˈta.βos",
+              "soundEn": "sen-TAH-bohs",
+              "soundRu": "сэн-та́-бос"
+            },
+            "car": {
+              "ipa": "senˈta.βoh",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бох"
+            },
+            "and": {
+              "ipa": "senˈta.βos",
+              "soundEn": "sen-TAH-bohs",
+              "soundRu": "сэн-та́-бос"
+            },
+            "rio": {
+              "ipa": "senˈta.βos",
+              "soundEn": "sen-TAH-bohs",
+              "soundRu": "сэн-та́-бос"
+            },
+            "cl": {
+              "ipa": "senˈta.βoh",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бох"
+            }
+          }
+        }
+      },
+      "and": {
+        "text": "con",
+        "ru": "и (буквально «с»)",
+        "en": "with",
+        "sounds": {
+          "es": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "mx": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "car": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "and": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "rio": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "cl": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          }
+        }
+      },
+      "minorAfterMajor": true
+    },
+    "car": {
+      "sign": "$",
+      "signBefore": true,
+      "decimal": ".",
+      "group": ",",
+      "major": {
+        "one": {
+          "text": "peso",
+          "ru": "песо",
+          "en": "peso",
+          "sounds": {
+            "es": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "mx": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "car": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "and": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "rio": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "cl": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            }
+          }
+        },
+        "many": {
+          "text": "pesos",
+          "ru": "песо",
+          "en": "pesos",
+          "sounds": {
+            "es": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "mx": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "car": {
+              "ipa": "ˈpe.soh",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-сох"
+            },
+            "and": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "rio": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "cl": {
+              "ipa": "ˈpe.soh",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-сох"
+            }
+          }
+        }
+      },
+      "minor": {
+        "one": {
+          "text": "centavo",
+          "ru": "сентаво",
+          "en": "centavo",
+          "sounds": {
+            "es": {
+              "ipa": "θenˈta.βo",
+              "soundEn": "then-TAH-boh",
+              "soundRu": "θэн-та́-бо"
+            },
+            "mx": {
+              "ipa": "senˈta.βo",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бо"
+            },
+            "car": {
+              "ipa": "senˈta.βo",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бо"
+            },
+            "and": {
+              "ipa": "senˈta.βo",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бо"
+            },
+            "rio": {
+              "ipa": "senˈta.βo",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бо"
+            },
+            "cl": {
+              "ipa": "senˈta.βo",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бо"
+            }
+          }
+        },
+        "many": {
+          "text": "centavos",
+          "ru": "сентаво",
+          "en": "centavos",
+          "sounds": {
+            "es": {
+              "ipa": "θenˈta.βos",
+              "soundEn": "then-TAH-bohs",
+              "soundRu": "θэн-та́-бос"
+            },
+            "mx": {
+              "ipa": "senˈta.βos",
+              "soundEn": "sen-TAH-bohs",
+              "soundRu": "сэн-та́-бос"
+            },
+            "car": {
+              "ipa": "senˈta.βoh",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бох"
+            },
+            "and": {
+              "ipa": "senˈta.βos",
+              "soundEn": "sen-TAH-bohs",
+              "soundRu": "сэн-та́-бос"
+            },
+            "rio": {
+              "ipa": "senˈta.βos",
+              "soundEn": "sen-TAH-bohs",
+              "soundRu": "сэн-та́-бос"
+            },
+            "cl": {
+              "ipa": "senˈta.βoh",
+              "soundEn": "sen-TAH-boh",
+              "soundRu": "сэн-та́-бох"
+            }
+          }
+        }
+      },
+      "and": {
+        "text": "con",
+        "ru": "и (буквально «с»)",
+        "en": "with",
+        "sounds": {
+          "es": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "mx": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "car": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "and": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "rio": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          },
+          "cl": {
+            "ipa": "kon",
+            "soundEn": "kohn",
+            "soundRu": "кон"
+          }
+        }
+      },
+      "minorAfterMajor": true
+    },
+    "and": {
+      "sign": "$",
+      "signBefore": true,
+      "decimal": ",",
+      "group": ".",
+      "major": {
+        "one": {
+          "text": "peso",
+          "ru": "песо",
+          "en": "peso",
+          "sounds": {
+            "es": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "mx": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "car": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "and": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "rio": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "cl": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            }
+          }
+        },
+        "many": {
+          "text": "pesos",
+          "ru": "песо",
+          "en": "pesos",
+          "sounds": {
+            "es": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "mx": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "car": {
+              "ipa": "ˈpe.soh",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-сох"
+            },
+            "and": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "rio": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "cl": {
+              "ipa": "ˈpe.soh",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-сох"
+            }
+          }
+        }
+      },
+      "scale": 1000
+    },
+    "rio": {
+      "sign": "$",
+      "signBefore": true,
+      "decimal": ",",
+      "group": ".",
+      "major": {
+        "one": {
+          "text": "peso",
+          "ru": "песо",
+          "en": "peso",
+          "sounds": {
+            "es": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "mx": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "car": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "and": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "rio": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "cl": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            }
+          }
+        },
+        "many": {
+          "text": "pesos",
+          "ru": "песо",
+          "en": "pesos",
+          "sounds": {
+            "es": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "mx": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "car": {
+              "ipa": "ˈpe.soh",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-сох"
+            },
+            "and": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "rio": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "cl": {
+              "ipa": "ˈpe.soh",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-сох"
+            }
+          }
+        }
+      },
+      "scale": 1000
+    },
+    "cl": {
+      "sign": "$",
+      "signBefore": true,
+      "decimal": ",",
+      "group": ".",
+      "major": {
+        "one": {
+          "text": "peso",
+          "ru": "песо",
+          "en": "peso",
+          "sounds": {
+            "es": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "mx": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "car": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "and": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "rio": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            },
+            "cl": {
+              "ipa": "ˈpe.so",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-со"
+            }
+          }
+        },
+        "many": {
+          "text": "pesos",
+          "ru": "песо",
+          "en": "pesos",
+          "sounds": {
+            "es": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "mx": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "car": {
+              "ipa": "ˈpe.soh",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-сох"
+            },
+            "and": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "rio": {
+              "ipa": "ˈpe.sos",
+              "soundEn": "PEH-sohs",
+              "soundRu": "пэ́-сос"
+            },
+            "cl": {
+              "ipa": "ˈpe.soh",
+              "soundEn": "PEH-soh",
+              "soundRu": "пэ́-сох"
+            }
+          }
+        }
+      },
+      "scale": 1000
+    }
+  }
+}

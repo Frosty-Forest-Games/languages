@@ -3,7 +3,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseRich } from '../src/rich.ts';
-import { buildNumber, type NumberParts, type NumberPiece, type PluralForms } from '../src/numbers.ts';
+import { buildNumber, type NumberParts, type NumberPiece, type PluralForms, type SpanishPiece } from '../src/numbers.ts';
 
 const ROOT = new URL('../data/', import.meta.url).pathname;
 const problems: string[] = [];
@@ -66,7 +66,7 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
   const variantCodes = new Set((config.variants ?? []).map((v) => v.code));
   const ids = new Map<string, string>();
   // Number words written on cards ("37" → ოცდაჩვიდმეტი), to compare with what Number practice builds.
-  const numberWords: { at: string; n: number; text: string; soundRu: string }[] = [];
+  const numberWords: { at: string; n: number; text: string; soundRu: string; variants?: Record<string, { soundRu?: string }> }[] = [];
   const asNumber = (en: unknown) => (typeof en === 'string' && /^\d{1,3}(,\d{3})*$|^\d+$/.test(en) ? Number(en.replace(/,/g, '')) : null);
 
   for (const section of config.sections) {
@@ -109,10 +109,10 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         checkNotes(at, lang, c);
         if (categories.some((x) => x.startsWith('numbers-'))) {
           const n = asNumber(c.en);
-          if (n !== null) numberWords.push({ at, n, text: String(c.text), soundRu: String(c.soundRu) });
+          if (n !== null) numberWords.push({ at, n, text: String(c.text), soundRu: String(c.soundRu), variants: c.variants as Record<string, { soundRu?: string }> | undefined });
           for (const e of (c.examples as Record<string, unknown>[] | undefined) ?? []) {
             const m = asNumber(e.en);
-            if (m !== null) numberWords.push({ at: `${at} example "${e.text}"`, n: m, text: String(e.text), soundRu: String(e.soundRu) });
+            if (m !== null) numberWords.push({ at: `${at} example "${e.text}"`, n: m, text: String(e.text), soundRu: String(e.soundRu), variants: e.variants as Record<string, { soundRu?: string }> | undefined });
           }
         }
         for (const [v, data] of Object.entries((c.variants ?? {}) as Record<string, Record<string, unknown>>)) checkNotes(`${at} (${v})`, lang, data);
@@ -154,7 +154,41 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
   } catch (e) {
     if ((e as NodeJS.ErrnoException).code !== 'ENOENT') warn(`${lang}/number-parts.json`, `not valid JSON (${(e as Error).message})`);
   }
-  if (parts) {
+  if (parts?.system === 'spanish') {
+    // Spanish pieces carry a sound for every variant; numbers are compared variant by variant.
+    const where = `${lang}/number-parts.json`;
+    const p = parts;
+    const codes = (config.variants ?? []).map((v) => v.code);
+    const pieces: [string, SpanishPiece | undefined][] = [
+      ...p.units.map((x, i): [string, SpanishPiece] => [String(i), x]),
+      ['un', p.un], ['veintiún', p.veintiun], ['y', p.and], ['cien', p.hundred], ['mil', p.thousand],
+      ...[30, 40, 50, 60, 70, 80, 90].map((t): [string, SpanishPiece | undefined] => [String(t), p.tens[t]]),
+      ...[100, 200, 300, 400, 500, 600, 700, 800, 900].map((h): [string, SpanishPiece | undefined] => [String(h), p.hundreds[h]]),
+      ...codes.flatMap((v): [string, SpanishPiece | undefined][] => {
+        const m = p.money[v];
+        if (!m) { warn(where, `money: no entry for variant "${v}"`); return []; }
+        return [[`${v} money major one`, m.major?.one], [`${v} money major many`, m.major?.many],
+          ...(m.minor ? [[`${v} money minor one`, m.minor.one], [`${v} money minor many`, m.minor.many]] as [string, SpanishPiece][] : []),
+          ...(m.and ? [[`${v} money "con"`, m.and]] as [string, SpanishPiece][] : [])];
+      }),
+    ];
+    if (p.units.length !== 30) warn(where, `"units" must list 0 to 29 (has ${p.units.length})`);
+    for (const [name, piece] of pieces) {
+      if (!piece?.text || !piece.ru) warn(where, `${name}: missing "text" or "ru"`);
+      for (const v of codes) for (const f of ['ipa', 'soundEn', 'soundRu'] as const)
+        if (!piece?.sounds?.[v]?.[f]) warn(where, `${name}: missing "${f}" for variant "${v}"`);
+    }
+    for (const w of numberWords) {
+      if (w.n >= 1_000_000) continue;
+      const built = buildNumber(w.n, p);
+      if (built.text !== w.text) { warn(w.at, `Number practice builds ${w.n} as "${built.text}", but the card says "${w.text}"`); continue; }
+      for (const v of codes) {
+        const card = w.variants?.[v]?.soundRu ?? w.soundRu;
+        const b = built.variants![v].soundRu;
+        if (b !== card) warn(w.at, `Number practice reads ${w.n} in "${v}" as "${b}", but the card says "${card}"`);
+      }
+    }
+  } else if (parts) {
     const where = `${lang}/number-parts.json`;
     const units = parts.units.map((p, i): [string, NumberPiece] => [String(i), p]);
     const forms = (name: string, f: PluralForms | undefined): [string, NumberPiece | undefined][] =>
