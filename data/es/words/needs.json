@@ -1,0 +1,560 @@
+[
+  {
+    "id": "agua",
+    "text": "el agua",
+    "gender": "f",
+    "en": "Water",
+    "ru": "Вода",
+    "ipa": "/el ˈa.ɣwa/",
+    "soundEn": "el AH-gwah",
+    "soundRu": "эль а́-гуа",
+    "context": "Слово женского рода, но с артиклем {{el|эль|артикль}}, потому что начинается с ударного {{a|а}}: {{el agua fría|эль а́-гуа фри́-а|холодная вода}}. Без газа — {{agua sin gas|а́-гуа син гас|вода без газа}}, с газом — {{agua con gas|а́-гуа кон гас|вода с газом}}. В Мексике газированная — {{agua mineral|а́-гуа ми-нэ-ра́ль|минеральная вода}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 1
+    },
+    "audio": {
+      "es": "audio/es/words/agua.es.mp3",
+      "mx": "audio/es/words/agua.mx.mp3",
+      "car": "audio/es/words/agua.car.mp3",
+      "and": "audio/es/words/agua.and.mp3",
+      "rio": "audio/es/words/agua.rio.mp3",
+      "cl": "audio/es/words/agua.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quiero",
+    "text": "quiero",
+    "en": "I want",
+    "ru": "Я хочу",
+    "ipa": "/ˈkje.ɾo/",
+    "soundEn": "KYEH-roh",
+    "soundRu": "кье́-ро",
+    "context": "{{Quiero un café|кье́-ро ун ка-фэ́|я хочу кофе}}. Прямо, но не грубо. В Испании в баре часто говорят {{¿Me pones…?|мэ по́-нэс|налейте мне…?}}, в Латинской Америке — {{¿Me da…?|мэ да|дайте мне…?}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 2
+    },
+    "audio": {
+      "es": "audio/es/words/quiero.es.mp3",
+      "mx": "audio/es/words/quiero.mx.mp3",
+      "car": "audio/es/words/quiero.car.mp3",
+      "and": "audio/es/words/quiero.and.mp3",
+      "rio": "audio/es/words/quiero.rio.mp3",
+      "cl": "audio/es/words/quiero.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quisiera",
+    "text": "quisiera",
+    "en": "I would like",
+    "ru": "Я хотел бы",
+    "ipa": "/kiˈsje.ɾa/",
+    "soundEn": "kee-SYEH-rah",
+    "soundRu": "ки-сье́-ра",
+    "context": "Самая вежливая просьба: {{Quisiera una mesa para dos|ки-сье́-ра у́-на мэ́-са па́-ра дос|я хотел бы столик на двоих}}. Ещё вежливо: {{me gustaría|мэ гус-та-ри́-а|мне хотелось бы}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 3
+    },
+    "audio": {
+      "es": "audio/es/words/quisiera.es.mp3",
+      "mx": "audio/es/words/quisiera.mx.mp3",
+      "car": "audio/es/words/quisiera.car.mp3",
+      "and": "audio/es/words/quisiera.and.mp3",
+      "rio": "audio/es/words/quisiera.rio.mp3",
+      "cl": "audio/es/words/quisiera.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tengo",
+    "text": "tengo",
+    "en": "I have",
+    "ru": "У меня есть",
+    "ipa": "/ˈteŋ.ɡo/",
+    "soundEn": "TEN-goh",
+    "soundRu": "тэ́н-го",
+    "context": "Голод, жажду, возраст «имеют»: {{Tengo hambre|тэ́н-го а́м-брэ|я голоден}}, {{tengo sed|тэ́н-го сэд|хочу пить}}, {{tengo frío|тэ́н-го фри́-о|мне холодно}}, {{Tengo treinta años|тэ́н-го трэ́йн-та а́-ньос|мне тридцать лет}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 4
+    },
+    "audio": {
+      "es": "audio/es/words/tengo.es.mp3",
+      "mx": "audio/es/words/tengo.mx.mp3",
+      "car": "audio/es/words/tengo.car.mp3",
+      "and": "audio/es/words/tengo.and.mp3",
+      "rio": "audio/es/words/tengo.rio.mp3",
+      "cl": "audio/es/words/tengo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "necesito",
+    "text": "necesito",
+    "en": "I need",
+    "ru": "Мне нужно",
+    "ipa": "/ne.seˈsi.to/",
+    "soundEn": "neh-seh-SEE-toh",
+    "soundRu": "нэ-сэ-си́-то",
+    "context": "{{Necesito un médico|нэ-сэ-си́-то ун мэ́-ди-ко|мне нужен врач}}. {{Necesito ayuda|нэ-сэ-си́-то а-ю́-да|мне нужна помощь}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 5
+    },
+    "variants": {
+      "es": {
+        "ipa": "/ne.θeˈsi.to/",
+        "soundEn": "neh-theh-SEE-toh",
+        "soundRu": "нэ-θэ-си́-то"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/necesito.es.mp3",
+      "mx": "audio/es/words/necesito.mx.mp3",
+      "car": "audio/es/words/necesito.car.mp3",
+      "and": "audio/es/words/necesito.and.mp3",
+      "rio": "audio/es/words/necesito.rio.mp3",
+      "cl": "audio/es/words/necesito.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "entiendo",
+    "text": "entiendo",
+    "en": "I understand",
+    "ru": "Я понимаю",
+    "ipa": "/enˈtjen.do/",
+    "soundEn": "en-TYEN-doh",
+    "soundRu": "эн-тье́н-до",
+    "context": "Не понимаю — {{no entiendo|но эн-тье́н-до|не понимаю}}. Вопрос: {{¿Entiende?|эн-тье́н-дэ|понимаете?}} В Чили в разговоре — {{¿cachai?|ка́-чай|понимаешь?}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 6
+    },
+    "audio": {
+      "es": "audio/es/words/entiendo.es.mp3",
+      "mx": "audio/es/words/entiendo.mx.mp3",
+      "car": "audio/es/words/entiendo.car.mp3",
+      "and": "audio/es/words/entiendo.and.mp3",
+      "rio": "audio/es/words/entiendo.rio.mp3",
+      "cl": "audio/es/words/entiendo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hablo",
+    "text": "hablo",
+    "en": "I speak",
+    "ru": "Я говорю",
+    "ipa": "/ˈa.βlo/",
+    "soundEn": "AH-bloh",
+    "soundRu": "а́-бло",
+    "context": "{{Hablo un poco de español|а́-бло ун по́-ко дэ эс-па-ньо́ль|я немного говорю по-испански}}. {{Hablo inglés|а́-бло ин-гле́с|я говорю по-английски}}, {{hablo ruso|а́-бло рру́-со|я говорю по-русски}}. {{h|не читается}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 7
+    },
+    "audio": {
+      "es": "audio/es/words/hablo.es.mp3",
+      "mx": "audio/es/words/hablo.mx.mp3",
+      "car": "audio/es/words/hablo.car.mp3",
+      "and": "audio/es/words/hablo.and.mp3",
+      "rio": "audio/es/words/hablo.rio.mp3",
+      "cl": "audio/es/words/hablo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "puedo",
+    "text": "¿puedo…?",
+    "en": "Can I…?",
+    "ru": "Можно…? / Я могу…?",
+    "ipa": "/ˈpwe.ðo/",
+    "soundEn": "PWEH-doh",
+    "soundRu": "пуэ́-до",
+    "context": "Спросить разрешения: {{¿Puedo pagar con tarjeta?|пуэ́-до па-га́р кон тар-хэ́-та|можно оплатить картой?}}, {{¿Puedo pasar?|пуэ́-до па-са́р|можно войти?}}",
+    "say": "¿Puedo?",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 8
+    },
+    "audio": {
+      "es": "audio/es/words/puedo.es.mp3",
+      "mx": "audio/es/words/puedo.mx.mp3",
+      "car": "audio/es/words/puedo.car.mp3",
+      "and": "audio/es/words/puedo.and.mp3",
+      "rio": "audio/es/words/puedo.rio.mp3",
+      "cl": "audio/es/words/puedo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pagar",
+    "text": "pagar",
+    "en": "To pay",
+    "ru": "Платить",
+    "ipa": "/paˈɣaɾ/",
+    "soundEn": "pah-GAHR",
+    "soundRu": "па-га́р",
+    "context": "{{¿Puedo pagar con tarjeta?|пуэ́-до па-га́р кон тар-хэ́-та|можно картой?}} Я заплачу — {{yo pago|йо па́-го|я плачу}}. В Испании часто: {{¿Te cobro?|тэ ко́-бро|рассчитать вас?}}",
+    "categories": [
+      "verbs",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 9
+    },
+    "audio": {
+      "es": "audio/es/words/pagar.es.mp3",
+      "mx": "audio/es/words/pagar.mx.mp3",
+      "car": "audio/es/words/pagar.car.mp3",
+      "and": "audio/es/words/pagar.and.mp3",
+      "rio": "audio/es/words/pagar.rio.mp3",
+      "cl": "audio/es/words/pagar.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "comer",
+    "text": "comer",
+    "en": "To eat",
+    "ru": "Есть (кушать)",
+    "ipa": "/koˈmeɾ/",
+    "soundEn": "koh-MEHR",
+    "soundRu": "ко-мэ́р",
+    "context": "В Испании и Мексике {{la comida|ла ко-ми́-да|обед; еда}} — ещё и «обед», главная еда дня (в Испании около 14–15 часов).",
+    "categories": [
+      "verbs",
+      "food"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 10
+    },
+    "audio": {
+      "es": "audio/es/words/comer.es.mp3",
+      "mx": "audio/es/words/comer.mx.mp3",
+      "car": "audio/es/words/comer.car.mp3",
+      "and": "audio/es/words/comer.and.mp3",
+      "rio": "audio/es/words/comer.rio.mp3",
+      "cl": "audio/es/words/comer.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "drink",
+    "en": "To drink",
+    "ru": "Пить",
+    "context": "{{tomar|то-ма́р|брать; пить}} буквально «брать», в Латинской Америке это обычное «пить»: {{¿Qué quieres tomar?|кэ кье́-рэс то-ма́р|что будешь пить?}}",
+    "categories": [
+      "verbs",
+      "food",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 11
+    },
+    "variants": {
+      "es": {
+        "text": "beber",
+        "ipa": "/beˈβeɾ/",
+        "soundEn": "beh-BEHR",
+        "soundRu": "бэ-бэ́р",
+        "notes": "В Испании тоже говорят {{tomar|то-ма́р|брать; пить}}, особенно о напитке в баре: {{¿Qué vas a tomar?|кэ бас а то-ма́р|что будешь?}}"
+      },
+      "mx": {
+        "text": "tomar",
+        "ipa": "/toˈmaɾ/",
+        "soundEn": "toh-MAHR",
+        "soundRu": "то-ма́р",
+        "notes": "Просто {{tomar|то-ма́р|пить}} без уточнения часто значит «пить алкоголь»."
+      },
+      "car": {
+        "text": "tomar",
+        "ipa": "/toˈmaɾ/",
+        "soundEn": "toh-MAHR",
+        "soundRu": "то-ма́р"
+      },
+      "and": {
+        "text": "tomar",
+        "ipa": "/toˈmaɾ/",
+        "soundEn": "toh-MAHR",
+        "soundRu": "то-ма́р"
+      },
+      "rio": {
+        "text": "tomar",
+        "ipa": "/toˈmaɾ/",
+        "soundEn": "toh-MAHR",
+        "soundRu": "то-ма́р"
+      },
+      "cl": {
+        "text": "tomar",
+        "ipa": "/toˈmaɾ/",
+        "soundEn": "toh-MAHR",
+        "soundRu": "то-ма́р"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/drink.es.mp3",
+      "mx": "audio/es/words/drink.mx.mp3",
+      "car": "audio/es/words/drink.car.mp3",
+      "and": "audio/es/words/drink.and.mp3",
+      "rio": "audio/es/words/drink.rio.mp3",
+      "cl": "audio/es/words/drink.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "money",
+    "gender": "m",
+    "en": "Money",
+    "ru": "Деньги",
+    "context": "{{el dinero|эль ди-нэ́-ро|деньги}} понимают везде. В Южной Америке в разговоре — {{la plata|ла пла́-та|деньги}}, буквально «серебро».",
+    "categories": [
+      "shopping",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 12
+    },
+    "variants": {
+      "es": {
+        "text": "el dinero",
+        "ipa": "/el diˈne.ɾo/",
+        "soundEn": "el dee-NEH-roh",
+        "soundRu": "эль ди-нэ́-ро",
+        "notes": "Разговорное — {{la pasta|ла па́с-та|деньги}}."
+      },
+      "mx": {
+        "text": "el dinero",
+        "ipa": "/el diˈne.ɾo/",
+        "soundEn": "el dee-NEH-roh",
+        "soundRu": "эль ди-нэ́-ро",
+        "notes": "Разговорное — {{la lana|ла ла́-на|деньги}}, буквально «шерсть»."
+      },
+      "car": {
+        "text": "el dinero",
+        "ipa": "/el diˈne.ɾo/",
+        "soundEn": "el dee-NEH-roh",
+        "soundRu": "эль ди-нэ́-ро"
+      },
+      "and": {
+        "text": "la plata",
+        "ipa": "/la ˈpla.ta/",
+        "soundEn": "lah PLAH-tah",
+        "soundRu": "ла пла́-та",
+        "gender": "f"
+      },
+      "rio": {
+        "text": "la plata",
+        "ipa": "/la ˈpla.ta/",
+        "soundEn": "lah PLAH-tah",
+        "soundRu": "ла пла́-та",
+        "gender": "f"
+      },
+      "cl": {
+        "text": "la plata",
+        "ipa": "/la ˈpla.ta/",
+        "soundEn": "lah PLAH-tah",
+        "soundRu": "ла пла́-та",
+        "gender": "f"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/money.es.mp3",
+      "mx": "audio/es/words/money.mx.mp3",
+      "car": "audio/es/words/money.car.mp3",
+      "and": "audio/es/words/money.and.mp3",
+      "rio": "audio/es/words/money.rio.mp3",
+      "cl": "audio/es/words/money.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tarjeta",
+    "text": "la tarjeta",
+    "gender": "f",
+    "en": "Card (bank)",
+    "ru": "Карта (банковская)",
+    "ipa": "/la taɾˈxe.ta/",
+    "soundEn": "lah tahr-HEH-tah",
+    "soundRu": "ла тар-хэ́-та",
+    "context": "{{con tarjeta|кон тар-хэ́-та|картой}} — «картой». Кредитная — {{tarjeta de crédito|тар-хэ́-та дэ крэ́-ди-то|кредитная карта}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 13
+    },
+    "variants": {
+      "es": {
+        "soundEn": "lah tahr-KHEH-tah"
+      },
+      "car": {
+        "ipa": "/la taɾˈhe.ta/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/tarjeta.es.mp3",
+      "mx": "audio/es/words/tarjeta.mx.mp3",
+      "car": "audio/es/words/tarjeta.car.mp3",
+      "and": "audio/es/words/tarjeta.and.mp3",
+      "rio": "audio/es/words/tarjeta.rio.mp3",
+      "cl": "audio/es/words/tarjeta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "efectivo",
+    "text": "el efectivo",
+    "gender": "m",
+    "en": "Cash",
+    "ru": "Наличные",
+    "ipa": "/el e.fekˈti.βo/",
+    "soundEn": "el eh-fek-TEE-boh",
+    "soundRu": "эль э-фэк-ти́-бо",
+    "context": "Наличными — {{en efectivo|эн э-фэк-ти́-бо|наличными}}: {{¿Puedo pagar en efectivo?|пуэ́-до па-га́р эн э-фэк-ти́-бо|можно наличными?}}",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 14
+    },
+    "audio": {
+      "es": "audio/es/words/efectivo.es.mp3",
+      "mx": "audio/es/words/efectivo.mx.mp3",
+      "car": "audio/es/words/efectivo.car.mp3",
+      "and": "audio/es/words/efectivo.and.mp3",
+      "rio": "audio/es/words/efectivo.rio.mp3",
+      "cl": "audio/es/words/efectivo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuenta",
+    "text": "la cuenta",
+    "gender": "f",
+    "en": "Bill / Check",
+    "ru": "Счёт",
+    "ipa": "/la ˈkwen.ta/",
+    "soundEn": "lah KWEN-tah",
+    "soundRu": "ла куэ́н-та",
+    "context": "{{La cuenta, por favor|ла куэ́н-та, пор фа-бо́р|счёт, пожалуйста}}. Ещё значит «счёт в банке».",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 15
+    },
+    "audio": {
+      "es": "audio/es/words/cuenta.es.mp3",
+      "mx": "audio/es/words/cuenta.mx.mp3",
+      "car": "audio/es/words/cuenta.car.mp3",
+      "and": "audio/es/words/cuenta.and.mp3",
+      "rio": "audio/es/words/cuenta.rio.mp3",
+      "cl": "audio/es/words/cuenta.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "change-money",
+    "gender": "m",
+    "en": "Change (money back)",
+    "ru": "Сдача",
+    "context": "Сдача. {{el cambio|эль ка́м-бьо|сдача; обмен}} поймут везде; оно же значит «обмен валюты».",
+    "categories": [
+      "shopping",
+      "same-different"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 16
+    },
+    "variants": {
+      "es": {
+        "text": "la vuelta",
+        "ipa": "/la ˈβwel.ta/",
+        "soundEn": "lah BWEL-tah",
+        "soundRu": "ла буэ́ль-та",
+        "gender": "f",
+        "notes": "В Испании говорят и {{el cambio|эль ка́м-бьо|сдача}}."
+      },
+      "mx": {
+        "text": "el cambio",
+        "ipa": "/el ˈkam.bjo/",
+        "soundEn": "el KAHM-byoh",
+        "soundRu": "эль ка́м-бьо"
+      },
+      "car": {
+        "text": "el vuelto",
+        "ipa": "/el ˈβwel.to/",
+        "soundEn": "el BWEL-toh",
+        "soundRu": "эль буэ́ль-то",
+        "notes": "На Кубе и в Венесуэле. В Пуэрто-Рико — {{el cambio|эль ка́м-бьо|сдача}}, в Доминиканской Республике — {{la devuelta|ла дэ-буэ́ль-та|сдача}}."
+      },
+      "and": {
+        "text": "el vuelto",
+        "ipa": "/el ˈβwel.to/",
+        "soundEn": "el BWEL-toh",
+        "soundRu": "эль буэ́ль-то",
+        "notes": "Так в Перу и Эквадоре. В Колумбии чаще {{las vueltas|лас буэ́ль-тас|сдача}}."
+      },
+      "rio": {
+        "text": "el vuelto",
+        "ipa": "/el ˈβwel.to/",
+        "soundEn": "el BWEL-toh",
+        "soundRu": "эль буэ́ль-то"
+      },
+      "cl": {
+        "text": "el vuelto",
+        "ipa": "/el ˈβwel.to/",
+        "soundEn": "el BWEL-toh",
+        "soundRu": "эль буэ́ль-то"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/change-money.es.mp3",
+      "mx": "audio/es/words/change-money.mx.mp3",
+      "car": "audio/es/words/change-money.car.mp3",
+      "and": "audio/es/words/change-money.and.mp3",
+      "rio": "audio/es/words/change-money.rio.mp3",
+      "cl": "audio/es/words/change-money.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "Слово для сдачи сильно зависит от страны; проверить карибский и андский варианты."
+  }
+]

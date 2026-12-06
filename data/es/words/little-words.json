@@ -1,5 +1,31 @@
 [
   {
+    "id": "que",
+    "text": "qué",
+    "en": "What",
+    "ru": "Что / Какой",
+    "ipa": "/ke/",
+    "soundEn": "keh",
+    "soundRu": "кэ",
+    "context": "В вопросе — со знаком ударения: {{¿Qué es esto?|кэ эс э́с-то|что это?}} Восклицание: {{¡Qué bonito!|кэ бо-ни́-то|как красиво!}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 1
+    },
+    "audio": {
+      "es": "audio/es/words/que.es.mp3",
+      "mx": "audio/es/words/que.mx.mp3",
+      "car": "audio/es/words/que.car.mp3",
+      "and": "audio/es/words/que.and.mp3",
+      "rio": "audio/es/words/que.rio.mp3",
+      "cl": "audio/es/words/que.cl.mp3"
+    },
+    "verified": false
+  },
+  {
     "id": "donde",
     "text": "dónde",
     "en": "Where",
@@ -7,13 +33,13 @@
     "ipa": "/ˈdon.de/",
     "soundEn": "DOHN-deh",
     "soundRu": "до́н-дэ",
-    "context": "Вопросительное «где?». {{¿Dónde está…?|до́н-дэ эс-та́|где находится…?}}",
+    "context": "{{¿Dónde está…?|до́н-дэ эс-та́|где находится…?}} Куда — {{adónde|а-до́н-дэ|куда}}, откуда — {{de dónde|дэ до́н-дэ|откуда}}: {{¿De dónde eres?|дэ до́н-дэ э́-рэс|откуда ты?}}",
     "categories": [
       "little-words"
     ],
     "learnFirst": {
       "deck": "little-words",
-      "order": 1
+      "order": 2
     },
     "audio": {
       "es": "audio/es/words/donde.es.mp3",
@@ -26,6 +52,32 @@
     "verified": false
   },
   {
+    "id": "cuando",
+    "text": "cuándo",
+    "en": "When",
+    "ru": "Когда",
+    "ipa": "/ˈkwan.do/",
+    "soundEn": "KWAHN-doh",
+    "soundRu": "куа́н-до",
+    "context": "{{¿Cuándo abre?|куа́н-до а́-брэ|когда открывается?}} — «Когда открывается?»",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 3
+    },
+    "audio": {
+      "es": "audio/es/words/cuando.es.mp3",
+      "mx": "audio/es/words/cuando.mx.mp3",
+      "car": "audio/es/words/cuando.car.mp3",
+      "and": "audio/es/words/cuando.and.mp3",
+      "rio": "audio/es/words/cuando.rio.mp3",
+      "cl": "audio/es/words/cuando.cl.mp3"
+    },
+    "verified": false
+  },
+  {
     "id": "cuanto",
     "text": "cuánto",
     "en": "How much",
@@ -33,13 +85,13 @@
     "ipa": "/ˈkwan.to/",
     "soundEn": "KWAHN-toh",
     "soundRu": "куа́н-то",
-    "context": "{{¿Cuánto cuesta?|куа́н-то куэ́с-та|сколько стоит?}}",
+    "context": "{{¿Cuánto cuesta?|куа́н-то куэ́с-та|сколько стоит?}} Сколько штук — {{cuántos|куа́н-тос|сколько}}, с женским родом — {{cuántas|куа́н-тас|сколько}}: {{¿Cuántas personas?|куа́н-тас пэр-со́-нас|сколько человек?}}",
     "categories": [
       "little-words"
     ],
     "learnFirst": {
       "deck": "little-words",
-      "order": 2
+      "order": 4
     },
     "audio": {
       "es": "audio/es/words/cuanto.es.mp3",
@@ -48,6 +100,479 @@
       "and": "audio/es/words/cuanto.and.mp3",
       "rio": "audio/es/words/cuanto.rio.mp3",
       "cl": "audio/es/words/cuanto.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quien",
+    "text": "quién",
+    "en": "Who",
+    "ru": "Кто",
+    "ipa": "/kjen/",
+    "soundEn": "kyen",
+    "soundRu": "кьен",
+    "context": "{{¿Quién es?|кьен эс|кто это?}} — «Кто это?»",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 5
+    },
+    "audio": {
+      "es": "audio/es/words/quien.es.mp3",
+      "mx": "audio/es/words/quien.mx.mp3",
+      "car": "audio/es/words/quien.car.mp3",
+      "and": "audio/es/words/quien.and.mp3",
+      "rio": "audio/es/words/quien.rio.mp3",
+      "cl": "audio/es/words/quien.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "por-que",
+    "text": "por qué",
+    "en": "Why",
+    "ru": "Почему",
+    "ipa": "/poɾ ke/",
+    "soundEn": "pohr keh",
+    "soundRu": "пор кэ",
+    "context": "Вопрос — {{¿por qué?|пор кэ|почему?}}, два слова со знаком. Ответ «потому что» — {{porque|по́р-кэ|потому что}}, одно слово без знака.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 6
+    },
+    "audio": {
+      "es": "audio/es/words/por-que.es.mp3",
+      "mx": "audio/es/words/por-que.mx.mp3",
+      "car": "audio/es/words/por-que.car.mp3",
+      "and": "audio/es/words/por-que.and.mp3",
+      "rio": "audio/es/words/por-que.rio.mp3",
+      "cl": "audio/es/words/por-que.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "porque",
+    "text": "porque",
+    "en": "Because",
+    "ru": "Потому что",
+    "ipa": "/ˈpoɾ.ke/",
+    "soundEn": "POHR-keh",
+    "soundRu": "по́р-кэ",
+    "context": "{{No voy porque estoy cansado|но бой по́р-кэ эс-то́й кан-са́-до|не пойду, потому что устал}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 7
+    },
+    "audio": {
+      "es": "audio/es/words/porque.es.mp3",
+      "mx": "audio/es/words/porque.mx.mp3",
+      "car": "audio/es/words/porque.car.mp3",
+      "and": "audio/es/words/porque.and.mp3",
+      "rio": "audio/es/words/porque.rio.mp3",
+      "cl": "audio/es/words/porque.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "como",
+    "text": "cómo",
+    "en": "How",
+    "ru": "Как",
+    "ipa": "/ˈko.mo/",
+    "soundEn": "KOH-moh",
+    "soundRu": "ко́-мо",
+    "context": "{{¿Cómo estás?|ко́-мо эс-та́с|как дела?}} {{¿Cómo se dice…?|ко́-мо сэ ди́-сэ|как сказать…?}} Без знака {{como|ко́-мо|как, словно}} — «как» в сравнении.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 8
+    },
+    "audio": {
+      "es": "audio/es/words/como.es.mp3",
+      "mx": "audio/es/words/como.mx.mp3",
+      "car": "audio/es/words/como.car.mp3",
+      "and": "audio/es/words/como.and.mp3",
+      "rio": "audio/es/words/como.rio.mp3",
+      "cl": "audio/es/words/como.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cual",
+    "text": "cuál",
+    "en": "Which",
+    "ru": "Который / Какой",
+    "ipa": "/kwal/",
+    "soundEn": "kwahl",
+    "soundRu": "куаль",
+    "context": "{{¿Cuál es tu nombre?|куаль ес ту но́м-брэ|как тебя зовут?}} — буквально «какое твоё имя?».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 9
+    },
+    "audio": {
+      "es": "audio/es/words/cual.es.mp3",
+      "mx": "audio/es/words/cual.mx.mp3",
+      "car": "audio/es/words/cual.car.mp3",
+      "and": "audio/es/words/cual.and.mp3",
+      "rio": "audio/es/words/cual.rio.mp3",
+      "cl": "audio/es/words/cual.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "esto",
+    "text": "esto",
+    "en": "This (thing)",
+    "ru": "Это",
+    "ipa": "/ˈes.to/",
+    "soundEn": "ES-toh",
+    "soundRu": "э́с-то",
+    "context": "О предмете рядом: {{¿Qué es esto?|кэ эс э́с-то|что это?}} С существительным — {{este|э́с-тэ|этот}} и {{esta|э́с-та|эта}}: {{esta mesa|э́с-та мэ́-са|этот стол}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 10
+    },
+    "variants": {
+      "car": {
+        "ipa": "/ˈeh.to/",
+        "soundEn": "EH-toh",
+        "soundRu": "э́х-то"
+      },
+      "cl": {
+        "ipa": "/ˈeh.to/",
+        "soundEn": "EH-toh",
+        "soundRu": "э́х-то"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/esto.es.mp3",
+      "mx": "audio/es/words/esto.mx.mp3",
+      "car": "audio/es/words/esto.car.mp3",
+      "and": "audio/es/words/esto.and.mp3",
+      "rio": "audio/es/words/esto.rio.mp3",
+      "cl": "audio/es/words/esto.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "eso",
+    "text": "eso",
+    "en": "That (thing)",
+    "ru": "То / Это",
+    "ipa": "/ˈe.so/",
+    "soundEn": "EH-soh",
+    "soundRu": "э́-со",
+    "context": "О предмете подальше или о сказанном: {{Eso es|э́-со эс|вот именно}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 11
+    },
+    "audio": {
+      "es": "audio/es/words/eso.es.mp3",
+      "mx": "audio/es/words/eso.mx.mp3",
+      "car": "audio/es/words/eso.car.mp3",
+      "and": "audio/es/words/eso.and.mp3",
+      "rio": "audio/es/words/eso.rio.mp3",
+      "cl": "audio/es/words/eso.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yo",
+    "text": "yo",
+    "en": "I",
+    "ru": "Я",
+    "ipa": "/ʝo/",
+    "soundEn": "yoh",
+    "soundRu": "йо",
+    "context": "Часто опускается: глагол и так показывает, кто говорит. {{Soy Ana|сой а́-на|я Ана}} — «Я Ана».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 12
+    },
+    "variants": {
+      "rio": {
+        "ipa": "/ʃo/",
+        "soundEn": "shoh",
+        "soundRu": "шо"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/yo.es.mp3",
+      "mx": "audio/es/words/yo.mx.mp3",
+      "car": "audio/es/words/yo.car.mp3",
+      "and": "audio/es/words/yo.and.mp3",
+      "rio": "audio/es/words/yo.rio.mp3",
+      "cl": "audio/es/words/yo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "y",
+    "text": "y",
+    "en": "And",
+    "ru": "И",
+    "ipa": "/i/",
+    "soundEn": "ee",
+    "soundRu": "и",
+    "context": "Читается «и». Перед словом на {{i|и}} превращается в {{e|э}}: {{padres e hijos|па́-дрэс э и́-хос|родители и дети}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 13
+    },
+    "audio": {
+      "es": "audio/es/words/y.es.mp3",
+      "mx": "audio/es/words/y.mx.mp3",
+      "car": "audio/es/words/y.car.mp3",
+      "and": "audio/es/words/y.and.mp3",
+      "rio": "audio/es/words/y.rio.mp3",
+      "cl": "audio/es/words/y.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "o",
+    "text": "o",
+    "en": "Or",
+    "ru": "Или",
+    "ipa": "/o/",
+    "soundEn": "oh",
+    "soundRu": "о",
+    "context": "{{¿Café o té?|ка-фэ́ о тэ|кофе или чай?}} Перед словом на {{o|о}} превращается в {{u|у}}: {{siete u ocho|сье́-тэ у о́-чо|семь или восемь}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 14
+    },
+    "audio": {
+      "es": "audio/es/words/o.es.mp3",
+      "mx": "audio/es/words/o.mx.mp3",
+      "car": "audio/es/words/o.car.mp3",
+      "and": "audio/es/words/o.and.mp3",
+      "rio": "audio/es/words/o.rio.mp3",
+      "cl": "audio/es/words/o.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pero",
+    "text": "pero",
+    "en": "But",
+    "ru": "Но",
+    "ipa": "/ˈpe.ɾo/",
+    "soundEn": "PEH-roh",
+    "soundRu": "пэ́-ро",
+    "context": "Одна {{r|р}} — короткое касание. С двумя {{perro|пэ́-рро|собака}} — это «собака».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 15
+    },
+    "audio": {
+      "es": "audio/es/words/pero.es.mp3",
+      "mx": "audio/es/words/pero.mx.mp3",
+      "car": "audio/es/words/pero.car.mp3",
+      "and": "audio/es/words/pero.and.mp3",
+      "rio": "audio/es/words/pero.rio.mp3",
+      "cl": "audio/es/words/pero.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "con",
+    "text": "con",
+    "en": "With",
+    "ru": "С",
+    "ipa": "/kon/",
+    "soundEn": "kohn",
+    "soundRu": "кон",
+    "context": "{{café con leche|ка-фэ́ кон ле́-че|кофе с молоком}}. Со мной — {{conmigo|ком-ми́-го|со мной}}, с тобой — {{contigo|кон-ти́-го|с тобой}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 16
+    },
+    "audio": {
+      "es": "audio/es/words/con.es.mp3",
+      "mx": "audio/es/words/con.mx.mp3",
+      "car": "audio/es/words/con.car.mp3",
+      "and": "audio/es/words/con.and.mp3",
+      "rio": "audio/es/words/con.rio.mp3",
+      "cl": "audio/es/words/con.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sin",
+    "text": "sin",
+    "en": "Without",
+    "ru": "Без",
+    "ipa": "/sin/",
+    "soundEn": "seen",
+    "soundRu": "син",
+    "context": "{{sin azúcar|син а-су́-кар|без сахара}}, {{sin hielo|син йе́-ло|без льда}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 17
+    },
+    "audio": {
+      "es": "audio/es/words/sin.es.mp3",
+      "mx": "audio/es/words/sin.mx.mp3",
+      "car": "audio/es/words/sin.car.mp3",
+      "and": "audio/es/words/sin.and.mp3",
+      "rio": "audio/es/words/sin.rio.mp3",
+      "cl": "audio/es/words/sin.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "muy",
+    "text": "muy",
+    "en": "Very",
+    "ru": "Очень",
+    "ipa": "/muj/",
+    "soundEn": "mooy",
+    "soundRu": "муй",
+    "context": "{{muy bien|муй бьен|очень хорошо}}. Перед глаголом — {{mucho|му́-чо|много, очень}}: {{Me gusta mucho|мэ гу́с-та му́-чо|мне очень нравится}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 18
+    },
+    "audio": {
+      "es": "audio/es/words/muy.es.mp3",
+      "mx": "audio/es/words/muy.mx.mp3",
+      "car": "audio/es/words/muy.car.mp3",
+      "and": "audio/es/words/muy.and.mp3",
+      "rio": "audio/es/words/muy.rio.mp3",
+      "cl": "audio/es/words/muy.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tambien",
+    "text": "también",
+    "en": "Also / Too",
+    "ru": "Тоже / Также",
+    "ipa": "/tamˈbjen/",
+    "soundEn": "tahm-BYEN",
+    "soundRu": "там-бье́н",
+    "context": "{{Yo también|йо там-бье́н|я тоже}}. В отрицании «тоже нет» — {{tampoco|там-по́-ко|тоже не}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 19
+    },
+    "audio": {
+      "es": "audio/es/words/tambien.es.mp3",
+      "mx": "audio/es/words/tambien.mx.mp3",
+      "car": "audio/es/words/tambien.car.mp3",
+      "and": "audio/es/words/tambien.and.mp3",
+      "rio": "audio/es/words/tambien.rio.mp3",
+      "cl": "audio/es/words/tambien.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mas",
+    "text": "más",
+    "en": "More",
+    "ru": "Больше / Ещё",
+    "ipa": "/mas/",
+    "soundEn": "mahs",
+    "soundRu": "мас",
+    "context": "{{más agua|мас а́-гуа|ещё воды}}, {{más despacio|мас дэс-па́-сьо|медленнее}}. Меньше — {{menos|мэ́-нос|меньше}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 20
+    },
+    "variants": {
+      "car": {
+        "ipa": "/mah/",
+        "soundEn": "mah",
+        "soundRu": "мах"
+      },
+      "cl": {
+        "ipa": "/mah/",
+        "soundEn": "mah",
+        "soundRu": "мах"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/mas.es.mp3",
+      "mx": "audio/es/words/mas.mx.mp3",
+      "car": "audio/es/words/mas.car.mp3",
+      "and": "audio/es/words/mas.and.mp3",
+      "rio": "audio/es/words/mas.rio.mp3",
+      "cl": "audio/es/words/mas.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "un-poco",
+    "text": "un poco",
+    "en": "A little",
+    "ru": "Немного",
+    "ipa": "/un ˈpo.ko/",
+    "soundEn": "oon POH-koh",
+    "soundRu": "ун по́-ко",
+    "context": "{{Hablo un poco de español|а́-бло ун по́-ко дэ эс-па-ньо́ль|я немного говорю по-испански}}. В Латинской Америке часто ласково: {{un poquito|ун по-ки́-то|чуть-чуть}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 21
+    },
+    "audio": {
+      "es": "audio/es/words/un-poco.es.mp3",
+      "mx": "audio/es/words/un-poco.mx.mp3",
+      "car": "audio/es/words/un-poco.car.mp3",
+      "and": "audio/es/words/un-poco.and.mp3",
+      "rio": "audio/es/words/un-poco.rio.mp3",
+      "cl": "audio/es/words/un-poco.cl.mp3"
     },
     "verified": false
   }
