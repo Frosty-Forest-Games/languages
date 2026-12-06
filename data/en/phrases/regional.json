@@ -1,0 +1,643 @@
+[
+  {
+    "id": "taking-the-mick",
+    "text": "taking the mick",
+    "pos": "phrase",
+    "ipa": {
+      "uk": "/ˌteɪkɪŋ ðə ˈmɪk/"
+    },
+    "definition": "Teasing or mocking someone; also, taking unfair advantage.",
+    "ru": "стебаться, издеваться; наглеть",
+    "example": [
+      "Are you taking the mick?",
+      "Ten pounds for a coffee? They're taking the mick."
+    ],
+    "notes": "British, informal. Also 'taking the mickey', or the ruder 'taking the piss'. 'Are you taking the mick?' means 'are you joking / is this serious?'",
+    "region": "uk",
+    "categories": [
+      "regional-uk"
+    ],
+    "audio": "audio/en/phrases/taking-the-mick.mp3",
+    "verified": false
+  },
+  {
+    "id": "gobsmacked",
+    "text": "gobsmacked",
+    "pos": "adjective",
+    "ipa": {
+      "uk": "/ˈɡɒbsmækt/"
+    },
+    "definition": "Astonished; so surprised you cannot speak.",
+    "ru": "ошарашенный, ошеломлённый",
+    "example": "I was gobsmacked when she said she was moving to Japan.",
+    "notes": "British, informal. 'Gob' is slang for mouth.",
+    "region": "uk",
+    "categories": [
+      "regional-uk"
+    ],
+    "audio": "audio/en/phrases/gobsmacked.mp3",
+    "verified": false
+  },
+  {
+    "id": "chuffed",
+    "text": "chuffed",
+    "pos": "adjective",
+    "ipa": {
+      "uk": "/tʃʌft/"
+    },
+    "definition": "Very pleased.",
+    "ru": "очень довольный",
+    "example": "He was chuffed to bits with his birthday present.",
+    "notes": "British, informal. 'Chuffed to bits' means extremely pleased.",
+    "region": "uk",
+    "categories": [
+      "regional-uk"
+    ],
+    "audio": "audio/en/phrases/chuffed.mp3",
+    "verified": false
+  },
+  {
+    "id": "knackered",
+    "text": "knackered",
+    "pos": "adjective",
+    "ipa": {
+      "uk": "/ˈnækəd/"
+    },
+    "definition": "Extremely tired; also, broken or worn out.",
+    "ru": "вымотанный; сломанный",
+    "example": "I'm absolutely knackered after that run.",
+    "notes": "British, informal; mildly rude to some older speakers.",
+    "region": "uk",
+    "categories": [
+      "regional-uk"
+    ],
+    "audio": "audio/en/phrases/knackered.mp3",
+    "verified": false
+  },
+  {
+    "id": "wee",
+    "text": "wee",
+    "pos": "adjective",
+    "ipa": {
+      "scot": "/wiː/"
+    },
+    "definition": "Small, little.",
+    "ru": "маленький",
+    "example": "Would you like a wee cup of tea?",
+    "notes": "Scottish, also used in Northern Ireland and, jokingly, across the UK. Often adds warmth more than size: 'a wee while', 'a wee bit'.",
+    "region": "scot",
+    "categories": [
+      "regional-scot"
+    ],
+    "audio": "audio/en/phrases/wee.mp3",
+    "verified": false
+  },
+  {
+    "id": "dreich",
+    "text": "dreich",
+    "pos": "adjective",
+    "ipa": {
+      "scot": "/driːx/"
+    },
+    "definition": "Of weather: dull, grey, damp and gloomy.",
+    "ru": "пасмурный, промозглый (о погоде)",
+    "example": "It's a dreich day: grey sky and drizzle again.",
+    "notes": "Scots. The 'ch' is the throaty sound in Scottish 'loch'. Voted Scotland's favourite Scots word in 2019.",
+    "region": "scot",
+    "categories": [
+      "regional-scot"
+    ],
+    "audio": "audio/en/phrases/dreich.mp3",
+    "doubt": "The recording uses a British (English) voice, which may not say the Scottish 'ch' well.",
+    "verified": false
+  },
+  {
+    "id": "bairn",
+    "text": "bairn",
+    "pos": "noun",
+    "ipa": {
+      "scot": "/bɛrn/"
+    },
+    "definition": "A child.",
+    "ru": "ребёнок",
+    "example": "She took the bairns to the beach.",
+    "notes": "Scots and northern English.",
+    "region": "scot",
+    "categories": [
+      "regional-scot"
+    ],
+    "audio": "audio/en/phrases/bairn.mp3",
+    "verified": false
+  },
+  {
+    "id": "ken",
+    "text": "ken",
+    "pos": "verb",
+    "ipa": {
+      "scot": "/kɛn/"
+    },
+    "definition": "To know.",
+    "ru": "знать",
+    "example": "D'ye ken where the station is?",
+    "notes": "Scots. 'Ye ken' or 'ken?' also works like 'you know' at the end of a sentence. As a noun in all English, 'beyond my ken' means beyond what I know.",
+    "region": "scot",
+    "categories": [
+      "regional-scot"
+    ],
+    "audio": "audio/en/phrases/ken.mp3",
+    "verified": false
+  },
+  {
+    "id": "hows-the-craic",
+    "text": "how's the craic?",
+    "pos": "phrase",
+    "ipa": {
+      "ie": "/ˌhaʊz ðə ˈkræk/"
+    },
+    "definition": "How are you? What's the news?",
+    "ru": "как дела?, что новенького?",
+    "example": "Well, Seán, how's the craic?",
+    "notes": "Irish. 'Craic' means fun, chat and good company: 'the craic was mighty' means it was a great night.",
+    "region": "ie",
+    "categories": [
+      "regional-ie"
+    ],
+    "audio": "audio/en/phrases/hows-the-craic.mp3",
+    "verified": false
+  },
+  {
+    "id": "grand",
+    "text": "it's grand",
+    "pos": "phrase",
+    "ipa": {
+      "ie": "/ɪts ˈɡrænd/"
+    },
+    "definition": "It's fine; it's OK; no problem.",
+    "ru": "нормально, всё в порядке",
+    "example": "'Sorry, I spilled your drink!' 'Ah, you're grand.'",
+    "notes": "Irish. 'Grand' means just fine, not 'magnificent'. 'You're grand' means 'don't worry about it'.",
+    "region": "ie",
+    "categories": [
+      "regional-ie"
+    ],
+    "audio": "audio/en/phrases/grand.mp3",
+    "verified": false
+  },
+  {
+    "id": "eejit",
+    "text": "eejit",
+    "pos": "noun",
+    "ipa": {
+      "ie": "/ˈiːdʒɪt/"
+    },
+    "definition": "An idiot, a fool.",
+    "ru": "дурак, балбес",
+    "example": "Don't be an eejit, take your coat.",
+    "notes": "Irish and Scottish; often affectionate.",
+    "region": "ie",
+    "categories": [
+      "regional-ie"
+    ],
+    "audio": "audio/en/phrases/eejit.mp3",
+    "verified": false
+  },
+  {
+    "id": "giving-out",
+    "text": "giving out",
+    "pos": "phrasal verb",
+    "ipa": {
+      "ie": "/ˌɡɪvɪn ˈaʊt/"
+    },
+    "definition": "Complaining or scolding.",
+    "ru": "ворчать, ругать",
+    "example": "My mam was giving out to me for coming home late.",
+    "notes": "Irish. 'Giving out to someone' means telling them off.",
+    "region": "ie",
+    "categories": [
+      "regional-ie"
+    ],
+    "audio": "audio/en/phrases/giving-out.mp3",
+    "verified": false
+  },
+  {
+    "id": "rain-check",
+    "text": "take a rain check",
+    "pos": "phrase",
+    "ipa": {
+      "us": "/ˌteɪk ə ˈreɪn tʃɛk/"
+    },
+    "definition": "To say no to an invitation now, but suggest accepting it another time.",
+    "ru": "перенести на другой раз",
+    "example": "I can't make dinner tonight. Can I take a rain check?",
+    "notes": "American in origin; now understood widely.",
+    "origin": "From baseball: a ticket for a later game, given when a game was rained off.",
+    "region": "us",
+    "categories": [
+      "regional-us"
+    ],
+    "audio": "audio/en/phrases/rain-check.mp3",
+    "verified": false
+  },
+  {
+    "id": "my-bad",
+    "text": "my bad",
+    "pos": "phrase",
+    "ipa": {
+      "us": "/maɪ ˈbæd/"
+    },
+    "definition": "My mistake; sorry, that was my fault.",
+    "ru": "моя ошибка, виноват",
+    "example": "Oops, I took your seat. My bad.",
+    "notes": "American, informal; spread through 1990s basketball and films.",
+    "region": "us",
+    "categories": [
+      "regional-us"
+    ],
+    "audio": "audio/en/phrases/my-bad.mp3",
+    "verified": false
+  },
+  {
+    "id": "ballpark-figure",
+    "text": "a ballpark figure",
+    "pos": "noun",
+    "ipa": {
+      "us": "/ə ˌbɔːlpɑːrk ˈfɪɡjər/"
+    },
+    "definition": "A rough estimate.",
+    "ru": "примерная цифра",
+    "example": "Can you give me a ballpark figure for the repairs?",
+    "notes": "'In the ballpark' means roughly right.",
+    "origin": "A ballpark is a baseball stadium.",
+    "region": "us",
+    "categories": [
+      "regional-us"
+    ],
+    "audio": "audio/en/phrases/ballpark-figure.mp3",
+    "verified": false
+  },
+  {
+    "id": "bless-your-heart",
+    "text": "bless your heart",
+    "pos": "phrase",
+    "ipa": {
+      "us": "/ˌblɛs jər ˈhɑːrt/"
+    },
+    "definition": "Literally a kind expression of sympathy, but often used sarcastically to mean 'you poor fool' or to soften criticism.",
+    "ru": "«ну ты даёшь», «бедняжка» (часто с сарказмом)",
+    "example": "You drove all the way there without checking if it was open? Well, bless your heart.",
+    "notes": "Typical of the American South. Tone decides the meaning: sincere from a grandmother, cutting in gossip.",
+    "region": "us-south",
+    "categories": [
+      "regional-us-south"
+    ],
+    "audio": "audio/en/phrases/bless-your-heart.mp3",
+    "verified": false
+  },
+  {
+    "id": "yall",
+    "text": "y'all",
+    "pos": "pronoun",
+    "ipa": {
+      "us": "/jɔːl/"
+    },
+    "definition": "You (talking to more than one person).",
+    "ru": "вы (все)",
+    "example": "Are y'all coming to the barbecue?",
+    "notes": "Southern US, short for 'you all'. 'All y'all' is used for a large group.",
+    "region": "us-south",
+    "categories": [
+      "regional-us-south"
+    ],
+    "audio": "audio/en/phrases/yall.mp3",
+    "verified": false
+  },
+  {
+    "id": "fixing-to",
+    "text": "fixin' to",
+    "pos": "phrase",
+    "ipa": {
+      "us": "/ˈfɪksɪn tə/"
+    },
+    "definition": "About to; getting ready to.",
+    "ru": "собираться (вот-вот)",
+    "example": "I'm fixin' to go to the store. Need anything?",
+    "notes": "Southern US, informal.",
+    "region": "us-south",
+    "categories": [
+      "regional-us-south"
+    ],
+    "audio": "audio/en/phrases/fixing-to.mp3",
+    "verified": false
+  },
+  {
+    "id": "might-could",
+    "text": "might could",
+    "pos": "phrase",
+    "ipa": {
+      "us": "/ˌmaɪt ˈkʊd/"
+    },
+    "definition": "Might be able to.",
+    "ru": "может, получится",
+    "example": "I might could help you move on Saturday.",
+    "notes": "Southern US. A 'double modal', not used in standard English.",
+    "region": "us-south",
+    "categories": [
+      "regional-us-south"
+    ],
+    "audio": "audio/en/phrases/might-could.mp3",
+    "verified": false
+  },
+  {
+    "id": "eh",
+    "text": "eh?",
+    "pos": "interjection",
+    "ipa": {
+      "ca": "/eɪ/"
+    },
+    "definition": "A word at the end of a sentence asking for agreement, like 'right?' or 'isn't it?'",
+    "ru": "да?, а?, правда?",
+    "example": "Cold out today, eh?",
+    "notes": "Strongly linked with Canada, though used elsewhere too.",
+    "region": "ca",
+    "categories": [
+      "regional-ca"
+    ],
+    "audio": "audio/en/phrases/eh.mp3",
+    "verified": false
+  },
+  {
+    "id": "toque",
+    "text": "toque",
+    "pos": "noun",
+    "ipa": {
+      "ca": "/tuːk/"
+    },
+    "definition": "A knitted winter hat.",
+    "ru": "вязаная шапка",
+    "example": "Don't forget your toque, it's minus twenty.",
+    "notes": "Canadian; also spelled 'tuque'. Elsewhere called a beanie or woolly hat.",
+    "origin": "From Canadian French.",
+    "region": "ca",
+    "categories": [
+      "regional-ca"
+    ],
+    "audio": "audio/en/phrases/toque.mp3",
+    "verified": false
+  },
+  {
+    "id": "double-double",
+    "text": "double-double",
+    "pos": "noun",
+    "ipa": {
+      "ca": "/ˌdʌbəl ˈdʌbəl/"
+    },
+    "definition": "A coffee with two creams and two sugars.",
+    "ru": "кофе с двумя сливками и двумя ложками сахара",
+    "example": "I'll have a large double-double, please.",
+    "notes": "Canadian, made famous by the coffee chain Tim Hortons.",
+    "region": "ca",
+    "categories": [
+      "regional-ca"
+    ],
+    "audio": "audio/en/phrases/double-double.mp3",
+    "verified": false
+  },
+  {
+    "id": "loonie",
+    "text": "loonie",
+    "pos": "noun",
+    "ipa": {
+      "ca": "/ˈluːni/"
+    },
+    "definition": "The Canadian one-dollar coin.",
+    "ru": "канадская монета в один доллар",
+    "example": "The parking meter only takes loonies and toonies.",
+    "notes": "The two-dollar coin is a 'toonie'.",
+    "origin": "The coin shows a loon, a water bird.",
+    "region": "ca",
+    "categories": [
+      "regional-ca"
+    ],
+    "audio": "audio/en/phrases/loonie.mp3",
+    "verified": false
+  },
+  {
+    "id": "arvo",
+    "text": "arvo",
+    "pos": "noun",
+    "ipa": {
+      "au": "/ˈɑːvəʊ/"
+    },
+    "definition": "Afternoon.",
+    "ru": "вторая половина дня, после обеда",
+    "example": "See you this arvo!",
+    "notes": "Australian, informal. Australians shorten many words with -o or -ie: servo, smoko, brekkie.",
+    "region": "au",
+    "categories": [
+      "regional-au"
+    ],
+    "audio": "audio/en/phrases/arvo.mp3",
+    "verified": false
+  },
+  {
+    "id": "servo",
+    "text": "servo",
+    "pos": "noun",
+    "ipa": {
+      "au": "/ˈsɜːvəʊ/"
+    },
+    "definition": "A petrol station.",
+    "ru": "заправка",
+    "example": "Let's stop at the servo for some fuel and a pie.",
+    "notes": "Australian, from 'service station'.",
+    "region": "au",
+    "categories": [
+      "regional-au"
+    ],
+    "audio": "audio/en/phrases/servo.mp3",
+    "verified": false
+  },
+  {
+    "id": "shell-be-right",
+    "text": "she'll be right",
+    "pos": "phrase",
+    "ipa": {
+      "au": "/ʃiːl bi ˈraɪt/"
+    },
+    "definition": "Everything will be fine; don't worry.",
+    "ru": "всё будет нормально, не переживай",
+    "example": "Bit of rain? She'll be right, mate.",
+    "notes": "Australian and New Zealand. 'She' here means things in general, not a woman.",
+    "region": "au",
+    "categories": [
+      "regional-au"
+    ],
+    "audio": "audio/en/phrases/shell-be-right.mp3",
+    "verified": false
+  },
+  {
+    "id": "thongs",
+    "text": "thongs",
+    "pos": "noun",
+    "ipa": {
+      "au": "/θɒŋz/"
+    },
+    "definition": "Flip-flops (rubber sandals).",
+    "ru": "шлёпанцы, вьетнамки",
+    "example": "Take your thongs to the beach.",
+    "notes": "Australian. Careful: in the UK and US a thong is a kind of underwear.",
+    "region": "au",
+    "categories": [
+      "regional-au"
+    ],
+    "audio": "audio/en/phrases/thongs.mp3",
+    "verified": false
+  },
+  {
+    "id": "sweet-as",
+    "text": "sweet as",
+    "pos": "phrase",
+    "ipa": {
+      "nz": "/ˈswiːt æz/"
+    },
+    "definition": "Great; fine; no problem.",
+    "ru": "отлично, без проблем",
+    "example": "'Can you pick me up at six?' 'Sweet as.'",
+    "notes": "New Zealand and Australian, informal. The 'as' ends the phrase on purpose: no comparison follows.",
+    "region": "nz",
+    "categories": [
+      "regional-nz"
+    ],
+    "audio": "audio/en/phrases/sweet-as.mp3",
+    "verified": false
+  },
+  {
+    "id": "jandals",
+    "text": "jandals",
+    "pos": "noun",
+    "ipa": {
+      "nz": "/ˈdʒændəlz/"
+    },
+    "definition": "Flip-flops (rubber sandals).",
+    "ru": "шлёпанцы, вьетнамки",
+    "example": "Grab your jandals, we're going to the beach.",
+    "notes": "New Zealand. Australians say 'thongs'.",
+    "origin": "From 'Japanese sandals'.",
+    "region": "nz",
+    "categories": [
+      "regional-nz"
+    ],
+    "audio": "audio/en/phrases/jandals.mp3",
+    "verified": false
+  },
+  {
+    "id": "chilly-bin",
+    "text": "chilly bin",
+    "pos": "noun",
+    "ipa": {
+      "nz": "/ˈtʃɪli bɪn/"
+    },
+    "definition": "A portable insulated box for keeping food and drinks cold.",
+    "ru": "сумка-холодильник",
+    "example": "Pack the drinks in the chilly bin.",
+    "notes": "New Zealand. UK 'cool box', US 'cooler', Australian 'esky'.",
+    "region": "nz",
+    "categories": [
+      "regional-nz"
+    ],
+    "audio": "audio/en/phrases/chilly-bin.mp3",
+    "verified": false
+  },
+  {
+    "id": "tramping",
+    "text": "tramping",
+    "pos": "noun",
+    "ipa": {
+      "nz": "/ˈtræmpɪŋ/"
+    },
+    "definition": "Hiking, especially over several days in the bush or mountains.",
+    "ru": "пеший поход",
+    "example": "We went tramping in the Southern Alps for a week.",
+    "notes": "New Zealand. A tramping track is a hiking trail.",
+    "region": "nz",
+    "categories": [
+      "regional-nz"
+    ],
+    "audio": "audio/en/phrases/tramping.mp3",
+    "verified": false
+  },
+  {
+    "id": "just-now",
+    "text": "just now",
+    "pos": "phrase",
+    "ipa": {
+      "za": "/ˈdʒʌs naʊ/"
+    },
+    "definition": "Later, in a while (not immediately).",
+    "ru": "попозже, чуть позже",
+    "example": "I'll do the dishes just now.",
+    "notes": "South African. 'Now now' means sooner, and 'now' means soon. In British English 'just now' means 'a moment ago'.",
+    "region": "za",
+    "categories": [
+      "regional-za"
+    ],
+    "audio": "audio/en/phrases/just-now.mp3",
+    "verified": false
+  },
+  {
+    "id": "braai",
+    "text": "braai",
+    "pos": "noun",
+    "ipa": {
+      "za": "/braɪ/"
+    },
+    "definition": "A barbecue, as a meal and a social event.",
+    "ru": "барбекю, шашлыки",
+    "example": "Come over on Saturday, we're having a braai.",
+    "notes": "South African; also a verb: to braai meat.",
+    "origin": "Afrikaans.",
+    "region": "za",
+    "categories": [
+      "regional-za"
+    ],
+    "audio": "audio/en/phrases/braai.mp3",
+    "verified": false
+  },
+  {
+    "id": "robot",
+    "text": "robot",
+    "pos": "noun",
+    "ipa": {
+      "za": "/ˈrəʊbɒt/"
+    },
+    "definition": "A traffic light.",
+    "ru": "светофор",
+    "example": "Turn left at the second robot.",
+    "notes": "South African.",
+    "region": "za",
+    "categories": [
+      "regional-za"
+    ],
+    "audio": "audio/en/phrases/robot.mp3",
+    "verified": false
+  },
+  {
+    "id": "lekker",
+    "text": "lekker",
+    "pos": "adjective",
+    "ipa": {
+      "za": "/ˈlɛkə/"
+    },
+    "definition": "Nice, great, tasty.",
+    "ru": "классный, вкусный",
+    "example": "That was a lekker meal!",
+    "notes": "South African, informal.",
+    "origin": "Afrikaans, from Dutch 'lekker' (tasty).",
+    "region": "za",
+    "categories": [
+      "regional-za"
+    ],
+    "audio": "audio/en/phrases/lekker.mp3",
+    "verified": false
+  }
+]

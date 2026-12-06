@@ -170,7 +170,8 @@ export interface RawReadingCard extends CardCommon {
 export interface RawEnglishCard extends CardCommon {
   text: string;
   pos: string;
-  ipa: string | { uk?: string; us?: string };
+  /** One IPA, or one per accent: { uk, us }, or the card's own region for regional phrases ({ au }, { ie }…). */
+  ipa: string | Partial<Record<string, string>>;
   definition: string;
   ru: string;
   example?: string | string[];

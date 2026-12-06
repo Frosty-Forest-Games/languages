@@ -246,8 +246,8 @@ function englishFull(card: EnglishCard): HTMLElement {
       h('div', { class: 'tags' }, h('span', { class: 'tag-pill' }, card.pos), card.region && h('span', { class: 'tag-pill' }, card.region.toUpperCase())),
       h('div', { class: 'headword' }, h('div', { class: 'target big' }, card.text)),
       h('div', { class: 'pron' },
-        ipa.uk && chip('UK', ipa.uk, 'ipa'),
-        ipa.us && ipa.us !== ipa.uk && chip('US', ipa.us, 'ipa')),
+        // UK and US (the US one only when it differs), then any regional one (AU, IE, SCOT…).
+        Object.entries(ipa).filter(([k, v]) => v && !(k === 'us' && v === ipa.uk)).map(([k, v]) => chip(k.toUpperCase(), v!, 'ipa'))),
       h('p', { class: 'definition' }, card.definition),
       h('div', { class: 'meaning' }, h('div', { class: 'ru', lang: 'ru' }, card.ru)),
       card.diagram && diagramView(card.lang, card.diagram.deck, card.diagram.highlight, `Diagram: ${card.text}`)),
