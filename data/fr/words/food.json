@@ -645,5 +645,514 @@
     ],
     "audio": "audio/fr/words/confiture.mp3",
     "verified": false
+  },
+  {
+    "id": "viande",
+    "text": "la viande",
+    "gender": "f",
+    "en": "Meat",
+    "ru": "Мясо",
+    "ipa": "/la.vjɑ̃d/",
+    "soundEn": "lah VYAHⁿD",
+    "soundRu": "ла вья́ⁿд",
+    "context": "Степень прожарки стейка: {{saignant|сэ-нья́ⁿ|с кровью}}, {{à point|а пуэ́ⁿ|средней прожарки}}, {{bien cuit|бьэⁿ кюи́|хорошо прожаренный}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/viande.mp3",
+    "verified": false
+  },
+  {
+    "id": "poulet",
+    "text": "le poulet",
+    "gender": "m",
+    "en": "Chicken",
+    "ru": "Курица",
+    "ipa": "/lə.pu.lɛ/",
+    "soundEn": "luh poo-LEH",
+    "soundRu": "лё пу-лэ́",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/poulet.mp3",
+    "verified": false
+  },
+  {
+    "id": "porc",
+    "text": "le porc",
+    "gender": "m",
+    "en": "Pork",
+    "ru": "Свинина",
+    "ipa": "/lə.pɔʁ/",
+    "soundEn": "luh POHR",
+    "soundRu": "лё по́р",
+    "context": "{{c|к}} на конце не читается.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/porc.mp3",
+    "verified": false
+  },
+  {
+    "id": "boeuf",
+    "text": "le bœuf",
+    "gender": "m",
+    "en": "Beef",
+    "ru": "Говядина",
+    "ipa": "/lə.bœf/",
+    "soundEn": "luh BUHF",
+    "soundRu": "лё бё́ф",
+    "context": "Во множественном числе {{f|ф}} не читается: {{les bœufs|ле бё́|быки}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/boeuf.mp3",
+    "verified": false
+  },
+  {
+    "id": "agneau",
+    "text": "l'agneau",
+    "gender": "m",
+    "en": "Lamb",
+    "ru": "Баранина (ягнёнок)",
+    "ipa": "/la.ɲo/",
+    "soundEn": "lah-NYOH",
+    "soundRu": "ла-ньо́",
+    "context": "{{gn|нь}} — «нь», {{eau|о}} — «о».",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/agneau.mp3",
+    "verified": false
+  },
+  {
+    "id": "jambon",
+    "text": "le jambon",
+    "gender": "m",
+    "en": "Ham",
+    "ru": "Ветчина",
+    "ipa": "/lə.ʒɑ̃.bɔ̃/",
+    "soundEn": "luh zhahⁿ-BOHⁿ",
+    "soundRu": "лё жаⁿ-бо́ⁿ",
+    "context": "Классический бутерброд — {{le jambon-beurre|лё жаⁿ-боⁿ-бё́р|багет с ветчиной и маслом}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/jambon.mp3",
+    "verified": false
+  },
+  {
+    "id": "saucisse",
+    "text": "la saucisse",
+    "gender": "f",
+    "en": "Sausage",
+    "ru": "Сосиска, колбаска",
+    "ipa": "/la.so.sis/",
+    "soundEn": "lah soh-SEES",
+    "soundRu": "ла со-си́с",
+    "context": "Это сосиска или колбаска, которую готовят. Сухая колбаса — {{le saucisson|лё со-си-со́ⁿ|колбаса (сыровяленая)}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/saucisse.mp3",
+    "verified": false
+  },
+  {
+    "id": "poisson",
+    "text": "le poisson",
+    "gender": "m",
+    "en": "Fish",
+    "ru": "Рыба",
+    "ipa": "/lə.pwa.sɔ̃/",
+    "soundEn": "luh pwah-SOHⁿ",
+    "soundRu": "лё пуа-со́ⁿ",
+    "context": "Двойное {{ss|с}} звучит как «с». С одним {{s|з}} получится {{le poison|лё пуа-зо́ⁿ|яд}} — «яд»!",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/poisson.mp3",
+    "verified": false
+  },
+  {
+    "id": "saumon",
+    "text": "le saumon",
+    "gender": "m",
+    "en": "Salmon",
+    "ru": "Лосось",
+    "ipa": "/lə.so.mɔ̃/",
+    "soundEn": "luh soh-MOHⁿ",
+    "soundRu": "лё со-мо́ⁿ",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/saumon.mp3",
+    "verified": false
+  },
+  {
+    "id": "fruits-de-mer",
+    "text": "les fruits de mer",
+    "gender": "m",
+    "en": "Seafood",
+    "ru": "Морепродукты",
+    "ipa": "/le.fʁɥi.də.mɛʁ/",
+    "soundEn": "lay frwee duh MEHR",
+    "soundRu": "ле фрюи дё мэ́р",
+    "context": "Дословно «фрукты моря». Большое блюдо морепродуктов — {{le plateau de fruits de mer|лё пла-то дё фрюи дё мэ́р|блюдо морепродуктов}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/fruits-de-mer.mp3",
+    "verified": false
+  },
+  {
+    "id": "canard",
+    "text": "le canard",
+    "gender": "m",
+    "en": "Duck",
+    "ru": "Утка",
+    "ipa": "/lə.ka.naʁ/",
+    "soundEn": "luh kah-NAHR",
+    "soundRu": "лё ка-на́р",
+    "context": "{{d|д}} на конце не читается. Утиная ножка конфи — {{le confit de canard|лё коⁿ-фи дё ка-на́р|утиное конфи}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/canard.mp3",
+    "verified": false
+  },
+  {
+    "id": "cafe",
+    "text": "le café",
+    "gender": "m",
+    "en": "Coffee",
+    "ru": "Кофе",
+    "ipa": "/lə.ka.fe/",
+    "soundEn": "luh kah-FAY",
+    "soundRu": "лё ка-фэ́",
+    "context": "Попросите {{un café|эⁿ ка-фэ́|кофе}} — принесут эспрессо. С молоком — {{un crème|эⁿ крэ́м|кофе со сливками}} или {{un café au lait|эⁿ ка-фэ о лэ́|кофе с молоком}}. То же слово значит «кафе».",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/cafe.mp3",
+    "verified": false
+  },
+  {
+    "id": "the",
+    "text": "le thé",
+    "gender": "m",
+    "en": "Tea",
+    "ru": "Чай",
+    "ipa": "/lə.te/",
+    "soundEn": "luh TAY",
+    "soundRu": "лё тэ́",
+    "context": "{{th|т}} читается как простое «т». Травяной чай — {{une tisane|юн ти-за́н|травяной чай}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/the.mp3",
+    "verified": false
+  },
+  {
+    "id": "jus-dorange",
+    "text": "le jus d'orange",
+    "gender": "m",
+    "en": "Orange juice",
+    "ru": "Апельсиновый сок",
+    "ipa": "/lə.ʒy.dɔ.ʁɑ̃ʒ/",
+    "soundEn": "luh zhü doh-RAHⁿZH",
+    "soundRu": "лё жю до-ра́ⁿж",
+    "context": "Свежевыжатый — {{une orange pressée|ю-но-раⁿж прэ-сэ́|свежевыжатый апельсиновый сок}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/jus-dorange.mp3",
+    "verified": false
+  },
+  {
+    "id": "lait",
+    "text": "le lait",
+    "gender": "m",
+    "en": "Milk",
+    "ru": "Молоко",
+    "ipa": "/lə.lɛ/",
+    "soundEn": "luh LEH",
+    "soundRu": "лё лэ́",
+    "context": "{{t|т}} на конце не читается.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/lait.mp3",
+    "verified": false
+  },
+  {
+    "id": "vin",
+    "text": "le vin",
+    "gender": "m",
+    "en": "Wine",
+    "ru": "Вино",
+    "ipa": "/lə.vɛ̃/",
+    "soundEn": "luh VAⁿ",
+    "soundRu": "лё вэ́ⁿ",
+    "context": "{{le vin rouge|лё вэⁿ ру́ж|красное вино}}, {{le vin blanc|лё вэⁿ бла́ⁿ|белое вино}}, {{le rosé|лё ро-зэ́|розовое вино}}. Бокал — {{un verre de vin|эⁿ вэр дё вэ́ⁿ|бокал вина}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/vin.mp3",
+    "verified": false
+  },
+  {
+    "id": "biere",
+    "text": "la bière",
+    "gender": "f",
+    "en": "Beer",
+    "ru": "Пиво",
+    "ipa": "/la.bjɛʁ/",
+    "soundEn": "lah BYEHR",
+    "soundRu": "ла бьэ́р",
+    "context": "Маленький бокал разливного пива (250 мл) — {{un demi|эⁿ дё-ми́|кружка (250 мл)}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/biere.mp3",
+    "verified": false
+  },
+  {
+    "id": "chocolat-chaud",
+    "text": "le chocolat chaud",
+    "gender": "m",
+    "en": "Hot chocolate",
+    "ru": "Горячий шоколад",
+    "ipa": "/lə.ʃɔ.kɔ.la.ʃo/",
+    "soundEn": "luh shoh-koh-lah SHOH",
+    "soundRu": "лё шо-ко-ла шо́",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/chocolat-chaud.mp3",
+    "verified": false
+  },
+  {
+    "id": "cidre",
+    "text": "le cidre",
+    "gender": "m",
+    "en": "Cider",
+    "ru": "Сидр",
+    "ipa": "/lə.sidʁ/",
+    "soundEn": "luh SEEDR",
+    "soundRu": "лё си́др",
+    "context": "Яблочный сидр из Нормандии и Бретани; его пьют с блинами ({{les crêpes|ле крэ́п|блины}}).",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/cidre.mp3",
+    "verified": false
+  },
+  {
+    "id": "eau-gazeuse",
+    "text": "l'eau gazeuse",
+    "gender": "f",
+    "en": "Sparkling water",
+    "ru": "Газированная вода",
+    "ipa": "/lo.ɡa.zøz/",
+    "soundEn": "loh gah-ZUHZ",
+    "soundRu": "ло га-зё́з",
+    "context": "Негазированная — {{l'eau plate|ло пла́т|негазированная вода}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/eau-gazeuse.mp3",
+    "verified": false
+  },
+  {
+    "id": "croissant",
+    "text": "le croissant",
+    "gender": "m",
+    "en": "Croissant",
+    "ru": "Круассан",
+    "ipa": "/lə.kʁwa.sɑ̃/",
+    "soundEn": "luh krwah-SAHⁿ",
+    "soundRu": "лё круа-са́ⁿ",
+    "context": "Дословно «полумесяц». Самый масляный — {{le croissant au beurre|лё круа-саⁿ о бё́р|круассан на сливочном масле}}.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/croissant.mp3",
+    "verified": false
+  },
+  {
+    "id": "baguette",
+    "text": "la baguette",
+    "gender": "f",
+    "en": "Baguette",
+    "ru": "Багет",
+    "ipa": "/la.ba.ɡɛt/",
+    "soundEn": "lah bah-GEHT",
+    "soundRu": "ла ба-гэ́т",
+    "context": "Её покупают каждый день в булочной ({{la boulangerie|ла бу-лаⁿж-ри́|булочная}}). Хорошо пропечённая — {{bien cuite|бьэⁿ кюи́т|хорошо пропечённая}}.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/baguette.mp3",
+    "verified": false
+  },
+  {
+    "id": "pain-au-chocolat",
+    "text": "le pain au chocolat",
+    "gender": "m",
+    "en": "Pain au chocolat",
+    "ru": "Булочка с шоколадом",
+    "ipa": "/lə.pɛ̃.o.ʃɔ.kɔ.la/",
+    "soundEn": "luh paⁿ oh shoh-koh-LAH",
+    "soundRu": "лё пэⁿ о шо-ко-ла́",
+    "context": "На юго-западе Франции её называют {{la chocolatine|ла шо-ко-ла-ти́н|шоколадная булочка}} — и об этом спорят всерьёз.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/pain-au-chocolat.mp3",
+    "verified": false
+  },
+  {
+    "id": "croque-monsieur",
+    "text": "le croque-monsieur",
+    "gender": "m",
+    "en": "Croque-monsieur",
+    "ru": "Крок-месье (горячий бутерброд)",
+    "ipa": "/lə.kʁɔk.mə.sjø/",
+    "soundEn": "luh krohk-muh-SYUH",
+    "soundRu": "лё крок-мё-сьё́",
+    "context": "Горячий бутерброд с ветчиной и сыром. С яичницей сверху — {{le croque-madame|лё крок-ма-да́м|крок-мадам}}.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/croque-monsieur.mp3",
+    "verified": false
+  },
+  {
+    "id": "quiche",
+    "text": "la quiche",
+    "gender": "f",
+    "en": "Quiche",
+    "ru": "Киш (открытый пирог)",
+    "ipa": "/la.kiʃ/",
+    "soundEn": "lah KEESH",
+    "soundRu": "ла ки́ш",
+    "context": "Самый известный — {{la quiche lorraine|ла киш ло-рэ́н|лотарингский киш}}, с беконом.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/quiche.mp3",
+    "verified": false
+  },
+  {
+    "id": "ratatouille",
+    "text": "la ratatouille",
+    "gender": "f",
+    "en": "Ratatouille",
+    "ru": "Рататуй",
+    "ipa": "/la.ʁa.ta.tuj/",
+    "soundEn": "lah rah-tah-TOOY",
+    "soundRu": "ла ра-та-ту́й",
+    "context": "Тушёные овощи из Прованса: баклажан, кабачок, перец, помидоры.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/ratatouille.mp3",
+    "verified": false
+  },
+  {
+    "id": "crepe",
+    "text": "la crêpe",
+    "gender": "f",
+    "en": "Crêpe",
+    "ru": "Блин",
+    "ipa": "/la.kʁɛp/",
+    "soundEn": "lah KREHP",
+    "soundRu": "ла крэ́п",
+    "context": "Сладкие блины из пшеничной муки. Солёные, из гречневой — {{la galette|ла га-лэ́т|гречневый блин}} (Бретань).",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/crepe.mp3",
+    "verified": false
+  },
+  {
+    "id": "soupe-a-loignon",
+    "text": "la soupe à l'oignon",
+    "gender": "f",
+    "en": "French onion soup",
+    "ru": "Луковый суп",
+    "ipa": "/la.su.pa.lɔ.ɲɔ̃/",
+    "soundEn": "lah soo-pah-loh-NYOHⁿ",
+    "soundRu": "ла су-па-ло-ньо́ⁿ",
+    "context": "Луковый суп с гренками и запечённым сыром.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/soupe-a-loignon.mp3",
+    "verified": false
+  },
+  {
+    "id": "boeuf-bourguignon",
+    "text": "le bœuf bourguignon",
+    "gender": "m",
+    "en": "Beef bourguignon",
+    "ru": "Говядина по-бургундски",
+    "ipa": "/lə.bœf.buʁ.ɡi.ɲɔ̃/",
+    "soundEn": "luh buhf boor-gee-NYOHⁿ",
+    "soundRu": "лё бёф бур-ги-ньо́ⁿ",
+    "context": "Говядина, тушённая в красном бургундском вине.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/boeuf-bourguignon.mp3",
+    "verified": false
+  },
+  {
+    "id": "cassoulet",
+    "text": "le cassoulet",
+    "gender": "m",
+    "en": "Cassoulet",
+    "ru": "Кассуле",
+    "ipa": "/lə.ka.su.lɛ/",
+    "soundEn": "luh kah-soo-LEH",
+    "soundRu": "лё ка-су-лэ́",
+    "context": "Белая фасоль, тушённая с уткой, колбасками и свининой. Юг Франции (Тулуза, Каркассон).",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/cassoulet.mp3",
+    "verified": false
+  },
+  {
+    "id": "tarte-tatin",
+    "text": "la tarte Tatin",
+    "gender": "f",
+    "en": "Tarte Tatin",
+    "ru": "Тарт Татен (перевёрнутый яблочный пирог)",
+    "ipa": "/la.taʁt.ta.tɛ̃/",
+    "soundEn": "lah tahrt tah-TAⁿ",
+    "soundRu": "ла тарт та-тэ́ⁿ",
+    "context": "Карамелизованный яблочный пирог, который пекут «вверх ногами» и переворачивают.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/tarte-tatin.mp3",
+    "verified": false
+  },
+  {
+    "id": "creme-brulee",
+    "text": "la crème brûlée",
+    "gender": "f",
+    "en": "Crème brûlée",
+    "ru": "Крем-брюле",
+    "ipa": "/la.kʁɛm.bʁy.le/",
+    "soundEn": "lah krehm brü-LAY",
+    "soundRu": "ла крэм брю-лэ́",
+    "context": "Дословно «обожжённый крем»: заварной крем с хрустящей карамельной корочкой.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/fr/words/creme-brulee.mp3",
+    "verified": false
   }
 ]
