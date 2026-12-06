@@ -1,0 +1,349 @@
+[
+  {
+    "id": "kolor",
+    "text": "kolor",
+    "gender": "m",
+    "en": "Colour",
+    "ru": "Цвет",
+    "ipa": "/ˈkɔlɔr/",
+    "soundEn": "KOH-lohr",
+    "soundRu": "ко́-лор",
+    "context": "Какого цвета? — {{Jakiego koloru?|я-ке́-го ко-ло́-ру|какого цвета?}} Прилагательные-цвета меняются по родам: {{czerwony|чэр-во́-ны|красный}} (м.), {{czerwona|чэр-во́-на|красная}} (ж.), {{czerwone|чэр-во́-нэ|красное}} (ср.).",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/kolor.mp3",
+    "verified": false
+  },
+  {
+    "id": "czerwony",
+    "text": "czerwony",
+    "en": "Red",
+    "ru": "Красный",
+    "ipa": "/t͡ʂɛrˈvɔnɨ/",
+    "soundEn": "cher-VOH-nih",
+    "soundRu": "чэр-во́-ны",
+    "context": "Не путать с русским «червонный». Красное вино — {{czerwone wino|чэр-во́-нэ ви́-но|красное вино}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/czerwony.mp3",
+    "verified": false
+  },
+  {
+    "id": "pomaranczowy",
+    "text": "pomarańczowy",
+    "en": "Orange",
+    "ru": "Оранжевый",
+    "ipa": "/pɔmaraɲˈt͡ʂɔvɨ/",
+    "soundEn": "poh-mah-rahny-CHOH-vih",
+    "soundRu": "по-ма-рань-чо́-вы",
+    "context": "От {{pomarańcza|по-ма-ра́нь-ча|апельсин}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/pomaranczowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "zolty",
+    "text": "żółty",
+    "en": "Yellow",
+    "ru": "Жёлтый",
+    "ipa": "/ˈʐuwtɨ/",
+    "soundEn": "ZHOOW-tih",
+    "soundRu": "жу́у̯-ты",
+    "context": "Три «особые» буквы подряд: {{ż|ж}}, {{ó|у}}, {{ł|у̯}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/zolty.mp3",
+    "verified": false
+  },
+  {
+    "id": "zielony",
+    "text": "zielony",
+    "en": "Green",
+    "ru": "Зелёный",
+    "ipa": "/ʑɛˈlɔnɨ/",
+    "soundEn": "zheh-LOH-nih",
+    "soundRu": "зье-ло́-ны",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/zielony.mp3",
+    "verified": false
+  },
+  {
+    "id": "niebieski",
+    "text": "niebieski",
+    "en": "Blue",
+    "ru": "Синий, голубой",
+    "ipa": "/ɲɛˈbjɛscɨ/",
+    "soundEn": "nyeh-BYES-kee",
+    "soundRu": "нье-бье́с-ки",
+    "context": "Одно слово и для синего, и для голубого (от {{niebo|нье́-бо|небо}}). Тёмно-синий — {{granatowy|гра-на-то́-вы|тёмно-синий}}, небесно-голубой — {{błękitny|бу̯эн-ки́т-ны|лазурный}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/niebieski.mp3",
+    "verified": false
+  },
+  {
+    "id": "granatowy",
+    "text": "granatowy",
+    "en": "Navy blue",
+    "ru": "Тёмно-синий",
+    "ipa": "/ɡranaˈtɔvɨ/",
+    "soundEn": "grah-nah-TOH-vih",
+    "soundRu": "гра-на-то́-вы",
+    "context": "Цвет школьной формы и костюмов.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/granatowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "fioletowy",
+    "text": "fioletowy",
+    "en": "Purple / violet",
+    "ru": "Фиолетовый",
+    "ipa": "/fjɔlɛˈtɔvɨ/",
+    "soundEn": "fyoh-leh-TOH-vih",
+    "soundRu": "фьо-лэ-то́-вы",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/fioletowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "rozowy",
+    "text": "różowy",
+    "en": "Pink",
+    "ru": "Розовый",
+    "ipa": "/ruˈʐɔvɨ/",
+    "soundEn": "roo-ZHOH-vih",
+    "soundRu": "ру-жо́-вы",
+    "context": "От {{róża|ру́-жа|роза}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/rozowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "brazowy",
+    "text": "brązowy",
+    "en": "Brown",
+    "ru": "Коричневый",
+    "ipa": "/brɔ̃ˈzɔvɨ/",
+    "soundEn": "brohn-ZOH-vih",
+    "soundRu": "брон-зо́-вы",
+    "context": "Похоже на «бронзовый», но значит просто «коричневый».",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/brazowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "czarny",
+    "text": "czarny",
+    "en": "Black",
+    "ru": "Чёрный",
+    "ipa": "/ˈt͡ʂarnɨ/",
+    "soundEn": "CHAHR-nih",
+    "soundRu": "ча́р-ны",
+    "context": "Чёрный кофе — {{czarna kawa|ча́р-на ка́-ва|чёрный кофе}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/czarny.mp3",
+    "verified": false
+  },
+  {
+    "id": "bialy",
+    "text": "biały",
+    "en": "White",
+    "ru": "Белый",
+    "ipa": "/ˈbjawɨ/",
+    "soundEn": "BYAH-wih",
+    "soundRu": "бья́-у̯ы",
+    "context": "Белое вино — {{białe wino|бья́-у̯э ви́-но|белое вино}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/bialy.mp3",
+    "verified": false
+  },
+  {
+    "id": "szary",
+    "text": "szary",
+    "en": "Grey",
+    "ru": "Серый",
+    "ipa": "/ˈʂarɨ/",
+    "soundEn": "SHAH-rih",
+    "soundRu": "ша́-ры",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/szary.mp3",
+    "verified": false
+  },
+  {
+    "id": "zloty-kolor",
+    "text": "złoty",
+    "en": "Golden / gold",
+    "ru": "Золотой",
+    "ipa": "/ˈzwɔtɨ/",
+    "soundEn": "ZWOH-tih",
+    "soundRu": "зу̯о́-ты",
+    "context": "Цвет. Так же называется польская валюта, {{złoty|зу̯о́-ты|злотый}} — буквально «золотой».",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/zloty-kolor.mp3",
+    "verified": false
+  },
+  {
+    "id": "jasny",
+    "text": "jasny",
+    "en": "Light (colour)",
+    "ru": "Светлый",
+    "ipa": "/ˈjasnɨ/",
+    "soundEn": "YAHS-nih",
+    "soundRu": "я́с-ны",
+    "context": "{{jasnozielony|яс-но-зье-ло́-ны|светло-зелёный}}. Также «ясный, понятный»: {{Jasne!|я́с-нэ|конечно!}} — «Конечно!»",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/jasny.mp3",
+    "verified": false
+  },
+  {
+    "id": "ciemny",
+    "text": "ciemny",
+    "en": "Dark",
+    "ru": "Тёмный",
+    "ipa": "/ˈt͡ɕɛmnɨ/",
+    "soundEn": "CHEM-nih",
+    "soundRu": "че́м-ны",
+    "context": "{{ciemnoniebieski|чем-но-нье-бье́с-ки|тёмно-синий}}. Тёмное пиво — {{ciemne piwo|че́м-нэ пи́-во|тёмное пиво}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/ciemny.mp3",
+    "verified": false
+  },
+  {
+    "id": "kolo",
+    "text": "koło",
+    "gender": "n",
+    "en": "Circle (also wheel)",
+    "ru": "Круг (и колесо)",
+    "ipa": "/ˈkɔwɔ/",
+    "soundEn": "KOH-woh",
+    "soundRu": "ко́-у̯о",
+    "context": "Также предлог «около, рядом»: {{koło dworca|ко́-у̯о дво́р-ца|около вокзала}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/kolo.mp3",
+    "verified": false
+  },
+  {
+    "id": "kwadrat",
+    "text": "kwadrat",
+    "gender": "m",
+    "en": "Square",
+    "ru": "Квадрат",
+    "ipa": "/ˈkfadrat/",
+    "soundEn": "KFAHD-raht",
+    "soundRu": "кфа́д-рат",
+    "context": "{{w|в}} после {{k|к}} звучит как «ф».",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/kwadrat.mp3",
+    "verified": false
+  },
+  {
+    "id": "trojkat",
+    "text": "trójkąt",
+    "gender": "m",
+    "en": "Triangle",
+    "ru": "Треугольник",
+    "ipa": "/ˈtrujkɔnt/",
+    "soundEn": "TROOY-kohnt",
+    "soundRu": "тру́й-конт",
+    "context": "{{trój-|труй|трёх-}} + {{kąt|конт|угол}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/trojkat.mp3",
+    "verified": false
+  },
+  {
+    "id": "prostokat",
+    "text": "prostokąt",
+    "gender": "m",
+    "en": "Rectangle",
+    "ru": "Прямоугольник",
+    "ipa": "/prɔˈstɔkɔnt/",
+    "soundEn": "proh-STOH-kohnt",
+    "soundRu": "про-сто́-конт",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/prostokat.mp3",
+    "verified": false
+  },
+  {
+    "id": "gwiazda",
+    "text": "gwiazda",
+    "gender": "f",
+    "en": "Star",
+    "ru": "Звезда",
+    "ipa": "/ˈɡvjazda/",
+    "soundEn": "GVYAHZ-dah",
+    "soundRu": "гвья́з-да",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/gwiazda.mp3",
+    "verified": false
+  },
+  {
+    "id": "linia",
+    "text": "linia",
+    "gender": "f",
+    "en": "Line",
+    "ru": "Линия",
+    "ipa": "/ˈliɲa/",
+    "soundEn": "LEE-nyah",
+    "soundRu": "ли́-ня",
+    "context": "Также линия транспорта: {{linia metra|ли́-ня мэ́т-ра|линия метро}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/linia.mp3",
+    "verified": false
+  },
+  {
+    "id": "serce",
+    "text": "serce",
+    "gender": "n",
+    "en": "Heart",
+    "ru": "Сердце",
+    "ipa": "/ˈsɛrt͡sɛ/",
+    "soundEn": "SEHR-tseh",
+    "soundRu": "сэ́р-цэ",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/pl/words/serce.mp3",
+    "verified": false
+  }
+]
