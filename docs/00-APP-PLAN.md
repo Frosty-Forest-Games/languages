@@ -304,7 +304,13 @@ Categories are defined in each language's config file, so adding one later is ea
   `<name>.male.mp3`. The app plays the male file when Settings → Voice is Male, and falls back to the
   female file if there is no male one.
 - **What is said:** a card's `text` (Spanish: the variant's text, in the variant's voice; English: the
-  voice of the card's `region`, else the first accent). Reading-card examples say their own `text`.
+  voice of the card's `region`, else the first accent).
+- **English accents** (decided in Phase 10): a card without a `region` also gets one pair of files
+  per other accent in `voices` (`x.us.mp3`, `x.us.male.mp3`, `x.au…`, `x.ie…`); the app plays the
+  one for Settings → Accent and falls back to the UK file. A regional card has only its region's
+  voice. Regions that aren't accents in Settings are listed in `regionVoices` in the config: their
+  own voices (Canada, New Zealand, South Africa) or the accent they borrow (`"us-south": "us"`,
+  `"scot": "uk"`; Azure has no Scottish or Southern US voice). Reading-card examples say their own `text`.
   An optional **`say`** field on any card or example overrides it; ` | ` inside `say` is a short pause.
   Number practice cards have no audio.
 - **Georgian letters** say the letter's name, a pause, then the example word (`"say": "ბან | ბოდიში"`).
@@ -370,7 +376,11 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   cards, Number practice in all six variants with per-variant money. Time: days (7), months (12),
   seasons (4), time words (30) and a mealtimes card, 6 clock and 2 date rule cards. Phrases: numbers
   and time 20. Every card has readings and audio for all six variants. Conventions in `05-spanish.md` §4.
-- [ ] **Phase 10: English:** structure and first decks
+- [x] **Phase 10: English:** structure (diagrams with a highlighted part and a diagram quiz, audio in
+  four accents, region voices) and first decks. Words 129: things with names 20, rare and beautiful
+  15, precise verbs 16, rich adjectives 15, emotions 15, commonly confused 15, Knife 17 (with the
+  diagram), Trades 16. Phrases 130: idioms 25, phrasal verbs 20, turns of phrase 20, regional 35
+  (all nine regions), UK vs US 20, business 10. Decisions in `04-english.md` §5.
 - [ ] **Phase 11+: Categories** for every language, a few at a time, plus the unverified-cards list
 
 ---
@@ -382,6 +392,7 @@ data/_shared/categories.json     the shared word and phrase category lists (§7)
 data/<lang>/config.json          the language: sections, categories, accent color, voices, Spanish variants
 data/<lang>/<section>/*.json     the cards; the folder name is the section (letters, reading, words, phrases)
 audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No file = no 🔊 button.
+data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highlight a part of
 ```
 
 - Each card file is a list `[ … ]` of cards. A file can hold any cards of that section; which decks
@@ -428,6 +439,11 @@ audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No fi
   exactly as the builder does, so the two can't drift apart. Number cards show the digits as `en`.
 - **Settings:** theme, audio autoplay, voice and quiz round length apply to all languages. Quiz
   question types, the English accent and the Spanish variants are saved per language.
+- **Diagrams** (decided in Phase 10): each part a card can show has `data-part="…"` in the SVG
+  (classes: `zone` = a highlight area with no outline, `line` = an outline only, `dot`, `dashed` = a
+  hidden part such as the tang). A card's `"diagram": { "deck": "knife", "highlight": "tang" }` shows
+  the drawing with that part coloured, and the quiz asks "Which part is highlighted?". check-data
+  makes sure the drawing exists and has the part.
 - **`npm run check-data`** checks every data file (ids, categories, required fields, variants)
   and counts the unverified cards. Run it after adding content.
 

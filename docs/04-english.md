@@ -23,7 +23,7 @@ regional expressions whose meaning isn't obvious from the individual words.
 | `notes` | **in English:** usage, register (formal / informal / slang / dated / literary), region (UK / US / AU…), connotation, things it's confused with |
 | `origin` | optional fun etymology or origin story, kept short |
 | `related` | optional synonyms / related words |
-| `region` | optional tag: `uk`, `us`, `us-south`, `au`, `ie`, `scot`, `ca`, `nz`, `za`… |
+| `region` | optional tag: `uk`, `us`, `us-south`, `au`, `ie`, `scot`, `ca`, `nz`, `za` (check-data refuses others) |
 | `diagram` | optional, specialist decks only (see §2) |
 | `categories`, `audio`, `verified` | as in the master plan |
 
@@ -166,3 +166,26 @@ For audio, regional phrases use a voice with the matching accent where available
   "verified": false
 }
 ```
+
+---
+
+## 5. Decisions made while building (Phase 10)
+
+- **Files:** one file per deck, `data/en/words/<deck>.json` and `data/en/phrases/<deck>.json`
+  (a card can still sit in more decks through `categories`: saunter is in Precise verbs and Movement).
+- **IPA conventions:** slashes, primary stress `ˈ`, secondary `ˌ`. UK: `əʊ`, `ɒ`, `ɑː`, `ɜː`, no
+  final r. US: `oʊ`, `ɑː`, `ɜːr`, `ər`. `ɛ` for the vowel in "bed" in both. Phrases are written as
+  whole phrases with word stress. `{ "uk", "us" }` always (the US one is hidden when it's the same).
+  Regional phrases carry only their region's IPA, `{ "au": "…" }`, and the card shows it as AU,
+  IE, SCOT and so on.
+- **Commonly confused** and **UK vs US** cards hold both words in one card: `"text": "affect /
+  effect"`, examples as a list (one per word), `say` reads both ("affect, effect"). On UK vs US cards
+  the UK IPA is the British word and the US IPA is the American word.
+- **Diagrams:** `data/en/diagrams/knife.svg` (see the plan, §11). Its parts: blade, edge, point, tip,
+  spine, belly, heel, choil, bolster, tang, handle (the Scales card), rivets, pommel, ricasso, fuller,
+  guard, bevel. Drawings are simple line art, point to the right, about 400 × 76.
+- **Audio:** every non-regional card in UK (main file), US, AU and IE voices, female and male.
+  Regional cards in their region's voice only (Scottish uses the UK voice, US South the US voice;
+  the dreich card notes this).
+- **Doubts** go in a `doubt` field, as in the other languages (purlicue, susurrus, sonder, choil,
+  dreich).
