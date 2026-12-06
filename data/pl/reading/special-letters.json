@@ -1,12 +1,159 @@
 [
   {
+    "id": "a-ogonek",
+    "pattern": "ą",
+    "title": "Ą: a nasal o",
+    "ipa": "/ɔ̃/",
+    "soundEn": "a nasal 'on', as in French 'bon'",
+    "soundRu": "носовое «он»",
+    "rule": "{{ą|он}} — это «о» в нос, а не «а»! В разных положениях звучит по-разному: на конце слова — носовое «он» ({{są|сон|они есть}}), перед {{b|б}} и {{p|п}} — «ом» ({{ząb|зомп|зуб}}), перед {{k|к}} и {{g|г}} — «он» ({{mąka|мо́н-ка|мука}}). Все случаи — в карточке «{{en:Nasal vowels}}» в разделе правил.",
+    "examples": [
+      {
+        "text": "są",
+        "ipa": "/sɔ̃/",
+        "soundRu": "сон",
+        "en": "they are",
+        "ru": "они есть",
+        "audio": "audio/pl/reading/sa.mp3"
+      },
+      {
+        "text": "pociąg",
+        "ipa": "/ˈpɔt͡ɕɔŋk/",
+        "soundRu": "по́-чёнк",
+        "en": "train",
+        "ru": "поезд",
+        "audio": "audio/pl/reading/pociag.mp3"
+      },
+      {
+        "text": "mąka",
+        "ipa": "/ˈmɔŋka/",
+        "soundRu": "мо́н-ка",
+        "en": "flour",
+        "ru": "мука",
+        "audio": "audio/pl/reading/maka.mp3"
+      },
+      {
+        "text": "ząb",
+        "ipa": "/zɔmp/",
+        "soundRu": "зомп",
+        "en": "tooth",
+        "ru": "зуб",
+        "audio": "audio/pl/reading/zab.mp3"
+      }
+    ],
+    "categories": [
+      "special-letters"
+    ],
+    "audio": "audio/pl/reading/a-ogonek.mp3",
+    "say": "są | pociąg | mąka | ząb",
+    "verified": false
+  },
+  {
+    "id": "e-ogonek",
+    "pattern": "ę",
+    "title": "Ę: a nasal e",
+    "ipa": "/ɛ̃/",
+    "soundEn": "a nasal 'en'",
+    "soundRu": "носовое «эн»",
+    "rule": "{{ę|эн}} — это «э» в нос. На конце слова носовой призвук почти пропадает, и {{ę|э}} читается как обычное «э»: {{proszę|про́-шэ|пожалуйста}}. Перед {{k|к}} и {{g|г}} — «эн» ({{ręka|рэ́н-ка|рука}}), перед {{b|б}} и {{p|п}} — «эм» ({{zęby|зэ́м-бы|зубы}}).",
+    "examples": [
+      {
+        "text": "proszę",
+        "ipa": "/ˈprɔʂɛ/",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста",
+        "audio": "audio/pl/reading/prosze.mp3"
+      },
+      {
+        "text": "ręka",
+        "ipa": "/ˈrɛŋka/",
+        "soundRu": "рэ́н-ка",
+        "en": "hand",
+        "ru": "рука",
+        "audio": "audio/pl/reading/reka.mp3"
+      },
+      {
+        "text": "mięso",
+        "ipa": "/ˈmjɛ̃sɔ/",
+        "soundRu": "мье́н-со",
+        "en": "meat",
+        "ru": "мясо",
+        "audio": "audio/pl/reading/mieso.mp3"
+      },
+      {
+        "text": "dziękuję",
+        "ipa": "/d͡ʑɛŋˈkujɛ/",
+        "soundRu": "джен-ку́-е",
+        "en": "thank you",
+        "ru": "спасибо",
+        "audio": "audio/pl/reading/dziekuje.mp3"
+      }
+    ],
+    "categories": [
+      "special-letters"
+    ],
+    "audio": "audio/pl/reading/e-ogonek.mp3",
+    "say": "proszę | ręka | mięso | dziękuję",
+    "verified": false
+  },
+  {
+    "id": "c-acute",
+    "pattern": "ć",
+    "title": "Ć: a soft ch",
+    "ipa": "/t͡ɕ/",
+    "soundEn": "a soft 'ch', as in 'cheap'",
+    "soundRu": "мягкое «чь», как русское «ч»",
+    "rule": "{{ć|чь}} — мягкое «ч», как русское «ч» в слове «чай». Перед гласной то же самое пишется {{ci|ч}}: {{ciocia|чо́-ча|тётя}}. Не путайте с {{cz|ч}} — твёрдым «ч», которого в русском нет.",
+    "examples": [
+      {
+        "text": "być",
+        "ipa": "/bɨt͡ɕ/",
+        "soundRu": "бычь",
+        "en": "to be",
+        "ru": "быть",
+        "audio": "audio/pl/reading/byc.mp3"
+      },
+      {
+        "text": "pięć",
+        "ipa": "/pjɛɲt͡ɕ/",
+        "soundRu": "пьенчь",
+        "en": "five",
+        "ru": "пять",
+        "audio": "audio/pl/reading/piec.mp3"
+      },
+      {
+        "text": "ciepło",
+        "ipa": "/ˈt͡ɕɛpwɔ/",
+        "soundRu": "че́-пу̯о",
+        "en": "warm",
+        "ru": "тепло",
+        "audio": "audio/pl/reading/cieplo.mp3"
+      },
+      {
+        "text": "ciocia",
+        "ipa": "/ˈt͡ɕɔt͡ɕa/",
+        "soundRu": "чо́-ча",
+        "en": "aunt",
+        "ru": "тётя",
+        "audio": "audio/pl/reading/ciocia.mp3"
+      }
+    ],
+    "categories": [
+      "special-letters"
+    ],
+    "audio": "audio/pl/reading/c-acute.mp3",
+    "say": "być | pięć | ciepło | ciocia",
+    "verified": false
+  },
+  {
     "id": "l-stroke",
     "pattern": "ł",
     "title": "Ł: like English w",
     "ipa": "/w/",
-    "soundEn": "w, as in 'water'",
+    "soundEn": "'w', as in 'well'",
     "soundRu": "у̯ — как английское w",
-    "rule": "Буква {{ł|у̯}} читается как английское {{en:w}} в слове {{en:well}} — короткое «у». Это не «л»! Твёрдое «л» на месте этой буквы осталось только в некоторых говорах.",
+    "rule": "{{ł|у̯}} — это не «л», а короткое «у», как английское {{en:w}} в {{en:well}}: губы в трубочку. Твёрдого «л» в польском нет. Обычная {{l|л}} — светлая, ближе к «ль».",
     "examples": [
       {
         "text": "łatwo",
@@ -25,18 +172,272 @@
         "audio": "audio/pl/reading/maly.mp3"
       },
       {
-        "text": "małpa",
-        "ipa": "/ˈmawpa/",
-        "soundRu": "ма́у̯-па",
-        "en": "monkey",
-        "ru": "обезьяна",
-        "audio": "audio/pl/reading/malpa.mp3"
+        "text": "było",
+        "ipa": "/ˈbɨwɔ/",
+        "soundRu": "бы́-у̯о",
+        "en": "it was",
+        "ru": "было",
+        "audio": "audio/pl/reading/bylo.mp3"
+      },
+      {
+        "text": "Łódź",
+        "ipa": "/wut͡ɕ/",
+        "soundRu": "у̯учь",
+        "en": "Łódź (city)",
+        "ru": "Лодзь",
+        "audio": "audio/pl/reading/lodz.mp3"
       }
     ],
     "categories": [
       "special-letters"
     ],
     "audio": "audio/pl/reading/l-stroke.mp3",
+    "say": "łatwo | mały | było | Łódź",
+    "verified": false
+  },
+  {
+    "id": "n-acute",
+    "pattern": "ń",
+    "title": "Ń: a soft n",
+    "ipa": "/ɲ/",
+    "soundEn": "'ny', as in 'canyon'",
+    "soundRu": "мягкое «нь»",
+    "rule": "{{ń|нь}} — мягкое «нь», как в русском «конь». Перед гласной пишется {{ni|нь}}: {{nie|нье|нет}}.",
+    "examples": [
+      {
+        "text": "dzień",
+        "ipa": "/d͡ʑɛɲ/",
+        "soundRu": "джень",
+        "en": "day",
+        "ru": "день",
+        "audio": "audio/pl/reading/dzien.mp3"
+      },
+      {
+        "text": "koń",
+        "ipa": "/kɔɲ/",
+        "soundRu": "конь",
+        "en": "horse",
+        "ru": "конь",
+        "audio": "audio/pl/reading/kon.mp3"
+      },
+      {
+        "text": "Gdańsk",
+        "ipa": "/ɡdaɲsk/",
+        "soundRu": "гданьск",
+        "en": "Gdańsk (city)",
+        "ru": "Гданьск",
+        "audio": "audio/pl/reading/gdansk.mp3"
+      },
+      {
+        "text": "słońce",
+        "ipa": "/ˈswɔɲt͡sɛ/",
+        "soundRu": "су̯о́нь-цэ",
+        "en": "sun",
+        "ru": "солнце",
+        "audio": "audio/pl/reading/slonce.mp3"
+      }
+    ],
+    "categories": [
+      "special-letters"
+    ],
+    "audio": "audio/pl/reading/n-acute.mp3",
+    "say": "dzień | koń | Gdańsk | słońce",
+    "verified": false
+  },
+  {
+    "id": "o-acute",
+    "pattern": "ó",
+    "title": "Ó: just u",
+    "ipa": "/u/",
+    "soundEn": "'oo', as in 'food'",
+    "soundRu": "«у»",
+    "rule": "{{ó|у}} читается точно так же, как {{u|у}}: просто «у», не «о»! Часто в другой форме того же слова на её месте {{o|о}}: {{stół|стуу̯|стол}}, но {{stoły|сто́-у̯ы|столы}}.",
+    "examples": [
+      {
+        "text": "góra",
+        "ipa": "/ˈɡura/",
+        "soundRu": "гу́-ра",
+        "en": "mountain",
+        "ru": "гора",
+        "audio": "audio/pl/reading/gora.mp3"
+      },
+      {
+        "text": "który",
+        "ipa": "/ˈkturɨ/",
+        "soundRu": "кту́-ры",
+        "en": "which",
+        "ru": "который",
+        "audio": "audio/pl/reading/ktory.mp3"
+      },
+      {
+        "text": "stół",
+        "ipa": "/stuw/",
+        "soundRu": "стуу̯",
+        "en": "table",
+        "ru": "стол",
+        "audio": "audio/pl/reading/stol.mp3"
+      },
+      {
+        "text": "Kraków",
+        "ipa": "/ˈkrakuf/",
+        "soundRu": "кра́-куф",
+        "en": "Kraków (city)",
+        "ru": "Краков",
+        "audio": "audio/pl/reading/krakow.mp3"
+      }
+    ],
+    "categories": [
+      "special-letters"
+    ],
+    "audio": "audio/pl/reading/o-acute.mp3",
+    "say": "góra | który | stół | Kraków",
+    "verified": false
+  },
+  {
+    "id": "s-acute",
+    "pattern": "ś",
+    "title": "Ś: a soft s",
+    "ipa": "/ɕ/",
+    "soundEn": "a soft 'sh', between 's' and 'sh'",
+    "soundRu": "мягкое «сь», близко к «щ»",
+    "rule": "{{ś|сь}} — мягкое «сь», близко к русскому «щ», но короче. Перед гласной пишется {{si|сь}}: {{siostra|сё́ст-ра|сестра}}. Не путайте с {{sz|ш}} — твёрдым «ш».",
+    "examples": [
+      {
+        "text": "dziś",
+        "ipa": "/d͡ʑiɕ/",
+        "soundRu": "джись",
+        "en": "today",
+        "ru": "сегодня",
+        "audio": "audio/pl/reading/dzis.mp3"
+      },
+      {
+        "text": "środa",
+        "ipa": "/ˈɕrɔda/",
+        "soundRu": "сьро́-да",
+        "en": "Wednesday",
+        "ru": "среда",
+        "audio": "audio/pl/reading/sroda.mp3"
+      },
+      {
+        "text": "jesień",
+        "ipa": "/ˈjɛɕɛɲ/",
+        "soundRu": "е́-сень",
+        "en": "autumn",
+        "ru": "осень",
+        "audio": "audio/pl/reading/jesien.mp3"
+      },
+      {
+        "text": "śniadanie",
+        "ipa": "/ɕɲaˈdaɲɛ/",
+        "soundRu": "сьня-да́-нье",
+        "en": "breakfast",
+        "ru": "завтрак",
+        "audio": "audio/pl/reading/sniadanie.mp3"
+      }
+    ],
+    "categories": [
+      "special-letters"
+    ],
+    "audio": "audio/pl/reading/s-acute.mp3",
+    "say": "dziś | środa | jesień | śniadanie",
+    "verified": false
+  },
+  {
+    "id": "z-acute",
+    "pattern": "ź",
+    "title": "Ź: a soft z",
+    "ipa": "/ʑ/",
+    "soundEn": "a soft 'zh'",
+    "soundRu": "мягкое «зь»",
+    "rule": "{{ź|зь}} — мягкое «зь». Перед гласной пишется {{zi|зь}}: {{zima|зи́-ма|зима}}. Не путайте с {{ż|ж}} — твёрдым «ж».",
+    "examples": [
+      {
+        "text": "źle",
+        "ipa": "/ʑlɛ/",
+        "soundRu": "зьлэ",
+        "en": "badly",
+        "ru": "плохо",
+        "audio": "audio/pl/reading/zle.mp3"
+      },
+      {
+        "text": "późno",
+        "ipa": "/ˈpuʑnɔ/",
+        "soundRu": "пу́зь-но",
+        "en": "late",
+        "ru": "поздно",
+        "audio": "audio/pl/reading/pozno.mp3"
+      },
+      {
+        "text": "zimno",
+        "ipa": "/ˈʑimnɔ/",
+        "soundRu": "зи́м-но",
+        "en": "cold",
+        "ru": "холодно",
+        "audio": "audio/pl/reading/zimno.mp3"
+      },
+      {
+        "text": "jeździć",
+        "ipa": "/ˈjɛʑd͡ʑit͡ɕ/",
+        "soundRu": "е́зь-джичь",
+        "en": "to ride, to travel",
+        "ru": "ездить",
+        "audio": "audio/pl/reading/jezdzic.mp3"
+      }
+    ],
+    "categories": [
+      "special-letters"
+    ],
+    "audio": "audio/pl/reading/z-acute.mp3",
+    "say": "źle | późno | zimno | jeździć",
+    "verified": false
+  },
+  {
+    "id": "z-dot",
+    "pattern": "ż",
+    "title": "Ż: zh",
+    "ipa": "/ʐ/",
+    "soundEn": "'zh', as in 'measure'",
+    "soundRu": "твёрдое «ж»",
+    "rule": "{{ż|ж}} — твёрдое «ж», как в русском. Звучит так же, как {{rz|ж}} (карточка «{{rz|ж}} = {{ż|ж}}»). На конце слова оглушается в «ш»: {{już|юш|уже}}.",
+    "examples": [
+      {
+        "text": "żona",
+        "ipa": "/ˈʐɔna/",
+        "soundRu": "жо́-на",
+        "en": "wife",
+        "ru": "жена",
+        "audio": "audio/pl/reading/zona.mp3"
+      },
+      {
+        "text": "może",
+        "ipa": "/ˈmɔʐɛ/",
+        "soundRu": "мо́-жэ",
+        "en": "maybe",
+        "ru": "может быть",
+        "audio": "audio/pl/reading/moze.mp3"
+      },
+      {
+        "text": "już",
+        "ipa": "/juʂ/",
+        "soundRu": "юш",
+        "en": "already",
+        "ru": "уже",
+        "audio": "audio/pl/reading/juz.mp3"
+      },
+      {
+        "text": "plaża",
+        "ipa": "/ˈplaʐa/",
+        "soundRu": "пла́-жа",
+        "en": "beach",
+        "ru": "пляж",
+        "audio": "audio/pl/reading/plaza.mp3"
+      }
+    ],
+    "categories": [
+      "special-letters"
+    ],
+    "audio": "audio/pl/reading/z-dot.mp3",
+    "say": "żona | może | już | plaża",
     "verified": false
   }
 ]
