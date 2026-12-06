@@ -35,5 +35,621 @@
     "audio": "audio/ka/words/ghvino.mp3",
     "verified": false,
     "doubt": "Ударение в грузинском слабое. Место ударения в звуковых подсказках нужно проверить."
+  },
+  {
+    "id": "khili",
+    "text": "ხილი",
+    "en": "Fruit",
+    "ru": "Фрукты",
+    "ipa": "/χili/",
+    "soundEn": "KHEE-lee",
+    "soundRu": "хи́-ли",
+    "context": "Общее слово для фруктов; употребляется в единственном числе: {{ხილი|хи́-ли|фрукты}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/khili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "vashli",
+    "text": "ვაშლი",
+    "en": "Apple",
+    "ru": "Яблоко",
+    "ipa": "/vɑʃli/",
+    "soundEn": "VAHSH-lee",
+    "soundRu": "ва́ш-ли",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/vashli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mskhali",
+    "text": "მსხალი",
+    "en": "Pear",
+    "ru": "Груша",
+    "ipa": "/msχɑli/",
+    "soundEn": "MSKHAH-lee",
+    "soundRu": "мсха́-ли",
+    "context": "Начало слова — три согласных подряд {{მსხ|мсх}}; в грузинском это обычно.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/mskhali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "qurdzeni",
+    "text": "ყურძენი",
+    "en": "Grapes",
+    "ru": "Виноград",
+    "ipa": "/qʼurd͡zɛni/",
+    "soundEn": "Q'OOR-dzeh-nee",
+    "soundRu": "къу́р-дзэ-ни",
+    "context": "{{ყ|къ}} — глубокий гортанный абруптив. Из винограда делают вино ({{ღვინო|гхви́-но|вино}}) и чачу ({{ჭაჭა|ч'а́-ч'а|чача}}).",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/qurdzeni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "atami",
+    "text": "ატამი",
+    "en": "Peach",
+    "ru": "Персик",
+    "ipa": "/ɑtʼɑmi/",
+    "soundEn": "AH-t'ah-mee",
+    "soundRu": "а́-т'а-ми",
+    "context": "{{ტ|т'}} — абруптивное «т» (с щелчком).",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/atami.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "bali",
+    "text": "ბალი",
+    "en": "Sweet cherry",
+    "ru": "Черешня",
+    "ipa": "/bɑli/",
+    "soundEn": "BAH-lee",
+    "soundRu": "ба́-ли",
+    "context": "Кислая вишня — {{ალუბალი|а́-лу-ба-ли|вишня}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/bali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "portokhali",
+    "text": "ფორთოხალი",
+    "en": "Orange",
+    "ru": "Апельсин",
+    "ipa": "/pʰɔrtʰɔχɑli/",
+    "soundEn": "POHR-toh-khah-lee",
+    "soundRu": "по́р-то-ха-ли",
+    "context": "{{ფ|п}} — «п» с придыханием, не «ф».",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/portokhali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "limoni",
+    "text": "ლიმონი",
+    "en": "Lemon",
+    "ru": "Лимон",
+    "ipa": "/limɔni/",
+    "soundEn": "LEE-moh-nee",
+    "soundRu": "ли́-мо-ни",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/limoni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sazamtro",
+    "text": "საზამთრო",
+    "en": "Watermelon",
+    "ru": "Арбуз",
+    "ipa": "/sɑzɑmtʰrɔ/",
+    "soundEn": "SAH-zahm-troh",
+    "soundRu": "са́-зам-тро",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/sazamtro.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "nesvi",
+    "text": "ნესვი",
+    "en": "Melon",
+    "ru": "Дыня",
+    "ipa": "/nɛsvi/",
+    "soundEn": "NEHS-vee",
+    "soundRu": "нэ́с-ви",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/nesvi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "brotseuli",
+    "text": "ბროწეული",
+    "en": "Pomegranate",
+    "ru": "Гранат",
+    "ipa": "/brɔt͡sʼɛuli/",
+    "soundEn": "BROH-ts'eh-oo-lee",
+    "soundRu": "бро́-ц'э-у-ли",
+    "context": "{{წ|ц'}} — абруптивное «ц».",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/brotseuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "leghvi",
+    "text": "ლეღვი",
+    "en": "Fig",
+    "ru": "Инжир",
+    "ipa": "/lɛɣvi/",
+    "soundEn": "LEHGH-vee",
+    "soundRu": "лэ́гх-ви",
+    "context": "{{ღ|гх}} — мягкий гортанный звук, как французское R.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/leghvi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "martsqvi",
+    "text": "მარწყვი",
+    "en": "Strawberry",
+    "ru": "Клубника",
+    "ipa": "/mɑrt͡sʼqʼvi/",
+    "soundEn": "MAHR-ts'q'vee",
+    "soundRu": "ма́р-ц'къви",
+    "context": "Два абруптива подряд: {{წ|ц'}} и {{ყ|къ}}, как в {{წყალი|ц'къа́-ли|вода}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/martsqvi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "bostneuli",
+    "text": "ბოსტნეული",
+    "en": "Vegetables",
+    "ru": "Овощи",
+    "ipa": "/bɔstʼnɛuli/",
+    "soundEn": "BOHST'-neh-oo-lee",
+    "soundRu": "бо́ст'-нэ-у-ли",
+    "context": "От {{ბოსტანი|бо́с-т'а-ни|огород}}. {{ტ|т'}} — абруптивное «т».",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/bostneuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pomidori",
+    "text": "პომიდორი",
+    "en": "Tomato",
+    "ru": "Помидор",
+    "ipa": "/pʼɔmidɔri/",
+    "soundEn": "P'OH-mee-doh-ree",
+    "soundRu": "п'о́-ми-до-ри",
+    "context": "{{პ|п'}} — абруптивное «п», без придыхания.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/pomidori.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kitri",
+    "text": "კიტრი",
+    "en": "Cucumber",
+    "ru": "Огурец",
+    "ipa": "/kʼitʼri/",
+    "soundEn": "K'EET'-ree",
+    "soundRu": "к'и́т'-ри",
+    "context": "Два абруптива: {{კ|к'}} и {{ტ|т'}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/kitri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kartopili",
+    "text": "კარტოფილი",
+    "en": "Potato",
+    "ru": "Картофель",
+    "ipa": "/kʼɑrtʼɔpʰili/",
+    "soundEn": "K'AHR-t'oh-pee-lee",
+    "soundRu": "к'а́р-т'о-пи-ли",
+    "context": "{{კ|к'}} и {{ტ|т'}} — абруптивы; {{ფ|п}} — «п» с придыханием.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/kartopili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khakhvi",
+    "text": "ხახვი",
+    "en": "Onion",
+    "ru": "Лук",
+    "ipa": "/χɑχvi/",
+    "soundEn": "KHAHKH-vee",
+    "soundRu": "ха́х-ви",
+    "context": "{{ხ|х}} — жёсткое «х», как в русском.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/khakhvi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "niori",
+    "text": "ნიორი",
+    "en": "Garlic",
+    "ru": "Чеснок",
+    "ipa": "/niɔri/",
+    "soundEn": "NEE-oh-ree",
+    "soundRu": "ни́-о-ри",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/niori.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "stapilo",
+    "text": "სტაფილო",
+    "en": "Carrot",
+    "ru": "Морковь",
+    "ipa": "/stʼɑpʰilɔ/",
+    "soundEn": "ST'AH-pee-loh",
+    "soundRu": "ст'а́-пи-ло",
+    "context": "{{ტ|т'}} — абруптив, {{ფ|п}} — «п» с придыханием.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/stapilo.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kombosto",
+    "text": "კომბოსტო",
+    "en": "Cabbage",
+    "ru": "Капуста",
+    "ipa": "/kʼɔmbɔstʼɔ/",
+    "soundEn": "K'OHM-boh-st'oh",
+    "soundRu": "к'о́м-бо-ст'о",
+    "context": "{{კ|к'}} и {{ტ|т'}} — абруптивы.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/kombosto.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "badrijani",
+    "text": "ბადრიჯანი",
+    "en": "Eggplant (aubergine)",
+    "ru": "Баклажан",
+    "ipa": "/bɑdrid͡ʒɑni/",
+    "soundEn": "BAHD-ree-jah-nee",
+    "soundRu": "ба́д-ри-джа-ни",
+    "context": "Любимый овощ грузинской кухни: {{ბადრიჯანი ნიგვზით|ба́д-ри-джа-ни ни́гв-зит|баклажаны с орехами}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/badrijani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsitsaka",
+    "text": "წიწაკა",
+    "en": "Pepper (bell or chili)",
+    "ru": "Перец (сладкий или острый)",
+    "ipa": "/t͡sʼit͡sʼɑkʼɑ/",
+    "soundEn": "TS'EE-ts'ah-k'ah",
+    "soundRu": "ц'и́-ц'а-к'а",
+    "context": "Три абруптива: {{წ|ц'}}, {{წ|ц'}}, {{კ|к'}}. Острый перец — {{ცხარე წიწაკა|цха́-рэ ц'и́-ц'а-к'а|острый перец}}. Чёрный молотый — {{პილპილი|п'и́л-п'и-ли|чёрный перец}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/tsitsaka.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "lobio",
+    "text": "ლობიო",
+    "en": "Beans",
+    "ru": "Фасоль",
+    "ipa": "/lɔbiɔ/",
+    "soundEn": "LOH-bee-oh",
+    "soundRu": "ло́-би-о",
+    "context": "И сама фасоль, и знаменитое блюдо из неё — тушёная фасоль со специями, часто в глиняном горшочке.",
+    "categories": [
+      "food-vegetables",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/lobio.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "soko",
+    "text": "სოკო",
+    "en": "Mushroom",
+    "ru": "Гриб",
+    "ipa": "/sɔkʼɔ/",
+    "soundEn": "SOH-k'oh",
+    "soundRu": "со́-к'о",
+    "context": "{{კ|к'}} — абруптивное «к».",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/soko.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kindzi",
+    "text": "ქინძი",
+    "en": "Coriander (cilantro)",
+    "ru": "Кинза",
+    "ipa": "/kʰind͡zi/",
+    "soundEn": "KEEN-dzee",
+    "soundRu": "ки́н-дзи",
+    "context": "Русское «кинза» пришло именно из грузинского. Зелень вообще — {{მწვანილი|мц'ва́-ни-ли|зелень}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/ka/words/kindzi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "puri",
+    "text": "პური",
+    "en": "Bread",
+    "ru": "Хлеб",
+    "ipa": "/pʼuri/",
+    "soundEn": "P'OO-ree",
+    "soundRu": "п'у́-ри",
+    "context": "{{პ|п'}} — абруптив. Хлеб из тонэ (круглой печи) — {{შოთი|шо́-ти|шоти}}, длинная лепёшка с острыми концами.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/puri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "qveli",
+    "text": "ყველი",
+    "en": "Cheese",
+    "ru": "Сыр",
+    "ipa": "/qʼvɛli/",
+    "soundEn": "Q'VEH-lee",
+    "soundRu": "къвэ́-ли",
+    "context": "{{ყ|къ}} — глубокий абруптив. Самые известные сыры — {{სულგუნი|су́л-гу-ни|сулугуни}} и {{იმერული|и́-мэ-ру-ли|имеретинский}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/qveli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kvertskhi",
+    "text": "კვერცხი",
+    "en": "Egg",
+    "ru": "Яйцо",
+    "ipa": "/kʼvɛrt͡sʰχi/",
+    "soundEn": "K'VEHR-tskhee",
+    "soundRu": "к'вэ́р-цхи",
+    "context": "{{კ|к'}} — абруптив; в конце сочетание {{ცხ|цх}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/kvertskhi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rdze",
+    "text": "რძე",
+    "en": "Milk",
+    "ru": "Молоко",
+    "ipa": "/rd͡zɛ/",
+    "soundEn": "rdzeh",
+    "soundRu": "рдзэ",
+    "context": "Один слог: {{რ|р}} сразу переходит в {{ძ|дз}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/rdze.mp3",
+    "verified": false
+  },
+  {
+    "id": "karaki",
+    "text": "კარაქი",
+    "en": "Butter",
+    "ru": "Сливочное масло",
+    "ipa": "/kʼɑrɑkʰi/",
+    "soundEn": "K'AH-rah-kee",
+    "soundRu": "к'а́-ра-ки",
+    "context": "Растительное масло — другое слово: {{ზეთი|зэ́-ти|масло (растительное)}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/karaki.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "zeti",
+    "text": "ზეთი",
+    "en": "Oil (cooking oil)",
+    "ru": "Растительное масло",
+    "ipa": "/zɛtʰi/",
+    "soundEn": "ZEH-tee",
+    "soundRu": "зэ́-ти",
+    "context": "Оливковое масло — {{ზეითუნის ზეთი|зэ́-и-ту-нис зэ́-ти|оливковое масло}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/zeti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "marili",
+    "text": "მარილი",
+    "en": "Salt",
+    "ru": "Соль",
+    "ipa": "/mɑrili/",
+    "soundEn": "MAH-ree-lee",
+    "soundRu": "ма́-ри-ли",
+    "context": "Сванская соль — {{სვანური მარილი|сва́-ну-ри ма́-ри-ли|сванская соль}}, соль с травами и специями.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/marili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shakari",
+    "text": "შაქარი",
+    "en": "Sugar",
+    "ru": "Сахар",
+    "ipa": "/ʃɑkʰɑri/",
+    "soundEn": "SHAH-kah-ree",
+    "soundRu": "ша́-ка-ри",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/shakari.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pilpili",
+    "text": "პილპილი",
+    "en": "Black pepper",
+    "ru": "Чёрный перец",
+    "ipa": "/pʼilpʼili/",
+    "soundEn": "P'EEL-p'ee-lee",
+    "soundRu": "п'и́л-п'и-ли",
+    "context": "Два абруптива {{პ|п'}}. Перец-овощ — другое слово: {{წიწაკა|ц'и́-ц'а-к'а|перец}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/pilpili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tapli",
+    "text": "თაფლი",
+    "en": "Honey",
+    "ru": "Мёд",
+    "ipa": "/tʰɑpʰli/",
+    "soundEn": "TAHP-lee",
+    "soundRu": "та́п-ли",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/tapli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "brinji",
+    "text": "ბრინჯი",
+    "en": "Rice",
+    "ru": "Рис",
+    "ipa": "/brind͡ʒi/",
+    "soundEn": "BREEN-jee",
+    "soundRu": "бри́н-джи",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/brinji.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "matsoni",
+    "text": "მაწონი",
+    "en": "Matsoni (Georgian yogurt)",
+    "ru": "Мацони (кисломолочный продукт)",
+    "ipa": "/mɑt͡sʼɔni/",
+    "soundEn": "MAH-ts'oh-nee",
+    "soundRu": "ма́-ц'о-ни",
+    "context": "Густой кисломолочный продукт, как йогурт без добавок. {{წ|ц'}} — абруптив.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/matsoni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kakali",
+    "text": "კაკალი",
+    "en": "Walnut",
+    "ru": "Грецкий орех",
+    "ipa": "/kʼɑkʼɑli/",
+    "soundEn": "K'AH-k'ah-lee",
+    "soundRu": "к'а́-к'а-ли",
+    "context": "Основа многих грузинских блюд и соусов. «С орехами» — {{ნიგვზით|ни́гв-зит|с орехами}}, от {{ნიგოზი|ни́-го-зи|грецкий орех (как продукт)}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/kakali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить. Проверить разницу между {{კაკალი|к'а́-к'а-ли|орех}} и {{ნიგოზი|ни́-го-зи|грецкий орех}} в обиходе."
   }
 ]
