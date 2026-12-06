@@ -28,5 +28,726 @@
     ],
     "audio": "audio/pl/words/jutro.mp3",
     "verified": false
+  },
+  {
+    "id": "wczoraj",
+    "text": "wczoraj",
+    "en": "Yesterday",
+    "ru": "Вчера",
+    "ipa": "/ˈft͡ʂɔraj/",
+    "soundEn": "FCHOH-rye",
+    "soundRu": "фчо́-рай",
+    "context": "{{w|в}} перед {{cz|ч}} звучит как «ф».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/wczoraj.mp3",
+    "verified": false
+  },
+  {
+    "id": "przedwczoraj",
+    "text": "przedwczoraj",
+    "en": "The day before yesterday",
+    "ru": "Позавчера",
+    "ipa": "/pʂɛtˈft͡ʂɔraj/",
+    "soundEn": "pshet-FCHOH-rye",
+    "soundRu": "пшэт-фчо́-рай",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/przedwczoraj.mp3",
+    "verified": false
+  },
+  {
+    "id": "pojutrze",
+    "text": "pojutrze",
+    "en": "The day after tomorrow",
+    "ru": "Послезавтра",
+    "ipa": "/pɔˈjutʂɛ/",
+    "soundEn": "poh-YOO-tsheh",
+    "soundRu": "по-ю́-тшэ",
+    "context": "От {{jutro|ю́-тро|завтра}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/pojutrze.mp3",
+    "verified": false
+  },
+  {
+    "id": "teraz",
+    "text": "teraz",
+    "en": "Now",
+    "ru": "Сейчас",
+    "ipa": "/ˈtɛras/",
+    "soundEn": "TEH-rahs",
+    "soundRu": "тэ́-рас",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/teraz.mp3",
+    "verified": false
+  },
+  {
+    "id": "zaraz",
+    "text": "zaraz",
+    "en": "In a moment",
+    "ru": "Сейчас, скоро",
+    "ipa": "/ˈzaras/",
+    "soundEn": "ZAH-rahs",
+    "soundRu": "за́-рас",
+    "context": "{{Zaraz wracam|за́-рас вра́-цам|сейчас вернусь}} — табличка на двери магазина.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/zaraz.mp3",
+    "verified": false
+  },
+  {
+    "id": "pozniej",
+    "text": "później",
+    "en": "Later",
+    "ru": "Позже",
+    "ipa": "/ˈpuʑɲɛj/",
+    "soundEn": "POOZH-nyay",
+    "soundRu": "пу́зь-ньей",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/pozniej.mp3",
+    "verified": false
+  },
+  {
+    "id": "wczesnie",
+    "text": "wcześnie",
+    "en": "Early",
+    "ru": "Рано",
+    "ipa": "/ˈft͡ʂɛɕɲɛ/",
+    "soundEn": "FCHESH-nyeh",
+    "soundRu": "фчэ́сь-нье",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/wczesnie.mp3",
+    "verified": false
+  },
+  {
+    "id": "pozno",
+    "text": "późno",
+    "en": "Late",
+    "ru": "Поздно",
+    "ipa": "/ˈpuʑnɔ/",
+    "soundEn": "POOZH-noh",
+    "soundRu": "пу́зь-но",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/pozno.mp3",
+    "verified": false
+  },
+  {
+    "id": "juz",
+    "text": "już",
+    "en": "Already",
+    "ru": "Уже",
+    "ipa": "/juʂ/",
+    "soundEn": "yoosh",
+    "soundRu": "юш",
+    "context": "{{ż|ж}} на конце оглушается: «юш».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/juz.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeszcze",
+    "text": "jeszcze",
+    "en": "Still, yet, more",
+    "ru": "Ещё",
+    "ipa": "/ˈjɛʂt͡ʂɛ/",
+    "soundEn": "YESH-cheh",
+    "soundRu": "е́ш-чэ",
+    "context": "{{jeszcze nie|е́ш-чэ нье|ещё нет}}, {{jeszcze raz|е́ш-чэ рас|ещё раз}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/jeszcze.mp3",
+    "verified": false
+  },
+  {
+    "id": "zawsze",
+    "text": "zawsze",
+    "en": "Always",
+    "ru": "Всегда",
+    "ipa": "/ˈzafʂɛ/",
+    "soundEn": "ZAHF-sheh",
+    "soundRu": "за́ф-шэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/zawsze.mp3",
+    "verified": false
+  },
+  {
+    "id": "nigdy",
+    "text": "nigdy",
+    "en": "Never",
+    "ru": "Никогда",
+    "ipa": "/ˈɲiɡdɨ/",
+    "soundEn": "NEEG-dih",
+    "soundRu": "ни́г-ды",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/nigdy.mp3",
+    "verified": false
+  },
+  {
+    "id": "czesto",
+    "text": "często",
+    "en": "Often",
+    "ru": "Часто",
+    "ipa": "/ˈt͡ʂɛ̃stɔ/",
+    "soundEn": "CHEN-stoh",
+    "soundRu": "чэ́н-сто",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/czesto.mp3",
+    "verified": false
+  },
+  {
+    "id": "czasem",
+    "text": "czasem",
+    "en": "Sometimes",
+    "ru": "Иногда",
+    "ipa": "/ˈt͡ʂasɛm/",
+    "soundEn": "CHAH-sem",
+    "soundRu": "ча́-сэм",
+    "context": "От {{czas|час|время}}. Ложный друг: {{czas|час|время}} — это «время», а час — {{godzina|го-джи́-на|час}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/czasem.mp3",
+    "verified": false
+  },
+  {
+    "id": "rano",
+    "text": "rano",
+    "en": "Morning; in the morning",
+    "ru": "Утро; утром",
+    "ipa": "/ˈranɔ/",
+    "soundEn": "RAH-noh",
+    "soundRu": "ра́-но",
+    "context": "{{o ósmej rano|о у́с-мэй ра́-но|в восемь утра}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/rano.mp3",
+    "verified": false
+  },
+  {
+    "id": "poludnie",
+    "text": "południe",
+    "gender": "n",
+    "en": "Noon",
+    "ru": "Полдень",
+    "ipa": "/pɔˈwud͡ʑɲɛ/",
+    "soundEn": "poh-WOOJ-nyeh",
+    "soundRu": "по-у̯у́дж-нье",
+    "context": "{{po południu|по по-у̯у́дж-ню|после обеда, днём}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/poludnie.mp3",
+    "verified": false
+  },
+  {
+    "id": "wieczor",
+    "text": "wieczór",
+    "gender": "m",
+    "en": "Evening",
+    "ru": "Вечер",
+    "ipa": "/ˈvjɛt͡ʂur/",
+    "soundEn": "VYEH-choor",
+    "soundRu": "вье́-чур",
+    "context": "«Вечером» — {{wieczorem|вье-чо́-рэм|вечером}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/wieczor.mp3",
+    "verified": false
+  },
+  {
+    "id": "noc",
+    "text": "noc",
+    "gender": "f",
+    "en": "Night",
+    "ru": "Ночь",
+    "ipa": "/nɔt͡s/",
+    "soundEn": "nohts",
+    "soundRu": "ноц",
+    "context": "«Ночью» — {{w nocy|в но́-цы|ночью}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/noc.mp3",
+    "verified": false
+  },
+  {
+    "id": "dzien",
+    "text": "dzień",
+    "gender": "m",
+    "en": "Day",
+    "ru": "День",
+    "ipa": "/d͡ʑɛɲ/",
+    "soundEn": "jen",
+    "soundRu": "джень",
+    "context": "{{Dzień dobry|джень до́-бры|добрый день}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/dzien.mp3",
+    "verified": false
+  },
+  {
+    "id": "tydzien",
+    "text": "tydzień",
+    "gender": "m",
+    "en": "Week",
+    "ru": "Неделя",
+    "ipa": "/ˈtɨd͡ʑɛɲ/",
+    "soundEn": "TIH-jen",
+    "soundRu": "ты́-джень",
+    "context": "Ложный друг: {{niedziela|нье-дже́-ла|воскресенье}} — это воскресенье, не неделя.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/tydzien.mp3",
+    "verified": false
+  },
+  {
+    "id": "miesiac",
+    "text": "miesiąc",
+    "gender": "m",
+    "en": "Month",
+    "ru": "Месяц",
+    "ipa": "/ˈmjɛɕɔnt͡s/",
+    "soundEn": "MYEH-shonts",
+    "soundRu": "мье́-сьонц",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/miesiac.mp3",
+    "verified": false
+  },
+  {
+    "id": "rok",
+    "text": "rok",
+    "gender": "m",
+    "en": "Year",
+    "ru": "Год",
+    "ipa": "/rɔk/",
+    "soundEn": "rohk",
+    "soundRu": "рок",
+    "context": "После 5 и больше — {{lat|лат|лет}}: {{pięć lat|пьенчь лат|пять лет}}; после 2–4 — {{lata|ла́-та|года}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/rok.mp3",
+    "verified": false
+  },
+  {
+    "id": "godzina",
+    "text": "godzina",
+    "gender": "f",
+    "en": "Hour",
+    "ru": "Час",
+    "ipa": "/ɡɔˈd͡ʑina/",
+    "soundEn": "goh-JEE-nah",
+    "soundRu": "го-джи́-на",
+    "context": "Женского рода, поэтому часы называют порядковым в женском роде: {{trzecia|тшэ́-ча|третий (час)}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/godzina.mp3",
+    "verified": false
+  },
+  {
+    "id": "minuta",
+    "text": "minuta",
+    "gender": "f",
+    "en": "Minute",
+    "ru": "Минута",
+    "ipa": "/miˈnuta/",
+    "soundEn": "mee-NOO-tah",
+    "soundRu": "ми-ну́-та",
+    "context": "{{pięć minut|пьенчь ми́-нут|пять минут}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/minuta.mp3",
+    "verified": false
+  },
+  {
+    "id": "kwadrans",
+    "text": "kwadrans",
+    "gender": "m",
+    "en": "A quarter of an hour",
+    "ru": "Четверть часа",
+    "ipa": "/ˈkfadrans/",
+    "soundEn": "KFAHD-rahns",
+    "soundRu": "кфа́д-ранс",
+    "context": "{{kwadrans po drugiej|кфа́д-ранс по дру́-гьей|четверть третьего}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/kwadrans.mp3",
+    "verified": false
+  },
+  {
+    "id": "rule-clock-hours",
+    "title": "What time is it? It's three",
+    "rule": "Спросить время: {{Która godzina?|кту́-ра го-джи́-на|который час?}} Ответ: {{jest|ест|есть}} + порядковое число в женском роде, потому что {{godzina|го-джи́-на|час}} женского рода. Дословно «третья (час)»: {{Jest trzecia|ест тшэ́-ча|три часа}}.",
+    "examples": [
+      {
+        "text": "Jest pierwsza",
+        "ipa": "/jɛst ˈpjɛrfʂa/",
+        "soundRu": "ест пье́рф-ша",
+        "en": "It's one o'clock",
+        "ru": "Час",
+        "audio": "audio/pl/words/jest-pierwsza.mp3"
+      },
+      {
+        "text": "Jest druga",
+        "ipa": "/jɛst ˈdruɡa/",
+        "soundRu": "ест дру́-га",
+        "en": "It's two o'clock",
+        "ru": "Два часа",
+        "audio": "audio/pl/words/jest-druga.mp3"
+      },
+      {
+        "text": "Jest trzecia",
+        "ipa": "/jɛst ˈtʂɛt͡ɕa/",
+        "soundRu": "ест тшэ́-ча",
+        "en": "It's three o'clock",
+        "ru": "Три часа",
+        "audio": "audio/pl/words/jest-trzecia.mp3"
+      },
+      {
+        "text": "Jest dwunasta",
+        "ipa": "/jɛst dvuˈnasta/",
+        "soundRu": "ест дву-на́с-та",
+        "en": "It's twelve o'clock",
+        "ru": "Двенадцать часов",
+        "audio": "audio/pl/words/jest-dwunasta.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-clock-at",
+    "title": "At … o'clock: o + -ej",
+    "rule": "«В три часа» — {{o|о}} + порядковое на {{-ej|эй}}: {{o trzeciej|о тшэ́-чей|в три}}. Спросить: {{O której?|о кту́-рэй|во сколько?}}",
+    "examples": [
+      {
+        "text": "o pierwszej",
+        "ipa": "/ɔ ˈpjɛrfʂɛj/",
+        "soundRu": "о пье́рф-шэй",
+        "en": "at one o'clock",
+        "ru": "в час",
+        "audio": "audio/pl/words/o-pierwszej.mp3"
+      },
+      {
+        "text": "o drugiej",
+        "ipa": "/ɔ ˈdruɡjɛj/",
+        "soundRu": "о дру́-гьей",
+        "en": "at two o'clock",
+        "ru": "в два",
+        "audio": "audio/pl/words/o-drugiej.mp3"
+      },
+      {
+        "text": "o trzeciej",
+        "ipa": "/ɔ ˈtʂɛt͡ɕɛj/",
+        "soundRu": "о тшэ́-чей",
+        "en": "at three o'clock",
+        "ru": "в три",
+        "audio": "audio/pl/words/o-trzeciej.mp3"
+      },
+      {
+        "text": "o ósmej",
+        "ipa": "/ɔ ˈusmɛj/",
+        "soundRu": "о у́с-мэй",
+        "en": "at eight o'clock",
+        "ru": "в восемь",
+        "audio": "audio/pl/words/o-osmej.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-clock-half",
+    "title": "Half past: wpół do …",
+    "rule": "Как русское «полчетвёртого»: {{wpół do|фпуу̯ до|пол-}} + следующий час на {{-ej|эй}}. 3:30 — {{wpół do czwartej|фпуу̯ до чфа́р-тэй|полчетвёртого}}.",
+    "examples": [
+      {
+        "text": "wpół do czwartej",
+        "ipa": "/fpuw dɔ ˈt͡ʂfartɛj/",
+        "soundRu": "фпуу̯ до чфа́р-тэй",
+        "en": "3:30",
+        "ru": "полчетвёртого",
+        "audio": "audio/pl/words/wpol-do-czwartej.mp3"
+      },
+      {
+        "text": "wpół do dziewiątej",
+        "ipa": "/fpuw dɔ d͡ʑɛˈvjɔntɛj/",
+        "soundRu": "фпуу̯ до дже-вьо́н-тэй",
+        "en": "8:30",
+        "ru": "полдевятого",
+        "audio": "audio/pl/words/wpol-do-dziewiatej.mp3"
+      },
+      {
+        "text": "wpół do pierwszej",
+        "ipa": "/fpuw dɔ ˈpjɛrfʂɛj/",
+        "soundRu": "фпуу̯ до пье́рф-шэй",
+        "en": "12:30",
+        "ru": "полпервого",
+        "audio": "audio/pl/words/wpol-do-pierwszej.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-clock-minutes",
+    "title": "Minutes: po (past) and za (to)",
+    "rule": "Минуты после часа — {{po|по|после}} + час на {{-ej|эй}}: {{dziesięć po trzeciej|дже́-сьенчь по тшэ́-чей|десять минут четвёртого}}. Минуты до часа — {{za|за|через}} + число + час: {{za dziesięć piąta|за дже́-сьенчь пьо́н-та|без десяти пять}}. Четверть — {{kwadrans|кфа́д-ранс|четверть часа}}.",
+    "examples": [
+      {
+        "text": "piętnaście po trzeciej",
+        "ipa": "/pjɛtˈnaɕt͡ɕɛ pɔ ˈtʂɛt͡ɕɛj/",
+        "soundRu": "пьет-на́сь-че по тшэ́-чей",
+        "en": "3:15",
+        "ru": "пятнадцать минут четвёртого",
+        "audio": "audio/pl/words/pietnascie-po-trzeciej.mp3"
+      },
+      {
+        "text": "kwadrans po drugiej",
+        "ipa": "/ˈkfadrans pɔ ˈdruɡjɛj/",
+        "soundRu": "кфа́д-ранс по дру́-гьей",
+        "en": "2:15",
+        "ru": "четверть третьего",
+        "audio": "audio/pl/words/kwadrans-po-drugiej.mp3"
+      },
+      {
+        "text": "za dziesięć piąta",
+        "ipa": "/za ˈd͡ʑɛɕɛɲt͡ɕ ˈpjɔnta/",
+        "soundRu": "за дже́-сьенчь пьо́н-та",
+        "en": "4:50",
+        "ru": "без десяти пять",
+        "audio": "audio/pl/words/za-dziesiec-piata.mp3"
+      },
+      {
+        "text": "za kwadrans ósma",
+        "ipa": "/za ˈkfadrans ˈusma/",
+        "soundRu": "за кфа́д-ранс у́с-ма",
+        "en": "7:45",
+        "ru": "без четверти восемь",
+        "audio": "audio/pl/words/za-kwadrans-osma.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false,
+    "doubt": "Проверить падежи после {{po|по}} и {{za|за}}."
+  },
+  {
+    "id": "rule-clock-24h",
+    "title": "Timetables: the 24-hour clock",
+    "rule": "На вокзале и в расписаниях время говорят по 24 часам: час (порядковое) + минуты (обычное число). {{szesnasta trzydzieści|шэс-на́с-та тшы-дже́сь-чи|16:30}}. Так же можно сказать и любое время: {{trzecia piętnaście|тшэ́-ча пьет-на́сь-че|3:15}}.",
+    "examples": [
+      {
+        "text": "szesnasta trzydzieści",
+        "ipa": "/ʂɛsˈnasta tʂɨˈd͡ʑɛɕt͡ɕi/",
+        "soundRu": "шэс-на́с-та тшы-дже́сь-чи",
+        "en": "16:30",
+        "ru": "шестнадцать тридцать",
+        "audio": "audio/pl/words/szesnasta-trzydziesci.mp3"
+      },
+      {
+        "text": "dwudziesta pierwsza",
+        "ipa": "/dvuˈd͡ʑɛsta ˈpjɛrfʂa/",
+        "soundRu": "дву-дже́с-та пье́рф-ша",
+        "en": "21:00",
+        "ru": "двадцать один час",
+        "audio": "audio/pl/words/dwudziesta-pierwsza.mp3"
+      },
+      {
+        "text": "o osiemnastej piętnaście",
+        "ipa": "/ɔ ɔɕɛmˈnastɛj pjɛtˈnaɕt͡ɕɛ/",
+        "soundRu": "о о-сьем-на́с-тэй пьет-на́сь-че",
+        "en": "at 18:15",
+        "ru": "в восемнадцать пятнадцать",
+        "audio": "audio/pl/words/o-osiemnastej-pietnascie.mp3"
+      },
+      {
+        "text": "trzecia piętnaście",
+        "ipa": "/ˈtʂɛt͡ɕa pjɛtˈnaɕt͡ɕɛ/",
+        "soundRu": "тшэ́-ча пьет-на́сь-че",
+        "en": "3:15",
+        "ru": "три пятнадцать",
+        "audio": "audio/pl/words/trzecia-pietnascie.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-clock-day-parts",
+    "title": "Morning, afternoon, evening",
+    "rule": "Чтобы было ясно, утро или вечер, добавьте: {{rano|ра́-но|утра}}, {{po południu|по по-у̯у́дж-ню|дня}}, {{wieczorem|вье-чо́-рэм|вечера}}, {{w nocy|в но́-цы|ночи}}.",
+    "examples": [
+      {
+        "text": "o ósmej rano",
+        "ipa": "/ɔ ˈusmɛj ˈranɔ/",
+        "soundRu": "о у́с-мэй ра́-но",
+        "en": "at 8 a.m.",
+        "ru": "в восемь утра",
+        "audio": "audio/pl/words/o-osmej-rano.mp3"
+      },
+      {
+        "text": "o trzeciej po południu",
+        "ipa": "/ɔ ˈtʂɛt͡ɕɛj pɔ pɔˈwud͡ʑɲu/",
+        "soundRu": "о тшэ́-чей по по-у̯у́дж-ню",
+        "en": "at 3 p.m.",
+        "ru": "в три часа дня",
+        "audio": "audio/pl/words/o-trzeciej-po-poludniu.mp3"
+      },
+      {
+        "text": "o dziewiątej wieczorem",
+        "ipa": "/ɔ d͡ʑɛˈvjɔntɛj vjɛˈt͡ʂɔrɛm/",
+        "soundRu": "о дже-вьо́н-тэй вье-чо́-рэм",
+        "en": "at 9 p.m.",
+        "ru": "в девять вечера",
+        "audio": "audio/pl/words/o-dziewiatej-wieczorem.mp3"
+      },
+      {
+        "text": "o drugiej w nocy",
+        "ipa": "/ɔ ˈdruɡjɛj v ˈnɔt͡sɨ/",
+        "soundRu": "о дру́-гьей в но́-цы",
+        "en": "at 2 a.m.",
+        "ru": "в два часа ночи",
+        "audio": "audio/pl/words/o-drugiej-w-nocy.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-dates",
+    "title": "Dates: 1st of January",
+    "rule": "Дата — порядковое число + месяц в родительном падеже, как в русском «первое января»: {{pierwszy stycznia|пье́рф-шы сты́ч-нья|первое января}}. Спросить: {{Którego dzisiaj jest?|кту-рэ́-го джи́-сяй ест|какое сегодня число?}} «Первого мая» (когда?) — {{pierwszego maja|пьерф-шэ́-го ма́-я|первого мая}}.",
+    "examples": [
+      {
+        "text": "pierwszy stycznia",
+        "ipa": "/ˈpjɛrfʂɨ ˈstɨt͡ʂɲa/",
+        "soundRu": "пье́рф-шы сты́ч-нья",
+        "en": "1 January",
+        "ru": "Первое января",
+        "audio": "audio/pl/words/pierwszy-stycznia.mp3"
+      },
+      {
+        "text": "trzeci maja",
+        "ipa": "/ˈtʂɛt͡ɕi ˈmaja/",
+        "soundRu": "тшэ́-чи ма́-я",
+        "en": "3 May (Constitution Day)",
+        "ru": "Третье мая (День Конституции)",
+        "audio": "audio/pl/words/trzeci-maja.mp3"
+      },
+      {
+        "text": "jedenasty listopada",
+        "ipa": "/jɛdɛˈnastɨ listɔˈpada/",
+        "soundRu": "е-дэ-на́с-ты лис-то-па́-да",
+        "en": "11 November (Independence Day)",
+        "ru": "Одиннадцатое ноября (День независимости)",
+        "audio": "audio/pl/words/jedenasty-listopada.mp3"
+      },
+      {
+        "text": "dwudziesty czwarty grudnia",
+        "ipa": "/dvuˈd͡ʑɛstɨ ˈt͡ʂfartɨ ˈɡrud͡ʑɲa/",
+        "soundRu": "дву-дже́с-ты чфа́р-ты гру́д-нья",
+        "en": "24 December (Christmas Eve)",
+        "ru": "Двадцать четвёртое декабря (Сочельник)",
+        "audio": "audio/pl/words/dwudziesty-czwarty-grudnia.mp3"
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-on-a-day",
+    "title": "On Monday, in May",
+    "rule": "«В понедельник» — {{w|в}} + день: {{w poniedziałek|ф по-нье-джа́-у̯эк|в понедельник}}; перед {{w|в}} — {{we|вэ}}: {{we wtorek|вэ фто́-рэк|во вторник}}. Женский род меняет окончание: {{w środę|ф сьро́-дэ|в среду}}. «В мае» — {{w maju|в ма́-ю|в мае}}. {{w|в}} перед глухими звучит как «ф».",
+    "examples": [
+      {
+        "text": "w poniedziałek",
+        "ipa": "/f pɔɲɛˈd͡ʑawɛk/",
+        "soundRu": "ф по-нье-джа́-у̯эк",
+        "en": "on Monday",
+        "ru": "в понедельник",
+        "audio": "audio/pl/words/w-poniedzialek.mp3"
+      },
+      {
+        "text": "we wtorek",
+        "ipa": "/vɛ ˈftɔrɛk/",
+        "soundRu": "вэ фто́-рэк",
+        "en": "on Tuesday",
+        "ru": "во вторник",
+        "audio": "audio/pl/words/we-wtorek.mp3"
+      },
+      {
+        "text": "w sobotę",
+        "ipa": "/f sɔˈbɔtɛ/",
+        "soundRu": "ф со-бо́-тэ",
+        "en": "on Saturday",
+        "ru": "в субботу",
+        "audio": "audio/pl/words/w-sobote.mp3"
+      },
+      {
+        "text": "w styczniu",
+        "ipa": "/f ˈstɨt͡ʂɲu/",
+        "soundRu": "ф сты́ч-ню",
+        "en": "in January",
+        "ru": "в январе",
+        "audio": "audio/pl/words/w-styczniu.mp3"
+      },
+      {
+        "text": "w maju",
+        "ipa": "/v ˈmaju/",
+        "soundRu": "в ма́-ю",
+        "en": "in May",
+        "ru": "в мае",
+        "audio": "audio/pl/words/w-maju.mp3"
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
   }
 ]

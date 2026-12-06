@@ -1,0 +1,370 @@
+[
+  {
+    "id": "poniedzialek",
+    "text": "poniedziałek",
+    "gender": "m",
+    "en": "Monday",
+    "ru": "Понедельник",
+    "ipa": "/pɔɲɛˈd͡ʑawɛk/",
+    "soundEn": "poh-nyeh-JAH-wek",
+    "soundRu": "по-нье-джа́-у̯эк",
+    "context": "«В понедельник» — {{w poniedziałek|ф по-нье-джа́-у̯эк|в понедельник}}. Дни недели пишут с маленькой буквы.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/pl/words/poniedzialek.mp3",
+    "verified": false
+  },
+  {
+    "id": "wtorek",
+    "text": "wtorek",
+    "gender": "m",
+    "en": "Tuesday",
+    "ru": "Вторник",
+    "ipa": "/ˈftɔrɛk/",
+    "soundEn": "FTOH-rek",
+    "soundRu": "фто́-рэк",
+    "context": "{{w|в}} перед {{t|т}} звучит как «ф». «Во вторник» — {{we wtorek|вэ фто́-рэк|во вторник}}.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/pl/words/wtorek.mp3",
+    "verified": false
+  },
+  {
+    "id": "sroda",
+    "text": "środa",
+    "gender": "f",
+    "en": "Wednesday",
+    "ru": "Среда",
+    "ipa": "/ˈɕrɔda/",
+    "soundEn": "SHROH-dah",
+    "soundRu": "сьро́-да",
+    "context": "«В среду» — {{w środę|ф сьро́-дэ|в среду}}.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/pl/words/sroda.mp3",
+    "verified": false
+  },
+  {
+    "id": "czwartek",
+    "text": "czwartek",
+    "gender": "m",
+    "en": "Thursday",
+    "ru": "Четверг",
+    "ipa": "/ˈt͡ʂfartɛk/",
+    "soundEn": "CHFAHR-tek",
+    "soundRu": "чфа́р-тэк",
+    "context": "От {{czwarty|чфа́р-ты|четвёртый}}: четвёртый день.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/pl/words/czwartek.mp3",
+    "verified": false
+  },
+  {
+    "id": "piatek",
+    "text": "piątek",
+    "gender": "m",
+    "en": "Friday",
+    "ru": "Пятница",
+    "ipa": "/ˈpjɔntɛk/",
+    "soundEn": "PYON-tek",
+    "soundRu": "пьо́н-тэк",
+    "context": "Мужского рода, в отличие от русского. «В пятницу» — {{w piątek|ф пьо́н-тэк|в пятницу}}.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/pl/words/piatek.mp3",
+    "verified": false
+  },
+  {
+    "id": "sobota",
+    "text": "sobota",
+    "gender": "f",
+    "en": "Saturday",
+    "ru": "Суббота",
+    "ipa": "/sɔˈbɔta/",
+    "soundEn": "soh-BOH-tah",
+    "soundRu": "со-бо́-та",
+    "context": "«В субботу» — {{w sobotę|ф со-бо́-тэ|в субботу}}.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/pl/words/sobota.mp3",
+    "verified": false
+  },
+  {
+    "id": "niedziela",
+    "text": "niedziela",
+    "gender": "f",
+    "en": "Sunday",
+    "ru": "Воскресенье",
+    "ipa": "/ɲɛˈd͡ʑɛla/",
+    "soundEn": "nyeh-JEH-lah",
+    "soundRu": "нье-дже́-ла",
+    "context": "Ложный друг: не «неделя»! Неделя — {{tydzień|ты́-джень|неделя}}. «В воскресенье» — {{w niedzielę|в нье-дже́-ле|в воскресенье}}.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/pl/words/niedziela.mp3",
+    "verified": false
+  },
+  {
+    "id": "styczen",
+    "text": "styczeń",
+    "gender": "m",
+    "en": "January",
+    "ru": "Январь",
+    "ipa": "/ˈstɨt͡ʂɛɲ/",
+    "soundEn": "STIH-chen",
+    "soundRu": "сты́-чэнь",
+    "context": "В дате — {{stycznia|сты́ч-нья|января}}: {{pierwszy stycznia|пье́рф-шы сты́ч-нья|1 января}}. Названия месяцев в основном славянские, не латинские; многие похожи на украинские.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/styczen.mp3",
+    "verified": false
+  },
+  {
+    "id": "luty",
+    "text": "luty",
+    "gender": "m",
+    "en": "February",
+    "ru": "Февраль",
+    "ipa": "/ˈlutɨ/",
+    "soundEn": "LOO-tih",
+    "soundRu": "лу́-ты",
+    "context": "В дате — {{lutego|лу-тэ́-го|февраля}}: {{pierwszy lutego|пье́рф-шы лу-тэ́-го|1 февраля}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/luty.mp3",
+    "verified": false
+  },
+  {
+    "id": "marzec",
+    "text": "marzec",
+    "gender": "m",
+    "en": "March",
+    "ru": "Март",
+    "ipa": "/ˈmaʐɛt͡s/",
+    "soundEn": "MAH-zhets",
+    "soundRu": "ма́-жэц",
+    "context": "В дате — {{marca|ма́р-ца|марта}}: {{pierwszy marca|пье́рф-шы ма́р-ца|1 марта}}. Один из двух «латинских» месяцев, второй — {{maj|май|май}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/marzec.mp3",
+    "verified": false
+  },
+  {
+    "id": "kwiecien",
+    "text": "kwiecień",
+    "gender": "m",
+    "en": "April",
+    "ru": "Апрель",
+    "ipa": "/ˈkfjɛt͡ɕɛɲ/",
+    "soundEn": "KFYEH-chen",
+    "soundRu": "кфье́-чень",
+    "context": "В дате — {{kwietnia|кфье́т-нья|апреля}}: {{pierwszy kwietnia|пье́рф-шы кфье́т-нья|1 апреля}}. От {{kwiat|кфьят|цветок}}: месяц цветения.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/kwiecien.mp3",
+    "verified": false
+  },
+  {
+    "id": "maj",
+    "text": "maj",
+    "gender": "m",
+    "en": "May",
+    "ru": "Май",
+    "ipa": "/maj/",
+    "soundEn": "my",
+    "soundRu": "май",
+    "context": "В дате — {{maja|ма́-я|мая}}: {{pierwszy maja|пье́рф-шы ма́-я|1 мая}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/maj.mp3",
+    "verified": false
+  },
+  {
+    "id": "czerwiec",
+    "text": "czerwiec",
+    "gender": "m",
+    "en": "June",
+    "ru": "Июнь",
+    "ipa": "/ˈt͡ʂɛrvjɛt͡s/",
+    "soundEn": "CHER-vyets",
+    "soundRu": "чэ́р-вьец",
+    "context": "В дате — {{czerwca|чэ́рф-ца|июня}}: {{pierwszy czerwca|пье́рф-шы чэ́рф-ца|1 июня}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/czerwiec.mp3",
+    "verified": false
+  },
+  {
+    "id": "lipiec",
+    "text": "lipiec",
+    "gender": "m",
+    "en": "July",
+    "ru": "Июль",
+    "ipa": "/ˈlipjɛt͡s/",
+    "soundEn": "LEE-pyets",
+    "soundRu": "ли́-пьец",
+    "context": "В дате — {{lipca|ли́п-ца|июля}}: {{pierwszy lipca|пье́рф-шы ли́п-ца|1 июля}}. От {{lipa|ли́-па|липа}}: месяц цветения липы.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/lipiec.mp3",
+    "verified": false
+  },
+  {
+    "id": "sierpien",
+    "text": "sierpień",
+    "gender": "m",
+    "en": "August",
+    "ru": "Август",
+    "ipa": "/ˈɕɛrpjɛɲ/",
+    "soundEn": "SHER-pyen",
+    "soundRu": "сье́р-пьень",
+    "context": "В дате — {{sierpnia|сье́рп-нья|августа}}: {{pierwszy sierpnia|пье́рф-шы сье́рп-нья|1 августа}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/sierpien.mp3",
+    "verified": false
+  },
+  {
+    "id": "wrzesien",
+    "text": "wrzesień",
+    "gender": "m",
+    "en": "September",
+    "ru": "Сентябрь",
+    "ipa": "/ˈvʐɛɕɛɲ/",
+    "soundEn": "VZHEH-shen",
+    "soundRu": "вже́-сьень",
+    "context": "В дате — {{września|вже́сь-нья|сентября}}: {{pierwszy września|пье́рф-шы вже́сь-нья|1 сентября}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/wrzesien.mp3",
+    "verified": false
+  },
+  {
+    "id": "pazdziernik",
+    "text": "październik",
+    "gender": "m",
+    "en": "October",
+    "ru": "Октябрь",
+    "ipa": "/paʑˈd͡ʑɛrɲik/",
+    "soundEn": "pahzh-JER-neek",
+    "soundRu": "пазь-дже́р-ник",
+    "context": "В дате — {{października|пазь-джер-ни́-ка|октября}}: {{pierwszy października|пье́рф-шы пазь-джер-ни́-ка|1 октября}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/pazdziernik.mp3",
+    "verified": false
+  },
+  {
+    "id": "listopad",
+    "text": "listopad",
+    "gender": "m",
+    "en": "November",
+    "ru": "Ноябрь",
+    "ipa": "/lisˈtɔpat/",
+    "soundEn": "lees-TOH-paht",
+    "soundRu": "лис-то́-пат",
+    "context": "В дате — {{listopada|лис-то-па́-да|ноября}}: {{pierwszy listopada|пье́рф-шы лис-то-па́-да|1 ноября}}. Ложный друг: это ноябрь, не «листопад» осенью вообще.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/listopad.mp3",
+    "verified": false
+  },
+  {
+    "id": "grudzien",
+    "text": "grudzień",
+    "gender": "m",
+    "en": "December",
+    "ru": "Декабрь",
+    "ipa": "/ˈɡrud͡ʑɛɲ/",
+    "soundEn": "GROO-jen",
+    "soundRu": "гру́-джень",
+    "context": "В дате — {{grudnia|гру́д-нья|декабря}}: {{pierwszy grudnia|пье́рф-шы гру́д-нья|1 декабря}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/pl/words/grudzien.mp3",
+    "verified": false
+  },
+  {
+    "id": "wiosna",
+    "text": "wiosna",
+    "gender": "f",
+    "en": "Spring",
+    "ru": "Весна",
+    "ipa": "/ˈvjɔsna/",
+    "soundEn": "VYOHS-nah",
+    "soundRu": "вьо́с-на",
+    "context": "«Весной» — {{wiosną|вьо́с-нон|весной}}.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/pl/words/wiosna.mp3",
+    "verified": false
+  },
+  {
+    "id": "lato",
+    "text": "lato",
+    "gender": "n",
+    "en": "Summer",
+    "ru": "Лето",
+    "ipa": "/ˈlatɔ/",
+    "soundEn": "LAH-toh",
+    "soundRu": "ла́-то",
+    "context": "«Летом» — {{latem|ла́-тэм|летом}}. Не путайте с {{lat|лат|лет}}: {{Mam trzydzieści lat|мам тшы-дже́сь-чи лат|мне тридцать лет}}.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/pl/words/lato.mp3",
+    "verified": false
+  },
+  {
+    "id": "jesien",
+    "text": "jesień",
+    "gender": "f",
+    "en": "Autumn",
+    "ru": "Осень",
+    "ipa": "/ˈjɛɕɛɲ/",
+    "soundEn": "YEH-shen",
+    "soundRu": "е́-сьень",
+    "context": "«Осенью» — {{jesienią|е-сье́-ньон|осенью}}.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/pl/words/jesien.mp3",
+    "verified": false
+  },
+  {
+    "id": "zima",
+    "text": "zima",
+    "gender": "f",
+    "en": "Winter",
+    "ru": "Зима",
+    "ipa": "/ˈʑima/",
+    "soundEn": "ZHEE-mah",
+    "soundRu": "зи́-ма",
+    "context": "«Зимой» — {{zimą|зи́-мон|зимой}}.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/pl/words/zima.mp3",
+    "verified": false
+  }
+]

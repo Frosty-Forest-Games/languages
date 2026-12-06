@@ -1,0 +1,656 @@
+[
+  {
+    "id": "o-ktorej",
+    "text": "O której?",
+    "en": "At what time?",
+    "ru": "Во сколько?",
+    "ipa": "/ɔ ˈkturɛj/",
+    "soundEn": "oh KTOO-ray",
+    "soundRu": "о кту́-рэй",
+    "context": "Ответ: {{o trzeciej|о тшэ́-чей|в три}}.",
+    "breakdown": [
+      {
+        "text": "o",
+        "soundRu": "о",
+        "en": "at",
+        "ru": "в"
+      },
+      {
+        "text": "której",
+        "soundRu": "кту́-рэй",
+        "en": "which (hour)",
+        "ru": "который (час)"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/o-ktorej.mp3",
+    "verified": false
+  },
+  {
+    "id": "ktorego-dzisiaj-jest",
+    "text": "Którego dzisiaj jest?",
+    "en": "What's the date today?",
+    "ru": "Какое сегодня число?",
+    "ipa": "/ktuˈrɛɡɔ ˈd͡ʑiɕaj jɛst/",
+    "soundEn": "ktoo-REH-goh JEE-shy yest",
+    "soundRu": "кту-рэ́-го джи́-сяй ест",
+    "context": "Ответ: {{Szósty grudnia|шу́с-ты гру́д-нья|шестое декабря}}.",
+    "breakdown": [
+      {
+        "text": "którego",
+        "soundRu": "кту-рэ́-го",
+        "en": "which (day)",
+        "ru": "которое"
+      },
+      {
+        "text": "dzisiaj",
+        "soundRu": "джи́-сяй",
+        "en": "today",
+        "ru": "сегодня"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/ktorego-dzisiaj-jest.mp3",
+    "verified": false
+  },
+  {
+    "id": "do-ktorej-jest-otwarte",
+    "text": "Do której jest otwarte?",
+    "en": "Until what time is it open?",
+    "ru": "До скольки открыто?",
+    "ipa": "/dɔ ˈkturɛj jɛst ɔtˈfartɛ/",
+    "soundEn": "doh KTOO-ray yest oht-FAHR-teh",
+    "soundRu": "до кту́-рэй ест от-фа́р-тэ",
+    "breakdown": [
+      {
+        "text": "do",
+        "soundRu": "до",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "której",
+        "soundRu": "кту́-рэй",
+        "en": "which (hour)",
+        "ru": "которого (часа)"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "otwarte",
+        "soundRu": "от-фа́р-тэ",
+        "en": "open",
+        "ru": "открыто"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/do-ktorej-jest-otwarte.mp3",
+    "verified": false
+  },
+  {
+    "id": "spotkajmy-sie-o-szostej",
+    "text": "Spotkajmy się o szóstej",
+    "en": "Let's meet at six",
+    "ru": "Давай встретимся в шесть",
+    "ipa": "/spɔtˈkajmɨ ɕɛ ɔ ˈʂustɛj/",
+    "soundEn": "spoht-KYE-mih sheh oh SHOOS-tay",
+    "soundRu": "спот-ка́й-мы сье о шу́с-тэй",
+    "breakdown": [
+      {
+        "text": "spotkajmy się",
+        "soundRu": "спот-ка́й-мы сье",
+        "en": "let's meet",
+        "ru": "давай встретимся"
+      },
+      {
+        "text": "o",
+        "soundRu": "о",
+        "en": "at",
+        "ru": "в"
+      },
+      {
+        "text": "szóstej",
+        "soundRu": "шу́с-тэй",
+        "en": "six (o'clock)",
+        "ru": "шесть (часов)"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/spotkajmy-sie-o-szostej.mp3",
+    "verified": false
+  },
+  {
+    "id": "za-piec-minut",
+    "text": "Za pięć minut",
+    "en": "In five minutes",
+    "ru": "Через пять минут",
+    "ipa": "/za pjɛɲt͡ɕ ˈminut/",
+    "soundEn": "zah pyench MEE-noot",
+    "soundRu": "за пьенчь ми́-нут",
+    "context": "{{za|за}} = «через»: {{za godzinę|за го-джи́-нэ|через час}}.",
+    "breakdown": [
+      {
+        "text": "za",
+        "soundRu": "за",
+        "en": "in (time)",
+        "ru": "через"
+      },
+      {
+        "text": "pięć",
+        "soundRu": "пьенчь",
+        "en": "five",
+        "ru": "пять"
+      },
+      {
+        "text": "minut",
+        "soundRu": "ми́-нут",
+        "en": "minutes",
+        "ru": "минут"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/za-piec-minut.mp3",
+    "verified": false
+  },
+  {
+    "id": "spoznie-sie",
+    "text": "Spóźnię się",
+    "en": "I'll be late",
+    "ru": "Я опоздаю",
+    "ipa": "/ˈspuʑɲɛ ɕɛ/",
+    "soundEn": "SPOOZH-nyeh sheh",
+    "soundRu": "спу́зь-нье сье",
+    "context": "Извиниться за опоздание: {{Przepraszam za spóźnienie|пше-пра́-шам за спузь-нье́-нье|извините за опоздание}}.",
+    "breakdown": [
+      {
+        "text": "spóźnię się",
+        "soundRu": "спу́зь-нье сье",
+        "en": "I'll be late",
+        "ru": "опоздаю"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/spoznie-sie.mp3",
+    "verified": false
+  },
+  {
+    "id": "ile-to-trwa",
+    "text": "Ile to trwa?",
+    "en": "How long does it take?",
+    "ru": "Сколько это длится?",
+    "ipa": "/ˈilɛ tɔ trfa/",
+    "soundEn": "EE-leh toh trfah",
+    "soundRu": "и́-лэ то трфа",
+    "context": "{{w|в}} после {{tr|тр}} звучит как «ф».",
+    "breakdown": [
+      {
+        "text": "ile",
+        "soundRu": "и́-лэ",
+        "en": "how much / many",
+        "ru": "сколько"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "trwa",
+        "soundRu": "трфа",
+        "en": "lasts",
+        "ru": "длится"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/ile-to-trwa.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-mam-czasu",
+    "text": "Nie mam czasu",
+    "en": "I don't have time",
+    "ru": "У меня нет времени",
+    "ipa": "/ɲɛ mam ˈt͡ʂasu/",
+    "soundEn": "nyeh mahm CHAH-soo",
+    "soundRu": "нье мам ча́-су",
+    "context": "{{czas|час|время}} — это «время», не «час».",
+    "breakdown": [
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I have",
+        "ru": "имею"
+      },
+      {
+        "text": "czasu",
+        "soundRu": "ча́-су",
+        "en": "time",
+        "ru": "времени"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/nie-mam-czasu.mp3",
+    "verified": false
+  },
+  {
+    "id": "do-zobaczenia-jutro",
+    "text": "Do zobaczenia jutro",
+    "en": "See you tomorrow",
+    "ru": "До завтра",
+    "ipa": "/dɔ zɔbaˈt͡ʂɛɲa ˈjutrɔ/",
+    "soundEn": "doh zoh-bah-CHEH-nyah YOO-troh",
+    "soundRu": "до зо-ба-чэ́-нья ю́-тро",
+    "breakdown": [
+      {
+        "text": "do zobaczenia",
+        "soundRu": "до зо-ба-чэ́-нья",
+        "en": "see you",
+        "ru": "до встречи"
+      },
+      {
+        "text": "jutro",
+        "soundRu": "ю́-тро",
+        "en": "tomorrow",
+        "ru": "завтра"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/do-zobaczenia-jutro.mp3",
+    "verified": false
+  },
+  {
+    "id": "ile-kosztuje-bilet",
+    "text": "Ile kosztuje bilet?",
+    "en": "How much is a ticket?",
+    "ru": "Сколько стоит билет?",
+    "ipa": "/ˈilɛ kɔʂˈtujɛ ˈbilɛt/",
+    "soundEn": "EE-leh kosh-TOO-yeh BEE-let",
+    "soundRu": "и́-лэ кош-ту́-е би́-лэт",
+    "breakdown": [
+      {
+        "text": "ile",
+        "soundRu": "и́-лэ",
+        "en": "how much / many",
+        "ru": "сколько"
+      },
+      {
+        "text": "kosztuje",
+        "soundRu": "кош-ту́-е",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "bilet",
+        "soundRu": "би́-лэт",
+        "en": "ticket",
+        "ru": "билет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/pl/phrases/ile-kosztuje-bilet.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-dwa-bilety",
+    "text": "Poproszę dwa bilety",
+    "en": "Two tickets, please",
+    "ru": "Два билета, пожалуйста",
+    "ipa": "/pɔˈprɔʂɛ dva biˈlɛtɨ/",
+    "soundEn": "poh-PROH-sheh dvah bee-LEH-tih",
+    "soundRu": "по-про́-шэ два би-лэ́-ты",
+    "context": "Пять билетов — {{pięć biletów|пьенчь би-лэ́-туф|пять билетов}}.",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like",
+        "ru": "дайте"
+      },
+      {
+        "text": "dwa",
+        "soundRu": "два",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "bilety",
+        "soundRu": "би-лэ́-ты",
+        "en": "tickets",
+        "ru": "билета"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/pl/phrases/poprosze-dwa-bilety.mp3",
+    "verified": false
+  },
+  {
+    "id": "stolik-dla-dwoch-osob",
+    "text": "Stolik dla dwóch osób",
+    "en": "A table for two",
+    "ru": "Столик на двоих",
+    "ipa": "/ˈstɔlik dla dvux ˈɔsup/",
+    "soundEn": "STOH-leek dlah dvookh OH-soop",
+    "soundRu": "сто́-лик дла двух о́-суп",
+    "context": "{{b|б}} на конце оглушается: «о́-суп».",
+    "breakdown": [
+      {
+        "text": "stolik",
+        "soundRu": "сто́-лик",
+        "en": "table",
+        "ru": "столик"
+      },
+      {
+        "text": "dla",
+        "soundRu": "дла",
+        "en": "for",
+        "ru": "для"
+      },
+      {
+        "text": "dwóch",
+        "soundRu": "двух",
+        "en": "two",
+        "ru": "двух"
+      },
+      {
+        "text": "osób",
+        "soundRu": "о́-суп",
+        "en": "people",
+        "ru": "человек"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/pl/phrases/stolik-dla-dwoch-osob.mp3",
+    "verified": false
+  },
+  {
+    "id": "jaki-jest-pana-numer-telefonu",
+    "text": "Jaki jest pana numer telefonu?",
+    "en": "What's your phone number? (to a man)",
+    "ru": "Какой у вас номер телефона? (мужчине)",
+    "ipa": "/ˈjaci jɛst ˈpana ˈnumɛr tɛlɛˈfɔnu/",
+    "soundEn": "YAH-kee yest PAH-nah NOO-mer teh-leh-FOH-noo",
+    "soundRu": "я́-ки ест па́-на ну́-мэр тэ-ле-фо́-ну",
+    "context": "Женщине: {{pani|па́-ни|ваш}} вместо {{pana|па́-на|ваш}}. На «ты»: {{Jaki masz numer?|я́-ки маш ну́-мэр|какой у тебя номер?}}",
+    "breakdown": [
+      {
+        "text": "jaki",
+        "soundRu": "я́-ки",
+        "en": "what",
+        "ru": "какой"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "pana",
+        "soundRu": "па́-на",
+        "en": "your (man)",
+        "ru": "ваш"
+      },
+      {
+        "text": "numer",
+        "soundRu": "ну́-мэр",
+        "en": "number",
+        "ru": "номер"
+      },
+      {
+        "text": "telefonu",
+        "soundRu": "тэ-ле-фо́-ну",
+        "en": "of phone",
+        "ru": "телефона"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/pl/phrases/jaki-jest-pana-numer-telefonu.mp3",
+    "verified": false
+  },
+  {
+    "id": "moj-numer-to",
+    "text": "Mój numer to…",
+    "en": "My number is…",
+    "ru": "Мой номер…",
+    "ipa": "/muj ˈnumɛr tɔ/",
+    "soundEn": "mooy NOO-mer toh",
+    "soundRu": "муй ну́-мэр то",
+    "context": "Номер обычно диктуют тройками цифр: см. карточку правил о номерах.",
+    "breakdown": [
+      {
+        "text": "mój",
+        "soundRu": "муй",
+        "en": "my",
+        "ru": "мой"
+      },
+      {
+        "text": "numer",
+        "soundRu": "ну́-мэр",
+        "en": "number",
+        "ru": "номер"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "is",
+        "ru": "это"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/pl/phrases/moj-numer-to.mp3",
+    "verified": false
+  },
+  {
+    "id": "ile-masz-lat",
+    "text": "Ile masz lat?",
+    "en": "How old are you?",
+    "ru": "Сколько тебе лет?",
+    "ipa": "/ˈilɛ maʂ lat/",
+    "soundEn": "EE-leh mahsh laht",
+    "soundRu": "и́-лэ маш лат",
+    "context": "Дословно «сколько имеешь лет». Вежливо: {{Ile pan ma lat?|и́-лэ пан ма лат|сколько вам лет?}}",
+    "breakdown": [
+      {
+        "text": "ile",
+        "soundRu": "и́-лэ",
+        "en": "how much / many",
+        "ru": "сколько"
+      },
+      {
+        "text": "masz",
+        "soundRu": "маш",
+        "en": "you have",
+        "ru": "имеешь"
+      },
+      {
+        "text": "lat",
+        "soundRu": "лат",
+        "en": "years",
+        "ru": "лет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/pl/phrases/ile-masz-lat.mp3",
+    "verified": false
+  },
+  {
+    "id": "mam-trzydziesci-lat",
+    "text": "Mam trzydzieści lat",
+    "en": "I'm thirty",
+    "ru": "Мне тридцать лет",
+    "ipa": "/mam tʂɨˈd͡ʑɛɕt͡ɕi lat/",
+    "soundEn": "mahm tshih-JESH-chee laht",
+    "soundRu": "мам тшы-дже́сь-чи лат",
+    "context": "После 2–4 — {{lata|ла́-та|года}}: {{dwadzieścia dwa lata|два-дже́сь-ча два ла́-та|двадцать два года}}; после 1 — {{rok|рок|год}}.",
+    "breakdown": [
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I have",
+        "ru": "имею"
+      },
+      {
+        "text": "trzydzieści",
+        "soundRu": "тшы-дже́сь-чи",
+        "en": "thirty",
+        "ru": "тридцать"
+      },
+      {
+        "text": "lat",
+        "soundRu": "лат",
+        "en": "years",
+        "ru": "лет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/pl/phrases/mam-trzydziesci-lat.mp3",
+    "verified": false
+  },
+  {
+    "id": "reszty-nie-trzeba",
+    "text": "Reszty nie trzeba",
+    "en": "Keep the change",
+    "ru": "Сдачи не надо",
+    "ipa": "/ˈrɛʂtɨ ɲɛ ˈtʂɛba/",
+    "soundEn": "RESH-tih nyeh TSHEH-bah",
+    "soundRu": "рэ́ш-ты нье тшэ́-ба",
+    "breakdown": [
+      {
+        "text": "reszty",
+        "soundRu": "рэ́ш-ты",
+        "en": "change",
+        "ru": "сдачи"
+      },
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "trzeba",
+        "soundRu": "тшэ́-ба",
+        "en": "needed",
+        "ru": "нужно"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/pl/phrases/reszty-nie-trzeba.mp3",
+    "verified": false
+  },
+  {
+    "id": "to-wszystko",
+    "text": "To wszystko",
+    "en": "That's all",
+    "ru": "Это всё",
+    "ipa": "/tɔ ˈfʂɨstkɔ/",
+    "soundEn": "toh FSHIST-koh",
+    "soundRu": "то фшы́ст-ко",
+    "context": "Говорят у кассы, когда больше ничего не нужно.",
+    "breakdown": [
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "that",
+        "ru": "это"
+      },
+      {
+        "text": "wszystko",
+        "soundRu": "фшы́ст-ко",
+        "en": "everything",
+        "ru": "всё"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/pl/phrases/to-wszystko.mp3",
+    "verified": false
+  },
+  {
+    "id": "jest-wpol-do-drugiej",
+    "text": "Jest wpół do drugiej",
+    "en": "It's half past one",
+    "ru": "Сейчас половина второго",
+    "ipa": "/jɛst fpuw dɔ ˈdruɡjɛj/",
+    "soundEn": "yest fpoow doh DROO-gyay",
+    "soundRu": "ест фпуу̯ до дру́-гьей",
+    "context": "Как русское «полвторого».",
+    "breakdown": [
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "it is",
+        "ru": "есть"
+      },
+      {
+        "text": "wpół do",
+        "soundRu": "фпуу̯ до",
+        "en": "half to",
+        "ru": "пол-"
+      },
+      {
+        "text": "drugiej",
+        "soundRu": "дру́-гьей",
+        "en": "the second (hour)",
+        "ru": "второго"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/jest-wpol-do-drugiej.mp3",
+    "verified": false
+  }
+]
