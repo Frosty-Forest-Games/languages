@@ -562,6 +562,7 @@ h1, h2, h3, p, figure { margin: 0; }
 .example-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .example-pron { display: flex; gap: 12px; flex-wrap: wrap; font-size: 0.95rem; }
 .example-meaning { color: var(--muted); font-size: 0.9rem; }
+.variant-label { font-weight: 650; font-variant-numeric: tabular-nums; }
 .example-variant { display: flex; gap: 10px; align-items: center; font-size: 0.9rem; }
 .example { font-style: italic; }
 .reading-title { font-size: 1.15rem; font-weight: 650; letter-spacing: -0.01em; }

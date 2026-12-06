@@ -362,7 +362,14 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   Numbers: 0–20 (21), tens (8), hundreds (9), thousands (6), ordinals (16), 9 rule cards, Number
   practice in French. Time: days (7), months (12), seasons (4), time words (31), 6 clock and 2 date
   rule cards. Phrases: numbers 9, time 10. Conventions in `03-french.md` §1.
-- [ ] **Phase 9: Spanish:** variant settings and comparison layout, Reading, Learn First, Numbers, Time
+- [x] **Phase 9: Spanish:** variant settings and comparison layout (checked against `05-spanish.md` §2;
+  reading examples now always offer each selected variant's audio, and a reading quiz type "Which
+  variant is this?"). Reading 30 cards (letters 16, stress and accents 6, how the variants sound 8).
+  Learn First: 92 words (politeness 24, signs 17, directions 14, little words 21, verbs and needs 16)
+  and 38 phrases. Numbers: 0–20 (21), tens (10), hundreds (10), thousands (6), ordinals (10), 10 rule
+  cards, Number practice in all six variants with per-variant money. Time: days (7), months (12),
+  seasons (4), time words (30) and a mealtimes card, 6 clock and 2 date rule cards. Phrases: numbers
+  and time 20. Every card has readings and audio for all six variants. Conventions in `05-spanish.md` §4.
 - [ ] **Phase 10: English:** structure and first decks
 - [ ] **Phase 11+: Categories** for every language, a few at a time, plus the unverified-cards list
 
@@ -402,14 +409,20 @@ audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No fi
 - Phrase Learn First has no sub-decks; its cards use `"learnFirst": { "deck": "essentials", … }`.
 - **Number practice** (decided in Phase 5): `data/<lang>/number-parts.json` holds the number words
   (0–19, the tens or twenties, hundreds, thousand, money). `src/numbers.ts` puts them together, one
-  builder per counting system (`"system"`: `georgian`, `polish` or `french`), and makes 40 cards: mostly 21–99,
+  builder per counting system (`"system"`: `georgian`, `polish`, `french` or `spanish`), and makes 40 cards: mostly 21–99,
   then hundreds, years, bigger numbers and prices. Georgian pieces have readings *without* stress
   marks (the builder stresses the first syllable of each word). Polish pieces carry their stress, and
   the thousands and money words come in three forms (`one` 1, `few` 2–4 but not 12–14, `many` the
   rest), so the builder picks tysiąc / tysiące / tysięcy and złoty / złote / złotych. Prices use the
   language's decimal sign (2,50 zł). French pieces have no stress marks (the builder stresses the
   last syllable of the whole number) and carry `beforeConsonant` and `link` sounds, so six cents,
-  six euros and vingt et un are read as they are said. Cards have a word-by-word list (Georgian also a formula, "64 = 3 × 20 + 4"),
+  six euros and vingt et un are read as they are said. Spanish pieces have a sound for each of the six
+  variants (`sounds.es`, `sounds.mx`…), stress marked; units go to 29 (one word each), with `un` and
+  `veintiún` before mil and nouns, and `cien` vs `ciento`. The builder makes every number in all six
+  variants (cards get a `variants` object) and softens b, d, g after a vowel in the IPA (treinta y
+  dos = …i ˈðos). Money is per variant: euros and céntimos with a comma in Spain (2,50 €), pesos and
+  centavos with a point in Mexico and the Caribbean ($2.50), and whole pesos in thousands in
+  Colombia, Argentina and Chile, where a practice price of 2,50 becomes $2.500 (`scale`). Cards have a word-by-word list (Georgian also a formula, "64 = 3 × 20 + 4"),
   no audio, and no Archive button. A new seed (shuffle, "New numbers", a new quiz round) gives new
   numbers. `npm run check-data` checks that every number card and rule example says the number
   exactly as the builder does, so the two can't drift apart. Number cards show the digits as `en`.

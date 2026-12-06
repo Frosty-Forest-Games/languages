@@ -5,6 +5,7 @@ import { FORM_LABELS, formsOf, glyphFor, type LetterForm } from '../georgian';
 import { mainVariantFor, resolveExample, resolveWord, sameWord, shownVariantsFor, type ResolvedWord } from '../variants';
 import { parseRich } from '../rich';
 import { audioButton } from './audio';
+import { audioUrl } from '../data';
 import { h, type Child } from './dom';
 
 export interface CardCtx {
@@ -100,6 +101,8 @@ function variantBlock(card: WordCard, ctx: CardCtx, main: ResolvedWord): HTMLEle
         r.soundRu && h('span', { lang: 'ru' }, chip('RU', r.soundRu)),
         rich(r.notes, card.lang, 'note'));
       const differs = r.text !== main.text;
+      // A different meaning label (a price written $2.50 instead of 2,50 €) is shown next to the word.
+      const label = r.en && r.en !== main.en ? h('span', { class: 'variant-label' }, r.en) : null;
       return h(
         'div',
         { class: 'variant-row' },
@@ -116,7 +119,7 @@ function variantBlock(card: WordCard, ctx: CardCtx, main: ResolvedWord): HTMLEle
           h('span', { class: 'vflag', title: info[r.variant!]?.name }, info[r.variant!]?.flag ?? r.variant),
           sameText
             ? h('span', { class: 'variant-sound' }, r.soundEn, sameWord(r, main) && h('span', { class: 'same-as' }, ' · same'))
-            : [h('span', { class: differs ? 'variant-text differs' : 'variant-text' }, r.text, genderBadge(r.gender)), h('span', { class: 'variant-sound' }, r.soundEn)],
+            : [h('span', { class: differs ? 'variant-text differs' : 'variant-text' }, r.text, genderBadge(r.gender)), label, h('span', { class: 'variant-sound' }, r.soundEn)],
         ),
         audioButton(r.audio),
         details,
@@ -212,7 +215,7 @@ function readingFull(card: ReadingCard, ctx: CardCtx): HTMLElement {
         const r = resolveExample(e, main);
         // Every other selected variant gets a row when it sounds different or has its own recording.
         const variantRows = shown.length > 1
-          ? shown.filter((v) => v !== main).map((v) => ({ v, r: resolveExample(e, v) })).filter((x) => x.r.ipa !== r.ipa || (x.r.audio && x.r.audio !== r.audio))
+          ? shown.filter((v) => v !== main).map((v) => ({ v, r: resolveExample(e, v) })).filter((x) => x.r.ipa !== r.ipa || (audioUrl(x.r.audio) && x.r.audio !== r.audio))
           : [];
         return h(
           'li',
