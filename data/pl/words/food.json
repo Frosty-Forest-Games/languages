@@ -50,5 +50,629 @@
     ],
     "audio": "audio/pl/words/chleb.mp3",
     "verified": false
+  },
+  {
+    "id": "owoce",
+    "text": "owoce",
+    "en": "Fruit",
+    "ru": "Фрукты",
+    "ipa": "/ɔˈvɔt͡sɛ/",
+    "soundEn": "oh-VOH-tseh",
+    "soundRu": "о-во́-цэ",
+    "context": "Множественное число; один фрукт — {{owoc|о́-воц|фрукт}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/owoce.mp3",
+    "verified": false
+  },
+  {
+    "id": "jablko",
+    "text": "jabłko",
+    "gender": "n",
+    "en": "Apple",
+    "ru": "Яблоко",
+    "ipa": "/ˈjapkɔ/",
+    "soundEn": "YAHP-koh",
+    "soundRu": "я́п-ко",
+    "context": "{{ł|у̯}} здесь почти не слышно, а {{b|б}} перед {{k|к}} оглушается: «япко». Мн. ч. — {{jabłka|я́п-ка|яблоки}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/jablko.mp3",
+    "verified": false
+  },
+  {
+    "id": "gruszka",
+    "text": "gruszka",
+    "gender": "f",
+    "en": "Pear",
+    "ru": "Груша",
+    "ipa": "/ˈɡruʂka/",
+    "soundEn": "GROOSH-kah",
+    "soundRu": "гру́ш-ка",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/gruszka.mp3",
+    "verified": false
+  },
+  {
+    "id": "sliwka",
+    "text": "śliwka",
+    "gender": "f",
+    "en": "Plum",
+    "ru": "Слива",
+    "ipa": "/ˈɕlifka/",
+    "soundEn": "SHLEEF-kah",
+    "soundRu": "сьли́ф-ка",
+    "context": "{{w|в}} перед глухим {{k|к}} звучит как «ф».",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/sliwka.mp3",
+    "verified": false
+  },
+  {
+    "id": "wisnia",
+    "text": "wiśnia",
+    "gender": "f",
+    "en": "Sour cherry",
+    "ru": "Вишня",
+    "ipa": "/ˈviɕɲa/",
+    "soundEn": "VEESH-nyah",
+    "soundRu": "ви́сь-ня",
+    "context": "Сладкая черешня — другое слово: {{czereśnia|чэ-рэ́сь-ня|черешня}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/wisnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "czeresnia",
+    "text": "czereśnia",
+    "gender": "f",
+    "en": "Sweet cherry",
+    "ru": "Черешня",
+    "ipa": "/t͡ʂɛˈrɛɕɲa/",
+    "soundEn": "cheh-RESH-nyah",
+    "soundRu": "чэ-рэ́сь-ня",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/czeresnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "truskawka",
+    "text": "truskawka",
+    "gender": "f",
+    "en": "Strawberry",
+    "ru": "Клубника",
+    "ipa": "/truˈskafka/",
+    "soundEn": "troo-SKAHF-kah",
+    "soundRu": "тру-ска́ф-ка",
+    "context": "Мн. ч. — {{truskawki|тру-ска́ф-ки|клубника}}: летом их продают на каждом углу.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/truskawka.mp3",
+    "verified": false
+  },
+  {
+    "id": "malina",
+    "text": "malina",
+    "gender": "f",
+    "en": "Raspberry",
+    "ru": "Малина",
+    "ipa": "/maˈlina/",
+    "soundEn": "mah-LEE-nah",
+    "soundRu": "ма-ли́-на",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/malina.mp3",
+    "verified": false
+  },
+  {
+    "id": "jagody",
+    "text": "jagody",
+    "en": "Bilberries / berries",
+    "ru": "Черника / ягоды",
+    "ipa": "/jaˈɡɔdɨ/",
+    "soundEn": "yah-GOH-dih",
+    "soundRu": "я-го́-ды",
+    "context": "В обиходе {{jagody|я-го́-ды|черника}} — это прежде всего черника (лесная). Крупная садовая голубика — {{borówka amerykańska|бо-ру́ф-ка а-мэ-ры-ка́нь-ска|голубика}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/jagody.mp3",
+    "verified": false,
+    "doubt": "Значение «черника» для {{jagody|я-го́-ды|ягоды}} зависит от региона — проверить."
+  },
+  {
+    "id": "pomarancza",
+    "text": "pomarańcza",
+    "gender": "f",
+    "en": "Orange",
+    "ru": "Апельсин",
+    "ipa": "/pɔmaˈraɲt͡ʂa/",
+    "soundEn": "poh-mah-RAHNY-chah",
+    "soundRu": "по-ма-ра́нь-ча",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/pomarancza.mp3",
+    "verified": false
+  },
+  {
+    "id": "cytryna",
+    "text": "cytryna",
+    "gender": "f",
+    "en": "Lemon",
+    "ru": "Лимон",
+    "ipa": "/t͡sɨˈtrɨna/",
+    "soundEn": "tsih-TRIH-nah",
+    "soundRu": "цы-тры́-на",
+    "context": "Чай с лимоном — {{herbata z cytryną|хэр-ба́-та с цы-тры́-нон|чай с лимоном}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/cytryna.mp3",
+    "verified": false
+  },
+  {
+    "id": "arbuz",
+    "text": "arbuz",
+    "gender": "m",
+    "en": "Watermelon",
+    "ru": "Арбуз",
+    "ipa": "/ˈarbus/",
+    "soundEn": "AHR-boos",
+    "soundRu": "а́р-бус",
+    "context": "{{z|з}} на конце оглушается в «с».",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/arbuz.mp3",
+    "verified": false
+  },
+  {
+    "id": "winogrona",
+    "text": "winogrona",
+    "en": "Grapes",
+    "ru": "Виноград",
+    "ipa": "/vinɔˈɡrɔna/",
+    "soundEn": "vee-noh-GROH-nah",
+    "soundRu": "ви-но-гро́-на",
+    "context": "Обычно во множественном числе; одна ягода — {{winogrono|ви-но-гро́-но|виноградина}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/winogrona.mp3",
+    "verified": false
+  },
+  {
+    "id": "warzywa",
+    "text": "warzywa",
+    "en": "Vegetables",
+    "ru": "Овощи",
+    "ipa": "/vaˈʐɨva/",
+    "soundEn": "vah-ZHIH-vah",
+    "soundRu": "ва-жы́-ва",
+    "context": "Множественное число от {{warzywo|ва-жы́-во|овощ}}. Овощной магазинчик — {{warzywniak|ва-жы́в-няк|овощная лавка}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/warzywa.mp3",
+    "verified": false
+  },
+  {
+    "id": "ziemniaki",
+    "text": "ziemniaki",
+    "en": "Potatoes",
+    "ru": "Картофель",
+    "ipa": "/ʑɛmˈɲaki/",
+    "soundEn": "zhem-NYAH-kee",
+    "soundRu": "зьем-ня́-ки",
+    "context": "Одна картофелина — {{ziemniak|зье́м-няк|картофелина}}. В некоторых регионах говорят {{kartofle|кар-то́ф-лэ|картошка}} или {{pyry|пы́-ры|картошка}} (Познань).",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/ziemniaki.mp3",
+    "verified": false
+  },
+  {
+    "id": "pomidor",
+    "text": "pomidor",
+    "gender": "m",
+    "en": "Tomato",
+    "ru": "Помидор",
+    "ipa": "/pɔˈmidɔr/",
+    "soundEn": "poh-MEE-dohr",
+    "soundRu": "по-ми́-дор",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/pomidor.mp3",
+    "verified": false
+  },
+  {
+    "id": "ogorek",
+    "text": "ogórek",
+    "gender": "m",
+    "en": "Cucumber",
+    "ru": "Огурец",
+    "ipa": "/ɔˈɡurɛk/",
+    "soundEn": "oh-GOO-rek",
+    "soundRu": "о-гу́-рэк",
+    "context": "Квашеный огурец — {{ogórek kiszony|о-гу́-рэк ки-шо́-ны|квашеный огурец}}, маринованный — {{ogórek konserwowy|о-гу́-рэк кон-сэр-во́-вы|маринованный огурец}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/ogorek.mp3",
+    "verified": false
+  },
+  {
+    "id": "cebula",
+    "text": "cebula",
+    "gender": "f",
+    "en": "Onion",
+    "ru": "Лук (репчатый)",
+    "ipa": "/t͡sɛˈbula/",
+    "soundEn": "tseh-BOO-lah",
+    "soundRu": "цэ-бу́-ла",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/cebula.mp3",
+    "verified": false
+  },
+  {
+    "id": "czosnek",
+    "text": "czosnek",
+    "gender": "m",
+    "en": "Garlic",
+    "ru": "Чеснок",
+    "ipa": "/ˈt͡ʂɔsnɛk/",
+    "soundEn": "CHOHS-nek",
+    "soundRu": "чо́с-нэк",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/czosnek.mp3",
+    "verified": false
+  },
+  {
+    "id": "marchewka",
+    "text": "marchewka",
+    "gender": "f",
+    "en": "Carrot",
+    "ru": "Морковь",
+    "ipa": "/marˈxɛfka/",
+    "soundEn": "mahr-KHEF-kah",
+    "soundRu": "мар-хэ́ф-ка",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/marchewka.mp3",
+    "verified": false
+  },
+  {
+    "id": "kapusta",
+    "text": "kapusta",
+    "gender": "f",
+    "en": "Cabbage",
+    "ru": "Капуста",
+    "ipa": "/kaˈpusta/",
+    "soundEn": "kah-POOS-tah",
+    "soundRu": "ка-пу́с-та",
+    "context": "Квашеная капуста — {{kapusta kiszona|ка-пу́с-та ки-шо́-на|квашеная капуста}}, основа {{bigos|би́-гос|бигос}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/kapusta.mp3",
+    "verified": false
+  },
+  {
+    "id": "papryka",
+    "text": "papryka",
+    "gender": "f",
+    "en": "Bell pepper",
+    "ru": "Сладкий перец",
+    "ipa": "/paˈprɨka/",
+    "soundEn": "pah-PRIH-kah",
+    "soundRu": "па-пры́-ка",
+    "context": "Чёрный молотый перец — другое слово: {{pieprz|пьепш|перец}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/papryka.mp3",
+    "verified": false
+  },
+  {
+    "id": "burak",
+    "text": "burak",
+    "gender": "m",
+    "en": "Beetroot",
+    "ru": "Свёкла",
+    "ipa": "/ˈburak/",
+    "soundEn": "BOO-rahk",
+    "soundRu": "бу́-рак",
+    "context": "Из свёклы варят {{barszcz|баршч|борщ}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/burak.mp3",
+    "verified": false
+  },
+  {
+    "id": "grzyby",
+    "text": "grzyby",
+    "en": "Mushrooms",
+    "ru": "Грибы",
+    "ipa": "/ˈɡʐɨbɨ/",
+    "soundEn": "GZHIH-bih",
+    "soundRu": "гжы́-бы",
+    "context": "Один гриб — {{grzyb|гжып|гриб}}. Собирать грибы в лесу — польская страсть: {{iść na grzyby|исьчь на гжы́-бы|идти за грибами}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/grzyby.mp3",
+    "verified": false
+  },
+  {
+    "id": "fasola",
+    "text": "fasola",
+    "gender": "f",
+    "en": "Beans",
+    "ru": "Фасоль",
+    "ipa": "/faˈsɔla/",
+    "soundEn": "fah-SOH-lah",
+    "soundRu": "фа-со́-ла",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/fasola.mp3",
+    "verified": false
+  },
+  {
+    "id": "salata",
+    "text": "sałata",
+    "gender": "f",
+    "en": "Lettuce",
+    "ru": "Салат (листья)",
+    "ipa": "/saˈwata/",
+    "soundEn": "sah-WAH-tah",
+    "soundRu": "са-у̯а́-та",
+    "context": "Это сам листовой салат. Салат как блюдо — {{sałatka|са-у̯а́т-ка|салат (блюдо)}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/salata.mp3",
+    "verified": false
+  },
+  {
+    "id": "maslo",
+    "text": "masło",
+    "gender": "n",
+    "en": "Butter",
+    "ru": "Сливочное масло",
+    "ipa": "/ˈmaswɔ/",
+    "soundEn": "MAHS-woh",
+    "soundRu": "ма́с-у̯о",
+    "context": "Растительное масло — {{olej|о́-лэй|растительное масло}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/maslo.mp3",
+    "verified": false
+  },
+  {
+    "id": "ser",
+    "text": "ser",
+    "gender": "m",
+    "en": "Cheese",
+    "ru": "Сыр",
+    "ipa": "/sɛr/",
+    "soundEn": "sehr",
+    "soundRu": "сэр",
+    "context": "Жёлтый сыр — {{ser żółty|сэр жу́у̯-ты|твёрдый сыр}}; белый (творожный) — {{twaróg|тфа́-рук|творог}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/ser.mp3",
+    "verified": false
+  },
+  {
+    "id": "twarog",
+    "text": "twaróg",
+    "gender": "m",
+    "en": "Curd cheese (quark)",
+    "ru": "Творог",
+    "ipa": "/ˈtfaruk/",
+    "soundEn": "TFAH-rook",
+    "soundRu": "тфа́-рук",
+    "context": "{{w|в}} после {{t|т}} звучит как «ф», {{g|г}} на конце — как «к». Из него делают {{sernik|сэ́р-ник|сырник (чизкейк)}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/twarog.mp3",
+    "verified": false
+  },
+  {
+    "id": "jajko",
+    "text": "jajko",
+    "gender": "n",
+    "en": "Egg",
+    "ru": "Яйцо",
+    "ipa": "/ˈjajkɔ/",
+    "soundEn": "YAY-koh",
+    "soundRu": "я́й-ко",
+    "context": "Мн. ч. — {{jajka|я́й-ка|яйца}}. Яичница-глазунья — {{jajko sadzone|я́й-ко са-дзо́-нэ|глазунья}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/jajko.mp3",
+    "verified": false
+  },
+  {
+    "id": "sol",
+    "text": "sól",
+    "gender": "f",
+    "en": "Salt",
+    "ru": "Соль",
+    "ipa": "/sul/",
+    "soundEn": "sool",
+    "soundRu": "сул",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/sol.mp3",
+    "verified": false
+  },
+  {
+    "id": "cukier",
+    "text": "cukier",
+    "gender": "m",
+    "en": "Sugar",
+    "ru": "Сахар",
+    "ipa": "/ˈt͡sucɛr/",
+    "soundEn": "TSOO-kyer",
+    "soundRu": "цу́-кер",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/cukier.mp3",
+    "verified": false
+  },
+  {
+    "id": "pieprz",
+    "text": "pieprz",
+    "gender": "m",
+    "en": "Black pepper",
+    "ru": "Перец (чёрный)",
+    "ipa": "/pjɛpʂ/",
+    "soundEn": "pyepsh",
+    "soundRu": "пьепш",
+    "context": "{{rz|ж}} на конце оглушается в «ш». Сладкий перец — {{papryka|па-пры́-ка|перец}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/pieprz.mp3",
+    "verified": false
+  },
+  {
+    "id": "ryz",
+    "text": "ryż",
+    "gender": "m",
+    "en": "Rice",
+    "ru": "Рис",
+    "ipa": "/rɨʂ/",
+    "soundEn": "rish",
+    "soundRu": "рыш",
+    "context": "{{ż|ж}} на конце звучит как «ш».",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/ryz.mp3",
+    "verified": false
+  },
+  {
+    "id": "makaron",
+    "text": "makaron",
+    "gender": "m",
+    "en": "Pasta / noodles",
+    "ru": "Макароны",
+    "ipa": "/maˈkarɔn/",
+    "soundEn": "mah-KAH-rohn",
+    "soundRu": "ма-ка́-рон",
+    "context": "Одно слово для всех макаронных изделий, в единственном числе.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/makaron.mp3",
+    "verified": false
+  },
+  {
+    "id": "maka",
+    "text": "mąka",
+    "gender": "f",
+    "en": "Flour",
+    "ru": "Мука",
+    "ipa": "/ˈmɔŋka/",
+    "soundEn": "MOHN-kah",
+    "soundRu": "мо́н-ка",
+    "context": "Не путать: {{mąka|мо́н-ка|мука}} — мука (для теста), {{męka|мэ́н-ка|мука, мучение}} — мучение.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/maka.mp3",
+    "verified": false
+  },
+  {
+    "id": "miod",
+    "text": "miód",
+    "gender": "m",
+    "en": "Honey",
+    "ru": "Мёд",
+    "ipa": "/mjut/",
+    "soundEn": "myoot",
+    "soundRu": "мьют",
+    "context": "{{d|д}} на конце оглушается в «т».",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/miod.mp3",
+    "verified": false
+  },
+  {
+    "id": "olej",
+    "text": "olej",
+    "gender": "m",
+    "en": "Cooking oil",
+    "ru": "Растительное масло",
+    "ipa": "/ˈɔlɛj/",
+    "soundEn": "OH-ley",
+    "soundRu": "о́-лэй",
+    "context": "Оливковое масло — {{oliwa|о-ли́-ва|оливковое масло}}. Сливочное — {{masło|ма́с-у̯о|сливочное масло}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/olej.mp3",
+    "verified": false
+  },
+  {
+    "id": "smietana",
+    "text": "śmietana",
+    "gender": "f",
+    "en": "Sour cream",
+    "ru": "Сметана",
+    "ipa": "/ɕmjɛˈtana/",
+    "soundEn": "shmyeh-TAH-nah",
+    "soundRu": "сьмье-та́-на",
+    "context": "Внимание: сливки — {{śmietanka|сьмье-та́н-ка|сливки}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/smietana.mp3",
+    "verified": false
+  },
+  {
+    "id": "bulka",
+    "text": "bułka",
+    "gender": "f",
+    "en": "Bread roll",
+    "ru": "Булочка",
+    "ipa": "/ˈbuwka/",
+    "soundEn": "BOOW-kah",
+    "soundRu": "бу́у̯-ка",
+    "context": "Простая белая булочка к завтраку. Круглая, с узором-звёздочкой сверху — {{kajzerka|кай-зэ́р-ка|кайзерка}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/bulka.mp3",
+    "verified": false
   }
 ]
