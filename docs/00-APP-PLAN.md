@@ -118,7 +118,7 @@ English uses a different layout. See `04-english.md`.
 
 ### Settings
 Audio autoplay on or off, voice (female/male, and the English accent), quiz question types, quiz
-round length.
+round length. A **Native-speaker check** group links to **Cards to check** (§9).
 
 ---
 
@@ -328,7 +328,11 @@ Categories are defined in each language's config file, so adding one later is ea
 
 - **Accuracy is critical.** Never invent words. When unsure, set `verified: false` and add a
   note in the data.
-- Add a screen or script that lists all unverified cards, so a native speaker can review them.
+- **Cards to check** (built in Phase 11): Settings → Cards to check (`#/xx/check`) lists every
+  card with `verified: false` (generated cards excluded), grouped by deck, with each card's doubt.
+  It can show only the cards with a question, filter by section, and **copy** or **share** the list
+  as plain text (word, reading, meaning; Spanish one line per variant; notes keep each word's
+  reading and meaning) to send to a native speaker. Tapping a card opens it in full.
 - **Generate content in batches** (for example one category or ~50 cards at a time). Don't
   generate everything at once.
 - Avoid duplicates. A word that belongs to several categories is one card with several `categories`.
@@ -382,6 +386,11 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   diagram), Trades 16. Phrases 130: idioms 25, phrasal verbs 20, turns of phrase 20, regional 35
   (all nine regions), UK vs US 20, business 10. Decisions in `04-english.md` §5.
 - [ ] **Phase 11+: Categories** for every language, a few at a time, plus the unverified-cards list
+  - [x] **Phase 11:** the Cards to check screen (§9). 🍽 Food and drink in Georgian (65), Polish (67),
+    French (71) and Spanish (82): Fruit, Vegetables, Meat and fish, Drinks, Basics, National dishes
+    (Spanish dishes each shown only for their own variant). 🌈 Colors and shapes: Georgian 23,
+    Polish 23, French 22, Spanish 23. English phrases: Slang 16, Proverbs 15, Euphemisms 14,
+    Old-fashioned 15.
 
 ---
 

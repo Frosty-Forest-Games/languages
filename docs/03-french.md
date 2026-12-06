@@ -144,6 +144,10 @@ assister à (to attend), sensible (sensitive), and similar. This is very useful 
 La bise, l'apéro, the bonjour etiquette, 14 juillet, boulangerie culture. National dishes for the
 Food category: croissant, baguette, croque-monsieur, quiche, ratatouille, crêpe…
 
+### 🍽 Food and 🌈 Colors (Phase 11)
+Nouns are given with their article (le, la, l', un, une). Colors are given in the masculine, with the
+feminine in `context` where it differs. The colour "orange" has the id `orange-couleur`.
+
 ---
 
 ## 4. Phrases: Learn First examples

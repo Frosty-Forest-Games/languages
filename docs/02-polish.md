@@ -139,6 +139,11 @@ pronunciation; pattern → pick a word that contains that sound; 🔊 → pick t
 Wigilia, Wszystkich Świętych, imieniny (name days), Tłusty Czwartek, Śmigus-dyngus, and similar.
 National dishes for the Food category: pierogi, żurek, bigos, barszcz, gołąbki, pączki, oscypek…
 
+### 🍽 Food and 🌈 Colors (Phase 11)
+National dishes: pierogi, żurek, bigos, barszcz, gołąbki, pączki, oscypek, kotlet schabowy, rosół,
+placki ziemniaczane, sernik. Nouns show their gender, as everywhere. The colour "złoty" has the id
+`zloty-kolor` (the coin `zloty` already exists).
+
 ---
 
 ## 4. Phrases: Learn First examples

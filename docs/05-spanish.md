@@ -212,6 +212,21 @@ lives outside the app; a native speaker should still check the cards). The rules
   variant: 🇪🇸 euros and céntimos, decimal comma (dos euros con cincuenta, 2,50 €); 🇲🇽 🌴 pesos and
   centavos, decimal point ($2.50); 🏔 🧉 🇨🇱 whole pesos in thousands, no small coins ($2.500).
 
+### Decisions made while building (Phase 11)
+
+- **Food:** where the everyday word differs, the card has a `text` per variant and the
+  🌎 Same thing, different words category (patata / papa, fresa / frutilla, melocotón / durazno,
+  aguacate / palta, judías / frijoles / porotos, zumo / jugo, maíz / elote / choclo…). Doubts are
+  noted where the choice for a variant is uncertain (Cuban words for 🌴, which word to show for 🏔,
+  pepper names, steak doneness).
+- **National dishes** are `onlyIn` their region, so they appear only when that variant is turned on:
+  🇪🇸 paella, tortilla, gazpacho; 🇲🇽 tacos, mole, pozole, guacamole; 🌴 ropa vieja, tostones,
+  mofongo; 🏔 ceviche, arepa (also 🌴), ajiaco, bandeja paisa; 🧉 asado (also 🇨🇱), dulce de leche,
+  milanesa, chimichurri; 🇨🇱 pastel de choclo, empanada de pino, completo, cazuela. Drinks follow the
+  same rule (mate 🧉, horchata 🇪🇸 🇲🇽).
+- **Colors:** regional words as variant texts: celeste (light blue, 🧉 🇨🇱), morado / violeta,
+  marrón / café / carmelita (🌴).
+
 ---
 
 ## 5. 🗣 Reading section

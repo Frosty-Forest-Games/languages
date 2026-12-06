@@ -189,3 +189,7 @@ For audio, regional phrases use a voice with the matching accent where available
   the dreich card notes this).
 - **Doubts** go in a `doubt` field, as in the other languages (purlicue, susurrus, sonder, choil,
   dreich).
+- **Phase 11 phrase decks:** Slang (marked UK / US / Gen Z in `notes`), Proverbs (with the Russian
+  equivalent proverb in `ru` where one exists), Euphemisms (including British understatement:
+  "quite good", "I'll bear it in mind") and Old-fashioned (archaic and jokey words: ere, forsooth,
+  toodle-pip).

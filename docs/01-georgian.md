@@ -175,6 +175,11 @@ Georgian counts in **twenties** (vigesimal):
 Supra, tamada, toasts (გაუმარჯოს!), holidays (Giorgoba, Easter, New Year), saints, churches,
 wine words (qvevri), polyphonic singing, and similar.
 
+### 🍽 Food and 🌈 Colors (Phase 11)
+Food cards: fruit, vegetables, basics, meat and fish, drinks, and national dishes (khachapuri,
+khinkali, mtsvadi, churchkhela, lobiani, pkhali, satsivi, tqemali, chakapuli, mchadi, badrijani
+with walnuts). Lobio is both a vegetable (beans) and a dish. Colors and shapes: 23 cards.
+
 ---
 
 ## 4. Phrases: Learn First examples
