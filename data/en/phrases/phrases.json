@@ -1,27 +1,11 @@
 [
   {
-    "id": "bite-the-bullet",
-    "text": "bite the bullet",
-    "pos": "idiom",
-    "ipa": {
-      "uk": "/ˌbaɪt ðə ˈbʊlɪt/"
-    },
-    "definition": "To make yourself do something unpleasant or difficult that can't be avoided.",
-    "ru": "стиснуть зубы и сделать",
-    "example": "I finally bit the bullet and booked the dentist.",
-    "origin": "Often said to come from soldiers biting a bullet during surgery without anaesthetic, though that story isn't certain.",
-    "categories": [
-      "idioms"
-    ],
-    "audio": "audio/en/phrases/bite-the-bullet.mp3",
-    "verified": false
-  },
-  {
     "id": "fair-enough",
     "text": "fair enough",
     "pos": "phrase",
     "ipa": {
-      "uk": "/ˌfeər ɪˈnʌf/"
+      "uk": "/ˌfɛər ɪˈnʌf/",
+      "us": "/ˌfɛr ɪˈnʌf/"
     },
     "definition": "Said to accept that what someone said is reasonable, even if you don't fully agree.",
     "ru": "справедливо; ну, понятно",
@@ -34,29 +18,11 @@
     "verified": false
   },
   {
-    "id": "peter-out",
-    "text": "peter out",
-    "pos": "phrasal verb",
-    "ipa": {
-      "uk": "/ˌpiːtər ˈaʊt/",
-      "us": "/ˌpiːtər ˈaʊt/"
-    },
-    "definition": "To gradually become smaller, weaker or less until it stops.",
-    "ru": "сойти на нет, иссякнуть",
-    "example": "The path petered out at the edge of the forest.",
-    "notes": "Neutral register. Used for paths, conversations, enthusiasm, supplies.",
-    "categories": [
-      "phrasal-verbs"
-    ],
-    "audio": "audio/en/phrases/peter-out.mp3",
-    "verified": false
-  },
-  {
     "id": "bless-your-heart",
     "text": "bless your heart",
     "pos": "phrase",
     "ipa": {
-      "us": "/ˈblɛs jɚ ˈhɑɹt/"
+      "us": "/ˌblɛs jər ˈhɑːrt/"
     },
     "definition": "Literally a kind expression of sympathy, but often used sarcastically to mean 'you poor fool' or to soften criticism.",
     "ru": "«ну ты даёшь», «бедняжка» (часто с сарказмом)",
@@ -75,7 +41,7 @@
     "pos": "phrase",
     "ipa": {
       "uk": "/pə maɪ ˌlɑːst ˈiːmeɪl/",
-      "us": "/pɚ maɪ ˌlæst ˈiːmeɪl/"
+      "us": "/pər maɪ ˌlæst ˈiːmeɪl/"
     },
     "definition": "A polite-looking office phrase that really means 'I already told you this. Read your email.'",
     "ru": "«как я уже писал» (с раздражением)",
