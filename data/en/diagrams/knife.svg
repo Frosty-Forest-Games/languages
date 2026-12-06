@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 30 400 76" role="img">
+  <!-- A fixed-blade knife, point to the right. Every part a card can show has data-part. -->
+  <defs>
+    <path id="knife-blade" d="M166,46 L330,46 Q360,48 384,62 C360,76 320,82 290,82 L198,82 A6,6 0 0 0 186,82 L166,82 Z"/>
+    <clipPath id="knife-clip-ricasso"><rect x="166" y="30" width="20" height="70"/></clipPath>
+    <clipPath id="knife-clip-tip"><rect x="350" y="30" width="50" height="70"/></clipPath>
+  </defs>
+  <use href="#knife-blade" data-part="blade"/>
+  <path data-part="bevel" d="M200,70 L290,70 C318,70 352,66 379,60 L384,62 C360,76 320,82 290,82 L198,82 Z"/>
+  <rect data-part="fuller" x="205" y="54" width="90" height="6" rx="3"/>
+  <path data-part="handle" d="M150,50 L30,50 Q22,50 22,58 L22,72 Q22,80 30,80 L150,80 Z"/>
+  <rect data-part="tang" class="dashed" x="30" y="59" width="120" height="12"/>
+  <g data-part="rivets"><circle cx="55" cy="65" r="3.5"/><circle cx="90" cy="65" r="3.5"/><circle cx="125" cy="65" r="3.5"/></g>
+  <path data-part="pommel" d="M22,51 Q8,52 8,65 Q8,78 22,79 Z"/>
+  <rect data-part="bolster" x="150" y="44" width="16" height="40" rx="2"/>
+  <path data-part="guard" d="M150,84 L166,84 L163,97 Q158,101 153,97 Z"/>
+  <path data-part="spine" class="line" d="M166,46 L330,46"/>
+  <path data-part="edge" class="line" d="M198,82 L290,82 C320,82 360,76 384,62"/>
+  <use href="#knife-blade" data-part="ricasso" class="zone" clip-path="url(#knife-clip-ricasso)"/>
+  <use href="#knife-blade" data-part="tip" class="zone" clip-path="url(#knife-clip-tip)"/>
+  <path data-part="belly" class="line zone" d="M358.8,72.5 C345,78 315,82 290,82"/>
+  <path data-part="heel" class="line zone" d="M198,82 L218,82"/>
+  <path data-part="choil" class="line zone" d="M198,82 A6,6 0 0 0 186,82"/>
+  <circle data-part="point" class="dot zone" cx="384" cy="62" r="3"/>
+</svg>

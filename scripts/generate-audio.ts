@@ -2,7 +2,8 @@
 //
 // Reads every card file, works out what each audio file should say and in which voice, and asks a
 // text-to-speech service for the files that are missing or whose text has changed. Each item gets
-// two files: <name>.mp3 (female voice, the default) and <name>.male.mp3 (male voice).
+// two files: <name>.mp3 (female voice, the default) and <name>.male.mp3 (male voice). English words
+// also get one pair per extra accent: <name>.us.mp3, <name>.us.male.mp3, and so on.
 //
 //   npm run audio                  make what's missing or changed
 //   npm run audio -- --dry         only list what would be made, and how many characters that is
@@ -87,20 +88,33 @@ function collectJobs(): { jobs: Job[]; warnings: string[] } {
     if (ONLY_LANG && lang !== ONLY_LANG) continue;
     const config = JSON.parse(readFileSync(join(DATA, lang, 'config.json'), 'utf8')) as {
       cardKind: string; voices: Record<string, Voices>; variants?: { code: string; voices: Voices }[];
+      regionVoices?: Record<string, Voices | string>;
     };
     const accents = Object.keys(config.voices);
+    // English regions without an accent of their own in Settings (Canada, Scotland…): their voice, or
+    // the name of an accent whose voice they borrow.
+    const regionVoice = (r: string): Voices | undefined => {
+      const v = config.voices[r] ?? config.regionVoices?.[r];
+      return typeof v === 'string' ? config.voices[v] : v;
+    };
     for (const section of readdirSync(join(DATA, lang)).filter((d) => statSync(join(DATA, lang, d)).isDirectory()).sort()) {
       for (const file of readdirSync(join(DATA, lang, section)).filter((f) => f.endsWith('.json')).sort()) {
         const cards = JSON.parse(readFileSync(join(DATA, lang, section, file), 'utf8')) as Raw[];
         for (const c of cards) {
           const where = `${lang}/${section}/${file} "${c.id}"`;
-          // English: the card's region picks the accent; otherwise the first one listed.
-          const voices = config.cardKind === 'english'
-            ? config.voices[String(c.region ?? '')] ?? config.voices[accents[0]]
+          // English: the card's region picks the voice; otherwise the first accent listed, and every
+          // other accent gets its own copy (x.us.mp3, x.au.mp3…) for the accent chosen in Settings.
+          const english = config.cardKind === 'english';
+          const voices = english
+            ? (c.region ? regionVoice(String(c.region)) : config.voices[accents[0]])
             : config.voices.default;
           const say = (o: Raw) => (o.say ?? o.text) as string | undefined;
           if ('letter' in c) add(c.audio, c.say, voices, where);
-          else if (typeof c.audio === 'string') add(c.audio, say(c), voices, where);
+          else if (typeof c.audio === 'string') {
+            add(c.audio, say(c), voices, where);
+            if (english && !c.region)
+              for (const a of accents.slice(1)) add(c.audio.replace(/\.mp3$/, `.${a}.mp3`), say(c), config.voices[a], `${where} (${a})`);
+          }
           else if (c.audio && typeof c.audio === 'object') {
             // Spanish: one file per variant, in that variant's voice and wording.
             const vars = (c.variants ?? {}) as Record<string, Raw>;

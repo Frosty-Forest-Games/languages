@@ -6,6 +6,7 @@ import { mainVariantFor, resolveExample, resolveWord, sameWord, shownVariantsFor
 import { parseRich } from '../rich';
 import { audioButton } from './audio';
 import { audioUrl } from '../data';
+import { diagramView } from '../diagrams';
 import { h, type Child } from './dom';
 
 export interface CardCtx {
@@ -248,7 +249,8 @@ function englishFull(card: EnglishCard): HTMLElement {
         ipa.uk && chip('UK', ipa.uk, 'ipa'),
         ipa.us && ipa.us !== ipa.uk && chip('US', ipa.us, 'ipa')),
       h('p', { class: 'definition' }, card.definition),
-      h('div', { class: 'meaning' }, h('div', { class: 'ru', lang: 'ru' }, card.ru))),
+      h('div', { class: 'meaning' }, h('div', { class: 'ru', lang: 'ru' }, card.ru)),
+      card.diagram && diagramView(card.lang, card.diagram.deck, card.diagram.highlight, `Diagram: ${card.text}`)),
     examples.length > 0 && detail('Example', examples.map((e) => h('p', { class: 'example' }, e))),
     card.notes && detail('Notes', h('p', null, card.notes)),
     card.origin && detail('Origin', h('p', null, card.origin)),

@@ -2,7 +2,8 @@
 import type { Card, CategoryDef, LangCode, LangConfig, SectionConfig, SectionId } from './types';
 import sharedCategories from '../data/_shared/categories.json';
 import { PRACTICE_DECK, practiceCards, type NumberParts } from './numbers';
-import { getGeneral } from './storage';
+import { getGeneral, getLangSettings } from './storage';
+import { loadDiagrams } from './diagrams';
 
 // Configs are small and needed at start-up (language switcher), so they load right away.
 const configFiles = import.meta.glob<LangConfig>('../data/*/config.json', { eager: true, import: 'default' });
@@ -99,6 +100,7 @@ export function loadLanguage(code: LangCode): Promise<LangData> {
         })),
       );
       const parts = numberPartFiles[`${prefix}number-parts.json`];
+      await loadDiagrams(code);
       return buildLangData(configs[code], files, parts ? await parts() : undefined);
     })();
     loaded.set(code, p);
@@ -109,14 +111,23 @@ export function loadLanguage(code: LangCode): Promise<LangData> {
 /**
  * URL of an audio file, or undefined when the file doesn't exist (then the button is hidden).
  * The data names the female-voice file (x.mp3); with the male voice chosen in Settings, x.male.mp3
- * is played when it exists.
+ * is played when it exists. English: with another accent chosen (US, AU, IE), x.us.mp3 is played
+ * when it exists (regional phrases have only their own region's voice).
  */
 export function audioUrl(path: string | undefined): string | undefined {
   if (!path) return undefined;
   const file = `../${path.replace(/^\/+/, '')}`;
-  if (getGeneral().voice === 'male') {
-    const male = audioFiles[file.replace(/\.mp3$/, '.male.mp3')];
-    if (male) return male;
+  const male = getGeneral().voice === 'male';
+  const tries: string[] = [];
+  const accent = file.startsWith('../audio/en/') ? getLangSettings('en').accent : undefined;
+  const firstAccent = configs.en ? Object.keys(configs.en.voices)[0] : undefined;
+  if (accent && accent !== firstAccent) {
+    const a = file.replace(/\.mp3$/, `.${accent}.mp3`);
+    if (male) tries.push(a.replace(/\.mp3$/, '.male.mp3'));
+    tries.push(a);
   }
-  return audioFiles[file];
+  if (male) tries.push(file.replace(/\.mp3$/, '.male.mp3'));
+  tries.push(file);
+  for (const t of tries) if (audioFiles[t]) return audioFiles[t];
+  return undefined;
 }

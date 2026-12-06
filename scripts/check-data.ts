@@ -55,15 +55,33 @@ function checkNotes(at: string, lang: string, obj: Record<string, unknown>): voi
   for (const e of (obj.exceptions as unknown[] | undefined) ?? []) checkNote(at, lang, e, 'exceptions');
 }
 
+// ---------- Diagrams (English): data/<lang>/diagrams/<deck>.svg, parts marked data-part="…" ----------
+const diagramCache = new Map<string, Set<string> | null>();
+function diagramParts(lang: string, deck: string): Set<string> | null {
+  const key = `${lang}/${deck}`;
+  if (!diagramCache.has(key)) {
+    let parts: Set<string> | null = null;
+    try {
+      const svg = readFileSync(join(ROOT, lang, 'diagrams', `${deck}.svg`), 'utf8');
+      parts = new Set([...svg.matchAll(/data-part="([^"]+)"/g)].map((m) => m[1]));
+    } catch { /* no drawing */ }
+    diagramCache.set(key, parts);
+  }
+  return diagramCache.get(key)!;
+}
+
 let total = 0;
 let unverified = 0;
 
 for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSync(join(ROOT, d)).isDirectory())) {
   const config = JSON.parse(readFileSync(join(ROOT, lang, 'config.json'), 'utf8')) as {
     code: string; cardKind: string; sections: Section[]; variants?: { code: string }[];
+    voices?: Record<string, unknown>; regionVoices?: Record<string, unknown>;
   };
   if (config.code !== lang) warn(`${lang}/config.json`, `code "${config.code}" doesn't match the folder name`);
   const variantCodes = new Set((config.variants ?? []).map((v) => v.code));
+  // English regions: the accents in "voices" plus the extra voices in "regionVoices".
+  const regionCodes = new Set([...Object.keys(config.voices ?? {}), ...Object.keys(config.regionVoices ?? {})].filter((r) => r !== 'default'));
   const ids = new Map<string, string>();
   // Number words written on cards ("37" → ოცდაჩვიდმეტი), to compare with what Number practice builds.
   const numberWords: { at: string; n: number; text: string; soundRu: string; variants?: Record<string, { soundRu?: string }> }[] = [];
@@ -126,7 +144,16 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         }
 
         const need = (fields: string[]) => { for (const f of fields) if (c[f] === undefined || c[f] === '') warn(at, `missing "${f}"`); };
-        if (config.cardKind === 'english') need(['text', 'pos', 'ipa', 'definition', 'ru']);
+        if (config.cardKind === 'english') {
+          need(['text', 'pos', 'ipa', 'definition', 'ru']);
+          const d = c.diagram as { deck?: string; highlight?: string } | undefined;
+          if (d) {
+            const parts = diagramParts(lang, String(d.deck));
+            if (!parts) warn(at, `diagram "${d.deck}" has no drawing: add data/${lang}/diagrams/${d.deck}.svg`);
+            else if (!d.highlight || !parts.has(d.highlight)) warn(at, `diagram "${d.deck}" has no part data-part="${d.highlight}" to highlight`);
+          }
+          if (c.region !== undefined && !regionCodes.has(String(c.region))) warn(at, `unknown region "${c.region}"`);
+        }
         else if ('letter' in c) need(['letter', 'name', 'ipa', 'soundEn', 'soundRu', 'examples']);
         else if ('rule' in c) need(['title', 'rule', 'examples']);
         else {

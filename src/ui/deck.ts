@@ -12,6 +12,7 @@ import { buzz, h, sheet, toast, type Child } from './dom';
 import type { Screen } from './home';
 import { glyphFor } from '../georgian';
 import { variantPicker } from './settings';
+import { diagramView } from '../diagrams';
 import { icon } from './icons';
 
 function progress(done: number, total: number, label: string): HTMLElement {
@@ -288,6 +289,9 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     const p = q.prompt;
     if (p.kind === 'audio') {
       return h('div', { class: 'prompt' }, h('p', { class: 'hint' }, p.hint), h('button', { class: 'big-audio', 'aria-label': 'Play again', onclick: () => playUrl(p.src) }, icon('audio', 40)));
+    }
+    if (p.kind === 'diagram') {
+      return h('div', { class: 'prompt' }, h('p', { class: 'hint' }, p.hint), diagramView(p.lang, p.deck, p.highlight, 'Which part is highlighted?'));
     }
     if (p.kind === 'glyph') {
       return h('div', { class: 'prompt' }, h('p', { class: 'hint' }, p.hint), h('div', { class: 'glyph-hero' }, h('span', { class: `glyph form-${p.form}`, lang: 'ka' }, glyphFor(p.letter, p.form))));

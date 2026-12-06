@@ -4,7 +4,10 @@
   "nativeName": "English",
   "flag": "🇬🇧",
   "motif": "&",
-  "accent": { "light": "#12756a", "dark": "#6fd6c6" },
+  "accent": {
+    "light": "#12756a",
+    "dark": "#6fd6c6"
+  },
   "textScale": 1,
   "cardKind": "english",
   "sections": [
@@ -577,5 +580,21 @@
       "female": "en-IE-EmilyNeural",
       "male": "en-IE-ConnorNeural"
     }
+  },
+  "regionVoices": {
+    "ca": {
+      "female": "en-CA-ClaraNeural",
+      "male": "en-CA-LiamNeural"
+    },
+    "nz": {
+      "female": "en-NZ-MollyNeural",
+      "male": "en-NZ-MitchellNeural"
+    },
+    "za": {
+      "female": "en-ZA-LeahNeural",
+      "male": "en-ZA-LukeNeural"
+    },
+    "us-south": "us",
+    "scot": "uk"
   }
 }

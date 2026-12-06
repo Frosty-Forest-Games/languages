@@ -157,7 +157,7 @@ describe('quiz', () => {
 
   it('lists question types per language', () => {
     expect(quizTypesFor(configs.ka)).toContain('same-letter');
-    expect(quizTypesFor(configs.en)).toEqual(['definition-word', 'word-definition']);
+    expect(quizTypesFor(configs.en)).toEqual(['definition-word', 'word-definition', 'diagram-part']);
     expect(quizTypesFor(configs.es)).toContain('variant-word');
     expect(quizTypesFor(configs.fr)).not.toContain('variant-word');
   });

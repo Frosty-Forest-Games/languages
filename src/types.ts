@@ -72,6 +72,8 @@ export interface LangConfig {
   sections: SectionConfig[];
   /** Azure voices. Key "default", or accents for English (uk, us, au, ie…). */
   voices: Record<string, Voices>;
+  /** English regions that aren't accents in Settings (ca, nz, za, scot…): their own voices, or the accent they borrow. */
+  regionVoices?: Record<string, Voices | string>;
   variants?: VariantDef[];
   defaultVariants?: { show: string[]; main: string };
 }

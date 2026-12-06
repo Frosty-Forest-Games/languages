@@ -5,6 +5,7 @@ import type { VariantChoice } from './storage';
 import { formsOf, glyphFor, type LetterForm } from './georgian';
 import { pick, shuffle } from './random';
 import { resolveExample, resolveWord, mainVariantFor, shownVariantsFor } from './variants';
+import { hasDiagram } from './diagrams';
 
 export type QuizType =
   | 'text-meaning'
@@ -20,7 +21,8 @@ export type QuizType =
   | 'listen-spelling'
   | 'reading-variant'
   | 'definition-word'
-  | 'word-definition';
+  | 'word-definition'
+  | 'diagram-part';
 
 export const QUIZ_TYPES: Record<QuizType, { label: string; kind: Card['kind']; variantsOnly?: boolean }> = {
   'text-meaning': { label: 'Word → pick the meaning', kind: 'word' },
@@ -37,6 +39,7 @@ export const QUIZ_TYPES: Record<QuizType, { label: string; kind: Card['kind']; v
   'reading-variant': { label: '🌎 🔊 Reading: "Which variant is this?"', kind: 'reading', variantsOnly: true },
   'definition-word': { label: 'Definition → pick the word', kind: 'english' },
   'word-definition': { label: 'Word → pick the definition', kind: 'english' },
+  'diagram-part': { label: 'Diagram: highlighted part → pick its name', kind: 'english' },
 };
 
 /** The question types that make sense for a language (shown in Settings). */
@@ -56,7 +59,8 @@ export function quizTypesFor(config: LangConfig): QuizType[] {
 export type Prompt =
   | { kind: 'text'; text: string; target: boolean; hint: string; sub?: string }
   | { kind: 'audio'; src: string; hint: string }
-  | { kind: 'glyph'; letter: string; form: LetterForm; hint: string };
+  | { kind: 'glyph'; letter: string; form: LetterForm; hint: string }
+  | { kind: 'diagram'; lang: string; deck: string; highlight: string; hint: string };
 
 export interface Option {
   label: string;
@@ -327,6 +331,13 @@ function englishQuestion(card: EnglishCard, type: QuizType, env: QuizEnv): Quest
     case 'word-definition': {
       const wrong = distractors(card, env, (c) => (c.kind === 'english' ? { label: c.definition, reveal: c.text } : undefined), card.definition);
       return build(card, type, { kind: 'text', text: card.text, target: false, hint: 'What does it mean?' }, { label: card.definition }, wrong, env);
+    }
+    case 'diagram-part': {
+      // Other parts of the same drawing make the best wrong answers.
+      const d = card.diagram;
+      if (!d || !hasDiagram(card.lang, d.deck)) return null;
+      const wrong = distractors(card, env, (c) => (c.kind === 'english' && c.diagram?.deck === d.deck ? { label: c.text, reveal: c.definition } : undefined), card.text);
+      return build(card, type, { kind: 'diagram', lang: card.lang, deck: d.deck, highlight: d.highlight, hint: 'Which part is highlighted?' }, { label: card.text, reveal: card.definition }, wrong, env);
     }
     default:
       return null;

@@ -855,3 +855,14 @@ select {
 .archive-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .archive-sub { color: var(--muted); font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .archive-where { font-size: 0.75rem; color: var(--faint); }
+
+/* ---------- Diagrams (English specialist decks) ---------- */
+.diagram { margin: 10px 0 0; width: 100%; max-width: 460px; color: var(--muted); }
+.diagram svg { display: block; width: 100%; height: auto; overflow: visible; }
+.diagram [data-part] { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.diagram .zone { stroke: none; }
+.diagram .dashed { stroke-dasharray: 4 3; }
+.diagram [data-part].hl { fill: color-mix(in oklab, var(--accent) 38%, transparent); stroke: var(--accent); stroke-width: 2.6; }
+.diagram .line.hl, .diagram .dot.hl { fill: none; stroke-width: 5; }
+.diagram .dot.hl { fill: var(--accent); }
+.prompt .diagram { max-width: 520px; margin: 18px auto 0; }
