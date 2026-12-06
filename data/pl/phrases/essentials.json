@@ -46,13 +46,12 @@
     "ipa": "/ɲɛ rɔˈzumjɛm/",
     "soundEn": "nyeh roh-ZOO-myem",
     "soundRu": "нье ро-зу́-мьем",
-    "context": "Чтобы сказать «я понимаю» — {{rozumiem|ро-зу́-мьем|понимаю}}.",
     "breakdown": [
       {
         "text": "nie",
         "soundRu": "нье",
-        "en": "not",
-        "ru": "не"
+        "en": "not / no",
+        "ru": "не / нет"
       },
       {
         "text": "rozumiem",
@@ -79,12 +78,12 @@
     "ipa": "/pɔˈprɔʂɛ raˈxunɛk/",
     "soundEn": "poh-PROH-sheh rah-KHOO-nek",
     "soundRu": "по-про́-шэ ра-ху́-нэк",
-    "context": "{{Poproszę|по-про́-шэ|дайте, пожалуйста}} — вежливое «я бы хотел(а), дайте, пожалуйста». Так же заказывают: {{poproszę kawę|по-про́-шэ ка́-вэ|кофе, пожалуйста}}.",
+    "context": "{{Poproszę|по-про́-шэ|дайте, пожалуйста}} — вежливое «дайте, пожалуйста». Так же заказывают: {{poproszę kawę|по-про́-шэ ка́-вэ|кофе, пожалуйста}}.",
     "breakdown": [
       {
         "text": "poproszę",
         "soundRu": "по-про́-шэ",
-        "en": "I'd like / please give me",
+        "en": "I'd like",
         "ru": "дайте, пожалуйста"
       },
       {
@@ -112,7 +111,7 @@
     "ipa": "/ɡd͡ʑɛ jɛst/",
     "soundEn": "gjeh yest",
     "soundRu": "гдже ест",
-    "context": "Добавьте нужное слово: {{Gdzie jest toaleta?|гдже ест то-а-ле́-та|где туалет?}}",
+    "context": "Добавьте нужное слово: {{Gdzie jest dworzec?|гдже ест дво́-жэц|где вокзал?}}",
     "breakdown": [
       {
         "text": "gdzie",
@@ -124,7 +123,7 @@
         "text": "jest",
         "soundRu": "ест",
         "en": "is",
-        "ru": "есть, находится"
+        "ru": "есть"
       }
     ],
     "categories": [
@@ -135,6 +134,1406 @@
       "order": 4
     },
     "audio": "audio/pl/phrases/gdzie-jest.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-mowi-pan-po-angielsku",
+    "text": "Czy mówi pan po angielsku?",
+    "en": "Do you speak English? (to a man)",
+    "ru": "Вы говорите по-английски? (мужчине)",
+    "ipa": "/t͡ʂɨ ˈmuvi pan pɔ anˈɡjɛlsku/",
+    "soundEn": "chih MOO-vee pahn poh ahn-GYEL-skoo",
+    "soundRu": "чы му́-ви пан по ан-гье́л-ску",
+    "context": "Женщине: {{Czy mówi pani po angielsku?|чы му́-ви па́-ни по ан-гье́л-ску|вы говорите по-английски?}} Глагол — в третьем лице, как «говорит ли пан».",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли"
+      },
+      {
+        "text": "mówi",
+        "soundRu": "му́-ви",
+        "en": "speaks",
+        "ru": "говорит"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "po angielsku",
+        "soundRu": "по ан-гье́л-ску",
+        "en": "in English",
+        "ru": "по-английски"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 5
+    },
+    "audio": "audio/pl/phrases/czy-mowi-pan-po-angielsku.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-mowi-pani-po-rosyjsku",
+    "text": "Czy mówi pani po rosyjsku?",
+    "en": "Do you speak Russian? (to a woman)",
+    "ru": "Вы говорите по-русски? (женщине)",
+    "ipa": "/t͡ʂɨ ˈmuvi ˈpaɲi pɔ rɔˈsɨjsku/",
+    "soundEn": "chih MOO-vee PAH-nee poh roh-SIY-skoo",
+    "soundRu": "чы му́-ви па́-ни по ро-сы́й-ску",
+    "context": "Мужчине: {{Czy mówi pan po rosyjsku?|чы му́-ви пан по ро-сы́й-ску|вы говорите по-русски?}} Многие поляки старшего поколения учили русский в школе.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли"
+      },
+      {
+        "text": "mówi",
+        "soundRu": "му́-ви",
+        "en": "speaks",
+        "ru": "говорит"
+      },
+      {
+        "text": "pani",
+        "soundRu": "па́-ни",
+        "en": "you (to a woman)",
+        "ru": "вы (женщине)"
+      },
+      {
+        "text": "po rosyjsku",
+        "soundRu": "по ро-сы́й-ску",
+        "en": "in Russian",
+        "ru": "по-русски"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 6
+    },
+    "audio": "audio/pl/phrases/czy-mowi-pani-po-rosyjsku.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-mowic-wolniej",
+    "text": "Proszę mówić wolniej",
+    "en": "Please speak more slowly",
+    "ru": "Говорите, пожалуйста, медленнее",
+    "ipa": "/ˈprɔʂɛ ˈmuvit͡ɕ ˈvɔlɲɛj/",
+    "soundEn": "PROH-sheh MOO-veech VOHL-nyay",
+    "soundRu": "про́-шэ му́-вичь во́л-ньей",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "mówić",
+        "soundRu": "му́-вичь",
+        "en": "to speak",
+        "ru": "говорить"
+      },
+      {
+        "text": "wolniej",
+        "soundRu": "во́л-ньей",
+        "en": "more slowly",
+        "ru": "медленнее"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 7
+    },
+    "audio": "audio/pl/phrases/prosze-mowic-wolniej.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-powtorzyc",
+    "text": "Proszę powtórzyć",
+    "en": "Please repeat",
+    "ru": "Повторите, пожалуйста",
+    "ipa": "/ˈprɔʂɛ pɔfˈtuʐɨt͡ɕ/",
+    "soundEn": "PROH-sheh pohf-TOO-zhich",
+    "soundRu": "про́-шэ по-фту́-жычь",
+    "context": "{{w|в}} перед {{t|т}} звучит как «ф».",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "powtórzyć",
+        "soundRu": "по-фту́-жычь",
+        "en": "to repeat",
+        "ru": "повторить"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 8
+    },
+    "audio": "audio/pl/phrases/prosze-powtorzyc.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-moge-zaplacic-karta",
+    "text": "Czy mogę zapłacić kartą?",
+    "en": "Can I pay by card?",
+    "ru": "Можно заплатить картой?",
+    "ipa": "/t͡ʂɨ ˈmɔɡɛ zaˈpwat͡ɕit͡ɕ ˈkartɔ̃/",
+    "soundEn": "chih MOH-geh zah-PWAH-cheech KAHR-tohn",
+    "soundRu": "чы мо́-гэ за-пу̯а́-чичь ка́р-тон",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли"
+      },
+      {
+        "text": "mogę",
+        "soundRu": "мо́-гэ",
+        "en": "I can",
+        "ru": "могу"
+      },
+      {
+        "text": "zapłacić",
+        "soundRu": "за-пу̯а́-чичь",
+        "en": "to pay",
+        "ru": "заплатить"
+      },
+      {
+        "text": "kartą",
+        "soundRu": "ка́р-тон",
+        "en": "by card",
+        "ru": "картой"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 9
+    },
+    "audio": "audio/pl/phrases/czy-moge-zaplacic-karta.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-jest-toaleta",
+    "text": "Gdzie jest toaleta?",
+    "en": "Where is the toilet?",
+    "ru": "Где туалет?",
+    "ipa": "/ɡd͡ʑɛ jɛst tɔaˈlɛta/",
+    "soundEn": "gjeh yest toh-ah-LEH-tah",
+    "soundRu": "гдже ест то-а-ле́-та",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "toaleta",
+        "soundRu": "то-а-ле́-та",
+        "en": "toilet",
+        "ru": "туалет"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 10
+    },
+    "audio": "audio/pl/phrases/gdzie-jest-toaleta.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-to",
+    "text": "Poproszę to",
+    "en": "I'd like this",
+    "ru": "Дайте вот это",
+    "ipa": "/pɔˈprɔʂɛ tɔ/",
+    "soundEn": "poh-PROH-sheh toh",
+    "soundRu": "по-про́-шэ то",
+    "context": "Удобно в магазине и кафе: покажите и скажите.",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like",
+        "ru": "дайте, пожалуйста"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 11
+    },
+    "audio": "audio/pl/phrases/poprosze-to.mp3",
+    "verified": false
+  },
+  {
+    "id": "co-to-jest",
+    "text": "Co to jest?",
+    "en": "What is this?",
+    "ru": "Что это?",
+    "ipa": "/t͡sɔ tɔ jɛst/",
+    "soundEn": "tsoh toh yest",
+    "soundRu": "цо то ест",
+    "breakdown": [
+      {
+        "text": "co",
+        "soundRu": "цо",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 12
+    },
+    "audio": "audio/pl/phrases/co-to-jest.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-wiem",
+    "text": "Nie wiem",
+    "en": "I don't know",
+    "ru": "Я не знаю",
+    "ipa": "/ˈɲɛ vjɛm/",
+    "soundEn": "nyeh vyem",
+    "soundRu": "нье вьем",
+    "breakdown": [
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not / no",
+        "ru": "не / нет"
+      },
+      {
+        "text": "wiem",
+        "soundRu": "вьем",
+        "en": "I know",
+        "ru": "знаю"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 13
+    },
+    "audio": "audio/pl/phrases/nie-wiem.mp3",
+    "verified": false
+  },
+  {
+    "id": "jasne",
+    "text": "Jasne",
+    "en": "Sure / Got it",
+    "ru": "Конечно / Понятно",
+    "ipa": "/ˈjasnɛ/",
+    "soundEn": "YAHS-neh",
+    "soundRu": "я́с-нэ",
+    "context": "Дословно «ясно». Согласие и «понял».",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 14
+    },
+    "audio": "audio/pl/phrases/jasne.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-mowie-po-polsku",
+    "text": "Nie mówię po polsku",
+    "en": "I don't speak Polish",
+    "ru": "Я не говорю по-польски",
+    "ipa": "/ɲɛ ˈmuvjɛ pɔ ˈpɔlsku/",
+    "soundEn": "nyeh MOO-vyeh poh POHL-skoo",
+    "soundRu": "нье му́-вье по по́л-ску",
+    "breakdown": [
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not / no",
+        "ru": "не / нет"
+      },
+      {
+        "text": "mówię",
+        "soundRu": "му́-вье",
+        "en": "I speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "po polsku",
+        "soundRu": "по по́л-ску",
+        "en": "in Polish",
+        "ru": "по-польски"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 15
+    },
+    "audio": "audio/pl/phrases/nie-mowie-po-polsku.mp3",
+    "verified": false
+  },
+  {
+    "id": "mowie-troche-po-polsku",
+    "text": "Mówię trochę po polsku",
+    "en": "I speak a little Polish",
+    "ru": "Я немного говорю по-польски",
+    "ipa": "/ˈmuvjɛ ˈtrɔxɛ pɔ ˈpɔlsku/",
+    "soundEn": "MOO-vyeh TROH-kheh poh POHL-skoo",
+    "soundRu": "му́-вье тро́-хэ по по́л-ску",
+    "breakdown": [
+      {
+        "text": "mówię",
+        "soundRu": "му́-вье",
+        "en": "I speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "trochę",
+        "soundRu": "тро́-хэ",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "po polsku",
+        "soundRu": "по по́л-ску",
+        "en": "in Polish",
+        "ru": "по-польски"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 16
+    },
+    "audio": "audio/pl/phrases/mowie-troche-po-polsku.mp3",
+    "verified": false
+  },
+  {
+    "id": "jak-sie-masz",
+    "text": "Jak się masz?",
+    "en": "How are you? (informal)",
+    "ru": "Как дела? (на «ты»)",
+    "ipa": "/jak ɕɛ maʂ/",
+    "soundEn": "yahk sheh mahsh",
+    "soundRu": "як сье маш",
+    "context": "Вежливо: {{Jak się pan ma?|як сье пан ма|как поживаете?}} (мужчине), {{Jak się pani ma?|як сье па́-ни ма|как поживаете?}} (женщине).",
+    "breakdown": [
+      {
+        "text": "jak",
+        "soundRu": "як",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "się",
+        "soundRu": "сье",
+        "en": "(oneself)",
+        "ru": "-ся"
+      },
+      {
+        "text": "masz",
+        "soundRu": "маш",
+        "en": "you have",
+        "ru": "имеешь"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 17
+    },
+    "audio": "audio/pl/phrases/jak-sie-masz.mp3",
+    "verified": false
+  },
+  {
+    "id": "dobrze-dziekuje",
+    "text": "Dobrze, dziękuję",
+    "en": "Fine, thanks",
+    "ru": "Хорошо, спасибо",
+    "ipa": "/ˈdɔbʐɛ d͡ʑɛ̃ˈkujɛ/",
+    "soundEn": "DOHB-zheh, jen-KOO-yeh",
+    "soundRu": "до́б-жэ, джен-ку́-е",
+    "breakdown": [
+      {
+        "text": "dobrze",
+        "soundRu": "до́б-жэ",
+        "en": "well",
+        "ru": "хорошо"
+      },
+      {
+        "text": "dziękuję",
+        "soundRu": "джен-ку́-е",
+        "en": "thank you",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 18
+    },
+    "audio": "audio/pl/phrases/dobrze-dziekuje.mp3",
+    "verified": false
+  },
+  {
+    "id": "jak-masz-na-imie",
+    "text": "Jak masz na imię?",
+    "en": "What's your name? (informal)",
+    "ru": "Как тебя зовут?",
+    "ipa": "/jak maʂ na ˈimjɛ/",
+    "soundEn": "yahk mahsh nah EE-myeh",
+    "soundRu": "як маш на и́-мье",
+    "context": "Дословно «как имеешь на имя». Вежливо: {{Jak pan ma na imię?|як пан ма на и́-мье|как вас зовут?}}",
+    "breakdown": [
+      {
+        "text": "jak",
+        "soundRu": "як",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "masz",
+        "soundRu": "маш",
+        "en": "you have",
+        "ru": "имеешь"
+      },
+      {
+        "text": "na",
+        "soundRu": "на",
+        "en": "as",
+        "ru": "на"
+      },
+      {
+        "text": "imię",
+        "soundRu": "и́-мье",
+        "en": "name",
+        "ru": "имя"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 19
+    },
+    "audio": "audio/pl/phrases/jak-masz-na-imie.mp3",
+    "verified": false
+  },
+  {
+    "id": "mam-na-imie",
+    "text": "Mam na imię…",
+    "en": "My name is…",
+    "ru": "Меня зовут…",
+    "ipa": "/mam na ˈimjɛ/",
+    "soundEn": "mahm nah EE-myeh",
+    "soundRu": "мам на и́-мье",
+    "breakdown": [
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I have",
+        "ru": "имею"
+      },
+      {
+        "text": "na",
+        "soundRu": "на",
+        "en": "as",
+        "ru": "на"
+      },
+      {
+        "text": "imię",
+        "soundRu": "и́-мье",
+        "en": "name",
+        "ru": "имя"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 20
+    },
+    "audio": "audio/pl/phrases/mam-na-imie.mp3",
+    "verified": false
+  },
+  {
+    "id": "skad-pan-jest",
+    "text": "Skąd pan jest?",
+    "en": "Where are you from? (to a man)",
+    "ru": "Откуда вы? (мужчине)",
+    "ipa": "/skɔnt pan jɛst/",
+    "soundEn": "skohnt pahn yest",
+    "soundRu": "сконт пан ест",
+    "context": "Женщине: {{Skąd pani jest?|сконт па́-ни ест|откуда вы?}} На «ты»: {{Skąd jesteś?|сконт е́с-тэщь|откуда ты?}}",
+    "breakdown": [
+      {
+        "text": "skąd",
+        "soundRu": "сконт",
+        "en": "where from",
+        "ru": "откуда"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 21
+    },
+    "audio": "audio/pl/phrases/skad-pan-jest.mp3",
+    "verified": false
+  },
+  {
+    "id": "jestem-z",
+    "text": "Jestem z…",
+    "en": "I'm from…",
+    "ru": "Я из…",
+    "ipa": "/ˈjɛstɛm z/",
+    "soundEn": "YES-tem z",
+    "soundRu": "е́с-тэм з",
+    "context": "Название страны меняет окончание: {{Jestem z Rosji|е́с-тэм зро́-сьи|я из России}}, {{z Ukrainy|зу-кра-и́-ны|из Украины}}.",
+    "breakdown": [
+      {
+        "text": "jestem",
+        "soundRu": "е́с-тэм",
+        "en": "I am",
+        "ru": "я есть"
+      },
+      {
+        "text": "z",
+        "soundRu": "з",
+        "en": "from",
+        "ru": "из"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 22
+    },
+    "audio": "audio/pl/phrases/jestem-z.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-menu",
+    "text": "Poproszę menu",
+    "en": "The menu, please",
+    "ru": "Меню, пожалуйста",
+    "ipa": "/pɔˈprɔʂɛ ˈmɛɲu/",
+    "soundEn": "poh-PROH-sheh MEH-nyoo",
+    "soundRu": "по-про́-шэ ме́-ню",
+    "context": "Ещё говорят {{kartę dań|ка́р-тэ дань|меню}}.",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like",
+        "ru": "дайте, пожалуйста"
+      },
+      {
+        "text": "menu",
+        "soundRu": "ме́-ню",
+        "en": "menu",
+        "ru": "меню"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 23
+    },
+    "audio": "audio/pl/phrases/poprosze-menu.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-kawe",
+    "text": "Poproszę kawę",
+    "en": "A coffee, please",
+    "ru": "Кофе, пожалуйста",
+    "ipa": "/pɔˈprɔʂɛ ˈkavɛ/",
+    "soundEn": "poh-PROH-sheh KAH-veh",
+    "soundRu": "по-про́-шэ ка́-вэ",
+    "context": "После {{poproszę|по-про́-шэ|дайте}} слово меняет окончание: {{kawa|ка́-ва|кофе}} → {{kawę|ка́-вэ|кофе}}. Чай — {{herbatę|хэр-ба́-тэ|чай}}.",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like",
+        "ru": "дайте, пожалуйста"
+      },
+      {
+        "text": "kawę",
+        "soundRu": "ка́-вэ",
+        "en": "coffee",
+        "ru": "кофе"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 24
+    },
+    "audio": "audio/pl/phrases/poprosze-kawe.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-wode",
+    "text": "Poproszę wodę",
+    "en": "Water, please",
+    "ru": "Воды, пожалуйста",
+    "ipa": "/pɔˈprɔʂɛ ˈvɔdɛ/",
+    "soundEn": "poh-PROH-sheh VOH-deh",
+    "soundRu": "по-про́-шэ во́-дэ",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like",
+        "ru": "дайте, пожалуйста"
+      },
+      {
+        "text": "wodę",
+        "soundRu": "во́-дэ",
+        "en": "water",
+        "ru": "воду"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 25
+    },
+    "audio": "audio/pl/phrases/poprosze-wode.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeszcze-jedno",
+    "text": "Jeszcze jedno, proszę",
+    "en": "One more, please",
+    "ru": "Ещё одно, пожалуйста",
+    "ipa": "/ˈjɛʂt͡ʂɛ ˈjɛdnɔ ˈprɔʂɛ/",
+    "soundEn": "YESH-cheh YED-noh, PROH-sheh",
+    "soundRu": "е́ш-чэ е́д-но, про́-шэ",
+    "context": "{{jedno|е́д-но|одно}} — для слов среднего рода, например {{piwo|пи́-во|пиво}}. Для кофе: {{jeszcze jedną kawę|е́ш-чэ е́д-нон ка́-вэ|ещё один кофе}}.",
+    "breakdown": [
+      {
+        "text": "jeszcze",
+        "soundRu": "е́ш-чэ",
+        "en": "more, again",
+        "ru": "ещё"
+      },
+      {
+        "text": "jedno",
+        "soundRu": "е́д-но",
+        "en": "one",
+        "ru": "одно"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 26
+    },
+    "audio": "audio/pl/phrases/jeszcze-jedno.mp3",
+    "verified": false
+  },
+  {
+    "id": "bardzo-smaczne",
+    "text": "Bardzo smaczne",
+    "en": "It's delicious",
+    "ru": "Очень вкусно",
+    "ipa": "/ˈbard͡zɔ ˈsmat͡ʂnɛ/",
+    "soundEn": "BAHR-dzoh SMAHCH-neh",
+    "soundRu": "ба́р-дзо сма́ч-нэ",
+    "breakdown": [
+      {
+        "text": "bardzo",
+        "soundRu": "ба́р-дзо",
+        "en": "very",
+        "ru": "очень"
+      },
+      {
+        "text": "smaczne",
+        "soundRu": "сма́ч-нэ",
+        "en": "tasty",
+        "ru": "вкусное"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 27
+    },
+    "audio": "audio/pl/phrases/bardzo-smaczne.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-dziekuje",
+    "text": "Nie, dziękuję",
+    "en": "No, thank you",
+    "ru": "Нет, спасибо",
+    "ipa": "/ɲɛ d͡ʑɛ̃ˈkujɛ/",
+    "soundEn": "nyeh, jen-KOO-yeh",
+    "soundRu": "нье, джен-ку́-е",
+    "breakdown": [
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not / no",
+        "ru": "не / нет"
+      },
+      {
+        "text": "dziękuję",
+        "soundRu": "джен-ку́-е",
+        "en": "thank you",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 28
+    },
+    "audio": "audio/pl/phrases/nie-dziekuje.mp3",
+    "verified": false
+  },
+  {
+    "id": "chwileczke",
+    "text": "Chwileczkę",
+    "en": "Just a moment",
+    "ru": "Минутку",
+    "ipa": "/xfiˈlɛt͡ʂkɛ/",
+    "soundEn": "khfee-LECH-keh",
+    "soundRu": "хфи-ле́ч-кэ",
+    "context": "{{w|в}} после {{ch|х}} звучит как «ф». Ещё короче: {{chwila|хфи́-ла|минутку}}.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 29
+    },
+    "audio": "audio/pl/phrases/chwileczke.mp3",
+    "verified": false
+  },
+  {
+    "id": "podoba-mi-sie",
+    "text": "Podoba mi się",
+    "en": "I like it",
+    "ru": "Мне нравится",
+    "ipa": "/pɔˈdɔba mi ɕɛ/",
+    "soundEn": "poh-DOH-bah mee sheh",
+    "soundRu": "по-до́-ба ми сье",
+    "context": "Про еду говорят {{smakuje mi|сма-ку́-е ми|мне вкусно}}.",
+    "breakdown": [
+      {
+        "text": "podoba",
+        "soundRu": "по-до́-ба",
+        "en": "pleases",
+        "ru": "нравится"
+      },
+      {
+        "text": "mi",
+        "soundRu": "ми",
+        "en": "to me",
+        "ru": "мне"
+      },
+      {
+        "text": "się",
+        "soundRu": "сье",
+        "en": "(oneself)",
+        "ru": "-ся"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 30
+    },
+    "audio": "audio/pl/phrases/podoba-mi-sie.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-mam-drobnych",
+    "text": "Nie mam drobnych",
+    "en": "I don't have change",
+    "ru": "У меня нет мелочи",
+    "ipa": "/ɲɛ mam ˈdrɔbnɨx/",
+    "soundEn": "nyeh mahm DROHB-nikh",
+    "soundRu": "нье мам дро́б-ных",
+    "breakdown": [
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not / no",
+        "ru": "не / нет"
+      },
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I have",
+        "ru": "у меня есть"
+      },
+      {
+        "text": "drobnych",
+        "soundRu": "дро́б-ных",
+        "en": "small change",
+        "ru": "мелочи"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 31
+    },
+    "audio": "audio/pl/phrases/nie-mam-drobnych.mp3",
+    "verified": false
+  },
+  {
+    "id": "jak-dojsc-do-centrum",
+    "text": "Jak dojść do centrum?",
+    "en": "How do I get to the centre?",
+    "ru": "Как пройти в центр?",
+    "ipa": "/jak dɔjɕt͡ɕ dɔ ˈt͡sɛntrum/",
+    "soundEn": "yahk doyshch doh TSEN-troom",
+    "soundRu": "як дойсьчь до цэ́н-трум",
+    "context": "Пешком — {{dojść|дойсьчь|дойти}}, на транспорте — {{dojechać|до-е́-хачь|доехать}}.",
+    "breakdown": [
+      {
+        "text": "jak",
+        "soundRu": "як",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "dojść",
+        "soundRu": "дойсьчь",
+        "en": "to get (on foot)",
+        "ru": "дойти"
+      },
+      {
+        "text": "do",
+        "soundRu": "до",
+        "en": "to",
+        "ru": "до, в"
+      },
+      {
+        "text": "centrum",
+        "soundRu": "цэ́н-трум",
+        "en": "centre",
+        "ru": "центр"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 32
+    },
+    "audio": "audio/pl/phrases/jak-dojsc-do-centrum.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-to-daleko",
+    "text": "Czy to daleko?",
+    "en": "Is it far?",
+    "ru": "Это далеко?",
+    "ipa": "/t͡ʂɨ tɔ daˈlɛkɔ/",
+    "soundEn": "chih toh dah-LEH-koh",
+    "soundRu": "чы то да-ле́-ко",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "daleko",
+        "soundRu": "да-ле́-ко",
+        "en": "far",
+        "ru": "далеко"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 33
+    },
+    "audio": "audio/pl/phrases/czy-to-daleko.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-sie-tu-zatrzymac",
+    "text": "Proszę się tu zatrzymać",
+    "en": "Stop here, please",
+    "ru": "Остановите здесь, пожалуйста",
+    "ipa": "/ˈprɔʂɛ ɕɛ tu zaˈtʂɨmat͡ɕ/",
+    "soundEn": "PROH-sheh sheh too zah-TSHIH-mahch",
+    "soundRu": "про́-шэ сье ту за-тшы́-мачь",
+    "context": "В такси.",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "się",
+        "soundRu": "сье",
+        "en": "(oneself)",
+        "ru": "-ся"
+      },
+      {
+        "text": "tu",
+        "soundRu": "ту",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "zatrzymać",
+        "soundRu": "за-тшы́-мачь",
+        "en": "to stop",
+        "ru": "остановить"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 34
+    },
+    "audio": "audio/pl/phrases/prosze-sie-tu-zatrzymac.mp3",
+    "verified": false
+  },
+  {
+    "id": "przepraszam-ze-przeszkadzam",
+    "text": "Przepraszam, że przeszkadzam",
+    "en": "Sorry to bother you",
+    "ru": "Извините, что беспокою",
+    "ipa": "/pʂɛˈpraʂam ʐɛ pʂɛʂˈkad͡zam/",
+    "soundEn": "psheh-PRAH-shahm zheh psheh-SHKAH-dzahm",
+    "soundRu": "пше-пра́-шам жэ пшэш-ка́-дзам",
+    "breakdown": [
+      {
+        "text": "przepraszam",
+        "soundRu": "пше-пра́-шам",
+        "en": "sorry",
+        "ru": "извините"
+      },
+      {
+        "text": "że",
+        "soundRu": "жэ",
+        "en": "that",
+        "ru": "что"
+      },
+      {
+        "text": "przeszkadzam",
+        "soundRu": "пшэш-ка́-дзам",
+        "en": "I disturb",
+        "ru": "мешаю"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 35
+    },
+    "audio": "audio/pl/phrases/przepraszam-ze-przeszkadzam.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-moze-mi-pan-pomoc",
+    "text": "Czy może mi pan pomóc?",
+    "en": "Can you help me? (to a man)",
+    "ru": "Вы не могли бы мне помочь? (мужчине)",
+    "ipa": "/t͡ʂɨ ˈmɔʐɛ mi pan ˈpɔmut͡s/",
+    "soundEn": "chih MOH-zheh mee pahn POH-moots",
+    "soundRu": "чы мо́-жэ ми пан по́-муц",
+    "context": "Женщине: {{Czy może mi pani pomóc?|чы мо́-жэ ми па́-ни по́-муц|вы не могли бы мне помочь?}}",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли"
+      },
+      {
+        "text": "może",
+        "soundRu": "мо́-жэ",
+        "en": "can",
+        "ru": "может"
+      },
+      {
+        "text": "mi",
+        "soundRu": "ми",
+        "en": "me",
+        "ru": "мне"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "pomóc",
+        "soundRu": "по́-муц",
+        "en": "to help",
+        "ru": "помочь"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 36
+    },
+    "audio": "audio/pl/phrases/czy-moze-mi-pan-pomoc.mp3",
+    "verified": false
+  },
+  {
+    "id": "potrzebuje-pomocy",
+    "text": "Potrzebuję pomocy",
+    "en": "I need help",
+    "ru": "Мне нужна помощь",
+    "ipa": "/pɔtʂɛˈbujɛ pɔˈmɔt͡sɨ/",
+    "soundEn": "poh-tsheh-BOO-yeh poh-MOH-tsih",
+    "soundRu": "по-тшэ-бу́-е по-мо́-цы",
+    "breakdown": [
+      {
+        "text": "potrzebuję",
+        "soundRu": "по-тшэ-бу́-е",
+        "en": "I need",
+        "ru": "мне нужно"
+      },
+      {
+        "text": "pomocy",
+        "soundRu": "по-мо́-цы",
+        "en": "help",
+        "ru": "помощи"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 37
+    },
+    "audio": "audio/pl/phrases/potrzebuje-pomocy.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-wezwac-lekarza",
+    "text": "Proszę wezwać lekarza!",
+    "en": "Call a doctor!",
+    "ru": "Вызовите врача!",
+    "ipa": "/ˈprɔʂɛ ˈvɛzvat͡ɕ lɛˈkaʐa/",
+    "soundEn": "PROH-sheh VEZ-vahch leh-KAH-zhah",
+    "soundRu": "про́-шэ вэ́з-вачь ле-ка́-жа",
+    "context": "Скорая помощь — {{karetka|ка-рэ́т-ка|скорая}}. Номер экстренной службы — 112.",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "wezwać",
+        "soundRu": "вэ́з-вачь",
+        "en": "to call (for)",
+        "ru": "вызвать"
+      },
+      {
+        "text": "lekarza",
+        "soundRu": "ле-ка́-жа",
+        "en": "a doctor",
+        "ru": "врача"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 38
+    },
+    "audio": "audio/pl/phrases/prosze-wezwac-lekarza.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-wezwac-policje",
+    "text": "Proszę wezwać policję!",
+    "en": "Call the police!",
+    "ru": "Вызовите полицию!",
+    "ipa": "/ˈprɔʂɛ ˈvɛzvat͡ɕ pɔˈlit͡sjɛ/",
+    "soundEn": "PROH-sheh VEZ-vahch poh-LEE-tsyeh",
+    "soundRu": "про́-шэ вэ́з-вачь по-ли́-цье",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "wezwać",
+        "soundRu": "вэ́з-вачь",
+        "en": "to call (for)",
+        "ru": "вызвать"
+      },
+      {
+        "text": "policję",
+        "soundRu": "по-ли́-цье",
+        "en": "the police",
+        "ru": "полицию"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 39
+    },
+    "audio": "audio/pl/phrases/prosze-wezwac-policje.mp3",
+    "verified": false
+  },
+  {
+    "id": "zgubilem-sie",
+    "text": "Zgubiłem się / Zgubiłam się",
+    "en": "I'm lost (man / woman)",
+    "ru": "Я заблудился / заблудилась",
+    "ipa": "/zɡuˈbiwɛm ɕɛ ‖ zɡuˈbiwam ɕɛ/",
+    "soundEn": "zgoo-BEE-wem sheh / zgoo-BEE-wahm sheh",
+    "soundRu": "згу-би́-у̯эм сье / згу-би́-у̯ам сье",
+    "context": "Мужчина: {{zgubiłem się|згу-би́-у̯эм сье|я заблудился}}, женщина: {{zgubiłam się|згу-би́-у̯ам сье|я заблудилась}}.",
+    "breakdown": [
+      {
+        "text": "zgubiłem",
+        "soundRu": "згу-би́-у̯эм",
+        "en": "I lost (man)",
+        "ru": "я потерял"
+      },
+      {
+        "text": "zgubiłam",
+        "soundRu": "згу-би́-у̯ам",
+        "en": "I lost (woman)",
+        "ru": "я потеряла"
+      },
+      {
+        "text": "się",
+        "soundRu": "сье",
+        "en": "(oneself)",
+        "ru": "-ся"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 40
+    },
+    "audio": "audio/pl/phrases/zgubilem-sie.mp3",
+    "verified": false
+  },
+  {
+    "id": "zle-sie-czuje",
+    "text": "Źle się czuję",
+    "en": "I feel unwell",
+    "ru": "Мне плохо",
+    "ipa": "/ʑlɛ ɕɛ ˈt͡ʂujɛ/",
+    "soundEn": "zhleh sheh CHOO-yeh",
+    "soundRu": "зьлэ сье чу́-е",
+    "breakdown": [
+      {
+        "text": "źle",
+        "soundRu": "зьлэ",
+        "en": "badly",
+        "ru": "плохо"
+      },
+      {
+        "text": "się",
+        "soundRu": "сье",
+        "en": "(oneself)",
+        "ru": "-ся"
+      },
+      {
+        "text": "czuję",
+        "soundRu": "чу́-е",
+        "en": "I feel",
+        "ru": "чувствую"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 41
+    },
+    "audio": "audio/pl/phrases/zle-sie-czuje.mp3",
+    "verified": false
+  },
+  {
+    "id": "ktora-godzina",
+    "text": "Która godzina?",
+    "en": "What time is it?",
+    "ru": "Который час?",
+    "ipa": "/ˈktura ɡɔˈd͡ʑina/",
+    "soundEn": "KTOO-rah goh-JEE-nah",
+    "soundRu": "кту́-ра го-джи́-на",
+    "context": "Ответ: {{Jest trzecia|ест тшэ́-ча|три часа}} — см. колоду «{{en:Clock time}}».",
+    "breakdown": [
+      {
+        "text": "która",
+        "soundRu": "кту́-ра",
+        "en": "which",
+        "ru": "который"
+      },
+      {
+        "text": "godzina",
+        "soundRu": "го-джи́-на",
+        "en": "hour",
+        "ru": "час"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 42
+    },
+    "audio": "audio/pl/phrases/ktora-godzina.mp3",
     "verified": false
   }
 ]
