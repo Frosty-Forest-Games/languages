@@ -674,5 +674,430 @@
     ],
     "audio": "audio/pl/words/bulka.mp3",
     "verified": false
+  },
+  {
+    "id": "mieso",
+    "text": "mięso",
+    "gender": "n",
+    "en": "Meat",
+    "ru": "Мясо",
+    "ipa": "/ˈmjɛ̃sɔ/",
+    "soundEn": "MYEN-soh",
+    "soundRu": "мье́н-со",
+    "context": "{{ę|эн}} перед {{s|с}} звучит носовым «эн».",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/mieso.mp3",
+    "verified": false
+  },
+  {
+    "id": "kurczak",
+    "text": "kurczak",
+    "gender": "m",
+    "en": "Chicken",
+    "ru": "Курица",
+    "ipa": "/ˈkurt͡ʂak/",
+    "soundEn": "KOOR-chahk",
+    "soundRu": "ку́р-чак",
+    "context": "Это курица как еда. Живая курица — {{kura|ку́-ра|курица}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/kurczak.mp3",
+    "verified": false
+  },
+  {
+    "id": "wieprzowina",
+    "text": "wieprzowina",
+    "gender": "f",
+    "en": "Pork",
+    "ru": "Свинина",
+    "ipa": "/vjɛpʂɔˈvina/",
+    "soundEn": "vyep-shoh-VEE-nah",
+    "soundRu": "вьеп-шо-ви́-на",
+    "context": "{{rz|ж}} после {{p|п}} оглушается в «ш».",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/wieprzowina.mp3",
+    "verified": false
+  },
+  {
+    "id": "wolowina",
+    "text": "wołowina",
+    "gender": "f",
+    "en": "Beef",
+    "ru": "Говядина",
+    "ipa": "/vɔwɔˈvina/",
+    "soundEn": "voh-woh-VEE-nah",
+    "soundRu": "во-у̯о-ви́-на",
+    "context": "От {{wół|вуу̯|вол}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/wolowina.mp3",
+    "verified": false
+  },
+  {
+    "id": "szynka",
+    "text": "szynka",
+    "gender": "f",
+    "en": "Ham",
+    "ru": "Ветчина",
+    "ipa": "/ˈʂɨnka/",
+    "soundEn": "SHIN-kah",
+    "soundRu": "шы́н-ка",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/szynka.mp3",
+    "verified": false
+  },
+  {
+    "id": "kielbasa",
+    "text": "kiełbasa",
+    "gender": "f",
+    "en": "Sausage (kielbasa)",
+    "ru": "Колбаса",
+    "ipa": "/cɛwˈbasa/",
+    "soundEn": "kyew-BAH-sah",
+    "soundRu": "кеу̯-ба́-са",
+    "context": "Польская колбаса бывает самой разной; на гриле — {{kiełbasa z grilla|кеу̯-ба́-са з гри́л-ла|колбаса с гриля}}.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/kielbasa.mp3",
+    "verified": false
+  },
+  {
+    "id": "ryba",
+    "text": "ryba",
+    "gender": "f",
+    "en": "Fish",
+    "ru": "Рыба",
+    "ipa": "/ˈrɨba/",
+    "soundEn": "RIH-bah",
+    "soundRu": "ры́-ба",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/ryba.mp3",
+    "verified": false
+  },
+  {
+    "id": "sledz",
+    "text": "śledź",
+    "gender": "m",
+    "en": "Herring",
+    "ru": "Сельдь",
+    "ipa": "/ɕlɛt͡ɕ/",
+    "soundEn": "shlech",
+    "soundRu": "сьлечь",
+    "context": "Любимая закуска — сельдь в масле или в сметане. {{dź|дж}} на конце оглушается в «чь».",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/sledz.mp3",
+    "verified": false
+  },
+  {
+    "id": "karp",
+    "text": "karp",
+    "gender": "m",
+    "en": "Carp",
+    "ru": "Карп",
+    "ipa": "/karp/",
+    "soundEn": "kahrp",
+    "soundRu": "карп",
+    "context": "Главное рыбное блюдо польского Сочельника ({{Wigilia|ви-ги́-ля|Сочельник}}).",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/karp.mp3",
+    "verified": false
+  },
+  {
+    "id": "kawa",
+    "text": "kawa",
+    "gender": "f",
+    "en": "Coffee",
+    "ru": "Кофе",
+    "ipa": "/ˈkava/",
+    "soundEn": "KAH-vah",
+    "soundRu": "ка́-ва",
+    "context": "Женского рода: {{czarna kawa|ча́р-на ка́-ва|чёрный кофе}}, {{kawa z mlekiem|ка́-ва з мле́-кем|кофе с молоком}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/kawa.mp3",
+    "verified": false
+  },
+  {
+    "id": "herbata",
+    "text": "herbata",
+    "gender": "f",
+    "en": "Tea",
+    "ru": "Чай",
+    "ipa": "/xɛrˈbata/",
+    "soundEn": "kher-BAH-tah",
+    "soundRu": "хэр-ба́-та",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/herbata.mp3",
+    "verified": false
+  },
+  {
+    "id": "sok",
+    "text": "sok",
+    "gender": "m",
+    "en": "Juice",
+    "ru": "Сок",
+    "ipa": "/sɔk/",
+    "soundEn": "sohk",
+    "soundRu": "сок",
+    "context": "{{sok pomarańczowy|сок по-ма-рань-чо́-вы|апельсиновый сок}}, {{sok jabłkowy|сок яп-ко́-вы|яблочный сок}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/sok.mp3",
+    "verified": false
+  },
+  {
+    "id": "mleko",
+    "text": "mleko",
+    "gender": "n",
+    "en": "Milk",
+    "ru": "Молоко",
+    "ipa": "/ˈmlɛkɔ/",
+    "soundEn": "MLEH-koh",
+    "soundRu": "мле́-ко",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/mleko.mp3",
+    "verified": false
+  },
+  {
+    "id": "wino",
+    "text": "wino",
+    "gender": "n",
+    "en": "Wine",
+    "ru": "Вино",
+    "ipa": "/ˈvinɔ/",
+    "soundEn": "VEE-noh",
+    "soundRu": "ви́-но",
+    "context": "{{czerwone|чэр-во́-нэ|красное}} или {{białe|бья́-у̯э|белое}}; сухое — {{wytrawne|вы-тра́в-нэ|сухое}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/wino.mp3",
+    "verified": false
+  },
+  {
+    "id": "wodka",
+    "text": "wódka",
+    "gender": "f",
+    "en": "Vodka",
+    "ru": "Водка",
+    "ipa": "/ˈvutka/",
+    "soundEn": "VOOT-kah",
+    "soundRu": "ву́т-ка",
+    "context": "{{ó|у}} читается как «у», {{d|д}} перед {{k|к}} оглушается. Тост — {{Na zdrowie!|на здро́-вье|за здоровье!}}",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/wodka.mp3",
+    "verified": false
+  },
+  {
+    "id": "kompot",
+    "text": "kompot",
+    "gender": "m",
+    "en": "Kompot (fruit drink)",
+    "ru": "Компот",
+    "ipa": "/ˈkɔmpɔt/",
+    "soundEn": "KOHM-poht",
+    "soundRu": "ко́м-пот",
+    "context": "Домашний напиток из варёных фруктов; часто подают к обеду в столовых и молочных барах.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/kompot.mp3",
+    "verified": false
+  },
+  {
+    "id": "pierogi",
+    "text": "pierogi",
+    "en": "Pierogi (dumplings)",
+    "ru": "Вареники",
+    "ipa": "/pjɛˈrɔɡi/",
+    "soundEn": "pyeh-ROH-gee",
+    "soundRu": "пье-ро́-ги",
+    "context": "Самые известные — {{pierogi ruskie|пье-ро́-ги ру́с-ке|вареники с картошкой и творогом}}: с картошкой и творогом. {{ruskie|ру́с-ке|«русские»}} здесь от исторической Червонной Руси, а не от России.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/pierogi.mp3",
+    "verified": false
+  },
+  {
+    "id": "zurek",
+    "text": "żurek",
+    "gender": "m",
+    "en": "Żurek (sour rye soup)",
+    "ru": "Журек (кислый суп на ржаной закваске)",
+    "ipa": "/ˈʐurɛk/",
+    "soundEn": "ZHOO-rek",
+    "soundRu": "жу́-рэк",
+    "context": "Кислый суп на ржаной закваске с колбасой и яйцом; часто подают в хлебе. Пасхальное блюдо.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/zurek.mp3",
+    "verified": false
+  },
+  {
+    "id": "bigos",
+    "text": "bigos",
+    "gender": "m",
+    "en": "Bigos (hunter's stew)",
+    "ru": "Бигос",
+    "ipa": "/ˈbiɡɔs/",
+    "soundEn": "BEE-gohs",
+    "soundRu": "би́-гос",
+    "context": "Тушёная квашеная и свежая капуста с разным мясом и грибами. Чем дольше разогревают, тем вкуснее.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/bigos.mp3",
+    "verified": false
+  },
+  {
+    "id": "barszcz",
+    "text": "barszcz",
+    "gender": "m",
+    "en": "Barszcz (beetroot soup)",
+    "ru": "Борщ (свекольный суп)",
+    "ipa": "/barʂt͡ʂ/",
+    "soundEn": "bahrshch",
+    "soundRu": "баршч",
+    "context": "Польский {{barszcz czerwony|баршч чэр-во́-ны|красный борщ}} — прозрачный свекольный бульон, без капусты. В Сочельник — с {{uszka|у́ш-ка|ушки (маленькие пельмени)}}.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/barszcz.mp3",
+    "verified": false
+  },
+  {
+    "id": "golabki",
+    "text": "gołąbki",
+    "en": "Gołąbki (cabbage rolls)",
+    "ru": "Голубцы",
+    "ipa": "/ɡɔˈwɔmpki/",
+    "soundEn": "goh-WOHMP-kee",
+    "soundRu": "го-у̯о́мп-ки",
+    "context": "Дословно «голубки». {{ą|он}} перед {{b|б}} звучит как «ом», а {{b|б}} перед {{k|к}} оглушается.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/golabki.mp3",
+    "verified": false
+  },
+  {
+    "id": "paczki",
+    "text": "pączki",
+    "en": "Pączki (doughnuts)",
+    "ru": "Пончики",
+    "ipa": "/ˈpɔnt͡ʂki/",
+    "soundEn": "POHNCH-kee",
+    "soundRu": "по́нч-ки",
+    "context": "Пышки с начинкой (часто с розовым вареньем). В {{tłusty czwartek|ту̯у́с-ты чфа́р-тэк|жирный четверг}} перед Великим постом их едят все.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/paczki.mp3",
+    "verified": false
+  },
+  {
+    "id": "oscypek",
+    "text": "oscypek",
+    "gender": "m",
+    "en": "Oscypek (smoked sheep cheese)",
+    "ru": "Осцыпек (копчёный овечий сыр)",
+    "ipa": "/ɔsˈt͡sɨpɛk/",
+    "soundEn": "ohs-TSIH-pek",
+    "soundRu": "ос-цы́-пэк",
+    "context": "Копчёный овечий сыр с узором, из Татр (Закопане). Его жарят и подают с клюквенным вареньем.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/oscypek.mp3",
+    "verified": false
+  },
+  {
+    "id": "kotlet-schabowy",
+    "text": "kotlet schabowy",
+    "gender": "m",
+    "en": "Pork cutlet (schabowy)",
+    "ru": "Свиная отбивная",
+    "ipa": "/ˈkɔtlɛt sxaˈbɔvɨ/",
+    "soundEn": "KOHT-let skhah-BOH-vih",
+    "soundRu": "ко́т-лэт сха-бо́-вы",
+    "context": "Отбивная в панировке — классический воскресный обед с картошкой и капустой. Часто просто {{schabowy|сха-бо́-вы|отбивная}}.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/kotlet-schabowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "rosol",
+    "text": "rosół",
+    "gender": "m",
+    "en": "Rosół (chicken broth)",
+    "ru": "Бульон (куриный)",
+    "ipa": "/ˈrɔsuw/",
+    "soundEn": "ROH-soow",
+    "soundRu": "ро́-суу̯",
+    "context": "Прозрачный куриный бульон с тонкой лапшой — традиционный воскресный суп.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/rosol.mp3",
+    "verified": false
+  },
+  {
+    "id": "placki-ziemniaczane",
+    "text": "placki ziemniaczane",
+    "en": "Potato pancakes",
+    "ru": "Драники (картофельные оладьи)",
+    "ipa": "/ˈplat͡ski ʑɛmɲaˈt͡ʂanɛ/",
+    "soundEn": "PLAHTS-kee zhem-nyah-CHAH-neh",
+    "soundRu": "пла́ц-ки зьем-ня-ча́-нэ",
+    "context": "Едят со сметаной или с гуляшом ({{placek po węgiersku|пла́-цэк по вэн-гье́р-ску|по-венгерски}}).",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/placki-ziemniaczane.mp3",
+    "verified": false,
+    "doubt": "Чтение {{węgiersku|вэн-гье́р-ску|венгерски}}: носовое {{ę|эн}} перед {{g|г}} — проверить."
+  },
+  {
+    "id": "sernik",
+    "text": "sernik",
+    "gender": "m",
+    "en": "Cheesecake (sernik)",
+    "ru": "Сырник (польский творожный торт)",
+    "ipa": "/ˈsɛrɲik/",
+    "soundEn": "SEHR-neek",
+    "soundRu": "сэ́р-ник",
+    "context": "Торт из творога ({{twaróg|тфа́-рук|творог}}), не путать с русскими сырниками.",
+    "categories": [
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/sernik.mp3",
+    "verified": false
   }
 ]
