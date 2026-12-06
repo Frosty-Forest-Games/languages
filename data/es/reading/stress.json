@@ -1,0 +1,663 @@
+[
+  {
+    "id": "stress-penult",
+    "title": "Ending in a vowel, n or s: stress the second-to-last syllable",
+    "soundEn": "CAH-sah, HOH-ben",
+    "soundRu": "ка́-са, хо́-бэн",
+    "rule": "Главное правило ударения. Если слово кончается на гласную, на {{n|н}} или на {{s|с}}, ударение падает на предпоследний слог: {{la casa|ла ка́-са|дом}}, {{joven|хо́-бэн|молодой}}, {{los lunes|лос лу́-нэс|по понедельникам}}. Знак ударения в таких словах не пишут.",
+    "examples": [
+      {
+        "text": "la casa",
+        "ipa": "/la ˈka.sa/",
+        "soundRu": "ла ка́-са",
+        "en": "house",
+        "ru": "дом",
+        "audio": {
+          "es": "audio/es/reading/la-casa.es.mp3",
+          "mx": "audio/es/reading/la-casa.mx.mp3",
+          "car": "audio/es/reading/la-casa.car.mp3",
+          "and": "audio/es/reading/la-casa.and.mp3",
+          "rio": "audio/es/reading/la-casa.rio.mp3",
+          "cl": "audio/es/reading/la-casa.cl.mp3"
+        }
+      },
+      {
+        "text": "joven",
+        "ipa": "/ˈxo.βen/",
+        "soundRu": "хо́-бэн",
+        "en": "young",
+        "ru": "молодой",
+        "variants": {
+          "car": {
+            "ipa": "/ˈho.βen/",
+            "soundRu": "хо́-бэн"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/joven.es.mp3",
+          "mx": "audio/es/reading/joven.mx.mp3",
+          "car": "audio/es/reading/joven.car.mp3",
+          "and": "audio/es/reading/joven.and.mp3",
+          "rio": "audio/es/reading/joven.rio.mp3",
+          "cl": "audio/es/reading/joven.cl.mp3"
+        }
+      },
+      {
+        "text": "las chicas",
+        "ipa": "/las ˈtʃi.kas/",
+        "soundRu": "лас чи́-кас",
+        "en": "the girls",
+        "ru": "девушки",
+        "variants": {
+          "car": {
+            "ipa": "/lah ˈtʃi.kah/",
+            "soundRu": "лах чи́-ках"
+          },
+          "cl": {
+            "ipa": "/lah ˈtʃi.kah/",
+            "soundRu": "лах чи́-ках"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/las-chicas.es.mp3",
+          "mx": "audio/es/reading/las-chicas.mx.mp3",
+          "car": "audio/es/reading/las-chicas.car.mp3",
+          "and": "audio/es/reading/las-chicas.and.mp3",
+          "rio": "audio/es/reading/las-chicas.rio.mp3",
+          "cl": "audio/es/reading/las-chicas.cl.mp3"
+        }
+      },
+      {
+        "text": "hablan",
+        "ipa": "/ˈa.βlan/",
+        "soundRu": "а́-блан",
+        "en": "they speak",
+        "ru": "они говорят",
+        "audio": {
+          "es": "audio/es/reading/hablan.es.mp3",
+          "mx": "audio/es/reading/hablan.mx.mp3",
+          "car": "audio/es/reading/hablan.car.mp3",
+          "and": "audio/es/reading/hablan.and.mp3",
+          "rio": "audio/es/reading/hablan.rio.mp3",
+          "cl": "audio/es/reading/hablan.cl.mp3"
+        }
+      },
+      {
+        "text": "el lunes",
+        "ipa": "/el ˈlu.nes/",
+        "soundRu": "эль лу́-нэс",
+        "en": "Monday",
+        "ru": "понедельник",
+        "variants": {
+          "car": {
+            "ipa": "/el ˈlu.neh/",
+            "soundRu": "эль лу́-нэх"
+          },
+          "cl": {
+            "ipa": "/el ˈlu.neh/",
+            "soundRu": "эль лу́-нэх"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-lunes.es.mp3",
+          "mx": "audio/es/reading/el-lunes.mx.mp3",
+          "car": "audio/es/reading/el-lunes.car.mp3",
+          "and": "audio/es/reading/el-lunes.and.mp3",
+          "rio": "audio/es/reading/el-lunes.rio.mp3",
+          "cl": "audio/es/reading/el-lunes.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "stress"
+    ],
+    "verified": false
+  },
+  {
+    "id": "stress-last",
+    "title": "Ending in any other consonant: stress the last syllable",
+    "soundEn": "ah-BLAHR, mah-DREED",
+    "soundRu": "а-бла́р, ма-дри́д",
+    "rule": "Если слово кончается на другую согласную (не {{n|н}} и не {{s|с}}), ударение на последнем слоге: {{hablar|а-бла́р|говорить}}, {{Madrid|ма-дри́д|Мадрид}}, {{español|эс-па-ньо́ль|испанский}}.",
+    "examples": [
+      {
+        "text": "hablar",
+        "ipa": "/aˈβlaɾ/",
+        "soundRu": "а-бла́р",
+        "en": "to speak",
+        "ru": "говорить",
+        "audio": {
+          "es": "audio/es/reading/hablar.es.mp3",
+          "mx": "audio/es/reading/hablar.mx.mp3",
+          "car": "audio/es/reading/hablar.car.mp3",
+          "and": "audio/es/reading/hablar.and.mp3",
+          "rio": "audio/es/reading/hablar.rio.mp3",
+          "cl": "audio/es/reading/hablar.cl.mp3"
+        }
+      },
+      {
+        "text": "Madrid",
+        "ipa": "/maˈðɾið/",
+        "soundRu": "ма-дри́д",
+        "en": "Madrid",
+        "ru": "Мадрид",
+        "audio": {
+          "es": "audio/es/reading/madrid.es.mp3",
+          "mx": "audio/es/reading/madrid.mx.mp3",
+          "car": "audio/es/reading/madrid.car.mp3",
+          "and": "audio/es/reading/madrid.and.mp3",
+          "rio": "audio/es/reading/madrid.rio.mp3",
+          "cl": "audio/es/reading/madrid.cl.mp3"
+        }
+      },
+      {
+        "text": "español",
+        "ipa": "/es.paˈɲol/",
+        "soundRu": "эс-па-ньо́ль",
+        "en": "Spanish",
+        "ru": "испанский",
+        "variants": {
+          "car": {
+            "ipa": "/eh.paˈɲol/",
+            "soundRu": "эх-па-ньо́ль"
+          },
+          "cl": {
+            "ipa": "/eh.paˈɲol/",
+            "soundRu": "эх-па-ньо́ль"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/espanol.es.mp3",
+          "mx": "audio/es/reading/espanol.mx.mp3",
+          "car": "audio/es/reading/espanol.car.mp3",
+          "and": "audio/es/reading/espanol.and.mp3",
+          "rio": "audio/es/reading/espanol.rio.mp3",
+          "cl": "audio/es/reading/espanol.cl.mp3"
+        }
+      },
+      {
+        "text": "la ciudad",
+        "ipa": "/la sjuˈðað/",
+        "soundRu": "ла сью-да́д",
+        "en": "city",
+        "ru": "город",
+        "variants": {
+          "es": {
+            "ipa": "/la θjuˈðað/",
+            "soundRu": "ла θью-да́д"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-ciudad.es.mp3",
+          "mx": "audio/es/reading/la-ciudad.mx.mp3",
+          "car": "audio/es/reading/la-ciudad.car.mp3",
+          "and": "audio/es/reading/la-ciudad.and.mp3",
+          "rio": "audio/es/reading/la-ciudad.rio.mp3",
+          "cl": "audio/es/reading/la-ciudad.cl.mp3"
+        }
+      },
+      {
+        "text": "el reloj",
+        "ipa": "/el reˈlox/",
+        "soundRu": "эль ррэ-ло́х",
+        "en": "watch, clock",
+        "ru": "часы",
+        "variants": {
+          "car": {
+            "ipa": "/el reˈloh/",
+            "soundRu": "эль ррэ-ло́х"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-reloj.es.mp3",
+          "mx": "audio/es/reading/el-reloj.mx.mp3",
+          "car": "audio/es/reading/el-reloj.car.mp3",
+          "and": "audio/es/reading/el-reloj.and.mp3",
+          "rio": "audio/es/reading/el-reloj.rio.mp3",
+          "cl": "audio/es/reading/el-reloj.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "stress"
+    ],
+    "verified": false
+  },
+  {
+    "id": "stress-written",
+    "pattern": "á é í ó ú",
+    "title": "The written accent wins",
+    "soundEn": "kah-FEH, TEH-leh-foh-noh",
+    "soundRu": "ка-фэ́, тэ-ле́-фо-но",
+    "rule": "Если ударение не по правилам, над гласной ставят знак: {{el café|эль ка-фэ́|кофе}} (кончается на гласную, но ударение на последнем слоге), {{el árbol|эль а́р-боль|дерево}}. Если ударение на третьем слоге от конца, знак есть всегда: {{el teléfono|эль тэ-ле́-фо-но|телефон}}, {{rápido|рра́-пи-до|быстро}}. Знак только показывает ударение, звук гласной не меняется.",
+    "examples": [
+      {
+        "text": "el café",
+        "ipa": "/el kaˈfe/",
+        "soundRu": "эль ка-фэ́",
+        "en": "coffee",
+        "ru": "кофе",
+        "audio": {
+          "es": "audio/es/reading/el-cafe.es.mp3",
+          "mx": "audio/es/reading/el-cafe.mx.mp3",
+          "car": "audio/es/reading/el-cafe.car.mp3",
+          "and": "audio/es/reading/el-cafe.and.mp3",
+          "rio": "audio/es/reading/el-cafe.rio.mp3",
+          "cl": "audio/es/reading/el-cafe.cl.mp3"
+        }
+      },
+      {
+        "text": "el autobús",
+        "ipa": "/el aw.toˈβus/",
+        "soundRu": "эль ау-то-бу́с",
+        "en": "bus (Spain)",
+        "ru": "автобус (Испания)",
+        "variants": {
+          "car": {
+            "ipa": "/el aw.toˈβuh/",
+            "soundRu": "эль ау-то-бу́х"
+          },
+          "cl": {
+            "ipa": "/el aw.toˈβuh/",
+            "soundRu": "эль ау-то-бу́х"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-autobus.es.mp3",
+          "mx": "audio/es/reading/el-autobus.mx.mp3",
+          "car": "audio/es/reading/el-autobus.car.mp3",
+          "and": "audio/es/reading/el-autobus.and.mp3",
+          "rio": "audio/es/reading/el-autobus.rio.mp3",
+          "cl": "audio/es/reading/el-autobus.cl.mp3"
+        }
+      },
+      {
+        "text": "el árbol",
+        "ipa": "/el ˈaɾ.βol/",
+        "soundRu": "эль а́р-боль",
+        "en": "tree",
+        "ru": "дерево",
+        "audio": {
+          "es": "audio/es/reading/el-arbol.es.mp3",
+          "mx": "audio/es/reading/el-arbol.mx.mp3",
+          "car": "audio/es/reading/el-arbol.car.mp3",
+          "and": "audio/es/reading/el-arbol.and.mp3",
+          "rio": "audio/es/reading/el-arbol.rio.mp3",
+          "cl": "audio/es/reading/el-arbol.cl.mp3"
+        }
+      },
+      {
+        "text": "el teléfono",
+        "ipa": "/el teˈle.fo.no/",
+        "soundRu": "эль тэ-ле́-фо-но",
+        "en": "phone",
+        "ru": "телефон",
+        "audio": {
+          "es": "audio/es/reading/el-telefono.es.mp3",
+          "mx": "audio/es/reading/el-telefono.mx.mp3",
+          "car": "audio/es/reading/el-telefono.car.mp3",
+          "and": "audio/es/reading/el-telefono.and.mp3",
+          "rio": "audio/es/reading/el-telefono.rio.mp3",
+          "cl": "audio/es/reading/el-telefono.cl.mp3"
+        }
+      },
+      {
+        "text": "inglés",
+        "ipa": "/iŋˈɡles/",
+        "soundRu": "ин-гле́с",
+        "en": "English",
+        "ru": "английский",
+        "variants": {
+          "car": {
+            "ipa": "/iŋˈɡleh/",
+            "soundRu": "ин-гле́х"
+          },
+          "cl": {
+            "ipa": "/iŋˈɡleh/",
+            "soundRu": "ин-гле́х"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/ingles.es.mp3",
+          "mx": "audio/es/reading/ingles.mx.mp3",
+          "car": "audio/es/reading/ingles.car.mp3",
+          "and": "audio/es/reading/ingles.and.mp3",
+          "rio": "audio/es/reading/ingles.rio.mp3",
+          "cl": "audio/es/reading/ingles.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "stress"
+    ],
+    "verified": false
+  },
+  {
+    "id": "stress-meaning",
+    "pattern": "sí · tú · él · más",
+    "title": "Accents that change the meaning",
+    "rule": "В нескольких коротких словах знак ударения различает смысл, а звучат они одинаково: {{sí|си|да}} — {{si|си|если}}, {{tú|ту|ты}} — {{tu|ту|твой}}, {{él|эль|он}} — {{el|эль|артикль}}, {{más|мас|больше}} — {{mas|мас|но (книжное)}}, {{qué|кэ|что?}} — {{que|кэ|что (союз)}}.",
+    "examples": [
+      {
+        "text": "sí",
+        "ipa": "/si/",
+        "soundRu": "си",
+        "en": "yes",
+        "ru": "да",
+        "audio": {
+          "es": "audio/es/reading/si-yes.es.mp3",
+          "mx": "audio/es/reading/si-yes.mx.mp3",
+          "car": "audio/es/reading/si-yes.car.mp3",
+          "and": "audio/es/reading/si-yes.and.mp3",
+          "rio": "audio/es/reading/si-yes.rio.mp3",
+          "cl": "audio/es/reading/si-yes.cl.mp3"
+        }
+      },
+      {
+        "text": "si",
+        "ipa": "/si/",
+        "soundRu": "си",
+        "en": "if",
+        "ru": "если",
+        "audio": {
+          "es": "audio/es/reading/si-if.es.mp3",
+          "mx": "audio/es/reading/si-if.mx.mp3",
+          "car": "audio/es/reading/si-if.car.mp3",
+          "and": "audio/es/reading/si-if.and.mp3",
+          "rio": "audio/es/reading/si-if.rio.mp3",
+          "cl": "audio/es/reading/si-if.cl.mp3"
+        }
+      },
+      {
+        "text": "tú",
+        "ipa": "/tu/",
+        "soundRu": "ту",
+        "en": "you",
+        "ru": "ты",
+        "audio": {
+          "es": "audio/es/reading/tu-you.es.mp3",
+          "mx": "audio/es/reading/tu-you.mx.mp3",
+          "car": "audio/es/reading/tu-you.car.mp3",
+          "and": "audio/es/reading/tu-you.and.mp3",
+          "rio": "audio/es/reading/tu-you.rio.mp3",
+          "cl": "audio/es/reading/tu-you.cl.mp3"
+        }
+      },
+      {
+        "text": "tu casa",
+        "ipa": "/tu ˈka.sa/",
+        "soundRu": "ту ка́-са",
+        "en": "your house",
+        "ru": "твой дом",
+        "audio": {
+          "es": "audio/es/reading/tu-casa.es.mp3",
+          "mx": "audio/es/reading/tu-casa.mx.mp3",
+          "car": "audio/es/reading/tu-casa.car.mp3",
+          "and": "audio/es/reading/tu-casa.and.mp3",
+          "rio": "audio/es/reading/tu-casa.rio.mp3",
+          "cl": "audio/es/reading/tu-casa.cl.mp3"
+        }
+      },
+      {
+        "text": "él",
+        "ipa": "/el/",
+        "soundRu": "эль",
+        "en": "he",
+        "ru": "он",
+        "audio": {
+          "es": "audio/es/reading/el-he.es.mp3",
+          "mx": "audio/es/reading/el-he.mx.mp3",
+          "car": "audio/es/reading/el-he.car.mp3",
+          "and": "audio/es/reading/el-he.and.mp3",
+          "rio": "audio/es/reading/el-he.rio.mp3",
+          "cl": "audio/es/reading/el-he.cl.mp3"
+        }
+      },
+      {
+        "text": "más",
+        "ipa": "/mas/",
+        "soundRu": "мас",
+        "en": "more",
+        "ru": "больше",
+        "variants": {
+          "car": {
+            "ipa": "/mah/",
+            "soundRu": "мах"
+          },
+          "cl": {
+            "ipa": "/mah/",
+            "soundRu": "мах"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/mas.es.mp3",
+          "mx": "audio/es/reading/mas.mx.mp3",
+          "car": "audio/es/reading/mas.car.mp3",
+          "and": "audio/es/reading/mas.and.mp3",
+          "rio": "audio/es/reading/mas.rio.mp3",
+          "cl": "audio/es/reading/mas.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "stress"
+    ],
+    "verified": false
+  },
+  {
+    "id": "question-marks",
+    "pattern": "¿ ? · ¡ !",
+    "title": "Questions: upside-down marks and accents",
+    "rule": "Вопрос и восклицание открываются перевёрнутым знаком: {{¿Dónde está?|до́н-дэ эс-та́|где это?}}, {{¡Hola!|о́-ла|привет!}}. Вопросительные слова всегда пишутся со знаком ударения: {{qué|кэ|что}}, {{dónde|до́н-дэ|где}}, {{cuándo|куа́н-до|когда}}, {{cuánto|куа́н-то|сколько}}, {{cómo|ко́-мо|как}}, {{quién|кьен|кто}}. Интонация вопроса — повышение голоса в конце.",
+    "examples": [
+      {
+        "text": "¿Qué es?",
+        "ipa": "/ke es/",
+        "soundRu": "кэ эс",
+        "en": "What is it?",
+        "ru": "Что это?",
+        "variants": {
+          "car": {
+            "ipa": "/ke eh/",
+            "soundRu": "кэ эх"
+          },
+          "cl": {
+            "ipa": "/ke eh/",
+            "soundRu": "кэ эх"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/que-es.es.mp3",
+          "mx": "audio/es/reading/que-es.mx.mp3",
+          "car": "audio/es/reading/que-es.car.mp3",
+          "and": "audio/es/reading/que-es.and.mp3",
+          "rio": "audio/es/reading/que-es.rio.mp3",
+          "cl": "audio/es/reading/que-es.cl.mp3"
+        }
+      },
+      {
+        "text": "¿Dónde está?",
+        "ipa": "/ˈdon.de esˈta/",
+        "soundRu": "до́н-дэ эс-та́",
+        "en": "Where is it?",
+        "ru": "Где это?",
+        "variants": {
+          "car": {
+            "ipa": "/ˈdon.de ehˈta/",
+            "soundRu": "до́н-дэ эх-та́"
+          },
+          "cl": {
+            "ipa": "/ˈdon.de ehˈta/",
+            "soundRu": "до́н-дэ эх-та́"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/donde-esta.es.mp3",
+          "mx": "audio/es/reading/donde-esta.mx.mp3",
+          "car": "audio/es/reading/donde-esta.car.mp3",
+          "and": "audio/es/reading/donde-esta.and.mp3",
+          "rio": "audio/es/reading/donde-esta.rio.mp3",
+          "cl": "audio/es/reading/donde-esta.cl.mp3"
+        }
+      },
+      {
+        "text": "¿Cuándo?",
+        "ipa": "/ˈkwan.do/",
+        "soundRu": "куа́н-до",
+        "en": "When?",
+        "ru": "Когда?",
+        "audio": {
+          "es": "audio/es/reading/cuando.es.mp3",
+          "mx": "audio/es/reading/cuando.mx.mp3",
+          "car": "audio/es/reading/cuando.car.mp3",
+          "and": "audio/es/reading/cuando.and.mp3",
+          "rio": "audio/es/reading/cuando.rio.mp3",
+          "cl": "audio/es/reading/cuando.cl.mp3"
+        }
+      },
+      {
+        "text": "¿Cómo estás?",
+        "ipa": "/ˈko.mo esˈtas/",
+        "soundRu": "ко́-мо эс-та́с",
+        "en": "How are you?",
+        "ru": "Как дела?",
+        "variants": {
+          "car": {
+            "ipa": "/ˈko.mo ehˈtah/",
+            "soundRu": "ко́-мо эх-та́х"
+          },
+          "cl": {
+            "ipa": "/ˈko.mo ehˈtah/",
+            "soundRu": "ко́-мо эх-та́х"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/como-estas.es.mp3",
+          "mx": "audio/es/reading/como-estas.mx.mp3",
+          "car": "audio/es/reading/como-estas.car.mp3",
+          "and": "audio/es/reading/como-estas.and.mp3",
+          "rio": "audio/es/reading/como-estas.rio.mp3",
+          "cl": "audio/es/reading/como-estas.cl.mp3"
+        }
+      },
+      {
+        "text": "¡Qué bien!",
+        "ipa": "/ke βjen/",
+        "soundRu": "кэ бьен",
+        "en": "How nice! / Great!",
+        "ru": "Как здорово!",
+        "audio": {
+          "es": "audio/es/reading/que-bien.es.mp3",
+          "mx": "audio/es/reading/que-bien.mx.mp3",
+          "car": "audio/es/reading/que-bien.car.mp3",
+          "and": "audio/es/reading/que-bien.and.mp3",
+          "rio": "audio/es/reading/que-bien.rio.mp3",
+          "cl": "audio/es/reading/que-bien.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "stress"
+    ],
+    "verified": false
+  },
+  {
+    "id": "hiatus",
+    "pattern": "í · ú",
+    "title": "Two vowels, two syllables: día, país",
+    "soundEn": "DEE-ah, pah-EES",
+    "soundRu": "ди́-а, па-и́с",
+    "rule": "{{i|и}} и {{u|у}} рядом с другой гласной обычно сливаются с ней в один слог: {{bien|бьен|хорошо}}, {{bueno|буэ́-но|хороший}}. Знак ударения над ними разбивает пару на два слога: {{el día|эль ди́-а|день}}, {{el país|эль па-и́с|страна}}, {{María|ма-ри́-а|Мария}}.",
+    "examples": [
+      {
+        "text": "el día",
+        "ipa": "/el ˈdi.a/",
+        "soundRu": "эль ди́-а",
+        "en": "day",
+        "ru": "день",
+        "audio": {
+          "es": "audio/es/reading/el-dia.es.mp3",
+          "mx": "audio/es/reading/el-dia.mx.mp3",
+          "car": "audio/es/reading/el-dia.car.mp3",
+          "and": "audio/es/reading/el-dia.and.mp3",
+          "rio": "audio/es/reading/el-dia.rio.mp3",
+          "cl": "audio/es/reading/el-dia.cl.mp3"
+        }
+      },
+      {
+        "text": "el país",
+        "ipa": "/el paˈis/",
+        "soundRu": "эль па-и́с",
+        "en": "country",
+        "ru": "страна",
+        "variants": {
+          "car": {
+            "ipa": "/el paˈih/",
+            "soundRu": "эль па-и́х"
+          },
+          "cl": {
+            "ipa": "/el paˈih/",
+            "soundRu": "эль па-и́х"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-pais.es.mp3",
+          "mx": "audio/es/reading/el-pais.mx.mp3",
+          "car": "audio/es/reading/el-pais.car.mp3",
+          "and": "audio/es/reading/el-pais.and.mp3",
+          "rio": "audio/es/reading/el-pais.rio.mp3",
+          "cl": "audio/es/reading/el-pais.cl.mp3"
+        }
+      },
+      {
+        "text": "María",
+        "ipa": "/maˈɾi.a/",
+        "soundRu": "ма-ри́-а",
+        "en": "Maria",
+        "ru": "Мария",
+        "audio": {
+          "es": "audio/es/reading/maria.es.mp3",
+          "mx": "audio/es/reading/maria.mx.mp3",
+          "car": "audio/es/reading/maria.car.mp3",
+          "and": "audio/es/reading/maria.and.mp3",
+          "rio": "audio/es/reading/maria.rio.mp3",
+          "cl": "audio/es/reading/maria.cl.mp3"
+        }
+      },
+      {
+        "text": "bien",
+        "ipa": "/bjen/",
+        "soundRu": "бьен",
+        "en": "well",
+        "ru": "хорошо",
+        "audio": {
+          "es": "audio/es/reading/bien.es.mp3",
+          "mx": "audio/es/reading/bien.mx.mp3",
+          "car": "audio/es/reading/bien.car.mp3",
+          "and": "audio/es/reading/bien.and.mp3",
+          "rio": "audio/es/reading/bien.rio.mp3",
+          "cl": "audio/es/reading/bien.cl.mp3"
+        }
+      },
+      {
+        "text": "bueno",
+        "ipa": "/ˈbwe.no/",
+        "soundRu": "буэ́-но",
+        "en": "good",
+        "ru": "хороший",
+        "audio": {
+          "es": "audio/es/reading/bueno.es.mp3",
+          "mx": "audio/es/reading/bueno.mx.mp3",
+          "car": "audio/es/reading/bueno.car.mp3",
+          "and": "audio/es/reading/bueno.and.mp3",
+          "rio": "audio/es/reading/bueno.rio.mp3",
+          "cl": "audio/es/reading/bueno.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "stress"
+    ],
+    "verified": false
+  }
+]

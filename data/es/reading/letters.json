@@ -1,12 +1,102 @@
 [
   {
+    "id": "vowels",
+    "pattern": "a e i o u",
+    "title": "Vowels: always clear",
+    "ipa": "/a e i o u/",
+    "soundEn": "ah, eh, ee, oh, oo",
+    "soundRu": "а, э, и, о, у",
+    "rule": "Пять гласных, и каждая всегда звучит одинаково и чётко, ударная она или нет. Не «акайте»: {{todo|то́-до|всё}} — это «то́-до», а не «та́-да». {{e|э}} — как «э» в слове «это». Две гласные рядом читаются обе: {{el aeropuerto|эль а-э-ро-пуэ́р-то|аэропорт}}.",
+    "examples": [
+      {
+        "text": "la casa",
+        "ipa": "/la ˈka.sa/",
+        "soundRu": "ла ка́-са",
+        "en": "house",
+        "ru": "дом",
+        "audio": {
+          "es": "audio/es/reading/la-casa.es.mp3",
+          "mx": "audio/es/reading/la-casa.mx.mp3",
+          "car": "audio/es/reading/la-casa.car.mp3",
+          "and": "audio/es/reading/la-casa.and.mp3",
+          "rio": "audio/es/reading/la-casa.rio.mp3",
+          "cl": "audio/es/reading/la-casa.cl.mp3"
+        }
+      },
+      {
+        "text": "el peso",
+        "ipa": "/el ˈpe.so/",
+        "soundRu": "эль пэ́-со",
+        "en": "weight; peso (money)",
+        "ru": "вес; песо",
+        "audio": {
+          "es": "audio/es/reading/el-peso.es.mp3",
+          "mx": "audio/es/reading/el-peso.mx.mp3",
+          "car": "audio/es/reading/el-peso.car.mp3",
+          "and": "audio/es/reading/el-peso.and.mp3",
+          "rio": "audio/es/reading/el-peso.rio.mp3",
+          "cl": "audio/es/reading/el-peso.cl.mp3"
+        }
+      },
+      {
+        "text": "todo",
+        "ipa": "/ˈto.ðo/",
+        "soundRu": "то́-до",
+        "en": "everything",
+        "ru": "всё",
+        "audio": {
+          "es": "audio/es/reading/todo.es.mp3",
+          "mx": "audio/es/reading/todo.mx.mp3",
+          "car": "audio/es/reading/todo.car.mp3",
+          "and": "audio/es/reading/todo.and.mp3",
+          "rio": "audio/es/reading/todo.rio.mp3",
+          "cl": "audio/es/reading/todo.cl.mp3"
+        }
+      },
+      {
+        "text": "mucho",
+        "ipa": "/ˈmu.tʃo/",
+        "soundRu": "му́-чо",
+        "en": "a lot",
+        "ru": "много",
+        "audio": {
+          "es": "audio/es/reading/mucho.es.mp3",
+          "mx": "audio/es/reading/mucho.mx.mp3",
+          "car": "audio/es/reading/mucho.car.mp3",
+          "and": "audio/es/reading/mucho.and.mp3",
+          "rio": "audio/es/reading/mucho.rio.mp3",
+          "cl": "audio/es/reading/mucho.cl.mp3"
+        }
+      },
+      {
+        "text": "el aeropuerto",
+        "ipa": "/el a.e.ɾoˈpweɾ.to/",
+        "soundRu": "эль а-э-ро-пуэ́р-то",
+        "en": "airport",
+        "ru": "аэропорт",
+        "audio": {
+          "es": "audio/es/reading/el-aeropuerto.es.mp3",
+          "mx": "audio/es/reading/el-aeropuerto.mx.mp3",
+          "car": "audio/es/reading/el-aeropuerto.car.mp3",
+          "and": "audio/es/reading/el-aeropuerto.and.mp3",
+          "rio": "audio/es/reading/el-aeropuerto.rio.mp3",
+          "cl": "audio/es/reading/el-aeropuerto.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
     "id": "enye",
     "pattern": "ñ",
     "title": "Ñ: 'ny'",
     "ipa": "/ɲ/",
     "soundEn": "ny, as in 'canyon'",
     "soundRu": "нь",
-    "rule": "{{ñ|нь}} — отдельная буква алфавита. Читается как мягкое «нь» перед гласной.",
+    "rule": "{{ñ|нь}} — отдельная буква алфавита, идёт после {{n|н}}. Читается как мягкое «нь»: {{-ña|нья}}, {{-ño|ньо}}. Тильда важна: без неё {{año|а́-ньо|год}} превращается в неприличное слово.",
     "examples": [
       {
         "text": "España",
@@ -14,9 +104,23 @@
         "soundRu": "эс-па́-нья",
         "en": "Spain",
         "ru": "Испания",
+        "variants": {
+          "car": {
+            "ipa": "/ehˈpa.ɲa/",
+            "soundRu": "эх-па́-нья"
+          },
+          "cl": {
+            "ipa": "/ehˈpa.ɲa/",
+            "soundRu": "эх-па́-нья"
+          }
+        },
         "audio": {
           "es": "audio/es/reading/espana.es.mp3",
-          "mx": "audio/es/reading/espana.mx.mp3"
+          "mx": "audio/es/reading/espana.mx.mp3",
+          "car": "audio/es/reading/espana.car.mp3",
+          "and": "audio/es/reading/espana.and.mp3",
+          "rio": "audio/es/reading/espana.rio.mp3",
+          "cl": "audio/es/reading/espana.cl.mp3"
         }
       },
       {
@@ -26,8 +130,12 @@
         "en": "boy / child",
         "ru": "мальчик / ребёнок",
         "audio": {
-          "es": "audio/es/reading/nino.es.mp3",
-          "mx": "audio/es/reading/nino.mx.mp3"
+          "es": "audio/es/reading/el-nino.es.mp3",
+          "mx": "audio/es/reading/el-nino.mx.mp3",
+          "car": "audio/es/reading/el-nino.car.mp3",
+          "and": "audio/es/reading/el-nino.and.mp3",
+          "rio": "audio/es/reading/el-nino.rio.mp3",
+          "cl": "audio/es/reading/el-nino.cl.mp3"
         }
       },
       {
@@ -37,8 +145,27 @@
         "en": "year",
         "ru": "год",
         "audio": {
-          "es": "audio/es/reading/ano.es.mp3",
-          "mx": "audio/es/reading/ano.mx.mp3"
+          "es": "audio/es/reading/el-ano.es.mp3",
+          "mx": "audio/es/reading/el-ano.mx.mp3",
+          "car": "audio/es/reading/el-ano.car.mp3",
+          "and": "audio/es/reading/el-ano.and.mp3",
+          "rio": "audio/es/reading/el-ano.rio.mp3",
+          "cl": "audio/es/reading/el-ano.cl.mp3"
+        }
+      },
+      {
+        "text": "la mañana",
+        "ipa": "/la maˈɲa.na/",
+        "soundRu": "ла ма-нья́-на",
+        "en": "morning",
+        "ru": "утро",
+        "audio": {
+          "es": "audio/es/reading/la-manana.es.mp3",
+          "mx": "audio/es/reading/la-manana.mx.mp3",
+          "car": "audio/es/reading/la-manana.car.mp3",
+          "and": "audio/es/reading/la-manana.and.mp3",
+          "rio": "audio/es/reading/la-manana.rio.mp3",
+          "cl": "audio/es/reading/la-manana.cl.mp3"
         }
       }
     ],
@@ -51,35 +178,74 @@
     "id": "h-silent",
     "pattern": "h",
     "title": "H: always silent",
-    "ipa": "—",
     "soundEn": "silent",
     "soundRu": "не читается",
-    "rule": "Буква {{h|не читается}} в испанском никогда не произносится. Исключение — сочетание {{ch|ч}}, это отдельный звук «ч».",
+    "rule": "Буква {{h|не читается}} никогда не произносится. Исключение — сочетание {{ch|ч}}: это отдельный звук «ч».",
     "examples": [
       {
         "text": "hola",
         "ipa": "/ˈo.la/",
         "soundRu": "о́-ла",
         "en": "hello",
-        "ru": "привет"
+        "ru": "привет",
+        "audio": {
+          "es": "audio/es/reading/hola.es.mp3",
+          "mx": "audio/es/reading/hola.mx.mp3",
+          "car": "audio/es/reading/hola.car.mp3",
+          "and": "audio/es/reading/hola.and.mp3",
+          "rio": "audio/es/reading/hola.rio.mp3",
+          "cl": "audio/es/reading/hola.cl.mp3"
+        }
       },
       {
         "text": "hoy",
         "ipa": "/oj/",
         "soundRu": "ой",
         "en": "today",
-        "ru": "сегодня"
+        "ru": "сегодня",
+        "audio": {
+          "es": "audio/es/reading/hoy.es.mp3",
+          "mx": "audio/es/reading/hoy.mx.mp3",
+          "car": "audio/es/reading/hoy.car.mp3",
+          "and": "audio/es/reading/hoy.and.mp3",
+          "rio": "audio/es/reading/hoy.rio.mp3",
+          "cl": "audio/es/reading/hoy.cl.mp3"
+        }
       },
       {
         "text": "el hotel",
         "ipa": "/el oˈtel/",
         "soundRu": "эль о-тэ́ль",
         "en": "hotel",
-        "ru": "гостиница"
+        "ru": "гостиница",
+        "audio": {
+          "es": "audio/es/reading/el-hotel.es.mp3",
+          "mx": "audio/es/reading/el-hotel.mx.mp3",
+          "car": "audio/es/reading/el-hotel.car.mp3",
+          "and": "audio/es/reading/el-hotel.and.mp3",
+          "rio": "audio/es/reading/el-hotel.rio.mp3",
+          "cl": "audio/es/reading/el-hotel.cl.mp3"
+        }
+      },
+      {
+        "text": "ahora",
+        "ipa": "/aˈo.ɾa/",
+        "soundRu": "а-о́-ра",
+        "en": "now",
+        "ru": "сейчас",
+        "audio": {
+          "es": "audio/es/reading/ahora.es.mp3",
+          "mx": "audio/es/reading/ahora.mx.mp3",
+          "car": "audio/es/reading/ahora.car.mp3",
+          "and": "audio/es/reading/ahora.and.mp3",
+          "rio": "audio/es/reading/ahora.rio.mp3",
+          "cl": "audio/es/reading/ahora.cl.mp3"
+        }
       }
     ],
     "exceptions": [
-      "{{el chocolate|эль чо-ко-ла́-тэ|шоколад}}"
+      "{{hie|йе}} в начале слова звучит как «йе»: {{el hielo|эль йе́-ло|лёд}}.",
+      "{{hue|уэ}} — как «уэ»: {{el huevo|эль уэ́-бо|яйцо}}."
     ],
     "categories": [
       "letters"
@@ -93,7 +259,7 @@
     "ipa": "/ʝ/",
     "soundEn": "y, as in 'yes'; 'sh' in Argentina and Uruguay",
     "soundRu": "й; в Аргентине и Уругвае — ш",
-    "rule": "Почти везде {{ll|й}} читается как «й» (так же, как {{y|й}}). В Аргентине и Уругвае — как «ш» или «ж». В части Анд {{ll|ль}} ещё звучит как мягкое «ль».",
+    "rule": "Почти везде {{ll|й}} читается как «й», так же, как {{y|й}}. В Аргентине и Уругвае — как «ш» (у старшего поколения скорее «ж»). В части Анд (Боливия, Парагвай, горы Перу) {{ll|ль}} ещё звучит как мягкое «ль».",
     "examples": [
       {
         "text": "la calle",
@@ -105,11 +271,15 @@
           "rio": {
             "ipa": "/la ˈka.ʃe/",
             "soundRu": "ла ка́-ше"
-          },
-          "and": {
-            "ipa": "/la ˈka.ʎe/",
-            "soundRu": "ла ка́-лье"
           }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-calle.es.mp3",
+          "mx": "audio/es/reading/la-calle.mx.mp3",
+          "car": "audio/es/reading/la-calle.car.mp3",
+          "and": "audio/es/reading/la-calle.and.mp3",
+          "rio": "audio/es/reading/la-calle.rio.mp3",
+          "cl": "audio/es/reading/la-calle.cl.mp3"
         }
       },
       {
@@ -123,6 +293,14 @@
             "ipa": "/el ˈpo.ʃo/",
             "soundRu": "эль по́-шо"
           }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-pollo.es.mp3",
+          "mx": "audio/es/reading/el-pollo.mx.mp3",
+          "car": "audio/es/reading/el-pollo.car.mp3",
+          "and": "audio/es/reading/el-pollo.and.mp3",
+          "rio": "audio/es/reading/el-pollo.rio.mp3",
+          "cl": "audio/es/reading/el-pollo.cl.mp3"
         }
       },
       {
@@ -136,6 +314,1079 @@
             "ipa": "/la ˈʃa.βe/",
             "soundRu": "ла ша́-бэ"
           }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-llave.es.mp3",
+          "mx": "audio/es/reading/la-llave.mx.mp3",
+          "car": "audio/es/reading/la-llave.car.mp3",
+          "and": "audio/es/reading/la-llave.and.mp3",
+          "rio": "audio/es/reading/la-llave.rio.mp3",
+          "cl": "audio/es/reading/la-llave.cl.mp3"
+        }
+      },
+      {
+        "text": "me llamo…",
+        "ipa": "/me ˈʝa.mo/",
+        "soundRu": "мэ я́-мо",
+        "en": "my name is…",
+        "ru": "меня зовут…",
+        "variants": {
+          "rio": {
+            "ipa": "/me ˈʃa.mo/",
+            "soundRu": "мэ ша́-мо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/me-llamo.es.mp3",
+          "mx": "audio/es/reading/me-llamo.mx.mp3",
+          "car": "audio/es/reading/me-llamo.car.mp3",
+          "and": "audio/es/reading/me-llamo.and.mp3",
+          "rio": "audio/es/reading/me-llamo.rio.mp3",
+          "cl": "audio/es/reading/me-llamo.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "y",
+    "pattern": "y",
+    "title": "Y: 'y', or 'ee' on its own",
+    "ipa": "/ʝ/ · /i/",
+    "soundEn": "y before a vowel; 'ee' when it means 'and'",
+    "soundRu": "й перед гласной; и — союз «и»",
+    "rule": "Перед гласной {{y|й}} читается как «й» (в Аргентине и Уругвае — «ш»). Одна, в значении «и», — как {{i|и}}: {{café y té|ка-фэ́ и тэ|кофе и чай}}. На конце слова после гласной — короткое «й»: {{hoy|ой|сегодня}}, {{muy|муй|очень}}.",
+    "examples": [
+      {
+        "text": "yo",
+        "ipa": "/ʝo/",
+        "soundRu": "йо",
+        "en": "I",
+        "ru": "я",
+        "variants": {
+          "rio": {
+            "ipa": "/ʃo/",
+            "soundRu": "шо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/yo.es.mp3",
+          "mx": "audio/es/reading/yo.mx.mp3",
+          "car": "audio/es/reading/yo.car.mp3",
+          "and": "audio/es/reading/yo.and.mp3",
+          "rio": "audio/es/reading/yo.rio.mp3",
+          "cl": "audio/es/reading/yo.cl.mp3"
+        }
+      },
+      {
+        "text": "la playa",
+        "ipa": "/la ˈpla.ʝa/",
+        "soundRu": "ла пла́-я",
+        "en": "beach",
+        "ru": "пляж",
+        "variants": {
+          "rio": {
+            "ipa": "/la ˈpla.ʃa/",
+            "soundRu": "ла пла́-ша"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-playa.es.mp3",
+          "mx": "audio/es/reading/la-playa.mx.mp3",
+          "car": "audio/es/reading/la-playa.car.mp3",
+          "and": "audio/es/reading/la-playa.and.mp3",
+          "rio": "audio/es/reading/la-playa.rio.mp3",
+          "cl": "audio/es/reading/la-playa.cl.mp3"
+        }
+      },
+      {
+        "text": "el desayuno",
+        "ipa": "/el de.saˈʝu.no/",
+        "soundRu": "эль дэ-са-ю́-но",
+        "en": "breakfast",
+        "ru": "завтрак",
+        "variants": {
+          "rio": {
+            "ipa": "/el de.saˈʃu.no/",
+            "soundRu": "эль дэ-са-шу́-но"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-desayuno.es.mp3",
+          "mx": "audio/es/reading/el-desayuno.mx.mp3",
+          "car": "audio/es/reading/el-desayuno.car.mp3",
+          "and": "audio/es/reading/el-desayuno.and.mp3",
+          "rio": "audio/es/reading/el-desayuno.rio.mp3",
+          "cl": "audio/es/reading/el-desayuno.cl.mp3"
+        }
+      },
+      {
+        "text": "muy",
+        "ipa": "/muj/",
+        "soundRu": "муй",
+        "en": "very",
+        "ru": "очень",
+        "audio": {
+          "es": "audio/es/reading/muy.es.mp3",
+          "mx": "audio/es/reading/muy.mx.mp3",
+          "car": "audio/es/reading/muy.car.mp3",
+          "and": "audio/es/reading/muy.and.mp3",
+          "rio": "audio/es/reading/muy.rio.mp3",
+          "cl": "audio/es/reading/muy.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "ch",
+    "pattern": "ch",
+    "title": "CH: 'ch'",
+    "ipa": "/tʃ/",
+    "soundEn": "ch, as in 'church'",
+    "soundRu": "ч (твёрдое)",
+    "rule": "{{ch|ч}} — как русское «ч», только твёрже. В Чили часто мягче, ближе к «ш»: {{Chile|чи́-ле|Чили}} звучит почти как «ши́-ле».",
+    "examples": [
+      {
+        "text": "el chocolate",
+        "ipa": "/el tʃo.koˈla.te/",
+        "soundRu": "эль чо-ко-ла́-тэ",
+        "en": "chocolate",
+        "ru": "шоколад",
+        "audio": {
+          "es": "audio/es/reading/el-chocolate.es.mp3",
+          "mx": "audio/es/reading/el-chocolate.mx.mp3",
+          "car": "audio/es/reading/el-chocolate.car.mp3",
+          "and": "audio/es/reading/el-chocolate.and.mp3",
+          "rio": "audio/es/reading/el-chocolate.rio.mp3",
+          "cl": "audio/es/reading/el-chocolate.cl.mp3"
+        }
+      },
+      {
+        "text": "la noche",
+        "ipa": "/la ˈno.tʃe/",
+        "soundRu": "ла но́-че",
+        "en": "night",
+        "ru": "ночь",
+        "audio": {
+          "es": "audio/es/reading/la-noche.es.mp3",
+          "mx": "audio/es/reading/la-noche.mx.mp3",
+          "car": "audio/es/reading/la-noche.car.mp3",
+          "and": "audio/es/reading/la-noche.and.mp3",
+          "rio": "audio/es/reading/la-noche.rio.mp3",
+          "cl": "audio/es/reading/la-noche.cl.mp3"
+        }
+      },
+      {
+        "text": "mucho",
+        "ipa": "/ˈmu.tʃo/",
+        "soundRu": "му́-чо",
+        "en": "a lot",
+        "ru": "много",
+        "audio": {
+          "es": "audio/es/reading/mucho.es.mp3",
+          "mx": "audio/es/reading/mucho.mx.mp3",
+          "car": "audio/es/reading/mucho.car.mp3",
+          "and": "audio/es/reading/mucho.and.mp3",
+          "rio": "audio/es/reading/mucho.rio.mp3",
+          "cl": "audio/es/reading/mucho.cl.mp3"
+        }
+      },
+      {
+        "text": "chao",
+        "ipa": "/ˈtʃa.o/",
+        "soundRu": "ча́-о",
+        "en": "bye",
+        "ru": "пока",
+        "audio": {
+          "es": "audio/es/reading/chao.es.mp3",
+          "mx": "audio/es/reading/chao.mx.mp3",
+          "car": "audio/es/reading/chao.car.mp3",
+          "and": "audio/es/reading/chao.and.mp3",
+          "rio": "audio/es/reading/chao.rio.mp3",
+          "cl": "audio/es/reading/chao.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "r-rr",
+    "pattern": "r / rr",
+    "title": "R and RR: tap and roll",
+    "ipa": "/ɾ/ · /r/",
+    "soundEn": "r = one quick tap; rr = a rolled r",
+    "soundRu": "р — одно касание; рр — раскатистое",
+    "rule": "Одна {{r|р}} между гласными — одно быстрое касание языком, как в слове «пора». {{rr|рр}} — долгое раскатистое «ррр». В начале слова и после {{n|н}}, {{l|л}}, {{s|с}} одна {{r|рр}} тоже раскатистая: {{el río|эль рри́-о|река}}. Это меняет смысл: {{pero|пэ́-ро|но}} — {{perro|пэ́-рро|собака}}.",
+    "examples": [
+      {
+        "text": "pero",
+        "ipa": "/ˈpe.ɾo/",
+        "soundRu": "пэ́-ро",
+        "en": "but",
+        "ru": "но",
+        "audio": {
+          "es": "audio/es/reading/pero.es.mp3",
+          "mx": "audio/es/reading/pero.mx.mp3",
+          "car": "audio/es/reading/pero.car.mp3",
+          "and": "audio/es/reading/pero.and.mp3",
+          "rio": "audio/es/reading/pero.rio.mp3",
+          "cl": "audio/es/reading/pero.cl.mp3"
+        }
+      },
+      {
+        "text": "el perro",
+        "ipa": "/el ˈpe.ro/",
+        "soundRu": "эль пэ́-рро",
+        "en": "dog",
+        "ru": "собака",
+        "audio": {
+          "es": "audio/es/reading/el-perro.es.mp3",
+          "mx": "audio/es/reading/el-perro.mx.mp3",
+          "car": "audio/es/reading/el-perro.car.mp3",
+          "and": "audio/es/reading/el-perro.and.mp3",
+          "rio": "audio/es/reading/el-perro.rio.mp3",
+          "cl": "audio/es/reading/el-perro.cl.mp3"
+        }
+      },
+      {
+        "text": "caro",
+        "ipa": "/ˈka.ɾo/",
+        "soundRu": "ка́-ро",
+        "en": "expensive",
+        "ru": "дорогой",
+        "audio": {
+          "es": "audio/es/reading/caro.es.mp3",
+          "mx": "audio/es/reading/caro.mx.mp3",
+          "car": "audio/es/reading/caro.car.mp3",
+          "and": "audio/es/reading/caro.and.mp3",
+          "rio": "audio/es/reading/caro.rio.mp3",
+          "cl": "audio/es/reading/caro.cl.mp3"
+        }
+      },
+      {
+        "text": "el carro",
+        "ipa": "/el ˈka.ro/",
+        "soundRu": "эль ка́-рро",
+        "en": "car (Latin America)",
+        "ru": "машина (Латинская Америка)",
+        "audio": {
+          "es": "audio/es/reading/el-carro.es.mp3",
+          "mx": "audio/es/reading/el-carro.mx.mp3",
+          "car": "audio/es/reading/el-carro.car.mp3",
+          "and": "audio/es/reading/el-carro.and.mp3",
+          "rio": "audio/es/reading/el-carro.rio.mp3",
+          "cl": "audio/es/reading/el-carro.cl.mp3"
+        }
+      },
+      {
+        "text": "el río",
+        "ipa": "/el ˈri.o/",
+        "soundRu": "эль рри́-о",
+        "en": "river",
+        "ru": "река",
+        "audio": {
+          "es": "audio/es/reading/el-rio.es.mp3",
+          "mx": "audio/es/reading/el-rio.mx.mp3",
+          "car": "audio/es/reading/el-rio.car.mp3",
+          "and": "audio/es/reading/el-rio.and.mp3",
+          "rio": "audio/es/reading/el-rio.rio.mp3",
+          "cl": "audio/es/reading/el-rio.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "jota",
+    "pattern": "j",
+    "title": "J: a breathy 'h'",
+    "ipa": "/x/ · /h/",
+    "soundEn": "kh in Spain (harsh), h in Latin America (soft)",
+    "soundRu": "х (в Испании жёсткое, в Латинской Америке мягче)",
+    "rule": "{{j|х}} всегда читается как «х». В Испании — жёсткое, с хрипотцой. В Латинской Америке мягче, а на Карибах и в Колумбии почти как английское {{en:h}}. Никогда не как английское {{en:j}}: {{José|хо-сэ́|Хосе}}.",
+    "examples": [
+      {
+        "text": "el ajo",
+        "ipa": "/el ˈa.xo/",
+        "soundRu": "эль а́-хо",
+        "en": "garlic",
+        "ru": "чеснок",
+        "variants": {
+          "car": {
+            "ipa": "/el ˈa.ho/",
+            "soundRu": "эль а́-хо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-ajo.es.mp3",
+          "mx": "audio/es/reading/el-ajo.mx.mp3",
+          "car": "audio/es/reading/el-ajo.car.mp3",
+          "and": "audio/es/reading/el-ajo.and.mp3",
+          "rio": "audio/es/reading/el-ajo.rio.mp3",
+          "cl": "audio/es/reading/el-ajo.cl.mp3"
+        }
+      },
+      {
+        "text": "joven",
+        "ipa": "/ˈxo.βen/",
+        "soundRu": "хо́-бэн",
+        "en": "young",
+        "ru": "молодой",
+        "variants": {
+          "car": {
+            "ipa": "/ˈho.βen/",
+            "soundRu": "хо́-бэн"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/joven.es.mp3",
+          "mx": "audio/es/reading/joven.mx.mp3",
+          "car": "audio/es/reading/joven.car.mp3",
+          "and": "audio/es/reading/joven.and.mp3",
+          "rio": "audio/es/reading/joven.rio.mp3",
+          "cl": "audio/es/reading/joven.cl.mp3"
+        }
+      },
+      {
+        "text": "rojo",
+        "ipa": "/ˈro.xo/",
+        "soundRu": "рро́-хо",
+        "en": "red",
+        "ru": "красный",
+        "variants": {
+          "car": {
+            "ipa": "/ˈro.ho/",
+            "soundRu": "рро́-хо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/rojo.es.mp3",
+          "mx": "audio/es/reading/rojo.mx.mp3",
+          "car": "audio/es/reading/rojo.car.mp3",
+          "and": "audio/es/reading/rojo.and.mp3",
+          "rio": "audio/es/reading/rojo.rio.mp3",
+          "cl": "audio/es/reading/rojo.cl.mp3"
+        }
+      },
+      {
+        "text": "José",
+        "ipa": "/xoˈse/",
+        "soundRu": "хо-сэ́",
+        "en": "José (name)",
+        "ru": "Хосе",
+        "variants": {
+          "car": {
+            "ipa": "/hoˈse/",
+            "soundRu": "хо-сэ́"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/jose.es.mp3",
+          "mx": "audio/es/reading/jose.mx.mp3",
+          "car": "audio/es/reading/jose.car.mp3",
+          "and": "audio/es/reading/jose.and.mp3",
+          "rio": "audio/es/reading/jose.rio.mp3",
+          "cl": "audio/es/reading/jose.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "g",
+    "pattern": "g",
+    "title": "G: hard, or like J before e, i",
+    "ipa": "/ɡ/ · /x/",
+    "soundEn": "g as in 'go'; before e, i = Spanish j",
+    "soundRu": "г; перед e, i — х",
+    "rule": "{{ga|га}}, {{go|го}}, {{gu|гу}} — твёрдое «г» (между гласными очень мягкое). {{ge|хэ}}, {{gi|хи}} — как {{j|х}}: {{la gente|ла хэ́н-тэ|люди}}.",
+    "examples": [
+      {
+        "text": "el gato",
+        "ipa": "/el ˈɣa.to/",
+        "soundRu": "эль га́-то",
+        "en": "cat",
+        "ru": "кот",
+        "audio": {
+          "es": "audio/es/reading/el-gato.es.mp3",
+          "mx": "audio/es/reading/el-gato.mx.mp3",
+          "car": "audio/es/reading/el-gato.car.mp3",
+          "and": "audio/es/reading/el-gato.and.mp3",
+          "rio": "audio/es/reading/el-gato.rio.mp3",
+          "cl": "audio/es/reading/el-gato.cl.mp3"
+        }
+      },
+      {
+        "text": "el amigo",
+        "ipa": "/el aˈmi.ɣo/",
+        "soundRu": "эль а-ми́-го",
+        "en": "friend",
+        "ru": "друг",
+        "audio": {
+          "es": "audio/es/reading/el-amigo.es.mp3",
+          "mx": "audio/es/reading/el-amigo.mx.mp3",
+          "car": "audio/es/reading/el-amigo.car.mp3",
+          "and": "audio/es/reading/el-amigo.and.mp3",
+          "rio": "audio/es/reading/el-amigo.rio.mp3",
+          "cl": "audio/es/reading/el-amigo.cl.mp3"
+        }
+      },
+      {
+        "text": "la gente",
+        "ipa": "/la ˈxen.te/",
+        "soundRu": "ла хэ́н-тэ",
+        "en": "people",
+        "ru": "люди",
+        "variants": {
+          "car": {
+            "ipa": "/la ˈhen.te/",
+            "soundRu": "ла хэ́н-тэ"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-gente.es.mp3",
+          "mx": "audio/es/reading/la-gente.mx.mp3",
+          "car": "audio/es/reading/la-gente.car.mp3",
+          "and": "audio/es/reading/la-gente.and.mp3",
+          "rio": "audio/es/reading/la-gente.rio.mp3",
+          "cl": "audio/es/reading/la-gente.cl.mp3"
+        }
+      },
+      {
+        "text": "Argentina",
+        "ipa": "/aɾ.xenˈti.na/",
+        "soundRu": "ар-хэн-ти́-на",
+        "en": "Argentina",
+        "ru": "Аргентина",
+        "variants": {
+          "car": {
+            "ipa": "/aɾ.henˈti.na/",
+            "soundRu": "ар-хэн-ти́-на"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/argentina.es.mp3",
+          "mx": "audio/es/reading/argentina.mx.mp3",
+          "car": "audio/es/reading/argentina.car.mp3",
+          "and": "audio/es/reading/argentina.and.mp3",
+          "rio": "audio/es/reading/argentina.rio.mp3",
+          "cl": "audio/es/reading/argentina.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "gu-gue",
+    "pattern": "gu / gü",
+    "title": "GUE, GUI and GÜE, GÜI",
+    "ipa": "/ɡe ɡi/ · /ɡwe ɡwi/",
+    "soundEn": "gue, gui = 'geh', 'gee' (u silent); güe, güi = 'gweh', 'gwee'",
+    "soundRu": "gue, gui = гэ, ги; güe, güi = гуэ, гуи",
+    "rule": "Чтобы {{g|г}} перед {{e|э}}, {{i|и}} звучала твёрдо, пишут немую {{u|не читается}}: {{la guerra|ла гэ́-рра|война}}, {{la guitarra|ла ги-та́-рра|гитара}}. Две точки над {{ü|у}} значат, что её читать нужно: {{el pingüino|эль пин-гуи́-но|пингвин}}. Перед {{a|а}} {{gu|гу}} читается всегда: {{el agua|эль а́-гуа|вода}}.",
+    "examples": [
+      {
+        "text": "la guerra",
+        "ipa": "/la ˈɣe.ra/",
+        "soundRu": "ла гэ́-рра",
+        "en": "war",
+        "ru": "война",
+        "audio": {
+          "es": "audio/es/reading/la-guerra.es.mp3",
+          "mx": "audio/es/reading/la-guerra.mx.mp3",
+          "car": "audio/es/reading/la-guerra.car.mp3",
+          "and": "audio/es/reading/la-guerra.and.mp3",
+          "rio": "audio/es/reading/la-guerra.rio.mp3",
+          "cl": "audio/es/reading/la-guerra.cl.mp3"
+        }
+      },
+      {
+        "text": "la guitarra",
+        "ipa": "/la ɣiˈta.ra/",
+        "soundRu": "ла ги-та́-рра",
+        "en": "guitar",
+        "ru": "гитара",
+        "audio": {
+          "es": "audio/es/reading/la-guitarra.es.mp3",
+          "mx": "audio/es/reading/la-guitarra.mx.mp3",
+          "car": "audio/es/reading/la-guitarra.car.mp3",
+          "and": "audio/es/reading/la-guitarra.and.mp3",
+          "rio": "audio/es/reading/la-guitarra.rio.mp3",
+          "cl": "audio/es/reading/la-guitarra.cl.mp3"
+        }
+      },
+      {
+        "text": "el pingüino",
+        "ipa": "/el piŋˈɡwi.no/",
+        "soundRu": "эль пин-гуи́-но",
+        "en": "penguin",
+        "ru": "пингвин",
+        "audio": {
+          "es": "audio/es/reading/el-pinguino.es.mp3",
+          "mx": "audio/es/reading/el-pinguino.mx.mp3",
+          "car": "audio/es/reading/el-pinguino.car.mp3",
+          "and": "audio/es/reading/el-pinguino.and.mp3",
+          "rio": "audio/es/reading/el-pinguino.rio.mp3",
+          "cl": "audio/es/reading/el-pinguino.cl.mp3"
+        }
+      },
+      {
+        "text": "la vergüenza",
+        "ipa": "/la βeɾˈɣwen.sa/",
+        "soundRu": "ла бэр-гуэ́н-са",
+        "en": "shame, embarrassment",
+        "ru": "стыд",
+        "variants": {
+          "es": {
+            "ipa": "/la βeɾˈɣwen.θa/",
+            "soundRu": "ла бэр-гуэ́н-θа"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-verguenza.es.mp3",
+          "mx": "audio/es/reading/la-verguenza.mx.mp3",
+          "car": "audio/es/reading/la-verguenza.car.mp3",
+          "and": "audio/es/reading/la-verguenza.and.mp3",
+          "rio": "audio/es/reading/la-verguenza.rio.mp3",
+          "cl": "audio/es/reading/la-verguenza.cl.mp3"
+        }
+      },
+      {
+        "text": "el agua",
+        "ipa": "/el ˈa.ɣwa/",
+        "soundRu": "эль а́-гуа",
+        "en": "water",
+        "ru": "вода",
+        "audio": {
+          "es": "audio/es/reading/el-agua.es.mp3",
+          "mx": "audio/es/reading/el-agua.mx.mp3",
+          "car": "audio/es/reading/el-agua.car.mp3",
+          "and": "audio/es/reading/el-agua.and.mp3",
+          "rio": "audio/es/reading/el-agua.rio.mp3",
+          "cl": "audio/es/reading/el-agua.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "qu",
+    "pattern": "qu",
+    "title": "QU: 'k'",
+    "ipa": "/k/",
+    "soundEn": "k (the u is silent)",
+    "soundRu": "к (u не читается)",
+    "rule": "{{que|кэ}}, {{qui|ки}} читаются «кэ», «ки», {{u|не читается}}. Буква {{k|к}} встречается только в заимствованиях: {{el kilo|эль ки́-ло|килограмм}}.",
+    "examples": [
+      {
+        "text": "¿qué?",
+        "ipa": "/ke/",
+        "soundRu": "кэ",
+        "en": "what?",
+        "ru": "что?",
+        "audio": {
+          "es": "audio/es/reading/que.es.mp3",
+          "mx": "audio/es/reading/que.mx.mp3",
+          "car": "audio/es/reading/que.car.mp3",
+          "and": "audio/es/reading/que.and.mp3",
+          "rio": "audio/es/reading/que.rio.mp3",
+          "cl": "audio/es/reading/que.cl.mp3"
+        }
+      },
+      {
+        "text": "el queso",
+        "ipa": "/el ˈke.so/",
+        "soundRu": "эль кэ́-со",
+        "en": "cheese",
+        "ru": "сыр",
+        "audio": {
+          "es": "audio/es/reading/el-queso.es.mp3",
+          "mx": "audio/es/reading/el-queso.mx.mp3",
+          "car": "audio/es/reading/el-queso.car.mp3",
+          "and": "audio/es/reading/el-queso.and.mp3",
+          "rio": "audio/es/reading/el-queso.rio.mp3",
+          "cl": "audio/es/reading/el-queso.cl.mp3"
+        }
+      },
+      {
+        "text": "aquí",
+        "ipa": "/aˈki/",
+        "soundRu": "а-ки́",
+        "en": "here",
+        "ru": "здесь",
+        "audio": {
+          "es": "audio/es/reading/aqui.es.mp3",
+          "mx": "audio/es/reading/aqui.mx.mp3",
+          "car": "audio/es/reading/aqui.car.mp3",
+          "and": "audio/es/reading/aqui.and.mp3",
+          "rio": "audio/es/reading/aqui.rio.mp3",
+          "cl": "audio/es/reading/aqui.cl.mp3"
+        }
+      },
+      {
+        "text": "quince",
+        "ipa": "/ˈkin.se/",
+        "soundRu": "ки́н-сэ",
+        "en": "fifteen",
+        "ru": "пятнадцать",
+        "variants": {
+          "es": {
+            "ipa": "/ˈkin.θe/",
+            "soundRu": "ки́н-θэ"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/quince.es.mp3",
+          "mx": "audio/es/reading/quince.mx.mp3",
+          "car": "audio/es/reading/quince.car.mp3",
+          "and": "audio/es/reading/quince.and.mp3",
+          "rio": "audio/es/reading/quince.rio.mp3",
+          "cl": "audio/es/reading/quince.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "c",
+    "pattern": "c",
+    "title": "C: 'k', or 's / th' before e, i",
+    "ipa": "/k/ · /s/ · /θ/",
+    "soundEn": "k before a, o, u; before e, i: 's' (th in Spain)",
+    "soundRu": "к; перед e, i — с (в Испании θ)",
+    "rule": "{{ca|ка}}, {{co|ко}}, {{cu|ку}} — «к». {{ce|сэ}}, {{ci|си}} — «с» в Латинской Америке и «θ» (как английское {{en:th}} в слове {{en:think}}) в большей части Испании. Подробнее — в карточке {{distinción|дис-тин-сьо́н|различение}} в разделе вариантов.",
+    "examples": [
+      {
+        "text": "la casa",
+        "ipa": "/la ˈka.sa/",
+        "soundRu": "ла ка́-са",
+        "en": "house",
+        "ru": "дом",
+        "audio": {
+          "es": "audio/es/reading/la-casa.es.mp3",
+          "mx": "audio/es/reading/la-casa.mx.mp3",
+          "car": "audio/es/reading/la-casa.car.mp3",
+          "and": "audio/es/reading/la-casa.and.mp3",
+          "rio": "audio/es/reading/la-casa.rio.mp3",
+          "cl": "audio/es/reading/la-casa.cl.mp3"
+        }
+      },
+      {
+        "text": "el café",
+        "ipa": "/el kaˈfe/",
+        "soundRu": "эль ка-фэ́",
+        "en": "coffee",
+        "ru": "кофе",
+        "audio": {
+          "es": "audio/es/reading/el-cafe.es.mp3",
+          "mx": "audio/es/reading/el-cafe.mx.mp3",
+          "car": "audio/es/reading/el-cafe.car.mp3",
+          "and": "audio/es/reading/el-cafe.and.mp3",
+          "rio": "audio/es/reading/el-cafe.rio.mp3",
+          "cl": "audio/es/reading/el-cafe.cl.mp3"
+        }
+      },
+      {
+        "text": "la cena",
+        "ipa": "/la ˈse.na/",
+        "soundRu": "ла сэ́-на",
+        "en": "dinner",
+        "ru": "ужин",
+        "variants": {
+          "es": {
+            "ipa": "/la ˈθe.na/",
+            "soundRu": "ла θэ́-на"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-cena.es.mp3",
+          "mx": "audio/es/reading/la-cena.mx.mp3",
+          "car": "audio/es/reading/la-cena.car.mp3",
+          "and": "audio/es/reading/la-cena.and.mp3",
+          "rio": "audio/es/reading/la-cena.rio.mp3",
+          "cl": "audio/es/reading/la-cena.cl.mp3"
+        }
+      },
+      {
+        "text": "el cine",
+        "ipa": "/el ˈsi.ne/",
+        "soundRu": "эль си́-нэ",
+        "en": "cinema",
+        "ru": "кино",
+        "variants": {
+          "es": {
+            "ipa": "/el ˈθi.ne/",
+            "soundRu": "эль θи́-нэ"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-cine.es.mp3",
+          "mx": "audio/es/reading/el-cine.mx.mp3",
+          "car": "audio/es/reading/el-cine.car.mp3",
+          "and": "audio/es/reading/el-cine.and.mp3",
+          "rio": "audio/es/reading/el-cine.rio.mp3",
+          "cl": "audio/es/reading/el-cine.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "z",
+    "pattern": "z",
+    "title": "Z: 's' (or 'th' in Spain)",
+    "ipa": "/s/ · /θ/",
+    "soundEn": "s; th in most of Spain",
+    "soundRu": "с; в Испании θ",
+    "rule": "{{z|с}} читается как {{s|с}} в Латинской Америке и как «θ» в Испании. Никогда не как русское «з». Перед {{e|э}}, {{i|и}} пишут {{c|с}}: {{el lápiz|эль ла́-пис|карандаш}} — {{los lápices|лос ла́-пи-сэс|карандаши}}.",
+    "examples": [
+      {
+        "text": "el zapato",
+        "ipa": "/el saˈpa.to/",
+        "soundRu": "эль са-па́-то",
+        "en": "shoe",
+        "ru": "ботинок, туфля",
+        "variants": {
+          "es": {
+            "ipa": "/el θaˈpa.to/",
+            "soundRu": "эль θа-па́-то"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-zapato.es.mp3",
+          "mx": "audio/es/reading/el-zapato.mx.mp3",
+          "car": "audio/es/reading/el-zapato.car.mp3",
+          "and": "audio/es/reading/el-zapato.and.mp3",
+          "rio": "audio/es/reading/el-zapato.rio.mp3",
+          "cl": "audio/es/reading/el-zapato.cl.mp3"
+        }
+      },
+      {
+        "text": "la cerveza",
+        "ipa": "/la seɾˈβe.sa/",
+        "soundRu": "ла сэр-бэ́-са",
+        "en": "beer",
+        "ru": "пиво",
+        "variants": {
+          "es": {
+            "ipa": "/la θeɾˈβe.θa/",
+            "soundRu": "ла θэр-бэ́-θа"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-cerveza.es.mp3",
+          "mx": "audio/es/reading/la-cerveza.mx.mp3",
+          "car": "audio/es/reading/la-cerveza.car.mp3",
+          "and": "audio/es/reading/la-cerveza.and.mp3",
+          "rio": "audio/es/reading/la-cerveza.rio.mp3",
+          "cl": "audio/es/reading/la-cerveza.cl.mp3"
+        }
+      },
+      {
+        "text": "la plaza",
+        "ipa": "/la ˈpla.sa/",
+        "soundRu": "ла пла́-са",
+        "en": "square",
+        "ru": "площадь",
+        "variants": {
+          "es": {
+            "ipa": "/la ˈpla.θa/",
+            "soundRu": "ла пла́-θа"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-plaza.es.mp3",
+          "mx": "audio/es/reading/la-plaza.mx.mp3",
+          "car": "audio/es/reading/la-plaza.car.mp3",
+          "and": "audio/es/reading/la-plaza.and.mp3",
+          "rio": "audio/es/reading/la-plaza.rio.mp3",
+          "cl": "audio/es/reading/la-plaza.cl.mp3"
+        }
+      },
+      {
+        "text": "diez",
+        "ipa": "/djes/",
+        "soundRu": "дьес",
+        "en": "ten",
+        "ru": "десять",
+        "variants": {
+          "es": {
+            "ipa": "/djeθ/",
+            "soundRu": "дьеθ"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/diez.es.mp3",
+          "mx": "audio/es/reading/diez.mx.mp3",
+          "car": "audio/es/reading/diez.car.mp3",
+          "and": "audio/es/reading/diez.and.mp3",
+          "rio": "audio/es/reading/diez.rio.mp3",
+          "cl": "audio/es/reading/diez.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "b-v",
+    "pattern": "b = v",
+    "title": "B and V: the same sound",
+    "ipa": "/b/ · /β/",
+    "soundEn": "both b; between vowels a soft b with lips not quite closed",
+    "soundRu": "б; между гласными мягкое, губы почти не смыкаются",
+    "rule": "{{b|б}} и {{v|б}} звучат одинаково. В начале фразы и после {{m|м}}, {{n|н}} — обычное «б». Между гласными губы почти не смыкаются, и звук мягкий, похожий на «в». Испанцы, чтобы различить на письме, говорят «{{be larga|бэ ла́р-га|длинная б}}» и «{{uve|у́-бэ|в}}».",
+    "examples": [
+      {
+        "text": "bien",
+        "ipa": "/bjen/",
+        "soundRu": "бьен",
+        "en": "well",
+        "ru": "хорошо",
+        "audio": {
+          "es": "audio/es/reading/bien.es.mp3",
+          "mx": "audio/es/reading/bien.mx.mp3",
+          "car": "audio/es/reading/bien.car.mp3",
+          "and": "audio/es/reading/bien.and.mp3",
+          "rio": "audio/es/reading/bien.rio.mp3",
+          "cl": "audio/es/reading/bien.cl.mp3"
+        }
+      },
+      {
+        "text": "el vino",
+        "ipa": "/el ˈβi.no/",
+        "soundRu": "эль би́-но",
+        "en": "wine",
+        "ru": "вино",
+        "audio": {
+          "es": "audio/es/reading/el-vino.es.mp3",
+          "mx": "audio/es/reading/el-vino.mx.mp3",
+          "car": "audio/es/reading/el-vino.car.mp3",
+          "and": "audio/es/reading/el-vino.and.mp3",
+          "rio": "audio/es/reading/el-vino.rio.mp3",
+          "cl": "audio/es/reading/el-vino.cl.mp3"
+        }
+      },
+      {
+        "text": "nuevo",
+        "ipa": "/ˈnwe.βo/",
+        "soundRu": "нуэ́-бо",
+        "en": "new",
+        "ru": "новый",
+        "audio": {
+          "es": "audio/es/reading/nuevo.es.mp3",
+          "mx": "audio/es/reading/nuevo.mx.mp3",
+          "car": "audio/es/reading/nuevo.car.mp3",
+          "and": "audio/es/reading/nuevo.and.mp3",
+          "rio": "audio/es/reading/nuevo.rio.mp3",
+          "cl": "audio/es/reading/nuevo.cl.mp3"
+        }
+      },
+      {
+        "text": "Bolivia",
+        "ipa": "/boˈli.βja/",
+        "soundRu": "бо-ли́-бья",
+        "en": "Bolivia",
+        "ru": "Боливия",
+        "audio": {
+          "es": "audio/es/reading/bolivia.es.mp3",
+          "mx": "audio/es/reading/bolivia.mx.mp3",
+          "car": "audio/es/reading/bolivia.car.mp3",
+          "and": "audio/es/reading/bolivia.and.mp3",
+          "rio": "audio/es/reading/bolivia.rio.mp3",
+          "cl": "audio/es/reading/bolivia.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "d-soft",
+    "pattern": "d",
+    "title": "D: soft between vowels",
+    "ipa": "/d/ · /ð/",
+    "soundEn": "d; between vowels like 'th' in 'this'",
+    "soundRu": "д; между гласными очень мягкое",
+    "rule": "После паузы и после {{n|н}}, {{l|л}} — обычное «д». Между гласными и на конце слова — мягкое, как английское {{en:th}} в слове {{en:this}}. В конце слова часто почти не слышно: {{Madrid|ма-дри́д|Мадрид}}, {{usted|ус-тэ́д|вы}}. На Карибах и в быстрой испанской речи {{-ado|-ао}}: {{cansado|кан-са́-о|уставший}}.",
+    "examples": [
+      {
+        "text": "nada",
+        "ipa": "/ˈna.ða/",
+        "soundRu": "на́-да",
+        "en": "nothing",
+        "ru": "ничего",
+        "audio": {
+          "es": "audio/es/reading/nada.es.mp3",
+          "mx": "audio/es/reading/nada.mx.mp3",
+          "car": "audio/es/reading/nada.car.mp3",
+          "and": "audio/es/reading/nada.and.mp3",
+          "rio": "audio/es/reading/nada.rio.mp3",
+          "cl": "audio/es/reading/nada.cl.mp3"
+        }
+      },
+      {
+        "text": "el dedo",
+        "ipa": "/el ˈde.ðo/",
+        "soundRu": "эль дэ́-до",
+        "en": "finger",
+        "ru": "палец",
+        "audio": {
+          "es": "audio/es/reading/el-dedo.es.mp3",
+          "mx": "audio/es/reading/el-dedo.mx.mp3",
+          "car": "audio/es/reading/el-dedo.car.mp3",
+          "and": "audio/es/reading/el-dedo.and.mp3",
+          "rio": "audio/es/reading/el-dedo.rio.mp3",
+          "cl": "audio/es/reading/el-dedo.cl.mp3"
+        }
+      },
+      {
+        "text": "la ciudad",
+        "ipa": "/la sjuˈðað/",
+        "soundRu": "ла сью-да́д",
+        "en": "city",
+        "ru": "город",
+        "variants": {
+          "es": {
+            "ipa": "/la θjuˈðað/",
+            "soundRu": "ла θью-да́д"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-ciudad.es.mp3",
+          "mx": "audio/es/reading/la-ciudad.mx.mp3",
+          "car": "audio/es/reading/la-ciudad.car.mp3",
+          "and": "audio/es/reading/la-ciudad.and.mp3",
+          "rio": "audio/es/reading/la-ciudad.rio.mp3",
+          "cl": "audio/es/reading/la-ciudad.cl.mp3"
+        }
+      },
+      {
+        "text": "dónde",
+        "ipa": "/ˈdon.de/",
+        "soundRu": "до́н-дэ",
+        "en": "where",
+        "ru": "где",
+        "audio": {
+          "es": "audio/es/reading/donde.es.mp3",
+          "mx": "audio/es/reading/donde.mx.mp3",
+          "car": "audio/es/reading/donde.car.mp3",
+          "and": "audio/es/reading/donde.and.mp3",
+          "rio": "audio/es/reading/donde.rio.mp3",
+          "cl": "audio/es/reading/donde.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "x",
+    "pattern": "x",
+    "title": "X: 'ks', and a few surprises",
+    "ipa": "/ks/ · /x/ · /s/",
+    "soundEn": "ks; in México, Oaxaca, Texas = Spanish j; in some Aztec names = s",
+    "soundRu": "кс; в «México» — х; в некоторых индейских названиях — с",
+    "rule": "Обычно {{x|кс}}: {{el taxi|эль та́к-си|такси}}. В старых названиях {{x|х}} читается как {{j|х}}: {{México|мэ́-хи-ко|Мексика}} (раньше писали и {{Méjico|мэ́-хи-ко|Мексика}}), {{Oaxaca|о-а-ха́-ка|Оахака}}, {{Texas|тэ́-хас|Техас}}. В некоторых ацтекских названиях — как «с»: {{Xochimilco|со-чи-ми́ль-ко|Сочимилько}}.",
+    "examples": [
+      {
+        "text": "México",
+        "ipa": "/ˈme.xi.ko/",
+        "soundRu": "мэ́-хи-ко",
+        "en": "Mexico",
+        "ru": "Мексика",
+        "variants": {
+          "car": {
+            "ipa": "/ˈme.hi.ko/",
+            "soundRu": "мэ́-хи-ко"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/mexico.es.mp3",
+          "mx": "audio/es/reading/mexico.mx.mp3",
+          "car": "audio/es/reading/mexico.car.mp3",
+          "and": "audio/es/reading/mexico.and.mp3",
+          "rio": "audio/es/reading/mexico.rio.mp3",
+          "cl": "audio/es/reading/mexico.cl.mp3"
+        }
+      },
+      {
+        "text": "el taxi",
+        "ipa": "/el ˈtak.si/",
+        "soundRu": "эль та́к-си",
+        "en": "taxi",
+        "ru": "такси",
+        "audio": {
+          "es": "audio/es/reading/el-taxi.es.mp3",
+          "mx": "audio/es/reading/el-taxi.mx.mp3",
+          "car": "audio/es/reading/el-taxi.car.mp3",
+          "and": "audio/es/reading/el-taxi.and.mp3",
+          "rio": "audio/es/reading/el-taxi.rio.mp3",
+          "cl": "audio/es/reading/el-taxi.cl.mp3"
+        }
+      },
+      {
+        "text": "el examen",
+        "ipa": "/el ekˈsa.men/",
+        "soundRu": "эль эк-са́-мэн",
+        "en": "exam",
+        "ru": "экзамен",
+        "audio": {
+          "es": "audio/es/reading/el-examen.es.mp3",
+          "mx": "audio/es/reading/el-examen.mx.mp3",
+          "car": "audio/es/reading/el-examen.car.mp3",
+          "and": "audio/es/reading/el-examen.and.mp3",
+          "rio": "audio/es/reading/el-examen.rio.mp3",
+          "cl": "audio/es/reading/el-examen.cl.mp3"
+        }
+      },
+      {
+        "text": "Xochimilco",
+        "ipa": "/so.tʃiˈmil.ko/",
+        "soundRu": "со-чи-ми́ль-ко",
+        "en": "Xochimilco (in Mexico City)",
+        "ru": "Сочимилько (район Мехико)",
+        "audio": {
+          "es": "audio/es/reading/xochimilco.es.mp3",
+          "mx": "audio/es/reading/xochimilco.mx.mp3",
+          "car": "audio/es/reading/xochimilco.car.mp3",
+          "and": "audio/es/reading/xochimilco.and.mp3",
+          "rio": "audio/es/reading/xochimilco.rio.mp3",
+          "cl": "audio/es/reading/xochimilco.cl.mp3"
         }
       }
     ],

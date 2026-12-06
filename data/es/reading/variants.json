@@ -1,0 +1,886 @@
+[
+  {
+    "id": "distincion-seseo",
+    "pattern": "z · ce · ci",
+    "title": "Spain's 'th' and everyone else's 's'",
+    "ipa": "/θ/ · /s/",
+    "soundEn": "th (Spain) · s (Latin America, Canaries, most of Andalusia)",
+    "soundRu": "θ (Испания) · с (Латинская Америка)",
+    "rule": "В большей части Испании {{z|θ}} и {{c|θ}} перед {{e|э}}, {{i|и}} звучат как английское {{en:th}} в слове {{en:think}}, а {{s|с}} остаётся «с». Это {{la distinción|ла дис-тин-θьо́н|различение}}: {{casa|ка́-са|дом}} и {{caza|ка́-θа|охота}} звучат по-разному. Во всей Латинской Америке, на Канарских островах и в большей части Андалусии все три звучат как «с» — {{el seseo|эль сэ-сэ́-о|сесео}}. В части Андалусии наоборот, всё как «θ» ({{el ceceo|эль θэ-θэ́-о|сесео}}). Обе нормы правильные.",
+    "examples": [
+      {
+        "text": "la cerveza",
+        "ipa": "/la seɾˈβe.sa/",
+        "soundRu": "ла сэр-бэ́-са",
+        "en": "beer",
+        "ru": "пиво",
+        "variants": {
+          "es": {
+            "ipa": "/la θeɾˈβe.θa/",
+            "soundRu": "ла θэр-бэ́-θа"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-cerveza.es.mp3",
+          "mx": "audio/es/reading/la-cerveza.mx.mp3",
+          "car": "audio/es/reading/la-cerveza.car.mp3",
+          "and": "audio/es/reading/la-cerveza.and.mp3",
+          "rio": "audio/es/reading/la-cerveza.rio.mp3",
+          "cl": "audio/es/reading/la-cerveza.cl.mp3"
+        }
+      },
+      {
+        "text": "gracias",
+        "ipa": "/ˈɡɾa.sjas/",
+        "soundRu": "гра́-сьяс",
+        "en": "thank you",
+        "ru": "спасибо",
+        "variants": {
+          "es": {
+            "ipa": "/ˈɡɾa.θjas/",
+            "soundRu": "гра́-θьяс"
+          },
+          "car": {
+            "ipa": "/ˈɡɾa.sjah/",
+            "soundRu": "гра́-сьях"
+          },
+          "cl": {
+            "ipa": "/ˈɡɾa.sjah/",
+            "soundRu": "гра́-сьях"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/gracias.es.mp3",
+          "mx": "audio/es/reading/gracias.mx.mp3",
+          "car": "audio/es/reading/gracias.car.mp3",
+          "and": "audio/es/reading/gracias.and.mp3",
+          "rio": "audio/es/reading/gracias.rio.mp3",
+          "cl": "audio/es/reading/gracias.cl.mp3"
+        }
+      },
+      {
+        "text": "el zapato",
+        "ipa": "/el saˈpa.to/",
+        "soundRu": "эль са-па́-то",
+        "en": "shoe",
+        "ru": "ботинок",
+        "variants": {
+          "es": {
+            "ipa": "/el θaˈpa.to/",
+            "soundRu": "эль θа-па́-то"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-zapato.es.mp3",
+          "mx": "audio/es/reading/el-zapato.mx.mp3",
+          "car": "audio/es/reading/el-zapato.car.mp3",
+          "and": "audio/es/reading/el-zapato.and.mp3",
+          "rio": "audio/es/reading/el-zapato.rio.mp3",
+          "cl": "audio/es/reading/el-zapato.cl.mp3"
+        }
+      },
+      {
+        "text": "cien",
+        "ipa": "/sjen/",
+        "soundRu": "сьен",
+        "en": "a hundred",
+        "ru": "сто",
+        "variants": {
+          "es": {
+            "ipa": "/θjen/",
+            "soundRu": "θьен"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/cien.es.mp3",
+          "mx": "audio/es/reading/cien.mx.mp3",
+          "car": "audio/es/reading/cien.car.mp3",
+          "and": "audio/es/reading/cien.and.mp3",
+          "rio": "audio/es/reading/cien.rio.mp3",
+          "cl": "audio/es/reading/cien.cl.mp3"
+        }
+      },
+      {
+        "text": "la caza",
+        "ipa": "/la ˈka.sa/",
+        "soundRu": "ла ка́-са",
+        "en": "hunting",
+        "ru": "охота",
+        "variants": {
+          "es": {
+            "ipa": "/la ˈka.θa/",
+            "soundRu": "ла ка́-θа"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-caza.es.mp3",
+          "mx": "audio/es/reading/la-caza.mx.mp3",
+          "car": "audio/es/reading/la-caza.car.mp3",
+          "and": "audio/es/reading/la-caza.and.mp3",
+          "rio": "audio/es/reading/la-caza.rio.mp3",
+          "cl": "audio/es/reading/la-caza.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false
+  },
+  {
+    "id": "yeismo-sheismo",
+    "pattern": "ll · y",
+    "title": "LL and Y: 'y', or 'sh' in Argentina and Uruguay",
+    "ipa": "/ʝ/ · /ʃ/",
+    "soundEn": "y almost everywhere · sh in Argentina and Uruguay",
+    "soundRu": "й почти везде · ш в Аргентине и Уругвае",
+    "rule": "Почти все испаноговорящие читают {{ll|й}} и {{y|й}} одинаково, как «й» ({{el yeísmo|эль йе-и́с-мо|йеи́смо}}). В Аргентине и Уругвае оба звучат как «ш», у старшего поколения как «ж» ({{el sheísmo|эль сэ-и́с-мо|шеи́смо}}). В горах Боливии, Перу и в Парагвае {{ll|ль}} ещё отличают от {{y|й}}: {{calle|ка́-лье|улица}}. В Колумбии, Мексике и Испании — «й».",
+    "examples": [
+      {
+        "text": "la calle",
+        "ipa": "/la ˈka.ʝe/",
+        "soundRu": "ла ка́-йе",
+        "en": "street",
+        "ru": "улица",
+        "variants": {
+          "rio": {
+            "ipa": "/la ˈka.ʃe/",
+            "soundRu": "ла ка́-ше"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-calle.es.mp3",
+          "mx": "audio/es/reading/la-calle.mx.mp3",
+          "car": "audio/es/reading/la-calle.car.mp3",
+          "and": "audio/es/reading/la-calle.and.mp3",
+          "rio": "audio/es/reading/la-calle.rio.mp3",
+          "cl": "audio/es/reading/la-calle.cl.mp3"
+        }
+      },
+      {
+        "text": "yo",
+        "ipa": "/ʝo/",
+        "soundRu": "йо",
+        "en": "I",
+        "ru": "я",
+        "variants": {
+          "rio": {
+            "ipa": "/ʃo/",
+            "soundRu": "шо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/yo.es.mp3",
+          "mx": "audio/es/reading/yo.mx.mp3",
+          "car": "audio/es/reading/yo.car.mp3",
+          "and": "audio/es/reading/yo.and.mp3",
+          "rio": "audio/es/reading/yo.rio.mp3",
+          "cl": "audio/es/reading/yo.cl.mp3"
+        }
+      },
+      {
+        "text": "el pollo",
+        "ipa": "/el ˈpo.ʝo/",
+        "soundRu": "эль по́-йо",
+        "en": "chicken",
+        "ru": "курица",
+        "variants": {
+          "rio": {
+            "ipa": "/el ˈpo.ʃo/",
+            "soundRu": "эль по́-шо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-pollo.es.mp3",
+          "mx": "audio/es/reading/el-pollo.mx.mp3",
+          "car": "audio/es/reading/el-pollo.car.mp3",
+          "and": "audio/es/reading/el-pollo.and.mp3",
+          "rio": "audio/es/reading/el-pollo.rio.mp3",
+          "cl": "audio/es/reading/el-pollo.cl.mp3"
+        }
+      },
+      {
+        "text": "la playa",
+        "ipa": "/la ˈpla.ʝa/",
+        "soundRu": "ла пла́-я",
+        "en": "beach",
+        "ru": "пляж",
+        "variants": {
+          "rio": {
+            "ipa": "/la ˈpla.ʃa/",
+            "soundRu": "ла пла́-ша"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-playa.es.mp3",
+          "mx": "audio/es/reading/la-playa.mx.mp3",
+          "car": "audio/es/reading/la-playa.car.mp3",
+          "and": "audio/es/reading/la-playa.and.mp3",
+          "rio": "audio/es/reading/la-playa.rio.mp3",
+          "cl": "audio/es/reading/la-playa.cl.mp3"
+        }
+      },
+      {
+        "text": "me llamo",
+        "ipa": "/me ˈʝa.mo/",
+        "soundRu": "мэ я́-мо",
+        "en": "my name is",
+        "ru": "меня зовут",
+        "variants": {
+          "rio": {
+            "ipa": "/me ˈʃa.mo/",
+            "soundRu": "мэ ша́-мо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/me-llamo.es.mp3",
+          "mx": "audio/es/reading/me-llamo.mx.mp3",
+          "car": "audio/es/reading/me-llamo.car.mp3",
+          "and": "audio/es/reading/me-llamo.and.mp3",
+          "rio": "audio/es/reading/me-llamo.rio.mp3",
+          "cl": "audio/es/reading/me-llamo.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false
+  },
+  {
+    "id": "aspirated-s",
+    "pattern": "s → h",
+    "title": "The soft or missing 's'",
+    "ipa": "/s/ → /h/",
+    "soundEn": "s at the end of a syllable becomes a breath (h) or disappears",
+    "soundRu": "с в конце слога → лёгкое «х» или пропадает",
+    "rule": "На Карибах, в Чили, в Андалусии и на Канарах {{s|с}} в конце слога ослабляется до лёгкого выдоха «х» или исчезает: {{¿cómo estás?|ко́-мо эс-та́с|как дела?}} звучит как «ко́-мо эх-та́». В Аргентине так бывает в быстрой речи перед согласной. Синтезатор речи часто произносит {{s|с}} полностью, поэтому ориентируйтесь на запись: «х» показан там, где так говорят в живой речи.",
+    "examples": [
+      {
+        "text": "¿Cómo estás?",
+        "ipa": "/ˈko.mo esˈtas/",
+        "soundRu": "ко́-мо эс-та́с",
+        "en": "How are you?",
+        "ru": "Как дела?",
+        "variants": {
+          "car": {
+            "ipa": "/ˈko.mo ehˈtah/",
+            "soundRu": "ко́-мо эх-та́х"
+          },
+          "cl": {
+            "ipa": "/ˈko.mo ehˈtah/",
+            "soundRu": "ко́-мо эх-та́х"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/como-estas.es.mp3",
+          "mx": "audio/es/reading/como-estas.mx.mp3",
+          "car": "audio/es/reading/como-estas.car.mp3",
+          "and": "audio/es/reading/como-estas.and.mp3",
+          "rio": "audio/es/reading/como-estas.rio.mp3",
+          "cl": "audio/es/reading/como-estas.cl.mp3"
+        }
+      },
+      {
+        "text": "los dos",
+        "ipa": "/los ðos/",
+        "soundRu": "лос дос",
+        "en": "both, the two",
+        "ru": "оба",
+        "variants": {
+          "car": {
+            "ipa": "/loh ðoh/",
+            "soundRu": "лох дох"
+          },
+          "cl": {
+            "ipa": "/loh ðoh/",
+            "soundRu": "лох дох"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/los-dos.es.mp3",
+          "mx": "audio/es/reading/los-dos.mx.mp3",
+          "car": "audio/es/reading/los-dos.car.mp3",
+          "and": "audio/es/reading/los-dos.and.mp3",
+          "rio": "audio/es/reading/los-dos.rio.mp3",
+          "cl": "audio/es/reading/los-dos.cl.mp3"
+        }
+      },
+      {
+        "text": "España",
+        "ipa": "/esˈpa.ɲa/",
+        "soundRu": "эс-па́-нья",
+        "en": "Spain",
+        "ru": "Испания",
+        "variants": {
+          "car": {
+            "ipa": "/ehˈpa.ɲa/",
+            "soundRu": "эх-па́-нья"
+          },
+          "cl": {
+            "ipa": "/ehˈpa.ɲa/",
+            "soundRu": "эх-па́-нья"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/espana.es.mp3",
+          "mx": "audio/es/reading/espana.mx.mp3",
+          "car": "audio/es/reading/espana.car.mp3",
+          "and": "audio/es/reading/espana.and.mp3",
+          "rio": "audio/es/reading/espana.rio.mp3",
+          "cl": "audio/es/reading/espana.cl.mp3"
+        }
+      },
+      {
+        "text": "mismo",
+        "ipa": "/ˈmis.mo/",
+        "soundRu": "ми́с-мо",
+        "en": "same",
+        "ru": "тот же самый",
+        "variants": {
+          "car": {
+            "ipa": "/ˈmih.mo/",
+            "soundRu": "ми́х-мо"
+          },
+          "cl": {
+            "ipa": "/ˈmih.mo/",
+            "soundRu": "ми́х-мо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/mismo.es.mp3",
+          "mx": "audio/es/reading/mismo.mx.mp3",
+          "car": "audio/es/reading/mismo.car.mp3",
+          "and": "audio/es/reading/mismo.and.mp3",
+          "rio": "audio/es/reading/mismo.rio.mp3",
+          "cl": "audio/es/reading/mismo.cl.mp3"
+        }
+      },
+      {
+        "text": "las fiestas",
+        "ipa": "/las ˈfjes.tas/",
+        "soundRu": "лас фье́с-тас",
+        "en": "the parties",
+        "ru": "праздники",
+        "variants": {
+          "car": {
+            "ipa": "/lah ˈfjeh.tah/",
+            "soundRu": "лах фье́х-тах"
+          },
+          "cl": {
+            "ipa": "/lah ˈfjeh.tah/",
+            "soundRu": "лах фье́х-тах"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/las-fiestas.es.mp3",
+          "mx": "audio/es/reading/las-fiestas.mx.mp3",
+          "car": "audio/es/reading/las-fiestas.car.mp3",
+          "and": "audio/es/reading/las-fiestas.and.mp3",
+          "rio": "audio/es/reading/las-fiestas.rio.mp3",
+          "cl": "audio/es/reading/las-fiestas.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false,
+    "doubt": "Синтезатор речи для Кубы и Чили может произносить {{s|с}} полностью."
+  },
+  {
+    "id": "jota-variants",
+    "pattern": "j · ge · gi",
+    "title": "The J: harsh in Spain, soft in Latin America",
+    "ipa": "/x/ · /h/",
+    "soundEn": "kh, harsh (Spain) · soft h (Caribbean, Colombia, Central America)",
+    "soundRu": "х: жёсткое (Испания) · мягкое, как выдох (Карибы, Колумбия)",
+    "rule": "В Испании {{j|х}} жёсткое, с хрипотцой в горле. В Мексике, Аргентине и Чили — обычное «х». На Карибах, в Колумбии и Центральной Америке — лёгкий выдох, как английское {{en:h}} в слове {{en:house}}. В Чили перед {{e|э}}, {{i|и}} звук ещё мягче: {{la gente|ла хэ́н-тэ|люди}} — почти «хье́н-тэ».",
+    "examples": [
+      {
+        "text": "el ajo",
+        "ipa": "/el ˈa.xo/",
+        "soundRu": "эль а́-хо",
+        "en": "garlic",
+        "ru": "чеснок",
+        "variants": {
+          "car": {
+            "ipa": "/el ˈa.ho/",
+            "soundRu": "эль а́-хо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-ajo.es.mp3",
+          "mx": "audio/es/reading/el-ajo.mx.mp3",
+          "car": "audio/es/reading/el-ajo.car.mp3",
+          "and": "audio/es/reading/el-ajo.and.mp3",
+          "rio": "audio/es/reading/el-ajo.rio.mp3",
+          "cl": "audio/es/reading/el-ajo.cl.mp3"
+        }
+      },
+      {
+        "text": "la gente",
+        "ipa": "/la ˈxen.te/",
+        "soundRu": "ла хэ́н-тэ",
+        "en": "people",
+        "ru": "люди",
+        "variants": {
+          "car": {
+            "ipa": "/la ˈhen.te/",
+            "soundRu": "ла хэ́н-тэ"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-gente.es.mp3",
+          "mx": "audio/es/reading/la-gente.mx.mp3",
+          "car": "audio/es/reading/la-gente.car.mp3",
+          "and": "audio/es/reading/la-gente.and.mp3",
+          "rio": "audio/es/reading/la-gente.rio.mp3",
+          "cl": "audio/es/reading/la-gente.cl.mp3"
+        }
+      },
+      {
+        "text": "Juan",
+        "ipa": "/xwan/",
+        "soundRu": "хуан",
+        "en": "Juan (name)",
+        "ru": "Хуан",
+        "variants": {
+          "car": {
+            "ipa": "/hwan/",
+            "soundRu": "хуан"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/juan.es.mp3",
+          "mx": "audio/es/reading/juan.mx.mp3",
+          "car": "audio/es/reading/juan.car.mp3",
+          "and": "audio/es/reading/juan.and.mp3",
+          "rio": "audio/es/reading/juan.rio.mp3",
+          "cl": "audio/es/reading/juan.cl.mp3"
+        }
+      },
+      {
+        "text": "rojo",
+        "ipa": "/ˈro.xo/",
+        "soundRu": "рро́-хо",
+        "en": "red",
+        "ru": "красный",
+        "variants": {
+          "car": {
+            "ipa": "/ˈro.ho/",
+            "soundRu": "рро́-хо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/rojo.es.mp3",
+          "mx": "audio/es/reading/rojo.mx.mp3",
+          "car": "audio/es/reading/rojo.car.mp3",
+          "and": "audio/es/reading/rojo.and.mp3",
+          "rio": "audio/es/reading/rojo.rio.mp3",
+          "cl": "audio/es/reading/rojo.cl.mp3"
+        }
+      },
+      {
+        "text": "el trabajo",
+        "ipa": "/el tɾaˈβa.xo/",
+        "soundRu": "эль тра-ба́-хо",
+        "en": "work, job",
+        "ru": "работа",
+        "variants": {
+          "car": {
+            "ipa": "/el tɾaˈβa.ho/",
+            "soundRu": "эль тра-ба́-хо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-trabajo.es.mp3",
+          "mx": "audio/es/reading/el-trabajo.mx.mp3",
+          "car": "audio/es/reading/el-trabajo.car.mp3",
+          "and": "audio/es/reading/el-trabajo.and.mp3",
+          "rio": "audio/es/reading/el-trabajo.rio.mp3",
+          "cl": "audio/es/reading/el-trabajo.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false
+  },
+  {
+    "id": "caribbean-l-r",
+    "pattern": "r → l · -ado → -ao",
+    "title": "Caribbean: 'l' for 'r', the missing 'd'",
+    "soundEn": "puerta → PWEL-tah, cansado → kahn-SAH-oh",
+    "soundRu": "puerta → пуэ́ль-та, cansado → кан-са́-о",
+    "rule": "На Карибах {{r|р}} в конце слога часто звучит как {{l|л}}, особенно в Пуэрто-Рико: {{la puerta|ла пуэ́р-та|дверь}} — «ла пуэ́ль-та», {{por favor|пор фа-бо́р|пожалуйста}} — «поль фа-бо́ль». А {{d|д}} между гласными пропадает: {{cansado|кан-са́-до|уставший}} — «кан-са́-о». В быстрой испанской речи тоже говорят {{-ao|ао}}. В Доминиканской Республике (Сибао) вместо {{r|р}} бывает {{i|й}}: «пуэ́й-та».",
+    "examples": [
+      {
+        "text": "la puerta",
+        "ipa": "/la ˈpweɾ.ta/",
+        "soundRu": "ла пуэ́р-та",
+        "en": "door",
+        "ru": "дверь",
+        "variants": {
+          "car": {
+            "ipa": "/la ˈpwel.ta/",
+            "soundRu": "ла пуэ́ль-та"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/la-puerta.es.mp3",
+          "mx": "audio/es/reading/la-puerta.mx.mp3",
+          "car": "audio/es/reading/la-puerta.car.mp3",
+          "and": "audio/es/reading/la-puerta.and.mp3",
+          "rio": "audio/es/reading/la-puerta.rio.mp3",
+          "cl": "audio/es/reading/la-puerta.cl.mp3"
+        }
+      },
+      {
+        "text": "por favor",
+        "ipa": "/poɾ faˈβoɾ/",
+        "soundRu": "пор фа-бо́р",
+        "en": "please",
+        "ru": "пожалуйста",
+        "variants": {
+          "car": {
+            "ipa": "/pol faˈβol/",
+            "soundRu": "поль фа-бо́ль"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/por-favor.es.mp3",
+          "mx": "audio/es/reading/por-favor.mx.mp3",
+          "car": "audio/es/reading/por-favor.car.mp3",
+          "and": "audio/es/reading/por-favor.and.mp3",
+          "rio": "audio/es/reading/por-favor.rio.mp3",
+          "cl": "audio/es/reading/por-favor.cl.mp3"
+        }
+      },
+      {
+        "text": "cansado",
+        "ipa": "/kanˈsa.ðo/",
+        "soundRu": "кан-са́-до",
+        "en": "tired",
+        "ru": "уставший",
+        "variants": {
+          "car": {
+            "ipa": "/kanˈsa.o/",
+            "soundRu": "кан-са́-о"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/cansado.es.mp3",
+          "mx": "audio/es/reading/cansado.mx.mp3",
+          "car": "audio/es/reading/cansado.car.mp3",
+          "and": "audio/es/reading/cansado.and.mp3",
+          "rio": "audio/es/reading/cansado.rio.mp3",
+          "cl": "audio/es/reading/cansado.cl.mp3"
+        }
+      },
+      {
+        "text": "el pescado",
+        "ipa": "/el pesˈka.ðo/",
+        "soundRu": "эль пэс-ка́-до",
+        "en": "fish (food)",
+        "ru": "рыба (еда)",
+        "variants": {
+          "car": {
+            "ipa": "/el pehˈka.o/",
+            "soundRu": "эль пэх-ка́-о"
+          },
+          "cl": {
+            "ipa": "/el pehˈka.ðo/",
+            "soundRu": "эль пэх-ка́-до"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/el-pescado.es.mp3",
+          "mx": "audio/es/reading/el-pescado.mx.mp3",
+          "car": "audio/es/reading/el-pescado.car.mp3",
+          "and": "audio/es/reading/el-pescado.and.mp3",
+          "rio": "audio/es/reading/el-pescado.rio.mp3",
+          "cl": "audio/es/reading/el-pescado.cl.mp3"
+        }
+      },
+      {
+        "text": "verdad",
+        "ipa": "/beɾˈðað/",
+        "soundRu": "бэр-да́д",
+        "en": "true; right?",
+        "ru": "правда; не так ли?",
+        "variants": {
+          "car": {
+            "ipa": "/belˈða/",
+            "soundRu": "бэль-да́"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/verdad.es.mp3",
+          "mx": "audio/es/reading/verdad.mx.mp3",
+          "car": "audio/es/reading/verdad.car.mp3",
+          "and": "audio/es/reading/verdad.and.mp3",
+          "rio": "audio/es/reading/verdad.rio.mp3",
+          "cl": "audio/es/reading/verdad.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false,
+    "doubt": "Кубинский синтезатор речи не заменяет {{r|р}} на {{l|л}}; записи носителя были бы лучше."
+  },
+  {
+    "id": "chile-speed",
+    "pattern": "estái · po",
+    "title": "Chile: fast, with swallowed endings",
+    "soundEn": "koh-moh eh-TIGH, poh",
+    "soundRu": "ко́-мо эх-та́й, по",
+    "rule": "Чилийский испанский быстрый, окончания проглатываются. В разговоре с друзьями глагол меняется: {{¿cómo estás?|ко́-мо эс-та́с|как дела?}} → {{¿cómo estái?|ко́-мо эх-та́й|как дела?}}. Частица {{po|по}} (из {{pues|пуэх|ну}}) усиливает сказанное: {{sí, po|си, по|ну да}}. {{¿cachai?|ка-ча́й|понимаешь?}} — «понимаешь?». Это разговорный стиль; с незнакомыми говорят обычно.",
+    "examples": [
+      {
+        "text": "¿Cómo estái?",
+        "ipa": "/ˈko.mo ehˈtaj/",
+        "soundRu": "ко́-мо эх-та́й",
+        "en": "How are you? (Chile, casual)",
+        "ru": "Как дела? (Чили, разговорное)",
+        "audio": {
+          "cl": "audio/es/reading/como-estai.cl.mp3"
+        }
+      },
+      {
+        "text": "sí, po",
+        "ipa": "/si po/",
+        "soundRu": "си, по",
+        "en": "yeah, sure (Chile)",
+        "ru": "ну да (Чили)",
+        "audio": {
+          "cl": "audio/es/reading/si-po.cl.mp3"
+        }
+      },
+      {
+        "text": "¿Cachai?",
+        "ipa": "/kaˈtʃaj/",
+        "soundRu": "ка-ча́й",
+        "en": "Get it? (Chile)",
+        "ru": "Понимаешь? (Чили)",
+        "audio": {
+          "cl": "audio/es/reading/cachai.cl.mp3"
+        }
+      },
+      {
+        "text": "al tiro",
+        "ipa": "/al ˈti.ɾo/",
+        "soundRu": "аль ти́-ро",
+        "en": "right away (Chile)",
+        "ru": "сразу же (Чили)",
+        "audio": {
+          "cl": "audio/es/reading/al-tiro.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false
+  },
+  {
+    "id": "melody",
+    "pattern": "🎵",
+    "title": "Melody: how each variant sings",
+    "rule": "Одна и та же фраза звучит по-разному. Испания — ровнее, с чёткими согласными. Мексика — напевно, с подъёмом в конце фразы. Карибы — быстро и мягко. Колумбия (Богота) и Анды — спокойно и очень чётко. Аргентина и Уругвай — похоже на итальянский: длинные ударные слоги, волна вверх-вниз. Чили — быстро, с подъёмом в конце. Послушайте одну фразу во всех вариантах: {{¿Dónde está la playa?|до́н-дэ эс-та́ ла пла́-я|где пляж?}}",
+    "examples": [
+      {
+        "text": "¿Dónde está la playa?",
+        "ipa": "/ˈdon.de esˈta la ˈpla.ʝa/",
+        "soundRu": "до́н-дэ эс-та́ ла пла́-я",
+        "en": "Where is the beach?",
+        "ru": "Где пляж?",
+        "variants": {
+          "car": {
+            "ipa": "/ˈdon.de ehˈta la ˈpla.ʝa/",
+            "soundRu": "до́н-дэ эх-та́ ла пла́-я"
+          },
+          "rio": {
+            "ipa": "/ˈdon.de esˈta la ˈpla.ʃa/",
+            "soundRu": "до́н-дэ эс-та́ ла пла́-ша"
+          },
+          "cl": {
+            "ipa": "/ˈdon.de ehˈta la ˈpla.ʝa/",
+            "soundRu": "до́н-дэ эх-та́ ла пла́-я"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/donde-esta-la-playa.es.mp3",
+          "mx": "audio/es/reading/donde-esta-la-playa.mx.mp3",
+          "car": "audio/es/reading/donde-esta-la-playa.car.mp3",
+          "and": "audio/es/reading/donde-esta-la-playa.and.mp3",
+          "rio": "audio/es/reading/donde-esta-la-playa.rio.mp3",
+          "cl": "audio/es/reading/donde-esta-la-playa.cl.mp3"
+        }
+      },
+      {
+        "text": "Hola, ¿cómo estás?",
+        "ipa": "/ˈo.la ˈko.mo esˈtas/",
+        "soundRu": "о́-ла, ко́-мо эс-та́с",
+        "en": "Hi, how are you?",
+        "ru": "Привет, как дела?",
+        "variants": {
+          "car": {
+            "ipa": "/ˈo.la ˈko.mo ehˈtah/",
+            "soundRu": "о́-ла, ко́-мо эх-та́х"
+          },
+          "cl": {
+            "ipa": "/ˈo.la ˈko.mo ehˈtah/",
+            "soundRu": "о́-ла, ко́-мо эх-та́х"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/hola-como-estas.es.mp3",
+          "mx": "audio/es/reading/hola-como-estas.mx.mp3",
+          "car": "audio/es/reading/hola-como-estas.car.mp3",
+          "and": "audio/es/reading/hola-como-estas.and.mp3",
+          "rio": "audio/es/reading/hola-como-estas.rio.mp3",
+          "cl": "audio/es/reading/hola-como-estas.cl.mp3"
+        }
+      },
+      {
+        "text": "Muchas gracias",
+        "ipa": "/ˈmu.tʃas ˈɣɾa.sjas/",
+        "soundRu": "му́-час гра́-сьяс",
+        "en": "Thank you very much",
+        "ru": "Большое спасибо",
+        "variants": {
+          "es": {
+            "ipa": "/ˈmu.tʃas ˈɣɾa.θjas/",
+            "soundRu": "му́-час гра́-θьяс"
+          },
+          "car": {
+            "ipa": "/ˈmu.tʃah ˈɣɾa.sjah/",
+            "soundRu": "му́-чах гра́-сьях"
+          },
+          "cl": {
+            "ipa": "/ˈmu.tʃah ˈɣɾa.sjah/",
+            "soundRu": "му́-чах гра́-сьях"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/muchas-gracias.es.mp3",
+          "mx": "audio/es/reading/muchas-gracias.mx.mp3",
+          "car": "audio/es/reading/muchas-gracias.car.mp3",
+          "and": "audio/es/reading/muchas-gracias.and.mp3",
+          "rio": "audio/es/reading/muchas-gracias.rio.mp3",
+          "cl": "audio/es/reading/muchas-gracias.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false
+  },
+  {
+    "id": "andalusia-canarias",
+    "pattern": "🇪🇸 ☀️",
+    "title": "Andalusia and the Canary Islands",
+    "rule": "Юг Испании звучит ближе к Латинской Америке, чем к Мадриду: в большей части Андалусии и на Канарах {{z|с}} читают как «с» ({{el seseo|эль сэ-сэ́-о|сесео}}), {{s|с}} в конце слога ослабляют до «х», а {{d|д}} между гласными пропадает. На Канарах, как на Кубе, автобус — {{la guagua|ла гуа́-гуа|автобус}}, а вместо {{vosotros|бо-со́-трос|вы}} говорят {{ustedes|ус-тэ́-дэс|вы}}. Отдельного варианта для них нет: ближе всего звучит 🌴.",
+    "examples": [
+      {
+        "text": "gracias",
+        "ipa": "/ˈɡɾa.sjas/",
+        "soundRu": "гра́-сьяс",
+        "en": "thank you",
+        "ru": "спасибо",
+        "variants": {
+          "es": {
+            "ipa": "/ˈɡɾa.θjas/",
+            "soundRu": "гра́-θьяс"
+          },
+          "car": {
+            "ipa": "/ˈɡɾa.sjah/",
+            "soundRu": "гра́-сьях"
+          },
+          "cl": {
+            "ipa": "/ˈɡɾa.sjah/",
+            "soundRu": "гра́-сьях"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/gracias.es.mp3",
+          "mx": "audio/es/reading/gracias.mx.mp3",
+          "car": "audio/es/reading/gracias.car.mp3",
+          "and": "audio/es/reading/gracias.and.mp3",
+          "rio": "audio/es/reading/gracias.rio.mp3",
+          "cl": "audio/es/reading/gracias.cl.mp3"
+        }
+      },
+      {
+        "text": "¿Cómo estás?",
+        "ipa": "/ˈko.mo esˈtas/",
+        "soundRu": "ко́-мо эс-та́с",
+        "en": "How are you?",
+        "ru": "Как дела?",
+        "variants": {
+          "car": {
+            "ipa": "/ˈko.mo ehˈtah/",
+            "soundRu": "ко́-мо эх-та́х"
+          },
+          "cl": {
+            "ipa": "/ˈko.mo ehˈtah/",
+            "soundRu": "ко́-мо эх-та́х"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/como-estas.es.mp3",
+          "mx": "audio/es/reading/como-estas.mx.mp3",
+          "car": "audio/es/reading/como-estas.car.mp3",
+          "and": "audio/es/reading/como-estas.and.mp3",
+          "rio": "audio/es/reading/como-estas.rio.mp3",
+          "cl": "audio/es/reading/como-estas.cl.mp3"
+        }
+      },
+      {
+        "text": "la guagua",
+        "ipa": "/la ˈɣwa.ɣwa/",
+        "soundRu": "ла гуа́-гуа",
+        "en": "bus (Canaries, Caribbean)",
+        "ru": "автобус (Канары, Карибы)",
+        "audio": {
+          "es": "audio/es/reading/la-guagua.es.mp3",
+          "mx": "audio/es/reading/la-guagua.mx.mp3",
+          "car": "audio/es/reading/la-guagua.car.mp3",
+          "and": "audio/es/reading/la-guagua.and.mp3",
+          "rio": "audio/es/reading/la-guagua.rio.mp3",
+          "cl": "audio/es/reading/la-guagua.cl.mp3"
+        }
+      },
+      {
+        "text": "cansado",
+        "ipa": "/kanˈsa.ðo/",
+        "soundRu": "кан-са́-до",
+        "en": "tired",
+        "ru": "уставший",
+        "variants": {
+          "car": {
+            "ipa": "/kanˈsa.o/",
+            "soundRu": "кан-са́-о"
+          }
+        },
+        "audio": {
+          "es": "audio/es/reading/cansado.es.mp3",
+          "mx": "audio/es/reading/cansado.mx.mp3",
+          "car": "audio/es/reading/cansado.car.mp3",
+          "and": "audio/es/reading/cansado.and.mp3",
+          "rio": "audio/es/reading/cansado.rio.mp3",
+          "cl": "audio/es/reading/cansado.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false
+  }
+]
