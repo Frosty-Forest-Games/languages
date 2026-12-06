@@ -866,3 +866,11 @@ select {
 .diagram .line.hl, .diagram .dot.hl { fill: none; stroke-width: 5; }
 .diagram .dot.hl { fill: var(--accent); }
 .prompt .diagram { max-width: 520px; margin: 18px auto 0; }
+
+/* ---------- Cards to check ---------- */
+.link-row { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); color: inherit; font: inherit; cursor: pointer; }
+.link-row .chev { font-size: 1.6rem; color: var(--faint); line-height: 1; }
+.check .group-title { margin-top: 18px; }
+.check-item { cursor: pointer; }
+.check-item .doubt { color: var(--warn, #a16207); margin-top: 4px; white-space: normal; }
+.sheet-card .card { box-shadow: none; margin: 0; }

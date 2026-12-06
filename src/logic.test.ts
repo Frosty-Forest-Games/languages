@@ -10,6 +10,7 @@ import esNumberParts from '../data/es/number-parts.json';
 import { makeQuestion, makeRound, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
+import { cardLines, noteText, reviewText } from './review';
 import type { Card, WordCard } from './types';
 import { isVisible, mainVariantFor, resolveWord, shownVariantsFor } from './variants';
 
@@ -370,5 +371,22 @@ describe('French numbers', () => {
     expect(frenchFormula(1975)).toBe('1975 = 1000 + 900 + 60 + 15');
     expect(frenchFormula(80)).toBe('80 = 4 × 20');
     expect(frenchFormula(45)).toBe('');
+  });
+});
+
+describe('cards to check (review list)', () => {
+  it('keeps the reading and meaning of words in a doubt', () => {
+    expect(noteText('Проверить {{most|мост|мост}} и {{ł|у}}.')).toBe('Проверить most (мост · мост) и ł (у).');
+  });
+  it('writes one line per card, plus the doubt, and one line per Spanish variant', async () => {
+    const en = await loadLanguage('en');
+    const braai = en.byId.get('braai')!;
+    expect(cardLines(braai)[0]).toBe('braai (noun) = A barbecue, as a meal and a social event. / барбекю, шашлыки');
+    expect(cardLines(braai)[1]).toMatch(/^ {3}⚠ /);
+    const es = await loadLanguage('es');
+    const withVariants = es.cards.find((c) => c.kind === 'word' && c.variants && !c.verified)!;
+    expect(cardLines(withVariants, es.config.variants).length).toBeGreaterThan(2);
+    const text = reviewText('Heading', [{ title: 'Deck', cards: [braai] }]);
+    expect(text.startsWith('Heading\n\n== Deck (1) ==\nbraai')).toBe(true);
   });
 });

@@ -81,6 +81,7 @@ export function settingsScreen(ctx: Ctx, back: string, applyTheme: () => void): 
   const ls = getLangSettings(config.code);
   const types = quizTypesFor(config);
   const accents = Object.keys(config.voices).filter((k) => k !== 'default');
+  const unchecked = ctx.data.cards.filter((c) => !c.verified && !c.generated).length;
 
   const group = (...rows: Child[]) => h('div', { class: 'group' }, ...rows);
   const body = h(
@@ -106,6 +107,10 @@ export function settingsScreen(ctx: Ctx, back: string, applyTheme: () => void): 
           else off.add(t);
           setLangSettings(config.code, { quizOff: [...off] });
         }))),
+    h('h3', { class: 'group-title' }, 'Native-speaker check'),
+    group(h('button', { class: 'setting link-row', onclick: () => ctx.go(`#/${config.code}/check`) },
+      h('div', { class: 'setting-label' }, 'Cards to check', h('small', null, `${unchecked} ${config.name} cards not yet checked by a native speaker. See them, copy the list and send it.`)),
+      h('span', { class: 'chev', 'aria-hidden': 'true' }, '›'))),
     h('p', { class: 'hint about' }, 'Everything is saved on this device only.'),
   );
   return { title: 'Settings', back, body, hideTabs: true };

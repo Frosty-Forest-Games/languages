@@ -11,6 +11,7 @@ import { LANG_ORDER, configs, loadLanguage } from './data';
 import { getGeneral, getLastRoute, setLastRoute } from './storage';
 import { makeCtx, parseHash, sectionHash, type Ctx, type Route } from './ui/app';
 import { archiveScreen } from './ui/archive';
+import { checkScreen } from './ui/check';
 import { deckScreen } from './ui/deck';
 import { h, sheet } from './ui/dom';
 import { groupScreen, menuScreen, sectionScreen, type Screen } from './ui/home';
@@ -138,15 +139,16 @@ async function render(): Promise<void> {
   const ctx = makeCtx(data, route, go, () => void render());
   applyTheme(route.lang);
 
-  const previous = visited.at(-1);
   const sameScreen = location.hash === lastHash;
-  const settingsBack = previous && !previous.includes('/settings') ? previous : sectionHash(route.lang, config.sections[0].id);
+  // Settings' back button: the last screen that wasn't Settings or one of its own pages (Cards to check).
+  const settingsBack = [...visited].reverse().find((x) => !/\/(settings|check)$/.test(x)) ?? sectionHash(route.lang, config.sections[0].id);
   const screen: Screen | null =
     route.name === 'section' ? sectionScreen(ctx, route.section)
     : route.name === 'group' ? groupScreen(ctx, route.section, route.group)
     : route.name === 'menu' ? menuScreen(ctx, route.section, route.key)
     : route.name === 'deck' ? deckScreen(ctx, route)
     : route.name === 'archive' ? archiveScreen(ctx)
+    : route.name === 'check' ? checkScreen(ctx, `#/${route.lang}/settings`)
     : settingsScreen(ctx, sameScreen ? (current?.back ?? settingsBack) : settingsBack, () => applyTheme());
 
   if (!screen) {
@@ -171,7 +173,7 @@ async function render(): Promise<void> {
     else visited.push(location.hash);
   }
   lastHash = location.hash;
-  if (route.name !== 'settings') setLastRoute(location.hash, route.lang);
+  if (route.name !== 'settings' && route.name !== 'check') setLastRoute(location.hash, route.lang);
   document.title = `${config.flag} ${config.name} · Flash cards`;
   screen.mounted?.();
 }

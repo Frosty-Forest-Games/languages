@@ -3,7 +3,7 @@
 //   #/en/words/group/specialist    English General / Specialist deck grid
 //   #/ka/words/menu/lf             a list of sub-decks (Learn First, or a category with sub-decks)
 //   #/ka/words/deck/cat.food       a deck (add /quiz to open it straight in Quiz mode)
-//   #/ka/archive   #/ka/settings
+//   #/ka/archive   #/ka/settings   #/ka/check (cards not yet checked by a native speaker)
 import type { Card, LangCode, LangConfig, SectionId } from '../types';
 import type { LangData } from '../data';
 import { LANG_ORDER } from '../data';
@@ -19,7 +19,8 @@ export type Route =
   | { name: 'menu'; lang: LangCode; section: SectionId; key: string }
   | { name: 'deck'; lang: LangCode; section: SectionId; key: string; quiz: boolean }
   | { name: 'archive'; lang: LangCode }
-  | { name: 'settings'; lang: LangCode };
+  | { name: 'settings'; lang: LangCode }
+  | { name: 'check'; lang: LangCode };
 
 const SECTIONS: SectionId[] = ['letters', 'reading', 'words', 'phrases'];
 
@@ -29,6 +30,7 @@ export function parseHash(hash: string): Route | null {
   const l = lang as LangCode;
   if (a === 'archive') return { name: 'archive', lang: l };
   if (a === 'settings') return { name: 'settings', lang: l };
+  if (a === 'check') return { name: 'check', lang: l };
   if (!SECTIONS.includes(a as SectionId)) return null;
   const section = a as SectionId;
   if (!b) return { name: 'section', lang: l, section };
