@@ -1,0 +1,716 @@
+[
+  {
+    "id": "color",
+    "text": "el color",
+    "gender": "m",
+    "en": "Colour",
+    "ru": "Цвет",
+    "ipa": "/el koˈloɾ/",
+    "soundEn": "el koh-LOHR",
+    "soundRu": "эль ко-ло́р",
+    "context": "Мужского рода. Какого цвета? — {{¿De qué color?|дэ кэ ко-ло́р|какого цвета?}} Цвет стоит после слова: {{el coche rojo|эль ко́-че рро́-хо|красная машина}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": {
+      "es": "audio/es/words/color.es.mp3",
+      "mx": "audio/es/words/color.mx.mp3",
+      "car": "audio/es/words/color.car.mp3",
+      "and": "audio/es/words/color.and.mp3",
+      "rio": "audio/es/words/color.rio.mp3",
+      "cl": "audio/es/words/color.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rojo",
+    "text": "rojo",
+    "en": "Red",
+    "ru": "Красный",
+    "ipa": "/ˈro.xo/",
+    "soundEn": "RROH-hoh",
+    "soundRu": "рро́-хо",
+    "context": "Женский род — {{roja|рро́-ха|красная}}. Но красное вино — {{vino tinto|би́-но ти́н-то|красное вино}}.",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "es": {
+        "soundEn": "RROH-khoh"
+      },
+      "car": {
+        "ipa": "/ˈro.ho/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/rojo.es.mp3",
+      "mx": "audio/es/words/rojo.mx.mp3",
+      "car": "audio/es/words/rojo.car.mp3",
+      "and": "audio/es/words/rojo.and.mp3",
+      "rio": "audio/es/words/rojo.rio.mp3",
+      "cl": "audio/es/words/rojo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "naranja-color",
+    "text": "naranja",
+    "en": "Orange",
+    "ru": "Оранжевый",
+    "ipa": "/naˈɾaŋ.xa/",
+    "soundEn": "nah-RAHN-hah",
+    "soundRu": "на-ра́н-ха",
+    "context": "Как цвет часто не изменяется. В Мексике также {{anaranjado|а-на-ран-ха́-до|оранжевый}}.",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "es": {
+        "soundEn": "nah-RAHN-khah"
+      },
+      "car": {
+        "ipa": "/naˈɾan.ha/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/naranja-color.es.mp3",
+      "mx": "audio/es/words/naranja-color.mx.mp3",
+      "car": "audio/es/words/naranja-color.car.mp3",
+      "and": "audio/es/words/naranja-color.and.mp3",
+      "rio": "audio/es/words/naranja-color.rio.mp3",
+      "cl": "audio/es/words/naranja-color.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "amarillo",
+    "text": "amarillo",
+    "en": "Yellow",
+    "ru": "Жёлтый",
+    "ipa": "/a.maˈɾi.ʝo/",
+    "soundEn": "ah-mah-REE-yoh",
+    "soundRu": "а-ма-ри́-йо",
+    "context": "Женский род — {{amarilla|а-ма-ри́-я|жёлтая}}.",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "rio": {
+        "ipa": "/a.maˈɾi.ʃo/",
+        "soundEn": "ah-mah-REE-shoh",
+        "soundRu": "а-ма-ри́-шо"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/amarillo.es.mp3",
+      "mx": "audio/es/words/amarillo.mx.mp3",
+      "car": "audio/es/words/amarillo.car.mp3",
+      "and": "audio/es/words/amarillo.and.mp3",
+      "rio": "audio/es/words/amarillo.rio.mp3",
+      "cl": "audio/es/words/amarillo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "verde",
+    "text": "verde",
+    "en": "Green",
+    "ru": "Зелёный",
+    "ipa": "/ˈbeɾ.ðe/",
+    "soundEn": "BEHR-deh",
+    "soundRu": "бэ́р-дэ",
+    "context": "Одинаков в обоих родах. {{viejo verde|бье́-хо бэ́р-дэ|старый ловелас}} — «старый ловелас» (дословно «зелёный старик»).",
+    "categories": [
+      "colors"
+    ],
+    "audio": {
+      "es": "audio/es/words/verde.es.mp3",
+      "mx": "audio/es/words/verde.mx.mp3",
+      "car": "audio/es/words/verde.car.mp3",
+      "and": "audio/es/words/verde.and.mp3",
+      "rio": "audio/es/words/verde.rio.mp3",
+      "cl": "audio/es/words/verde.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "azul",
+    "text": "azul",
+    "en": "Blue",
+    "ru": "Синий",
+    "ipa": "/aˈsul/",
+    "soundEn": "ah-SOOL",
+    "soundRu": "а-су́ль",
+    "context": "Одинаков в обоих родах. Тёмно-синий — {{azul marino|а-су́ль ма-ри́-но|тёмно-синий}}.",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/aˈθul/",
+        "soundEn": "ah-THOOL",
+        "soundRu": "а-θу́ль"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/azul.es.mp3",
+      "mx": "audio/es/words/azul.mx.mp3",
+      "car": "audio/es/words/azul.car.mp3",
+      "and": "audio/es/words/azul.and.mp3",
+      "rio": "audio/es/words/azul.rio.mp3",
+      "cl": "audio/es/words/azul.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "celeste",
+    "en": "Light blue",
+    "ru": "Голубой",
+    "context": "В Аргентине, Уругвае и Чили голубой — {{celeste|сэ-ле́с-тэ|голубой}} (цвет флага и формы сборной Аргентины). В других странах чаще {{azul claro|а-су́ль кла́-ро|светло-синий}}, хотя {{celeste|сэ-ле́с-тэ|небесный}} понимают везде.",
+    "categories": [
+      "colors",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "azul claro",
+        "ipa": "/aˈθul ˈkla.ɾo/",
+        "soundEn": "ah-THOOL KLAH-roh",
+        "soundRu": "а-θу́ль кла́-ро"
+      },
+      "mx": {
+        "text": "azul claro",
+        "ipa": "/aˈsul ˈkla.ɾo/",
+        "soundEn": "ah-SOOL KLAH-roh",
+        "soundRu": "а-су́ль кла́-ро"
+      },
+      "car": {
+        "text": "azul claro",
+        "ipa": "/aˈsul ˈkla.ɾo/",
+        "soundEn": "ah-SOOL KLAH-roh",
+        "soundRu": "а-су́ль кла́-ро"
+      },
+      "and": {
+        "text": "azul claro",
+        "ipa": "/aˈsul ˈkla.ɾo/",
+        "soundEn": "ah-SOOL KLAH-roh",
+        "soundRu": "а-су́ль кла́-ро"
+      },
+      "rio": {
+        "text": "celeste",
+        "ipa": "/seˈles.te/",
+        "soundEn": "seh-LES-teh",
+        "soundRu": "сэ-ле́с-тэ"
+      },
+      "cl": {
+        "text": "celeste",
+        "ipa": "/seˈleh.te/",
+        "soundEn": "seh-LEH-teh",
+        "soundRu": "сэ-ле́х-тэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/celeste.es.mp3",
+      "mx": "audio/es/words/celeste.mx.mp3",
+      "car": "audio/es/words/celeste.car.mp3",
+      "and": "audio/es/words/celeste.and.mp3",
+      "rio": "audio/es/words/celeste.rio.mp3",
+      "cl": "audio/es/words/celeste.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "morado",
+    "en": "Purple",
+    "ru": "Фиолетовый",
+    "context": "В Аргентине и Уругвае чаще {{violeta|бьо-ле́-та|фиолетовый}}, в остальных странах — {{morado|мо-ра́-до|фиолетовый}}.",
+    "categories": [
+      "colors",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "morado",
+        "ipa": "/moˈɾa.ðo/",
+        "soundEn": "moh-RAH-doh",
+        "soundRu": "мо-ра́-до"
+      },
+      "mx": {
+        "text": "morado",
+        "ipa": "/moˈɾa.ðo/",
+        "soundEn": "moh-RAH-doh",
+        "soundRu": "мо-ра́-до"
+      },
+      "car": {
+        "text": "morado",
+        "ipa": "/moˈɾa.o/",
+        "soundEn": "moh-RAH-oh",
+        "soundRu": "мо-ра́-о"
+      },
+      "and": {
+        "text": "morado",
+        "ipa": "/moˈɾa.ðo/",
+        "soundEn": "moh-RAH-doh",
+        "soundRu": "мо-ра́-до"
+      },
+      "rio": {
+        "text": "violeta",
+        "ipa": "/bjoˈle.ta/",
+        "soundEn": "byoh-LEH-tah",
+        "soundRu": "бьо-ле́-та"
+      },
+      "cl": {
+        "text": "morado",
+        "ipa": "/moˈɾa.ðo/",
+        "soundEn": "moh-RAH-doh",
+        "soundRu": "мо-ра́-до"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/morado.es.mp3",
+      "mx": "audio/es/words/morado.mx.mp3",
+      "car": "audio/es/words/morado.car.mp3",
+      "and": "audio/es/words/morado.and.mp3",
+      "rio": "audio/es/words/morado.rio.mp3",
+      "cl": "audio/es/words/morado.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rosa",
+    "text": "rosa",
+    "en": "Pink",
+    "ru": "Розовый",
+    "ipa": "/ˈro.sa/",
+    "soundEn": "RROH-sah",
+    "soundRu": "рро́-са",
+    "context": "Как цвет часто не изменяется. Во многих странах Латинской Америки говорят и {{rosado|рро-са́-до|розовый}}; розовое вино везде — {{vino rosado|би́-но рро-са́-до|розовое вино}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": {
+      "es": "audio/es/words/rosa.es.mp3",
+      "mx": "audio/es/words/rosa.mx.mp3",
+      "car": "audio/es/words/rosa.car.mp3",
+      "and": "audio/es/words/rosa.and.mp3",
+      "rio": "audio/es/words/rosa.rio.mp3",
+      "cl": "audio/es/words/rosa.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "marron",
+    "en": "Brown",
+    "ru": "Коричневый",
+    "context": "В Испании и Аргентине — {{marrón|ма-рро́н|коричневый}}, в Мексике, Колумбии и Чили — {{café|ка-фэ́|коричневый}} («цвета кофе»), на Кубе — {{carmelita|кар-мэ-ли́-та|коричневый}}. О глазах и волосах говорят {{castaño|кас-та́-ньо|каштановый}}.",
+    "categories": [
+      "colors",
+      "same-different"
+    ],
+    "variants": {
+      "es": {
+        "text": "marrón",
+        "ipa": "/maˈron/",
+        "soundEn": "mah-RROHN",
+        "soundRu": "ма-рро́н"
+      },
+      "mx": {
+        "text": "café",
+        "ipa": "/kaˈfe/",
+        "soundEn": "kah-FEH",
+        "soundRu": "ка-фэ́"
+      },
+      "car": {
+        "text": "carmelita",
+        "ipa": "/kaɾ.meˈli.ta/",
+        "soundEn": "kahr-meh-LEE-tah",
+        "soundRu": "кар-мэ-ли́-та"
+      },
+      "and": {
+        "text": "café",
+        "ipa": "/kaˈfe/",
+        "soundEn": "kah-FEH",
+        "soundRu": "ка-фэ́"
+      },
+      "rio": {
+        "text": "marrón",
+        "ipa": "/maˈron/",
+        "soundEn": "mah-RROHN",
+        "soundRu": "ма-рро́н"
+      },
+      "cl": {
+        "text": "café",
+        "ipa": "/kaˈfe/",
+        "soundEn": "kah-FEH",
+        "soundRu": "ка-фэ́"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/marron.es.mp3",
+      "mx": "audio/es/words/marron.mx.mp3",
+      "car": "audio/es/words/marron.car.mp3",
+      "and": "audio/es/words/marron.and.mp3",
+      "rio": "audio/es/words/marron.rio.mp3",
+      "cl": "audio/es/words/marron.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "Проверить кубинское {{carmelita|кар-мэ-ли́-та|коричневый}} и выбор {{café|ка-фэ́|коричневый}} для андского варианта (в Перу чаще {{marrón|ма-рро́н|коричневый}})."
+  },
+  {
+    "id": "negro",
+    "text": "negro",
+    "en": "Black",
+    "ru": "Чёрный",
+    "ipa": "/ˈne.ɣɾo/",
+    "soundEn": "NEH-groh",
+    "soundRu": "нэ́-гро",
+    "context": "Женский род — {{negra|нэ́-гра|чёрная}}. Чёрный кофе — {{café solo|ка-фэ́ со́-ло|чёрный кофе}} в Испании, {{café negro|ка-фэ́ нэ́-гро|чёрный кофе}} в Латинской Америке.",
+    "categories": [
+      "colors"
+    ],
+    "audio": {
+      "es": "audio/es/words/negro.es.mp3",
+      "mx": "audio/es/words/negro.mx.mp3",
+      "car": "audio/es/words/negro.car.mp3",
+      "and": "audio/es/words/negro.and.mp3",
+      "rio": "audio/es/words/negro.rio.mp3",
+      "cl": "audio/es/words/negro.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "blanco",
+    "text": "blanco",
+    "en": "White",
+    "ru": "Белый",
+    "ipa": "/ˈblaŋ.ko/",
+    "soundEn": "BLAHN-koh",
+    "soundRu": "бла́н-ко",
+    "context": "Женский род — {{blanca|бла́н-ка|белая}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": {
+      "es": "audio/es/words/blanco.es.mp3",
+      "mx": "audio/es/words/blanco.mx.mp3",
+      "car": "audio/es/words/blanco.car.mp3",
+      "and": "audio/es/words/blanco.and.mp3",
+      "rio": "audio/es/words/blanco.rio.mp3",
+      "cl": "audio/es/words/blanco.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "gris",
+    "text": "gris",
+    "en": "Grey",
+    "ru": "Серый",
+    "ipa": "/ɡɾis/",
+    "soundEn": "grees",
+    "soundRu": "грис",
+    "context": "Одинаков в обоих родах.",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/ɡɾih/",
+        "soundEn": "gree",
+        "soundRu": "грих"
+      },
+      "cl": {
+        "ipa": "/ɡɾih/",
+        "soundEn": "gree",
+        "soundRu": "грих"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/gris.es.mp3",
+      "mx": "audio/es/words/gris.mx.mp3",
+      "car": "audio/es/words/gris.car.mp3",
+      "and": "audio/es/words/gris.and.mp3",
+      "rio": "audio/es/words/gris.rio.mp3",
+      "cl": "audio/es/words/gris.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dorado",
+    "text": "dorado",
+    "en": "Golden",
+    "ru": "Золотистый",
+    "ipa": "/doˈɾa.ðo/",
+    "soundEn": "doh-RAH-doh",
+    "soundRu": "до-ра́-до",
+    "context": "От {{el oro|эль о́-ро|золото}}.",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/doˈɾa.o/",
+        "soundEn": "doh-RAH-oh",
+        "soundRu": "до-ра́-о"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/dorado.es.mp3",
+      "mx": "audio/es/words/dorado.mx.mp3",
+      "car": "audio/es/words/dorado.car.mp3",
+      "and": "audio/es/words/dorado.and.mp3",
+      "rio": "audio/es/words/dorado.rio.mp3",
+      "cl": "audio/es/words/dorado.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "claro-color",
+    "text": "claro",
+    "en": "Light (colour)",
+    "ru": "Светлый",
+    "ipa": "/ˈkla.ɾo/",
+    "soundEn": "KLAH-roh",
+    "soundRu": "кла́-ро",
+    "context": "{{verde claro|бэ́р-дэ кла́-ро|светло-зелёный}}. Также {{¡Claro!|кла́-ро|конечно!}} — «Конечно!»",
+    "categories": [
+      "colors"
+    ],
+    "audio": {
+      "es": "audio/es/words/claro-color.es.mp3",
+      "mx": "audio/es/words/claro-color.mx.mp3",
+      "car": "audio/es/words/claro-color.car.mp3",
+      "and": "audio/es/words/claro-color.and.mp3",
+      "rio": "audio/es/words/claro-color.rio.mp3",
+      "cl": "audio/es/words/claro-color.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "oscuro",
+    "text": "oscuro",
+    "en": "Dark",
+    "ru": "Тёмный",
+    "ipa": "/osˈku.ɾo/",
+    "soundEn": "ohs-KOO-roh",
+    "soundRu": "ос-ку́-ро",
+    "context": "{{azul oscuro|а-су́ль ос-ку́-ро|тёмно-синий}}.",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/ohˈku.ɾo/",
+        "soundEn": "oh-KOO-roh",
+        "soundRu": "ох-ку́-ро"
+      },
+      "cl": {
+        "ipa": "/ohˈku.ɾo/",
+        "soundEn": "oh-KOO-roh",
+        "soundRu": "ох-ку́-ро"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/oscuro.es.mp3",
+      "mx": "audio/es/words/oscuro.mx.mp3",
+      "car": "audio/es/words/oscuro.car.mp3",
+      "and": "audio/es/words/oscuro.and.mp3",
+      "rio": "audio/es/words/oscuro.rio.mp3",
+      "cl": "audio/es/words/oscuro.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "circulo",
+    "text": "el círculo",
+    "gender": "m",
+    "en": "Circle",
+    "ru": "Круг",
+    "ipa": "/el ˈsiɾ.ku.lo/",
+    "soundEn": "el SEER-koo-loh",
+    "soundRu": "эль си́р-ку-ло",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/el ˈθiɾ.ku.lo/",
+        "soundEn": "el THEER-koo-loh",
+        "soundRu": "эль θи́р-ку-ло"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/circulo.es.mp3",
+      "mx": "audio/es/words/circulo.mx.mp3",
+      "car": "audio/es/words/circulo.car.mp3",
+      "and": "audio/es/words/circulo.and.mp3",
+      "rio": "audio/es/words/circulo.rio.mp3",
+      "cl": "audio/es/words/circulo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuadrado",
+    "text": "el cuadrado",
+    "gender": "m",
+    "en": "Square",
+    "ru": "Квадрат",
+    "ipa": "/el kwaˈðɾa.ðo/",
+    "soundEn": "el kwah-DRAH-doh",
+    "soundRu": "эль куа-дра́-до",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/el kwaˈðɾa.o/",
+        "soundEn": "el kwah-DRAH-oh",
+        "soundRu": "эль куа-дра́-о"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/cuadrado.es.mp3",
+      "mx": "audio/es/words/cuadrado.mx.mp3",
+      "car": "audio/es/words/cuadrado.car.mp3",
+      "and": "audio/es/words/cuadrado.and.mp3",
+      "rio": "audio/es/words/cuadrado.rio.mp3",
+      "cl": "audio/es/words/cuadrado.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "triangulo",
+    "text": "el triángulo",
+    "gender": "m",
+    "en": "Triangle",
+    "ru": "Треугольник",
+    "ipa": "/el ˈtɾjaŋ.ɡu.lo/",
+    "soundEn": "el TRYAHN-goo-loh",
+    "soundRu": "эль трья́н-гу-ло",
+    "categories": [
+      "colors"
+    ],
+    "audio": {
+      "es": "audio/es/words/triangulo.es.mp3",
+      "mx": "audio/es/words/triangulo.mx.mp3",
+      "car": "audio/es/words/triangulo.car.mp3",
+      "and": "audio/es/words/triangulo.and.mp3",
+      "rio": "audio/es/words/triangulo.rio.mp3",
+      "cl": "audio/es/words/triangulo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rectangulo",
+    "text": "el rectángulo",
+    "gender": "m",
+    "en": "Rectangle",
+    "ru": "Прямоугольник",
+    "ipa": "/el rekˈtaŋ.ɡu.lo/",
+    "soundEn": "el rrek-TAHN-goo-loh",
+    "soundRu": "эль ррэк-та́н-гу-ло",
+    "categories": [
+      "colors"
+    ],
+    "audio": {
+      "es": "audio/es/words/rectangulo.es.mp3",
+      "mx": "audio/es/words/rectangulo.mx.mp3",
+      "car": "audio/es/words/rectangulo.car.mp3",
+      "and": "audio/es/words/rectangulo.and.mp3",
+      "rio": "audio/es/words/rectangulo.rio.mp3",
+      "cl": "audio/es/words/rectangulo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "estrella",
+    "text": "la estrella",
+    "gender": "f",
+    "en": "Star",
+    "ru": "Звезда",
+    "ipa": "/la esˈtɾe.ʝa/",
+    "soundEn": "lah es-TREH-yah",
+    "soundRu": "ла эс-трэ́-я",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/la ehˈtɾe.ʝa/",
+        "soundEn": "lah eh-TREH-yah",
+        "soundRu": "ла эх-трэ́-я"
+      },
+      "rio": {
+        "ipa": "/la esˈtɾe.ʃa/",
+        "soundEn": "lah es-TREH-shah",
+        "soundRu": "ла эс-трэ́-ша"
+      },
+      "cl": {
+        "ipa": "/la ehˈtɾe.ʝa/",
+        "soundEn": "lah eh-TREH-yah",
+        "soundRu": "ла эх-трэ́-я"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/estrella.es.mp3",
+      "mx": "audio/es/words/estrella.mx.mp3",
+      "car": "audio/es/words/estrella.car.mp3",
+      "and": "audio/es/words/estrella.and.mp3",
+      "rio": "audio/es/words/estrella.rio.mp3",
+      "cl": "audio/es/words/estrella.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "linea",
+    "text": "la línea",
+    "gender": "f",
+    "en": "Line",
+    "ru": "Линия",
+    "ipa": "/la ˈli.ne.a/",
+    "soundEn": "lah LEE-neh-ah",
+    "soundRu": "ла ли́-нэ-а",
+    "context": "Также линия метро: {{la línea dos|ла ли́-нэ-а дос|вторая линия}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": {
+      "es": "audio/es/words/linea.es.mp3",
+      "mx": "audio/es/words/linea.mx.mp3",
+      "car": "audio/es/words/linea.car.mp3",
+      "and": "audio/es/words/linea.and.mp3",
+      "rio": "audio/es/words/linea.rio.mp3",
+      "cl": "audio/es/words/linea.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "corazon",
+    "text": "el corazón",
+    "gender": "m",
+    "en": "Heart",
+    "ru": "Сердце",
+    "ipa": "/el ko.ɾaˈson/",
+    "soundEn": "el koh-rah-SOHN",
+    "soundRu": "эль ко-ра-со́н",
+    "context": "Ласковое обращение — {{mi corazón|ми ко-ра-со́н|сердце моё}}.",
+    "categories": [
+      "colors"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/el ko.ɾaˈθon/",
+        "soundEn": "el koh-rah-THOHN",
+        "soundRu": "эль ко-ра-θо́н"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/corazon.es.mp3",
+      "mx": "audio/es/words/corazon.mx.mp3",
+      "car": "audio/es/words/corazon.car.mp3",
+      "and": "audio/es/words/corazon.and.mp3",
+      "rio": "audio/es/words/corazon.rio.mp3",
+      "cl": "audio/es/words/corazon.cl.mp3"
+    },
+    "verified": false
+  }
+]

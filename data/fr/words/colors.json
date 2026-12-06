@@ -1,0 +1,334 @@
+[
+  {
+    "id": "couleur",
+    "text": "la couleur",
+    "gender": "f",
+    "en": "Colour",
+    "ru": "Цвет",
+    "ipa": "/la.ku.lœʁ/",
+    "soundEn": "lah koo-LUHR",
+    "soundRu": "ла ку-лё́р",
+    "context": "Женского рода. Какого цвета? — {{De quelle couleur ?|дё кэль ку-лё́р|какого цвета?}} Цвета-прилагательные стоят после слова: {{une voiture rouge|юн вуа-тюр ру́ж|красная машина}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/couleur.mp3",
+    "verified": false
+  },
+  {
+    "id": "rouge",
+    "text": "rouge",
+    "en": "Red",
+    "ru": "Красный",
+    "ipa": "/ʁuʒ/",
+    "soundEn": "roozh",
+    "soundRu": "руж",
+    "context": "Одинаков в мужском и женском роде. Красное вино — {{le vin rouge|лё вэⁿ ру́ж|красное вино}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/rouge.mp3",
+    "verified": false
+  },
+  {
+    "id": "orange-couleur",
+    "text": "orange",
+    "en": "Orange",
+    "ru": "Оранжевый",
+    "ipa": "/ɔ.ʁɑ̃ʒ/",
+    "soundEn": "oh-RAHⁿZH",
+    "soundRu": "о-ра́ⁿж",
+    "context": "Не изменяется: {{des chaussures orange|де шо-сюр о-ра́ⁿж|оранжевые туфли}} (без {{-s|с}} на конце), потому что это название фрукта.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/orange-couleur.mp3",
+    "verified": false
+  },
+  {
+    "id": "jaune",
+    "text": "jaune",
+    "en": "Yellow",
+    "ru": "Жёлтый",
+    "ipa": "/ʒon/",
+    "soundEn": "zhohn",
+    "soundRu": "жон",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/jaune.mp3",
+    "verified": false
+  },
+  {
+    "id": "vert",
+    "text": "vert",
+    "en": "Green",
+    "ru": "Зелёный",
+    "ipa": "/vɛʁ/",
+    "soundEn": "vehr",
+    "soundRu": "вэр",
+    "context": "Женский род — {{verte|вэрт|зелёная}}: конечное {{t|т}} тогда звучит.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/vert.mp3",
+    "verified": false
+  },
+  {
+    "id": "bleu",
+    "text": "bleu",
+    "en": "Blue",
+    "ru": "Синий, голубой",
+    "ipa": "/blø/",
+    "soundEn": "bluh",
+    "soundRu": "блё",
+    "context": "Одно слово для синего и голубого. Светло-голубой — {{bleu clair|блё клэ́р|светло-голубой}}, тёмно-синий — {{bleu marine|блё ма-ри́н|тёмно-синий}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/bleu.mp3",
+    "verified": false
+  },
+  {
+    "id": "violet",
+    "text": "violet",
+    "en": "Purple / violet",
+    "ru": "Фиолетовый",
+    "ipa": "/vjɔ.lɛ/",
+    "soundEn": "vyoh-LEH",
+    "soundRu": "вьо-лэ́",
+    "context": "Женский род — {{violette|вьо-лэ́т|фиолетовая}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/violet.mp3",
+    "verified": false
+  },
+  {
+    "id": "rose",
+    "text": "rose",
+    "en": "Pink",
+    "ru": "Розовый",
+    "ipa": "/ʁoz/",
+    "soundEn": "rohz",
+    "soundRu": "роз",
+    "context": "Это же слово — {{la rose|ла ро́з|роза}}. Розовое вино — {{le rosé|лё ро-зэ́|розовое вино}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/rose.mp3",
+    "verified": false
+  },
+  {
+    "id": "marron",
+    "text": "marron",
+    "en": "Brown",
+    "ru": "Коричневый",
+    "ipa": "/ma.ʁɔ̃/",
+    "soundEn": "mah-ROHⁿ",
+    "soundRu": "ма-ро́ⁿ",
+    "context": "Не изменяется (это название каштана). О волосах и глазах говорят {{brun|брэⁿ|тёмный, каштановый}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/marron.mp3",
+    "verified": false
+  },
+  {
+    "id": "noir",
+    "text": "noir",
+    "en": "Black",
+    "ru": "Чёрный",
+    "ipa": "/nwaʁ/",
+    "soundEn": "nwahr",
+    "soundRu": "нуар",
+    "context": "Женский род — {{noire|нуар|чёрная}}, звучит так же.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/noir.mp3",
+    "verified": false
+  },
+  {
+    "id": "blanc",
+    "text": "blanc",
+    "en": "White",
+    "ru": "Белый",
+    "ipa": "/blɑ̃/",
+    "soundEn": "blahⁿ",
+    "soundRu": "блаⁿ",
+    "context": "Женский род — {{blanche|блаⁿш|белая}}: {{la page blanche|ла паж бла́ⁿш|чистый лист}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/blanc.mp3",
+    "verified": false
+  },
+  {
+    "id": "gris",
+    "text": "gris",
+    "en": "Grey",
+    "ru": "Серый",
+    "ipa": "/ɡʁi/",
+    "soundEn": "gree",
+    "soundRu": "гри",
+    "context": "Женский род — {{grise|гриз|серая}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/gris.mp3",
+    "verified": false
+  },
+  {
+    "id": "dore",
+    "text": "doré",
+    "en": "Golden",
+    "ru": "Золотистый",
+    "ipa": "/dɔ.ʁe/",
+    "soundEn": "doh-RAY",
+    "soundRu": "до-рэ́",
+    "context": "От {{l'or|лор|золото}}. Хорошо подрумяненный — тоже {{doré|до-рэ́|золотистый}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/dore.mp3",
+    "verified": false
+  },
+  {
+    "id": "clair",
+    "text": "clair",
+    "en": "Light (colour)",
+    "ru": "Светлый",
+    "ipa": "/klɛʁ/",
+    "soundEn": "klehr",
+    "soundRu": "клэр",
+    "context": "{{vert clair|вэр клэ́р|светло-зелёный}}. Также «ясный, понятный»: {{C'est clair|сэ клэ́р|ясно}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/clair.mp3",
+    "verified": false
+  },
+  {
+    "id": "fonce",
+    "text": "foncé",
+    "en": "Dark (colour)",
+    "ru": "Тёмный (о цвете)",
+    "ipa": "/fɔ̃.se/",
+    "soundEn": "fohⁿ-SAY",
+    "soundRu": "фоⁿ-сэ́",
+    "context": "{{bleu foncé|блё фоⁿ-сэ́|тёмно-синий}}. О комнате или ночи говорят {{sombre|соⁿбр|тёмный}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/fonce.mp3",
+    "verified": false
+  },
+  {
+    "id": "cercle",
+    "text": "le cercle",
+    "gender": "m",
+    "en": "Circle",
+    "ru": "Круг",
+    "ipa": "/lə.sɛʁkl/",
+    "soundEn": "luh SEHRKL",
+    "soundRu": "лё сэ́ркль",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/cercle.mp3",
+    "verified": false
+  },
+  {
+    "id": "carre",
+    "text": "le carré",
+    "gender": "m",
+    "en": "Square",
+    "ru": "Квадрат",
+    "ipa": "/lə.ka.ʁe/",
+    "soundEn": "luh kah-RAY",
+    "soundRu": "лё ка-рэ́",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/carre.mp3",
+    "verified": false
+  },
+  {
+    "id": "triangle",
+    "text": "le triangle",
+    "gender": "m",
+    "en": "Triangle",
+    "ru": "Треугольник",
+    "ipa": "/lə.tʁi.jɑ̃ɡl/",
+    "soundEn": "luh tree-YAHⁿGL",
+    "soundRu": "лё три-я́ⁿгль",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/triangle.mp3",
+    "verified": false
+  },
+  {
+    "id": "rectangle",
+    "text": "le rectangle",
+    "gender": "m",
+    "en": "Rectangle",
+    "ru": "Прямоугольник",
+    "ipa": "/lə.ʁɛk.tɑ̃ɡl/",
+    "soundEn": "luh rek-TAHⁿGL",
+    "soundRu": "лё рэк-та́ⁿгль",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/rectangle.mp3",
+    "verified": false
+  },
+  {
+    "id": "etoile",
+    "text": "l'étoile",
+    "gender": "f",
+    "en": "Star",
+    "ru": "Звезда",
+    "ipa": "/le.twal/",
+    "soundEn": "lay-TWAHL",
+    "soundRu": "ле-туа́ль",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/etoile.mp3",
+    "verified": false
+  },
+  {
+    "id": "ligne",
+    "text": "la ligne",
+    "gender": "f",
+    "en": "Line",
+    "ru": "Линия",
+    "ipa": "/la.liɲ/",
+    "soundEn": "lah LEENY",
+    "soundRu": "ла ли́нь",
+    "context": "Также линия метро: {{la ligne quatre|ла линь ка́тр|четвёртая линия}}.",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/ligne.mp3",
+    "verified": false
+  },
+  {
+    "id": "coeur",
+    "text": "le cœur",
+    "gender": "m",
+    "en": "Heart",
+    "ru": "Сердце",
+    "ipa": "/lə.kœʁ/",
+    "soundEn": "luh KUHR",
+    "soundRu": "лё кё́р",
+    "context": "{{par cœur|пар кё́р|наизусть}} — «наизусть».",
+    "categories": [
+      "colors"
+    ],
+    "audio": "audio/fr/words/coeur.mp3",
+    "verified": false
+  }
+]
