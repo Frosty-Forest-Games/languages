@@ -2,8 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { LANG_ORDER, configs, loadLanguage, mergeCategories } from './data';
 import { getDeck, getMenu, learnFirstCards } from './decks';
 import { formsOf, glyphFor, letterForms } from './georgian';
-import { buildNumber, buildPrice, formula, practiceCards, stressRu, type NumberParts } from './numbers';
+import { buildNumber, buildPrice, formula, pluralForm, practiceCards, stressRu, type NumberParts } from './numbers';
 import kaNumberParts from '../data/ka/number-parts.json';
+import plNumberParts from '../data/pl/number-parts.json';
 import { makeQuestion, makeRound, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -248,5 +249,49 @@ describe('Georgian numbers', () => {
     expect(deck.shuffleDefault).toBe(true);
     // The Numbers "All" deck holds only the real cards, not the practice numbers.
     expect(getDeck(ka, 'words', 'cat.numbers', all)!.cards.some((c) => c.generated)).toBe(false);
+  });
+});
+
+describe('Polish numbers', () => {
+  const parts = plNumberParts as unknown as NumberParts;
+  const text = (n: number) => buildNumber(n, parts).text;
+
+  it('picks the noun form: 1, 2–4 (not 12–14), the rest', () => {
+    expect([1, 2, 4, 5, 12, 14, 21, 22, 24, 25, 112, 122].map(pluralForm)).toEqual(
+      ['one', 'few', 'few', 'many', 'many', 'many', 'many', 'few', 'few', 'many', 'many', 'few']);
+  });
+
+  it('builds numbers word by word', () => {
+    expect(text(0)).toBe('zero');
+    expect(text(15)).toBe('piętnaście');
+    expect(text(21)).toBe('dwadzieścia jeden');
+    expect(text(145)).toBe('sto czterdzieści pięć');
+    expect(text(1000)).toBe('tysiąc');
+    expect(text(1987)).toBe('tysiąc dziewięćset osiemdziesiąt siedem');
+    expect(text(2026)).toBe('dwa tysiące dwadzieścia sześć');
+    expect(text(12000)).toBe('dwanaście tysięcy');
+    expect(text(21000)).toBe('dwadzieścia jeden tysięcy');
+    expect(text(22000)).toBe('dwadzieścia dwa tysiące');
+  });
+
+  it('keeps the stress marked in the pieces', () => {
+    const n = buildNumber(1987, parts);
+    expect(n.soundRu).toBe('ты́-сьонц дже́-вьенчь-сэт о-сьем-дже́-сьонт сье́-дэм');
+    expect(n.breakdown.map((b) => b.en)).toEqual(['1000', '900', '80', '7']);
+  });
+
+  it('builds prices with the right forms', () => {
+    expect(buildPrice(1, 0, parts).text).toBe('jeden złoty');
+    expect(buildPrice(2, 50, parts).text).toBe('dwa złote pięćdziesiąt groszy');
+    expect(buildPrice(5, 2, parts).text).toBe('pięć złotych dwa grosze');
+    expect(buildPrice(0, 1, parts).text).toBe('jeden grosz');
+  });
+
+  it('makes a practice deck with Polish price labels', () => {
+    const a = practiceCards(parts, 'pl', 3);
+    expect(a).toHaveLength(40);
+    const price = a.find((c) => c.id.startsWith('practice-price-'));
+    expect(price?.en).toMatch(/^\d+,\d\d zł$/);
+    expect(a.every((c) => !c.context)).toBe(true);
   });
 });

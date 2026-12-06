@@ -1,0 +1,642 @@
+[
+  {
+    "id": "pierwszy",
+    "text": "pierwszy",
+    "en": "1st",
+    "ru": "Первый",
+    "ipa": "/ˈpjɛrfʂɨ/",
+    "soundEn": "PYERF-shih",
+    "soundRu": "пье́рф-шы",
+    "context": "Как прилагательное: {{pierwszy dzień|пье́рф-шы джень|первый день}}, {{pierwsza ulica|пье́рф-ша у-ли́-ца|первая улица}}, {{pierwsze piętro|пье́рф-шэ пье́н-тро|второй этаж}}. Первый этаж — {{parter|па́р-тэр|первый этаж}}, счёт этажей начинается со второго.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/pierwszy.mp3",
+    "verified": false
+  },
+  {
+    "id": "drugi",
+    "text": "drugi",
+    "en": "2nd",
+    "ru": "Второй",
+    "ipa": "/ˈdruɡi/",
+    "soundEn": "DROO-gee",
+    "soundRu": "дру́-ги",
+    "context": "Не похоже на «второй». Женский род — {{druga|дру́-га|вторая}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/drugi.mp3",
+    "verified": false
+  },
+  {
+    "id": "trzeci",
+    "text": "trzeci",
+    "en": "3rd",
+    "ru": "Третий",
+    "ipa": "/ˈtʂɛt͡ɕi/",
+    "soundEn": "TSHEH-chee",
+    "soundRu": "тшэ́-чи",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/trzeci.mp3",
+    "verified": false
+  },
+  {
+    "id": "czwarty",
+    "text": "czwarty",
+    "en": "4th",
+    "ru": "Четвёртый",
+    "ipa": "/ˈt͡ʂfartɨ/",
+    "soundEn": "CHFAHR-tih",
+    "soundRu": "чфа́р-ты",
+    "context": "{{w|в}} после {{cz|ч}} звучит как «ф».",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/czwarty.mp3",
+    "verified": false
+  },
+  {
+    "id": "piaty",
+    "text": "piąty",
+    "en": "5th",
+    "ru": "Пятый",
+    "ipa": "/ˈpjɔntɨ/",
+    "soundEn": "PYON-tih",
+    "soundRu": "пьо́н-ты",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/piaty.mp3",
+    "verified": false
+  },
+  {
+    "id": "szosty",
+    "text": "szósty",
+    "en": "6th",
+    "ru": "Шестой",
+    "ipa": "/ˈʂustɨ/",
+    "soundEn": "SHOOS-tih",
+    "soundRu": "шу́с-ты",
+    "context": "{{ó|у}} читается как «у».",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/szosty.mp3",
+    "verified": false
+  },
+  {
+    "id": "siodmy",
+    "text": "siódmy",
+    "en": "7th",
+    "ru": "Седьмой",
+    "ipa": "/ˈɕudmɨ/",
+    "soundEn": "SHOOD-mih",
+    "soundRu": "сю́д-мы",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/siodmy.mp3",
+    "verified": false
+  },
+  {
+    "id": "osmy",
+    "text": "ósmy",
+    "en": "8th",
+    "ru": "Восьмой",
+    "ipa": "/ˈusmɨ/",
+    "soundEn": "OOS-mih",
+    "soundRu": "у́с-мы",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/osmy.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziewiaty",
+    "text": "dziewiąty",
+    "en": "9th",
+    "ru": "Девятый",
+    "ipa": "/d͡ʑɛˈvjɔntɨ/",
+    "soundEn": "jeh-VYON-tih",
+    "soundRu": "дже-вьо́н-ты",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/dziewiaty.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziesiaty",
+    "text": "dziesiąty",
+    "en": "10th",
+    "ru": "Десятый",
+    "ipa": "/d͡ʑɛˈɕɔntɨ/",
+    "soundEn": "jeh-SHON-tih",
+    "soundRu": "дже-сьо́н-ты",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/dziesiaty.mp3",
+    "verified": false
+  },
+  {
+    "id": "jedenasty",
+    "text": "jedenasty",
+    "en": "11th",
+    "ru": "Одиннадцатый",
+    "ipa": "/jɛdɛˈnastɨ/",
+    "soundEn": "yeh-deh-NAHS-tih",
+    "soundRu": "е-дэ-на́с-ты",
+    "context": "11–19-й кончаются на {{-nasty|на́с-ты|-надцатый}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/jedenasty.mp3",
+    "verified": false
+  },
+  {
+    "id": "dwunasty",
+    "text": "dwunasty",
+    "en": "12th",
+    "ru": "Двенадцатый",
+    "ipa": "/dvuˈnastɨ/",
+    "soundEn": "dvoo-NAHS-tih",
+    "soundRu": "дву-на́с-ты",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/dwunasty.mp3",
+    "verified": false
+  },
+  {
+    "id": "dwudziesty",
+    "text": "dwudziesty",
+    "en": "20th",
+    "ru": "Двадцатый",
+    "ipa": "/dvuˈd͡ʑɛstɨ/",
+    "soundEn": "dvoo-JES-tih",
+    "soundRu": "дву-дже́с-ты",
+    "context": "21-й: обе части порядковые — {{dwudziesty pierwszy|дву-дже́с-ты пье́рф-шы|двадцать первый}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/dwudziesty.mp3",
+    "verified": false
+  },
+  {
+    "id": "trzydziesty",
+    "text": "trzydziesty",
+    "en": "30th",
+    "ru": "Тридцатый",
+    "ipa": "/tʂɨˈd͡ʑɛstɨ/",
+    "soundEn": "tshih-JES-tih",
+    "soundRu": "тшы-дже́с-ты",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/trzydziesty.mp3",
+    "verified": false
+  },
+  {
+    "id": "setny",
+    "text": "setny",
+    "en": "100th",
+    "ru": "Сотый",
+    "ipa": "/ˈsɛtnɨ/",
+    "soundEn": "SET-nih",
+    "soundRu": "сэ́т-ны",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/setny.mp3",
+    "verified": false
+  },
+  {
+    "id": "ostatni",
+    "text": "ostatni",
+    "en": "Last",
+    "ru": "Последний",
+    "ipa": "/ɔsˈtatɲi/",
+    "soundEn": "ohs-TAHT-nee",
+    "soundRu": "ос-та́т-ни",
+    "context": "{{ostatni przystanek|ос-та́т-ни пшы-ста́-нэк|последняя остановка}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/pl/words/ostatni.mp3",
+    "verified": false
+  },
+  {
+    "id": "rule-teens",
+    "pattern": "-naście",
+    "title": "11 to 19: -naście",
+    "rule": "Числа 11–19 кончаются на {{-naście|на́сь-че|-надцать}}, как русское «-надцать». Ударение — на {{na|на}}: {{jedenaście|е-дэ-на́сь-че|11}}. Корни у 14 и 15 короче: {{czternaście|чтэр-на́сь-че|14}}, {{piętnaście|пьет-на́сь-че|15}}.",
+    "examples": [
+      {
+        "text": "jedenaście",
+        "ipa": "/jɛdɛˈnaɕt͡ɕɛ/",
+        "soundRu": "е-дэ-на́сь-че",
+        "en": "11",
+        "ru": "одиннадцать",
+        "audio": "audio/pl/words/jedenascie.mp3"
+      },
+      {
+        "text": "czternaście",
+        "ipa": "/t͡ʂtɛrˈnaɕt͡ɕɛ/",
+        "soundRu": "чтэр-на́сь-че",
+        "en": "14",
+        "ru": "четырнадцать",
+        "audio": "audio/pl/words/czternascie.mp3"
+      },
+      {
+        "text": "piętnaście",
+        "ipa": "/pjɛtˈnaɕt͡ɕɛ/",
+        "soundRu": "пьет-на́сь-че",
+        "en": "15",
+        "ru": "пятнадцать",
+        "audio": "audio/pl/words/pietnascie.mp3"
+      },
+      {
+        "text": "dziewiętnaście",
+        "ipa": "/d͡ʑɛvjɛtˈnaɕt͡ɕɛ/",
+        "soundRu": "дже-вьет-на́сь-че",
+        "en": "19",
+        "ru": "девятнадцать",
+        "audio": "audio/pl/words/dziewietnascie.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "{{ę|эн}} в 15 и 19 обычно без носового призвука. Проверить."
+  },
+  {
+    "id": "rule-tens",
+    "pattern": "-dzieści / -dziesiąt",
+    "title": "Tens: -dzieści and -dziesiąt",
+    "rule": "20, 30, 40 кончаются на {{-dzieści|дже́сь-чи|-дцать}} (у 20 — {{dwadzieścia|два-дже́сь-ча|20}}), а 50–90 — на {{-dziesiąt|дже́-сьонт|-десят}}. Не «сорок» и «девяносто», а «четыре-десять» и «девять-десят». Единицы добавляются отдельным словом, без «и»: {{dwadzieścia jeden|два-дже́сь-ча е́-дэн|21}}.",
+    "examples": [
+      {
+        "text": "dwadzieścia jeden",
+        "ipa": "/dvaˈd͡ʑɛɕt͡ɕa ˈjɛdɛn/",
+        "soundRu": "два-дже́сь-ча е́-дэн",
+        "en": "21",
+        "ru": "двадцать один",
+        "audio": "audio/pl/words/dwadziescia-jeden.mp3"
+      },
+      {
+        "text": "trzydzieści cztery",
+        "ipa": "/tʂɨˈd͡ʑɛɕt͡ɕi ˈt͡ʂtɛrɨ/",
+        "soundRu": "тшы-дже́сь-чи чтэ́-ры",
+        "en": "34",
+        "ru": "тридцать четыре",
+        "audio": "audio/pl/words/trzydziesci-cztery.mp3"
+      },
+      {
+        "text": "czterdzieści",
+        "ipa": "/t͡ʂtɛrˈd͡ʑɛɕt͡ɕi/",
+        "soundRu": "чтэр-дже́сь-чи",
+        "en": "40",
+        "ru": "сорок",
+        "audio": "audio/pl/words/czterdziesci.mp3"
+      },
+      {
+        "text": "pięćdziesiąt osiem",
+        "ipa": "/pjɛɲˈd͡ʑɛɕɔnt ˈɔɕɛm/",
+        "soundRu": "пьень-дже́-сьонт о́-сьем",
+        "en": "58",
+        "ru": "пятьдесят восемь",
+        "audio": "audio/pl/words/piecdziesiat-osiem.mp3"
+      },
+      {
+        "text": "dziewięćdziesiąt dziewięć",
+        "ipa": "/d͡ʑɛvjɛɲˈd͡ʑɛɕɔnt ˈd͡ʑɛvjɛɲt͡ɕ/",
+        "soundRu": "дже-вьень-дже́-сьонт дже́-вьенчь",
+        "en": "99",
+        "ru": "девяносто девять",
+        "audio": "audio/pl/words/dziewiecdziesiat-dziewiec.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-hundreds",
+    "title": "Hundreds",
+    "rule": "{{sto|сто|100}}, {{dwieście|двье́сь-че|200}}, {{trzysta|тшы́-ста|300}}, {{czterysta|чтэ́-ры-ста|400}}, а дальше {{-set|сэт|-сот}}: {{pięćset|пье́нчь-сэт|500}}. Почти как «двести, триста, пятьсот». Число собирается из слов по порядку, без «и»: {{sto czterdzieści pięć|сто чтэр-дже́сь-чи пьенчь|145}}.",
+    "examples": [
+      {
+        "text": "sto czterdzieści pięć",
+        "ipa": "/stɔ t͡ʂtɛrˈd͡ʑɛɕt͡ɕi pjɛɲt͡ɕ/",
+        "soundRu": "сто чтэр-дже́сь-чи пьенчь",
+        "en": "145",
+        "ru": "сто сорок пять",
+        "audio": "audio/pl/words/sto-czterdziesci-piec.mp3"
+      },
+      {
+        "text": "dwieście pięćdziesiąt",
+        "ipa": "/ˈdvjɛɕt͡ɕɛ pjɛɲˈd͡ʑɛɕɔnt/",
+        "soundRu": "двье́сь-че пьень-дже́-сьонт",
+        "en": "250",
+        "ru": "двести пятьдесят",
+        "audio": "audio/pl/words/dwiescie-piecdziesiat.mp3"
+      },
+      {
+        "text": "trzysta sześćdziesiąt pięć",
+        "ipa": "/ˈtʂɨsta ʂɛʑˈd͡ʑɛɕɔnt pjɛɲt͡ɕ/",
+        "soundRu": "тшы́-ста шэзь-дже́-сьонт пьенчь",
+        "en": "365",
+        "ru": "триста шестьдесят пять",
+        "audio": "audio/pl/words/trzysta-szescdziesiat-piec.mp3"
+      },
+      {
+        "text": "dziewięćset dziewięćdziesiąt dziewięć",
+        "ipa": "/ˈd͡ʑɛvjɛɲt͡ɕsɛt d͡ʑɛvjɛɲˈd͡ʑɛɕɔnt ˈd͡ʑɛvjɛɲt͡ɕ/",
+        "soundRu": "дже́-вьенчь-сэт дже-вьень-дже́-сьонт дже́-вьенчь",
+        "en": "999",
+        "ru": "девятьсот девяносто девять",
+        "audio": "audio/pl/words/dziewiecset-dziewiecdziesiat-dziewiec.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Ударение в {{czterysta|чтэ́-ры-ста|400}}, {{siedemset|сье́-дэм-сэт|700}}, {{osiemset|о́-сьем-сэт|800}}, {{dziewięćset|дже́-вьенчь-сэт|900}} — по норме на первом слоге, в разговоре бывает на предпоследнем. Проверить."
+  },
+  {
+    "id": "rule-thousands",
+    "title": "Thousands: tysiąc, tysiące, tysięcy",
+    "rule": "1000 — просто {{tysiąc|ты́-сьонц|тысяча}}. Дальше, как в русском: 2–4 — {{tysiące|ты-сьо́н-цэ|тысячи}}, 5 и больше — {{tysięcy|ты-сье́н-цы|тысяч}}. 22–24, 32–34… — тоже {{tysiące|ты-сьо́н-цэ|тысячи}}, а 12–14 — {{tysięcy|ты-сье́н-цы|тысяч}}. Внимание: 21 000 — {{dwadzieścia jeden tysięcy|два-дже́сь-ча е́-дэн ты-сье́н-цы|21 000}}, не «тысяча».",
+    "examples": [
+      {
+        "text": "dwa tysiące",
+        "ipa": "/dva tɨˈɕɔnt͡sɛ/",
+        "soundRu": "два ты-сьо́н-цэ",
+        "en": "2000",
+        "ru": "две тысячи",
+        "audio": "audio/pl/words/dwa-tysiace.mp3"
+      },
+      {
+        "text": "pięć tysięcy",
+        "ipa": "/pjɛɲt͡ɕ tɨˈɕɛnt͡sɨ/",
+        "soundRu": "пьенчь ты-сье́н-цы",
+        "en": "5000",
+        "ru": "пять тысяч",
+        "audio": "audio/pl/words/piec-tysiecy.mp3"
+      },
+      {
+        "text": "dwanaście tysięcy",
+        "ipa": "/dvaˈnaɕt͡ɕɛ tɨˈɕɛnt͡sɨ/",
+        "soundRu": "два-на́сь-че ты-сье́н-цы",
+        "en": "12000",
+        "ru": "двенадцать тысяч",
+        "audio": "audio/pl/words/dwanascie-tysiecy.mp3"
+      },
+      {
+        "text": "dwadzieścia dwa tysiące",
+        "ipa": "/dvaˈd͡ʑɛɕt͡ɕa dva tɨˈɕɔnt͡sɛ/",
+        "soundRu": "два-дже́сь-ча два ты-сьо́н-цэ",
+        "en": "22000",
+        "ru": "двадцать две тысячи",
+        "audio": "audio/pl/words/dwadziescia-dwa-tysiace.mp3"
+      },
+      {
+        "text": "tysiąc dziewięćset osiemdziesiąt siedem",
+        "ipa": "/ˈtɨɕɔnt͡s ˈd͡ʑɛvjɛɲt͡ɕsɛt ɔɕɛmˈd͡ʑɛɕɔnt ˈɕɛdɛm/",
+        "soundRu": "ты́-сьонц дже́-вьенчь-сэт о-сьем-дже́-сьонт сье́-дэм",
+        "en": "1987",
+        "ru": "тысяча девятьсот восемьдесят семь",
+        "audio": "audio/pl/words/tysiac-dziewiecset-osiemdziesiat-siedem.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-years",
+    "title": "Years: the last words are ordinals",
+    "rule": "Год называют как в русском: «тысяча девятьсот восемьдесят седьмой». Порядковыми становятся только последние слова (десятки и единицы), остальное — обычные числа. Год 2000 — {{rok dwutysięczny|рок дву-ты-сье́нч-ны|двухтысячный год}}. «В 2026 году» звучит длиннее: {{w dwa tysiące dwudziestym szóstym roku|в два ты-сьо́н-цэ дву-дже́с-тым шу́с-тым ро́-ку|в 2026 году}}.",
+    "examples": [
+      {
+        "text": "tysiąc dziewięćset osiemdziesiąty siódmy",
+        "ipa": "/ˈtɨɕɔnt͡s ˈd͡ʑɛvjɛɲt͡ɕsɛt ɔɕɛmd͡ʑɛˈɕɔntɨ ˈɕudmɨ/",
+        "soundRu": "ты́-сьонц дже́-вьенчь-сэт о-сьем-дже-сьо́н-ты сю́д-мы",
+        "en": "1987 (the year)",
+        "ru": "1987-й (год)",
+        "audio": "audio/pl/words/tysiac-dziewiecset-osiemdziesiaty-siodmy.mp3"
+      },
+      {
+        "text": "dwa tysiące dwudziesty szósty",
+        "ipa": "/dva tɨˈɕɔnt͡sɛ dvuˈd͡ʑɛstɨ ˈʂustɨ/",
+        "soundRu": "два ты-сьо́н-цэ дву-дже́с-ты шу́с-ты",
+        "en": "2026 (the year)",
+        "ru": "2026-й (год)",
+        "audio": "audio/pl/words/dwa-tysiace-dwudziesty-szosty.mp3"
+      },
+      {
+        "text": "rok dwutysięczny",
+        "ipa": "/rɔk dvutɨˈɕɛnt͡ʂnɨ/",
+        "soundRu": "рок дву-ты-сье́нч-ны",
+        "en": "the year 2000",
+        "ru": "двухтысячный год",
+        "audio": "audio/pl/words/rok-dwutysieczny.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Проверить формы годов и «в … году»."
+  },
+  {
+    "id": "rule-noun-after-number",
+    "title": "After a number: 1 piwo, 2 piwa, 5 piw",
+    "rule": "Как в русском, форма существительного зависит от числа. 1 — {{jedno piwo|е́д-но пи́-во|одно пиво}}; 2, 3, 4 — {{dwa piwa|два пи́-ва|два пива}}; 5 и больше — {{pięć piw|пьенчь пиф|пять пив}}. 22–24, 32–34… — как 2–4, а 12–14 — как 5. Отличие от русского: 21, 31… — как 5: {{dwadzieścia jeden piw|два-дже́сь-ча е́-дэн пиф|двадцать одно пиво}}. С женским родом «два» — {{dwie|двье|две}}: {{dwie kawy|двье ка́-вы|два кофе}}.",
+    "examples": [
+      {
+        "text": "jedno piwo",
+        "ipa": "/ˈjɛdnɔ ˈpivɔ/",
+        "soundRu": "е́д-но пи́-во",
+        "en": "one beer",
+        "ru": "одно пиво",
+        "audio": "audio/pl/words/jedno-piwo.mp3"
+      },
+      {
+        "text": "dwa piwa",
+        "ipa": "/dva ˈpiva/",
+        "soundRu": "два пи́-ва",
+        "en": "two beers",
+        "ru": "два пива",
+        "audio": "audio/pl/words/dwa-piwa.mp3"
+      },
+      {
+        "text": "pięć piw",
+        "ipa": "/pjɛɲt͡ɕ pif/",
+        "soundRu": "пьенчь пиф",
+        "en": "five beers",
+        "ru": "пять пив",
+        "audio": "audio/pl/words/piec-piw.mp3"
+      },
+      {
+        "text": "dwadzieścia dwa piwa",
+        "ipa": "/dvaˈd͡ʑɛɕt͡ɕa dva ˈpiva/",
+        "soundRu": "два-дже́сь-ча два пи́-ва",
+        "en": "22 beers",
+        "ru": "двадцать два пива",
+        "audio": "audio/pl/words/dwadziescia-dwa-piwa.mp3"
+      },
+      {
+        "text": "dwie kawy",
+        "ipa": "/dvjɛ ˈkavɨ/",
+        "soundRu": "двье ка́-вы",
+        "en": "two coffees",
+        "ru": "два кофе",
+        "audio": "audio/pl/words/dwie-kawy.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-prices",
+    "title": "Prices: złoty, złote, złotych",
+    "rule": "Цена: число + {{złoty|зу̯о́-ты|злотый}} в нужной форме, потом гроши так же. 1 — {{złoty|зу̯о́-ты|злотый}}, {{grosz|грош|грош}}; 2–4 — {{złote|зу̯о́-тэ|злотых}}, {{grosze|гро́-шэ|гроша}}; 5 и больше — {{złotych|зу̯о́-тых|злотых}}, {{groszy|гро́-шы|грошей}}. «И» между ними не говорят. На ценнике пишут {{zł|зу̯о́-ты|злотых}} и {{gr|гро́-шы|грошей}}, а дробную часть отделяют запятой: 2,50. В разговоре часто просто {{dwa pięćdziesiąt|два пьень-дже́-сьонт|2,50}}.",
+    "examples": [
+      {
+        "text": "jeden złoty",
+        "ipa": "/ˈjɛdɛn ˈzwɔtɨ/",
+        "soundRu": "е́-дэн зу̯о́-ты",
+        "en": "1,00 zł",
+        "ru": "один злотый",
+        "audio": "audio/pl/words/jeden-zloty.mp3"
+      },
+      {
+        "text": "dwa złote pięćdziesiąt groszy",
+        "ipa": "/dva ˈzwɔtɛ pjɛɲˈd͡ʑɛɕɔnt ˈɡrɔʂɨ/",
+        "soundRu": "два зу̯о́-тэ пьень-дже́-сьонт гро́-шы",
+        "en": "2,50 zł",
+        "ru": "два злотых пятьдесят грошей",
+        "audio": "audio/pl/words/dwa-zlote-piecdziesiat-groszy.mp3"
+      },
+      {
+        "text": "pięć złotych dziewięćdziesiąt dziewięć groszy",
+        "ipa": "/pjɛɲt͡ɕ ˈzwɔtɨx d͡ʑɛvjɛɲˈd͡ʑɛɕɔnt ˈd͡ʑɛvjɛɲt͡ɕ ˈɡrɔʂɨ/",
+        "soundRu": "пьенчь зу̯о́-тых дже-вьень-дже́-сьонт дже́-вьенчь гро́-шы",
+        "en": "5,99 zł",
+        "ru": "пять злотых девяносто девять грошей",
+        "audio": "audio/pl/words/piec-zlotych-dziewiecdziesiat-dziewiec-groszy.mp3"
+      },
+      {
+        "text": "dwadzieścia cztery złote",
+        "ipa": "/dvaˈd͡ʑɛɕt͡ɕa ˈt͡ʂtɛrɨ ˈzwɔtɛ/",
+        "soundRu": "два-дже́сь-ча чтэ́-ры зу̯о́-тэ",
+        "en": "24,00 zł",
+        "ru": "двадцать четыре злотых",
+        "audio": "audio/pl/words/dwadziescia-cztery-zlote.mp3"
+      },
+      {
+        "text": "dwadzieścia groszy",
+        "ipa": "/dvaˈd͡ʑɛɕt͡ɕa ˈɡrɔʂɨ/",
+        "soundRu": "два-дже́сь-ча гро́-шы",
+        "en": "0,20 zł",
+        "ru": "двадцать грошей",
+        "audio": "audio/pl/words/dwadziescia-groszy.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-ordinals",
+    "title": "Ordinals: like adjectives",
+    "rule": "Порядковые похожи на русские и изменяются как прилагательные: {{pierwszy|пье́рф-шы|первый}} / {{pierwsza|пье́рф-ша|первая}} / {{pierwsze|пье́рф-шэ|первое}}. В составных порядковыми становятся последние слова: {{dwudziesty pierwszy|дву-дже́с-ты пье́рф-шы|двадцать первый}}. Этажи: {{parter|па́р-тэр|первый этаж}}, {{pierwsze piętro|пье́рф-шэ пье́н-тро|второй этаж}}.",
+    "examples": [
+      {
+        "text": "pierwszy",
+        "ipa": "/ˈpjɛrfʂɨ/",
+        "soundRu": "пье́рф-шы",
+        "en": "1st",
+        "ru": "первый",
+        "audio": "audio/pl/words/ord-pierwszy.mp3"
+      },
+      {
+        "text": "drugi",
+        "ipa": "/ˈdruɡi/",
+        "soundRu": "дру́-ги",
+        "en": "2nd",
+        "ru": "второй",
+        "audio": "audio/pl/words/ord-drugi.mp3"
+      },
+      {
+        "text": "trzeci",
+        "ipa": "/ˈtʂɛt͡ɕi/",
+        "soundRu": "тшэ́-чи",
+        "en": "3rd",
+        "ru": "третий",
+        "audio": "audio/pl/words/ord-trzeci.mp3"
+      },
+      {
+        "text": "dwudziesty pierwszy",
+        "ipa": "/dvuˈd͡ʑɛstɨ ˈpjɛrfʂɨ/",
+        "soundRu": "дву-дже́с-ты пье́рф-шы",
+        "en": "21st",
+        "ru": "двадцать первый",
+        "audio": "audio/pl/words/dwudziesty-pierwszy.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-phone-numbers",
+    "title": "Phone numbers",
+    "rule": "Номер из 9 цифр обычно читают тройками: 601 234 567 → {{sześćset jeden|шэ́сьчь-сэт е́-дэн|601}}, {{dwieście trzydzieści cztery|двье́сь-че тшы-дже́сь-чи чтэ́-ры|234}}, {{pięćset sześćdziesiąt siedem|пье́нчь-сэт шэзь-дже́-сьонт сье́-дэм|567}}. Можно и по одной цифре. Ноль — {{zero|зэ́-ро|ноль}}. Номер экстренных служб — 112.",
+    "examples": [
+      {
+        "text": "sześćset jeden",
+        "ipa": "/ˈʂɛɕt͡ɕsɛt ˈjɛdɛn/",
+        "soundRu": "шэ́сьчь-сэт е́-дэн",
+        "en": "601",
+        "ru": "шестьсот один",
+        "audio": "audio/pl/words/szescset-jeden.mp3"
+      },
+      {
+        "text": "dwieście trzydzieści cztery",
+        "ipa": "/ˈdvjɛɕt͡ɕɛ tʂɨˈd͡ʑɛɕt͡ɕi ˈt͡ʂtɛrɨ/",
+        "soundRu": "двье́сь-че тшы-дже́сь-чи чтэ́-ры",
+        "en": "234",
+        "ru": "двести тридцать четыре",
+        "audio": "audio/pl/words/dwiescie-trzydziesci-cztery.mp3"
+      },
+      {
+        "text": "pięćset sześćdziesiąt siedem",
+        "ipa": "/ˈpjɛɲt͡ɕsɛt ʂɛʑˈd͡ʑɛɕɔnt ˈɕɛdɛm/",
+        "soundRu": "пье́нчь-сэт шэзь-дже́-сьонт сье́-дэм",
+        "en": "567",
+        "ru": "пятьсот шестьдесят семь",
+        "audio": "audio/pl/words/piecset-szescdziesiat-siedem.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Проверить, как чаще диктуют номера: тройками или по цифре."
+  }
+]

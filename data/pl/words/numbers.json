@@ -1,8 +1,23 @@
 [
   {
+    "id": "zero",
+    "text": "zero",
+    "en": "0",
+    "ru": "Ноль",
+    "ipa": "/ˈzɛrɔ/",
+    "soundEn": "ZEH-roh",
+    "soundRu": "зэ́-ро",
+    "context": "В номерах телефонов ноль тоже {{zero|зэ́-ро|ноль}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/zero.mp3",
+    "verified": false
+  },
+  {
     "id": "jeden",
     "text": "jeden",
-    "en": "One",
+    "en": "1",
     "ru": "Один",
     "ipa": "/ˈjɛdɛn/",
     "soundEn": "YEH-den",
@@ -17,7 +32,7 @@
   {
     "id": "dwa",
     "text": "dwa",
-    "en": "Two",
+    "en": "2",
     "ru": "Два",
     "ipa": "/dva/",
     "soundEn": "dvah",
@@ -32,7 +47,7 @@
   {
     "id": "trzy",
     "text": "trzy",
-    "en": "Three",
+    "en": "3",
     "ru": "Три",
     "ipa": "/tʂɨ/",
     "soundEn": "tshih",
@@ -42,6 +57,596 @@
       "numbers-0-20"
     ],
     "audio": "audio/pl/words/trzy.mp3",
+    "verified": false
+  },
+  {
+    "id": "cztery",
+    "text": "cztery",
+    "en": "4",
+    "ru": "Четыре",
+    "ipa": "/ˈt͡ʂtɛrɨ/",
+    "soundEn": "CHTEH-rih",
+    "soundRu": "чтэ́-ры",
+    "context": "{{cz|ч}} + {{t|т}}: «чтэ́-ры». С 2, 3, 4 существительное во множественном числе: {{cztery piwa|чтэ́-ры пи́-ва|четыре пива}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/cztery.mp3",
+    "verified": false
+  },
+  {
+    "id": "piec",
+    "text": "pięć",
+    "en": "5",
+    "ru": "Пять",
+    "ipa": "/pjɛɲt͡ɕ/",
+    "soundEn": "pyench",
+    "soundRu": "пьенчь",
+    "context": "С 5 и дальше существительное в другой форме, как в русском: {{pięć piw|пьенчь пиф|пять пив}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/piec.mp3",
+    "verified": false
+  },
+  {
+    "id": "szesc",
+    "text": "sześć",
+    "en": "6",
+    "ru": "Шесть",
+    "ipa": "/ʂɛɕt͡ɕ/",
+    "soundEn": "sheshch",
+    "soundRu": "шэсьчь",
+    "context": "{{ść|сьчь}} на конце: «шэсьчь». В русском «шесть» звучит похоже.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/szesc.mp3",
+    "verified": false
+  },
+  {
+    "id": "siedem",
+    "text": "siedem",
+    "en": "7",
+    "ru": "Семь",
+    "ipa": "/ˈɕɛdɛm/",
+    "soundEn": "SHEH-dem",
+    "soundRu": "сье́-дэм",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/siedem.mp3",
+    "verified": false
+  },
+  {
+    "id": "osiem",
+    "text": "osiem",
+    "en": "8",
+    "ru": "Восемь",
+    "ipa": "/ˈɔɕɛm/",
+    "soundEn": "OH-shem",
+    "soundRu": "о́-сьем",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/osiem.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziewiec",
+    "text": "dziewięć",
+    "en": "9",
+    "ru": "Девять",
+    "ipa": "/ˈd͡ʑɛvjɛɲt͡ɕ/",
+    "soundEn": "JEH-vyench",
+    "soundRu": "дже́-вьенчь",
+    "context": "Не путайте: {{dziewięć|дже́-вьенчь|9}} и {{dziesięć|дже́-сьенчь|10}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/dziewiec.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziesiec",
+    "text": "dziesięć",
+    "en": "10",
+    "ru": "Десять",
+    "ipa": "/ˈd͡ʑɛɕɛɲt͡ɕ/",
+    "soundEn": "JEH-shench",
+    "soundRu": "дже́-сьенчь",
+    "context": "Не путайте: {{dziesięć|дже́-сьенчь|10}} и {{dziewięć|дже́-вьенчь|9}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/dziesiec.mp3",
+    "verified": false
+  },
+  {
+    "id": "jedenascie",
+    "text": "jedenaście",
+    "en": "11",
+    "ru": "Одиннадцать",
+    "ipa": "/jɛdɛˈnaɕt͡ɕɛ/",
+    "soundEn": "yeh-deh-NAHSH-cheh",
+    "soundRu": "е-дэ-на́сь-че",
+    "context": "11–19 кончаются на {{-naście|на́сь-че|-надцать}}, как русское «-надцать».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/jedenascie.mp3",
+    "verified": false
+  },
+  {
+    "id": "dwanascie",
+    "text": "dwanaście",
+    "en": "12",
+    "ru": "Двенадцать",
+    "ipa": "/dvaˈnaɕt͡ɕɛ/",
+    "soundEn": "dvah-NAHSH-cheh",
+    "soundRu": "два-на́сь-че",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/dwanascie.mp3",
+    "verified": false
+  },
+  {
+    "id": "trzynascie",
+    "text": "trzynaście",
+    "en": "13",
+    "ru": "Тринадцать",
+    "ipa": "/tʂɨˈnaɕt͡ɕɛ/",
+    "soundEn": "tshih-NAHSH-cheh",
+    "soundRu": "тшы-на́сь-че",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/trzynascie.mp3",
+    "verified": false
+  },
+  {
+    "id": "czternascie",
+    "text": "czternaście",
+    "en": "14",
+    "ru": "Четырнадцать",
+    "ipa": "/t͡ʂtɛrˈnaɕt͡ɕɛ/",
+    "soundEn": "chter-NAHSH-cheh",
+    "soundRu": "чтэр-на́сь-че",
+    "context": "Корень короче, чем в {{cztery|чтэ́-ры|4}}: {{czter-|чтэр|четыр-}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/czternascie.mp3",
+    "verified": false
+  },
+  {
+    "id": "pietnascie",
+    "text": "piętnaście",
+    "en": "15",
+    "ru": "Пятнадцать",
+    "ipa": "/pjɛtˈnaɕt͡ɕɛ/",
+    "soundEn": "pyet-NAHSH-cheh",
+    "soundRu": "пьет-на́сь-че",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/pietnascie.mp3",
+    "verified": false,
+    "doubt": "{{ę|эн}} в {{piętnaście|пьет-на́сь-че|15}} обычно звучит без носового призвука, как «пьет-». Проверить."
+  },
+  {
+    "id": "szesnascie",
+    "text": "szesnaście",
+    "en": "16",
+    "ru": "Шестнадцать",
+    "ipa": "/ʂɛsˈnaɕt͡ɕɛ/",
+    "soundEn": "shes-NAHSH-cheh",
+    "soundRu": "шэс-на́сь-че",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/szesnascie.mp3",
+    "verified": false
+  },
+  {
+    "id": "siedemnascie",
+    "text": "siedemnaście",
+    "en": "17",
+    "ru": "Семнадцать",
+    "ipa": "/ɕɛdɛmˈnaɕt͡ɕɛ/",
+    "soundEn": "sheh-dem-NAHSH-cheh",
+    "soundRu": "сье-дэм-на́сь-че",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/siedemnascie.mp3",
+    "verified": false
+  },
+  {
+    "id": "osiemnascie",
+    "text": "osiemnaście",
+    "en": "18",
+    "ru": "Восемнадцать",
+    "ipa": "/ɔɕɛmˈnaɕt͡ɕɛ/",
+    "soundEn": "oh-shem-NAHSH-cheh",
+    "soundRu": "о-сьем-на́сь-че",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/osiemnascie.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziewietnascie",
+    "text": "dziewiętnaście",
+    "en": "19",
+    "ru": "Девятнадцать",
+    "ipa": "/d͡ʑɛvjɛtˈnaɕt͡ɕɛ/",
+    "soundEn": "jeh-vyet-NAHSH-cheh",
+    "soundRu": "дже-вьет-на́сь-че",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/pl/words/dziewietnascie.mp3",
+    "verified": false,
+    "doubt": "{{ę|эн}} в {{dziewiętnaście|дже-вьет-на́сь-че|19}} обычно звучит без носового призвука. Проверить."
+  },
+  {
+    "id": "dwadziescia",
+    "text": "dwadzieścia",
+    "en": "20",
+    "ru": "Двадцать",
+    "ipa": "/dvaˈd͡ʑɛɕt͡ɕa/",
+    "soundEn": "dvah-JESH-chah",
+    "soundRu": "два-дже́сь-ча",
+    "context": "20, 30, 40 кончаются на {{-dzieści|дже́сь-чи|-дцать}}; у 20 — {{-dzieścia|дже́сь-ча|-дцать}}. Единицы — отдельным словом: {{dwadzieścia jeden|два-дже́сь-ча е́-дэн|21}}.",
+    "categories": [
+      "numbers-0-20",
+      "numbers-tens"
+    ],
+    "audio": "audio/pl/words/dwadziescia.mp3",
+    "verified": false
+  },
+  {
+    "id": "trzydziesci",
+    "text": "trzydzieści",
+    "en": "30",
+    "ru": "Тридцать",
+    "ipa": "/tʂɨˈd͡ʑɛɕt͡ɕi/",
+    "soundEn": "tshih-JESH-chee",
+    "soundRu": "тшы-дже́сь-чи",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/pl/words/trzydziesci.mp3",
+    "verified": false
+  },
+  {
+    "id": "czterdziesci",
+    "text": "czterdzieści",
+    "en": "40",
+    "ru": "Сорок",
+    "ipa": "/t͡ʂtɛrˈd͡ʑɛɕt͡ɕi/",
+    "soundEn": "chter-JESH-chee",
+    "soundRu": "чтэр-дже́сь-чи",
+    "context": "Не «сорок», а «четыре-десять»: {{czter-|чтэр|четыр-}} + {{dzieści|дже́сь-чи|десять}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/pl/words/czterdziesci.mp3",
+    "verified": false
+  },
+  {
+    "id": "piecdziesiat",
+    "text": "pięćdziesiąt",
+    "en": "50",
+    "ru": "Пятьдесят",
+    "ipa": "/pjɛɲˈd͡ʑɛɕɔnt/",
+    "soundEn": "pyen-JEH-shont",
+    "soundRu": "пьень-дже́-сьонт",
+    "context": "50–90 кончаются на {{-dziesiąt|дже́-сьонт|-десят}}, как русское «пятьдесят».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/pl/words/piecdziesiat.mp3",
+    "verified": false,
+    "doubt": "{{ć|чь}} перед {{dz|дз}} сливается: «пьень-дже́-сьонт». Проверить."
+  },
+  {
+    "id": "szescdziesiat",
+    "text": "sześćdziesiąt",
+    "en": "60",
+    "ru": "Шестьдесят",
+    "ipa": "/ʂɛʑˈd͡ʑɛɕɔnt/",
+    "soundEn": "shezh-JEH-shont",
+    "soundRu": "шэзь-дже́-сьонт",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/pl/words/szescdziesiat.mp3",
+    "verified": false,
+    "doubt": "{{ść|сьчь}} перед {{dz|дз}} звучит звонко: «шэзь-дже́-сьонт». Проверить."
+  },
+  {
+    "id": "siedemdziesiat",
+    "text": "siedemdziesiąt",
+    "en": "70",
+    "ru": "Семьдесят",
+    "ipa": "/ɕɛdɛmˈd͡ʑɛɕɔnt/",
+    "soundEn": "sheh-dem-JEH-shont",
+    "soundRu": "сье-дэм-дже́-сьонт",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/pl/words/siedemdziesiat.mp3",
+    "verified": false
+  },
+  {
+    "id": "osiemdziesiat",
+    "text": "osiemdziesiąt",
+    "en": "80",
+    "ru": "Восемьдесят",
+    "ipa": "/ɔɕɛmˈd͡ʑɛɕɔnt/",
+    "soundEn": "oh-shem-JEH-shont",
+    "soundRu": "о-сьем-дже́-сьонт",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/pl/words/osiemdziesiat.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziewiecdziesiat",
+    "text": "dziewięćdziesiąt",
+    "en": "90",
+    "ru": "Девяносто",
+    "ipa": "/d͡ʑɛvjɛɲˈd͡ʑɛɕɔnt/",
+    "soundEn": "jeh-vyen-JEH-shont",
+    "soundRu": "дже-вьень-дже́-сьонт",
+    "context": "Не «девяносто», а «девять-десят»: польский строит все десятки одинаково.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/pl/words/dziewiecdziesiat.mp3",
+    "verified": false,
+    "doubt": "{{ć|чь}} перед {{dz|дз}} сливается: «дже-вьень-дже́-сьонт». Проверить."
+  },
+  {
+    "id": "sto",
+    "text": "sto",
+    "en": "100",
+    "ru": "Сто",
+    "ipa": "/stɔ/",
+    "soundEn": "stoh",
+    "soundRu": "сто",
+    "context": "Как в русском. 101 = {{sto jeden|сто е́-дэн|101}}, без «и».",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/pl/words/sto.mp3",
+    "verified": false
+  },
+  {
+    "id": "dwiescie",
+    "text": "dwieście",
+    "en": "200",
+    "ru": "Двести",
+    "ipa": "/ˈdvjɛɕt͡ɕɛ/",
+    "soundEn": "DVYESH-cheh",
+    "soundRu": "двье́сь-че",
+    "context": "Как «двести»: {{dwie|двье|две}} + {{ście|сьче|-сти}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/pl/words/dwiescie.mp3",
+    "verified": false
+  },
+  {
+    "id": "trzysta",
+    "text": "trzysta",
+    "en": "300",
+    "ru": "Триста",
+    "ipa": "/ˈtʂɨsta/",
+    "soundEn": "TSHIH-stah",
+    "soundRu": "тшы́-ста",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/pl/words/trzysta.mp3",
+    "verified": false
+  },
+  {
+    "id": "czterysta",
+    "text": "czterysta",
+    "en": "400",
+    "ru": "Четыреста",
+    "ipa": "/ˈt͡ʂtɛrɨsta/",
+    "soundEn": "CHTEH-rih-stah",
+    "soundRu": "чтэ́-ры-ста",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/pl/words/czterysta.mp3",
+    "verified": false,
+    "doubt": "По норме ударение в {{czterysta|чтэ́-ры-ста|400}}, {{siedemset|сье́-дэм-сэт|700}}, {{osiemset|о́-сьем-сэт|800}}, {{dziewięćset|дже́-вьенчь-сэт|900}} падает на первый слог; в разговоре часто на предпоследний. Проверить."
+  },
+  {
+    "id": "piecset",
+    "text": "pięćset",
+    "en": "500",
+    "ru": "Пятьсот",
+    "ipa": "/ˈpjɛɲt͡ɕsɛt/",
+    "soundEn": "PYENCH-set",
+    "soundRu": "пье́нчь-сэт",
+    "context": "С 500 сотни кончаются на {{-set|сэт|-сот}}: «пятьсот», «шестьсот»…",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/pl/words/piecset.mp3",
+    "verified": false
+  },
+  {
+    "id": "szescset",
+    "text": "sześćset",
+    "en": "600",
+    "ru": "Шестьсот",
+    "ipa": "/ˈʂɛɕt͡ɕsɛt/",
+    "soundEn": "SHESHCH-set",
+    "soundRu": "шэ́сьчь-сэт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/pl/words/szescset.mp3",
+    "verified": false,
+    "doubt": "Как именно звучит стык {{ść|сьчь}} + {{s|с}}, проверить."
+  },
+  {
+    "id": "siedemset",
+    "text": "siedemset",
+    "en": "700",
+    "ru": "Семьсот",
+    "ipa": "/ˈɕɛdɛmsɛt/",
+    "soundEn": "SHEH-dem-set",
+    "soundRu": "сье́-дэм-сэт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/pl/words/siedemset.mp3",
+    "verified": false,
+    "doubt": "По норме ударение в {{czterysta|чтэ́-ры-ста|400}}, {{siedemset|сье́-дэм-сэт|700}}, {{osiemset|о́-сьем-сэт|800}}, {{dziewięćset|дже́-вьенчь-сэт|900}} падает на первый слог; в разговоре часто на предпоследний. Проверить."
+  },
+  {
+    "id": "osiemset",
+    "text": "osiemset",
+    "en": "800",
+    "ru": "Восемьсот",
+    "ipa": "/ˈɔɕɛmsɛt/",
+    "soundEn": "OH-shem-set",
+    "soundRu": "о́-сьем-сэт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/pl/words/osiemset.mp3",
+    "verified": false,
+    "doubt": "По норме ударение в {{czterysta|чтэ́-ры-ста|400}}, {{siedemset|сье́-дэм-сэт|700}}, {{osiemset|о́-сьем-сэт|800}}, {{dziewięćset|дже́-вьенчь-сэт|900}} падает на первый слог; в разговоре часто на предпоследний. Проверить."
+  },
+  {
+    "id": "dziewiecset",
+    "text": "dziewięćset",
+    "en": "900",
+    "ru": "Девятьсот",
+    "ipa": "/ˈd͡ʑɛvjɛɲt͡ɕsɛt/",
+    "soundEn": "JEH-vyench-set",
+    "soundRu": "дже́-вьенчь-сэт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/pl/words/dziewiecset.mp3",
+    "verified": false,
+    "doubt": "По норме ударение в {{czterysta|чтэ́-ры-ста|400}}, {{siedemset|сье́-дэм-сэт|700}}, {{osiemset|о́-сьем-сэт|800}}, {{dziewięćset|дже́-вьенчь-сэт|900}} падает на первый слог; в разговоре часто на предпоследний. Проверить."
+  },
+  {
+    "id": "tysiac",
+    "text": "tysiąc",
+    "en": "1000",
+    "ru": "Тысяча",
+    "ipa": "/ˈtɨɕɔnt͡s/",
+    "soundEn": "TIH-shonts",
+    "soundRu": "ты́-сьонц",
+    "context": "Просто {{tysiąc|ты́-сьонц|тысяча}}, без «один». Как существительное: {{dwa tysiące|два ты-сьо́н-цэ|2000}}, {{pięć tysięcy|пьенчь ты-сье́н-цы|5000}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/pl/words/tysiac.mp3",
+    "verified": false
+  },
+  {
+    "id": "dwa-tysiace",
+    "text": "dwa tysiące",
+    "en": "2000",
+    "ru": "Две тысячи",
+    "ipa": "/dva tɨˈɕɔnt͡sɛ/",
+    "soundEn": "dvah tih-SHON-tseh",
+    "soundRu": "два ты-сьо́н-цэ",
+    "context": "2, 3, 4 тысячи — {{tysiące|ты-сьо́н-цэ|тысячи}}, как в русском.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/pl/words/dwa-tysiace.mp3",
+    "verified": false
+  },
+  {
+    "id": "piec-tysiecy",
+    "text": "pięć tysięcy",
+    "en": "5000",
+    "ru": "Пять тысяч",
+    "ipa": "/pjɛɲt͡ɕ tɨˈɕɛnt͡sɨ/",
+    "soundEn": "pyench tih-SHEN-tsih",
+    "soundRu": "пьенчь ты-сье́н-цы",
+    "context": "С 5 тысяч — {{tysięcy|ты-сье́н-цы|тысяч}}. И для 12–14: {{dwanaście tysięcy|два-на́сь-че ты-сье́н-цы|12 000}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/pl/words/piec-tysiecy.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziesiec-tysiecy",
+    "text": "dziesięć tysięcy",
+    "en": "10000",
+    "ru": "Десять тысяч",
+    "ipa": "/ˈd͡ʑɛɕɛɲt͡ɕ tɨˈɕɛnt͡sɨ/",
+    "soundEn": "JEH-shench tih-SHEN-tsih",
+    "soundRu": "дже́-сьенчь ты-сье́н-цы",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/pl/words/dziesiec-tysiecy.mp3",
+    "verified": false
+  },
+  {
+    "id": "sto-tysiecy",
+    "text": "sto tysięcy",
+    "en": "100000",
+    "ru": "Сто тысяч",
+    "ipa": "/stɔ tɨˈɕɛnt͡sɨ/",
+    "soundEn": "stoh tih-SHEN-tsih",
+    "soundRu": "сто ты-сье́н-цы",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/pl/words/sto-tysiecy.mp3",
+    "verified": false
+  },
+  {
+    "id": "milion",
+    "text": "milion",
+    "en": "1000000",
+    "ru": "Миллион",
+    "ipa": "/ˈmiljɔn/",
+    "soundEn": "MEEL-yohn",
+    "soundRu": "ми́-льон",
+    "context": "Изменяется как {{tysiąc|ты́-сьонц|тысяча}}: {{dwa miliony|два ми-льо́-ны|2 миллиона}}, {{pięć milionów|пьенчь ми-льо́-нуф|5 миллионов}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/pl/words/milion.mp3",
+    "verified": false
+  },
+  {
+    "id": "miliard",
+    "text": "miliard",
+    "en": "1000000000",
+    "ru": "Миллиард",
+    "ipa": "/ˈmiljart/",
+    "soundEn": "MEEL-yahrt",
+    "soundRu": "ми́-льярт",
+    "context": "{{d|д}} на конце оглушается: «ми́-льярт».",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/pl/words/miliard.mp3",
     "verified": false
   }
 ]

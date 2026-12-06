@@ -3,7 +3,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseRich } from '../src/rich.ts';
-import { buildNumber, type NumberParts, type NumberPiece } from '../src/numbers.ts';
+import { buildNumber, type NumberParts, type NumberPiece, type PluralForms } from '../src/numbers.ts';
 
 const ROOT = new URL('../data/', import.meta.url).pathname;
 const problems: string[] = [];
@@ -156,13 +156,23 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
   }
   if (parts) {
     const where = `${lang}/number-parts.json`;
-    const pieces: [string, NumberPiece | undefined][] = [
-      ...parts.units.map((p, i): [string, NumberPiece] => [String(i), p]),
-      ...Object.entries(parts.twenties).flatMap(([k, v]): [string, NumberPiece][] => [[k, v.full], [`${k} joined`, v.joined]]),
-      ...Object.entries(parts.hundreds).flatMap(([k, v]): [string, NumberPiece][] => [[k, v.full], [`${k} short`, v.short]]),
-      ['1000', parts.thousand.full], ['1000 short', parts.thousand.short],
-      ['money major', parts.money.major], ['money minor', parts.money.minor], ['money and', parts.money.and],
-    ];
+    const units = parts.units.map((p, i): [string, NumberPiece] => [String(i), p]);
+    const forms = (name: string, f: PluralForms | undefined): [string, NumberPiece | undefined][] =>
+      (['one', 'few', 'many'] as const).map((k) => [`${name} (${k})`, f?.[k]]);
+    let pieces: [string, NumberPiece | undefined][];
+    if (parts.system === 'polish') {
+      const tens = [20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), parts.tens[t]]);
+      const hundreds = [100, 200, 300, 400, 500, 600, 700, 800, 900].map((h): [string, NumberPiece | undefined] => [String(h), parts.hundreds[h]]);
+      pieces = [...units, ...tens, ...hundreds, ...forms('1000', parts.thousand), ...forms('money major', parts.money.major), ...forms('money minor', parts.money.minor)];
+    } else {
+      pieces = [
+        ...units,
+        ...Object.entries(parts.twenties).flatMap(([k, v]): [string, NumberPiece][] => [[k, v.full], [`${k} joined`, v.joined]]),
+        ...Object.entries(parts.hundreds).flatMap(([k, v]): [string, NumberPiece][] => [[k, v.full], [`${k} short`, v.short]]),
+        ['1000', parts.thousand.full], ['1000 short', parts.thousand.short],
+        ['money major', parts.money.major], ['money minor', parts.money.minor], ['money and', parts.money.and],
+      ];
+    }
     if (parts.units.length !== 20) warn(where, `"units" must list 0 to 19 (has ${parts.units.length})`);
     for (const [name, p] of pieces)
       for (const f of ['text', 'ipa', 'soundEn', 'soundRu', 'ru'] as const) if (!p?.[f]) warn(where, `${name}: missing "${f}"`);

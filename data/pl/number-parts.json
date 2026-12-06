@@ -1,0 +1,352 @@
+{
+  "about": "Pieces the Number practice deck builds Polish numbers from (src/numbers.ts). The same words as the number cards. Readings carry their stress mark, exactly as on the cards. `ru` is what the piece means, shown in the word-by-word list; `en` is its label there (money words and thousands). The noun after a number has three forms: one (1), few (2–4, 22–24…, but not 12–14) and many (the rest). `npm run check-data` checks that numbers built from these pieces match the number cards.",
+  "system": "polish",
+  "verified": false,
+  "units": [
+    {
+      "text": "zero",
+      "ipa": "ˈzɛrɔ",
+      "soundEn": "ZEH-roh",
+      "soundRu": "зэ́-ро",
+      "ru": "ноль"
+    },
+    {
+      "text": "jeden",
+      "ipa": "ˈjɛdɛn",
+      "soundEn": "YEH-den",
+      "soundRu": "е́-дэн",
+      "ru": "один"
+    },
+    {
+      "text": "dwa",
+      "ipa": "dva",
+      "soundEn": "dvah",
+      "soundRu": "два",
+      "ru": "два"
+    },
+    {
+      "text": "trzy",
+      "ipa": "tʂɨ",
+      "soundEn": "tshih",
+      "soundRu": "тшы",
+      "ru": "три"
+    },
+    {
+      "text": "cztery",
+      "ipa": "ˈt͡ʂtɛrɨ",
+      "soundEn": "CHTEH-rih",
+      "soundRu": "чтэ́-ры",
+      "ru": "четыре"
+    },
+    {
+      "text": "pięć",
+      "ipa": "pjɛɲt͡ɕ",
+      "soundEn": "pyench",
+      "soundRu": "пьенчь",
+      "ru": "пять"
+    },
+    {
+      "text": "sześć",
+      "ipa": "ʂɛɕt͡ɕ",
+      "soundEn": "sheshch",
+      "soundRu": "шэсьчь",
+      "ru": "шесть"
+    },
+    {
+      "text": "siedem",
+      "ipa": "ˈɕɛdɛm",
+      "soundEn": "SHEH-dem",
+      "soundRu": "сье́-дэм",
+      "ru": "семь"
+    },
+    {
+      "text": "osiem",
+      "ipa": "ˈɔɕɛm",
+      "soundEn": "OH-shem",
+      "soundRu": "о́-сьем",
+      "ru": "восемь"
+    },
+    {
+      "text": "dziewięć",
+      "ipa": "ˈd͡ʑɛvjɛɲt͡ɕ",
+      "soundEn": "JEH-vyench",
+      "soundRu": "дже́-вьенчь",
+      "ru": "девять"
+    },
+    {
+      "text": "dziesięć",
+      "ipa": "ˈd͡ʑɛɕɛɲt͡ɕ",
+      "soundEn": "JEH-shench",
+      "soundRu": "дже́-сьенчь",
+      "ru": "десять"
+    },
+    {
+      "text": "jedenaście",
+      "ipa": "jɛdɛˈnaɕt͡ɕɛ",
+      "soundEn": "yeh-deh-NAHSH-cheh",
+      "soundRu": "е-дэ-на́сь-че",
+      "ru": "одиннадцать"
+    },
+    {
+      "text": "dwanaście",
+      "ipa": "dvaˈnaɕt͡ɕɛ",
+      "soundEn": "dvah-NAHSH-cheh",
+      "soundRu": "два-на́сь-че",
+      "ru": "двенадцать"
+    },
+    {
+      "text": "trzynaście",
+      "ipa": "tʂɨˈnaɕt͡ɕɛ",
+      "soundEn": "tshih-NAHSH-cheh",
+      "soundRu": "тшы-на́сь-че",
+      "ru": "тринадцать"
+    },
+    {
+      "text": "czternaście",
+      "ipa": "t͡ʂtɛrˈnaɕt͡ɕɛ",
+      "soundEn": "chter-NAHSH-cheh",
+      "soundRu": "чтэр-на́сь-че",
+      "ru": "четырнадцать"
+    },
+    {
+      "text": "piętnaście",
+      "ipa": "pjɛtˈnaɕt͡ɕɛ",
+      "soundEn": "pyet-NAHSH-cheh",
+      "soundRu": "пьет-на́сь-че",
+      "ru": "пятнадцать"
+    },
+    {
+      "text": "szesnaście",
+      "ipa": "ʂɛsˈnaɕt͡ɕɛ",
+      "soundEn": "shes-NAHSH-cheh",
+      "soundRu": "шэс-на́сь-че",
+      "ru": "шестнадцать"
+    },
+    {
+      "text": "siedemnaście",
+      "ipa": "ɕɛdɛmˈnaɕt͡ɕɛ",
+      "soundEn": "sheh-dem-NAHSH-cheh",
+      "soundRu": "сье-дэм-на́сь-че",
+      "ru": "семнадцать"
+    },
+    {
+      "text": "osiemnaście",
+      "ipa": "ɔɕɛmˈnaɕt͡ɕɛ",
+      "soundEn": "oh-shem-NAHSH-cheh",
+      "soundRu": "о-сьем-на́сь-че",
+      "ru": "восемнадцать"
+    },
+    {
+      "text": "dziewiętnaście",
+      "ipa": "d͡ʑɛvjɛtˈnaɕt͡ɕɛ",
+      "soundEn": "jeh-vyet-NAHSH-cheh",
+      "soundRu": "дже-вьет-на́сь-че",
+      "ru": "девятнадцать"
+    }
+  ],
+  "tens": {
+    "20": {
+      "text": "dwadzieścia",
+      "ipa": "dvaˈd͡ʑɛɕt͡ɕa",
+      "soundEn": "dvah-JESH-chah",
+      "soundRu": "два-дже́сь-ча",
+      "ru": "двадцать"
+    },
+    "30": {
+      "text": "trzydzieści",
+      "ipa": "tʂɨˈd͡ʑɛɕt͡ɕi",
+      "soundEn": "tshih-JESH-chee",
+      "soundRu": "тшы-дже́сь-чи",
+      "ru": "тридцать"
+    },
+    "40": {
+      "text": "czterdzieści",
+      "ipa": "t͡ʂtɛrˈd͡ʑɛɕt͡ɕi",
+      "soundEn": "chter-JESH-chee",
+      "soundRu": "чтэр-дже́сь-чи",
+      "ru": "сорок"
+    },
+    "50": {
+      "text": "pięćdziesiąt",
+      "ipa": "pjɛɲˈd͡ʑɛɕɔnt",
+      "soundEn": "pyen-JEH-shont",
+      "soundRu": "пьень-дже́-сьонт",
+      "ru": "пятьдесят"
+    },
+    "60": {
+      "text": "sześćdziesiąt",
+      "ipa": "ʂɛʑˈd͡ʑɛɕɔnt",
+      "soundEn": "shezh-JEH-shont",
+      "soundRu": "шэзь-дже́-сьонт",
+      "ru": "шестьдесят"
+    },
+    "70": {
+      "text": "siedemdziesiąt",
+      "ipa": "ɕɛdɛmˈd͡ʑɛɕɔnt",
+      "soundEn": "sheh-dem-JEH-shont",
+      "soundRu": "сье-дэм-дже́-сьонт",
+      "ru": "семьдесят"
+    },
+    "80": {
+      "text": "osiemdziesiąt",
+      "ipa": "ɔɕɛmˈd͡ʑɛɕɔnt",
+      "soundEn": "oh-shem-JEH-shont",
+      "soundRu": "о-сьем-дже́-сьонт",
+      "ru": "восемьдесят"
+    },
+    "90": {
+      "text": "dziewięćdziesiąt",
+      "ipa": "d͡ʑɛvjɛɲˈd͡ʑɛɕɔnt",
+      "soundEn": "jeh-vyen-JEH-shont",
+      "soundRu": "дже-вьень-дже́-сьонт",
+      "ru": "девяносто"
+    }
+  },
+  "hundreds": {
+    "100": {
+      "text": "sto",
+      "ipa": "stɔ",
+      "soundEn": "stoh",
+      "soundRu": "сто",
+      "ru": "сто"
+    },
+    "200": {
+      "text": "dwieście",
+      "ipa": "ˈdvjɛɕt͡ɕɛ",
+      "soundEn": "DVYESH-cheh",
+      "soundRu": "двье́сь-че",
+      "ru": "двести"
+    },
+    "300": {
+      "text": "trzysta",
+      "ipa": "ˈtʂɨsta",
+      "soundEn": "TSHIH-stah",
+      "soundRu": "тшы́-ста",
+      "ru": "триста"
+    },
+    "400": {
+      "text": "czterysta",
+      "ipa": "ˈt͡ʂtɛrɨsta",
+      "soundEn": "CHTEH-rih-stah",
+      "soundRu": "чтэ́-ры-ста",
+      "ru": "четыреста"
+    },
+    "500": {
+      "text": "pięćset",
+      "ipa": "ˈpjɛɲt͡ɕsɛt",
+      "soundEn": "PYENCH-set",
+      "soundRu": "пье́нчь-сэт",
+      "ru": "пятьсот"
+    },
+    "600": {
+      "text": "sześćset",
+      "ipa": "ˈʂɛɕt͡ɕsɛt",
+      "soundEn": "SHESHCH-set",
+      "soundRu": "шэ́сьчь-сэт",
+      "ru": "шестьсот"
+    },
+    "700": {
+      "text": "siedemset",
+      "ipa": "ˈɕɛdɛmsɛt",
+      "soundEn": "SHEH-dem-set",
+      "soundRu": "сье́-дэм-сэт",
+      "ru": "семьсот"
+    },
+    "800": {
+      "text": "osiemset",
+      "ipa": "ˈɔɕɛmsɛt",
+      "soundEn": "OH-shem-set",
+      "soundRu": "о́-сьем-сэт",
+      "ru": "восемьсот"
+    },
+    "900": {
+      "text": "dziewięćset",
+      "ipa": "ˈd͡ʑɛvjɛɲt͡ɕsɛt",
+      "soundEn": "JEH-vyench-set",
+      "soundRu": "дже́-вьенчь-сэт",
+      "ru": "девятьсот"
+    }
+  },
+  "thousand": {
+    "one": {
+      "text": "tysiąc",
+      "ipa": "ˈtɨɕɔnt͡s",
+      "soundEn": "TIH-shonts",
+      "soundRu": "ты́-сьонц",
+      "ru": "тысяча",
+      "en": "1000"
+    },
+    "few": {
+      "text": "tysiące",
+      "ipa": "tɨˈɕɔnt͡sɛ",
+      "soundEn": "tih-SHON-tseh",
+      "soundRu": "ты-сьо́н-цэ",
+      "ru": "тысячи",
+      "en": "× 1000 (2–4)"
+    },
+    "many": {
+      "text": "tysięcy",
+      "ipa": "tɨˈɕɛnt͡sɨ",
+      "soundEn": "tih-SHEN-tsih",
+      "soundRu": "ты-сье́н-цы",
+      "ru": "тысяч",
+      "en": "× 1000 (5+)"
+    }
+  },
+  "money": {
+    "sign": "zł",
+    "decimal": ",",
+    "major": {
+      "one": {
+        "text": "złoty",
+        "ipa": "ˈzwɔtɨ",
+        "soundEn": "ZWOH-tih",
+        "soundRu": "зу̯о́-ты",
+        "ru": "злотый",
+        "en": "zł (1)"
+      },
+      "few": {
+        "text": "złote",
+        "ipa": "ˈzwɔtɛ",
+        "soundEn": "ZWOH-teh",
+        "soundRu": "зу̯о́-тэ",
+        "ru": "злотых (2–4)",
+        "en": "zł (2–4)"
+      },
+      "many": {
+        "text": "złotych",
+        "ipa": "ˈzwɔtɨx",
+        "soundEn": "ZWOH-tikh",
+        "soundRu": "зу̯о́-тых",
+        "ru": "злотых (5+)",
+        "en": "zł (5+)"
+      }
+    },
+    "minor": {
+      "one": {
+        "text": "grosz",
+        "ipa": "ɡrɔʂ",
+        "soundEn": "grohsh",
+        "soundRu": "грош",
+        "ru": "грош",
+        "en": "gr (1)"
+      },
+      "few": {
+        "text": "grosze",
+        "ipa": "ˈɡrɔʂɛ",
+        "soundEn": "GROH-sheh",
+        "soundRu": "гро́-шэ",
+        "ru": "гроша (2–4)",
+        "en": "gr (2–4)"
+      },
+      "many": {
+        "text": "groszy",
+        "ipa": "ˈɡrɔʂɨ",
+        "soundEn": "GROH-shih",
+        "soundRu": "гро́-шы",
+        "ru": "грошей (5+)",
+        "en": "gr (5+)"
+      }
+    }
+  }
+}
