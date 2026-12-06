@@ -155,6 +155,16 @@ Georgian counts in **twenties** (vigesimal):
   60 სამოცი, 80 ოთხმოცი, 100 ასი
 - Rule cards should show the formula: [number of twenties] + და + [remainder]. Worked examples:
   37, 64, 99, 145, 1987, 2026, and prices in lari/tetri.
+- Done in Phase 5 (all unverified). Points for the native-speaker review: the stress marks; prices
+  said in full ("… ლარი და … თეთრი") or shorter in speech; ordinals in compounds (ოცდამეერთე).
+
+### Time (Phase 5)
+- Clock: რომელი საათია? / სამი საათია / სამ საათზე (number loses -ი before a case ending) /
+  half past = "half of the next hour" (სამის ნახევარია = 2:30) / minutes "as on a digital clock"
+  (სამი საათი და ათი წუთი) and "to" with აკლია. To check: which minute forms are usual in speech.
+- Dates: cardinal number + month (ცხრა აპრილი), except the 1st (პირველი იანვარი); "on" = -ს
+  (ორშაბათს, ექვს დეკემბერს, … წელს); seasons take -ში (ზაფხულში).
+- Days Monday–Thursday = number + შაბათი.
 
 ### Grammar notes for `context`
 - No grammatical gender, no articles.

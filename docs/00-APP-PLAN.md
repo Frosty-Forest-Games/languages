@@ -318,7 +318,10 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **Phase 4: Georgian Learn First** words and phrases: 117 words (politeness 26, signs 25,
   directions 16, little words 24, verbs and needs 26) and 43 phrases. Below the 150–200 / ~60 target on
   purpose: only words that pass the strict test in §5; more can be added after the native-speaker review.
-- [ ] **Phase 5: Georgian Numbers and Time**
+- [x] **Phase 5: Georgian Numbers and Time.** Numbers: 0–20 (21), tens (8), hundreds (9),
+  thousands (6), ordinals (16), 8 rule cards, and Number practice (40 random numbers and prices,
+  new ones on every shuffle or quiz round). Time: days (7), months (12), seasons (4), time words (34),
+  clock time (11 incl. 5 rule cards), dates (8 incl. 2 rule cards). Phrases: numbers 7, time 13.
 - [ ] **Phase 6: Audio pipeline** and audio for everything so far
 - [ ] **Phase 7: Polish:** Reading, Learn First, Numbers, Time
 - [ ] **Phase 8: French:** Reading, Learn First, Numbers, Time
@@ -360,6 +363,14 @@ audio/<lang>/<section>/<id>.mp3  audio; a card's `audio` path points here. No fi
   (ejective) letters turned into a hyphen: კ k'an → `letter-k-an`, `audio/ka/letters/k-an.mp3`;
   ქ kan → `letter-kan`. (Otherwise k'an and kan would clash.)
 - Phrase Learn First has no sub-decks; its cards use `"learnFirst": { "deck": "essentials", … }`.
+- **Number practice** (decided in Phase 5): `data/<lang>/number-parts.json` holds the number words
+  (0–19, the tens or twenties, hundreds, thousand, money) with readings *without* stress marks.
+  `src/numbers.ts` puts them together (one builder per counting system; only Georgian so far), adds
+  the stress on the first syllable of each word, and makes 40 cards: mostly 21–99, then hundreds,
+  years, bigger numbers and prices. They have a word-by-word list and a formula ("64 = 3 × 20 + 4"),
+  no audio, and no Archive button. A new seed (shuffle, "New numbers", a new quiz round) gives new
+  numbers. `npm run check-data` checks that every number card and rule example says the number
+  exactly as the builder does, so the two can't drift apart. Number cards show the digits as `en`.
 - **Settings:** theme, audio autoplay, voice and quiz round length apply to all languages. Quiz
   question types, the English accent and the Spanish variants are saved per language.
 - **`npm run check-data`** checks every data file (ids, categories, required fields, variants)
