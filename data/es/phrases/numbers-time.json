@@ -1,0 +1,1859 @@
+[
+  {
+    "id": "que-hora-es",
+    "en": "What time is it?",
+    "ru": "Который час?",
+    "context": "Везде понимают {{¿Qué hora es?|кэ о́-ра эс|который час?}}",
+    "breakdown": [
+      {
+        "text": "qué",
+        "soundRu": "кэ",
+        "en": "what",
+        "ru": "какой"
+      },
+      {
+        "text": "hora",
+        "soundRu": "о́-ра",
+        "en": "hour",
+        "ru": "час"
+      },
+      {
+        "text": "es",
+        "soundRu": "эс",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "es": {
+        "text": "¿Qué hora es?",
+        "ipa": "/ke ˈo.ɾa es/",
+        "soundEn": "keh OH-rah es",
+        "soundRu": "кэ о́-ра эс"
+      },
+      "mx": {
+        "text": "¿Qué horas son?",
+        "ipa": "/ke ˈo.ɾas son/",
+        "soundEn": "keh OH-rahs sohn",
+        "soundRu": "кэ о́-рас сон",
+        "notes": "В Мексике чаще во множественном числе; {{¿Qué hora es?|кэ о́-ра эс|который час?}} тоже говорят.",
+        "breakdown": [
+          {
+            "text": "qué",
+            "soundRu": "кэ",
+            "en": "what",
+            "ru": "какие"
+          },
+          {
+            "text": "horas",
+            "soundRu": "о́-рас",
+            "en": "hours",
+            "ru": "часы"
+          },
+          {
+            "text": "son",
+            "soundRu": "сон",
+            "en": "are",
+            "ru": "есть"
+          }
+        ]
+      },
+      "car": {
+        "text": "¿Qué hora es?",
+        "ipa": "/ke ˈo.ɾa eh/",
+        "soundEn": "keh OH-rah eh",
+        "soundRu": "кэ о́-ра эх",
+        "breakdown": [
+          {
+            "text": "qué",
+            "soundRu": "кэ",
+            "en": "what",
+            "ru": "какой"
+          },
+          {
+            "text": "hora",
+            "soundRu": "о́-ра",
+            "en": "hour",
+            "ru": "час"
+          },
+          {
+            "text": "es",
+            "soundRu": "эх",
+            "en": "is",
+            "ru": "есть"
+          }
+        ]
+      },
+      "and": {
+        "text": "¿Qué hora es?",
+        "ipa": "/ke ˈo.ɾa es/",
+        "soundEn": "keh OH-rah es",
+        "soundRu": "кэ о́-ра эс"
+      },
+      "rio": {
+        "text": "¿Qué hora es?",
+        "ipa": "/ke ˈo.ɾa es/",
+        "soundEn": "keh OH-rah es",
+        "soundRu": "кэ о́-ра эс"
+      },
+      "cl": {
+        "text": "¿Qué hora es?",
+        "ipa": "/ke ˈo.ɾa eh/",
+        "soundEn": "keh OH-rah eh",
+        "soundRu": "кэ о́-ра эх",
+        "breakdown": [
+          {
+            "text": "qué",
+            "soundRu": "кэ",
+            "en": "what",
+            "ru": "какой"
+          },
+          {
+            "text": "hora",
+            "soundRu": "о́-ра",
+            "en": "hour",
+            "ru": "час"
+          },
+          {
+            "text": "es",
+            "soundRu": "эх",
+            "en": "is",
+            "ru": "есть"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/que-hora-es.es.mp3",
+      "mx": "audio/es/phrases/que-hora-es.mx.mp3",
+      "car": "audio/es/phrases/que-hora-es.car.mp3",
+      "and": "audio/es/phrases/que-hora-es.and.mp3",
+      "rio": "audio/es/phrases/que-hora-es.rio.mp3",
+      "cl": "audio/es/phrases/que-hora-es.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "son-las-tres-y-media",
+    "text": "Son las tres y media",
+    "en": "It's half past three",
+    "ru": "Половина четвёртого",
+    "ipa": "/son las tɾes i ˈme.ðja/",
+    "soundEn": "sohn lahs tres ee MEH-dyah",
+    "soundRu": "сон лас трэс и мэ́-дья",
+    "context": "Час — в единственном числе: {{Es la una y media|эс ла у́-на и мэ́-дья|половина второго}}.",
+    "breakdown": [
+      {
+        "text": "son",
+        "soundRu": "сон",
+        "en": "are",
+        "ru": "есть"
+      },
+      {
+        "text": "las tres",
+        "soundRu": "лас трэс",
+        "en": "the three",
+        "ru": "три"
+      },
+      {
+        "text": "y",
+        "soundRu": "и",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "media",
+        "soundRu": "мэ́-дья",
+        "en": "half",
+        "ru": "половина"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/son lah tɾeh i ˈme.ðja/",
+        "soundEn": "sohn lah treh ee MEH-dyah",
+        "soundRu": "сон лах трэх и мэ́-дья",
+        "breakdown": [
+          {
+            "text": "son",
+            "soundRu": "сон",
+            "en": "are",
+            "ru": "есть"
+          },
+          {
+            "text": "las tres",
+            "soundRu": "лах трэх",
+            "en": "the three",
+            "ru": "три"
+          },
+          {
+            "text": "y",
+            "soundRu": "и",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "media",
+            "soundRu": "мэ́-дья",
+            "en": "half",
+            "ru": "половина"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/son lah tɾeh i ˈme.ðja/",
+        "soundEn": "sohn lah treh ee MEH-dyah",
+        "soundRu": "сон лах трэх и мэ́-дья",
+        "breakdown": [
+          {
+            "text": "son",
+            "soundRu": "сон",
+            "en": "are",
+            "ru": "есть"
+          },
+          {
+            "text": "las tres",
+            "soundRu": "лах трэх",
+            "en": "the three",
+            "ru": "три"
+          },
+          {
+            "text": "y",
+            "soundRu": "и",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "media",
+            "soundRu": "мэ́-дья",
+            "en": "half",
+            "ru": "половина"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/son-las-tres-y-media.es.mp3",
+      "mx": "audio/es/phrases/son-las-tres-y-media.mx.mp3",
+      "car": "audio/es/phrases/son-las-tres-y-media.car.mp3",
+      "and": "audio/es/phrases/son-las-tres-y-media.and.mp3",
+      "rio": "audio/es/phrases/son-las-tres-y-media.rio.mp3",
+      "cl": "audio/es/phrases/son-las-tres-y-media.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "a-que-hora-sale-el-tren",
+    "text": "¿A qué hora sale el tren?",
+    "en": "What time does the train leave?",
+    "ru": "Во сколько отходит поезд?",
+    "ipa": "/a ke ˈo.ɾa ˈsa.le el tɾen/",
+    "soundEn": "ah keh OH-rah SAH-leh el tren",
+    "soundRu": "а кэ о́-ра са́-ле эль трэн",
+    "context": "Прибывает — {{llega|йе́-га|прибывает}}: {{¿A qué hora llega?|а кэ о́-ра йе́-га|во сколько прибывает?}}",
+    "breakdown": [
+      {
+        "text": "a qué hora",
+        "soundRu": "а кэ о́-ра",
+        "en": "at what time",
+        "ru": "во сколько"
+      },
+      {
+        "text": "sale",
+        "soundRu": "са́-ле",
+        "en": "leaves",
+        "ru": "отправляется"
+      },
+      {
+        "text": "el tren",
+        "soundRu": "эль трэн",
+        "en": "the train",
+        "ru": "поезд"
+      }
+    ],
+    "categories": [
+      "time",
+      "transport"
+    ],
+    "audio": {
+      "es": "audio/es/phrases/a-que-hora-sale-el-tren.es.mp3",
+      "mx": "audio/es/phrases/a-que-hora-sale-el-tren.mx.mp3",
+      "car": "audio/es/phrases/a-que-hora-sale-el-tren.car.mp3",
+      "and": "audio/es/phrases/a-que-hora-sale-el-tren.and.mp3",
+      "rio": "audio/es/phrases/a-que-hora-sale-el-tren.rio.mp3",
+      "cl": "audio/es/phrases/a-que-hora-sale-el-tren.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "que-dia-es-hoy",
+    "text": "¿Qué día es hoy?",
+    "en": "What day is it today?",
+    "ru": "Какой сегодня день?",
+    "ipa": "/ke ˈði.a es oj/",
+    "soundEn": "keh DEE-ah es oy",
+    "soundRu": "кэ ди́-а эс ой",
+    "context": "Ответ: {{Hoy es martes|ой ес ма́р-тэс|сегодня вторник}} или {{Hoy es el cinco de mayo|ой ес эль си́н-ко дэ ма́-йо|сегодня 5 мая}}.",
+    "breakdown": [
+      {
+        "text": "qué",
+        "soundRu": "кэ",
+        "en": "what",
+        "ru": "какой"
+      },
+      {
+        "text": "día",
+        "soundRu": "ди́-а",
+        "en": "day",
+        "ru": "день"
+      },
+      {
+        "text": "es",
+        "soundRu": "эс",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "hoy",
+        "soundRu": "ой",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/ke ˈði.a eh oj/",
+        "soundEn": "keh DEE-ah eh oy",
+        "soundRu": "кэ ди́-а эх ой",
+        "breakdown": [
+          {
+            "text": "qué",
+            "soundRu": "кэ",
+            "en": "what",
+            "ru": "какой"
+          },
+          {
+            "text": "día",
+            "soundRu": "ди́-а",
+            "en": "day",
+            "ru": "день"
+          },
+          {
+            "text": "es",
+            "soundRu": "эх",
+            "en": "is",
+            "ru": "есть"
+          },
+          {
+            "text": "hoy",
+            "soundRu": "ой",
+            "en": "today",
+            "ru": "сегодня"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ke ˈði.a eh oj/",
+        "soundEn": "keh DEE-ah eh oy",
+        "soundRu": "кэ ди́-а эх ой",
+        "breakdown": [
+          {
+            "text": "qué",
+            "soundRu": "кэ",
+            "en": "what",
+            "ru": "какой"
+          },
+          {
+            "text": "día",
+            "soundRu": "ди́-а",
+            "en": "day",
+            "ru": "день"
+          },
+          {
+            "text": "es",
+            "soundRu": "эх",
+            "en": "is",
+            "ru": "есть"
+          },
+          {
+            "text": "hoy",
+            "soundRu": "ой",
+            "en": "today",
+            "ru": "сегодня"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/que-dia-es-hoy.es.mp3",
+      "mx": "audio/es/phrases/que-dia-es-hoy.mx.mp3",
+      "car": "audio/es/phrases/que-dia-es-hoy.car.mp3",
+      "and": "audio/es/phrases/que-dia-es-hoy.and.mp3",
+      "rio": "audio/es/phrases/que-dia-es-hoy.rio.mp3",
+      "cl": "audio/es/phrases/que-dia-es-hoy.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hasta-que-hora",
+    "text": "¿Hasta qué hora está abierto?",
+    "en": "How late is it open?",
+    "ru": "До скольки открыто?",
+    "ipa": "/ˈas.ta ke ˈo.ɾa esˈta aˈβjeɾ.to/",
+    "soundEn": "AHS-tah keh OH-rah es-TAH ah-BYEHR-toh",
+    "soundRu": "а́с-та кэ о́-ра эс-та́ а-бье́р-то",
+    "breakdown": [
+      {
+        "text": "hasta",
+        "soundRu": "а́с-та",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "qué hora",
+        "soundRu": "кэ о́-ра",
+        "en": "what time",
+        "ru": "скольки"
+      },
+      {
+        "text": "está",
+        "soundRu": "эс-та́",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "abierto",
+        "soundRu": "а-бье́р-то",
+        "en": "open",
+        "ru": "открыто"
+      }
+    ],
+    "categories": [
+      "time",
+      "shopping"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/ˈah.ta ke ˈo.ɾa ehˈta aˈβjeɾ.to/",
+        "soundEn": "AH-tah keh OH-rah eh-TAH ah-BYEHR-toh",
+        "soundRu": "а́х-та кэ о́-ра эх-та́ а-бье́р-то",
+        "breakdown": [
+          {
+            "text": "hasta",
+            "soundRu": "а́х-та",
+            "en": "until",
+            "ru": "до"
+          },
+          {
+            "text": "qué hora",
+            "soundRu": "кэ о́-ра",
+            "en": "what time",
+            "ru": "скольки"
+          },
+          {
+            "text": "está",
+            "soundRu": "эх-та́",
+            "en": "is",
+            "ru": "есть"
+          },
+          {
+            "text": "abierto",
+            "soundRu": "а-бье́р-то",
+            "en": "open",
+            "ru": "открыто"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ˈah.ta ke ˈo.ɾa ehˈta aˈβjeɾ.to/",
+        "soundEn": "AH-tah keh OH-rah eh-TAH ah-BYEHR-toh",
+        "soundRu": "а́х-та кэ о́-ра эх-та́ а-бье́р-то",
+        "breakdown": [
+          {
+            "text": "hasta",
+            "soundRu": "а́х-та",
+            "en": "until",
+            "ru": "до"
+          },
+          {
+            "text": "qué hora",
+            "soundRu": "кэ о́-ра",
+            "en": "what time",
+            "ru": "скольки"
+          },
+          {
+            "text": "está",
+            "soundRu": "эх-та́",
+            "en": "is",
+            "ru": "есть"
+          },
+          {
+            "text": "abierto",
+            "soundRu": "а-бье́р-то",
+            "en": "open",
+            "ru": "открыто"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/hasta-que-hora.es.mp3",
+      "mx": "audio/es/phrases/hasta-que-hora.mx.mp3",
+      "car": "audio/es/phrases/hasta-que-hora.car.mp3",
+      "and": "audio/es/phrases/hasta-que-hora.and.mp3",
+      "rio": "audio/es/phrases/hasta-que-hora.rio.mp3",
+      "cl": "audio/es/phrases/hasta-que-hora.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nos-vemos-a-las-seis",
+    "text": "Nos vemos a las seis",
+    "en": "See you at six",
+    "ru": "Увидимся в шесть",
+    "ipa": "/nos ˈβe.mos a las sejs/",
+    "soundEn": "nohs BEH-mohs ah lahs says",
+    "soundRu": "нос бэ́-мос а лас сэйс",
+    "breakdown": [
+      {
+        "text": "nos vemos",
+        "soundRu": "нос бэ́-мос",
+        "en": "we see each other",
+        "ru": "увидимся"
+      },
+      {
+        "text": "a las seis",
+        "soundRu": "а лас сэйс",
+        "en": "at six",
+        "ru": "в шесть"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/noh ˈβe.moh a lah sejh/",
+        "soundEn": "noh BEH-moh ah lah say",
+        "soundRu": "нох бэ́-мох а лах сэйх",
+        "breakdown": [
+          {
+            "text": "nos vemos",
+            "soundRu": "нох бэ́-мох",
+            "en": "we see each other",
+            "ru": "увидимся"
+          },
+          {
+            "text": "a las seis",
+            "soundRu": "а лах сэйх",
+            "en": "at six",
+            "ru": "в шесть"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/noh ˈβe.moh a lah sejh/",
+        "soundEn": "noh BEH-moh ah lah say",
+        "soundRu": "нох бэ́-мох а лах сэйх",
+        "breakdown": [
+          {
+            "text": "nos vemos",
+            "soundRu": "нох бэ́-мох",
+            "en": "we see each other",
+            "ru": "увидимся"
+          },
+          {
+            "text": "a las seis",
+            "soundRu": "а лах сэйх",
+            "en": "at six",
+            "ru": "в шесть"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/nos-vemos-a-las-seis.es.mp3",
+      "mx": "audio/es/phrases/nos-vemos-a-las-seis.mx.mp3",
+      "car": "audio/es/phrases/nos-vemos-a-las-seis.car.mp3",
+      "and": "audio/es/phrases/nos-vemos-a-las-seis.and.mp3",
+      "rio": "audio/es/phrases/nos-vemos-a-las-seis.rio.mp3",
+      "cl": "audio/es/phrases/nos-vemos-a-las-seis.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "en-cinco-minutos",
+    "text": "En cinco minutos",
+    "en": "In five minutes",
+    "ru": "Через пять минут",
+    "ipa": "/en ˈsiŋ.ko miˈnu.tos/",
+    "soundEn": "en SEEN-koh mee-NOO-tohs",
+    "soundRu": "эн си́н-ко ми-ну́-тос",
+    "context": "Ещё: {{dentro de cinco minutos|дэ́н-тро дэ си́н-ко ми-ну́-тос|через пять минут}}.",
+    "breakdown": [
+      {
+        "text": "en",
+        "soundRu": "эн",
+        "en": "in",
+        "ru": "через"
+      },
+      {
+        "text": "cinco",
+        "soundRu": "си́н-ко",
+        "en": "five",
+        "ru": "пять"
+      },
+      {
+        "text": "minutos",
+        "soundRu": "ми-ну́-тос",
+        "en": "minutes",
+        "ru": "минут"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/en ˈθiŋ.ko miˈnu.tos/",
+        "soundEn": "en THEEN-koh mee-NOO-tohs",
+        "soundRu": "эн θи́н-ко ми-ну́-тос",
+        "breakdown": [
+          {
+            "text": "en",
+            "soundRu": "эн",
+            "en": "in",
+            "ru": "через"
+          },
+          {
+            "text": "cinco",
+            "soundRu": "θи́н-ко",
+            "en": "five",
+            "ru": "пять"
+          },
+          {
+            "text": "minutos",
+            "soundRu": "ми-ну́-тос",
+            "en": "minutes",
+            "ru": "минут"
+          }
+        ]
+      },
+      "car": {
+        "ipa": "/en ˈsiŋ.ko miˈnu.toh/",
+        "soundEn": "en SEEN-koh mee-NOO-toh",
+        "soundRu": "эн си́н-ко ми-ну́-тох",
+        "breakdown": [
+          {
+            "text": "en",
+            "soundRu": "эн",
+            "en": "in",
+            "ru": "через"
+          },
+          {
+            "text": "cinco",
+            "soundRu": "си́н-ко",
+            "en": "five",
+            "ru": "пять"
+          },
+          {
+            "text": "minutos",
+            "soundRu": "ми-ну́-тох",
+            "en": "minutes",
+            "ru": "минут"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/en ˈsiŋ.ko miˈnu.toh/",
+        "soundEn": "en SEEN-koh mee-NOO-toh",
+        "soundRu": "эн си́н-ко ми-ну́-тох",
+        "breakdown": [
+          {
+            "text": "en",
+            "soundRu": "эн",
+            "en": "in",
+            "ru": "через"
+          },
+          {
+            "text": "cinco",
+            "soundRu": "си́н-ко",
+            "en": "five",
+            "ru": "пять"
+          },
+          {
+            "text": "minutos",
+            "soundRu": "ми-ну́-тох",
+            "en": "minutes",
+            "ru": "минут"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/en-cinco-minutos.es.mp3",
+      "mx": "audio/es/phrases/en-cinco-minutos.mx.mp3",
+      "car": "audio/es/phrases/en-cinco-minutos.car.mp3",
+      "and": "audio/es/phrases/en-cinco-minutos.and.mp3",
+      "rio": "audio/es/phrases/en-cinco-minutos.rio.mp3",
+      "cl": "audio/es/phrases/en-cinco-minutos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "llego-tarde",
+    "text": "Llego tarde",
+    "en": "I'm late",
+    "ru": "Я опаздываю",
+    "ipa": "/ˈʝe.ɣo ˈtaɾ.ðe/",
+    "soundEn": "YEH-goh TAHR-deh",
+    "soundRu": "йе́-го та́р-дэ",
+    "context": "Извиниться: {{Perdón por el retraso|пэр-до́н пор эль ррэ-тра́-со|простите за опоздание}}. В Латинской Америке о небольшом опоздании не волнуются.",
+    "breakdown": [
+      {
+        "text": "llego",
+        "soundRu": "йе́-го",
+        "en": "I arrive",
+        "ru": "прихожу"
+      },
+      {
+        "text": "tarde",
+        "soundRu": "та́р-дэ",
+        "en": "late",
+        "ru": "поздно"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "rio": {
+        "ipa": "/ˈʃe.ɣo ˈtaɾ.ðe/",
+        "soundEn": "SHEH-goh TAHR-deh",
+        "soundRu": "ше́-го та́р-дэ",
+        "breakdown": [
+          {
+            "text": "llego",
+            "soundRu": "ше́-го",
+            "en": "I arrive",
+            "ru": "прихожу"
+          },
+          {
+            "text": "tarde",
+            "soundRu": "та́р-дэ",
+            "en": "late",
+            "ru": "поздно"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/llego-tarde.es.mp3",
+      "mx": "audio/es/phrases/llego-tarde.mx.mp3",
+      "car": "audio/es/phrases/llego-tarde.car.mp3",
+      "and": "audio/es/phrases/llego-tarde.and.mp3",
+      "rio": "audio/es/phrases/llego-tarde.rio.mp3",
+      "cl": "audio/es/phrases/llego-tarde.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuanto-tiempo-se-tarda",
+    "text": "¿Cuánto tiempo se tarda?",
+    "en": "How long does it take?",
+    "ru": "Сколько времени это занимает?",
+    "ipa": "/ˈkwan.to ˈtjem.po se ˈtaɾ.ða/",
+    "soundEn": "KWAHN-toh TYEM-poh seh TAHR-dah",
+    "soundRu": "куа́н-то тье́м-по сэ та́р-да",
+    "context": "В Латинской Америке ещё говорят {{¿Cuánto se demora?|куа́н-то сэ дэ-мо́-ра|сколько это займёт?}}",
+    "breakdown": [
+      {
+        "text": "cuánto tiempo",
+        "soundRu": "куа́н-то тье́м-по",
+        "en": "how much time",
+        "ru": "сколько времени"
+      },
+      {
+        "text": "se tarda",
+        "soundRu": "сэ та́р-да",
+        "en": "it takes",
+        "ru": "занимает"
+      }
+    ],
+    "categories": [
+      "time",
+      "transport"
+    ],
+    "audio": {
+      "es": "audio/es/phrases/cuanto-tiempo-se-tarda.es.mp3",
+      "mx": "audio/es/phrases/cuanto-tiempo-se-tarda.mx.mp3",
+      "car": "audio/es/phrases/cuanto-tiempo-se-tarda.car.mp3",
+      "and": "audio/es/phrases/cuanto-tiempo-se-tarda.and.mp3",
+      "rio": "audio/es/phrases/cuanto-tiempo-se-tarda.rio.mp3",
+      "cl": "audio/es/phrases/cuanto-tiempo-se-tarda.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "no-tengo-tiempo",
+    "text": "No tengo tiempo",
+    "en": "I don't have time",
+    "ru": "У меня нет времени",
+    "ipa": "/no ˈteŋ.ɡo ˈtjem.po/",
+    "soundEn": "noh TEN-goh TYEM-poh",
+    "soundRu": "но тэ́н-го тье́м-по",
+    "context": "{{el tiempo|эль тье́м-по|время; погода}} — ещё и «погода»: {{¿Qué tiempo hace?|кэ тье́м-по а́-сэ|какая погода?}}",
+    "breakdown": [
+      {
+        "text": "no",
+        "soundRu": "но",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "tengo",
+        "soundRu": "тэ́н-го",
+        "en": "I have",
+        "ru": "имею"
+      },
+      {
+        "text": "tiempo",
+        "soundRu": "тье́м-по",
+        "en": "time",
+        "ru": "время"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": {
+      "es": "audio/es/phrases/no-tengo-tiempo.es.mp3",
+      "mx": "audio/es/phrases/no-tengo-tiempo.mx.mp3",
+      "car": "audio/es/phrases/no-tengo-tiempo.car.mp3",
+      "and": "audio/es/phrases/no-tengo-tiempo.and.mp3",
+      "rio": "audio/es/phrases/no-tengo-tiempo.rio.mp3",
+      "cl": "audio/es/phrases/no-tengo-tiempo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hasta-manana",
+    "text": "Hasta mañana",
+    "en": "See you tomorrow",
+    "ru": "До завтра",
+    "ipa": "/ˈas.ta maˈɲa.na/",
+    "soundEn": "AHS-tah mah-NYAH-nah",
+    "soundRu": "а́с-та ма-нья́-на",
+    "breakdown": [
+      {
+        "text": "hasta",
+        "soundRu": "а́с-та",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "mañana",
+        "soundRu": "ма-нья́-на",
+        "en": "tomorrow",
+        "ru": "завтра"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/ˈah.ta maˈɲa.na/",
+        "soundEn": "AH-tah mah-NYAH-nah",
+        "soundRu": "а́х-та ма-нья́-на",
+        "breakdown": [
+          {
+            "text": "hasta",
+            "soundRu": "а́х-та",
+            "en": "until",
+            "ru": "до"
+          },
+          {
+            "text": "mañana",
+            "soundRu": "ма-нья́-на",
+            "en": "tomorrow",
+            "ru": "завтра"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ˈah.ta maˈɲa.na/",
+        "soundEn": "AH-tah mah-NYAH-nah",
+        "soundRu": "а́х-та ма-нья́-на",
+        "breakdown": [
+          {
+            "text": "hasta",
+            "soundRu": "а́х-та",
+            "en": "until",
+            "ru": "до"
+          },
+          {
+            "text": "mañana",
+            "soundRu": "ма-нья́-на",
+            "en": "tomorrow",
+            "ru": "завтра"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/hasta-manana.es.mp3",
+      "mx": "audio/es/phrases/hasta-manana.mx.mp3",
+      "car": "audio/es/phrases/hasta-manana.car.mp3",
+      "and": "audio/es/phrases/hasta-manana.and.mp3",
+      "rio": "audio/es/phrases/hasta-manana.rio.mp3",
+      "cl": "audio/es/phrases/hasta-manana.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ahorita-vengo",
+    "text": "Ahorita vengo",
+    "en": "I'll be right back",
+    "ru": "Сейчас вернусь",
+    "ipa": "/a.oˈɾi.ta ˈβeŋ.ɡo/",
+    "soundEn": "ah-oh-REE-tah BEN-goh",
+    "soundRu": "а-о-ри́-та бэ́н-го",
+    "context": "Типично для Мексики. Помните: {{ahorita|а-о-ри́-та|сейчас}} может растянуться надолго.",
+    "breakdown": [
+      {
+        "text": "ahorita",
+        "soundRu": "а-о-ри́-та",
+        "en": "right now",
+        "ru": "сейчас"
+      },
+      {
+        "text": "vengo",
+        "soundRu": "бэ́н-го",
+        "en": "I come",
+        "ru": "приду"
+      }
+    ],
+    "onlyIn": [
+      "mx",
+      "car",
+      "and"
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": {
+      "mx": "audio/es/phrases/ahorita-vengo.mx.mp3",
+      "car": "audio/es/phrases/ahorita-vengo.car.mp3",
+      "and": "audio/es/phrases/ahorita-vengo.and.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuanto-cuesta-un-billete",
+    "en": "How much is a ticket?",
+    "ru": "Сколько стоит билет?",
+    "context": "Билет на транспорт: в Испании — {{el billete|эль би-йе́-тэ|билет}}, в Латинской Америке — {{el boleto|эль бо-ле́-то|билет}}. Билет в театр или музей — {{la entrada|ла эн-тра́-да|входной билет}}.",
+    "breakdown": [
+      {
+        "text": "cuánto",
+        "soundRu": "куа́н-то",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "cuesta",
+        "soundRu": "куэ́с-та",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "un",
+        "soundRu": "ун",
+        "en": "a",
+        "ru": "(артикль)"
+      },
+      {
+        "text": "boleto",
+        "soundRu": "бо-ле́-то",
+        "en": "ticket",
+        "ru": "билет"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "transport"
+    ],
+    "variants": {
+      "es": {
+        "text": "¿Cuánto cuesta un billete?",
+        "ipa": "/ˈkwan.to ˈkwes.ta un biˈʝe.te/",
+        "soundEn": "KWAHN-toh KWES-tah oon bee-YEH-teh",
+        "soundRu": "куа́н-то куэ́с-та ун би-йе́-тэ",
+        "notes": "В Латинской Америке {{billete|би-йе́-тэ|купюра}} — это «купюра».",
+        "breakdown": [
+          {
+            "text": "cuánto",
+            "soundRu": "куа́н-то",
+            "en": "how much",
+            "ru": "сколько"
+          },
+          {
+            "text": "cuesta",
+            "soundRu": "куэ́с-та",
+            "en": "costs",
+            "ru": "стоит"
+          },
+          {
+            "text": "un",
+            "soundRu": "ун",
+            "en": "a",
+            "ru": "(артикль)"
+          },
+          {
+            "text": "billete",
+            "soundRu": "би-йе́-тэ",
+            "en": "ticket",
+            "ru": "билет"
+          }
+        ]
+      },
+      "mx": {
+        "text": "¿Cuánto cuesta un boleto?",
+        "ipa": "/ˈkwan.to ˈkwes.ta un boˈle.to/",
+        "soundEn": "KWAHN-toh KWES-tah oon boh-LEH-toh",
+        "soundRu": "куа́н-то куэ́с-та ун бо-ле́-то"
+      },
+      "car": {
+        "text": "¿Cuánto cuesta un boleto?",
+        "ipa": "/ˈkwan.to ˈkweh.ta un boˈle.to/",
+        "soundEn": "KWAHN-toh KWEH-tah oon boh-LEH-toh",
+        "soundRu": "куа́н-то куэ́х-та ун бо-ле́-то",
+        "breakdown": [
+          {
+            "text": "cuánto",
+            "soundRu": "куа́н-то",
+            "en": "how much",
+            "ru": "сколько"
+          },
+          {
+            "text": "cuesta",
+            "soundRu": "куэ́х-та",
+            "en": "costs",
+            "ru": "стоит"
+          },
+          {
+            "text": "un",
+            "soundRu": "ун",
+            "en": "a",
+            "ru": "(артикль)"
+          },
+          {
+            "text": "boleto",
+            "soundRu": "бо-ле́-то",
+            "en": "ticket",
+            "ru": "билет"
+          }
+        ]
+      },
+      "and": {
+        "text": "¿Cuánto cuesta un boleto?",
+        "ipa": "/ˈkwan.to ˈkwes.ta un boˈle.to/",
+        "soundEn": "KWAHN-toh KWES-tah oon boh-LEH-toh",
+        "soundRu": "куа́н-то куэ́с-та ун бо-ле́-то"
+      },
+      "rio": {
+        "text": "¿Cuánto cuesta un boleto?",
+        "ipa": "/ˈkwan.to ˈkwes.ta un boˈle.to/",
+        "soundEn": "KWAHN-toh KWES-tah oon boh-LEH-toh",
+        "soundRu": "куа́н-то куэ́с-та ун бо-ле́-то",
+        "notes": "На междугородний автобус и самолёт ещё говорят {{el pasaje|эль па-са́-хэ|билет}}."
+      },
+      "cl": {
+        "text": "¿Cuánto cuesta un pasaje?",
+        "ipa": "/ˈkwan.to ˈkweh.ta un paˈsa.xe/",
+        "soundEn": "KWAHN-toh KWEH-tah oon pah-SAH-heh",
+        "soundRu": "куа́н-то куэ́х-та ун па-са́-хэ",
+        "notes": "В Чили на автобус и самолёт — {{el pasaje|эль па-са́-хэ|билет}}; {{el boleto|эль бо-ле́-то|билет}} тоже понимают.",
+        "breakdown": [
+          {
+            "text": "cuánto",
+            "soundRu": "куа́н-то",
+            "en": "how much",
+            "ru": "сколько"
+          },
+          {
+            "text": "cuesta",
+            "soundRu": "куэ́х-та",
+            "en": "costs",
+            "ru": "стоит"
+          },
+          {
+            "text": "un",
+            "soundRu": "ун",
+            "en": "a",
+            "ru": "(артикль)"
+          },
+          {
+            "text": "pasaje",
+            "soundRu": "па-са́-хэ",
+            "en": "ticket, fare",
+            "ru": "билет"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/cuanto-cuesta-un-billete.es.mp3",
+      "mx": "audio/es/phrases/cuanto-cuesta-un-billete.mx.mp3",
+      "car": "audio/es/phrases/cuanto-cuesta-un-billete.car.mp3",
+      "and": "audio/es/phrases/cuanto-cuesta-un-billete.and.mp3",
+      "rio": "audio/es/phrases/cuanto-cuesta-un-billete.rio.mp3",
+      "cl": "audio/es/phrases/cuanto-cuesta-un-billete.cl.mp3"
+    },
+    "verified": false,
+    "doubt": "Слова для билета пересекаются: {{pasaje|па-са́-хэ|билет}} употребляют и в Аргентине, и в Перу."
+  },
+  {
+    "id": "dos-boletos",
+    "en": "Two tickets, please",
+    "ru": "Два билета, пожалуйста",
+    "context": "Туда и обратно — {{de ida y vuelta|дэ и́-да и буэ́ль-та|туда и обратно}}; в одну сторону — {{de ida|дэ и́-да|в одну сторону}}.",
+    "breakdown": [
+      {
+        "text": "dos",
+        "soundRu": "дос",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "boletos",
+        "soundRu": "бо-ле́-тос",
+        "en": "tickets",
+        "ru": "билета"
+      },
+      {
+        "text": "por favor",
+        "soundRu": "пор фа-бо́р",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "transport"
+    ],
+    "variants": {
+      "es": {
+        "text": "Dos billetes, por favor",
+        "ipa": "/dos βiˈʝe.tes poɾ faˈβoɾ/",
+        "soundEn": "dohs bee-YEH-tes, pohr fah-BOHR",
+        "soundRu": "дос би-йе́-тэс, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "dos",
+            "soundRu": "дос",
+            "en": "two",
+            "ru": "два"
+          },
+          {
+            "text": "billetes",
+            "soundRu": "би-йе́-тэс",
+            "en": "tickets",
+            "ru": "билета"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      },
+      "mx": {
+        "text": "Dos boletos, por favor",
+        "ipa": "/dos βoˈle.tos poɾ faˈβoɾ/",
+        "soundEn": "dohs boh-LEH-tohs, pohr fah-BOHR",
+        "soundRu": "дос бо-ле́-тос, пор фа-бо́р"
+      },
+      "car": {
+        "text": "Dos boletos, por favor",
+        "ipa": "/doh βoˈle.toh poɾ faˈβoɾ/",
+        "soundEn": "doh boh-LEH-toh, pohr fah-BOHR",
+        "soundRu": "дох бо-ле́-тох, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "dos",
+            "soundRu": "дох",
+            "en": "two",
+            "ru": "два"
+          },
+          {
+            "text": "boletos",
+            "soundRu": "бо-ле́-тох",
+            "en": "tickets",
+            "ru": "билета"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      },
+      "and": {
+        "text": "Dos boletos, por favor",
+        "ipa": "/dos βoˈle.tos poɾ faˈβoɾ/",
+        "soundEn": "dohs boh-LEH-tohs, pohr fah-BOHR",
+        "soundRu": "дос бо-ле́-тос, пор фа-бо́р"
+      },
+      "rio": {
+        "text": "Dos boletos, por favor",
+        "ipa": "/dos βoˈle.tos poɾ faˈβoɾ/",
+        "soundEn": "dohs boh-LEH-tohs, pohr fah-BOHR",
+        "soundRu": "дос бо-ле́-тос, пор фа-бо́р"
+      },
+      "cl": {
+        "text": "Dos pasajes, por favor",
+        "ipa": "/doh paˈsa.xeh poɾ faˈβoɾ/",
+        "soundEn": "doh pah-SAH-heh, pohr fah-BOHR",
+        "soundRu": "дох па-са́-хэх, пор фа-бо́р",
+        "breakdown": [
+          {
+            "text": "dos",
+            "soundRu": "дох",
+            "en": "two",
+            "ru": "два"
+          },
+          {
+            "text": "pasajes",
+            "soundRu": "па-са́-хэх",
+            "en": "tickets",
+            "ru": "билета"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пор фа-бо́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/dos-boletos.es.mp3",
+      "mx": "audio/es/phrases/dos-boletos.mx.mp3",
+      "car": "audio/es/phrases/dos-boletos.car.mp3",
+      "and": "audio/es/phrases/dos-boletos.and.mp3",
+      "rio": "audio/es/phrases/dos-boletos.rio.mp3",
+      "cl": "audio/es/phrases/dos-boletos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cual-es-su-numero",
+    "text": "¿Cuál es su número?",
+    "en": "What's your number?",
+    "ru": "Какой у вас номер?",
+    "ipa": "/kwal es su ˈnu.me.ɾo/",
+    "soundEn": "kwahl es soo NOO-meh-roh",
+    "soundRu": "куаль ес су ну́-мэ-ро",
+    "context": "На «ты» — {{¿Cuál es tu número?|куаль ес ту ну́-мэ-ро|какой у тебя номер?}}",
+    "breakdown": [
+      {
+        "text": "cuál",
+        "soundRu": "куаль",
+        "en": "which",
+        "ru": "какой"
+      },
+      {
+        "text": "es",
+        "soundRu": "эс",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "su",
+        "soundRu": "су",
+        "en": "your (polite)",
+        "ru": "ваш"
+      },
+      {
+        "text": "número",
+        "soundRu": "ну́-мэ-ро",
+        "en": "number",
+        "ru": "номер"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "phone"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/kwal eh su ˈnu.me.ɾo/",
+        "soundEn": "kwahl eh soo NOO-meh-roh",
+        "soundRu": "куаль ех су ну́-мэ-ро",
+        "breakdown": [
+          {
+            "text": "cuál",
+            "soundRu": "куаль",
+            "en": "which",
+            "ru": "какой"
+          },
+          {
+            "text": "es",
+            "soundRu": "эх",
+            "en": "is",
+            "ru": "есть"
+          },
+          {
+            "text": "su",
+            "soundRu": "су",
+            "en": "your (polite)",
+            "ru": "ваш"
+          },
+          {
+            "text": "número",
+            "soundRu": "ну́-мэ-ро",
+            "en": "number",
+            "ru": "номер"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/kwal eh su ˈnu.me.ɾo/",
+        "soundEn": "kwahl eh soo NOO-meh-roh",
+        "soundRu": "куаль ех су ну́-мэ-ро",
+        "breakdown": [
+          {
+            "text": "cuál",
+            "soundRu": "куаль",
+            "en": "which",
+            "ru": "какой"
+          },
+          {
+            "text": "es",
+            "soundRu": "эх",
+            "en": "is",
+            "ru": "есть"
+          },
+          {
+            "text": "su",
+            "soundRu": "су",
+            "en": "your (polite)",
+            "ru": "ваш"
+          },
+          {
+            "text": "número",
+            "soundRu": "ну́-мэ-ро",
+            "en": "number",
+            "ru": "номер"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/cual-es-su-numero.es.mp3",
+      "mx": "audio/es/phrases/cual-es-su-numero.mx.mp3",
+      "car": "audio/es/phrases/cual-es-su-numero.car.mp3",
+      "and": "audio/es/phrases/cual-es-su-numero.and.mp3",
+      "rio": "audio/es/phrases/cual-es-su-numero.rio.mp3",
+      "cl": "audio/es/phrases/cual-es-su-numero.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mi-numero-es",
+    "text": "Mi número es…",
+    "en": "My number is…",
+    "ru": "Мой номер…",
+    "ipa": "/mi ˈnu.me.ɾo es/",
+    "soundEn": "mee NOO-meh-roh es",
+    "soundRu": "ми ну́-мэ-ро эс",
+    "context": "Номер называют по одной цифре или парами.",
+    "breakdown": [
+      {
+        "text": "mi",
+        "soundRu": "ми",
+        "en": "my",
+        "ru": "мой"
+      },
+      {
+        "text": "número",
+        "soundRu": "ну́-мэ-ро",
+        "en": "number",
+        "ru": "номер"
+      },
+      {
+        "text": "es",
+        "soundRu": "эс",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "say": "Mi número es seis, uno, dos",
+    "categories": [
+      "numbers",
+      "phone"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/mi ˈnu.me.ɾo eh/",
+        "soundEn": "mee NOO-meh-roh eh",
+        "soundRu": "ми ну́-мэ-ро эх",
+        "breakdown": [
+          {
+            "text": "mi",
+            "soundRu": "ми",
+            "en": "my",
+            "ru": "мой"
+          },
+          {
+            "text": "número",
+            "soundRu": "ну́-мэ-ро",
+            "en": "number",
+            "ru": "номер"
+          },
+          {
+            "text": "es",
+            "soundRu": "эх",
+            "en": "is",
+            "ru": "есть"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/mi ˈnu.me.ɾo eh/",
+        "soundEn": "mee NOO-meh-roh eh",
+        "soundRu": "ми ну́-мэ-ро эх",
+        "breakdown": [
+          {
+            "text": "mi",
+            "soundRu": "ми",
+            "en": "my",
+            "ru": "мой"
+          },
+          {
+            "text": "número",
+            "soundRu": "ну́-мэ-ро",
+            "en": "number",
+            "ru": "номер"
+          },
+          {
+            "text": "es",
+            "soundRu": "эх",
+            "en": "is",
+            "ru": "есть"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/mi-numero-es.es.mp3",
+      "mx": "audio/es/phrases/mi-numero-es.mx.mp3",
+      "car": "audio/es/phrases/mi-numero-es.car.mp3",
+      "and": "audio/es/phrases/mi-numero-es.and.mp3",
+      "rio": "audio/es/phrases/mi-numero-es.rio.mp3",
+      "cl": "audio/es/phrases/mi-numero-es.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuantos-anos-tienes",
+    "text": "¿Cuántos años tienes?",
+    "en": "How old are you?",
+    "ru": "Сколько тебе лет?",
+    "ipa": "/ˈkwan.tos ˈa.ɲos ˈtje.nes/",
+    "soundEn": "KWAHN-tohs AH-nyohs TYEH-nes",
+    "soundRu": "куа́н-тос а́-ньос тье́-нэс",
+    "context": "Буквально «сколько лет ты имеешь?». Вежливо — {{¿Cuántos años tiene?|куа́н-тос а́-ньос тье́-нэ|сколько вам лет?}}",
+    "breakdown": [
+      {
+        "text": "cuántos",
+        "soundRu": "куа́н-тос",
+        "en": "how many",
+        "ru": "сколько"
+      },
+      {
+        "text": "años",
+        "soundRu": "а́-ньос",
+        "en": "years",
+        "ru": "лет"
+      },
+      {
+        "text": "tienes",
+        "soundRu": "тье́-нэс",
+        "en": "you have",
+        "ru": "у тебя есть"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "small-talk"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/ˈkwan.toh ˈa.ɲoh ˈtje.neh/",
+        "soundEn": "KWAHN-toh AH-nyoh TYEH-neh",
+        "soundRu": "куа́н-тох а́-ньох тье́-нэх",
+        "breakdown": [
+          {
+            "text": "cuántos",
+            "soundRu": "куа́н-тох",
+            "en": "how many",
+            "ru": "сколько"
+          },
+          {
+            "text": "años",
+            "soundRu": "а́-ньох",
+            "en": "years",
+            "ru": "лет"
+          },
+          {
+            "text": "tienes",
+            "soundRu": "тье́-нэх",
+            "en": "you have",
+            "ru": "у тебя есть"
+          }
+        ]
+      },
+      "rio": {
+        "notes": "С {{vos|бос|ты}}: {{¿Cuántos años tenés?|куа́н-тос а́-ньос тэ-нэ́с|сколько тебе лет?}}"
+      },
+      "cl": {
+        "ipa": "/ˈkwan.toh ˈa.ɲoh ˈtje.neh/",
+        "soundEn": "KWAHN-toh AH-nyoh TYEH-neh",
+        "soundRu": "куа́н-тох а́-ньох тье́-нэх",
+        "breakdown": [
+          {
+            "text": "cuántos",
+            "soundRu": "куа́н-тох",
+            "en": "how many",
+            "ru": "сколько"
+          },
+          {
+            "text": "años",
+            "soundRu": "а́-ньох",
+            "en": "years",
+            "ru": "лет"
+          },
+          {
+            "text": "tienes",
+            "soundRu": "тье́-нэх",
+            "en": "you have",
+            "ru": "у тебя есть"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/cuantos-anos-tienes.es.mp3",
+      "mx": "audio/es/phrases/cuantos-anos-tienes.mx.mp3",
+      "car": "audio/es/phrases/cuantos-anos-tienes.car.mp3",
+      "and": "audio/es/phrases/cuantos-anos-tienes.and.mp3",
+      "rio": "audio/es/phrases/cuantos-anos-tienes.rio.mp3",
+      "cl": "audio/es/phrases/cuantos-anos-tienes.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tengo-treinta-anos",
+    "text": "Tengo treinta años",
+    "en": "I'm thirty",
+    "ru": "Мне тридцать лет",
+    "ipa": "/ˈteŋ.ɡo ˈtɾejn.ta ˈa.ɲos/",
+    "soundEn": "TEN-goh TRAYN-tah AH-nyohs",
+    "soundRu": "тэ́н-го трэ́йн-та а́-ньос",
+    "context": "Тильда важна: {{años|а́-ньос|годы}}, не путайте с похожим словом без тильды.",
+    "breakdown": [
+      {
+        "text": "tengo",
+        "soundRu": "тэ́н-го",
+        "en": "I have",
+        "ru": "имею"
+      },
+      {
+        "text": "treinta",
+        "soundRu": "трэ́йн-та",
+        "en": "thirty",
+        "ru": "тридцать"
+      },
+      {
+        "text": "años",
+        "soundRu": "а́-ньос",
+        "en": "years",
+        "ru": "лет"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "small-talk"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/ˈteŋ.ɡo ˈtɾejn.ta ˈa.ɲoh/",
+        "soundEn": "TEN-goh TRAYN-tah AH-nyoh",
+        "soundRu": "тэ́н-го трэ́йн-та а́-ньох",
+        "breakdown": [
+          {
+            "text": "tengo",
+            "soundRu": "тэ́н-го",
+            "en": "I have",
+            "ru": "имею"
+          },
+          {
+            "text": "treinta",
+            "soundRu": "трэ́йн-та",
+            "en": "thirty",
+            "ru": "тридцать"
+          },
+          {
+            "text": "años",
+            "soundRu": "а́-ньох",
+            "en": "years",
+            "ru": "лет"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ˈteŋ.ɡo ˈtɾejn.ta ˈa.ɲoh/",
+        "soundEn": "TEN-goh TRAYN-tah AH-nyoh",
+        "soundRu": "тэ́н-го трэ́йн-та а́-ньох",
+        "breakdown": [
+          {
+            "text": "tengo",
+            "soundRu": "тэ́н-го",
+            "en": "I have",
+            "ru": "имею"
+          },
+          {
+            "text": "treinta",
+            "soundRu": "трэ́йн-та",
+            "en": "thirty",
+            "ru": "тридцать"
+          },
+          {
+            "text": "años",
+            "soundRu": "а́-ньох",
+            "en": "years",
+            "ru": "лет"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/tengo-treinta-anos.es.mp3",
+      "mx": "audio/es/phrases/tengo-treinta-anos.mx.mp3",
+      "car": "audio/es/phrases/tengo-treinta-anos.car.mp3",
+      "and": "audio/es/phrases/tengo-treinta-anos.and.mp3",
+      "rio": "audio/es/phrases/tengo-treinta-anos.rio.mp3",
+      "cl": "audio/es/phrases/tengo-treinta-anos.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuanto-es",
+    "text": "¿Cuánto es?",
+    "en": "How much is it (altogether)?",
+    "ru": "Сколько с меня?",
+    "ipa": "/ˈkwan.to es/",
+    "soundEn": "KWAHN-toh es",
+    "soundRu": "куа́н-то эс",
+    "context": "Спросить общую сумму на кассе или в кафе.",
+    "breakdown": [
+      {
+        "text": "cuánto",
+        "soundRu": "куа́н-то",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "es",
+        "soundRu": "эс",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "shopping"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/ˈkwan.to eh/",
+        "soundEn": "KWAHN-toh eh",
+        "soundRu": "куа́н-то эх",
+        "breakdown": [
+          {
+            "text": "cuánto",
+            "soundRu": "куа́н-то",
+            "en": "how much",
+            "ru": "сколько"
+          },
+          {
+            "text": "es",
+            "soundRu": "эх",
+            "en": "is",
+            "ru": "есть"
+          }
+        ]
+      },
+      "cl": {
+        "ipa": "/ˈkwan.to eh/",
+        "soundEn": "KWAHN-toh eh",
+        "soundRu": "куа́н-то эх",
+        "breakdown": [
+          {
+            "text": "cuánto",
+            "soundRu": "куа́н-то",
+            "en": "how much",
+            "ru": "сколько"
+          },
+          {
+            "text": "es",
+            "soundRu": "эх",
+            "en": "is",
+            "ru": "есть"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/cuanto-es.es.mp3",
+      "mx": "audio/es/phrases/cuanto-es.mx.mp3",
+      "car": "audio/es/phrases/cuanto-es.car.mp3",
+      "and": "audio/es/phrases/cuanto-es.and.mp3",
+      "rio": "audio/es/phrases/cuanto-es.rio.mp3",
+      "cl": "audio/es/phrases/cuanto-es.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quedese-con-el-cambio",
+    "en": "Keep the change",
+    "ru": "Сдачи не надо",
+    "context": "Чаевые — {{la propina|ла про-пи́-на|чаевые}}. Слово для сдачи разное в разных странах (см. карточку «Сдача»).",
+    "breakdown": [
+      {
+        "text": "quédese",
+        "soundRu": "кэ́-дэ-сэ",
+        "en": "keep (polite)",
+        "ru": "оставьте себе"
+      },
+      {
+        "text": "con",
+        "soundRu": "кон",
+        "en": "with",
+        "ru": "с"
+      },
+      {
+        "text": "el vuelto",
+        "soundRu": "эль буэ́ль-то",
+        "en": "the change",
+        "ru": "сдача"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "shopping"
+    ],
+    "variants": {
+      "es": {
+        "text": "Quédese con la vuelta",
+        "ipa": "/ˈke.ðe.se kon la ˈβwel.ta/",
+        "soundEn": "KEH-deh-seh kohn lah BWEL-tah",
+        "soundRu": "кэ́-дэ-сэ кон ла буэ́ль-та",
+        "breakdown": [
+          {
+            "text": "quédese",
+            "soundRu": "кэ́-дэ-сэ",
+            "en": "keep (polite)",
+            "ru": "оставьте себе"
+          },
+          {
+            "text": "con",
+            "soundRu": "кон",
+            "en": "with",
+            "ru": "с"
+          },
+          {
+            "text": "la vuelta",
+            "soundRu": "ла буэ́ль-та",
+            "en": "the change",
+            "ru": "сдача"
+          }
+        ]
+      },
+      "mx": {
+        "text": "Quédese con el cambio",
+        "ipa": "/ˈke.ðe.se kon el ˈkam.bjo/",
+        "soundEn": "KEH-deh-seh kohn el KAHM-byoh",
+        "soundRu": "кэ́-дэ-сэ кон эль ка́м-бьо",
+        "breakdown": [
+          {
+            "text": "quédese",
+            "soundRu": "кэ́-дэ-сэ",
+            "en": "keep (polite)",
+            "ru": "оставьте себе"
+          },
+          {
+            "text": "con",
+            "soundRu": "кон",
+            "en": "with",
+            "ru": "с"
+          },
+          {
+            "text": "el cambio",
+            "soundRu": "эль ка́м-бьо",
+            "en": "the change",
+            "ru": "сдача"
+          }
+        ]
+      },
+      "car": {
+        "text": "Quédese con el vuelto",
+        "ipa": "/ˈke.ðe.se kon el ˈβwel.to/",
+        "soundEn": "KEH-deh-seh kohn el BWEL-toh",
+        "soundRu": "кэ́-дэ-сэ кон эль буэ́ль-то"
+      },
+      "and": {
+        "text": "Quédese con el vuelto",
+        "ipa": "/ˈke.ðe.se kon el ˈβwel.to/",
+        "soundEn": "KEH-deh-seh kohn el BWEL-toh",
+        "soundRu": "кэ́-дэ-сэ кон эль буэ́ль-то"
+      },
+      "rio": {
+        "text": "Quédese con el vuelto",
+        "ipa": "/ˈke.ðe.se kon el ˈβwel.to/",
+        "soundEn": "KEH-deh-seh kohn el BWEL-toh",
+        "soundRu": "кэ́-дэ-сэ кон эль буэ́ль-то"
+      },
+      "cl": {
+        "text": "Quédese con el vuelto",
+        "ipa": "/ˈke.ðe.se kon el ˈβwel.to/",
+        "soundEn": "KEH-deh-seh kohn el BWEL-toh",
+        "soundRu": "кэ́-дэ-сэ кон эль буэ́ль-то"
+      }
+    },
+    "audio": {
+      "es": "audio/es/phrases/quedese-con-el-cambio.es.mp3",
+      "mx": "audio/es/phrases/quedese-con-el-cambio.mx.mp3",
+      "car": "audio/es/phrases/quedese-con-el-cambio.car.mp3",
+      "and": "audio/es/phrases/quedese-con-el-cambio.and.mp3",
+      "rio": "audio/es/phrases/quedese-con-el-cambio.rio.mp3",
+      "cl": "audio/es/phrases/quedese-con-el-cambio.cl.mp3"
+    },
+    "verified": false
+  }
+]

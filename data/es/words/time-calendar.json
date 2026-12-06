@@ -1,0 +1,628 @@
+[
+  {
+    "id": "lunes",
+    "text": "el lunes",
+    "gender": "m",
+    "en": "Monday",
+    "ru": "Понедельник",
+    "ipa": "/el ˈlu.nes/",
+    "soundEn": "el LOO-nes",
+    "soundRu": "эль лу́-нэс",
+    "context": "Неделя начинается с понедельника. Дни недели пишутся со строчной буквы. {{el lunes|эль лу́-нэс|в понедельник}} — ещё и «в понедельник», {{los lunes|лос лу́-нэс|по понедельникам}} — «по понедельникам».",
+    "categories": [
+      "time-days"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/el ˈlu.neh/",
+        "soundEn": "el LOO-neh",
+        "soundRu": "эль лу́-нэх"
+      },
+      "cl": {
+        "ipa": "/el ˈlu.neh/",
+        "soundEn": "el LOO-neh",
+        "soundRu": "эль лу́-нэх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/lunes.es.mp3",
+      "mx": "audio/es/words/lunes.mx.mp3",
+      "car": "audio/es/words/lunes.car.mp3",
+      "and": "audio/es/words/lunes.and.mp3",
+      "rio": "audio/es/words/lunes.rio.mp3",
+      "cl": "audio/es/words/lunes.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "martes",
+    "text": "el martes",
+    "gender": "m",
+    "en": "Tuesday",
+    "ru": "Вторник",
+    "ipa": "/el ˈmaɾ.tes/",
+    "soundEn": "el MAHR-tes",
+    "soundRu": "эль ма́р-тэс",
+    "context": "{{martes trece|ма́р-тэс трэ́-сэ|вторник, 13-е}} — несчастливый день, как у нас пятница 13-е.",
+    "categories": [
+      "time-days"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/el ˈmaɾ.teh/",
+        "soundEn": "el MAHR-teh",
+        "soundRu": "эль ма́р-тэх"
+      },
+      "cl": {
+        "ipa": "/el ˈmaɾ.teh/",
+        "soundEn": "el MAHR-teh",
+        "soundRu": "эль ма́р-тэх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/martes.es.mp3",
+      "mx": "audio/es/words/martes.mx.mp3",
+      "car": "audio/es/words/martes.car.mp3",
+      "and": "audio/es/words/martes.and.mp3",
+      "rio": "audio/es/words/martes.rio.mp3",
+      "cl": "audio/es/words/martes.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "miercoles",
+    "text": "el miércoles",
+    "gender": "m",
+    "en": "Wednesday",
+    "ru": "Среда",
+    "ipa": "/el ˈmjeɾ.ko.les/",
+    "soundEn": "el MYEHR-koh-les",
+    "soundRu": "эль мье́р-ко-лес",
+    "context": "Мужского рода, как все дни недели.",
+    "categories": [
+      "time-days"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/el ˈmjeɾ.ko.leh/",
+        "soundEn": "el MYEHR-koh-leh",
+        "soundRu": "эль мье́р-ко-лех"
+      },
+      "cl": {
+        "ipa": "/el ˈmjeɾ.ko.leh/",
+        "soundEn": "el MYEHR-koh-leh",
+        "soundRu": "эль мье́р-ко-лех"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/miercoles.es.mp3",
+      "mx": "audio/es/words/miercoles.mx.mp3",
+      "car": "audio/es/words/miercoles.car.mp3",
+      "and": "audio/es/words/miercoles.and.mp3",
+      "rio": "audio/es/words/miercoles.rio.mp3",
+      "cl": "audio/es/words/miercoles.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "jueves",
+    "text": "el jueves",
+    "gender": "m",
+    "en": "Thursday",
+    "ru": "Четверг",
+    "ipa": "/el ˈxwe.βes/",
+    "soundEn": "el HWEH-bes",
+    "soundRu": "эль хуэ́-бэс",
+    "categories": [
+      "time-days"
+    ],
+    "variants": {
+      "es": {
+        "soundEn": "el KHWEH-bes"
+      },
+      "car": {
+        "ipa": "/el ˈhwe.βeh/",
+        "soundEn": "el HWEH-beh",
+        "soundRu": "эль хуэ́-бэх"
+      },
+      "cl": {
+        "ipa": "/el ˈxwe.βeh/",
+        "soundEn": "el HWEH-beh",
+        "soundRu": "эль хуэ́-бэх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/jueves.es.mp3",
+      "mx": "audio/es/words/jueves.mx.mp3",
+      "car": "audio/es/words/jueves.car.mp3",
+      "and": "audio/es/words/jueves.and.mp3",
+      "rio": "audio/es/words/jueves.rio.mp3",
+      "cl": "audio/es/words/jueves.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "viernes",
+    "text": "el viernes",
+    "gender": "m",
+    "en": "Friday",
+    "ru": "Пятница",
+    "ipa": "/el ˈβjeɾ.nes/",
+    "soundEn": "el BYEHR-nes",
+    "soundRu": "эль бье́р-нэс",
+    "categories": [
+      "time-days"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/el ˈβjeɾ.neh/",
+        "soundEn": "el BYEHR-neh",
+        "soundRu": "эль бье́р-нэх"
+      },
+      "cl": {
+        "ipa": "/el ˈβjeɾ.neh/",
+        "soundEn": "el BYEHR-neh",
+        "soundRu": "эль бье́р-нэх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/viernes.es.mp3",
+      "mx": "audio/es/words/viernes.mx.mp3",
+      "car": "audio/es/words/viernes.car.mp3",
+      "and": "audio/es/words/viernes.and.mp3",
+      "rio": "audio/es/words/viernes.rio.mp3",
+      "cl": "audio/es/words/viernes.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sabado",
+    "text": "el sábado",
+    "gender": "m",
+    "en": "Saturday",
+    "ru": "Суббота",
+    "ipa": "/el ˈsa.βa.ðo/",
+    "soundEn": "el SAH-bah-doh",
+    "soundRu": "эль са́-ба-до",
+    "categories": [
+      "time-days"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/el ˈsa.βa.o/",
+        "soundEn": "el SAH-bah-oh",
+        "soundRu": "эль са́-ба-о"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/sabado.es.mp3",
+      "mx": "audio/es/words/sabado.mx.mp3",
+      "car": "audio/es/words/sabado.car.mp3",
+      "and": "audio/es/words/sabado.and.mp3",
+      "rio": "audio/es/words/sabado.rio.mp3",
+      "cl": "audio/es/words/sabado.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "domingo",
+    "text": "el domingo",
+    "gender": "m",
+    "en": "Sunday",
+    "ru": "Воскресенье",
+    "ipa": "/el doˈmiŋ.ɡo/",
+    "soundEn": "el doh-MEEN-goh",
+    "soundRu": "эль до-ми́н-го",
+    "context": "В Испании в воскресенье большинство магазинов закрыто.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "es": "audio/es/words/domingo.es.mp3",
+      "mx": "audio/es/words/domingo.mx.mp3",
+      "car": "audio/es/words/domingo.car.mp3",
+      "and": "audio/es/words/domingo.and.mp3",
+      "rio": "audio/es/words/domingo.rio.mp3",
+      "cl": "audio/es/words/domingo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "enero",
+    "text": "enero",
+    "en": "January",
+    "ru": "Январь",
+    "ipa": "/eˈne.ɾo/",
+    "soundEn": "eh-NEH-roh",
+    "soundRu": "э-нэ́-ро",
+    "context": "Месяцы пишутся со строчной буквы. «В январе» — {{en enero|эн э-нэ́-ро|в январе}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "es": "audio/es/words/enero.es.mp3",
+      "mx": "audio/es/words/enero.mx.mp3",
+      "car": "audio/es/words/enero.car.mp3",
+      "and": "audio/es/words/enero.and.mp3",
+      "rio": "audio/es/words/enero.rio.mp3",
+      "cl": "audio/es/words/enero.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "febrero",
+    "text": "febrero",
+    "en": "February",
+    "ru": "Февраль",
+    "ipa": "/feˈβɾe.ɾo/",
+    "soundEn": "feh-BREH-roh",
+    "soundRu": "фэ-брэ́-ро",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "es": "audio/es/words/febrero.es.mp3",
+      "mx": "audio/es/words/febrero.mx.mp3",
+      "car": "audio/es/words/febrero.car.mp3",
+      "and": "audio/es/words/febrero.and.mp3",
+      "rio": "audio/es/words/febrero.rio.mp3",
+      "cl": "audio/es/words/febrero.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "marzo",
+    "text": "marzo",
+    "en": "March",
+    "ru": "Март",
+    "ipa": "/ˈmaɾ.so/",
+    "soundEn": "MAHR-soh",
+    "soundRu": "ма́р-со",
+    "categories": [
+      "time-months"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/ˈmaɾ.θo/",
+        "soundEn": "MAHR-thoh",
+        "soundRu": "ма́р-θо"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/marzo.es.mp3",
+      "mx": "audio/es/words/marzo.mx.mp3",
+      "car": "audio/es/words/marzo.car.mp3",
+      "and": "audio/es/words/marzo.and.mp3",
+      "rio": "audio/es/words/marzo.rio.mp3",
+      "cl": "audio/es/words/marzo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "abril",
+    "text": "abril",
+    "en": "April",
+    "ru": "Апрель",
+    "ipa": "/aˈβɾil/",
+    "soundEn": "ah-BREEL",
+    "soundRu": "а-бри́ль",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "es": "audio/es/words/abril.es.mp3",
+      "mx": "audio/es/words/abril.mx.mp3",
+      "car": "audio/es/words/abril.car.mp3",
+      "and": "audio/es/words/abril.and.mp3",
+      "rio": "audio/es/words/abril.rio.mp3",
+      "cl": "audio/es/words/abril.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mayo",
+    "text": "mayo",
+    "en": "May",
+    "ru": "Май",
+    "ipa": "/ˈma.ʝo/",
+    "soundEn": "MAH-yoh",
+    "soundRu": "ма́-йо",
+    "context": "{{el cinco de mayo|эль си́н-ко дэ ма́-йо|5 мая}} — праздник в Мексике (в память о битве при Пуэбле).",
+    "categories": [
+      "time-months"
+    ],
+    "variants": {
+      "rio": {
+        "ipa": "/ˈma.ʃo/",
+        "soundEn": "MAH-shoh",
+        "soundRu": "ма́-шо"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/mayo.es.mp3",
+      "mx": "audio/es/words/mayo.mx.mp3",
+      "car": "audio/es/words/mayo.car.mp3",
+      "and": "audio/es/words/mayo.and.mp3",
+      "rio": "audio/es/words/mayo.rio.mp3",
+      "cl": "audio/es/words/mayo.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "junio",
+    "text": "junio",
+    "en": "June",
+    "ru": "Июнь",
+    "ipa": "/ˈxu.njo/",
+    "soundEn": "HOO-nyoh",
+    "soundRu": "ху́-ньо",
+    "categories": [
+      "time-months"
+    ],
+    "variants": {
+      "es": {
+        "soundEn": "KHOO-nyoh"
+      },
+      "car": {
+        "ipa": "/ˈhu.njo/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/junio.es.mp3",
+      "mx": "audio/es/words/junio.mx.mp3",
+      "car": "audio/es/words/junio.car.mp3",
+      "and": "audio/es/words/junio.and.mp3",
+      "rio": "audio/es/words/junio.rio.mp3",
+      "cl": "audio/es/words/junio.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "julio",
+    "text": "julio",
+    "en": "July",
+    "ru": "Июль",
+    "ipa": "/ˈxu.ljo/",
+    "soundEn": "HOO-lyoh",
+    "soundRu": "ху́-льо",
+    "categories": [
+      "time-months"
+    ],
+    "variants": {
+      "es": {
+        "soundEn": "KHOO-lyoh"
+      },
+      "car": {
+        "ipa": "/ˈhu.ljo/"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/julio.es.mp3",
+      "mx": "audio/es/words/julio.mx.mp3",
+      "car": "audio/es/words/julio.car.mp3",
+      "and": "audio/es/words/julio.and.mp3",
+      "rio": "audio/es/words/julio.rio.mp3",
+      "cl": "audio/es/words/julio.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "agosto",
+    "text": "agosto",
+    "en": "August",
+    "ru": "Август",
+    "ipa": "/aˈɣos.to/",
+    "soundEn": "ah-GOHS-toh",
+    "soundRu": "а-го́с-то",
+    "context": "В Испании месяц отпусков: многие конторы и маленькие магазины закрыты.",
+    "categories": [
+      "time-months"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/aˈɣoh.to/",
+        "soundEn": "ah-GOH-toh",
+        "soundRu": "а-го́х-то"
+      },
+      "cl": {
+        "ipa": "/aˈɣoh.to/",
+        "soundEn": "ah-GOH-toh",
+        "soundRu": "а-го́х-то"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/agosto.es.mp3",
+      "mx": "audio/es/words/agosto.mx.mp3",
+      "car": "audio/es/words/agosto.car.mp3",
+      "and": "audio/es/words/agosto.and.mp3",
+      "rio": "audio/es/words/agosto.rio.mp3",
+      "cl": "audio/es/words/agosto.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "septiembre",
+    "text": "septiembre",
+    "en": "September",
+    "ru": "Сентябрь",
+    "ipa": "/sepˈtjem.bɾe/",
+    "soundEn": "sep-TYEM-breh",
+    "soundRu": "сэп-тье́м-брэ",
+    "context": "Можно писать и {{setiembre|сэ-тье́м-брэ|сентябрь}}, так часто в Перу, Уругвае, Аргентине.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "es": "audio/es/words/septiembre.es.mp3",
+      "mx": "audio/es/words/septiembre.mx.mp3",
+      "car": "audio/es/words/septiembre.car.mp3",
+      "and": "audio/es/words/septiembre.and.mp3",
+      "rio": "audio/es/words/septiembre.rio.mp3",
+      "cl": "audio/es/words/septiembre.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "octubre",
+    "text": "octubre",
+    "en": "October",
+    "ru": "Октябрь",
+    "ipa": "/okˈtu.βɾe/",
+    "soundEn": "ohk-TOO-breh",
+    "soundRu": "ок-ту́-брэ",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "es": "audio/es/words/octubre.es.mp3",
+      "mx": "audio/es/words/octubre.mx.mp3",
+      "car": "audio/es/words/octubre.car.mp3",
+      "and": "audio/es/words/octubre.and.mp3",
+      "rio": "audio/es/words/octubre.rio.mp3",
+      "cl": "audio/es/words/octubre.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "noviembre",
+    "text": "noviembre",
+    "en": "November",
+    "ru": "Ноябрь",
+    "ipa": "/noˈβjem.bɾe/",
+    "soundEn": "noh-BYEM-breh",
+    "soundRu": "но-бье́м-брэ",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "es": "audio/es/words/noviembre.es.mp3",
+      "mx": "audio/es/words/noviembre.mx.mp3",
+      "car": "audio/es/words/noviembre.car.mp3",
+      "and": "audio/es/words/noviembre.and.mp3",
+      "rio": "audio/es/words/noviembre.rio.mp3",
+      "cl": "audio/es/words/noviembre.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "diciembre",
+    "text": "diciembre",
+    "en": "December",
+    "ru": "Декабрь",
+    "ipa": "/diˈsjem.bɾe/",
+    "soundEn": "dee-SYEM-breh",
+    "soundRu": "ди-сье́м-брэ",
+    "context": "В Аргентине, Уругвае и Чили декабрь — начало лета.",
+    "categories": [
+      "time-months"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/diˈθjem.bɾe/",
+        "soundEn": "dee-THYEM-breh",
+        "soundRu": "ди-θье́м-брэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/diciembre.es.mp3",
+      "mx": "audio/es/words/diciembre.mx.mp3",
+      "car": "audio/es/words/diciembre.car.mp3",
+      "and": "audio/es/words/diciembre.and.mp3",
+      "rio": "audio/es/words/diciembre.rio.mp3",
+      "cl": "audio/es/words/diciembre.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "primavera",
+    "text": "la primavera",
+    "gender": "f",
+    "en": "Spring",
+    "ru": "Весна",
+    "ipa": "/la pɾi.maˈβe.ɾa/",
+    "soundEn": "lah pree-mah-BEH-rah",
+    "soundRu": "ла при-ма-бэ́-ра",
+    "context": "В Южном полушарии (Аргентина, Уругвай, Чили) весна — с сентября по ноябрь.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "es": "audio/es/words/primavera.es.mp3",
+      "mx": "audio/es/words/primavera.mx.mp3",
+      "car": "audio/es/words/primavera.car.mp3",
+      "and": "audio/es/words/primavera.and.mp3",
+      "rio": "audio/es/words/primavera.rio.mp3",
+      "cl": "audio/es/words/primavera.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "verano",
+    "text": "el verano",
+    "gender": "m",
+    "en": "Summer",
+    "ru": "Лето",
+    "ipa": "/el βeˈɾa.no/",
+    "soundEn": "el beh-RAH-noh",
+    "soundRu": "эль бэ-ра́-но",
+    "context": "В Испании и Мексике — с июня по август, в Аргентине и Чили — с декабря по февраль.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "es": "audio/es/words/verano.es.mp3",
+      "mx": "audio/es/words/verano.mx.mp3",
+      "car": "audio/es/words/verano.car.mp3",
+      "and": "audio/es/words/verano.and.mp3",
+      "rio": "audio/es/words/verano.rio.mp3",
+      "cl": "audio/es/words/verano.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "otono",
+    "text": "el otoño",
+    "gender": "m",
+    "en": "Autumn",
+    "ru": "Осень",
+    "ipa": "/el oˈto.ɲo/",
+    "soundEn": "el oh-TOH-nyoh",
+    "soundRu": "эль о-то́-ньо",
+    "context": "Тильда важна: {{ñ|нь}} — «о-то́-ньо».",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "es": "audio/es/words/otono.es.mp3",
+      "mx": "audio/es/words/otono.mx.mp3",
+      "car": "audio/es/words/otono.car.mp3",
+      "and": "audio/es/words/otono.and.mp3",
+      "rio": "audio/es/words/otono.rio.mp3",
+      "cl": "audio/es/words/otono.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "invierno",
+    "text": "el invierno",
+    "gender": "m",
+    "en": "Winter",
+    "ru": "Зима",
+    "ipa": "/el imˈbjeɾ.no/",
+    "soundEn": "el eem-BYEHR-noh",
+    "soundRu": "эль им-бье́р-но",
+    "context": "В Южном полушарии зима — с июня по август.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "es": "audio/es/words/invierno.es.mp3",
+      "mx": "audio/es/words/invierno.mx.mp3",
+      "car": "audio/es/words/invierno.car.mp3",
+      "and": "audio/es/words/invierno.and.mp3",
+      "rio": "audio/es/words/invierno.rio.mp3",
+      "cl": "audio/es/words/invierno.cl.mp3"
+    },
+    "verified": false
+  }
+]

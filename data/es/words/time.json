@@ -7,7 +7,7 @@
     "ipa": "/oj/",
     "soundEn": "oy",
     "soundRu": "ой",
-    "context": "«Сегодня». Первая буква {{h|не читается}}.",
+    "context": "{{h|не читается}}: просто «ой». {{Hoy es lunes|ой ес лу́-нэс|сегодня понедельник}}.",
     "categories": [
       "time-words"
     ],
@@ -29,7 +29,7 @@
     "ipa": "/maˈɲa.na/",
     "soundEn": "mah-NYAH-nah",
     "soundRu": "ма-нья́-на",
-    "context": "Два значения: «завтра» и «утро». Завтра утром — {{mañana por la mañana|ма-нья́-на пор ла ма-нья́-на|завтра утром}}.",
+    "context": "Два значения: {{mañana|ма-нья́-на|завтра}} — «завтра», {{la mañana|ла ма-нья́-на|утро}} — «утро». Завтра утром — {{mañana por la mañana|ма-нья́-на пор ла ма-нья́-на|завтра утром}}.",
     "categories": [
       "time-words"
     ],
@@ -41,6 +41,1547 @@
       "rio": "audio/es/words/manana.rio.mp3",
       "cl": "audio/es/words/manana.cl.mp3"
     },
+    "verified": false
+  },
+  {
+    "id": "ayer",
+    "text": "ayer",
+    "en": "Yesterday",
+    "ru": "Вчера",
+    "ipa": "/aˈʝeɾ/",
+    "soundEn": "ah-YEHR",
+    "soundRu": "а-йе́р",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "rio": {
+        "ipa": "/aˈʃeɾ/",
+        "soundEn": "ah-SHEHR",
+        "soundRu": "а-ше́р"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/ayer.es.mp3",
+      "mx": "audio/es/words/ayer.mx.mp3",
+      "car": "audio/es/words/ayer.car.mp3",
+      "and": "audio/es/words/ayer.and.mp3",
+      "rio": "audio/es/words/ayer.rio.mp3",
+      "cl": "audio/es/words/ayer.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pasado-manana",
+    "text": "pasado mañana",
+    "en": "The day after tomorrow",
+    "ru": "Послезавтра",
+    "ipa": "/paˈsa.ðo maˈɲa.na/",
+    "soundEn": "pah-SAH-doh mah-NYAH-nah",
+    "soundRu": "па-са́-до ма-нья́-на",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/paˈsa.o maˈɲa.na/",
+        "soundEn": "pah-SAH-oh mah-NYAH-nah",
+        "soundRu": "па-са́-о ма-нья́-на"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/pasado-manana.es.mp3",
+      "mx": "audio/es/words/pasado-manana.mx.mp3",
+      "car": "audio/es/words/pasado-manana.car.mp3",
+      "and": "audio/es/words/pasado-manana.and.mp3",
+      "rio": "audio/es/words/pasado-manana.rio.mp3",
+      "cl": "audio/es/words/pasado-manana.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "anteayer",
+    "text": "anteayer",
+    "en": "The day before yesterday",
+    "ru": "Позавчера",
+    "ipa": "/an.te.aˈʝeɾ/",
+    "soundEn": "ahn-teh-ah-YEHR",
+    "soundRu": "ан-тэ-а-йе́р",
+    "context": "В Латинской Америке часто {{antier|ан-тье́р|позавчера}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "rio": {
+        "ipa": "/an.te.aˈʃeɾ/",
+        "soundEn": "ahn-teh-ah-SHEHR",
+        "soundRu": "ан-тэ-а-ше́р"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/anteayer.es.mp3",
+      "mx": "audio/es/words/anteayer.mx.mp3",
+      "car": "audio/es/words/anteayer.car.mp3",
+      "and": "audio/es/words/anteayer.and.mp3",
+      "rio": "audio/es/words/anteayer.rio.mp3",
+      "cl": "audio/es/words/anteayer.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ahora",
+    "text": "ahora",
+    "en": "Now",
+    "ru": "Сейчас",
+    "ipa": "/aˈo.ɾa/",
+    "soundEn": "ah-OH-rah",
+    "soundRu": "а-о́-ра",
+    "context": "Прямо сейчас — {{ahora mismo|а-о́-ра ми́с-мо|прямо сейчас}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/ahora.es.mp3",
+      "mx": "audio/es/words/ahora.mx.mp3",
+      "car": "audio/es/words/ahora.car.mp3",
+      "and": "audio/es/words/ahora.and.mp3",
+      "rio": "audio/es/words/ahora.rio.mp3",
+      "cl": "audio/es/words/ahora.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ahorita",
+    "text": "ahorita",
+    "en": "Right now… or in a while",
+    "ru": "Сейчас… или попозже",
+    "ipa": "/a.oˈɾi.ta/",
+    "soundEn": "ah-oh-REE-tah",
+    "soundRu": "а-о-ри́-та",
+    "context": "Уменьшительное от {{ahora|а-о́-ра|сейчас}}. В Мексике нарочно расплывчато: и «сию минуту», и «как-нибудь потом». {{Ahorita vengo|а-о-ри́-та бэ́н-го|сейчас вернусь}} может значить и пять минут, и час. На Карибах {{ahorita|а-о-ри́-та|попозже}} чаще значит «попозже».",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "es": {
+        "notes": "В Испании почти не говорят; там {{ahora mismo|а-о́-ра ми́с-мо|прямо сейчас}}."
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/ahorita.es.mp3",
+      "mx": "audio/es/words/ahorita.mx.mp3",
+      "car": "audio/es/words/ahorita.car.mp3",
+      "and": "audio/es/words/ahorita.and.mp3",
+      "rio": "audio/es/words/ahorita.rio.mp3",
+      "cl": "audio/es/words/ahorita.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "luego",
+    "text": "luego",
+    "en": "Later / Then",
+    "ru": "Потом / Позже",
+    "ipa": "/ˈlwe.ɣo/",
+    "soundEn": "LWEH-goh",
+    "soundRu": "луэ́-го",
+    "context": "{{Hasta luego|а́с-та луэ́-го|до встречи}} — «до встречи». В Испании {{luego|луэ́-го|потом}} часто значит «вечером, позже сегодня».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/luego.es.mp3",
+      "mx": "audio/es/words/luego.mx.mp3",
+      "car": "audio/es/words/luego.car.mp3",
+      "and": "audio/es/words/luego.and.mp3",
+      "rio": "audio/es/words/luego.rio.mp3",
+      "cl": "audio/es/words/luego.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "despues",
+    "text": "después",
+    "en": "After / Afterwards",
+    "ru": "После / Потом",
+    "ipa": "/desˈpwes/",
+    "soundEn": "des-PWES",
+    "soundRu": "дэс-пуэ́с",
+    "context": "После обеда — {{después de comer|дэс-пуэ́с дэ ко-мэ́р|после еды}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/dehˈpweh/",
+        "soundEn": "deh-PWEH",
+        "soundRu": "дэх-пуэ́х"
+      },
+      "cl": {
+        "ipa": "/dehˈpweh/",
+        "soundEn": "deh-PWEH",
+        "soundRu": "дэх-пуэ́х"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/despues.es.mp3",
+      "mx": "audio/es/words/despues.mx.mp3",
+      "car": "audio/es/words/despues.car.mp3",
+      "and": "audio/es/words/despues.and.mp3",
+      "rio": "audio/es/words/despues.rio.mp3",
+      "cl": "audio/es/words/despues.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "antes",
+    "text": "antes",
+    "en": "Before / Earlier",
+    "ru": "Раньше / До",
+    "ipa": "/ˈan.tes/",
+    "soundEn": "AHN-tes",
+    "soundRu": "а́н-тэс",
+    "context": "До еды — {{antes de comer|а́н-тэс дэ ко-мэ́р|до еды}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/ˈan.teh/",
+        "soundEn": "AHN-teh",
+        "soundRu": "а́н-тэх"
+      },
+      "cl": {
+        "ipa": "/ˈan.teh/",
+        "soundEn": "AHN-teh",
+        "soundRu": "а́н-тэх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/antes.es.mp3",
+      "mx": "audio/es/words/antes.mx.mp3",
+      "car": "audio/es/words/antes.car.mp3",
+      "and": "audio/es/words/antes.and.mp3",
+      "rio": "audio/es/words/antes.rio.mp3",
+      "cl": "audio/es/words/antes.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pronto",
+    "text": "pronto",
+    "en": "Soon",
+    "ru": "Скоро",
+    "ipa": "/ˈpɾon.to/",
+    "soundEn": "PROHN-toh",
+    "soundRu": "про́н-то",
+    "context": "{{¡Hasta pronto!|а́с-та про́н-то|до скорого!}} В Аргентине и Уругвае {{pronto|про́н-то|готовый}} иногда значит «готовый».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/pronto.es.mp3",
+      "mx": "audio/es/words/pronto.mx.mp3",
+      "car": "audio/es/words/pronto.car.mp3",
+      "and": "audio/es/words/pronto.and.mp3",
+      "rio": "audio/es/words/pronto.rio.mp3",
+      "cl": "audio/es/words/pronto.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tarde",
+    "text": "tarde",
+    "en": "Late",
+    "ru": "Поздно",
+    "ipa": "/ˈtaɾ.ðe/",
+    "soundEn": "TAHR-deh",
+    "soundRu": "та́р-дэ",
+    "context": "«Поздно»: {{Es tarde|эс та́р-дэ|уже поздно}}. А {{la tarde|ла та́р-дэ|день, вечер}} — время после обеда: {{por la tarde|пор ла та́р-дэ|днём, вечером}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/tarde.es.mp3",
+      "mx": "audio/es/words/tarde.mx.mp3",
+      "car": "audio/es/words/tarde.car.mp3",
+      "and": "audio/es/words/tarde.and.mp3",
+      "rio": "audio/es/words/tarde.rio.mp3",
+      "cl": "audio/es/words/tarde.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "temprano",
+    "text": "temprano",
+    "en": "Early",
+    "ru": "Рано",
+    "ipa": "/temˈpɾa.no/",
+    "soundEn": "tem-PRAH-noh",
+    "soundRu": "тэм-пра́-но",
+    "context": "{{Es temprano|эс тэм-пра́-но|ещё рано}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/temprano.es.mp3",
+      "mx": "audio/es/words/temprano.mx.mp3",
+      "car": "audio/es/words/temprano.car.mp3",
+      "and": "audio/es/words/temprano.and.mp3",
+      "rio": "audio/es/words/temprano.rio.mp3",
+      "cl": "audio/es/words/temprano.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "la-tarde",
+    "text": "la tarde",
+    "gender": "f",
+    "en": "Afternoon / Early evening",
+    "ru": "День, вечер (после обеда)",
+    "ipa": "/la ˈtaɾ.ðe/",
+    "soundEn": "lah TAHR-deh",
+    "soundRu": "ла та́р-дэ",
+    "context": "Примерно с обеда до темноты. {{por la tarde|пор ла та́р-дэ|после обеда}} — «днём, вечером».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/la-tarde.es.mp3",
+      "mx": "audio/es/words/la-tarde.mx.mp3",
+      "car": "audio/es/words/la-tarde.car.mp3",
+      "and": "audio/es/words/la-tarde.and.mp3",
+      "rio": "audio/es/words/la-tarde.rio.mp3",
+      "cl": "audio/es/words/la-tarde.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "la-noche",
+    "text": "la noche",
+    "gender": "f",
+    "en": "Night / Evening",
+    "ru": "Ночь / Вечер",
+    "ipa": "/la ˈno.tʃe/",
+    "soundEn": "lah NOH-cheh",
+    "soundRu": "ла но́-че",
+    "context": "И поздний вечер, и ночь. {{esta noche|э́с-та но́-че|сегодня вечером}} — «сегодня вечером».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/la-noche.es.mp3",
+      "mx": "audio/es/words/la-noche.mx.mp3",
+      "car": "audio/es/words/la-noche.car.mp3",
+      "and": "audio/es/words/la-noche.and.mp3",
+      "rio": "audio/es/words/la-noche.rio.mp3",
+      "cl": "audio/es/words/la-noche.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "la-madrugada",
+    "text": "la madrugada",
+    "gender": "f",
+    "en": "Small hours (after midnight)",
+    "ru": "Ночь после полуночи, раннее утро",
+    "ipa": "/la ma.ðɾuˈɣa.ða/",
+    "soundEn": "lah mah-droo-GAH-dah",
+    "soundRu": "ла ма-дру-га́-да",
+    "context": "С полуночи до рассвета: {{a las tres de la madrugada|а лас трэс дэ ла ма-дру-га́-да|в три часа ночи}}. В Испании ночная жизнь идёт до {{la madrugada|ла ма-дру-га́-да|утро}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/la-madrugada.es.mp3",
+      "mx": "audio/es/words/la-madrugada.mx.mp3",
+      "car": "audio/es/words/la-madrugada.car.mp3",
+      "and": "audio/es/words/la-madrugada.and.mp3",
+      "rio": "audio/es/words/la-madrugada.rio.mp3",
+      "cl": "audio/es/words/la-madrugada.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "el-mediodia",
+    "text": "el mediodía",
+    "gender": "m",
+    "en": "Noon",
+    "ru": "Полдень",
+    "ipa": "/el me.ðjoˈði.a/",
+    "soundEn": "el meh-dyoh-DEE-ah",
+    "soundRu": "эль мэ-дьо-ди́-а",
+    "context": "Полночь — {{la medianoche|ла мэ-дья-но́-че|полночь}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/el-mediodia.es.mp3",
+      "mx": "audio/es/words/el-mediodia.mx.mp3",
+      "car": "audio/es/words/el-mediodia.car.mp3",
+      "and": "audio/es/words/el-mediodia.and.mp3",
+      "rio": "audio/es/words/el-mediodia.rio.mp3",
+      "cl": "audio/es/words/el-mediodia.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "el-dia",
+    "text": "el día",
+    "gender": "m",
+    "en": "Day",
+    "ru": "День",
+    "ipa": "/el ˈdi.a/",
+    "soundEn": "el DEE-ah",
+    "soundRu": "эль ди́-а",
+    "context": "Мужского рода, хотя кончается на {{a|а}}: {{buenos días|буэ́-нос ди́-ас|добрый день}}, {{todo el día|то́-до эль ди́-а|весь день}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/el-dia.es.mp3",
+      "mx": "audio/es/words/el-dia.mx.mp3",
+      "car": "audio/es/words/el-dia.car.mp3",
+      "and": "audio/es/words/el-dia.and.mp3",
+      "rio": "audio/es/words/el-dia.rio.mp3",
+      "cl": "audio/es/words/el-dia.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "la-semana",
+    "text": "la semana",
+    "gender": "f",
+    "en": "Week",
+    "ru": "Неделя",
+    "ipa": "/la seˈma.na/",
+    "soundEn": "lah seh-MAH-nah",
+    "soundRu": "ла сэ-ма́-на",
+    "context": "На следующей неделе — {{la semana que viene|ла сэ-ма́-на кэ бье́-нэ|на следующей неделе}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/la-semana.es.mp3",
+      "mx": "audio/es/words/la-semana.mx.mp3",
+      "car": "audio/es/words/la-semana.car.mp3",
+      "and": "audio/es/words/la-semana.and.mp3",
+      "rio": "audio/es/words/la-semana.rio.mp3",
+      "cl": "audio/es/words/la-semana.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "fin-de-semana",
+    "text": "el fin de semana",
+    "gender": "m",
+    "en": "Weekend",
+    "ru": "Выходные",
+    "ipa": "/el fin de seˈma.na/",
+    "soundEn": "el feen deh seh-MAH-nah",
+    "soundRu": "эль фин дэ сэ-ма́-на",
+    "context": "В Испании в разговоре — {{el finde|эль фи́н-дэ|выходные}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/fin-de-semana.es.mp3",
+      "mx": "audio/es/words/fin-de-semana.mx.mp3",
+      "car": "audio/es/words/fin-de-semana.car.mp3",
+      "and": "audio/es/words/fin-de-semana.and.mp3",
+      "rio": "audio/es/words/fin-de-semana.rio.mp3",
+      "cl": "audio/es/words/fin-de-semana.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "el-mes",
+    "text": "el mes",
+    "gender": "m",
+    "en": "Month",
+    "ru": "Месяц",
+    "ipa": "/el mes/",
+    "soundEn": "el mes",
+    "soundRu": "эль мэс",
+    "context": "В следующем месяце — {{el mes que viene|эль мэс кэ бье́-нэ|в следующем месяце}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "car": {
+        "ipa": "/el meh/",
+        "soundEn": "el meh",
+        "soundRu": "эль мэх"
+      },
+      "cl": {
+        "ipa": "/el meh/",
+        "soundEn": "el meh",
+        "soundRu": "эль мэх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/el-mes.es.mp3",
+      "mx": "audio/es/words/el-mes.mx.mp3",
+      "car": "audio/es/words/el-mes.car.mp3",
+      "and": "audio/es/words/el-mes.and.mp3",
+      "rio": "audio/es/words/el-mes.rio.mp3",
+      "cl": "audio/es/words/el-mes.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "el-ano",
+    "text": "el año",
+    "gender": "m",
+    "en": "Year",
+    "ru": "Год",
+    "ipa": "/el ˈa.ɲo/",
+    "soundEn": "el AH-nyoh",
+    "soundRu": "эль а́-ньо",
+    "context": "Тильда важна. {{el año que viene|эль а́-ньо кэ бье́-нэ|в следующем году}} — «в следующем году». {{¿Cuántos años tienes?|куа́н-тос а́-ньос тье́-нэс|сколько тебе лет?}}",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/el-ano.es.mp3",
+      "mx": "audio/es/words/el-ano.mx.mp3",
+      "car": "audio/es/words/el-ano.car.mp3",
+      "and": "audio/es/words/el-ano.and.mp3",
+      "rio": "audio/es/words/el-ano.rio.mp3",
+      "cl": "audio/es/words/el-ano.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "la-hora",
+    "text": "la hora",
+    "gender": "f",
+    "en": "Hour / Time (on a clock)",
+    "ru": "Час / Время",
+    "ipa": "/la ˈo.ɾa/",
+    "soundEn": "lah OH-rah",
+    "soundRu": "ла о́-ра",
+    "context": "{{¿Qué hora es?|кэ о́-ра эс|который час?}} — «Который час?» {{h|не читается}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/la-hora.es.mp3",
+      "mx": "audio/es/words/la-hora.mx.mp3",
+      "car": "audio/es/words/la-hora.car.mp3",
+      "and": "audio/es/words/la-hora.and.mp3",
+      "rio": "audio/es/words/la-hora.rio.mp3",
+      "cl": "audio/es/words/la-hora.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "el-minuto",
+    "text": "el minuto",
+    "gender": "m",
+    "en": "Minute",
+    "ru": "Минута",
+    "ipa": "/el miˈnu.to/",
+    "soundEn": "el mee-NOO-toh",
+    "soundRu": "эль ми-ну́-то",
+    "context": "{{Un momento|ун мо-мэ́н-то|минутку}} — «минутку».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/el-minuto.es.mp3",
+      "mx": "audio/es/words/el-minuto.mx.mp3",
+      "car": "audio/es/words/el-minuto.car.mp3",
+      "and": "audio/es/words/el-minuto.and.mp3",
+      "rio": "audio/es/words/el-minuto.rio.mp3",
+      "cl": "audio/es/words/el-minuto.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "siempre",
+    "text": "siempre",
+    "en": "Always",
+    "ru": "Всегда",
+    "ipa": "/ˈsjem.pɾe/",
+    "soundEn": "SYEM-preh",
+    "soundRu": "сье́м-прэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/siempre.es.mp3",
+      "mx": "audio/es/words/siempre.mx.mp3",
+      "car": "audio/es/words/siempre.car.mp3",
+      "and": "audio/es/words/siempre.and.mp3",
+      "rio": "audio/es/words/siempre.rio.mp3",
+      "cl": "audio/es/words/siempre.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nunca",
+    "text": "nunca",
+    "en": "Never",
+    "ru": "Никогда",
+    "ipa": "/ˈnuŋ.ka/",
+    "soundEn": "NOON-kah",
+    "soundRu": "ну́н-ка",
+    "context": "{{Nunca|ну́н-ка|никогда}} в начале фразы или с {{no|но|не}}: {{no fumo nunca|но фу́-мо ну́н-ка|я никогда не курю}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/nunca.es.mp3",
+      "mx": "audio/es/words/nunca.mx.mp3",
+      "car": "audio/es/words/nunca.car.mp3",
+      "and": "audio/es/words/nunca.and.mp3",
+      "rio": "audio/es/words/nunca.rio.mp3",
+      "cl": "audio/es/words/nunca.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "a-veces",
+    "text": "a veces",
+    "en": "Sometimes",
+    "ru": "Иногда",
+    "ipa": "/a ˈβe.ses/",
+    "soundEn": "ah BEH-ses",
+    "soundRu": "а бэ́-сэс",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/a ˈβe.θes/",
+        "soundEn": "ah BEH-thes",
+        "soundRu": "а бэ́-θэс"
+      },
+      "car": {
+        "ipa": "/a ˈβe.seh/",
+        "soundEn": "ah BEH-seh",
+        "soundRu": "а бэ́-сэх"
+      },
+      "cl": {
+        "ipa": "/a ˈβe.seh/",
+        "soundEn": "ah BEH-seh",
+        "soundRu": "а бэ́-сэх"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/a-veces.es.mp3",
+      "mx": "audio/es/words/a-veces.mx.mp3",
+      "car": "audio/es/words/a-veces.car.mp3",
+      "and": "audio/es/words/a-veces.and.mp3",
+      "rio": "audio/es/words/a-veces.rio.mp3",
+      "cl": "audio/es/words/a-veces.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ya",
+    "text": "ya",
+    "en": "Already / Now",
+    "ru": "Уже / Сейчас",
+    "ipa": "/ʝa/",
+    "soundEn": "yah",
+    "soundRu": "я",
+    "context": "{{¡Ya voy!|я бой|иду!}} — «Уже иду!». В Чили {{ya|я|ладно}} — ещё и «ладно».",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "rio": {
+        "ipa": "/ʃa/",
+        "soundEn": "shah",
+        "soundRu": "ша"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/ya.es.mp3",
+      "mx": "audio/es/words/ya.mx.mp3",
+      "car": "audio/es/words/ya.car.mp3",
+      "and": "audio/es/words/ya.and.mp3",
+      "rio": "audio/es/words/ya.rio.mp3",
+      "cl": "audio/es/words/ya.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "todavia",
+    "text": "todavía",
+    "en": "Still / Yet",
+    "ru": "Ещё / Всё ещё",
+    "ipa": "/to.ðaˈβi.a/",
+    "soundEn": "toh-dah-BEE-ah",
+    "soundRu": "то-да-би́-а",
+    "context": "{{todavía no|то-да-би́-а но|ещё нет}} — «ещё нет». Синоним — {{aún|а-у́н|ещё}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "es": "audio/es/words/todavia.es.mp3",
+      "mx": "audio/es/words/todavia.mx.mp3",
+      "car": "audio/es/words/todavia.car.mp3",
+      "and": "audio/es/words/todavia.and.mp3",
+      "rio": "audio/es/words/todavia.rio.mp3",
+      "cl": "audio/es/words/todavia.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hace",
+    "text": "hace…",
+    "en": "Ago",
+    "ru": "…назад",
+    "ipa": "/ˈa.se/",
+    "soundEn": "AH-seh",
+    "soundRu": "а́-сэ",
+    "context": "Ставится перед сроком: {{hace dos días|а́-сэ дос ди́-ас|два дня назад}}, {{hace un año|а́-сэ ун а́-ньо|год назад}}.",
+    "say": "hace dos días",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "es": {
+        "ipa": "/ˈa.θe/",
+        "soundEn": "AH-theh",
+        "soundRu": "а́-θэ"
+      }
+    },
+    "audio": {
+      "es": "audio/es/words/hace.es.mp3",
+      "mx": "audio/es/words/hace.mx.mp3",
+      "car": "audio/es/words/hace.car.mp3",
+      "and": "audio/es/words/hace.and.mp3",
+      "rio": "audio/es/words/hace.rio.mp3",
+      "cl": "audio/es/words/hace.cl.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rule-mealtimes",
+    "title": "Mealtimes and the siesta",
+    "rule": "В Испании едят поздно: завтрак {{el desayuno|эль дэ-са-ю́-но|завтрак}} в 8–9, обед {{la comida|ла ко-ми́-да|обед}} в 14–15:30, ужин {{la cena|ла сэ́-на|ужин}} в 21–22:30. Короткий дневной сон — {{la siesta|ла сье́с-та|сиеста}}, сейчас больше в маленьких городах и летом. В Латинской Америке обед — {{el almuerzo|эль аль-муэ́р-со|обед}}, едят раньше. В Испании {{el almuerzo|эль аль-муэ́р-θо|перекус}} — второй завтрак около 11. В Чили вечерний чай с бутербродами — {{la once|ла о́н-сэ|полдник}}.",
+    "examples": [
+      {
+        "text": "el desayuno",
+        "ipa": "/el de.saˈʝu.no/",
+        "soundRu": "эль дэ-са-ю́-но",
+        "en": "breakfast",
+        "ru": "завтрак",
+        "variants": {
+          "rio": {
+            "ipa": "/el de.saˈʃu.no/",
+            "soundRu": "эль дэ-са-шу́-но"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/el-desayuno.es.mp3",
+          "mx": "audio/es/words/el-desayuno.mx.mp3",
+          "car": "audio/es/words/el-desayuno.car.mp3",
+          "and": "audio/es/words/el-desayuno.and.mp3",
+          "rio": "audio/es/words/el-desayuno.rio.mp3",
+          "cl": "audio/es/words/el-desayuno.cl.mp3"
+        }
+      },
+      {
+        "text": "el almuerzo",
+        "ipa": "/el alˈmweɾ.so/",
+        "soundRu": "эль аль-муэ́р-со",
+        "en": "lunch (Latin America); mid-morning snack (Spain)",
+        "ru": "обед (Лат. Америка); второй завтрак (Испания)",
+        "variants": {
+          "es": {
+            "ipa": "/el alˈmweɾ.θo/",
+            "soundRu": "эль аль-муэ́р-θо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/el-almuerzo.es.mp3",
+          "mx": "audio/es/words/el-almuerzo.mx.mp3",
+          "car": "audio/es/words/el-almuerzo.car.mp3",
+          "and": "audio/es/words/el-almuerzo.and.mp3",
+          "rio": "audio/es/words/el-almuerzo.rio.mp3",
+          "cl": "audio/es/words/el-almuerzo.cl.mp3"
+        }
+      },
+      {
+        "text": "la cena",
+        "ipa": "/la ˈse.na/",
+        "soundRu": "ла сэ́-на",
+        "en": "dinner",
+        "ru": "ужин",
+        "variants": {
+          "es": {
+            "ipa": "/la ˈθe.na/",
+            "soundRu": "ла θэ́-на"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/la-cena.es.mp3",
+          "mx": "audio/es/words/la-cena.mx.mp3",
+          "car": "audio/es/words/la-cena.car.mp3",
+          "and": "audio/es/words/la-cena.and.mp3",
+          "rio": "audio/es/words/la-cena.rio.mp3",
+          "cl": "audio/es/words/la-cena.cl.mp3"
+        }
+      },
+      {
+        "text": "la siesta",
+        "ipa": "/la ˈsjes.ta/",
+        "soundRu": "ла сье́с-та",
+        "en": "siesta, afternoon nap",
+        "ru": "сиеста, дневной сон",
+        "variants": {
+          "car": {
+            "ipa": "/la ˈsjeh.ta/",
+            "soundRu": "ла сье́х-та"
+          },
+          "cl": {
+            "ipa": "/la ˈsjeh.ta/",
+            "soundRu": "ла сье́х-та"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/la-siesta.es.mp3",
+          "mx": "audio/es/words/la-siesta.mx.mp3",
+          "car": "audio/es/words/la-siesta.car.mp3",
+          "and": "audio/es/words/la-siesta.and.mp3",
+          "rio": "audio/es/words/la-siesta.rio.mp3",
+          "cl": "audio/es/words/la-siesta.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-que-hora-es",
+    "title": "What time is it? Es la una, son las dos",
+    "rule": "{{¿Qué hora es?|кэ о́-ра эс|который час?}} Ответ: час — {{Es la una|эс ла у́-на|час}} (ед. число), остальные — {{Son las…|сон лас|сейчас…}}: {{Son las tres|сон лас трэс|три часа}}. Слово «часы» не говорят, только {{la|ла|артикль}} / {{las|лас|артикль}} и число. В Мексике и Колумбии часто спрашивают {{¿Qué horas son?|кэ о́-рас сон|который час?}}",
+    "examples": [
+      {
+        "text": "¿Qué hora es?",
+        "ipa": "/ke ˈo.ɾa es/",
+        "soundRu": "кэ о́-ра эс",
+        "en": "What time is it?",
+        "ru": "Который час?",
+        "variants": {
+          "car": {
+            "ipa": "/ke ˈo.ɾa eh/",
+            "soundRu": "кэ о́-ра эх"
+          },
+          "cl": {
+            "ipa": "/ke ˈo.ɾa eh/",
+            "soundRu": "кэ о́-ра эх"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/que-hora-es.es.mp3",
+          "mx": "audio/es/words/que-hora-es.mx.mp3",
+          "car": "audio/es/words/que-hora-es.car.mp3",
+          "and": "audio/es/words/que-hora-es.and.mp3",
+          "rio": "audio/es/words/que-hora-es.rio.mp3",
+          "cl": "audio/es/words/que-hora-es.cl.mp3"
+        }
+      },
+      {
+        "text": "Es la una",
+        "ipa": "/es la ˈu.na/",
+        "soundRu": "эс ла у́-на",
+        "en": "It's one o'clock",
+        "ru": "Час",
+        "variants": {
+          "car": {
+            "ipa": "/eh la ˈu.na/",
+            "soundRu": "эх ла у́-на"
+          },
+          "cl": {
+            "ipa": "/eh la ˈu.na/",
+            "soundRu": "эх ла у́-на"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/es-la-una.es.mp3",
+          "mx": "audio/es/words/es-la-una.mx.mp3",
+          "car": "audio/es/words/es-la-una.car.mp3",
+          "and": "audio/es/words/es-la-una.and.mp3",
+          "rio": "audio/es/words/es-la-una.rio.mp3",
+          "cl": "audio/es/words/es-la-una.cl.mp3"
+        }
+      },
+      {
+        "text": "Son las tres",
+        "ipa": "/son las tɾes/",
+        "soundRu": "сон лас трэс",
+        "en": "It's three o'clock",
+        "ru": "Три часа",
+        "variants": {
+          "car": {
+            "ipa": "/son lah tɾeh/",
+            "soundRu": "сон лах трэх"
+          },
+          "cl": {
+            "ipa": "/son lah tɾeh/",
+            "soundRu": "сон лах трэх"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/son-las-tres.es.mp3",
+          "mx": "audio/es/words/son-las-tres.mx.mp3",
+          "car": "audio/es/words/son-las-tres.car.mp3",
+          "and": "audio/es/words/son-las-tres.and.mp3",
+          "rio": "audio/es/words/son-las-tres.rio.mp3",
+          "cl": "audio/es/words/son-las-tres.cl.mp3"
+        }
+      },
+      {
+        "text": "¿Qué horas son?",
+        "ipa": "/ke ˈo.ɾas son/",
+        "soundRu": "кэ о́-рас сон",
+        "en": "What time is it? (Mexico, Colombia)",
+        "ru": "Который час? (Мексика, Колумбия)",
+        "audio": {
+          "mx": "audio/es/words/que-horas-son.mx.mp3",
+          "and": "audio/es/words/que-horas-son.and.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-a-las",
+    "title": "At … o'clock: a la una, a las ocho",
+    "rule": "«В … часов» — {{a la una|а ла у́-на|в час}}, {{a las ocho|а лас о́-чо|в восемь}}. Вопрос: {{¿A qué hora?|а кэ о́-ра|во сколько?}}",
+    "examples": [
+      {
+        "text": "¿A qué hora?",
+        "ipa": "/a ke ˈo.ɾa/",
+        "soundRu": "а кэ о́-ра",
+        "en": "At what time?",
+        "ru": "Во сколько?",
+        "audio": {
+          "es": "audio/es/words/a-que-hora.es.mp3",
+          "mx": "audio/es/words/a-que-hora.mx.mp3",
+          "car": "audio/es/words/a-que-hora.car.mp3",
+          "and": "audio/es/words/a-que-hora.and.mp3",
+          "rio": "audio/es/words/a-que-hora.rio.mp3",
+          "cl": "audio/es/words/a-que-hora.cl.mp3"
+        }
+      },
+      {
+        "text": "a la una",
+        "ipa": "/a la ˈu.na/",
+        "soundRu": "а ла у́-на",
+        "en": "at one o'clock",
+        "ru": "в час",
+        "audio": {
+          "es": "audio/es/words/a-la-una.es.mp3",
+          "mx": "audio/es/words/a-la-una.mx.mp3",
+          "car": "audio/es/words/a-la-una.car.mp3",
+          "and": "audio/es/words/a-la-una.and.mp3",
+          "rio": "audio/es/words/a-la-una.rio.mp3",
+          "cl": "audio/es/words/a-la-una.cl.mp3"
+        }
+      },
+      {
+        "text": "a las ocho",
+        "ipa": "/a las ˈo.tʃo/",
+        "soundRu": "а лас о́-чо",
+        "en": "at eight o'clock",
+        "ru": "в восемь",
+        "variants": {
+          "car": {
+            "ipa": "/a lah ˈo.tʃo/",
+            "soundRu": "а лах о́-чо"
+          },
+          "cl": {
+            "ipa": "/a lah ˈo.tʃo/",
+            "soundRu": "а лах о́-чо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/a-las-ocho.es.mp3",
+          "mx": "audio/es/words/a-las-ocho.mx.mp3",
+          "car": "audio/es/words/a-las-ocho.car.mp3",
+          "and": "audio/es/words/a-las-ocho.and.mp3",
+          "rio": "audio/es/words/a-las-ocho.rio.mp3",
+          "cl": "audio/es/words/a-las-ocho.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-half-quarter",
+    "title": "Half and quarter: y media, y cuarto, menos cuarto",
+    "rule": "Половина — {{y media|и мэ́-дья|с половиной}}: {{las tres y media|лас трэс и мэ́-дья|половина четвёртого}}. Четверть — {{y cuarto|и куа́р-то|с четвертью}}: {{las tres y cuarto|лас трэс и куа́р-то|четверть четвёртого}}. Без четверти: в Испании, Аргентине и Чили — {{las cuatro menos cuarto|лас куа́-тро мэ́-нос куа́р-то|без четверти четыре}}, в Мексике и многих странах — {{un cuarto para las cuatro|ун куа́р-то па́-ра лас куа́-тро|без четверти четыре}} («четверть до четырёх»).",
+    "examples": [
+      {
+        "text": "Son las tres y media",
+        "ipa": "/son las tɾes i ˈme.ðja/",
+        "soundRu": "сон лас трэс и мэ́-дья",
+        "en": "It's half past three",
+        "ru": "Половина четвёртого",
+        "variants": {
+          "car": {
+            "ipa": "/son lah tɾeh i ˈme.ðja/",
+            "soundRu": "сон лах трэх и мэ́-дья"
+          },
+          "cl": {
+            "ipa": "/son lah tɾeh i ˈme.ðja/",
+            "soundRu": "сон лах трэх и мэ́-дья"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/son-las-tres-y-media.es.mp3",
+          "mx": "audio/es/words/son-las-tres-y-media.mx.mp3",
+          "car": "audio/es/words/son-las-tres-y-media.car.mp3",
+          "and": "audio/es/words/son-las-tres-y-media.and.mp3",
+          "rio": "audio/es/words/son-las-tres-y-media.rio.mp3",
+          "cl": "audio/es/words/son-las-tres-y-media.cl.mp3"
+        }
+      },
+      {
+        "text": "Son las tres y cuarto",
+        "ipa": "/son las tɾes i ˈkwaɾ.to/",
+        "soundRu": "сон лас трэс и куа́р-то",
+        "en": "It's quarter past three",
+        "ru": "Четверть четвёртого",
+        "variants": {
+          "car": {
+            "ipa": "/son lah tɾeh i ˈkwaɾ.to/",
+            "soundRu": "сон лах трэх и куа́р-то"
+          },
+          "cl": {
+            "ipa": "/son lah tɾeh i ˈkwaɾ.to/",
+            "soundRu": "сон лах трэх и куа́р-то"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/son-las-tres-y-cuarto.es.mp3",
+          "mx": "audio/es/words/son-las-tres-y-cuarto.mx.mp3",
+          "car": "audio/es/words/son-las-tres-y-cuarto.car.mp3",
+          "and": "audio/es/words/son-las-tres-y-cuarto.and.mp3",
+          "rio": "audio/es/words/son-las-tres-y-cuarto.rio.mp3",
+          "cl": "audio/es/words/son-las-tres-y-cuarto.cl.mp3"
+        }
+      },
+      {
+        "text": "Son las cuatro menos cuarto",
+        "ipa": "/son las ˈkwa.tɾo ˈme.nos ˈkwaɾ.to/",
+        "soundRu": "сон лас куа́-тро мэ́-нос куа́р-то",
+        "en": "It's quarter to four",
+        "ru": "Без четверти четыре",
+        "variants": {
+          "cl": {
+            "ipa": "/son lah ˈkwa.tɾo ˈme.noh ˈkwaɾ.to/",
+            "soundRu": "сон лах куа́-тро мэ́-нох куа́р-то"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/son-las-cuatro-menos-cuarto.es.mp3",
+          "rio": "audio/es/words/son-las-cuatro-menos-cuarto.rio.mp3",
+          "cl": "audio/es/words/son-las-cuatro-menos-cuarto.cl.mp3"
+        }
+      },
+      {
+        "text": "Un cuarto para las cuatro",
+        "ipa": "/un ˈkwaɾ.to ˈpa.ɾa las ˈkwa.tɾo/",
+        "soundRu": "ун куа́р-то па́-ра лас куа́-тро",
+        "en": "Quarter to four (Mexico and others)",
+        "ru": "Без четверти четыре (Мексика и др.)",
+        "variants": {
+          "car": {
+            "ipa": "/un ˈkwaɾ.to ˈpa.ɾa lah ˈkwa.tɾo/",
+            "soundRu": "ун куа́р-то па́-ра лах куа́-тро"
+          }
+        },
+        "audio": {
+          "mx": "audio/es/words/un-cuarto-para-las-cuatro.mx.mp3",
+          "car": "audio/es/words/un-cuarto-para-las-cuatro.car.mp3",
+          "and": "audio/es/words/un-cuarto-para-las-cuatro.and.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false,
+    "doubt": "Формы «без четверти» сильно смешаны по странам; обе понимают везде."
+  },
+  {
+    "id": "rule-minutes",
+    "title": "Minutes: y diez, menos diez, faltan diez para…",
+    "rule": "После часа — {{y|и|и}}: {{las cinco y diez|лас си́н-ко и дьес|десять минут шестого}}. До часа в Испании — {{menos|мэ́-нос|без}}: {{las cinco menos diez|лас си́н-ко мэ́-нос дьес|без десяти пять}}. В Латинской Америке чаще {{faltan diez para las cinco|фа́ль-тан дьес па́-ра лас си́н-ко|без десяти пять}} («не хватает десяти до пяти»).",
+    "examples": [
+      {
+        "text": "Son las cinco y diez",
+        "ipa": "/son las ˈsiŋ.ko i ðjes/",
+        "soundRu": "сон лас си́н-ко и дьес",
+        "en": "It's ten past five",
+        "ru": "Десять минут шестого",
+        "variants": {
+          "es": {
+            "ipa": "/son las ˈθiŋ.ko i ðjeθ/",
+            "soundRu": "сон лас θи́н-ко и дьеθ"
+          },
+          "car": {
+            "ipa": "/son lah ˈsiŋ.ko i ðjes/",
+            "soundRu": "сон лах си́н-ко и дьес"
+          },
+          "cl": {
+            "ipa": "/son lah ˈsiŋ.ko i ðjes/",
+            "soundRu": "сон лах си́н-ко и дьес"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/son-las-cinco-y-diez.es.mp3",
+          "mx": "audio/es/words/son-las-cinco-y-diez.mx.mp3",
+          "car": "audio/es/words/son-las-cinco-y-diez.car.mp3",
+          "and": "audio/es/words/son-las-cinco-y-diez.and.mp3",
+          "rio": "audio/es/words/son-las-cinco-y-diez.rio.mp3",
+          "cl": "audio/es/words/son-las-cinco-y-diez.cl.mp3"
+        }
+      },
+      {
+        "text": "Son las cinco menos diez",
+        "ipa": "/son las ˈθiŋ.ko ˈme.nos ðjeθ/",
+        "soundRu": "сон лас θи́н-ко мэ́-нос дьеθ",
+        "en": "It's ten to five",
+        "ru": "Без десяти пять",
+        "variants": {
+          "rio": {
+            "ipa": "/son las ˈsiŋ.ko ˈme.nos ðjes/",
+            "soundRu": "сон лас си́н-ко мэ́-нос дьес"
+          },
+          "cl": {
+            "ipa": "/son lah ˈsiŋ.ko ˈme.noh ðjes/",
+            "soundRu": "сон лах си́н-ко мэ́-нох дьес"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/son-las-cinco-menos-diez.es.mp3",
+          "rio": "audio/es/words/son-las-cinco-menos-diez.rio.mp3",
+          "cl": "audio/es/words/son-las-cinco-menos-diez.cl.mp3"
+        }
+      },
+      {
+        "text": "Faltan diez para las cinco",
+        "ipa": "/ˈfal.tan djes ˈpa.ɾa las ˈsiŋ.ko/",
+        "soundRu": "фа́ль-тан дьес па́-ра лас си́н-ко",
+        "en": "It's ten to five (Latin America)",
+        "ru": "Без десяти пять (Лат. Америка)",
+        "variants": {
+          "car": {
+            "ipa": "/ˈfal.tan djes ˈpa.ɾa lah ˈsiŋ.ko/",
+            "soundRu": "фа́ль-тан дьес па́-ра лах си́н-ко"
+          },
+          "cl": {
+            "ipa": "/ˈfal.tan djes ˈpa.ɾa lah ˈsiŋ.ko/",
+            "soundRu": "фа́ль-тан дьес па́-ра лах си́н-ко"
+          }
+        },
+        "audio": {
+          "mx": "audio/es/words/faltan-diez-para-las-cinco.mx.mp3",
+          "car": "audio/es/words/faltan-diez-para-las-cinco.car.mp3",
+          "and": "audio/es/words/faltan-diez-para-las-cinco.and.mp3",
+          "rio": "audio/es/words/faltan-diez-para-las-cinco.rio.mp3",
+          "cl": "audio/es/words/faltan-diez-para-las-cinco.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-24h",
+    "title": "Timetables: the 24-hour clock",
+    "rule": "В расписаниях и объявлениях — 24 часа: {{a las veinte horas|а лас бэ́йн-тэ о́-рас|в 20:00}}, {{a las catorce treinta|а лас ка-то́р-сэ трэ́йн-та|в 14:30}}. В разговоре обычно 12 часов и часть дня: {{a las ocho de la noche|а лас о́-чо дэ ла но́-че|в восемь вечера}}.",
+    "examples": [
+      {
+        "text": "a las veinte horas",
+        "ipa": "/a las ˈβejn.te ˈo.ɾas/",
+        "soundRu": "а лас бэ́йн-тэ о́-рас",
+        "en": "at 20:00",
+        "ru": "в 20:00",
+        "variants": {
+          "car": {
+            "ipa": "/a lah ˈβejn.te ˈo.ɾah/",
+            "soundRu": "а лах бэ́йн-тэ о́-рах"
+          },
+          "cl": {
+            "ipa": "/a lah ˈβejn.te ˈo.ɾah/",
+            "soundRu": "а лах бэ́йн-тэ о́-рах"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/a-las-veinte-horas.es.mp3",
+          "mx": "audio/es/words/a-las-veinte-horas.mx.mp3",
+          "car": "audio/es/words/a-las-veinte-horas.car.mp3",
+          "and": "audio/es/words/a-las-veinte-horas.and.mp3",
+          "rio": "audio/es/words/a-las-veinte-horas.rio.mp3",
+          "cl": "audio/es/words/a-las-veinte-horas.cl.mp3"
+        }
+      },
+      {
+        "text": "a las catorce treinta",
+        "ipa": "/a las kaˈtoɾ.se ˈtɾejn.ta/",
+        "soundRu": "а лас ка-то́р-сэ трэ́йн-та",
+        "en": "at 14:30",
+        "ru": "в 14:30",
+        "variants": {
+          "es": {
+            "ipa": "/a las kaˈtoɾ.θe ˈtɾejn.ta/",
+            "soundRu": "а лас ка-то́р-θэ трэ́йн-та"
+          },
+          "car": {
+            "ipa": "/a lah kaˈtoɾ.se ˈtɾejn.ta/",
+            "soundRu": "а лах ка-то́р-сэ трэ́йн-та"
+          },
+          "cl": {
+            "ipa": "/a lah kaˈtoɾ.se ˈtɾejn.ta/",
+            "soundRu": "а лах ка-то́р-сэ трэ́йн-та"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/a-las-catorce-treinta.es.mp3",
+          "mx": "audio/es/words/a-las-catorce-treinta.mx.mp3",
+          "car": "audio/es/words/a-las-catorce-treinta.car.mp3",
+          "and": "audio/es/words/a-las-catorce-treinta.and.mp3",
+          "rio": "audio/es/words/a-las-catorce-treinta.rio.mp3",
+          "cl": "audio/es/words/a-las-catorce-treinta.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-day-parts",
+    "title": "Morning, afternoon, night: de la mañana…",
+    "rule": "Уточнение после времени: {{de la mañana|дэ ла ма-нья́-на|утра}} (до обеда), {{de la tarde|дэ ла та́р-дэ|дня}} (после обеда, до темноты), {{de la noche|дэ ла но́-че|вечера, ночи}}, {{de la madrugada|дэ ла ма-дру-га́-да|ночи}} (после полуночи). А без часов — {{por la mañana|пор ла ма-нья́-на|утром}}, {{por la tarde|пор ла та́р-дэ|днём}}, {{por la noche|пор ла но́-че|вечером}}.",
+    "examples": [
+      {
+        "text": "las ocho de la mañana",
+        "ipa": "/las ˈo.tʃo ðe la maˈɲa.na/",
+        "soundRu": "лас о́-чо дэ ла ма-нья́-на",
+        "en": "8 a.m.",
+        "ru": "восемь утра",
+        "variants": {
+          "car": {
+            "ipa": "/lah ˈo.tʃo ðe la maˈɲa.na/",
+            "soundRu": "лах о́-чо дэ ла ма-нья́-на"
+          },
+          "cl": {
+            "ipa": "/lah ˈo.tʃo ðe la maˈɲa.na/",
+            "soundRu": "лах о́-чо дэ ла ма-нья́-на"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/las-ocho-de-la-manana.es.mp3",
+          "mx": "audio/es/words/las-ocho-de-la-manana.mx.mp3",
+          "car": "audio/es/words/las-ocho-de-la-manana.car.mp3",
+          "and": "audio/es/words/las-ocho-de-la-manana.and.mp3",
+          "rio": "audio/es/words/las-ocho-de-la-manana.rio.mp3",
+          "cl": "audio/es/words/las-ocho-de-la-manana.cl.mp3"
+        }
+      },
+      {
+        "text": "las cinco de la tarde",
+        "ipa": "/las ˈsiŋ.ko ðe la ˈtaɾ.ðe/",
+        "soundRu": "лас си́н-ко дэ ла та́р-дэ",
+        "en": "5 p.m.",
+        "ru": "пять вечера",
+        "variants": {
+          "es": {
+            "ipa": "/las ˈθiŋ.ko ðe la ˈtaɾ.ðe/",
+            "soundRu": "лас θи́н-ко дэ ла та́р-дэ"
+          },
+          "car": {
+            "ipa": "/lah ˈsiŋ.ko ðe la ˈtaɾ.ðe/",
+            "soundRu": "лах си́н-ко дэ ла та́р-дэ"
+          },
+          "cl": {
+            "ipa": "/lah ˈsiŋ.ko ðe la ˈtaɾ.ðe/",
+            "soundRu": "лах си́н-ко дэ ла та́р-дэ"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/las-cinco-de-la-tarde.es.mp3",
+          "mx": "audio/es/words/las-cinco-de-la-tarde.mx.mp3",
+          "car": "audio/es/words/las-cinco-de-la-tarde.car.mp3",
+          "and": "audio/es/words/las-cinco-de-la-tarde.and.mp3",
+          "rio": "audio/es/words/las-cinco-de-la-tarde.rio.mp3",
+          "cl": "audio/es/words/las-cinco-de-la-tarde.cl.mp3"
+        }
+      },
+      {
+        "text": "las diez de la noche",
+        "ipa": "/las ðjes ðe la ˈno.tʃe/",
+        "soundRu": "лас дьес дэ ла но́-че",
+        "en": "10 p.m.",
+        "ru": "десять вечера",
+        "variants": {
+          "es": {
+            "ipa": "/las ðjeθ ðe la ˈno.tʃe/",
+            "soundRu": "лас дьеθ дэ ла но́-че"
+          },
+          "car": {
+            "ipa": "/lah ðjes ðe la ˈno.tʃe/",
+            "soundRu": "лах дьес дэ ла но́-че"
+          },
+          "cl": {
+            "ipa": "/lah ðjes ðe la ˈno.tʃe/",
+            "soundRu": "лах дьес дэ ла но́-че"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/las-diez-de-la-noche.es.mp3",
+          "mx": "audio/es/words/las-diez-de-la-noche.mx.mp3",
+          "car": "audio/es/words/las-diez-de-la-noche.car.mp3",
+          "and": "audio/es/words/las-diez-de-la-noche.and.mp3",
+          "rio": "audio/es/words/las-diez-de-la-noche.rio.mp3",
+          "cl": "audio/es/words/las-diez-de-la-noche.cl.mp3"
+        }
+      },
+      {
+        "text": "las tres de la madrugada",
+        "ipa": "/las tɾes ðe la ma.ðɾuˈɣa.ða/",
+        "soundRu": "лас трэс дэ ла ма-дру-га́-да",
+        "en": "3 a.m.",
+        "ru": "три часа ночи",
+        "variants": {
+          "car": {
+            "ipa": "/lah tɾeh ðe la ma.ðɾuˈɣa.ða/",
+            "soundRu": "лах трэх дэ ла ма-дру-га́-да"
+          },
+          "cl": {
+            "ipa": "/lah tɾeh ðe la ma.ðɾuˈɣa.ða/",
+            "soundRu": "лах трэх дэ ла ма-дру-га́-да"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/las-tres-de-la-madrugada.es.mp3",
+          "mx": "audio/es/words/las-tres-de-la-madrugada.mx.mp3",
+          "car": "audio/es/words/las-tres-de-la-madrugada.car.mp3",
+          "and": "audio/es/words/las-tres-de-la-madrugada.and.mp3",
+          "rio": "audio/es/words/las-tres-de-la-madrugada.rio.mp3",
+          "cl": "audio/es/words/las-tres-de-la-madrugada.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-dates",
+    "title": "Dates: el + number + de + month",
+    "rule": "Дата — {{el|эль|артикль}} + число + {{de|дэ|предлог}} + месяц: {{el cinco de mayo|эль си́н-ко дэ ма́-йо|5 мая}}. Первое число — {{el primero de enero|эль при-мэ́-ро дэ э-нэ́-ро|1 января}} (в Испании чаще {{el uno de enero|эль у́-но дэ э-нэ́-ро|1 января}}). Пишут день/месяц/год: 5/5/2026. Вопрос: {{¿Qué día es hoy?|кэ ди́-а эс ой|какое сегодня число?}}",
+    "examples": [
+      {
+        "text": "el cinco de mayo",
+        "ipa": "/el ˈsiŋ.ko ðe ˈma.ʝo/",
+        "soundRu": "эль си́н-ко дэ ма́-йо",
+        "en": "May 5",
+        "ru": "5 мая",
+        "variants": {
+          "es": {
+            "ipa": "/el ˈθiŋ.ko ðe ˈma.ʝo/",
+            "soundRu": "эль θи́н-ко дэ ма́-йо"
+          },
+          "rio": {
+            "ipa": "/el ˈsiŋ.ko ðe ˈma.ʃo/",
+            "soundRu": "эль си́н-ко дэ ма́-шо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/el-cinco-de-mayo.es.mp3",
+          "mx": "audio/es/words/el-cinco-de-mayo.mx.mp3",
+          "car": "audio/es/words/el-cinco-de-mayo.car.mp3",
+          "and": "audio/es/words/el-cinco-de-mayo.and.mp3",
+          "rio": "audio/es/words/el-cinco-de-mayo.rio.mp3",
+          "cl": "audio/es/words/el-cinco-de-mayo.cl.mp3"
+        }
+      },
+      {
+        "text": "el primero de enero",
+        "ipa": "/el pɾiˈme.ɾo ðe eˈne.ɾo/",
+        "soundRu": "эль при-мэ́-ро дэ э-нэ́-ро",
+        "en": "January 1",
+        "ru": "1 января",
+        "audio": {
+          "es": "audio/es/words/el-primero-de-enero.es.mp3",
+          "mx": "audio/es/words/el-primero-de-enero.mx.mp3",
+          "car": "audio/es/words/el-primero-de-enero.car.mp3",
+          "and": "audio/es/words/el-primero-de-enero.and.mp3",
+          "rio": "audio/es/words/el-primero-de-enero.rio.mp3",
+          "cl": "audio/es/words/el-primero-de-enero.cl.mp3"
+        }
+      },
+      {
+        "text": "¿Qué día es hoy?",
+        "ipa": "/ke ˈði.a es oj/",
+        "soundRu": "кэ ди́-а эс ой",
+        "en": "What's the date today?",
+        "ru": "Какое сегодня число?",
+        "variants": {
+          "car": {
+            "ipa": "/ke ˈði.a eh oj/",
+            "soundRu": "кэ ди́-а эх ой"
+          },
+          "cl": {
+            "ipa": "/ke ˈði.a eh oj/",
+            "soundRu": "кэ ди́-а эх ой"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/que-dia-es-hoy.es.mp3",
+          "mx": "audio/es/words/que-dia-es-hoy.mx.mp3",
+          "car": "audio/es/words/que-dia-es-hoy.car.mp3",
+          "and": "audio/es/words/que-dia-es-hoy.and.mp3",
+          "rio": "audio/es/words/que-dia-es-hoy.rio.mp3",
+          "cl": "audio/es/words/que-dia-es-hoy.cl.mp3"
+        }
+      },
+      {
+        "text": "el veinticinco de diciembre",
+        "ipa": "/el βejn.tiˈsiŋ.ko ðe ðiˈsjem.bɾe/",
+        "soundRu": "эль бэйн-ти-си́н-ко дэ ди-сье́м-брэ",
+        "en": "December 25",
+        "ru": "25 декабря",
+        "variants": {
+          "es": {
+            "ipa": "/el βejn.tiˈθiŋ.ko ðe ðiˈθjem.bɾe/",
+            "soundRu": "эль бэйн-ти-θи́н-ко дэ ди-θье́м-брэ"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/el-veinticinco-de-diciembre.es.mp3",
+          "mx": "audio/es/words/el-veinticinco-de-diciembre.mx.mp3",
+          "car": "audio/es/words/el-veinticinco-de-diciembre.car.mp3",
+          "and": "audio/es/words/el-veinticinco-de-diciembre.and.mp3",
+          "rio": "audio/es/words/el-veinticinco-de-diciembre.rio.mp3",
+          "cl": "audio/es/words/el-veinticinco-de-diciembre.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-on-a-day",
+    "title": "On Monday, in May: el lunes, en mayo",
+    "rule": "«В понедельник» — просто {{el lunes|эль лу́-нэс|в понедельник}}, без предлога. «По понедельникам» — {{los lunes|лос лу́-нэс|по понедельникам}}. С месяцем и временем года — {{en|эн|в}}: {{en mayo|эн ма́-йо|в мае}}, {{en verano|эн бэ-ра́-но|летом}}. В прошлом году — {{el año pasado|эль а́-ньо па-са́-до|в прошлом году}}.",
+    "examples": [
+      {
+        "text": "el lunes",
+        "ipa": "/el ˈlu.nes/",
+        "soundRu": "эль лу́-нэс",
+        "en": "on Monday",
+        "ru": "в понедельник",
+        "variants": {
+          "car": {
+            "ipa": "/el ˈlu.neh/",
+            "soundRu": "эль лу́-нэх"
+          },
+          "cl": {
+            "ipa": "/el ˈlu.neh/",
+            "soundRu": "эль лу́-нэх"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/el-lunes-on.es.mp3",
+          "mx": "audio/es/words/el-lunes-on.mx.mp3",
+          "car": "audio/es/words/el-lunes-on.car.mp3",
+          "and": "audio/es/words/el-lunes-on.and.mp3",
+          "rio": "audio/es/words/el-lunes-on.rio.mp3",
+          "cl": "audio/es/words/el-lunes-on.cl.mp3"
+        }
+      },
+      {
+        "text": "los lunes",
+        "ipa": "/los ˈlu.nes/",
+        "soundRu": "лос лу́-нэс",
+        "en": "on Mondays",
+        "ru": "по понедельникам",
+        "variants": {
+          "car": {
+            "ipa": "/loh ˈlu.neh/",
+            "soundRu": "лох лу́-нэх"
+          },
+          "cl": {
+            "ipa": "/loh ˈlu.neh/",
+            "soundRu": "лох лу́-нэх"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/los-lunes.es.mp3",
+          "mx": "audio/es/words/los-lunes.mx.mp3",
+          "car": "audio/es/words/los-lunes.car.mp3",
+          "and": "audio/es/words/los-lunes.and.mp3",
+          "rio": "audio/es/words/los-lunes.rio.mp3",
+          "cl": "audio/es/words/los-lunes.cl.mp3"
+        }
+      },
+      {
+        "text": "en mayo",
+        "ipa": "/en ˈma.ʝo/",
+        "soundRu": "эн ма́-йо",
+        "en": "in May",
+        "ru": "в мае",
+        "variants": {
+          "rio": {
+            "ipa": "/en ˈma.ʃo/",
+            "soundRu": "эн ма́-шо"
+          }
+        },
+        "audio": {
+          "es": "audio/es/words/en-mayo.es.mp3",
+          "mx": "audio/es/words/en-mayo.mx.mp3",
+          "car": "audio/es/words/en-mayo.car.mp3",
+          "and": "audio/es/words/en-mayo.and.mp3",
+          "rio": "audio/es/words/en-mayo.rio.mp3",
+          "cl": "audio/es/words/en-mayo.cl.mp3"
+        }
+      },
+      {
+        "text": "en verano",
+        "ipa": "/en beˈɾa.no/",
+        "soundRu": "эн бэ-ра́-но",
+        "en": "in summer",
+        "ru": "летом",
+        "audio": {
+          "es": "audio/es/words/en-verano.es.mp3",
+          "mx": "audio/es/words/en-verano.mx.mp3",
+          "car": "audio/es/words/en-verano.car.mp3",
+          "and": "audio/es/words/en-verano.and.mp3",
+          "rio": "audio/es/words/en-verano.rio.mp3",
+          "cl": "audio/es/words/en-verano.cl.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
     "verified": false
   }
 ]
