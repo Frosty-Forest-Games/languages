@@ -1,29 +1,214 @@
 [
   {
-    "id": "tang",
-    "text": "tang",
+    "id": "blade",
+    "text": "blade",
     "pos": "noun",
     "ipa": {
-      "uk": "/tæŋ/",
-      "us": "/tæŋ/"
+      "uk": "/bleɪd/",
+      "us": "/bleɪd/"
     },
-    "definition": "The part of a knife blade that extends down into the handle.",
-    "ru": "хвостовик (клинка)",
-    "example": "A full-tang knife is stronger because the metal runs the whole length of the handle.",
-    "notes": "'Full tang' vs 'partial tang' is a common quality point in knife reviews. Also means a sharp, strong taste ('a tang of lemon'), which is a different meaning.",
+    "definition": "The flat metal part of a knife that does the cutting, from the handle to the point.",
+    "ru": "клинок",
+    "example": "The blade is forged from a single bar of carbon steel.",
+    "notes": "'Blade' is the whole metal part; the sharp line along it is the 'edge'. Also used for a single leaf of grass, an oar or a propeller.",
     "related": [
-      "bolster",
-      "scales",
-      "pommel"
+      "edge",
+      "spine",
+      "tang"
     ],
     "categories": [
       "specialist-knife"
     ],
     "diagram": {
       "deck": "knife",
-      "highlight": "tang"
+      "highlight": "blade"
     },
-    "audio": "audio/en/words/tang.mp3",
+    "audio": "audio/en/words/blade.mp3",
+    "verified": false
+  },
+  {
+    "id": "edge",
+    "text": "edge",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ɛdʒ/",
+      "us": "/ɛdʒ/"
+    },
+    "definition": "The sharpened side of a blade, the line that actually cuts.",
+    "ru": "режущая кромка, лезвие",
+    "example": "Keep the edge at the same angle on every stroke of the whetstone.",
+    "notes": "A 'keen' edge is very sharp; a 'dull' or (UK) 'blunt' edge is not. To 'take the edge off' something means to make it less strong.",
+    "related": [
+      "bevel",
+      "belly",
+      "heel"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "edge"
+    },
+    "audio": "audio/en/words/edge.mp3",
+    "verified": false
+  },
+  {
+    "id": "point",
+    "text": "point",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/pɔɪnt/",
+      "us": "/pɔɪnt/"
+    },
+    "definition": "The very end of the blade, where the spine and the edge meet.",
+    "ru": "остриё",
+    "example": "A drop-point blade has a point that sits a little below the line of the spine.",
+    "notes": "Knife makers separate the point (the sharp end itself) from the tip (the front part of the blade behind it); in everyday speech the two are used loosely. Blade shapes are named after the point: drop point, clip point, spear point.",
+    "related": [
+      "tip",
+      "spine"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "point"
+    },
+    "audio": "audio/en/words/point.mp3",
+    "verified": false
+  },
+  {
+    "id": "tip",
+    "text": "tip",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/tɪp/",
+      "us": "/tɪp/"
+    },
+    "definition": "The front part of the blade just behind the point, used for fine, delicate cuts.",
+    "ru": "кончик клинка (передняя часть у острия)",
+    "example": "Use the tip to score the skin before you peel the orange.",
+    "notes": "See 'point': strictly, the point is the sharp end and the tip is the working area around it.",
+    "related": [
+      "point",
+      "belly"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "tip"
+    },
+    "audio": "audio/en/words/tip.mp3",
+    "verified": false
+  },
+  {
+    "id": "spine",
+    "text": "spine",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/spaɪn/",
+      "us": "/spaɪn/"
+    },
+    "definition": "The thick, unsharpened back of the blade, opposite the edge.",
+    "ru": "обух",
+    "example": "Rest your thumb on the spine for better control.",
+    "notes": "A thick spine makes a blade stronger; a thin one makes it slice better. The same word is used for the back of a book and the backbone.",
+    "related": [
+      "edge",
+      "blade"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "spine"
+    },
+    "audio": "audio/en/words/spine.mp3",
+    "verified": false
+  },
+  {
+    "id": "belly",
+    "text": "belly",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈbɛli/",
+      "us": "/ˈbɛli/"
+    },
+    "definition": "The curved part of the edge towards the point, which lets the knife rock as it cuts.",
+    "ru": "«брюшко» клинка (изогнутая часть лезвия)",
+    "example": "A chef's knife needs plenty of belly for rocking through herbs.",
+    "notes": "Knife-maker's term. A blade with 'a lot of belly' has a strongly curved edge.",
+    "related": [
+      "edge",
+      "tip"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "belly"
+    },
+    "audio": "audio/en/words/belly.mp3",
+    "verified": false
+  },
+  {
+    "id": "heel",
+    "text": "heel",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/hiːl/",
+      "us": "/hiːl/"
+    },
+    "definition": "The rear end of the edge, nearest the handle: the widest and strongest part of the cutting edge.",
+    "ru": "пятка клинка",
+    "example": "Use the heel of the knife to chop through the chicken bone.",
+    "notes": "On kitchen knives the heel does heavy work (chopping through tough things); the tip does fine work.",
+    "related": [
+      "bolster",
+      "choil",
+      "edge"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "heel"
+    },
+    "audio": "audio/en/words/heel.mp3",
+    "verified": false
+  },
+  {
+    "id": "choil",
+    "text": "choil",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/tʃɔɪl/",
+      "us": "/tʃɔɪl/"
+    },
+    "definition": "A small unsharpened notch where the edge ends, near the handle.",
+    "ru": "выемка у пятки клинка (чойл)",
+    "example": "The choil lets you sharpen the edge all the way to the end.",
+    "notes": "Mostly a knife-maker and collector word. On some knives the choil is big enough for the forefinger, for a close grip.",
+    "related": [
+      "heel",
+      "ricasso"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "choil"
+    },
+    "audio": "audio/en/words/choil.mp3",
+    "doubt": "The Russian is the knife-forum loan word «чойл»; there is no settled native term.",
     "verified": false
   },
   {
@@ -51,6 +236,219 @@
       "highlight": "bolster"
     },
     "audio": "audio/en/words/bolster.mp3",
+    "verified": false
+  },
+  {
+    "id": "tang",
+    "text": "tang",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/tæŋ/",
+      "us": "/tæŋ/"
+    },
+    "definition": "The part of a knife blade that extends down into the handle.",
+    "ru": "хвостовик (клинка)",
+    "example": "A full-tang knife is stronger because the metal runs the whole length of the handle.",
+    "notes": "'Full tang' vs 'partial tang' is a common quality point in knife reviews. Also means a sharp, strong taste ('a tang of lemon'), which is a different meaning.",
+    "related": [
+      "bolster",
+      "scales",
+      "pommel"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "tang"
+    },
+    "audio": "audio/en/words/tang.mp3",
+    "verified": false
+  },
+  {
+    "id": "scales",
+    "text": "scales",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/skeɪlz/",
+      "us": "/skeɪlz/"
+    },
+    "definition": "The two slabs of wood, bone or plastic fixed to either side of a full tang to make the handle.",
+    "ru": "накладки рукояти",
+    "example": "He replaced the cracked plastic scales with walnut.",
+    "notes": "Always plural for the pair; one side is 'a scale'. Used for knives with a full tang. A plain word for the whole thing is 'handle'.",
+    "related": [
+      "tang",
+      "rivet",
+      "handle"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "handle"
+    },
+    "audio": "audio/en/words/scales.mp3",
+    "verified": false
+  },
+  {
+    "id": "rivet",
+    "text": "rivet",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈrɪvɪt/",
+      "us": "/ˈrɪvɪt/"
+    },
+    "definition": "A metal pin that holds the handle scales to the tang.",
+    "ru": "заклёпка",
+    "example": "Three brass rivets hold the handle together.",
+    "notes": "As a verb, 'riveted' also means fascinated, unable to look away: 'I was riveted by the film.'",
+    "related": [
+      "scales",
+      "tang"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "rivets"
+    },
+    "audio": "audio/en/words/rivet.mp3",
+    "verified": false
+  },
+  {
+    "id": "pommel",
+    "text": "pommel",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈpɒməl/",
+      "us": "/ˈpɑːməl/"
+    },
+    "definition": "The rounded end of a knife or sword handle.",
+    "ru": "навершие (рукояти)",
+    "example": "The pommel is heavy enough to balance the long blade.",
+    "notes": "Also the raised front of a saddle, and the 'pommel horse' in gymnastics. 'Pummel' (to hit again and again with your fists) comes from the same word.",
+    "origin": "From Old French pomel, 'little apple', for its round shape.",
+    "related": [
+      "handle",
+      "guard"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "pommel"
+    },
+    "audio": "audio/en/words/pommel.mp3",
+    "verified": false
+  },
+  {
+    "id": "ricasso",
+    "text": "ricasso",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/rɪˈkæsəʊ/",
+      "us": "/rɪˈkæsoʊ/"
+    },
+    "definition": "A short, flat, unsharpened section of the blade just in front of the handle or guard.",
+    "ru": "рикассо",
+    "example": "The maker stamped his mark on the ricasso.",
+    "notes": "Specialist term from swords and knives. Makers often put their stamp or logo on it.",
+    "origin": "From Italian.",
+    "related": [
+      "choil",
+      "bolster"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "ricasso"
+    },
+    "audio": "audio/en/words/ricasso.mp3",
+    "verified": false
+  },
+  {
+    "id": "fuller",
+    "text": "fuller",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈfʊlə/",
+      "us": "/ˈfʊlər/"
+    },
+    "definition": "A long groove along the flat of the blade that makes it lighter without weakening it.",
+    "ru": "дол",
+    "example": "The fuller takes weight off the sword without making it bend.",
+    "notes": "Often wrongly called a 'blood groove'; it has nothing to do with blood.",
+    "origin": "Named after the fuller, a blacksmith's rounded hammer-tool used to make such grooves.",
+    "related": [
+      "blade",
+      "spine"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "fuller"
+    },
+    "audio": "audio/en/words/fuller.mp3",
+    "verified": false
+  },
+  {
+    "id": "guard",
+    "text": "guard",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ɡɑːd/",
+      "us": "/ɡɑːrd/"
+    },
+    "definition": "A part sticking out between the handle and the blade that stops the hand sliding onto the edge.",
+    "ru": "гарда, упор",
+    "example": "A good guard matters on a hunting knife, where your hand can get wet.",
+    "notes": "On a sword it is a 'crossguard', and its two arms are 'quillons'. A small one under the handle only is a 'finger guard'.",
+    "related": [
+      "bolster",
+      "pommel"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "guard"
+    },
+    "audio": "audio/en/words/guard.mp3",
+    "verified": false
+  },
+  {
+    "id": "bevel",
+    "text": "bevel",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈbɛvəl/",
+      "us": "/ˈbɛvəl/"
+    },
+    "definition": "The sloping surface ground into the blade that narrows it down to the edge.",
+    "ru": "спуск (клинка)",
+    "example": "The bevel on this knife is ground very low, so it slices well.",
+    "notes": "The shape of the bevel is the 'grind' (flat, hollow, convex, Scandi). In general use, any sloping edge: a bevelled mirror (US 'beveled').",
+    "related": [
+      "edge",
+      "blade"
+    ],
+    "categories": [
+      "specialist-knife"
+    ],
+    "diagram": {
+      "deck": "knife",
+      "highlight": "bevel"
+    },
+    "audio": "audio/en/words/bevel.mp3",
     "verified": false
   }
 ]

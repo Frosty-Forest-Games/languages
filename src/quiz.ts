@@ -336,7 +336,7 @@ function englishQuestion(card: EnglishCard, type: QuizType, env: QuizEnv): Quest
       // Other parts of the same drawing make the best wrong answers.
       const d = card.diagram;
       if (!d || !hasDiagram(card.lang, d.deck)) return null;
-      const wrong = distractors(card, env, (c) => (c.kind === 'english' && c.diagram?.deck === d.deck ? { label: c.text, reveal: c.definition } : undefined), card.text);
+      const wrong = distractors(card, env, (c) => (c.kind === 'english' && c.diagram?.deck === d.deck && c.diagram.highlight !== d.highlight ? { label: c.text, reveal: c.definition } : undefined), card.text);
       return build(card, type, { kind: 'diagram', lang: card.lang, deck: d.deck, highlight: d.highlight, hint: 'Which part is highlighted?' }, { label: card.text, reveal: card.definition }, wrong, env);
     }
     default:

@@ -1,0 +1,334 @@
+[
+  {
+    "id": "cooper",
+    "text": "cooper",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈkuːpə/",
+      "us": "/ˈkuːpər/"
+    },
+    "definition": "A person who makes and repairs barrels and casks.",
+    "ru": "бондарь",
+    "example": "Whisky distilleries still employ coopers to repair their oak casks.",
+    "notes": "A historical trade that survives in distilling and wine-making. Many English surnames come from trades: Cooper, Fletcher, Thatcher, Tanner, Chandler.",
+    "origin": "From Middle Dutch kūper, from Latin cupa 'tub, vat'.",
+    "related": [
+      "wheelwright"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/cooper.mp3",
+    "verified": false
+  },
+  {
+    "id": "farrier",
+    "text": "farrier",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈfæriə/",
+      "us": "/ˈfæriər/"
+    },
+    "definition": "A person who trims horses' hooves and fits horseshoes.",
+    "ru": "ковочный кузнец (подковывает лошадей)",
+    "example": "The farrier comes every six weeks to reshoe the horses.",
+    "notes": "Still a living trade. A 'blacksmith' makes all kinds of iron things; a farrier specialises in horses' feet.",
+    "origin": "From Old French ferrier, from Latin ferrum 'iron'.",
+    "related": [
+      "blacksmith"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/farrier.mp3",
+    "verified": false
+  },
+  {
+    "id": "chandler",
+    "text": "chandler",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈtʃɑːndlə/",
+      "us": "/ˈtʃændlər/"
+    },
+    "definition": "Originally a person who made or sold candles; now mostly a dealer in supplies for ships and boats.",
+    "ru": "свечник; шипчандлер (торговец судовыми припасами)",
+    "example": "We bought new rope and a chart at the ship's chandler by the harbour.",
+    "notes": "Today usually 'ship's chandler' or 'yacht chandler', a shop at a marina. The shop is a 'chandlery'.",
+    "origin": "From Old French chandelier 'candle maker', from chandelle 'candle'.",
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/chandler.mp3",
+    "verified": false
+  },
+  {
+    "id": "wheelwright",
+    "text": "wheelwright",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈwiːlraɪt/",
+      "us": "/ˈwiːlraɪt/"
+    },
+    "definition": "A person who makes and repairs wooden wheels.",
+    "ru": "колёсный мастер",
+    "example": "A wheelwright needed both carpentry and blacksmith skills to fit the iron rim.",
+    "notes": "'-wright' means maker: playwright, shipwright, wainwright (wagon maker), millwright.",
+    "origin": "Old English wyrhta 'worker, maker'.",
+    "related": [
+      "cooper"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/wheelwright.mp3",
+    "verified": false
+  },
+  {
+    "id": "cordwainer",
+    "text": "cordwainer",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈkɔːdweɪnə/",
+      "us": "/ˈkɔːrdweɪnər/"
+    },
+    "definition": "A shoemaker who makes new shoes from new leather.",
+    "ru": "сапожник (шьющий новую обувь)",
+    "example": "Cordwainers made new shoes; cobblers were only allowed to repair them.",
+    "notes": "Old and rare. In medieval England, cordwainers and cobblers were separate trades with separate guilds.",
+    "origin": "From Old French cordoanier, a worker in cordwain, fine leather from Córdoba in Spain.",
+    "related": [
+      "cobbler"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/cordwainer.mp3",
+    "verified": false
+  },
+  {
+    "id": "cobbler",
+    "text": "cobbler",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈkɒblə/",
+      "us": "/ˈkɑːblər/"
+    },
+    "definition": "A person who repairs shoes.",
+    "ru": "сапожник (чинит обувь)",
+    "example": "The cobbler put new heels on my boots while I waited.",
+    "notes": "Also a baked fruit dessert with a scone-like top (especially US). 'To cobble together' means to make something roughly from whatever is at hand.",
+    "related": [
+      "cordwainer"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/cobbler.mp3",
+    "verified": false
+  },
+  {
+    "id": "fletcher",
+    "text": "fletcher",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈflɛtʃə/",
+      "us": "/ˈflɛtʃər/"
+    },
+    "definition": "A person who makes arrows.",
+    "ru": "мастер стрел",
+    "example": "The fletcher glued three goose feathers to each arrow.",
+    "notes": "The feathers on an arrow are its 'fletching'. Now mostly heard as a surname, and in archery.",
+    "origin": "From Old French flechier, from flèche 'arrow'.",
+    "related": [
+      "bowyer"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/fletcher.mp3",
+    "verified": false
+  },
+  {
+    "id": "bowyer",
+    "text": "bowyer",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈbəʊjə/",
+      "us": "/ˈboʊjər/"
+    },
+    "definition": "A person who makes bows for archery.",
+    "ru": "мастер луков",
+    "example": "A good bowyer chooses yew wood with the grain running straight.",
+    "notes": "Rare outside archery and history. Bowyers and fletchers often worked side by side.",
+    "related": [
+      "fletcher"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/bowyer.mp3",
+    "verified": false
+  },
+  {
+    "id": "thatcher",
+    "text": "thatcher",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈθætʃə/",
+      "us": "/ˈθætʃər/"
+    },
+    "definition": "A person who makes roofs from straw or reeds.",
+    "ru": "кровельщик, кроющий крыши соломой или тростником",
+    "example": "The thatcher said the new roof would last forty years.",
+    "notes": "A 'thatched cottage' has a roof of straw or reed. Still a working trade in rural England.",
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/thatcher.mp3",
+    "verified": false
+  },
+  {
+    "id": "tanner",
+    "text": "tanner",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈtænə/",
+      "us": "/ˈtænər/"
+    },
+    "definition": "A person who turns animal skins into leather.",
+    "ru": "кожевник, дубильщик",
+    "example": "Tanners worked at the edge of town because the process smelled terrible.",
+    "notes": "Old British slang: a 'tanner' was also a sixpence coin.",
+    "origin": "From tan, the bark used in the process.",
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/tanner.mp3",
+    "verified": false
+  },
+  {
+    "id": "milliner",
+    "text": "milliner",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈmɪlɪnə/",
+      "us": "/ˈmɪlɪnər/"
+    },
+    "definition": "A person who makes or sells women's hats.",
+    "ru": "шляпница, модистка",
+    "example": "The milliner made her a hat to match her wedding dress.",
+    "notes": "The trade or the shop is 'millinery'.",
+    "origin": "From 'Milaner', a seller of fine goods from Milan.",
+    "related": [
+      "haberdasher"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/milliner.mp3",
+    "verified": false
+  },
+  {
+    "id": "haberdasher",
+    "text": "haberdasher",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈhæbədæʃə/",
+      "us": "/ˈhæbərdæʃər/"
+    },
+    "definition": "UK: a seller of sewing things (buttons, ribbons, thread). US: a seller of men's clothing.",
+    "ru": "галантерейщик",
+    "example": "I need a zip and some thread from the haberdasher.",
+    "notes": "The meaning differs between the UK and the US. The shop or its goods: 'haberdashery'.",
+    "origin": "Origin uncertain.",
+    "related": [
+      "milliner"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/haberdasher.mp3",
+    "verified": false
+  },
+  {
+    "id": "costermonger",
+    "text": "costermonger",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈkɒstəmʌŋɡə/",
+      "us": "/ˈkɑːstərmʌŋɡər/"
+    },
+    "definition": "A person who sells fruit and vegetables from a street barrow.",
+    "ru": "уличный торговец фруктами и овощами",
+    "example": "Victorian London was full of costermongers shouting their prices.",
+    "notes": "British and old-fashioned; often shortened to 'coster'. '-monger' means dealer: fishmonger, ironmonger, and figuratively 'scaremonger', 'gossipmonger'.",
+    "origin": "From costard, a large old English apple, + monger 'dealer'.",
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/costermonger.mp3",
+    "verified": false
+  },
+  {
+    "id": "glazier",
+    "text": "glazier",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈɡleɪziə/",
+      "us": "/ˈɡleɪʒər/"
+    },
+    "definition": "A person who fits glass into windows and doors.",
+    "ru": "стекольщик",
+    "example": "We called a glazier after the ball smashed the kitchen window.",
+    "notes": "A current, everyday trade name, especially in the UK.",
+    "related": [
+      "joiner"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/glazier.mp3",
+    "verified": false
+  },
+  {
+    "id": "joiner",
+    "text": "joiner",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈdʒɔɪnə/",
+      "us": "/ˈdʒɔɪnər/"
+    },
+    "definition": "A woodworker who makes fitted things such as doors, window frames and stairs, usually in a workshop.",
+    "ru": "столяр",
+    "example": "The joiner made new sash windows to match the old ones.",
+    "notes": "Mostly British. A carpenter works on site (roof beams, floors); a joiner makes the parts in a workshop. In the US, 'carpenter' covers both.",
+    "related": [
+      "glazier"
+    ],
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/joiner.mp3",
+    "verified": false
+  },
+  {
+    "id": "luthier",
+    "text": "luthier",
+    "pos": "noun",
+    "ipa": {
+      "uk": "/ˈluːtiə/",
+      "us": "/ˈluːtiər/"
+    },
+    "definition": "A maker of stringed instruments such as violins and guitars.",
+    "ru": "мастер струнных инструментов",
+    "example": "The luthier spent three months carving the violin's top.",
+    "notes": "Used for both makers and repairers.",
+    "origin": "French, from luth 'lute'.",
+    "categories": [
+      "specialist-trades"
+    ],
+    "audio": "audio/en/words/luthier.mp3",
+    "verified": false
+  }
+]
