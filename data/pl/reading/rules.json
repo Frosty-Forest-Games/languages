@@ -1,0 +1,291 @@
+[
+  {
+    "id": "rule-w-l",
+    "pattern": "w / ł",
+    "title": "W = v, Ł = w: the classic trap",
+    "rule": "Две самые частые ошибки: {{w|в}} читается как русское «в» (а не как английское {{en:w}}), а {{ł|у̯}} — как английское {{en:w}}, а не «л».",
+    "examples": [
+      {
+        "text": "woda",
+        "ipa": "/ˈvɔda/",
+        "soundRu": "во́-да",
+        "en": "water",
+        "ru": "вода",
+        "audio": "audio/pl/reading/woda.mp3"
+      },
+      {
+        "text": "ładny",
+        "ipa": "/ˈwadnɨ/",
+        "soundRu": "у̯а́д-ны",
+        "en": "pretty",
+        "ru": "красивый",
+        "audio": "audio/pl/reading/ladny.mp3"
+      },
+      {
+        "text": "Wisła",
+        "ipa": "/ˈviswa/",
+        "soundRu": "ви́-су̯а",
+        "en": "the Vistula (river)",
+        "ru": "Висла",
+        "audio": "audio/pl/reading/wisla.mp3"
+      },
+      {
+        "text": "Warszawa",
+        "ipa": "/varˈʂava/",
+        "soundRu": "вар-ша́-ва",
+        "en": "Warsaw",
+        "ru": "Варшава",
+        "audio": "audio/pl/reading/warszawa.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "audio": "audio/pl/reading/rule-w-l.mp3",
+    "say": "woda | ładny | Wisła | Warszawa",
+    "verified": false
+  },
+  {
+    "id": "rule-final-devoicing",
+    "title": "Voiced consonants go voiceless at the end",
+    "rule": "Как в русском: звонкая согласная на конце слова оглушается. {{b|б}} → «п», {{g|г}} → «к», {{w|в}} → «ф», {{rz|ж}} и {{ż|ж}} → «ш».",
+    "examples": [
+      {
+        "text": "chleb",
+        "ipa": "/xlɛp/",
+        "soundRu": "хлеп",
+        "en": "bread",
+        "ru": "хлеб",
+        "audio": "audio/pl/reading/chleb.mp3"
+      },
+      {
+        "text": "róg",
+        "ipa": "/ruk/",
+        "soundRu": "рук",
+        "en": "corner, horn",
+        "ru": "угол, рог",
+        "audio": "audio/pl/reading/rog.mp3"
+      },
+      {
+        "text": "nóż",
+        "ipa": "/nuʂ/",
+        "soundRu": "нуш",
+        "en": "knife",
+        "ru": "нож",
+        "audio": "audio/pl/reading/noz.mp3"
+      },
+      {
+        "text": "Kraków",
+        "ipa": "/ˈkrakuf/",
+        "soundRu": "кра́-куф",
+        "en": "Kraków (city)",
+        "ru": "Краков",
+        "audio": "audio/pl/reading/krakow.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "audio": "audio/pl/reading/rule-final-devoicing.mp3",
+    "say": "chleb | róg | nóż | Kraków",
+    "verified": false
+  },
+  {
+    "id": "rule-voicing",
+    "title": "W next to a voiceless consonant becomes f",
+    "rule": "Соседние согласные подстраиваются друг под друга, как в русском «вкус» [фкус]. Особенно часто {{w|в}} рядом с глухой согласной звучит как «ф»: {{wtorek|фто́-рэк|вторник}}, {{twój|тфуй|твой}}. Предлог {{w|в}} читается слитно со следующим словом: {{w Polsce|фпо́л-сцэ|в Польше}}.",
+    "examples": [
+      {
+        "text": "wtorek",
+        "ipa": "/ˈftɔrɛk/",
+        "soundRu": "фто́-рэк",
+        "en": "Tuesday",
+        "ru": "вторник",
+        "audio": "audio/pl/reading/wtorek.mp3"
+      },
+      {
+        "text": "twój",
+        "ipa": "/tfuj/",
+        "soundRu": "тфуй",
+        "en": "your",
+        "ru": "твой",
+        "audio": "audio/pl/reading/twoj.mp3"
+      },
+      {
+        "text": "otwarte",
+        "ipa": "/ɔtˈfartɛ/",
+        "soundRu": "от-фа́р-тэ",
+        "en": "open",
+        "ru": "открыто",
+        "audio": "audio/pl/reading/otwarte.mp3"
+      },
+      {
+        "text": "wszystko",
+        "ipa": "/ˈfʂɨstkɔ/",
+        "soundRu": "фшы́ст-ко",
+        "en": "everything",
+        "ru": "всё",
+        "audio": "audio/pl/reading/wszystko.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "audio": "audio/pl/reading/rule-voicing.mp3",
+    "say": "wtorek | twój | otwarte | wszystko",
+    "verified": false
+  },
+  {
+    "id": "rule-rz-after-voiceless",
+    "pattern": "rz",
+    "title": "RZ after p, t, k, ch: sh",
+    "ipa": "/ʂ/",
+    "soundEn": "'sh'",
+    "soundRu": "«ш»",
+    "rule": "После глухих {{p|п}}, {{t|т}}, {{k|к}}, {{ch|х}} сочетание {{rz|ж}} читается как «ш»: «пш», «тш», «кш», «хш».",
+    "examples": [
+      {
+        "text": "przepraszam",
+        "ipa": "/pʂɛˈpraʂam/",
+        "soundRu": "пше-пра́-шам",
+        "en": "sorry, excuse me",
+        "ru": "извините",
+        "audio": "audio/pl/reading/przepraszam.mp3"
+      },
+      {
+        "text": "trzy",
+        "ipa": "/tʂɨ/",
+        "soundRu": "тшы",
+        "en": "three",
+        "ru": "три",
+        "audio": "audio/pl/reading/trzy.mp3"
+      },
+      {
+        "text": "krzesło",
+        "ipa": "/ˈkʂɛswɔ/",
+        "soundRu": "кшэ́-су̯о",
+        "en": "chair",
+        "ru": "стул",
+        "audio": "audio/pl/reading/krzeslo.mp3"
+      },
+      {
+        "text": "przystanek",
+        "ipa": "/pʂɨˈstanɛk/",
+        "soundRu": "пшы-ста́-нэк",
+        "en": "bus or tram stop",
+        "ru": "остановка",
+        "audio": "audio/pl/reading/przystanek.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "audio": "audio/pl/reading/rule-rz-after-voiceless.mp3",
+    "say": "przepraszam | trzy | krzesło | przystanek",
+    "verified": false
+  },
+  {
+    "id": "rule-nasals",
+    "pattern": "ą / ę",
+    "title": "Nasal vowels",
+    "ipa": "/ɔ̃/ /ɛ̃/",
+    "rule": "{{ą|он}} и {{ę|эн}} звучат по-разному в зависимости от соседей. На конце слова {{ę|э}} — просто «э» ({{idę|и́-дэ|я иду}}), а {{ą|он}} — носовое «он» ({{są|сон|они есть}}). Перед {{b|б}}, {{p|п}} — «ом», «эм» ({{zęby|зэ́м-бы|зубы}}). Перед {{t|т}}, {{d|д}}, {{c|ц}}, {{cz|ч}}, {{k|к}}, {{g|г}} — «он», «эн» ({{kąt|конт|угол}}, {{ręka|рэ́н-ка|рука}}). Перед {{l|л}} и {{ł|у̯}} носового звука нет: {{wziął|взёу̯|он взял}}.",
+    "examples": [
+      {
+        "text": "idę",
+        "ipa": "/ˈidɛ/",
+        "soundRu": "и́-дэ",
+        "en": "I'm going",
+        "ru": "я иду",
+        "audio": "audio/pl/reading/ide.mp3"
+      },
+      {
+        "text": "zęby",
+        "ipa": "/ˈzɛmbɨ/",
+        "soundRu": "зэ́м-бы",
+        "en": "teeth",
+        "ru": "зубы",
+        "audio": "audio/pl/reading/zeby.mp3"
+      },
+      {
+        "text": "kąt",
+        "ipa": "/kɔnt/",
+        "soundRu": "конт",
+        "en": "corner, angle",
+        "ru": "угол",
+        "audio": "audio/pl/reading/kat.mp3"
+      },
+      {
+        "text": "ręka",
+        "ipa": "/ˈrɛŋka/",
+        "soundRu": "рэ́н-ка",
+        "en": "hand",
+        "ru": "рука",
+        "audio": "audio/pl/reading/reka.mp3"
+      },
+      {
+        "text": "wziął",
+        "ipa": "/vʑɔw/",
+        "soundRu": "взёу̯",
+        "en": "he took",
+        "ru": "он взял",
+        "audio": "audio/pl/reading/wzial.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "audio": "audio/pl/reading/rule-nasals.mp3",
+    "say": "idę | zęby | kąt | ręka | wziął",
+    "verified": false
+  },
+  {
+    "id": "rule-stress",
+    "title": "Stress: second-to-last syllable",
+    "rule": "Ударение почти всегда на предпоследнем слоге. Когда слово меняется, ударение «переезжает», чтобы остаться на предпоследнем: {{telefon|тэ-ле́-фон|телефон}} — {{telefonu|тэ-ле-фо́-ну|телефона}}.",
+    "examples": [
+      {
+        "text": "Warszawa",
+        "ipa": "/varˈʂava/",
+        "soundRu": "вар-ша́-ва",
+        "en": "Warsaw",
+        "ru": "Варшава",
+        "audio": "audio/pl/reading/warszawa.mp3"
+      },
+      {
+        "text": "telefon",
+        "ipa": "/tɛˈlɛfɔn/",
+        "soundRu": "тэ-ле́-фон",
+        "en": "phone",
+        "ru": "телефон",
+        "audio": "audio/pl/reading/telefon.mp3"
+      },
+      {
+        "text": "telefonu",
+        "ipa": "/tɛlɛˈfɔnu/",
+        "soundRu": "тэ-ле-фо́-ну",
+        "en": "of the phone",
+        "ru": "телефона",
+        "audio": "audio/pl/reading/telefonu.mp3"
+      },
+      {
+        "text": "przepraszam",
+        "ipa": "/pʂɛˈpraʂam/",
+        "soundRu": "пше-пра́-шам",
+        "en": "sorry, excuse me",
+        "ru": "извините",
+        "audio": "audio/pl/reading/przepraszam.mp3"
+      }
+    ],
+    "exceptions": [
+      "Слова на {{yka|ы-ка}} и {{ika|и-ка}} — ударение на третьем слоге с конца: {{muzyka|му́-зы-ка|музыка}}, {{matematyka|ма-тэ-ма́-ты-ка|математика}}, {{fizyka|фи́-зы-ка|физика}}. В разговоре часто говорят и с ударением на предпоследнем.",
+      "Прошедшее время «мы», «вы»: {{byliśmy|бы́-лись-мы|мы были}}, {{byliście|бы́-лись-че|вы были}} — по норме на третьем с конца, но в разговоре чаще на предпоследнем."
+    ],
+    "categories": [
+      "rules"
+    ],
+    "audio": "audio/pl/reading/rule-stress.mp3",
+    "say": "Warszawa | telefon | telefonu | przepraszam",
+    "verified": false
+  }
+]

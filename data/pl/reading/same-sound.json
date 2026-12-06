@@ -1,0 +1,244 @@
+[
+  {
+    "id": "same-o-u",
+    "pattern": "ó / u",
+    "title": "Ó = U",
+    "ipa": "/u/",
+    "soundEn": "'oo'",
+    "soundRu": "«у»",
+    "rule": "{{ó|у}} и {{u|у}} звучат одинаково. Как понять, что писать: если в другой форме слова на этом месте {{o|о}}, пишется {{ó|у}}: {{stół|стуу̯|стол}} — {{stoły|сто́-у̯ы|столы}}, {{róg|рук|угол}} — {{rogi|ро́-ги|углы}}. Ещё {{ó|у}} часто в окончании {{ów|уф}}: {{Kraków|кра́-куф|Краков}}.",
+    "examples": [
+      {
+        "text": "córka",
+        "ipa": "/ˈt͡surka/",
+        "soundRu": "цу́р-ка",
+        "en": "daughter",
+        "ru": "дочь",
+        "audio": "audio/pl/reading/corka.mp3"
+      },
+      {
+        "text": "ulica",
+        "ipa": "/uˈlit͡sa/",
+        "soundRu": "у-ли́-ца",
+        "en": "street",
+        "ru": "улица",
+        "audio": "audio/pl/reading/ulica.mp3"
+      },
+      {
+        "text": "mówić",
+        "ipa": "/ˈmuvit͡ɕ/",
+        "soundRu": "му́-вичь",
+        "en": "to speak",
+        "ru": "говорить",
+        "audio": "audio/pl/reading/mowic.mp3"
+      },
+      {
+        "text": "but",
+        "ipa": "/but/",
+        "soundRu": "бут",
+        "en": "shoe",
+        "ru": "ботинок",
+        "audio": "audio/pl/reading/but.mp3"
+      }
+    ],
+    "categories": [
+      "same-sound"
+    ],
+    "audio": "audio/pl/reading/same-o-u.mp3",
+    "say": "córka | ulica | mówić | but",
+    "verified": false
+  },
+  {
+    "id": "same-rz-z",
+    "pattern": "rz / ż",
+    "title": "RZ = Ż",
+    "ipa": "/ʐ/",
+    "soundEn": "'zh'",
+    "soundRu": "«ж»",
+    "rule": "{{rz|ж}} и {{ż|ж}} звучат одинаково. Подсказка для русских: часто {{rz|ж}} стоит там, где в русском «р»: {{rzeka|жэ́-ка|река}}, {{morze|мо́-жэ|море}}, {{przez|пшэс|через}}. А если в другой форме слова на этом месте {{g|г}}, {{z|з}}, {{s|с}} или {{h|х}}, пишется {{ż|ж}}: {{może|мо́-жэ|может}} — {{mogę|мо́-гэ|могу}}.",
+    "examples": [
+      {
+        "text": "rzecz",
+        "ipa": "/ʐɛt͡ʂ/",
+        "soundRu": "жэч",
+        "en": "thing",
+        "ru": "вещь",
+        "audio": "audio/pl/reading/rzecz.mp3"
+      },
+      {
+        "text": "żaba",
+        "ipa": "/ˈʐaba/",
+        "soundRu": "жа́-ба",
+        "en": "frog",
+        "ru": "лягушка",
+        "audio": "audio/pl/reading/zaba.mp3"
+      },
+      {
+        "text": "lekarz",
+        "ipa": "/ˈlɛkaʂ/",
+        "soundRu": "ле́-каш",
+        "en": "doctor",
+        "ru": "врач",
+        "audio": "audio/pl/reading/lekarz.mp3"
+      },
+      {
+        "text": "może",
+        "ipa": "/ˈmɔʐɛ/",
+        "soundRu": "мо́-жэ",
+        "en": "maybe",
+        "ru": "может быть",
+        "audio": "audio/pl/reading/moze.mp3"
+      }
+    ],
+    "categories": [
+      "same-sound"
+    ],
+    "audio": "audio/pl/reading/same-rz-z.mp3",
+    "say": "rzecz | żaba | lekarz | może",
+    "verified": false
+  },
+  {
+    "id": "same-ch-h",
+    "pattern": "ch / h",
+    "title": "CH = H",
+    "ipa": "/x/",
+    "soundEn": "'kh'",
+    "soundRu": "«х»",
+    "rule": "{{ch|х}} и {{h|х}} в обычной речи звучат одинаково. {{h|х}} чаще бывает в заимствованных словах: {{herbata|хэр-ба́-та|чай}}, {{hotel|хо́-тэл|гостиница}}.",
+    "examples": [
+      {
+        "text": "chleb",
+        "ipa": "/xlɛp/",
+        "soundRu": "хлеп",
+        "en": "bread",
+        "ru": "хлеб",
+        "audio": "audio/pl/reading/chleb.mp3"
+      },
+      {
+        "text": "herbata",
+        "ipa": "/xɛrˈbata/",
+        "soundRu": "хэр-ба́-та",
+        "en": "tea",
+        "ru": "чай",
+        "audio": "audio/pl/reading/herbata.mp3"
+      },
+      {
+        "text": "hotel",
+        "ipa": "/ˈxɔtɛl/",
+        "soundRu": "хо́-тэл",
+        "en": "hotel",
+        "ru": "гостиница",
+        "audio": "audio/pl/reading/hotel.mp3"
+      },
+      {
+        "text": "dach",
+        "ipa": "/dax/",
+        "soundRu": "дах",
+        "en": "roof",
+        "ru": "крыша",
+        "audio": "audio/pl/reading/dach.mp3"
+      }
+    ],
+    "categories": [
+      "same-sound"
+    ],
+    "audio": "audio/pl/reading/same-ch-h.mp3",
+    "say": "chleb | herbata | hotel | dach",
+    "verified": false
+  },
+  {
+    "id": "same-soft",
+    "pattern": "ć / ci / ś / si / ź / zi / ń / ni / dź / dzi",
+    "title": "Ć = CI, Ś = SI, Ź = ZI, Ń = NI, DŹ = DZI",
+    "rule": "Один и тот же мягкий звук пишется двумя способами: с чёрточкой ({{ć|чь}}, {{ś|сь}}, {{ź|зь}}, {{ń|нь}}, {{dź|джь}}) — перед согласной и на конце слова; через {{i|и}} ({{ci|ч}}, {{si|сь}}, {{zi|зь}}, {{ni|нь}}, {{dzi|дж}}) — перед гласной. Поэтому в одном слове написание меняется: {{koń|конь|конь}} — {{konie|ко́-нье|кони}}.",
+    "examples": [
+      {
+        "text": "koń",
+        "ipa": "/kɔɲ/",
+        "soundRu": "конь",
+        "en": "horse",
+        "ru": "конь",
+        "audio": "audio/pl/reading/kon.mp3"
+      },
+      {
+        "text": "konie",
+        "ipa": "/ˈkɔɲɛ/",
+        "soundRu": "ко́-нье",
+        "en": "horses",
+        "ru": "кони",
+        "audio": "audio/pl/reading/konie.mp3"
+      },
+      {
+        "text": "Kaśka",
+        "ipa": "/ˈkaɕka/",
+        "soundRu": "ка́сь-ка",
+        "en": "Kaśka (short for Katarzyna)",
+        "ru": "Каська (Катя)",
+        "audio": "audio/pl/reading/kaska.mp3"
+      },
+      {
+        "text": "Kasia",
+        "ipa": "/ˈkaɕa/",
+        "soundRu": "ка́-ся",
+        "en": "Kasia (short for Katarzyna)",
+        "ru": "Кася (Катя)",
+        "audio": "audio/pl/reading/kasia.mp3"
+      }
+    ],
+    "categories": [
+      "same-sound"
+    ],
+    "audio": "audio/pl/reading/same-soft.mp3",
+    "say": "koń | konie | Kaśka | Kasia",
+    "verified": false
+  },
+  {
+    "id": "same-y-i",
+    "pattern": "y / i",
+    "title": "Y and I: ы and и",
+    "ipa": "/ɨ/ /i/",
+    "soundEn": "'y' like the i in 'bit' but deeper; 'i' like 'ee'",
+    "soundRu": "«ы» и «и»",
+    "rule": "{{y|ы}} — это «ы», {{i|и}} — «и», и она смягчает согласную перед собой. Сравните: {{my|мы|мы}} и {{mi|ми|мне}}, {{być|бычь|быть}} и {{bić|бичь|бить}}.",
+    "examples": [
+      {
+        "text": "my",
+        "ipa": "/mɨ/",
+        "soundRu": "мы",
+        "en": "we",
+        "ru": "мы",
+        "audio": "audio/pl/reading/my.mp3"
+      },
+      {
+        "text": "mi",
+        "ipa": "/mi/",
+        "soundRu": "ми",
+        "en": "to me",
+        "ru": "мне",
+        "audio": "audio/pl/reading/mi.mp3"
+      },
+      {
+        "text": "syn",
+        "ipa": "/sɨn/",
+        "soundRu": "сын",
+        "en": "son",
+        "ru": "сын",
+        "audio": "audio/pl/reading/syn.mp3"
+      },
+      {
+        "text": "kino",
+        "ipa": "/ˈkinɔ/",
+        "soundRu": "ки́-но",
+        "en": "cinema",
+        "ru": "кино",
+        "audio": "audio/pl/reading/kino.mp3"
+      }
+    ],
+    "categories": [
+      "same-sound"
+    ],
+    "audio": "audio/pl/reading/same-y-i.mp3",
+    "say": "my | mi | syn | kino",
+    "verified": false
+  }
+]

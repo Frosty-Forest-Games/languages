@@ -1,0 +1,138 @@
+[
+  {
+    "id": "tw-clusters",
+    "title": "Many consonants in a row",
+    "rule": "В польском бывает много согласных подряд. Не вставляйте между ними гласных: читайте слитно и разбирайте слово по сочетаниям букв. {{drzwi|джви|дверь}}: {{drz|дж}} сливается в одно «дж». {{pszczoła|пшчо́-у̯а|пчела}}: {{p|п}} + {{sz|ш}} + {{cz|ч}}.",
+    "examples": [
+      {
+        "text": "drzwi",
+        "ipa": "/d͡ʐvi/",
+        "soundRu": "джви",
+        "en": "door",
+        "ru": "дверь",
+        "audio": "audio/pl/reading/drzwi.mp3"
+      },
+      {
+        "text": "chrzan",
+        "ipa": "/xʂan/",
+        "soundRu": "хшан",
+        "en": "horseradish",
+        "ru": "хрен",
+        "audio": "audio/pl/reading/chrzan.mp3"
+      },
+      {
+        "text": "pszczoła",
+        "ipa": "/ˈpʂt͡ʂɔwa/",
+        "soundRu": "пшчо́-у̯а",
+        "en": "bee",
+        "ru": "пчела",
+        "audio": "audio/pl/reading/pszczola.mp3"
+      },
+      {
+        "text": "źdźbło",
+        "ipa": "/ʑd͡ʑbwɔ/",
+        "soundRu": "зьджьбу̯о",
+        "en": "a blade of grass",
+        "ru": "травинка",
+        "audio": "audio/pl/reading/zdzblo.mp3"
+      }
+    ],
+    "categories": [
+      "tongue-twisters"
+    ],
+    "audio": "audio/pl/reading/tw-clusters.mp3",
+    "say": "drzwi | chrzan | pszczoła | źdźbło",
+    "verified": false
+  },
+  {
+    "id": "tw-chrzaszcz",
+    "title": "The beetle in the reeds",
+    "rule": "Самая известная польская скороговорка: «в Щебжешине жук жужжит в камыше». Сначала прочитайте слова по одному, потом всю фразу.",
+    "examples": [
+      {
+        "text": "chrząszcz",
+        "ipa": "/xʂɔ̃ʂt͡ʂ/",
+        "soundRu": "хшоншч",
+        "en": "beetle",
+        "ru": "жук",
+        "audio": "audio/pl/reading/chrzaszcz.mp3"
+      },
+      {
+        "text": "Szczebrzeszyn",
+        "ipa": "/ʂt͡ʂɛˈbʐɛʂɨn/",
+        "soundRu": "шчэ-бжэ́-шын",
+        "en": "Szczebrzeszyn (a town)",
+        "ru": "Щебжешин (город)",
+        "audio": "audio/pl/reading/szczebrzeszyn.mp3"
+      },
+      {
+        "text": "brzmi",
+        "ipa": "/bʐmi/",
+        "soundRu": "бжми",
+        "en": "sounds, buzzes",
+        "ru": "звучит",
+        "audio": "audio/pl/reading/brzmi.mp3"
+      },
+      {
+        "text": "w trzcinie",
+        "ipa": "/ftʂt͡ɕiɲɛ/",
+        "soundRu": "фтшчи́-нье",
+        "en": "in the reeds",
+        "ru": "в камыше",
+        "audio": "audio/pl/reading/w-trzcinie.mp3"
+      },
+      {
+        "text": "W Szczebrzeszynie chrząszcz brzmi w trzcinie",
+        "ipa": "/fʂt͡ʂɛbʐɛˈʂɨɲɛ xʂɔ̃ʂt͡ʂ bʐmi ftʂt͡ɕiɲɛ/",
+        "soundRu": "фшчэ-бжэ-шы́-нье хшоншч бжми фтшчи́-нье",
+        "en": "In Szczebrzeszyn a beetle buzzes in the reeds",
+        "ru": "В Щебжешине жук жужжит в камыше",
+        "audio": "audio/pl/reading/w-szczebrzeszynie-chrzaszcz-brzmi-w-trzcinie.mp3"
+      }
+    ],
+    "categories": [
+      "tongue-twisters"
+    ],
+    "audio": "audio/pl/reading/tw-chrzaszcz.mp3",
+    "say": "chrząszcz | Szczebrzeszyn | brzmi | w trzcinie | W Szczebrzeszynie chrząszcz brzmi w trzcinie",
+    "verified": false
+  },
+  {
+    "id": "tw-brzeczyszczykiewicz",
+    "title": "A famous name",
+    "rule": "Имя из польской комедии 1970 года «Как я развязал Вторую мировую войну». Герой называет его на допросе, и немецкий офицер не может его записать. Поляки до сих пор проверяют им друг друга: сможете прочитать?",
+    "examples": [
+      {
+        "text": "Grzegorz",
+        "ipa": "/ˈɡʐɛɡɔʂ/",
+        "soundRu": "гжэ́-гош",
+        "en": "Gregory",
+        "ru": "Григорий",
+        "audio": "audio/pl/reading/grzegorz.mp3"
+      },
+      {
+        "text": "Brzęczyszczykiewicz",
+        "ipa": "/bʐɛ̃t͡ʂɨʂt͡ʂɨˈkjɛvit͡ʂ/",
+        "soundRu": "бжэн-чыш-чы-ке́-вич",
+        "en": "Brzęczyszczykiewicz (a surname)",
+        "ru": "Бженчишчикевич (фамилия)",
+        "audio": "audio/pl/reading/brzeczyszczykiewicz.mp3"
+      },
+      {
+        "text": "Chrząszczyżewoszyce",
+        "ipa": "/xʂɔ̃ʂt͡ʂɨʐɛvɔˈʂɨt͡sɛ/",
+        "soundRu": "хшон-шчы-жэ-во-шы́-цэ",
+        "en": "Chrząszczyżewoszyce (his village)",
+        "ru": "Хшоншчижевошице (его деревня)",
+        "audio": "audio/pl/reading/chrzaszczyzewoszyce.mp3"
+      }
+    ],
+    "categories": [
+      "tongue-twisters"
+    ],
+    "audio": "audio/pl/reading/tw-brzeczyszczykiewicz.mp3",
+    "say": "Grzegorz | Brzęczyszczykiewicz | Chrząszczyżewoszyce",
+    "verified": false,
+    "doubt": "Проверить, что это именно из фильма «{{Jak rozpętałem drugą wojnę światową|як рос-пэн-та́-у̯эм дру́-гон вой-нэ сьфья-то́-вон|как я развязал Вторую мировую войну}}» (1970)."
+  }
+]
