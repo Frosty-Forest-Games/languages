@@ -210,8 +210,9 @@ function readingFull(card: ReadingCard, ctx: CardCtx): HTMLElement {
       'Examples',
       h('ul', { class: 'examples reading-examples' }, card.examples.map((e) => {
         const r = resolveExample(e, main);
-        const variantRows = shown.length > 1 && e.variants
-          ? shown.filter((v) => v !== main).map((v) => ({ v, r: resolveExample(e, v) })).filter((x) => x.r.ipa !== r.ipa)
+        // Every other selected variant gets a row when it sounds different or has its own recording.
+        const variantRows = shown.length > 1
+          ? shown.filter((v) => v !== main).map((v) => ({ v, r: resolveExample(e, v) })).filter((x) => x.r.ipa !== r.ipa || (x.r.audio && x.r.audio !== r.audio))
           : [];
         return h(
           'li',

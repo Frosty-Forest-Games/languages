@@ -18,6 +18,7 @@ export type QuizType =
   | 'word-sound'
   | 'pattern-word'
   | 'listen-spelling'
+  | 'reading-variant'
   | 'definition-word'
   | 'word-definition';
 
@@ -33,6 +34,7 @@ export const QUIZ_TYPES: Record<QuizType, { label: string; kind: Card['kind']; v
   'word-sound': { label: 'Word → pick the pronunciation', kind: 'reading' },
   'pattern-word': { label: 'Sound → pick the word that has it', kind: 'reading' },
   'listen-spelling': { label: '🔊 Listen → pick the spelling', kind: 'reading' },
+  'reading-variant': { label: '🌎 🔊 Reading: "Which variant is this?"', kind: 'reading', variantsOnly: true },
   'definition-word': { label: 'Definition → pick the word', kind: 'english' },
   'word-definition': { label: 'Word → pick the definition', kind: 'english' },
 };
@@ -286,6 +288,28 @@ function readingQuestion(card: ReadingCard, type: QuizType, env: QuizEnv): Quest
         return e.length ? exampleOption(pick(e, env.rng)) : undefined;
       }, ex.text);
       return build(card, type, { kind: 'audio', src, hint: 'Which word do you hear?' }, exampleOption(ex), wrong, env);
+    }
+    case 'reading-variant': {
+      // An example word in one selected variant's voice; prefer words that sound different by variant.
+      if (!env.variants || env.variants.show.length < 2) return null;
+      const show = env.variants.show;
+      const voiced = (e: ReadingExample) => show.filter((v) => env.audio(resolveExample(e, v).audio));
+      const usable = card.examples.filter((e) => voiced(e).length >= 2);
+      if (!usable.length) return null;
+      const differing = usable.filter((e) => e.variants && Object.keys(e.variants).some((v) => show.includes(v)));
+      const e = pick(differing.length ? differing : usable, env.rng);
+      const v = pick(voiced(e), env.rng);
+      const own = resolveExample(e, v);
+      const label = (code: string) => `${env.variantInfo[code].flag} ${env.variantInfo[code].name}`;
+      const wrong = shuffle(show.filter((x) => x !== v), env.rng).slice(0, 3).map((x) => ({ label: label(x) }));
+      return build(
+        card,
+        type,
+        { kind: 'audio', src: env.audio(own.audio)!, hint: `Which variant is this? (${e.text})` },
+        { label: label(v), reveal: `${own.ipa} · ${own.soundRu}` },
+        wrong,
+        env,
+      );
     }
     default:
       return null;
