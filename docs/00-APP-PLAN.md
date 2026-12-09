@@ -567,10 +567,10 @@ language can use it from its config:
 - Languages without variants just skip all of this
 - **Checked in Phase 11:** the code only uses the config (`variants`, `defaultVariants`,
   `audioStandard`, `audioVariants`); nothing is tied to Spanish except the Spanish number builder.
+  A new language with variants needs only its config and data.
 - **Partial variants (decided in Phase 12):** a variant with `"partial": true` (Western Armenian)
   appears only on cards that have data for it, and can't be the main variant. `audioReplace` in a
   config fixes the audio text only (Armenian: և → եւ, no ՞ at the end of a word).
-  A new language with variants needs only its config and data.
 
 ## 13. 🔗 Sister languages (Swedish, Norwegian, Danish)
 
