@@ -1,0 +1,112 @@
+# 🇩🇰 Danish: Content Specification
+
+> Read `00-APP-PLAN.md` first. This file covers only what is specific to Danish.
+> See also the **🔗 Sister languages** feature (master plan §13): Swedish and Norwegian equivalents.
+> **Written Danish is close to Norwegian Bokmål, but spoken Danish is very different.** It's
+> famous for being hard to pronounce, so the Reading section is especially important.
+
+**Sections:** 🗣 Reading · 📖 Words · 💬 Phrases
+**Card fields:** the standard card (master plan §4.1). **Nouns show en / et**, the definite form
+and the plural (for example "en bil, bilen, biler"). `context` is in Russian.
+**Stød:** add a field `stod: true` to words with stød (see below), and mark it with ˀ in the sound-alikes.
+
+Variant: standard Copenhagen Danish (rigsdansk).
+
+---
+
+## 1. Pronunciation conventions
+
+| Spelling | IPA | EN | RU |
+|---|---|---|---|
+| æ | ɛ / æ | e / a (cat) | э |
+| ø | ø / œ | "e" with rounded lips | ё (без «й») |
+| å | ɔ | aw | о (открытое) |
+| y | y | rounded "ee" | ю (без «й») |
+| **soft d** (after a vowel: mad, gade, rød) | ð̞ | a very soft "th" (this), almost an "l" | очень мягкое «д», почти «л» (язык между зубами) |
+| d silent after l, n, r (holde, kende, bord) | | silent | не читается |
+| g after a vowel (dag, bog, mig) | j / w / silent | y / w / silent | й / у / не читается |
+| v after a vowel (hav, sove) | w | w | у |
+| r after a vowel / at the end | ɐ̯ | swallowed, colors the vowel | почти не слышно, меняет гласную |
+| r at the start | ʁ | throaty r | гортанное р |
+| hv-, hj- | v / j | v / y (h silent) | в / й (h не читается) |
+| -er at the end | ɐ | ah | а (лёгкое) |
+| -ig at the end | i | ee | и (g не читается) |
+| **stød** | ˀ | a brief "catch" in the throat, like the stop in "uh-oh" | гортанная «запинка» (как пауза в англ. «uh-oh») |
+
+**Stød** is a creaky throat catch that changes meaning: hun (she) vs hund (dog, with stød),
+mand (man, with stød) vs man (one / you). Write it with ˀ: `hunˀ`, «хунˀ».
+
+---
+
+## 2. 🗣 Reading section
+1. **æ · ø · å**, and Danish's many vowel sounds (Danish has around 20 distinct vowel qualities)
+2. **The soft d** (mad, gade, rødgrød med fløde: the famous test phrase)
+3. **Silent letters:** d after l, n, r; h in hv / hj; final e reduced; g in -ig
+4. **g and v after vowels** turn into "y / w" sounds or disappear (dag, bog, pige, hav, sove)
+5. **The R:** throaty at the start, vanishing after vowels (and how it changes the vowel)
+6. **Stød:** what it is, with minimal pairs (hun / hund, man / mand, læser / læser)
+7. **Swallowed endings in real speech:** why "hvad siger du?" sounds like "va' si' du?"
+8. **Written vs spoken:** an "Expect this" deck of common words that sound very different from
+   their spelling (meget, tage, mig, sige, have, København)
+
+---
+
+## 3. Words: Danish specifics
+
+### Learn First sub-decks
+1. **Politeness and basics:** hej, hej hej / farvel, godmorgen, tak (and mange tak / tusind
+   tak), ja, nej, okay, and:
+   - **jo:** "yes" to a negative question
+   - **undskyld:** excuse me (attention, getting past) and sorry; also "undskyld?" = pardon?
+   - **pardon:** excuse me (getting past)
+   - **værsgo:** here you are / help yourself / you're welcome
+   - **There's no common "please" word** ("vær så venlig" is rare and formal). Danes use
+     "tak" and "kan jeg få…?". Explain this.
+   - **tak for mad**: after a meal. **tak for sidst**: "thanks for last time".
+   - **du** is used with almost everyone
+2. **Signs:** indgang, udgang, nødudgang, åben, lukket, skub, træk, toilet, herrer / damer,
+   apotek, kasse, station, spor, stoppested, adgang forbudt, forbudt, rygning forbudt, pas på,
+   tilbud, udsalg
+3. **Directions:** venstre, højre, ligeud, tilbage, her, der, op, ned, tæt på, langt væk
+4. **Question words and little words:** hvad, hvor, hvornår, hvor meget, hvem, hvorfor, det her, det der, jeg, du, og, men, ikke
+5. **Essential verbs and needs:** jeg vil gerne have (polite), kan jeg få…, jeg har, jeg har brug
+   for, jeg forstår (ikke), tale, betale, kan, plus vand, penge, kort (nearly cashless),
+   kontanter, regningen
+
+### Numbers: rule cards (a fun and famous trap)
+- **Units before tens:** enogtyve (21), like German
+- **The tens from 50 to 90 count in twenties**, with old fractions:
+  - 50 = **halvtreds** (from "half-third times twenty" = 2.5 × 20)
+  - 60 = **tres** (3 × 20)
+  - 70 = **halvfjerds** (3.5 × 20)
+  - 80 = **firs** (4 × 20)
+  - 90 = **halvfems** (4.5 × 20)
+- Rule cards explain the logic and drill it (for example 73 = treoghalvfjerds). Add a number
+  practice mode focused on 50–99.
+- Prices in kroner (kr); decimal comma
+
+### Time: notes
+- **"halv tre" = 2:30**; kvart over / kvart i
+
+### Grammar notes
+- en / et; definite suffix (bilen, huset), but before an adjective: den store bil
+- Verbs don't change with the person
+
+### 🎭 Culture
+Hygge, smørrebrød, Sankt Hans, julefrokost, Janteloven, cykelkultur, Fastelavn. Food:
+smørrebrød, frikadeller, flæskesteg, wienerbrød, rugbrød, æbleskiver, rødgrød med fløde…
+
+---
+
+## 4. Phrases: Learn First examples
+- Hej / Hi · Tak / Thanks · Jeg forstår ikke / I don't understand
+- Hvad koster det? / How much is it?
+- Kan jeg få regningen? / Can I have the bill?
+- Hvor er…? / Where is…?
+- Taler du engelsk / russisk?
+- Hjælp!, Kan jeg betale med kort?, Langsommere, tak, Kan du gentage det?
+
+## 5. Audio
+Azure da-DK. **Danish TTS must be checked especially carefully** (soft d, stød, swallowed
+consonants). Run the voice test (see `05b-spanish-audio.md`) on: mad, rødgrød med fløde, hun /
+hund, man / mand, meget, København, halvfjerds. Human recordings are most valuable here.

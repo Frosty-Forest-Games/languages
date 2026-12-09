@@ -1,4 +1,4 @@
-# Project: Language Learning App (Georgian, Polish, French, Spanish, English)
+# Project: Language Learning App (Georgian, Polish, French, Spanish, English, and more: see docs/00-APP-PLAN.md)
 
 ## The owner
 - Not a programmer. Explain every step he must do himself in plain, numbered steps,

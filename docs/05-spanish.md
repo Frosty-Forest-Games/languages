@@ -130,7 +130,7 @@ A word that is the same everywhere but pronounced differently:
     "es":  { "ipa": "/la ˈka.ʝe/",  "soundEn": "lah KAH-yeh",  "soundRu": "ла ка́-йе" },
     "mx":  { "ipa": "/la ˈka.ʝe/",  "soundEn": "lah KAH-yeh",  "soundRu": "ла ка́-йе" },
     "car": { "ipa": "/la ˈka.ʝe/",  "soundEn": "lah KAH-yeh",  "soundRu": "ла ка́-йе" },
-    "and": { "ipa": "/la ˈka.ʝe/",  "soundEn": "lah KAH-yeh",  "soundRu": "ла ка́-йе", "notes": "В горах Боливии, Перу и в Парагвае ll ещё отличают от y: «ка́-лье»." },
+    "and": { "ipa": "/la ˈka.ʝe/",  "soundEn": "lah KAH-yeh",  "soundRu": "ла ка́-йе", "notes": "В части Анд (Боливия, Парагвай, горы Перу) ll ещё отличают от y: «ка́-лье»." },
     "rio": { "ipa": "/la ˈka.ʃe/",  "soundEn": "lah KAH-sheh", "soundRu": "ла ка́-ше" },
     "cl":  { "ipa": "/la ˈka.ʝe/",  "soundEn": "lah KAH-yeh",  "soundRu": "ла ка́-йе" }
   },
@@ -189,6 +189,9 @@ lives outside the app; a native speaker should still check the cards). The rules
   (written х in Russian, h in English). 🌴 and 🇨🇱: s at the end of a syllable = [h] "х", and the k of
   x before it drops (extranjero → эх-тран-хэ́-ро). 🌴 only: -ado → -ao (cansado → кан-са́-о). 🏔 uses the
   Bogotá sound (yeísmo, like the Colombian voice); the Andean ll "ль" is mentioned in notes only.
+  (Confirmed by the owner, December 2026: most Andean speakers, in Bogotá, Lima, Quito and on the
+  coast, say ll like y; ʎ "ль" survives only in parts of the Bolivian and Peruvian highlands and in
+  Paraguay, so "й" is the more useful reading for a learner.)
   Caribbean l for r is shown only on the comparison card (fixed readings), not on ordinary cards.
 - **Russian:** e = э after hard consonants (дэ, тэ, сэ), but ле, че, ше, йе; ñ and i/u-glides use ь +
   я, е, о, ю (нья, ньо, бье́н, мьо́н, сью); ll/y + a, u = я, ю (я́-бэ, ю́-бья); l before a consonant or at
@@ -203,10 +206,11 @@ lives outside the app; a native speaker should still check the cards). The rules
   to one variant (then that variant's reading, e.g. {{zumo|θу́-мо|сок}}).
 - **Card data:** when the word is the same everywhere, the card has the shared `text` and the reading
   most variants share; `variants` holds only the readings that differ. When the word differs, every
-  variant has its own `text` and reading. Every card has audio for all six variants (or its
-  `onlyIn` variants). Word-by-word lists (`breakdown`) are per variant where the reading differs.
-- **Reading examples** have the shared reading plus the variants that sound different, and audio in
-  every variant. Examples that exist in one variant only (Chilean "¿cómo estái?") carry only that
+  variant has its own `text` and reading. Every card had audio for all six variants (or its
+  `onlyIn` variants) until Phase 10b, which moved Spanish to one standard voice (see
+  `05b-spanish-audio.md`). Word-by-word lists (`breakdown`) are per variant where the reading differs.
+- **Reading examples** have the shared reading plus the variants that sound different (audio: see
+  `05b-spanish-audio.md`). Examples that exist in one variant only (Chilean "¿cómo estái?") carry only that
   variant's audio.
 - **Numbers:** the Number practice builder makes every number in all six variants; money is per
   variant: 🇪🇸 euros and céntimos, decimal comma (dos euros con cincuenta, 2,50 €); 🇲🇽 🌴 pesos and
@@ -348,21 +352,17 @@ Mark the register carefully (friendly / rude / vulgar) in `context`.
 
 ## 8. Audio
 
-- Generate audio **for each variant** with a matching Azure voice: es-ES (🇪🇸), es-MX (🇲🇽),
-  es-CU / es-PR / es-DO (🌴), es-CO or es-PE (🏔), es-AR / es-UY (🧉), es-CL (🇨🇱). Check Azure's
-  current voice list and pick the closest available voice for each variant.
-- File naming: `<id>.<variant>.mp3` (for example `bus.mx.mp3`).
-- For `onlyIn` cards, generate only those variants.
-- Text-to-speech may not fully capture regional features (sheísmo, aspirated s). The
-  Reading section's comparison deck is the most important place to get them right, so that's
-  where human recordings are most worth swapping in.
+**See `05b-spanish-audio.md`.** It replaces this section and covers the diagnosis of the
+"all variants sound the same" problem, the single-voice start, voice testing, and the phased
+rollout of variant audio.
 
 ---
 
 ## 9. Build steps for Spanish
 
 - [x] The variant settings, the comparison card layout, the `variants` data format with
-  fallback, the variant quiz types (also for reading examples)
+  fallback, the variant quiz types (also for reading examples; "Which variant is this?" is switched
+  off until variant audio returns)
 - [x] Reading section, including the variant comparison deck
 - [x] Learn First words and phrases
 - [x] Numbers and Time

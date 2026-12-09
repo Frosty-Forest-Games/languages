@@ -1,0 +1,110 @@
+# 🇸🇪 Swedish: Content Specification
+
+> Read `00-APP-PLAN.md` first. This file covers only what is specific to Swedish.
+> Swedish, Norwegian and Danish are closely related. See the **🔗 Sister languages** feature
+> (master plan §13), which links the same word across the three.
+
+**Sections:** 🗣 Reading · 📖 Words · 💬 Phrases
+**Card fields:** the standard card (master plan §4.1). **Nouns show en / ett**, the definite form
+and the plural (for example "en bil, bilen, bilar"). `context` is in Russian.
+**Pitch accent:** add a field `accent: 1 | 2` to words where it matters. See below.
+
+Variant: standard Central Swedish (Stockholm). Finland-Swedish and southern (Skåne)
+pronunciation get notes only.
+
+---
+
+## 1. Pronunciation conventions
+
+| Spelling | IPA | EN | RU |
+|---|---|---|---|
+| å | oː / ɔ | oh / o | о |
+| ä | ɛː / ɛ | e (bed) | э |
+| ö | øː / œ | "e" with rounded lips | ё (без «й») |
+| u | ʉː / ɵ | a unique sound: "ee" with tight rounded lips | ю (очень округлённое) |
+| o | uː (often) / ɔ | oo / o | у (часто) / о |
+| y | yː / ʏ | rounded "ee" | ю (без «й») |
+| **sj-sound:** sj, skj, stj, sk + soft vowel, -tion, sh in loanwords | ɧ | a breathy "hw-sh", unique to Swedish | хш (средний звук, «выдох со свистом») |
+| **tj-sound:** tj, kj, k + soft vowel (e, i, y, ä, ö) | ɕ | soft sh | щь (мягкое) |
+| g + soft vowel; dj, gj, hj, lj at the start | j | y | й |
+| rs | ʂ | sh | ш |
+| rt / rd / rn / rl | ʈ ɖ ɳ ɭ | t / d / n / l, tongue curled back | т / д / н / л (ретрофлексные) |
+| long vowel vs short | ː | written CAPS + doubled letter, e.g. "VAAH-ken" | долгую гласную удвоить: «ваа́-кен» |
+
+**Soft vowels** = e, i, y, ä, ö. **Hard vowels** = a, o, u, å. The soft/hard rule decides how k, g, sk are read.
+
+**Pitch accent (the "Swedish melody"):** some word pairs differ only in tone. For example,
+anden (accent 1, "the duck") vs anden (accent 2, "the spirit"), and tomten (the plot / Santa).
+Mark accent 2 words with ♪ in `soundEn` / `soundRu`, and explain it in the Reading section.
+
+---
+
+## 2. 🗣 Reading section
+1. **å · ä · ö**, and u / y / o (the tricky Swedish vowels)
+2. **Hard vs soft vowels:** the master rule for k, g, sk
+3. **The sj-sound** (sju, skjorta, stjärna, sked, station)
+4. **The tj-sound** (tjugo, kjol, kök, kyrka)
+5. **g / k before soft vowels** (göra, ge, köpa, kille vs kallt)
+6. **Silent letters at the start:** dj, gj, hj, lj → j (djur, gjorde, hjälp, ljus)
+7. **Retroflex combinations:** rs, rt, rd, rn, rl (Lars, kort, bord, barn)
+8. **Long vs short vowels:** a single consonant after the vowel = long; a double consonant = short (tak / tack, vit / vitt)
+9. **Pitch accent:** accent 1 vs accent 2, with minimal pairs
+10. **Common irregular words:** och ("ok"), det ("de"), jag ("ya"), mig / dig / sig ("may / day / say"), de / dem ("dom")
+
+---
+
+## 3. Words: Swedish specifics
+
+### Learn First sub-decks
+1. **Politeness and basics:** hej, hej hej, hejdå, god morgon, tack (and tack så mycket),
+   ja, nej, okej, and:
+   - **jo:** "yes" in answer to a negative question ("Kommer du inte?" – "Jo!"). Explain it.
+   - **ursäkta:** excuse me (attention, getting past)
+   - **förlåt:** sorry, a real apology; also "förlåt?" = pardon?
+   - **varsågod:** here you are / please help yourself / you're welcome
+   - **There's no real "please" word.** Swedes use tack, "skulle jag kunna…", and kan du…?
+     Explain this.
+   - **du** is used with almost everyone, including strangers and bosses. "Ni" as a polite
+     singular is rare.
+2. **Signs:** ingång, utgång, nödutgång, öppet, stängt, tryck, dra, toalett / WC, herrar /
+   damer, apotek, kassa, station, spår, hållplats, infart / utfart, förbjudet, rökning förbjuden,
+   varning, rea, nummerlapp (the queue ticket system)
+3. **Directions:** vänster, höger, rakt fram, tillbaka, här, där, upp, ner, nära, långt
+4. **Question words and little words:** vad, var, när, hur mycket, vem, varför, det här, det där,
+   jag, du, och, men, inte
+5. **Essential verbs and needs:** jag vill ha, jag skulle vilja ha (polite), jag har, jag behöver,
+   jag förstår (inte), prata, betala, kan, plus vatten, pengar, kort (Sweden is nearly cashless),
+   kontanter, notan
+
+### Numbers: rule cards
+- Regular: tjugoett, trettiotvå… (tens before units, unlike German)
+- Pronunciation shortcuts: tjugo → "shoo-goo", trettio → "TRET-tee", fyrtio → "FUR-tee", sju ("hwoo" with the sj-sound)
+- en / ett for "one" (depends on the noun)
+- Decimal comma; prices in kronor ("kr"), with spaces in thousands (1 000)
+
+### Time: notes
+- **"halv tre" = 2:30**, like German and Dutch
+- kvart över / kvart i; week numbers ("vecka 32") are used constantly
+
+### Grammar notes
+- en / ett; the definite article is a suffix (bil → bilen); plurals in five groups
+- Verbs don't change with the person (jag är, du är, hon är), which is easy
+
+### 🎭 Culture
+Fika, lagom, allemansrätten, midsommar, Lucia, kräftskiva, fredagsmys, Systembolaget. Food:
+köttbullar, kanelbulle, sill, smörgåstårta, knäckebröd, surströmming, semla…
+
+---
+
+## 4. Phrases: Learn First examples
+- Hej / Hi · Tack / Thanks · Jag förstår inte / I don't understand
+- Vad kostar det? / How much is it?
+- Kan jag få notan? / Can I have the bill?
+- Var ligger…? / Var är…? / Where is…?
+- Pratar du engelska / ryska?
+- Hjälp!, Kan jag betala med kort?, Långsammare, tack, Kan du upprepa?
+
+## 5. Audio
+Azure sv-SE. Verify with the voice test (see `05b-spanish-audio.md`) that the sj-sound, the
+retroflexes and the pitch accent come through. Test words: sju, sjuksköterska, tjugo, barn,
+anden / anden.

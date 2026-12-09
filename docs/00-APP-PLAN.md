@@ -1,14 +1,15 @@
 # Language Learning App: Master Plan
 
 > **For Claude Code:** This is the master specification for a flash-card app that teaches
-> **five languages: Georgian, Polish, French, Spanish and English.** Read this file first. Each language's
-> content is specified in its own file:
+> **many languages** (13 so far). Read this file first. Each language's content is specified
+> in its own file:
 >
-> - `01-georgian.md`
-> - `02-polish.md`
-> - `03-french.md`
-> - `04-english.md`
-> - `05-spanish.md` (has 6 regional variants, with its own variant settings)
+> - `01-georgian.md` · `02-polish.md` · `03-french.md` · `04-english.md`
+> - `05-spanish.md` (6 regional variants) + **`05b-spanish-audio.md` (audio fix and phased audio plan: applies to ALL languages)**
+> - `06-german.md` · `07-dutch.md` · `08-portuguese.md` · `09-swedish.md` · `10-norwegian.md`
+>   · `11-danish.md` · `12-turkish.md` · `13-armenian.md`
+>
+> Work on **one language file at a time**. Don't load all of them at once.
 >
 > The owner is not a programmer. Make sensible technical decisions yourself and explain anything
 > he needs to do in plain, step-by-step language. Build in the phases at the end of this file,
@@ -18,7 +19,7 @@
 
 ## 1. Overview
 
-One app with five languages. The owner is a Russian speaker who is fluent in English.
+One app with many languages. The owner is a Russian speaker who is fluent in English.
 
 | Language | Goal | Sections |
 |---|---|---|
@@ -26,11 +27,23 @@ One app with five languages. The owner is a Russian speaker who is fluent in Eng
 | 🇵🇱 Polish | learn from zero, survival first | **Reading** · Words · Phrases |
 | 🇫🇷 French | learn from zero, survival first | **Reading** · Words · Phrases |
 | 🇪🇸 Spanish | learn from zero, survival first; **6 regional variants** (user picks which to show) | **Reading** · Words · Phrases |
+| 🇩🇪 German | from zero (🇦🇹 / 🇨🇭 notes) | **Reading** · Words · Phrases |
+| 🇳🇱 Dutch | from zero; 2 variants (🇳🇱 / 🇧🇪) | **Reading** · Words · Phrases |
+| 🇵🇹 Portuguese | from zero; 2 variants (🇧🇷 / 🇵🇹) | **Reading** · Words · Phrases |
+| 🇸🇪 Swedish | from zero | **Reading** · Words · Phrases |
+| 🇳🇴 Norwegian | from zero (Bokmål, Eastern pronunciation) | **Reading** · Words · Phrases |
+| 🇩🇰 Danish | from zero | **Reading** · Words · Phrases |
+| 🇹🇷 Turkish | from zero | **Reading** · Words · Phrases |
+| 🇦🇲 Armenian | from zero; 2 variants (Eastern / Western); own alphabet | **Letters** · Words · Phrases |
 | 🇬🇧 English | already fluent; grow vocabulary with rare, specific words and idioms | Words · Phrases |
 
 - **Three study modes** everywhere: Learn, Test, Quiz (§6)
 - **Archive:** a "📦 Archive" button takes a card out of rotation. Archived cards can be restored (§6).
 - **Audio** on every card (§8)
+- **Letters or Reading:** a language with its own alphabet (Georgian, Armenian) gets a **Letters**
+  section. A language written in Latin letters gets **Reading**: its special letters (Swedish å,
+  Norwegian ø, Turkish ı, German ü…) are reading cards there, next to letter combinations such as
+  Polish cz or French ou, each with its sound explained.
 - **Interface language:** English
 - No accounts, no server. Everything is stored on the device.
 
@@ -42,11 +55,11 @@ One app with five languages. The owner is a Russian speaker who is fluent in Eng
 - Suggested stack: **Vite + TypeScript**. Plain DOM or a light framework is fine; keep it simple.
 - **Mobile-first** layout. The phone is the main device, but it should also work on desktop.
 - All content lives in **JSON data files**, one folder per language: `data/ka/`, `data/pl/`,
-  `data/fr/`, `data/es/`, `data/en/`. Inside each folder, use one file per category/deck. Content must be
+  `data/fr/`, `data/es/`, `data/en/`, and so on (ISO codes: de, nl, pt, sv, nb, da, tr, hy). Inside each folder, use one file per category/deck. Content must be
   addable without touching code.
 - **Language config:** one config file per language that defines which sections it has, its
   categories (with icons and order), which card fields it uses, and its audio voices. Adding a
-  fifth language later should mostly mean adding a config file and data.
+  new language later should mostly mean adding a config file and data.
 - Archive and settings are saved with **localStorage**, separately for each language.
 - Hosting: **GitHub Pages** with a GitHub Actions deploy, so the owner can open it on his phone.
 - **Fonts:** bundle them locally so they work offline. Georgian needs fonts that cover the
@@ -61,7 +74,7 @@ One app with five languages. The owner is a Russian speaker who is fluent in Eng
 
 ```
 Top bar:   [🇬🇪 Georgian ▾]                         [⚙️]
-           ↑ language switcher. Tap it to pick 🇬🇪 🇵🇱 🇫🇷 🇪🇸 🇬🇧.
+           ↑ language switcher. It shows only the user's **active languages**.
              The app remembers the last language used.
 
 Content:   the current tab
@@ -73,6 +86,12 @@ Bottom tab bar (changes per language):
   🇪🇸  🗣 Reading | 📖 Words | 💬 Phrases | 📦 Archive   (+ 🌎 variant picker)
   🇬🇧              📖 Words | 💬 Phrases | 📦 Archive
 ```
+
+### Language picker (many languages)
+- **Settings → My languages:** a list of all languages with on/off switches and drag-to-reorder.
+  Only active languages appear in the switcher, so the user studying 3 languages sees just 3.
+- The switcher opens as a compact sheet: a flag + name grid, with active languages first.
+- Each language's data and audio load only when that language is opened.
 
 ### Words / Phrases tab layout (Georgian, Polish, French)
 
@@ -177,7 +196,7 @@ Follow it consistently on every card.
 
 ---
 
-## 5. "Learn First": the strict rule (Georgian, Polish, French, Spanish)
+## 5. "Learn First": the strict rule (all languages except English)
 
 Only words and phrases a newcomer needs **in their first days in the country**: reading signs,
 finding their way, being polite, and basic survival. Test each one: *"Would a tourist be stuck or
@@ -233,9 +252,9 @@ There is no other progress tracking.
 
 ---
 
-## 7. Categories (Georgian, Polish, French, Spanish)
+## 7. Categories (all languages except English)
 
-All four languages share the same category list, so the app feels the same everywhere. Each
+All languages except English share the same category list, so the app feels the same everywhere. Each
 language file says what's special for that language. **Numbers and Time are pinned at the top.**
 
 | Category | Contents / sub-decks |
@@ -319,6 +338,11 @@ Categories are defined in each language's config file, so adding one later is ea
 - **`audio/manifest.json`** (committed) remembers, for each file, what was asked for and a fingerprint
   of the file. A file whose text, voice or speed changed is made again. A file that isn't the one
   the script made (a human recording dropped in) is left alone for good; delete it to get TTS back.
+- **Phased audio, a voice test, an audio manifest and a 🚩 report button:** follow
+  `05b-spanish-audio.md` for every language. Each language starts with **one standard voice**; a
+  language with variants gets the other variants' audio only after their voices pass a voice test.
+  Each language file lists its own voice test words. **Never fake a variant** by changing pitch or
+  speed, and never use the browser's built-in speech voice.
 - If the service says "too many requests", the script waits and tries again, so the free tier's
   speed limit doesn't matter. Stopping halfway loses nothing; run it again to continue.
 
@@ -385,12 +409,24 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   15, precise verbs 16, rich adjectives 15, emotions 15, commonly confused 15, Knife 17 (with the
   diagram), Trades 16. Phrases 130: idioms 25, phrasal verbs 20, turns of phrase 20, regional 35
   (all nine regions), UK vs US 20, business 10. Decisions in `04-english.md` §5.
-- [ ] **Phase 11+: Categories** for every language, a few at a time, plus the unverified-cards list
-  - [x] **Phase 11:** the Cards to check screen (§9). 🍽 Food and drink in Georgian (65), Polish (67),
+- [x] **Categories, batch 1** (built as "Phase 11" in December 2026): the Cards to check screen (§9). 🍽 Food and drink in Georgian (65), Polish (67),
     French (71) and Spanish (82): Fruit, Vegetables, Meat and fish, Drinks, Basics, National dishes
     (Spanish dishes each shown only for their own variant). 🌈 Colors and shapes: Georgian 23,
     Polish 23, French 22, Spanish 23. English phrases: Slang 16, Proverbs 15, Euphemisms 14,
     Old-fashioned 15.
+- [ ] **Phase 10b: Spanish audio fix** (`05b-spanish-audio.md`): one standard voice (🇪🇸 Spain),
+  variant 🔊 buttons hidden until their voices pass a test, the audio manifest and the 🚩 report button.
+- [ ] **Phase 11: Many languages:** the variant system made generic (§12; Spanish already works this
+  way) and Settings → **My languages** (§3).
+- [ ] **Phase 12+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
+  with one standard voice after a voice test on the language file's test words. Order (the owner's):
+  🇦🇲 Armenian, then 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13), then
+  🇹🇷 Turkish, 🇩🇪 German, 🇵🇹 Portuguese, 🇳🇱 Dutch.
+- [ ] **Later: Categories** for every language, a few at a time (continuing batch 1).
+- [ ] **Last: Quiz add-ons** (the owner's least important item): no new quiz types are built before
+  this. It covers the quiz types for new card kinds (Armenian letters, Swedish pitch accent…), the
+  "Which variant is this?" quiz for languages with variants, and the "Scandinavian comparison" quiz.
+  Existing quizzes keep working; a new language's cards get the standard quiz types only.
 
 ---
 
@@ -471,3 +507,30 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
   the app switches to it straight away; if it arrives while the app is in use, a message offers
   "Update". The service worker only runs in the built app, never in `npm run dev`.
 
+---
+
+## 12. Generic regional variant system
+
+Spanish introduced variants (see `05-spanish.md` §2–3). **Build this as a generic feature**, so any
+language can use it from its config:
+
+- Config: a list of variants, each with a code, a flag/icon, a name and its audio voice
+  - Spanish: es, mx, car, and, rio, cl
+  - Portuguese: br, pt
+  - Dutch: nl, be
+  - Armenian: east, west
+- A per-language **variant settings** block: which variants to **show** (multi-select) and the
+  **main** variant
+- The same data format (shared core + `variants` overrides + `onlyIn`), the same comparison block
+  on the card (the extra quiz types come with the Quiz add-ons, §10)
+- Languages without variants just skip all of this
+
+## 13. 🔗 Sister languages (Swedish, Norwegian, Danish)
+
+These three languages are closely related, and a learner of one benefits from seeing the others.
+- Cards can share a `concept` id across languages (for example `concept: "house"`).
+- If the user has 2+ sister languages active, a small **🔗 row** on the card shows the same word in
+  the other active sister languages, with audio. For example: hus 🇸🇪 · hus 🇳🇴 · hus 🇩🇰
+  (identical spelling, very different sounds).
+- Later, with the Quiz add-ons (§10): a "Scandinavian comparison" quiz type.
+- The same mechanism can link Spanish and Portuguese (and others) later.

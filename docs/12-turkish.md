@@ -1,0 +1,117 @@
+# 🇹🇷 Turkish: Content Specification
+
+> Read `00-APP-PLAN.md` first. This file covers only what is specific to Turkish.
+
+**Sections:** 🗣 Reading · 📖 Words · 💬 Phrases
+**Card fields:** the standard card (master plan §4.1). There's no grammatical gender. **Turkish
+builds words with suffixes**, so words with suffixes get a `breakdown` too (for example
+evlerimizden = ev "house" + ler "plural" + imiz "our" + den "from" → "from our houses").
+`context` is in Russian.
+
+Turkish is **almost perfectly phonetic** (one letter = one sound), so the Reading section is short.
+
+---
+
+## 1. Pronunciation conventions
+
+| Letter | IPA | EN | RU |
+|---|---|---|---|
+| c | d͡ʒ | j (jam) | дж |
+| ç | t͡ʃ | ch | ч |
+| ş | ʃ | sh | ш |
+| ğ | lengthens the vowel before it / a light glide | silent, makes the vowel long | не читается, удлиняет гласную |
+| ı (no dot) | ɯ | a "uh" with spread lips, like the Russian ы | ы |
+| i / İ (dot) | i | ee | и |
+| ö | ø / œ | "e" with rounded lips | ё (без «й») |
+| ü | y | rounded "ee" | ю (без «й») |
+| j | ʒ | zh (rare, in loanwords) | ж |
+| e | e / æ | e (bed) | э |
+| a, o, u | a, o, u | a, o, oo | а, о, у |
+| h | h | h | х (лёгкое) |
+| r | ɾ (end: often a soft hissy r) | quick tap r | р (на конце — мягкое, с призвуком) |
+| â, û, î | long vowel / softens the consonant before it | | смягчение: «кя», «гя» (kâr, rüzgâr) |
+| double consonants | long | hold the sound longer | долгая согласная (как «касса») |
+
+**Stress:** usually on the last syllable, but with important exceptions: place names (ANkara,
+İsTANbul), many adverbs (ŞİMdi, YARın), and some suffixes that never take stress (the negative
+-me: GELmedi). Mark the stress with CAPS / ´.
+
+---
+
+## 2. 🗣 Reading section
+1. **The special letters:** ç · ş · ğ · ı · İ / i · ö · ü · and **c = "dj"** (the big trap for Latin-alphabet readers)
+2. **ı vs i:** dotless vs dotted, in both lower and upper case (I / ı, İ / i), with minimal pairs (kır "countryside" / kir "dirt", ılık / ilik)
+3. **ğ, the soft g:** never pronounced as g (dağ, değil, öğretmen)
+4. **Vowel harmony:** front (e, i, ö, ü) vs back (a, ı, o, u) vowels, and why suffixes change
+   (evler / kitaplar, evde / okulda). This explains "why words end differently".
+5. **â · û · î:** the circumflex (kâğıt, hala / hâlâ)
+6. **Long double consonants** (elli, anne)
+7. **Stress rules and exceptions**
+8. **Reading long words:** splitting suffixes (Afyonkarahisarlılaştıramadıklarımızdanmışsınız is a fun one)
+
+---
+
+## 3. Words: Turkish specifics
+
+### Learn First sub-decks
+1. **Politeness and basics:** merhaba, selam, günaydın, iyi akşamlar, iyi geceler, evet, hayır,
+   tamam, and:
+   - **hoşça kal vs güle güle:** the one **leaving** says hoşça kal; the one **staying** says güle güle
+   - **teşekkürler / teşekkür ederim / sağ ol:** thank you, from formal to casual
+   - **lütfen:** please; **rica ederim:** you're welcome
+   - **buyurun:** here you are / come in / how can I help? / go ahead. Explain each use.
+   - **pardon:** excuse me (getting past, small bumps)
+   - **affedersiniz:** excuse me (to get attention), or sorry
+   - **kusura bakmayın:** sorry / don't hold it against me
+   - **özür dilerim:** I apologize (a real apology)
+   - **yok:** "no / there isn't", very common, alongside hayır
+   - **siz vs sen**; **Bey / Hanım** after a first name (Ahmet Bey, Ayşe Hanım); **abi / abla** (older brother / sister, said to strangers too)
+   - **afiyet olsun** (bon appétit), **kolay gelsin** (said to someone working), **geçmiş olsun** (get well / sorry for your trouble)
+2. **Signs:** giriş, çıkış, acil çıkış, açık, kapalı, itiniz, çekiniz, tuvalet / WC, bay / bayan,
+   eczane, **nöbetçi eczane** (the night-duty pharmacy), kasa, durak, istasyon, girilmez,
+   yasak, sigara içilmez, dikkat, indirim, ücretsiz, otopark
+3. **Directions:** sol(a), sağ(a), düz / dümdüz, geri, burada, orada, yukarı, aşağı, yakın, uzak
+4. **Question words and little words:** ne, nerede, ne zaman, ne kadar / kaç, kim, neden / niye,
+   bu, şu, o, ben, sen / siz, ve, ama, değil, the question particle **mi**
+5. **Essential verbs and needs:** istiyorum, … alabilir miyim? (polite "can I have"), var / yok
+   ("there is / isn't", used for "have"), lazım, anlıyorum / anlamıyorum, konuşmak, ödemek,
+   plus su, para, kart, nakit, hesap
+
+### Numbers: rule cards
+- Completely regular: on bir (11), yirmi beş (25), yüz kırk iki (142)
+- No "bir" before yüz / bin: **yüz** = 100, **bin** = 1000
+- **The noun stays singular after a number:** iki elma (two apple)
+- Lira (₺), kuruş; decimal comma; thousands with a dot
+
+### Time: notes
+- **Saat kaç?**: saat üç (3:00), **üç buçuk** (3:30), üçü çeyrek geçiyor (3:15), dörde çeyrek var (3:45)
+- Ordinals with -(i)nci; days and months
+
+### Grammar notes
+- SOV word order; suffix chains; vowel harmony; no gender, no articles
+- Give the dictionary form of verbs (-mek / -mak) plus the most useful form
+
+### Extra categories
+- 🤝 **Familiar words for a Russian speaker:** words Russian got from Turkic languages, or that
+  are shared: çay (чай), sandık (сундук), ütü (утюг), kerpiç (кирпич), üzüm (изюм), karpuz
+  (арбуз), kara taş (карандаш, "black stone")… Also the many French loanwords in Turkish:
+  otobüs, bilet, asansör, kuaför, pantolon, şoför. Verify every etymology.
+- ⚠️ **Careful: same word, different meaning** (Russian / Turkish false friends, if any are
+  solid enough to include)
+
+### 🎭 Culture
+Çay culture, nazar boncuğu, bayram (Ramazan / Kurban), misafirperverlik (hospitality), hamam,
+pazar, tavla. Food: kahvaltı, simit, döner, lahmacun, pide, mantı, baklava, lokum, ayran, Türk kahvesi…
+
+---
+
+## 4. Phrases: Learn First examples
+- Merhaba / Hello · Teşekkür ederim / Thank you · Anlamıyorum / I don't understand
+- Ne kadar? / Bu kaç lira? / How much is it?
+- Hesap, lütfen / The bill, please
+- … nerede? / Where is…?
+- İngilizce / Rusça biliyor musunuz?
+- İmdat!, Kartla ödeyebilir miyim?, Daha yavaş, lütfen, Tekrar eder misiniz?
+
+## 5. Audio
+Azure tr-TR. Voice test words: ağaç, ılık, kız, değil, dağ, kâğıt, şimdi, Ankara.
