@@ -1,6 +1,6 @@
 // Shapes of the config and content files in data/. See docs/00-APP-PLAN.md §4 for the fields.
 
-export type LangCode = 'ka' | 'pl' | 'fr' | 'es' | 'en';
+export type LangCode = 'ka' | 'pl' | 'fr' | 'es' | 'hy' | 'en';
 export type SectionId = 'letters' | 'reading' | 'words' | 'phrases';
 export type Mode = 'learn' | 'test' | 'quiz';
 export type Gender = 'm' | 'f' | 'n';
@@ -54,7 +54,13 @@ export interface VariantDef {
   name: string;
   flag: string;
   regions: string;
-  voices: Voices;
+  /** Its own voice, if a text-to-speech service has one (Western Armenian has none). */
+  voices?: Voices;
+  /**
+   * Only some cards have this variant's data yet (Western Armenian: letters and reading tips). It
+   * appears only on cards that have it, and can't be the main variant.
+   */
+  partial?: boolean;
 }
 
 export interface LangConfig {
@@ -84,6 +90,8 @@ export interface LangConfig {
   audioStandard?: string;
   /** Variants whose voice passed the voice test: they get their own files where they say a word differently. */
   audioVariants?: string[];
+  /** Audio only: spellings the voice reads wrongly, sent differently (Armenian "և" → "եւ"). */
+  audioReplace?: Record<string, string>;
   /**
    * false: Quiz mode isn't built for this language yet (all quiz work comes last, see the plan §10).
    * The Quiz button is greyed out and the Quiz shortcuts are hidden.
@@ -142,8 +150,17 @@ export interface LetterExample extends TextWithMeaning {
 }
 
 export interface RawLetterCard extends CardCommon {
-  /** The Mkhedruli letter. Mtavruli, Asomtavruli and Nuskhuri forms are worked out from it. */
+  /**
+   * Georgian: the Mkhedruli letter (Mtavruli, Asomtavruli and Nuskhuri are worked out from it).
+   * Armenian: the small letter.
+   */
   letter: string;
+  /** Armenian: the capital letter (Ա for ա; Ու for ու; Եվ for և). */
+  capital?: string;
+  /** Armenian: the letter's value as a number in the old Armenian numerals (Ա = 1, Ժ = 10…). */
+  value?: number;
+  /** Languages with variants (Armenian Western): how the letter sounds there, when different. */
+  variants?: Record<string, { ipa?: string; soundEn?: string; soundRu?: string; notes?: string }>;
   name: string;
   ipa: string;
   soundEn: string;

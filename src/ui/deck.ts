@@ -10,7 +10,7 @@ import { play, playUrl } from './audio';
 import { cardAudio, faceNote, pickFace, renderFront, renderFull, type Face } from './cards';
 import { buzz, h, sheet, toast, type Child } from './dom';
 import type { Screen } from './home';
-import { glyphFor } from '../georgian';
+import { glyphFor } from '../letters';
 import { variantPicker } from './settings';
 import { diagramView } from '../diagrams';
 import { icon } from './icons';

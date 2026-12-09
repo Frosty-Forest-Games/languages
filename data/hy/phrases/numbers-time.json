@@ -1,0 +1,516 @@
+[
+  {
+    "id": "zhame-qanisin",
+    "text": "Ժամը քանիսի՞ն։",
+    "en": "At what time?",
+    "ru": "Во сколько?",
+    "ipa": "/ˈʒɑ.mə kʰɑ.niˈsin/",
+    "soundEn": "ZHAH-muh kah-nee-SEEN",
+    "soundRu": "жа́-мы ка-ни-си́н",
+    "breakdown": [
+      {
+        "text": "ժամը",
+        "soundRu": "жа́-мы",
+        "en": "the hour",
+        "ru": "час"
+      },
+      {
+        "text": "քանիսին",
+        "soundRu": "ка-ни-си́н",
+        "en": "at how many",
+        "ru": "во сколько"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/zhame-qanisin.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "amsi-qanisn-e",
+    "text": "Այսօր ամսի քանի՞սն է։",
+    "en": "What's the date today?",
+    "ru": "Какое сегодня число?",
+    "ipa": "/ɑjˈsɔɾ ɑmˈsi kʰɑˈni.sən ɛ/",
+    "soundEn": "ahy-SOR ahm-SEE kah-NEE-suhn eh",
+    "soundRu": "ай-со́р ам-си́ ка-ни́-сын э",
+    "breakdown": [
+      {
+        "text": "այսօր",
+        "soundRu": "ай-со́р",
+        "en": "today",
+        "ru": "сегодня"
+      },
+      {
+        "text": "ամսի",
+        "soundRu": "ам-си́",
+        "en": "of the month",
+        "ru": "месяца"
+      },
+      {
+        "text": "քանիսն",
+        "soundRu": "ка-ни́-сын",
+        "en": "how many (the)",
+        "ru": "какое"
+      },
+      {
+        "text": "է",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/amsi-qanisn-e.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "minchev-zhame-qanisn",
+    "text": "Մինչև ժամը քանի՞սն է բաց։",
+    "en": "Until what time is it open?",
+    "ru": "До скольки открыто?",
+    "ipa": "/minˈt͡ʃʰɛv ˈʒɑ.mə kʰɑˈni.sən ɛ bɑt͡sʰ/",
+    "soundEn": "meen-CHEV ZHAH-muh kah-NEE-suhn eh bahts",
+    "soundRu": "мин-чэ́в жа́-мы ка-ни́-сын э бац",
+    "breakdown": [
+      {
+        "text": "մինչև",
+        "soundRu": "мин-чэ́в",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "ժամը",
+        "soundRu": "жа́-мы",
+        "en": "the hour",
+        "ru": "час"
+      },
+      {
+        "text": "քանիսն",
+        "soundRu": "ка-ни́-сын",
+        "en": "how many (the)",
+        "ru": "который"
+      },
+      {
+        "text": "է",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "բաց",
+        "soundRu": "бац",
+        "en": "open",
+        "ru": "открыто"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/minchev-zhame-qanisn.mp3"
+    },
+    "verified": false,
+    "doubt": "Порядок слов — проверить."
+  },
+  {
+    "id": "hing-ropeits",
+    "text": "Հինգ րոպեից։",
+    "en": "In five minutes",
+    "ru": "Через пять минут",
+    "ipa": "/hiŋɡ ɾɔ.pɛˈit͡sʰ/",
+    "soundEn": "heeng roh-peh-EETS",
+    "soundRu": "һинг ро-пэ-и́ц",
+    "context": "После числа слово остаётся в единственном числе: {{հինգ րոպե|һинг ро-пэ́|пять минут}} — дословно «пять минута».",
+    "breakdown": [
+      {
+        "text": "հինգ",
+        "soundRu": "һинг",
+        "en": "five",
+        "ru": "пять"
+      },
+      {
+        "text": "րոպեից",
+        "soundRu": "ро-пэ-и́ц",
+        "en": "from a minute",
+        "ru": "минуты (спустя)"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/hing-ropeits.mp3"
+    },
+    "verified": false,
+    "doubt": "Также говорят {{հինգ րոպե հետո|һинг ро-пэ́ һэт|через пять минут}} — проверить, что естественнее."
+  },
+  {
+    "id": "ushanum-em",
+    "text": "Ուշանում եմ։",
+    "en": "I'm running late",
+    "ru": "Я опаздываю",
+    "ipa": "/u.ʃɑˈnum ɛm/",
+    "soundEn": "oo-shah-NOOM em",
+    "soundRu": "у-ша-ну́м эм",
+    "breakdown": [
+      {
+        "text": "ուշանում",
+        "soundRu": "у-ша-ну́м",
+        "en": "being late",
+        "ru": "опаздывающий"
+      },
+      {
+        "text": "եմ",
+        "soundRu": "эм",
+        "en": "I am",
+        "ru": "я есть"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/ushanum-em.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zhamanak-chunem",
+    "text": "Ժամանակ չունեմ։",
+    "en": "I don't have time",
+    "ru": "У меня нет времени",
+    "ipa": "/ʒɑ.mɑˈnɑk t͡ʃʰuˈnɛm/",
+    "soundEn": "zhah-mah-NAHK choo-NEM",
+    "soundRu": "жа-ма-на́к чу-нэ́м",
+    "breakdown": [
+      {
+        "text": "ժամանակ",
+        "soundRu": "жа-ма-на́к",
+        "en": "time",
+        "ru": "время"
+      },
+      {
+        "text": "չունեմ",
+        "soundRu": "чу-нэ́м",
+        "en": "I don't have",
+        "ru": "у меня нет"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/zhamanak-chunem.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vaghe-ktesnvenq",
+    "text": "Վաղը կտեսնվենք։",
+    "en": "See you tomorrow",
+    "ru": "Увидимся завтра",
+    "ipa": "/ˈvɑ.ʁə kə.tɛs.nəˈvɛŋkʰ/",
+    "soundEn": "VAH-ghuh kuh-tes-nuh-VENK",
+    "soundRu": "ва́-гхы кы-тэс-ны-вэ́нк",
+    "breakdown": [
+      {
+        "text": "վաղը",
+        "soundRu": "ва́-гхы",
+        "en": "tomorrow",
+        "ru": "завтра"
+      },
+      {
+        "text": "կտեսնվենք",
+        "soundRu": "кы-тэс-ны-вэ́нк",
+        "en": "we'll see each other",
+        "ru": "увидимся"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/vaghe-ktesnvenq.mp3"
+    },
+    "verified": false,
+    "doubt": "Скрытые звуки в {{կտեսնվենք|кы-тэс-ны-вэ́нк|увидимся}} — проверить."
+  },
+  {
+    "id": "zhame-mekn-ants-kes",
+    "text": "Ժամը մեկն անց կես է։",
+    "en": "It's half past one",
+    "ru": "Половина второго",
+    "ipa": "/ˈʒɑ.mə ˈmɛ.kən ɑnt͡sʰ kɛs ɛ/",
+    "soundEn": "ZHAH-muh MEH-kuhn ahnts kes eh",
+    "soundRu": "жа́-мы мэ́-кын анц кэс э",
+    "context": "Дословно «час один прошёл, половина есть»: в отличие от русского, называют прошедший час.",
+    "breakdown": [
+      {
+        "text": "ժամը",
+        "soundRu": "жа́-мы",
+        "en": "the hour",
+        "ru": "час"
+      },
+      {
+        "text": "մեկն",
+        "soundRu": "мэ́-кын",
+        "en": "one (the)",
+        "ru": "один"
+      },
+      {
+        "text": "անց",
+        "soundRu": "анц",
+        "en": "past",
+        "ru": "после"
+      },
+      {
+        "text": "կես",
+        "soundRu": "кэс",
+        "en": "half",
+        "ru": "половина"
+      },
+      {
+        "text": "է",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/zhame-mekn-ants-kes.mp3"
+    },
+    "verified": false,
+    "doubt": "Проверить форму {{մեկն անց կես|мэ́-кын анц кэс|половина второго}}."
+  },
+  {
+    "id": "tomsn-inchqan-arzhe",
+    "text": "Տոմսն ինչքա՞ն արժե։",
+    "en": "How much is a ticket?",
+    "ru": "Сколько стоит билет?",
+    "ipa": "/ˈtɔm.sən int͡ʃʰˈkʰɑn ɑɾˈʒɛ/",
+    "soundEn": "TOM-suhn eench-KAHN ahr-ZHEH",
+    "soundRu": "то́м-сын инч-ка́н ар-жэ́",
+    "context": "Перед гласной артикль {{ը|ы|ы}} становится {{ն|н|н}}: {{տոմսը|то́м-сы|билет (этот)}} → {{տոմսն ինչքան|то́м-сын инч-ка́н|билет — сколько}}.",
+    "breakdown": [
+      {
+        "text": "տոմսն",
+        "soundRu": "то́м-сын",
+        "en": "the ticket",
+        "ru": "билет"
+      },
+      {
+        "text": "ինչքան",
+        "soundRu": "инч-ка́н",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "արժե",
+        "soundRu": "ар-жэ́",
+        "en": "costs",
+        "ru": "стоит"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/tomsn-inchqan-arzhe.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yerku-toms",
+    "text": "Երկու տոմս, խնդրեմ։",
+    "en": "Two tickets, please",
+    "ru": "Два билета, пожалуйста",
+    "ipa": "/jɛɾˈku tɔms χənˈdɾɛm/",
+    "soundEn": "yer-KOO toms khuhn-DREM",
+    "soundRu": "ер-ку́ томс хын-дрэ́м",
+    "context": "После числа слово остаётся в единственном числе: дословно «два билет».",
+    "breakdown": [
+      {
+        "text": "երկու",
+        "soundRu": "ер-ку́",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "տոմս",
+        "soundRu": "томс",
+        "en": "ticket",
+        "ru": "билет"
+      },
+      {
+        "text": "խնդրեմ",
+        "soundRu": "хын-дрэ́м",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/yerku-toms.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "seghan-yerku-hogu",
+    "text": "Սեղան երկու հոգու համար։",
+    "en": "A table for two",
+    "ru": "Столик на двоих",
+    "ipa": "/sɛˈʁɑn jɛɾˈku hɔˈɡu hɑˈmɑɾ/",
+    "soundEn": "seh-GHAHN yer-KOO hoh-GOO hah-MAHR",
+    "soundRu": "сэ-гха́н ер-ку́ һо-гу́ һа-ма́р",
+    "breakdown": [
+      {
+        "text": "սեղան",
+        "soundRu": "сэ-гха́н",
+        "en": "table",
+        "ru": "стол"
+      },
+      {
+        "text": "երկու",
+        "soundRu": "ер-ку́",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "հոգու",
+        "soundRu": "һо-гу́",
+        "en": "people's (souls')",
+        "ru": "человек (душ)"
+      },
+      {
+        "text": "համար",
+        "soundRu": "һа-ма́р",
+        "en": "for",
+        "ru": "для"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/seghan-yerku-hogu.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "qani-tarekan-es",
+    "text": "Քանի՞ տարեկան ես։",
+    "en": "How old are you? (informal)",
+    "ru": "Сколько тебе лет?",
+    "ipa": "/kʰɑˈni tɑ.ɾɛˈkɑn ɛs/",
+    "soundEn": "kah-NEE tah-reh-KAHN es",
+    "soundRu": "ка-ни́ та-рэ-ка́н эс",
+    "breakdown": [
+      {
+        "text": "քանի",
+        "soundRu": "ка-ни́",
+        "en": "how many",
+        "ru": "сколько"
+      },
+      {
+        "text": "տարեկան",
+        "soundRu": "та-рэ-ка́н",
+        "en": "years old",
+        "ru": "лет"
+      },
+      {
+        "text": "ես",
+        "soundRu": "эс",
+        "en": "you are",
+        "ru": "ты есть"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/qani-tarekan-es.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yeresun-tarekan-em",
+    "text": "Ես երեսուն տարեկան եմ։",
+    "en": "I'm thirty",
+    "ru": "Мне тридцать лет",
+    "ipa": "/jɛs jɛ.ɾɛˈsun tɑ.ɾɛˈkɑn ɛm/",
+    "soundEn": "yes yeh-reh-SOON tah-reh-KAHN em",
+    "soundRu": "ес е-рэ-су́н та-рэ-ка́н эм",
+    "breakdown": [
+      {
+        "text": "ես",
+        "soundRu": "ес",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "երեսուն",
+        "soundRu": "е-рэ-су́н",
+        "en": "thirty",
+        "ru": "тридцать"
+      },
+      {
+        "text": "տարեկան",
+        "soundRu": "та-рэ-ка́н",
+        "en": "years old",
+        "ru": "лет"
+      },
+      {
+        "text": "եմ",
+        "soundRu": "эм",
+        "en": "I am",
+        "ru": "я есть"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/yeresun-tarekan-em.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "aysqane",
+    "text": "Այսքանը։",
+    "en": "That's all",
+    "ru": "Это всё",
+    "ipa": "/ɑjsˈkʰɑ.nə/",
+    "soundEn": "ahys-KAH-nuh",
+    "soundRu": "айс-ка́-ны",
+    "context": "Дословно «вот столько». Так говорят в магазине, когда больше ничего не нужно.",
+    "breakdown": [
+      {
+        "text": "այսքանը",
+        "soundRu": "айс-ка́-ны",
+        "en": "this much",
+        "ru": "вот столько"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": {
+      "east": "audio/hy/phrases/aysqane.mp3"
+    },
+    "verified": false,
+    "doubt": "Проверить, естественно ли {{Այսքանը|айс-ка́-ны|это всё}} в магазине."
+  }
+]

@@ -85,8 +85,10 @@ export function getVariants(config: LangConfig): VariantChoice | null {
   const known = config.variants.map((v) => v.code);
   const saved = getLangSettings(config.code).variants ?? config.defaultVariants ?? { show: [known[0]], main: known[0] };
   const show = known.filter((c) => saved.show.includes(c));
-  if (show.length === 0) show.push(known[0]);
-  const main = show.includes(saved.main) ? saved.main : show[0];
+  // A partial variant (only some cards have it) can't be the main one.
+  const full = config.variants.filter((v) => !v.partial).map((v) => v.code);
+  if (!show.some((c) => full.includes(c))) show.unshift(full[0] ?? known[0]);
+  const main = show.includes(saved.main) && full.includes(saved.main) ? saved.main : show.find((c) => full.includes(c))!;
   return { show, main };
 }
 

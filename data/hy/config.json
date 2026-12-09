@@ -1,0 +1,39 @@
+{
+  "code": "hy",
+  "name": "Armenian",
+  "nativeName": "հայերեն",
+  "flag": "🇦🇲",
+  "motif": "ա",
+  "accent": { "light": "#7b3f9e", "dark": "#d6aef2" },
+  "textScale": 1.15,
+  "cardKind": "standard",
+  "quiz": false,
+  "audioStandard": "east",
+  "audioVariants": [],
+  "audioReplace": { "և": "եւ" },
+  "sections": [
+    { "id": "letters", "name": "Letters", "icon": "🔤", "layout": "letters",
+      "categories": [
+        { "id": "alphabet", "name": "Alphabet", "icon": "🔤" },
+        { "id": "reading-tips", "name": "Reading tips", "icon": "📘" }
+      ] },
+    { "id": "words", "name": "Words", "icon": "📖", "layout": "standard", "sharedCategories": "words",
+      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival words", "decks": [
+        { "id": "politeness", "name": "Politeness and basics", "icon": "👋" },
+        { "id": "signs", "name": "Signs", "icon": "🪧" },
+        { "id": "directions", "name": "Directions", "icon": "🧭" },
+        { "id": "little-words", "name": "Question words and little words", "icon": "❓" },
+        { "id": "needs", "name": "Essential verbs and needs", "icon": "🙋" }
+      ] } },
+    { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
+      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] } }
+  ],
+  "voices": { "default": { "female": "hy-AM-AnahitNeural", "male": "hy-AM-HaykNeural" } },
+  "variants": [
+    { "code": "east", "name": "Eastern", "flag": "🇦🇲", "regions": "Armenia, Russia, Iran",
+      "voices": { "female": "hy-AM-AnahitNeural", "male": "hy-AM-HaykNeural" } },
+    { "code": "west", "name": "Western", "flag": "🌍", "partial": true,
+      "regions": "The diaspora: Lebanon, Syria, France, the USA… For now on letters and reading tips only." }
+  ],
+  "defaultVariants": { "show": ["east"], "main": "east" }
+}

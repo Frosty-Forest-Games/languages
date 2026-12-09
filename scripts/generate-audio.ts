@@ -112,7 +112,11 @@ function collectJobs(): { jobs: Job[]; warnings: string[] } {
     const config = JSON.parse(readFileSync(join(DATA, lang, 'config.json'), 'utf8')) as {
       cardKind: string; voices: Record<string, Voices>; variants?: { code: string; voices: Voices }[];
       regionVoices?: Record<string, Voices | string>; audioStandard?: string; audioVariants?: string[];
+      audioReplace?: Record<string, string>;
     };
+    // Spellings the voice reads wrongly are sent differently (Armenian "և" → "եւ"); the cards keep theirs.
+    const fix = (t: unknown) => typeof t !== 'string' ? t
+      : Object.entries(config.audioReplace ?? {}).reduce((s, [from, to]) => s.split(from).join(to), t);
     // Which variants get files: all of them (no standard set), or the standard one plus the variants
     // listed in audioVariants (and any asked for with --variant).
     const std = config.audioStandard;
@@ -135,8 +139,8 @@ function collectJobs(): { jobs: Job[]; warnings: string[] } {
           const voices = english
             ? (c.region ? regionVoice(String(c.region)) : config.voices[accents[0]])
             : config.voices.default;
-          const say = (o: Raw) => (o.say ?? o.text) as string | undefined;
-          if ('letter' in c) add(c.audio, c.say, voices, where);
+          const say = (o: Raw) => fix(o.say ?? o.text) as string | undefined;
+          if ('letter' in c) add(c.audio, fix(c.say), voices, where);
           else if (typeof c.audio === 'string') {
             add(c.audio, say(c), voices, where);
             if (english && !c.region)
@@ -151,7 +155,7 @@ function collectJobs(): { jobs: Job[]; warnings: string[] } {
               // A variant that says the word exactly like the standard one plays the standard's file.
               if (std && v !== std && words(v) === words(std)) continue;
               const vv = config.variants?.find((x) => x.code === v);
-              add(path, vars[v]?.say ?? vars[v]?.text ?? say(c), vv?.voices, `${where} (${v})`, v);
+              add(path, fix(vars[v]?.say ?? vars[v]?.text) ?? say(c), vv?.voices, `${where} (${v})`, v);
             }
           }
           for (const e of (c.examples as Raw[] | undefined) ?? []) {

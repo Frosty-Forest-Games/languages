@@ -1,0 +1,306 @@
+[
+  {
+    "id": "dzakh",
+    "text": "ձախ",
+    "en": "Left",
+    "ru": "Налево, левый",
+    "ipa": "/d͡zɑχ/",
+    "soundEn": "dzahkh",
+    "soundRu": "дзах",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 1
+    },
+    "audio": {
+      "east": "audio/hy/words/dzakh.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "aj",
+    "text": "աջ",
+    "en": "Right",
+    "ru": "Направо, правый",
+    "ipa": "/ɑd͡ʒ/",
+    "soundEn": "ahj",
+    "soundRu": "адж",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "audio": {
+      "east": "audio/hy/words/aj.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ughigh",
+    "text": "ուղիղ",
+    "en": "Straight ahead",
+    "ru": "Прямо",
+    "ipa": "/uˈʁiʁ/",
+    "soundEn": "oo-GHEEGH",
+    "soundRu": "у-гхи́гх",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 3
+    },
+    "audio": {
+      "east": "audio/hy/words/ughigh.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "het",
+    "text": "հետ",
+    "en": "Back",
+    "ru": "Назад",
+    "ipa": "/hɛt/",
+    "soundEn": "het",
+    "soundRu": "һэт",
+    "context": "Также значит «с» (вместе с кем-то).",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "audio": {
+      "east": "audio/hy/words/het.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "aystegh",
+    "text": "այստեղ",
+    "en": "Here",
+    "ru": "Здесь, сюда",
+    "ipa": "/ɑjsˈtɛʁ/",
+    "soundEn": "ahys-TEGH",
+    "soundRu": "айс-тэ́гх",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "audio": {
+      "east": "audio/hy/words/aystegh.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ayntegh",
+    "text": "այնտեղ",
+    "en": "There",
+    "ru": "Там, туда",
+    "ipa": "/ɑjnˈtɛʁ/",
+    "soundEn": "ahyn-TEGH",
+    "soundRu": "айн-тэ́гх",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": {
+      "east": "audio/hy/words/ayntegh.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "verev",
+    "text": "վերև",
+    "en": "Up, upstairs",
+    "ru": "Вверху, наверх",
+    "ipa": "/vɛˈɾɛv/",
+    "soundEn": "veh-REV",
+    "soundRu": "вэ-рэ́в",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "audio": {
+      "east": "audio/hy/words/verev.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nerqev",
+    "text": "ներքև",
+    "en": "Down, downstairs",
+    "ru": "Внизу, вниз",
+    "ipa": "/nɛɾˈkʰɛv/",
+    "soundEn": "ner-KEV",
+    "soundRu": "нэр-кэ́в",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": {
+      "east": "audio/hy/words/nerqev.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mot",
+    "text": "մոտ",
+    "en": "Near, close by",
+    "ru": "Близко, рядом",
+    "ipa": "/mɔt/",
+    "soundEn": "mot",
+    "soundRu": "мот",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "audio": {
+      "east": "audio/hy/words/mot.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "heru",
+    "text": "հեռու",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/hɛˈru/",
+    "soundEn": "heh-ROO",
+    "soundRu": "һэ-ру́",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "audio": {
+      "east": "audio/hy/words/heru.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "koghqin",
+    "text": "կողքին",
+    "en": "Next to",
+    "ru": "Рядом с, сбоку",
+    "ipa": "/kɔʁˈkʰin/",
+    "soundEn": "kogh-KEEN",
+    "soundRu": "когх-ки́н",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "audio": {
+      "east": "audio/hy/words/koghqin.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dimats",
+    "text": "դիմացը",
+    "en": "Opposite",
+    "ru": "Напротив",
+    "ipa": "/diˈmɑ.t͡sʰə/",
+    "soundEn": "dee-MAH-tsuh",
+    "soundRu": "ди-ма́-цы",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": {
+      "east": "audio/hy/words/dimats.mp3"
+    },
+    "verified": false,
+    "doubt": "{{դիմացը|ди-ма́-цы|напротив}} и {{դիմաց|ди-мáц|напротив}}: проверить, какую форму давать."
+  },
+  {
+    "id": "khachmeruk",
+    "text": "խաչմերուկ",
+    "en": "Crossroads, junction",
+    "ru": "Перекрёсток",
+    "ipa": "/χɑt͡ʃʰ.mɛˈɾuk/",
+    "soundEn": "khahch-meh-ROOK",
+    "soundRu": "хач-мэ-ру́к",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 13
+    },
+    "audio": {
+      "east": "audio/hy/words/khachmeruk.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "poghots",
+    "text": "փողոց",
+    "en": "Street",
+    "ru": "Улица",
+    "ipa": "/pʰɔˈʁɔt͡sʰ/",
+    "soundEn": "poh-GHOTS",
+    "soundRu": "по-гхо́ц",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 14
+    },
+    "audio": {
+      "east": "audio/hy/words/poghots.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ankyun",
+    "text": "անկյուն",
+    "en": "Corner",
+    "ru": "Угол",
+    "ipa": "/ɑŋˈkjun/",
+    "soundEn": "ahn-KYOON",
+    "soundRu": "ан-кю́н",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 15
+    },
+    "audio": {
+      "east": "audio/hy/words/ankyun.mp3"
+    },
+    "verified": false
+  }
+]

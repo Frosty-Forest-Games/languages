@@ -1,0 +1,571 @@
+[
+  {
+    "id": "barev",
+    "text": "բարև",
+    "en": "Hello / Hi",
+    "ru": "Привет / Здравствуйте",
+    "ipa": "/bɑˈɾɛv/",
+    "soundEn": "bah-REV",
+    "soundRu": "ба-рэ́в",
+    "context": "Самое обычное приветствие, с друзьями и незнакомыми. Вежливее: {{բարև ձեզ|ба-рэ́в дзэз|здравствуйте}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 1
+    },
+    "audio": {
+      "east": "audio/hy/words/barev.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "barev-dzez",
+    "text": "բարև ձեզ",
+    "en": "Hello (polite)",
+    "ru": "Здравствуйте",
+    "ipa": "/bɑˈɾɛv d͡zɛz/",
+    "soundEn": "bah-REV dzez",
+    "soundRu": "ба-рэ́в дзэз",
+    "context": "Вежливое приветствие, дословно «привет вам». {{ձեզ|дзэз|вам}} — форма от {{դուք|дук|вы}}.",
+    "breakdown": [
+      {
+        "text": "բարև",
+        "soundRu": "ба-рэ́в",
+        "en": "hello",
+        "ru": "привет"
+      },
+      {
+        "text": "ձեզ",
+        "soundRu": "дзэз",
+        "en": "to you (polite)",
+        "ru": "вам"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 2
+    },
+    "audio": {
+      "east": "audio/hy/words/barev-dzez.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "voghjuyn",
+    "text": "ողջույն",
+    "en": "Hi / Greetings",
+    "ru": "Привет",
+    "ipa": "/vɔʁˈd͡ʒujn/",
+    "soundEn": "vogh-JOOYN",
+    "soundRu": "вогх-джу́йн",
+    "context": "Приветствие, дословно «здоровье, привет». Немного торжественнее, чем {{բարև|ба-рэ́в|привет}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "audio": {
+      "east": "audio/hy/words/voghjuyn.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bari-luys",
+    "text": "բարի լույս",
+    "en": "Good morning",
+    "ru": "Доброе утро",
+    "ipa": "/bɑˈɾi lujs/",
+    "soundEn": "bah-REE looys",
+    "soundRu": "ба-ри́ луйс",
+    "context": "Дословно «добрый свет». {{բարի|ба-ри́|добрый}} есть и в других пожеланиях.",
+    "breakdown": [
+      {
+        "text": "բարի",
+        "soundRu": "ба-ри́",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "լույս",
+        "soundRu": "луйс",
+        "en": "light",
+        "ru": "свет"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "audio": {
+      "east": "audio/hy/words/bari-luys.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bari-yereko",
+    "text": "բարի երեկո",
+    "en": "Good evening",
+    "ru": "Добрый вечер",
+    "ipa": "/bɑˈɾi jɛ.ɾɛˈkɔ/",
+    "soundEn": "bah-REE yeh-reh-KOH",
+    "soundRu": "ба-ри́ е-рэ-ко́",
+    "breakdown": [
+      {
+        "text": "բարի",
+        "soundRu": "ба-ри́",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "երեկո",
+        "soundRu": "е-рэ-ко́",
+        "en": "evening",
+        "ru": "вечер"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "audio": {
+      "east": "audio/hy/words/bari-yereko.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bari-gisher",
+    "text": "բարի գիշեր",
+    "en": "Good night",
+    "ru": "Спокойной ночи",
+    "ipa": "/bɑˈɾi ɡiˈʃɛɾ/",
+    "soundEn": "bah-REE gee-SHER",
+    "soundRu": "ба-ри́ ги-шэ́р",
+    "breakdown": [
+      {
+        "text": "բարի",
+        "soundRu": "ба-ри́",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "գիշեր",
+        "soundRu": "ги-шэ́р",
+        "en": "night",
+        "ru": "ночь"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "audio": {
+      "east": "audio/hy/words/bari-gisher.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tstesutyun",
+    "text": "ցտեսություն",
+    "en": "Goodbye",
+    "ru": "До свидания",
+    "ipa": "/t͡sʰə.tɛ.suˈtʰjun/",
+    "soundEn": "tsuh-teh-soo-TYOON",
+    "soundRu": "цы-тэ-су-тю́н",
+    "context": "Вежливое прощание. В начале слышен скрытый звук: «цы-тэ…». Коротко и по-дружески говорят {{հաջող|һа-джо́гх|пока}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 7
+    },
+    "audio": {
+      "east": "audio/hy/words/tstesutyun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hajogh",
+    "text": "հաջող",
+    "en": "Bye",
+    "ru": "Пока",
+    "ipa": "/hɑˈd͡ʒɔʁ/",
+    "soundEn": "hah-JOGH",
+    "soundRu": "һа-джо́гх",
+    "context": "Дружеское прощание, дословно «удачи».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 8
+    },
+    "audio": {
+      "east": "audio/hy/words/hajogh.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "shnorhakalutyun",
+    "text": "շնորհակալություն",
+    "en": "Thank you",
+    "ru": "Спасибо",
+    "ipa": "/ʃnɔɾ.hɑ.kɑ.luˈtʰjun/",
+    "soundEn": "shnor-hah-kah-loo-TYOON",
+    "soundRu": "шнор-һа-ка-лу-тю́н",
+    "context": "Длинное, но главное слово. В разговоре часто говорят {{մերսի|мэр-си́|спасибо}} (из французского).",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 9
+    },
+    "audio": {
+      "east": "audio/hy/words/shnorhakalutyun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mersi",
+    "text": "մերսի",
+    "en": "Thanks (casual)",
+    "ru": "Спасибо (разг.)",
+    "ipa": "/mɛɾˈsi/",
+    "soundEn": "mer-SEE",
+    "soundRu": "мэр-си́",
+    "context": "Из французского «merci». Очень распространено в разговоре.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "audio": {
+      "east": "audio/hy/words/mersi.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "khndrem",
+    "text": "խնդրեմ",
+    "en": "Please / You're welcome / Here you are",
+    "ru": "Пожалуйста",
+    "ipa": "/χənˈdɾɛm/",
+    "soundEn": "khuhn-DREM",
+    "soundRu": "хын-дрэ́м",
+    "context": "Как русское «пожалуйста»: и просьба, и ответ на «спасибо», и «вот, возьмите».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "audio": {
+      "east": "audio/hy/words/khndrem.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "neroghutyun",
+    "text": "ներողություն",
+    "en": "Sorry / Excuse me",
+    "ru": "Извините / Простите",
+    "ipa": "/nɛ.ɾɔ.ʁuˈtʰjun/",
+    "soundEn": "neh-roh-ghoo-TYOON",
+    "soundRu": "нэ-ро-гху-тю́н",
+    "context": "Извинение, а также «простите» перед вопросом незнакомому человеку.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "audio": {
+      "east": "audio/hy/words/neroghutyun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "knerek",
+    "text": "կներեք",
+    "en": "Excuse me (polite)",
+    "ru": "Извините (вежливо)",
+    "ipa": "/kə.nɛˈɾɛkʰ/",
+    "soundEn": "kuh-neh-REK",
+    "soundRu": "кы-нэ-рэ́к",
+    "context": "Вежливое «извините», чтобы привлечь внимание или пройти. Скрытый звук: «кы-нэ-рэ́к».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 13
+    },
+    "audio": {
+      "east": "audio/hy/words/knerek.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ayo",
+    "text": "այո",
+    "en": "Yes",
+    "ru": "Да",
+    "ipa": "/ɑˈjɔ/",
+    "soundEn": "ah-YOH",
+    "soundRu": "а-йо́",
+    "context": "В разговоре чаще {{հա|һа|да}}.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 14
+    },
+    "audio": {
+      "east": "audio/hy/words/ayo.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ha",
+    "text": "հա",
+    "en": "Yes (casual)",
+    "ru": "Да (разг.)",
+    "ipa": "/hɑ/",
+    "soundEn": "hah",
+    "soundRu": "һа",
+    "context": "Разговорное «да», «ага».",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 15
+    },
+    "audio": {
+      "east": "audio/hy/words/ha.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "voch",
+    "text": "ոչ",
+    "en": "No",
+    "ru": "Нет",
+    "ipa": "/vɔt͡ʃʰ/",
+    "soundEn": "voch",
+    "soundRu": "воч",
+    "context": "Читается «воч»: {{ո|во|во}} в начале слова. В разговоре чаще {{չէ|чэ|нет}}.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
+    },
+    "audio": {
+      "east": "audio/hy/words/voch.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "che",
+    "text": "չէ",
+    "en": "No (casual)",
+    "ru": "Нет (разг.)",
+    "ipa": "/t͡ʃʰɛ/",
+    "soundEn": "cheh",
+    "soundRu": "чэ",
+    "context": "Разговорное «нет». Также значит «не есть»: {{լավ չէ|лав чэ|не хорошо}}.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "audio": {
+      "east": "audio/hy/words/che.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "lav",
+    "text": "լավ",
+    "en": "Good / OK / Fine",
+    "ru": "Хорошо",
+    "ipa": "/lɑv/",
+    "soundEn": "lahv",
+    "soundRu": "лав",
+    "context": "«Хорошо», «ладно», «хороший». На вопрос «как дела?» отвечают {{լավ եմ|лав эм|хорошо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "audio": {
+      "east": "audio/hy/words/lav.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "duq",
+    "text": "դուք",
+    "en": "You (polite, or several people)",
+    "ru": "Вы",
+    "ipa": "/dukʰ/",
+    "soundEn": "dook",
+    "soundRu": "дук",
+    "context": "Вежливое «вы», а также «вы» для нескольких людей. С друзьями — {{դու|ду|ты}}.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "audio": {
+      "east": "audio/hy/words/duq.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "paron",
+    "text": "պարոն",
+    "en": "Sir / Mr",
+    "ru": "Господин",
+    "ipa": "/pɑˈɾɔn/",
+    "soundEn": "pah-RON",
+    "soundRu": "па-ро́н",
+    "context": "Вежливое обращение к мужчине, ставится перед именем: {{պարոն Արամ|па-ро́н а-ра́м|господин Арам}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 20
+    },
+    "audio": {
+      "east": "audio/hy/words/paron.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tikin",
+    "text": "տիկին",
+    "en": "Madam / Mrs",
+    "ru": "Госпожа",
+    "ipa": "/tiˈkin/",
+    "soundEn": "tee-KEEN",
+    "soundRu": "ти-ки́н",
+    "context": "Вежливое обращение к женщине: {{տիկին Անի|ти-ки́н а-ни́|госпожа Ани}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 21
+    },
+    "audio": {
+      "east": "audio/hy/words/tikin.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bari-galust",
+    "text": "բարի գալուստ",
+    "en": "Welcome",
+    "ru": "Добро пожаловать",
+    "ipa": "/bɑˈɾi ɡɑˈlust/",
+    "soundEn": "bah-REE gah-LOOST",
+    "soundRu": "ба-ри́ га-лу́ст",
+    "breakdown": [
+      {
+        "text": "բարի",
+        "soundRu": "ба-ри́",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "գալուստ",
+        "soundRu": "га-лу́ст",
+        "en": "arrival",
+        "ru": "приход"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 22
+    },
+    "audio": {
+      "east": "audio/hy/words/bari-galust.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bari-akhorzhak",
+    "text": "բարի ախորժակ",
+    "en": "Enjoy your meal",
+    "ru": "Приятного аппетита",
+    "ipa": "/bɑˈɾi ɑ.χɔɾˈʒɑk/",
+    "soundEn": "bah-REE ah-khor-ZHAHK",
+    "soundRu": "ба-ри́ а-хор-жа́к",
+    "breakdown": [
+      {
+        "text": "բարի",
+        "soundRu": "ба-ри́",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "ախորժակ",
+        "soundRu": "а-хор-жа́к",
+        "en": "appetite",
+        "ru": "аппетит"
+      }
+    ],
+    "categories": [
+      "politeness",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 23
+    },
+    "audio": {
+      "east": "audio/hy/words/bari-akhorzhak.mp3"
+    },
+    "verified": false
+  }
+]

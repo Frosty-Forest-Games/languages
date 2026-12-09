@@ -2,7 +2,7 @@
 // and preferring cards from the same category (or look-alike letters).
 import type { Card, EnglishCard, LangConfig, LetterCard, ReadingCard, ReadingExample, WordCard } from './types';
 import type { VariantChoice } from './storage';
-import { formsOf, glyphFor, type LetterForm } from './georgian';
+import { formsOf, glyphFor, type LetterForm } from './letters';
 import { pick, shuffle } from './random';
 import { resolveExample, resolveWord, mainVariantFor, shownVariantsFor } from './variants';
 import { hasDiagram } from './diagrams';

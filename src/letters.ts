@@ -1,5 +1,10 @@
-// The four Georgian scripts. Unicode lays them out in the same order, so the other forms
-// of a modern (Mkhedruli) letter can be worked out from its code point.
+// The forms a letter card shows, for the languages with their own alphabet.
+//
+// Georgian: four scripts. Unicode lays them out in the same order, so the other forms of a modern
+// (Mkhedruli) letter can be worked out from its code point.
+// Armenian: capital and small letters (the card stores both), shown in three printed styles: sans
+// (the app's Armenian font), serif and a sign-style display font. The historical scripts
+// (Erkatagir, Bolorgir, Notrgir) and handwriting wait for trustworthy open fonts or drawings.
 
 const MKHEDRULI_FIRST = 0x10d0; // ა
 const MKHEDRULI_LAST = 0x10f0; // ჰ
@@ -11,7 +16,7 @@ const NUSKHURI_FIRST = 0x2d00; // ⴀ (old church lowercase)
 // the same in sans, serif and bold for 30 of 33 letters, and Mtavruli (capitals) is the same shape
 // drawn at one even height, so neither gets its own box. Letters whose serif print shape does
 // differ (ტ, წ, ჯ) set "printVariant": true in their data.
-export type LetterForm = 'modern' | 'print' | 'asomtavruli' | 'nuskhuri' | 'handwritten';
+export type LetterForm = 'modern' | 'print' | 'asomtavruli' | 'nuskhuri' | 'handwritten' | 'capital' | 'serif' | 'sign';
 
 export const FORM_LABELS: Record<LetterForm, string> = {
   modern: 'Modern letter',
@@ -19,10 +24,17 @@ export const FORM_LABELS: Record<LetterForm, string> = {
   asomtavruli: 'Asomtavruli (church capitals)',
   nuskhuri: 'Nuskhuri (church small letters)',
   handwritten: 'Handwritten',
+  capital: 'Capital letter',
+  serif: 'Serif print',
+  sign: 'Sign style',
 };
 
-/** The forms a letter card has, in display order. */
-export function formsOf(card: { printVariant?: boolean; handwritten?: string }): LetterForm[] {
+/** The bits of a letter card that decide its forms. */
+export interface LetterShape { letter?: string; capital?: string; printVariant?: boolean; handwritten?: string }
+
+/** The forms a letter card has, in display order. A card with a capital is Armenian-style. */
+export function formsOf(card: LetterShape): LetterForm[] {
+  if (card.capital) return ['modern', 'capital', 'serif', 'sign', ...(card.handwritten ? (['handwritten'] as const) : [])];
   return [
     'modern',
     ...(card.printVariant ? (['print'] as const) : []),
@@ -51,8 +63,12 @@ export function letterForms(letter: string): LetterForms | null {
   };
 }
 
-/** The character to show for a letter in a given form (modern and print variant differ only by font). */
-export function glyphFor(letter: string, form: LetterForm): string {
+/**
+ * The character to show for a letter in a given form. Modern, print, serif and sign differ only by
+ * font; a capital is stored on the card (Armenian ու → Ու, և → Եվ can't be worked out).
+ */
+export function glyphFor(letter: string, form: LetterForm, capital?: string): string {
+  if (form === 'capital') return capital ?? letter.toUpperCase();
   const f = letterForms(letter);
   if (!f) return letter;
   if (form === 'asomtavruli') return f.asomtavruli;

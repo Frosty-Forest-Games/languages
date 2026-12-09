@@ -1,7 +1,7 @@
 // How each kind of card looks: the full card (Learn mode, or after Reveal) and the front (Test mode).
 import type { Card, EnglishCard, LangConfig, LetterCard, ReadingCard, WordCard } from '../types';
 import { reportAudio, unreportAudio, type VariantChoice } from '../storage';
-import { FORM_LABELS, formsOf, glyphFor, type LetterForm } from '../georgian';
+import { FORM_LABELS, formsOf, glyphFor, type LetterForm } from '../letters';
 import { mainVariantFor, resolveExample, resolveWord, sameWord, shownVariantsFor, type ResolvedWord } from '../variants';
 import { parseRich } from '../rich';
 import { audioButton } from './audio';
@@ -165,7 +165,9 @@ const variantInfo = (ctx: CardCtx) => Object.fromEntries((ctx.config.variants ??
 // ---------- Word / phrase card ----------
 
 function variantBlock(card: WordCard, ctx: CardCtx, main: ResolvedWord): HTMLElement | null {
-  const codes = shownVariantsFor(card, ctx.variants);
+  // A partial variant (Western Armenian) only appears on cards that have its data.
+  const partial = new Set((ctx.config.variants ?? []).filter((v) => v.partial).map((v) => v.code));
+  const codes = shownVariantsFor(card, ctx.variants).filter((v) => !partial.has(v) || card.variants?.[v] || card.onlyIn?.includes(v));
   if (codes.length < 2) return null;
   const info = variantInfo(ctx);
   const all = codes.map((c) => resolveWord(card, c));
@@ -235,10 +237,12 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
   );
 }
 
-// ---------- Georgian letter card ----------
+// ---------- Letter card (Georgian, Armenian) ----------
 
-function glyph(letter: string, form: LetterForm, cls = 'glyph'): HTMLElement {
-  return h('span', { class: `${cls} form-${form}`, lang: 'ka' }, glyphFor(letter, form));
+/** One form of a letter. A card with a capital (Armenian) shows capital and small together where both fit. */
+function glyph(card: LetterCard, form: LetterForm, cls = 'glyph', both = false): HTMLElement {
+  const text = both && card.capital && form !== 'capital' ? `${card.capital} ${glyphFor(card.letter, form)}` : glyphFor(card.letter, form, card.capital);
+  return h('span', { class: `${cls} form-${form}`, lang: card.lang }, text);
 }
 
 const FORM_NOTES: Partial<Record<LetterForm, string>> = {
@@ -246,29 +250,53 @@ const FORM_NOTES: Partial<Record<LetterForm, string>> = {
   handwritten: 'How people write it',
   asomtavruli: 'Old church capitals',
   nuskhuri: 'Old church small letters',
+  serif: 'Books and newspapers',
+  sign: 'Display screens and signs',
 };
 
 function formTile(card: LetterCard, form: LetterForm): HTMLElement {
   const shape = form === 'handwritten' && card.handwritten
     ? h('img', { class: 'handwritten', src: card.handwritten, alt: `${card.letter}, handwritten` })
-    : glyph(card.letter, form);
+    : glyph(card, form, 'glyph', true);
   return h('figure', { class: `form-tile ${form === 'asomtavruli' || form === 'nuskhuri' ? 'church' : ''}` },
     shape,
     h('figcaption', null, h('strong', null, FORM_LABELS[form].split(' (')[0]), h('small', null, FORM_NOTES[form] ?? '')));
 }
 
+/** A letter's sound in a variant (Armenian Western), falling back to the card's own (Eastern). */
+function letterSound(card: LetterCard, v?: string) {
+  const own = (v && card.variants?.[v]) || {};
+  return { ipa: own.ipa ?? card.ipa, soundEn: own.soundEn ?? card.soundEn, soundRu: own.soundRu ?? card.soundRu, notes: own.notes };
+}
+
 function letterFull(card: LetterCard, ctx: CardCtx): HTMLElement {
-  const others = formsOf(card).filter((f) => f !== 'modern');
+  // Armenian: capital and small sit together at the top; the other boxes are printed styles.
+  const others = formsOf(card).filter((f) => f !== 'modern' && f !== 'capital');
   const hasChurch = others.some((f) => f === 'asomtavruli' || f === 'nuskhuri');
+  const info = variantInfo(ctx);
+  const main = ctx.variants?.main;
+  const s = letterSound(card, main);
+  const rows = (ctx.variants?.show ?? []).filter((v) => v !== main).map((v) => ({ v, r: letterSound(card, v) }))
+    .filter(({ r }) => r.ipa !== s.ipa || r.soundRu !== s.soundRu);
   return h(
     'article',
     { class: 'card letter' },
     h('div', { class: 'card-hero' },
-      h('div', { class: 'glyph-hero', lang: 'ka' }, card.letter),
+      h('div', { class: 'glyph-hero', lang: card.lang }, card.capital ? `${card.capital} ${card.letter}` : card.letter),
       h('div', { class: 'letter-name' }, h('strong', null, card.name)),
-      pron(card.ipa, card.soundEn, card.soundRu)),
+      pron(s.ipa, s.soundEn, s.soundRu),
+      s.notes && rich(s.notes, card.lang, 'note center'),
+      card.value !== undefined && h('p', { class: 'letter-value' }, `Number value: ${card.value.toLocaleString('en')}`)),
+    rows.length > 0 && h('section', { class: 'variants' },
+      h('h3', null, 'In other variants'),
+      rows.map(({ v, r }) => h('div', { class: 'variant-row static' },
+        h('span', { class: 'vflag', title: info[v]?.name }, info[v]?.flag ?? v),
+        h('span', { class: 'variant-text' }, info[v]?.name ?? v),
+        h('span', { class: 'ipa-inline' }, r.ipa),
+        h('span', { class: 'variant-sound', lang: 'ru' }, r.soundRu),
+        r.notes && rich(r.notes, card.lang, 'note')))),
     others.length > 0 && h('section', { class: 'detail' },
-      h('h3', null, 'Other forms of this letter'),
+      h('h3', null, card.capital ? 'Printed styles' : 'Other forms of this letter'),
       h('div', { class: 'form-grid' }, others.map((f) => formTile(card, f))),
       hasChurch && h('p', { class: 'hint' }, 'The church scripts are still seen on churches, icons and monuments.')),
     card.examples.length > 0 &&
@@ -377,7 +405,7 @@ export function renderFront(card: Card, ctx: CardCtx, face: Face): HTMLElement {
       main = h('div', { class: 'glyph-hero' },
         face.form === 'handwritten' && card.handwritten
           ? h('img', { class: 'handwritten', src: card.handwritten, alt: 'handwritten letter' })
-          : glyph(card.letter, face.form ?? 'modern', 'glyph'));
+          : glyph(card, face.form ?? 'modern', 'glyph'));
       hint = 'Name the letter or its sound';
       break;
     case 'reading': {

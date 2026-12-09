@@ -64,7 +64,7 @@ export function variantPicker(config: LangConfig, onChange?: () => void): HTMLEl
         h('button', { class: 'btn', onclick: () => save([choice.main], choice.main) }, 'Only one')),
       row('Main variant',
         h('select', { onchange: (e: Event) => save(choice.show, (e.target as HTMLSelectElement).value) },
-          choice.show.map((c) => {
+          choice.show.filter((c) => !variants.find((x) => x.code === c)?.partial).map((c) => {
             const v = variants.find((x) => x.code === c)!;
             return h('option', { value: c, selected: c === choice.main }, `${v.flag} ${v.name}`);
           })),

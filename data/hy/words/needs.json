@@ -1,0 +1,561 @@
+[
+  {
+    "id": "uzum-em",
+    "text": "ուզում եմ",
+    "en": "I want",
+    "ru": "Я хочу",
+    "ipa": "/uˈzum ɛm/",
+    "soundEn": "oo-ZOOM em",
+    "soundRu": "у-зу́м эм",
+    "context": "Дословно «хотящий я-есть»: большинство глаголов так и строятся — форма на {{-ում|-ум|окончание}} плюс {{եմ|эм|я есть}}. Мягче — {{կուզեի|ку-зэ-и́|я бы хотел}}.",
+    "breakdown": [
+      {
+        "text": "ուզում",
+        "soundRu": "у-зу́м",
+        "en": "wanting",
+        "ru": "хотящий"
+      },
+      {
+        "text": "եմ",
+        "soundRu": "эм",
+        "en": "I am",
+        "ru": "я есть (вспомогательный глагол)"
+      }
+    ],
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 1
+    },
+    "audio": {
+      "east": "audio/hy/words/uzum-em.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kuzei",
+    "text": "կուզեի",
+    "en": "I'd like",
+    "ru": "Я бы хотел(а)",
+    "ipa": "/ku.zɛˈi/",
+    "soundEn": "koo-zeh-EE",
+    "soundRu": "ку-зэ-и́",
+    "context": "Вежливая просьба в кафе или магазине. Одинаково для мужчин и женщин.",
+    "categories": [
+      "verbs",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 2
+    },
+    "audio": {
+      "east": "audio/hy/words/kuzei.mp3"
+    },
+    "verified": false,
+    "doubt": "Ударение в {{կուզեի|ку-зэ-и́|я бы хотел}} — проверить."
+  },
+  {
+    "id": "unem",
+    "text": "ունեմ",
+    "en": "I have",
+    "ru": "У меня есть",
+    "ipa": "/uˈnɛm/",
+    "soundEn": "oo-NEM",
+    "soundRu": "у-нэ́м",
+    "context": "«Нет» — {{չունեմ|чу-нэ́м|у меня нет}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 3
+    },
+    "audio": {
+      "east": "audio/hy/words/unem.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "petq-e",
+    "text": "պետք է",
+    "en": "I need / One must",
+    "ru": "Нужно, надо",
+    "ipa": "/pɛtkʰ ɛ/",
+    "soundEn": "petk eh",
+    "soundRu": "пэтк э",
+    "breakdown": [
+      {
+        "text": "պետք",
+        "soundRu": "пэтк",
+        "en": "need",
+        "ru": "нужда"
+      },
+      {
+        "text": "է",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 4
+    },
+    "audio": {
+      "east": "audio/hy/words/petq-e.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "haskanum-em",
+    "text": "հասկանում եմ",
+    "en": "I understand",
+    "ru": "Я понимаю",
+    "ipa": "/hɑs.kɑˈnum ɛm/",
+    "soundEn": "hahs-kah-NOOM em",
+    "soundRu": "һас-ка-ну́м эм",
+    "breakdown": [
+      {
+        "text": "հասկանում",
+        "soundRu": "һас-ка-ну́м",
+        "en": "understanding",
+        "ru": "понимающий"
+      },
+      {
+        "text": "եմ",
+        "soundRu": "эм",
+        "en": "I am",
+        "ru": "я есть (вспомогательный глагол)"
+      }
+    ],
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 5
+    },
+    "audio": {
+      "east": "audio/hy/words/haskanum-em.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "chem-haskanum",
+    "text": "չեմ հասկանում",
+    "en": "I don't understand",
+    "ru": "Я не понимаю",
+    "ipa": "/t͡ʃʰɛm hɑs.kɑˈnum/",
+    "soundEn": "chem hahs-kah-NOOM",
+    "soundRu": "чэм һас-ка-ну́м",
+    "context": "В отрицании {{չեմ|чэм|я не}} идёт первым: {{հասկանում եմ|һас-ка-ну́м эм|я понимаю}} → {{չեմ հասկանում|чэм һас-ка-ну́м|я не понимаю}}.",
+    "breakdown": [
+      {
+        "text": "չեմ",
+        "soundRu": "чэм",
+        "en": "I'm not",
+        "ru": "я не"
+      },
+      {
+        "text": "հասկանում",
+        "soundRu": "һас-ка-ну́м",
+        "en": "understanding",
+        "ru": "понимающий"
+      }
+    ],
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 6
+    },
+    "audio": {
+      "east": "audio/hy/words/chem-haskanum.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "khosum-em",
+    "text": "խոսում եմ",
+    "en": "I speak",
+    "ru": "Я говорю",
+    "ipa": "/χɔˈsum ɛm/",
+    "soundEn": "khoh-SOOM em",
+    "soundRu": "хо-су́м эм",
+    "context": "Глагол {{խոսել|хо-сэ́л|говорить}}. {{Ռուսերեն խոսում եմ|ру-сэ-рэ́н хо-су́м эм|я говорю по-русски}}.",
+    "breakdown": [
+      {
+        "text": "խոսում",
+        "soundRu": "хо-су́м",
+        "en": "speaking",
+        "ru": "говорящий"
+      },
+      {
+        "text": "եմ",
+        "soundRu": "эм",
+        "en": "I am",
+        "ru": "я есть (вспомогательный глагол)"
+      }
+    ],
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 7
+    },
+    "audio": {
+      "east": "audio/hy/words/khosum-em.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vcharel",
+    "text": "վճարել",
+    "en": "To pay",
+    "ru": "Платить",
+    "ipa": "/və.t͡ʃɑˈɾɛl/",
+    "soundEn": "vuh-chah-REL",
+    "soundRu": "вы-ча-рэ́л",
+    "categories": [
+      "verbs",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 8
+    },
+    "audio": {
+      "east": "audio/hy/words/vcharel.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "karogh-em",
+    "text": "կարո՞ղ եմ",
+    "en": "Can I…? / May I…?",
+    "ru": "Можно мне…? / Могу я…?",
+    "ipa": "/kɑˈɾɔʁ ɛm/",
+    "soundEn": "kah-ROGH em",
+    "soundRu": "ка-ро́гх эм",
+    "context": "Знак {{՞|вопрос}} стоит над ударной гласной: так пишется вопрос.",
+    "breakdown": [
+      {
+        "text": "կարող",
+        "soundRu": "ка-ро́гх",
+        "en": "able",
+        "ru": "способный"
+      },
+      {
+        "text": "եմ",
+        "soundRu": "эм",
+        "en": "I am",
+        "ru": "я есть (вспомогательный глагол)"
+      }
+    ],
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 9
+    },
+    "audio": {
+      "east": "audio/hy/words/karogh-em.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "gitem",
+    "text": "գիտեմ",
+    "en": "I know",
+    "ru": "Я знаю",
+    "ipa": "/ɡiˈtɛm/",
+    "soundEn": "gee-TEM",
+    "soundRu": "ги-тэ́м",
+    "context": "«Не знаю» — {{չգիտեմ|чы-ги-тэ́м|не знаю}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 10
+    },
+    "audio": {
+      "east": "audio/hy/words/gitem.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ognetseq",
+    "text": "օգնեցե՛ք",
+    "en": "Help!",
+    "ru": "Помогите!",
+    "ipa": "/ɔɡ.nɛˈt͡sʰɛkʰ/",
+    "soundEn": "og-neh-TSEK",
+    "soundRu": "ог-нэ-цэ́к",
+    "context": "Знак {{՛|ударение}} над гласной — так пишут просьбы и восклицания.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 11
+    },
+    "audio": {
+      "east": "audio/hy/words/ognetseq.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "jur",
+    "text": "ջուր",
+    "en": "Water",
+    "ru": "Вода",
+    "ipa": "/d͡ʒuɾ/",
+    "soundEn": "joor",
+    "soundRu": "джур",
+    "categories": [
+      "food-drinks"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 12
+    },
+    "audio": {
+      "east": "audio/hy/words/jur.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pogh",
+    "text": "փող",
+    "en": "Money (casual)",
+    "ru": "Деньги (разг.)",
+    "ipa": "/pʰɔʁ/",
+    "soundEn": "pogh",
+    "soundRu": "погх",
+    "context": "В официальном языке — {{դրամ|ды-ра́м|деньги, драм}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 13
+    },
+    "audio": {
+      "east": "audio/hy/words/pogh.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dram",
+    "text": "դրամ",
+    "en": "Dram (Armenian money) / Money",
+    "ru": "Драм / деньги",
+    "ipa": "/dəˈɾɑm/",
+    "soundEn": "duh-RAHM",
+    "soundRu": "ды-ра́м",
+    "context": "Деньги Армении. Знак — ֏. Скрытый звук: «ды-ра́м».",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 14
+    },
+    "audio": {
+      "east": "audio/hy/words/dram.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "qart",
+    "text": "քարտ",
+    "en": "Card",
+    "ru": "Карта",
+    "ipa": "/kʰɑɾt/",
+    "soundEn": "kahrt",
+    "soundRu": "карт",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 15
+    },
+    "audio": {
+      "east": "audio/hy/words/qart.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kankhik",
+    "text": "կանխիկ",
+    "en": "Cash",
+    "ru": "Наличные",
+    "ipa": "/kɑnˈχik/",
+    "soundEn": "kahn-KHEEK",
+    "soundRu": "кан-хи́к",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 16
+    },
+    "audio": {
+      "east": "audio/hy/words/kankhik.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hashiv",
+    "text": "հաշիվ",
+    "en": "The bill",
+    "ru": "Счёт",
+    "ipa": "/hɑˈʃiv/",
+    "soundEn": "hah-SHEEV",
+    "soundRu": "һа-ши́в",
+    "categories": [
+      "restaurant",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 17
+    },
+    "audio": {
+      "east": "audio/hy/words/hashiv.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "toms",
+    "text": "տոմս",
+    "en": "Ticket",
+    "ru": "Билет",
+    "ipa": "/tɔms/",
+    "soundEn": "toms",
+    "soundRu": "томс",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 18
+    },
+    "audio": {
+      "east": "audio/hy/words/toms.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "utelik",
+    "text": "ուտելիք",
+    "en": "Food",
+    "ru": "Еда",
+    "ipa": "/u.tɛˈlikʰ/",
+    "soundEn": "oo-teh-LEEK",
+    "soundRu": "у-тэ-ли́к",
+    "categories": [
+      "food-basics"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 19
+    },
+    "audio": {
+      "east": "audio/hy/words/utelik.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bzhishk",
+    "text": "բժիշկ",
+    "en": "Doctor",
+    "ru": "Врач",
+    "ipa": "/bəˈʒiʃk/",
+    "soundEn": "buh-ZHEESHK",
+    "soundRu": "бы-жи́шк",
+    "categories": [
+      "health",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 20
+    },
+    "audio": {
+      "east": "audio/hy/words/bzhishk.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "degh",
+    "text": "դեղ",
+    "en": "Medicine",
+    "ru": "Лекарство",
+    "ipa": "/dɛʁ/",
+    "soundEn": "degh",
+    "soundRu": "дэгх",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 21
+    },
+    "audio": {
+      "east": "audio/hy/words/degh.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vostikanutyun",
+    "text": "ոստիկանություն",
+    "en": "Police",
+    "ru": "Полиция",
+    "ipa": "/vɔs.ti.kɑ.nuˈtʰjun/",
+    "soundEn": "vos-tee-kah-noo-TYOON",
+    "soundRu": "вос-ти-ка-ну-тю́н",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 22
+    },
+    "audio": {
+      "east": "audio/hy/words/vostikanutyun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "banali",
+    "text": "բանալի",
+    "en": "Key",
+    "ru": "Ключ",
+    "ipa": "/bɑ.nɑˈli/",
+    "soundEn": "bah-nah-LEE",
+    "soundRu": "ба-на-ли́",
+    "categories": [
+      "home"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 23
+    },
+    "audio": {
+      "east": "audio/hy/words/banali.mp3"
+    },
+    "verified": false
+  }
+]

@@ -1,0 +1,1175 @@
+[
+  {
+    "id": "letter-ayb",
+    "letter": "ա",
+    "capital": "Ա",
+    "name": "ayb",
+    "ipa": "/ɑ/",
+    "soundEn": "a (as in 'father')",
+    "soundRu": "а",
+    "value": 1,
+    "examples": [
+      {
+        "text": "այո",
+        "ipa": "/ɑˈjɔ/",
+        "soundRu": "а-йо́",
+        "en": "yes",
+        "ru": "да"
+      }
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/ayb.mp3",
+    "say": "այբ | այո",
+    "verified": false
+  },
+  {
+    "id": "letter-ben",
+    "letter": "բ",
+    "capital": "Բ",
+    "name": "ben",
+    "ipa": "/b/",
+    "soundEn": "b (as in 'bed')",
+    "soundRu": "б",
+    "value": 2,
+    "variants": {
+      "west": {
+        "ipa": "/pʰ/",
+        "soundEn": "p (with a puff of air)",
+        "soundRu": "п",
+        "notes": "В западноармянском звучит как {{փ|п}}: глухо, с выдохом."
+      }
+    },
+    "examples": [
+      {
+        "text": "բարև",
+        "ipa": "/bɑˈɾɛv/",
+        "soundRu": "ба-рэ́в",
+        "en": "hello",
+        "ru": "привет"
+      }
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/ben.mp3",
+    "say": "բեն | բարև",
+    "verified": false
+  },
+  {
+    "id": "letter-gim",
+    "letter": "գ",
+    "capital": "Գ",
+    "name": "gim",
+    "ipa": "/ɡ/",
+    "soundEn": "g (as in 'go')",
+    "soundRu": "г",
+    "value": 3,
+    "variants": {
+      "west": {
+        "ipa": "/kʰ/",
+        "soundEn": "k (with a puff of air)",
+        "soundRu": "к",
+        "notes": "В западноармянском звучит как {{ք|к}}."
+      }
+    },
+    "examples": [
+      {
+        "text": "գիրք",
+        "ipa": "/ɡiɾkʰ/",
+        "soundRu": "гирк",
+        "en": "book",
+        "ru": "книга"
+      }
+    ],
+    "lookalikes": [
+      "դ",
+      "զ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/gim.mp3",
+    "say": "գիմ | գիրք",
+    "verified": false
+  },
+  {
+    "id": "letter-da",
+    "letter": "դ",
+    "capital": "Դ",
+    "name": "da",
+    "ipa": "/d/",
+    "soundEn": "d (as in 'day')",
+    "soundRu": "д",
+    "value": 4,
+    "variants": {
+      "west": {
+        "ipa": "/tʰ/",
+        "soundEn": "t (with a puff of air)",
+        "soundRu": "т",
+        "notes": "В западноармянском звучит как {{թ|т}}."
+      }
+    },
+    "examples": [
+      {
+        "text": "դուռ",
+        "ipa": "/dur/",
+        "soundRu": "дур",
+        "en": "door",
+        "ru": "дверь"
+      }
+    ],
+    "lookalikes": [
+      "գ",
+      "զ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/da.mp3",
+    "say": "դա | դուռ",
+    "verified": false
+  },
+  {
+    "id": "letter-yech",
+    "letter": "ե",
+    "capital": "Ե",
+    "name": "yech",
+    "ipa": "/ɛ/, /jɛ/",
+    "soundEn": "e (as in 'pet'); 'ye' at the start of a word",
+    "soundRu": "э; е (йэ) в начале слова",
+    "value": 5,
+    "examples": [
+      {
+        "text": "երկու",
+        "ipa": "/jɛɾˈku/",
+        "soundRu": "ер-ку́",
+        "en": "two",
+        "ru": "два"
+      }
+    ],
+    "context": "В начале слова читается «йэ» (как русское «е»): {{երկու|ер-ку́|два}}. В середине и в конце слова — чистое «э»: {{մեկ|мэк|один}}. Исключения редки: {{եմ|эм|я есть}} и другие формы этого глагола читаются без «й».",
+    "lookalikes": [
+      "է"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/yech.mp3",
+    "say": "եչ | երկու",
+    "verified": false
+  },
+  {
+    "id": "letter-za",
+    "letter": "զ",
+    "capital": "Զ",
+    "name": "za",
+    "ipa": "/z/",
+    "soundEn": "z (as in 'zoo')",
+    "soundRu": "з",
+    "value": 6,
+    "examples": [
+      {
+        "text": "զուգարան",
+        "ipa": "/zu.ɡɑˈɾɑn/",
+        "soundRu": "зу-га-ра́н",
+        "en": "toilet",
+        "ru": "туалет"
+      }
+    ],
+    "lookalikes": [
+      "գ",
+      "դ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/za.mp3",
+    "say": "զա | զուգարան",
+    "verified": false
+  },
+  {
+    "id": "letter-e",
+    "letter": "է",
+    "capital": "Է",
+    "name": "e",
+    "ipa": "/ɛ/",
+    "soundEn": "e (as in 'pet')",
+    "soundRu": "э",
+    "value": 7,
+    "examples": [
+      {
+        "text": "էժան",
+        "ipa": "/ɛˈʒɑn/",
+        "soundRu": "э-жа́н",
+        "en": "cheap",
+        "ru": "дешёвый"
+      }
+    ],
+    "context": "Всегда чистое «э», даже в начале слова. Обычно стоит в начале слова, а в середине и в конце пишут {{ե|э}}. Важное исключение — {{է|э|есть (он, она)}}.",
+    "lookalikes": [
+      "ե"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/e.mp3",
+    "say": "է | էժան",
+    "verified": false
+  },
+  {
+    "id": "letter-et",
+    "letter": "ը",
+    "capital": "Ը",
+    "name": "ət",
+    "ipa": "/ə/",
+    "soundEn": "uh (a short, neutral 'a' as in 'about')",
+    "soundRu": "ы (краткий, неясный звук)",
+    "value": 8,
+    "examples": [
+      {
+        "text": "ընկեր",
+        "ipa": "/əŋˈkɛɾ/",
+        "soundRu": "ын-кэ́р",
+        "en": "friend",
+        "ru": "друг"
+      }
+    ],
+    "context": "Краткий неясный гласный, средний между «ы» и «э». Чаще всего его слышно, но не пишут: между согласными в начале слова и внутри слова его надо добавлять самому, например {{մկրատ|мык-ра́т|ножницы}}. На этот звук никогда не падает ударение. В конце слова {{ը|ы}} — это артикль: {{գիրքը|ги́р-кы|эта книга}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/et.mp3",
+    "say": "ըթ | ընկեր",
+    "verified": false,
+    "doubt": "Название буквы: {{ըթ|ыт}} — проверить произношение."
+  },
+  {
+    "id": "letter-to",
+    "letter": "թ",
+    "capital": "Թ",
+    "name": "to",
+    "ipa": "/tʰ/",
+    "soundEn": "t (with a puff of air)",
+    "soundRu": "т",
+    "value": 9,
+    "examples": [
+      {
+        "text": "թեյ",
+        "ipa": "/tʰɛj/",
+        "soundRu": "тэй",
+        "en": "tea",
+        "ru": "чай"
+      }
+    ],
+    "context": "Глухое «т» с лёгким выдохом (придыханием), как в английском «top». Сравните с {{տ|т}} (без придыхания) и {{դ|д}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/to.mp3",
+    "say": "թո | թեյ",
+    "verified": false
+  },
+  {
+    "id": "letter-zhe",
+    "letter": "ժ",
+    "capital": "Ժ",
+    "name": "zhe",
+    "ipa": "/ʒ/",
+    "soundEn": "zh (as 's' in 'measure')",
+    "soundRu": "ж",
+    "value": 10,
+    "examples": [
+      {
+        "text": "ժամ",
+        "ipa": "/ʒɑm/",
+        "soundRu": "жам",
+        "en": "hour; o'clock",
+        "ru": "час"
+      }
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/zhe.mp3",
+    "say": "ժե | ժամ",
+    "verified": false
+  },
+  {
+    "id": "letter-ini",
+    "letter": "ի",
+    "capital": "Ի",
+    "name": "ini",
+    "ipa": "/i/",
+    "soundEn": "ee (as in 'see')",
+    "soundRu": "и",
+    "value": 20,
+    "examples": [
+      {
+        "text": "ինչ",
+        "ipa": "/int͡ʃʰ/",
+        "soundRu": "инч",
+        "en": "what",
+        "ru": "что"
+      }
+    ],
+    "context": "Всегда «и». Согласный перед ним не смягчается так сильно, как в русском.",
+    "lookalikes": [
+      "ւ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/ini.mp3",
+    "say": "ինի | ինչ",
+    "verified": false
+  },
+  {
+    "id": "letter-lyun",
+    "letter": "լ",
+    "capital": "Լ",
+    "name": "lyun",
+    "ipa": "/l/",
+    "soundEn": "l (as in 'love')",
+    "soundRu": "л",
+    "value": 30,
+    "examples": [
+      {
+        "text": "լավ",
+        "ipa": "/lɑv/",
+        "soundRu": "лав",
+        "en": "good",
+        "ru": "хорошо"
+      }
+    ],
+    "context": "Звук между русскими «л» и «ль», как в немецком или французском.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/lyun.mp3",
+    "say": "լյուն | լավ",
+    "verified": false
+  },
+  {
+    "id": "letter-khe",
+    "letter": "խ",
+    "capital": "Խ",
+    "name": "khe",
+    "ipa": "/χ/",
+    "soundEn": "kh (as 'ch' in Scottish 'loch')",
+    "soundRu": "х",
+    "value": 40,
+    "examples": [
+      {
+        "text": "խնձոր",
+        "ipa": "/χənˈd͡zɔɾ/",
+        "soundRu": "хын-дзо́р",
+        "en": "apple",
+        "ru": "яблоко"
+      }
+    ],
+    "context": "Как русское «х», только чуть глубже в горле.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/khe.mp3",
+    "say": "խե | խնձոր",
+    "verified": false
+  },
+  {
+    "id": "letter-tsa",
+    "letter": "ծ",
+    "capital": "Ծ",
+    "name": "tsa",
+    "ipa": "/t͡s/",
+    "soundEn": "ts (no puff of air)",
+    "soundRu": "ц (без придыхания)",
+    "value": 50,
+    "variants": {
+      "west": {
+        "ipa": "/d͡z/",
+        "soundEn": "dz",
+        "soundRu": "дз",
+        "notes": "В западноармянском звучит как {{ձ|дз}}."
+      }
+    },
+    "examples": [
+      {
+        "text": "ծով",
+        "ipa": "/t͡sɔv/",
+        "soundRu": "цов",
+        "en": "sea",
+        "ru": "море"
+      }
+    ],
+    "context": "Как русское «ц», без выдоха. Сравните: {{ց|ц}} — с выдохом, {{ձ|дз}} — звонкое.",
+    "lookalikes": [
+      "ճ",
+      "ձ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/tsa.mp3",
+    "say": "ծա | ծով",
+    "verified": false,
+    "doubt": "Глухой без придыхания: проверить у носителя, не звучит ли он с гортанной смычкой (абруптивно), как в грузинском. Пока записан просто, без апострофа."
+  },
+  {
+    "id": "letter-ken",
+    "letter": "կ",
+    "capital": "Կ",
+    "name": "ken",
+    "ipa": "/k/",
+    "soundEn": "k (no puff of air, as in 'skip')",
+    "soundRu": "к (без придыхания)",
+    "value": 60,
+    "variants": {
+      "west": {
+        "ipa": "/ɡ/",
+        "soundEn": "g",
+        "soundRu": "г",
+        "notes": "В западноармянском звучит как {{գ|г}}."
+      }
+    },
+    "examples": [
+      {
+        "text": "կաթ",
+        "ipa": "/kɑtʰ/",
+        "soundRu": "кат",
+        "en": "milk",
+        "ru": "молоко"
+      }
+    ],
+    "context": "Как русское «к», без выдоха. Сравните: {{ք|к}} — с выдохом, {{գ|г}} — звонкое.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/ken.mp3",
+    "say": "կեն | կաթ",
+    "verified": false,
+    "doubt": "Глухой без придыхания: проверить у носителя, не звучит ли он с гортанной смычкой (абруптивно), как в грузинском. Пока записан просто, без апострофа."
+  },
+  {
+    "id": "letter-ho",
+    "letter": "հ",
+    "capital": "Հ",
+    "name": "ho",
+    "ipa": "/h/",
+    "soundEn": "h (as in 'house')",
+    "soundRu": "һ (лёгкое, выдохом)",
+    "value": 70,
+    "examples": [
+      {
+        "text": "հաց",
+        "ipa": "/hɑt͡sʰ/",
+        "soundRu": "һац",
+        "en": "bread",
+        "ru": "хлеб"
+      }
+    ],
+    "context": "Лёгкий выдох, как английское «h» в «house», а не русское «х». В чтении он записан буквой «һ».",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/ho.mp3",
+    "say": "հո | հաց",
+    "verified": false
+  },
+  {
+    "id": "letter-dza",
+    "letter": "ձ",
+    "capital": "Ձ",
+    "name": "dza",
+    "ipa": "/d͡z/",
+    "soundEn": "dz (as in 'adze')",
+    "soundRu": "дз",
+    "value": 80,
+    "variants": {
+      "west": {
+        "ipa": "/t͡sʰ/",
+        "soundEn": "ts (with a puff of air)",
+        "soundRu": "ц",
+        "notes": "В западноармянском звучит как {{ց|ц}}."
+      }
+    },
+    "examples": [
+      {
+        "text": "ձուկ",
+        "ipa": "/d͡zuk/",
+        "soundRu": "дзук",
+        "en": "fish",
+        "ru": "рыба"
+      }
+    ],
+    "lookalikes": [
+      "ծ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/dza.mp3",
+    "say": "ձա | ձուկ",
+    "verified": false
+  },
+  {
+    "id": "letter-ghat",
+    "letter": "ղ",
+    "capital": "Ղ",
+    "name": "ghat",
+    "ipa": "/ʁ/",
+    "soundEn": "gh (like a French 'r', in the throat)",
+    "soundRu": "гх (горловое, как французское «r»)",
+    "value": 90,
+    "examples": [
+      {
+        "text": "աղ",
+        "ipa": "/ɑʁ/",
+        "soundRu": "агх",
+        "en": "salt",
+        "ru": "соль"
+      }
+    ],
+    "context": "Звонкий горловой звук, как картавое французское «r» или звонкое «х». Мягкое «г» в южнорусском говоре близко к нему.",
+    "lookalikes": [
+      "ո",
+      "ռ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/ghat.mp3",
+    "say": "ղատ | աղ",
+    "verified": false,
+    "doubt": "Слов, которые начинаются с {{ղ|гх}}, почти нет, поэтому пример — {{աղ|агх|соль}}."
+  },
+  {
+    "id": "letter-che",
+    "letter": "ճ",
+    "capital": "Ճ",
+    "name": "che",
+    "ipa": "/t͡ʃ/",
+    "soundEn": "ch (no puff of air)",
+    "soundRu": "ч (без придыхания)",
+    "value": 100,
+    "variants": {
+      "west": {
+        "ipa": "/d͡ʒ/",
+        "soundEn": "j",
+        "soundRu": "дж",
+        "notes": "В западноармянском звучит как {{ջ|дж}}."
+      }
+    },
+    "examples": [
+      {
+        "text": "ճանապարհ",
+        "ipa": "/t͡ʃɑ.nɑˈpɑɾh/",
+        "soundRu": "ча-на-па́рһ",
+        "en": "road, way",
+        "ru": "дорога"
+      }
+    ],
+    "context": "Твёрдое «ч», без выдоха. Сравните: {{չ|ч}} — с выдохом, {{ջ|дж}} — звонкое.",
+    "lookalikes": [
+      "ծ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/che.mp3",
+    "say": "ճե | ճանապարհ",
+    "verified": false,
+    "doubt": "Глухой без придыхания: проверить у носителя, не звучит ли он с гортанной смычкой (абруптивно), как в грузинском. Пока записан просто, без апострофа."
+  },
+  {
+    "id": "letter-men",
+    "letter": "մ",
+    "capital": "Մ",
+    "name": "men",
+    "ipa": "/m/",
+    "soundEn": "m (as in 'man')",
+    "soundRu": "м",
+    "value": 200,
+    "examples": [
+      {
+        "text": "մեկ",
+        "ipa": "/mɛk/",
+        "soundRu": "мэк",
+        "en": "one",
+        "ru": "один"
+      }
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/men.mp3",
+    "say": "մեն | մեկ",
+    "verified": false
+  },
+  {
+    "id": "letter-yi",
+    "letter": "յ",
+    "capital": "Յ",
+    "name": "yi",
+    "ipa": "/j/",
+    "soundEn": "y (as in 'yes')",
+    "soundRu": "й",
+    "value": 300,
+    "variants": {
+      "west": {
+        "ipa": "/j/, /h/",
+        "soundEn": "y; h at the start of a word",
+        "soundRu": "й; һ в начале слова",
+        "notes": "В западноармянском в начале слова звучит как {{հ|һ}}: имя {{Յակոբ|һа-ко́б|Акоп}}."
+      }
+    },
+    "examples": [
+      {
+        "text": "յոթ",
+        "ipa": "/jɔtʰ/",
+        "soundRu": "йот",
+        "en": "seven",
+        "ru": "семь"
+      }
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/yi.mp3",
+    "say": "յի | յոթ",
+    "verified": false,
+    "doubt": "Название буквы: в восточном варианте {{յի|йи}}, в западном «hi» — проверить."
+  },
+  {
+    "id": "letter-nu",
+    "letter": "ն",
+    "capital": "Ն",
+    "name": "nu",
+    "ipa": "/n/",
+    "soundEn": "n (as in 'no')",
+    "soundRu": "н",
+    "value": 400,
+    "examples": [
+      {
+        "text": "նամակ",
+        "ipa": "/nɑˈmɑk/",
+        "soundRu": "на-ма́к",
+        "en": "letter (mail)",
+        "ru": "письмо"
+      }
+    ],
+    "context": "Перед {{գ|г}} и {{կ|к}} звучит как «н» в «банк»: {{ընկեր|ын-кэ́р|друг}}.",
+    "lookalikes": [
+      "ս"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/nu.mp3",
+    "say": "նու | նամակ",
+    "verified": false
+  },
+  {
+    "id": "letter-sha",
+    "letter": "շ",
+    "capital": "Շ",
+    "name": "sha",
+    "ipa": "/ʃ/",
+    "soundEn": "sh (as in 'shop')",
+    "soundRu": "ш",
+    "value": 500,
+    "examples": [
+      {
+        "text": "շուն",
+        "ipa": "/ʃun/",
+        "soundRu": "шун",
+        "en": "dog",
+        "ru": "собака"
+      }
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/sha.mp3",
+    "say": "շա | շուն",
+    "verified": false
+  },
+  {
+    "id": "letter-vo",
+    "letter": "ո",
+    "capital": "Ո",
+    "name": "vo",
+    "ipa": "/ɔ/, /vɔ/",
+    "soundEn": "o (as in 'more'); 'vo' at the start of a word",
+    "soundRu": "о; во в начале слова",
+    "value": 600,
+    "examples": [
+      {
+        "text": "ոսկի",
+        "ipa": "/vɔsˈki/",
+        "soundRu": "вос-ки́",
+        "en": "gold",
+        "ru": "золото"
+      }
+    ],
+    "context": "В начале слова читается «во»: {{ոսկի|вос-ки́|золото}}. Исключение — {{ով|ов|кто}}. Внутри слова — «о»: {{տոն|тон|праздник}}. Вместе с {{ւ|в}} даёт звук «у»: {{ու|у}}.",
+    "lookalikes": [
+      "ռ",
+      "ղ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/vo.mp3",
+    "say": "վո | ոսկի",
+    "verified": false
+  },
+  {
+    "id": "letter-cha",
+    "letter": "չ",
+    "capital": "Չ",
+    "name": "cha",
+    "ipa": "/t͡ʃʰ/",
+    "soundEn": "ch (with a puff of air)",
+    "soundRu": "ч",
+    "value": 700,
+    "examples": [
+      {
+        "text": "չորս",
+        "ipa": "/t͡ʃʰɔɾs/",
+        "soundRu": "чорс",
+        "en": "four",
+        "ru": "четыре"
+      }
+    ],
+    "context": "Как «ч» с выдохом. Перед глаголом это отрицание «не»: {{չեմ հասկանում|чэм һас-ка-ну́м|я не понимаю}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/cha.mp3",
+    "say": "չա | չորս",
+    "verified": false
+  },
+  {
+    "id": "letter-pe",
+    "letter": "պ",
+    "capital": "Պ",
+    "name": "pe",
+    "ipa": "/p/",
+    "soundEn": "p (no puff of air, as in 'spin')",
+    "soundRu": "п (без придыхания)",
+    "value": 800,
+    "variants": {
+      "west": {
+        "ipa": "/b/",
+        "soundEn": "b",
+        "soundRu": "б",
+        "notes": "В западноармянском звучит как {{բ|б}}: имя {{Պետրոս|бэд-ро́с|Пётр}} там «Бедрос»."
+      }
+    },
+    "examples": [
+      {
+        "text": "պանիր",
+        "ipa": "/pɑˈniɾ/",
+        "soundRu": "па-ни́р",
+        "en": "cheese",
+        "ru": "сыр"
+      }
+    ],
+    "context": "Как русское «п», без выдоха. Сравните: {{փ|п}} — с выдохом, {{բ|б}} — звонкое.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/pe.mp3",
+    "say": "պե | պանիր",
+    "verified": false,
+    "doubt": "Глухой без придыхания: проверить у носителя, не звучит ли он с гортанной смычкой (абруптивно), как в грузинском. Пока записан просто, без апострофа."
+  },
+  {
+    "id": "letter-je",
+    "letter": "ջ",
+    "capital": "Ջ",
+    "name": "je",
+    "ipa": "/d͡ʒ/",
+    "soundEn": "j (as in 'jam')",
+    "soundRu": "дж",
+    "value": 900,
+    "variants": {
+      "west": {
+        "ipa": "/t͡ʃʰ/",
+        "soundEn": "ch (with a puff of air)",
+        "soundRu": "ч",
+        "notes": "В западноармянском звучит как {{չ|ч}}."
+      }
+    },
+    "examples": [
+      {
+        "text": "ջուր",
+        "ipa": "/d͡ʒuɾ/",
+        "soundRu": "джур",
+        "en": "water",
+        "ru": "вода"
+      }
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/je.mp3",
+    "say": "ջե | ջուր",
+    "verified": false
+  },
+  {
+    "id": "letter-ra",
+    "letter": "ռ",
+    "capital": "Ռ",
+    "name": "ra",
+    "ipa": "/r/",
+    "soundEn": "rr (rolled r)",
+    "soundRu": "р (раскатистое)",
+    "value": 1000,
+    "examples": [
+      {
+        "text": "ռուսերեն",
+        "ipa": "/ru.sɛˈɾɛn/",
+        "soundRu": "ру-сэ-рэ́н",
+        "en": "Russian (language)",
+        "ru": "русский язык"
+      }
+    ],
+    "context": "Раскатистое «р» с несколькими ударами языка. Сравните с {{ր|р}} — один короткий удар.",
+    "lookalikes": [
+      "ո",
+      "ղ"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/ra.mp3",
+    "say": "ռա | ռուսերեն",
+    "verified": false
+  },
+  {
+    "id": "letter-se",
+    "letter": "ս",
+    "capital": "Ս",
+    "name": "se",
+    "ipa": "/s/",
+    "soundEn": "s (as in 'sun')",
+    "soundRu": "с",
+    "value": 2000,
+    "examples": [
+      {
+        "text": "սուրճ",
+        "ipa": "/suɾt͡ʃ/",
+        "soundRu": "сурч",
+        "en": "coffee",
+        "ru": "кофе"
+      }
+    ],
+    "lookalikes": [
+      "ն"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/se.mp3",
+    "say": "սե | սուրճ",
+    "verified": false
+  },
+  {
+    "id": "letter-vev",
+    "letter": "վ",
+    "capital": "Վ",
+    "name": "vev",
+    "ipa": "/v/",
+    "soundEn": "v (as in 'van')",
+    "soundRu": "в",
+    "value": 3000,
+    "examples": [
+      {
+        "text": "վարդ",
+        "ipa": "/vɑɾd/",
+        "soundRu": "вард",
+        "en": "rose",
+        "ru": "роза"
+      }
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/vev.mp3",
+    "say": "վեվ | վարդ",
+    "verified": false
+  },
+  {
+    "id": "letter-tyun",
+    "letter": "տ",
+    "capital": "Տ",
+    "name": "tyun",
+    "ipa": "/t/",
+    "soundEn": "t (no puff of air, as in 'stop')",
+    "soundRu": "т (без придыхания)",
+    "value": 4000,
+    "variants": {
+      "west": {
+        "ipa": "/d/",
+        "soundEn": "d",
+        "soundRu": "д",
+        "notes": "В западноармянском звучит как {{դ|д}}."
+      }
+    },
+    "examples": [
+      {
+        "text": "տուն",
+        "ipa": "/tun/",
+        "soundRu": "тун",
+        "en": "house, home",
+        "ru": "дом"
+      }
+    ],
+    "context": "Как русское «т», без выдоха. Сравните: {{թ|т}} — с выдохом, {{դ|д}} — звонкое.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/tyun.mp3",
+    "say": "տյուն | տուն",
+    "verified": false,
+    "doubt": "Глухой без придыхания: проверить у носителя, не звучит ли он с гортанной смычкой (абруптивно), как в грузинском. Пока записан просто, без апострофа."
+  },
+  {
+    "id": "letter-re",
+    "letter": "ր",
+    "capital": "Ր",
+    "name": "re",
+    "ipa": "/ɾ/",
+    "soundEn": "r (one quick tap)",
+    "soundRu": "р (один удар)",
+    "value": 5000,
+    "examples": [
+      {
+        "text": "րոպե",
+        "ipa": "/ɾɔˈpɛ/",
+        "soundRu": "ро-пэ́",
+        "en": "minute",
+        "ru": "минута"
+      }
+    ],
+    "context": "Короткое «р» с одним ударом языка, как в русском «гора». Слова с него начинаются редко.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/re.mp3",
+    "say": "րե | րոպե",
+    "verified": false
+  },
+  {
+    "id": "letter-tso",
+    "letter": "ց",
+    "capital": "Ց",
+    "name": "tso",
+    "ipa": "/t͡sʰ/",
+    "soundEn": "ts (with a puff of air)",
+    "soundRu": "ц",
+    "value": 6000,
+    "examples": [
+      {
+        "text": "ցուրտ",
+        "ipa": "/t͡sʰuɾt/",
+        "soundRu": "цурт",
+        "en": "cold",
+        "ru": "холод"
+      }
+    ],
+    "context": "Как «ц» с выдохом. Сравните с {{ծ|ц}} — без выдоха.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/tso.mp3",
+    "say": "ցո | ցուրտ",
+    "verified": false
+  },
+  {
+    "id": "letter-vyun",
+    "letter": "ւ",
+    "capital": "Ւ",
+    "name": "vyun",
+    "ipa": "/v/",
+    "soundEn": "v (today only in the pair for 'u')",
+    "soundRu": "в",
+    "value": 7000,
+    "examples": [
+      {
+        "text": "դու",
+        "ipa": "/du/",
+        "soundRu": "ду",
+        "en": "you (informal)",
+        "ru": "ты"
+      }
+    ],
+    "context": "Сегодня в восточноармянском сама по себе не встречается: она пишется только в паре {{ու|у}}, которая читается «у». В западноармянском (старое правописание) её пишут чаще, там она читается «в»: {{աւելի|а-вэ-ли́|больше}}.",
+    "lookalikes": [
+      "ի"
+    ],
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/vyun.mp3",
+    "say": "վյուն | դու",
+    "verified": false,
+    "doubt": "Название буквы: {{վյուն|вюн|вюн (название буквы)}} (восточное) или {{հյուն|һюн|һюн (название буквы)}} (старое) — проверить. Пример {{դու|ду|ты}} показывает её внутри {{ու|у}}."
+  },
+  {
+    "id": "letter-pyur",
+    "letter": "փ",
+    "capital": "Փ",
+    "name": "pyur",
+    "ipa": "/pʰ/",
+    "soundEn": "p (with a puff of air)",
+    "soundRu": "п",
+    "value": 8000,
+    "examples": [
+      {
+        "text": "փող",
+        "ipa": "/pʰɔʁ/",
+        "soundRu": "погх",
+        "en": "money (casual)",
+        "ru": "деньги (разг.)"
+      }
+    ],
+    "context": "Как «п» с выдохом, как в английском «pot». Сравните с {{պ|п}} — без выдоха.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/pyur.mp3",
+    "say": "փյուր | փող",
+    "verified": false
+  },
+  {
+    "id": "letter-ke",
+    "letter": "ք",
+    "capital": "Ք",
+    "name": "ke",
+    "ipa": "/kʰ/",
+    "soundEn": "k (with a puff of air)",
+    "soundRu": "к",
+    "value": 9000,
+    "examples": [
+      {
+        "text": "քաղաք",
+        "ipa": "/kʰɑˈʁɑkʰ/",
+        "soundRu": "ка-гха́к",
+        "en": "city",
+        "ru": "город"
+      }
+    ],
+    "context": "Как «к» с выдохом, как в английском «kite». Сравните с {{կ|к}} — без выдоха.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/ke.mp3",
+    "say": "քե | քաղաք",
+    "verified": false
+  },
+  {
+    "id": "letter-o",
+    "letter": "օ",
+    "capital": "Օ",
+    "name": "o",
+    "ipa": "/ɔ/",
+    "soundEn": "o (as in 'more')",
+    "soundRu": "о",
+    "examples": [
+      {
+        "text": "օր",
+        "ipa": "/ɔɾ/",
+        "soundRu": "ор",
+        "en": "day",
+        "ru": "день"
+      }
+    ],
+    "context": "Всегда «о», даже в начале слова (без «в»). Добавлена в алфавит в Средние века, поэтому числового значения у неё нет.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/o.mp3",
+    "say": "օ | օր",
+    "verified": false
+  },
+  {
+    "id": "letter-fe",
+    "letter": "ֆ",
+    "capital": "Ֆ",
+    "name": "fe",
+    "ipa": "/f/",
+    "soundEn": "f (as in 'fun')",
+    "soundRu": "ф",
+    "examples": [
+      {
+        "text": "ֆուտբոլ",
+        "ipa": "/futˈbɔl/",
+        "soundRu": "фут-бо́л",
+        "en": "football",
+        "ru": "футбол"
+      }
+    ],
+    "context": "Встречается в основном в заимствованных словах. Добавлена в Средние века, числового значения нет.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/fe.mp3",
+    "say": "ֆե | ֆուտբոլ",
+    "verified": false
+  },
+  {
+    "id": "letter-u",
+    "letter": "ու",
+    "capital": "Ու",
+    "name": "u",
+    "ipa": "/u/",
+    "soundEn": "oo (as in 'food')",
+    "soundRu": "у",
+    "examples": [
+      {
+        "text": "ուտել",
+        "ipa": "/uˈtɛl/",
+        "soundRu": "у-тэ́л",
+        "en": "to eat",
+        "ru": "есть (кушать)"
+      }
+    ],
+    "context": "Две буквы {{ո|о}} + {{ւ|в}} вместе читаются как одно «у». Её обычно считают отдельной буквой алфавита.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/u.mp3",
+    "say": "ու | ուտել",
+    "verified": false,
+    "doubt": "Считать ли {{ու|у}} отдельной буквой, источники расходятся; в приложении она отдельной карточкой."
+  },
+  {
+    "id": "letter-yev",
+    "letter": "և",
+    "capital": "Եվ",
+    "name": "yev",
+    "ipa": "/jɛv/, /ɛv/",
+    "soundEn": "yev; 'ev' inside a word",
+    "soundRu": "ев; эв внутри слова",
+    "examples": [
+      {
+        "text": "Երևան",
+        "ipa": "/jɛ.ɾɛˈvɑn/",
+        "soundRu": "е-рэ-ва́н",
+        "en": "Yerevan",
+        "ru": "Ереван"
+      }
+    ],
+    "context": "Слитное написание {{ե|э}} + {{վ|в}}. В начале слова «ев», внутри слова «эв»: {{Երևան|е-рэ-ва́н|Ереван}}. Отдельным словом {{և|ев|и}} значит «и». Заглавной формы у неё нет: в начале предложения пишут {{Եվ|ев|и}}.",
+    "categories": [
+      "alphabet"
+    ],
+    "audio": "audio/hy/letters/yev.mp3",
+    "say": "եվ | Երևան",
+    "verified": false
+  }
+]

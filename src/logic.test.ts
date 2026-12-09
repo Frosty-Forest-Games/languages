@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { LANG_ORDER, configs, loadLanguage, mergeCategories, myLanguages } from './data';
 import { getDeck, getMenu, learnFirstCards } from './decks';
-import { formsOf, glyphFor, letterForms } from './georgian';
+import { formsOf, glyphFor, letterForms } from './letters';
 import { buildNumber, buildPrice, formula, frenchFormula, pluralForm, practiceCards, stressRu, type NumberParts } from './numbers';
 import kaNumberParts from '../data/ka/number-parts.json';
 import plNumberParts from '../data/pl/number-parts.json';

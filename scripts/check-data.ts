@@ -28,6 +28,7 @@ const FOREIGN: Record<string, RegExp> = {
   pl: /[A-Za-zÀ-ÖØ-öø-ž]+/, // × and ÷ sit in this range but are not letters
   fr: /[A-Za-zÀ-ÖØ-öø-ž]+/,
   es: /[A-Za-zÀ-ÖØ-öø-ž]+/,
+  hy: /[\u0531-\u0587\uFB13-\uFB17]+/,
 };
 const NOTE_FIELDS = ['context', 'rule', 'notes', 'doubt'];
 

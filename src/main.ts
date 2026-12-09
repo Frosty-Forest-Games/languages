@@ -4,6 +4,10 @@ import '@fontsource/charis-sil/400.css';
 import '@fontsource/noto-sans-georgian/georgian-400.css';
 import '@fontsource/noto-sans-georgian/georgian-600.css';
 import '@fontsource/noto-serif-georgian/georgian-400.css';
+import '@fontsource/noto-sans-armenian/armenian-400.css';
+import '@fontsource/noto-sans-armenian/armenian-600.css';
+import '@fontsource/noto-serif-armenian/armenian-400.css';
+import '@fontsource/handjet/armenian-500.css';
 import './styles.css';
 
 import type { LangCode } from './types';

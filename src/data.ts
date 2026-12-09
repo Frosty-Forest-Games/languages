@@ -14,7 +14,7 @@ const numberPartFiles = import.meta.glob<NumberParts>('../data/*/number-parts.js
 // Every MP3 in audio/ becomes a URL. A card whose audio file is missing simply has no audio button.
 const audioFiles = import.meta.glob<string>('../audio/**/*.mp3', { eager: true, query: '?url', import: 'default' });
 
-export const LANG_ORDER: LangCode[] = ['ka', 'pl', 'fr', 'es', 'en'];
+export const LANG_ORDER: LangCode[] = ['ka', 'pl', 'fr', 'es', 'hy', 'en'];
 
 export const configs = Object.fromEntries(
   Object.values(configFiles).map((c) => [c.code, c]),

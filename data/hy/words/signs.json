@@ -1,0 +1,558 @@
+[
+  {
+    "id": "mutq",
+    "text": "մուտք",
+    "en": "Entrance",
+    "ru": "Вход",
+    "ipa": "/mutkʰ/",
+    "soundEn": "mootk",
+    "soundRu": "мутк",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 1
+    },
+    "audio": {
+      "east": "audio/hy/words/mutq.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yelq",
+    "text": "ելք",
+    "en": "Exit",
+    "ru": "Выход",
+    "ipa": "/jɛlkʰ/",
+    "soundEn": "yelk",
+    "soundRu": "елк",
+    "context": "Читается «елк»: {{ե|е|е}} в начале слова.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 2
+    },
+    "audio": {
+      "east": "audio/hy/words/yelq.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vtarayin-yelq",
+    "text": "վթարային ելք",
+    "en": "Emergency exit",
+    "ru": "Аварийный выход",
+    "ipa": "/və.tʰɑ.ɾɑˈjin jɛlkʰ/",
+    "soundEn": "vuh-tah-rah-YEEN yelk",
+    "soundRu": "вы-та-ра-йи́н елк",
+    "breakdown": [
+      {
+        "text": "վթարային",
+        "soundRu": "вы-та-ра-йи́н",
+        "en": "emergency",
+        "ru": "аварийный"
+      },
+      {
+        "text": "ելք",
+        "soundRu": "елк",
+        "en": "exit",
+        "ru": "выход"
+      }
+    ],
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 3
+    },
+    "audio": {
+      "east": "audio/hy/words/vtarayin-yelq.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bats-e",
+    "text": "բաց է",
+    "en": "Open",
+    "ru": "Открыто",
+    "ipa": "/bɑt͡sʰ ɛ/",
+    "soundEn": "bahts eh",
+    "soundRu": "бац э",
+    "context": "Дословно «открыт есть». Закрыто — {{փակ է|пак э|закрыто}}.",
+    "breakdown": [
+      {
+        "text": "բաց",
+        "soundRu": "бац",
+        "en": "open",
+        "ru": "открытый"
+      },
+      {
+        "text": "է",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 4
+    },
+    "audio": {
+      "east": "audio/hy/words/bats-e.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pak-e",
+    "text": "փակ է",
+    "en": "Closed",
+    "ru": "Закрыто",
+    "ipa": "/pʰɑk ɛ/",
+    "soundEn": "pahk eh",
+    "soundRu": "пак э",
+    "breakdown": [
+      {
+        "text": "փակ",
+        "soundRu": "пак",
+        "en": "closed",
+        "ru": "закрытый"
+      },
+      {
+        "text": "է",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 5
+    },
+    "audio": {
+      "east": "audio/hy/words/pak-e.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ashkhatum-e",
+    "text": "աշխատում է",
+    "en": "Open (working)",
+    "ru": "Работает",
+    "ipa": "/ɑʃ.χɑˈtum ɛ/",
+    "soundEn": "ahsh-khah-TOOM eh",
+    "soundRu": "аш-ха-ту́м э",
+    "context": "Дословно «работает». Так говорят о магазине, банкомате, лифте.",
+    "breakdown": [
+      {
+        "text": "աշխատում",
+        "soundRu": "аш-ха-ту́м",
+        "en": "working",
+        "ru": "работающий"
+      },
+      {
+        "text": "է",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 6
+    },
+    "audio": {
+      "east": "audio/hy/words/ashkhatum-e.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zugaran",
+    "text": "զուգարան",
+    "en": "Toilet",
+    "ru": "Туалет",
+    "ipa": "/zu.ɡɑˈɾɑn/",
+    "soundEn": "zoo-gah-RAHN",
+    "soundRu": "зу-га-ра́н",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 7
+    },
+    "audio": {
+      "east": "audio/hy/words/zugaran.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hrel",
+    "text": "հրել",
+    "en": "Push",
+    "ru": "От себя (толкать)",
+    "ipa": "/həˈɾɛl/",
+    "soundEn": "huh-REL",
+    "soundRu": "һы-рэ́л",
+    "context": "Надпись на двери: «толкать».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 8
+    },
+    "audio": {
+      "east": "audio/hy/words/hrel.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "qashel",
+    "text": "քաշել",
+    "en": "Pull",
+    "ru": "К себе (тянуть)",
+    "ipa": "/kʰɑˈʃɛl/",
+    "soundEn": "kah-SHEL",
+    "soundRu": "ка-шэ́л",
+    "context": "Надпись на двери: «тянуть».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 9
+    },
+    "audio": {
+      "east": "audio/hy/words/qashel.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "deghatun",
+    "text": "դեղատուն",
+    "en": "Pharmacy",
+    "ru": "Аптека",
+    "ipa": "/dɛ.ʁɑˈtun/",
+    "soundEn": "deh-ghah-TOON",
+    "soundRu": "дэ-гха-ту́н",
+    "context": "Дословно «дом лекарств»: {{դեղ|дэгх|лекарство}} + {{տուն|тун|дом}}.",
+    "categories": [
+      "health",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 10
+    },
+    "audio": {
+      "east": "audio/hy/words/deghatun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hivandanots",
+    "text": "հիվանդանոց",
+    "en": "Hospital",
+    "ru": "Больница",
+    "ipa": "/hi.vɑn.dɑˈnɔt͡sʰ/",
+    "soundEn": "hee-vahn-dah-NOTS",
+    "soundRu": "һи-ван-да-но́ц",
+    "context": "От {{հիվանդ|һи-ва́нд|больной}}.",
+    "categories": [
+      "health",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 11
+    },
+    "audio": {
+      "east": "audio/hy/words/hivandanots.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dramarkgh",
+    "text": "դրամարկղ",
+    "en": "Cash desk, checkout",
+    "ru": "Касса",
+    "ipa": "/də.ɾɑˈmɑɾ.kəʁ/",
+    "soundEn": "duh-rah-MAHR-kuhgh",
+    "soundRu": "ды-ра-ма́р-кыгх",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 12
+    },
+    "audio": {
+      "east": "audio/hy/words/dramarkgh.mp3"
+    },
+    "verified": false,
+    "doubt": "Где звучат скрытые звуки в {{դրամարկղ|ды-ра-ма́р-кыгх|касса}} — проверить."
+  },
+  {
+    "id": "bankomat",
+    "text": "բանկոմատ",
+    "en": "Cash machine, ATM",
+    "ru": "Банкомат",
+    "ipa": "/bɑŋ.kɔˈmɑt/",
+    "soundEn": "bahn-koh-MAHT",
+    "soundRu": "бан-ко-ма́т",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 13
+    },
+    "audio": {
+      "east": "audio/hy/words/bankomat.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kangar",
+    "text": "կանգառ",
+    "en": "Stop (bus, tram)",
+    "ru": "Остановка",
+    "ipa": "/kɑŋˈɡɑr/",
+    "soundEn": "kahn-GAHR",
+    "soundRu": "кан-га́р",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 14
+    },
+    "audio": {
+      "east": "audio/hy/words/kangar.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "metro",
+    "text": "մետրո",
+    "en": "Metro",
+    "ru": "Метро",
+    "ipa": "/mɛtˈɾɔ/",
+    "soundEn": "met-ROH",
+    "soundRu": "мэт-ро́",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 15
+    },
+    "audio": {
+      "east": "audio/hy/words/metro.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kayaran",
+    "text": "կայարան",
+    "en": "Station",
+    "ru": "Вокзал, станция",
+    "ipa": "/kɑ.jɑˈɾɑn/",
+    "soundEn": "kah-yah-RAHN",
+    "soundRu": "ка-я-ра́н",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 16
+    },
+    "audio": {
+      "east": "audio/hy/words/kayaran.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "argelvum-e",
+    "text": "արգելվում է",
+    "en": "Prohibited",
+    "ru": "Запрещено",
+    "ipa": "/ɑɾ.ɡɛlˈvum ɛ/",
+    "soundEn": "ahr-gel-VOOM eh",
+    "soundRu": "ар-гэл-ву́м э",
+    "context": "Пишут на табличках: «… запрещено».",
+    "breakdown": [
+      {
+        "text": "արգելվում",
+        "soundRu": "ар-гэл-ву́м",
+        "en": "being forbidden",
+        "ru": "запрещается"
+      },
+      {
+        "text": "է",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 17
+    },
+    "audio": {
+      "east": "audio/hy/words/argelvum-e.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ushadrutyun",
+    "text": "ուշադրություն",
+    "en": "Attention!",
+    "ru": "Внимание!",
+    "ipa": "/u.ʃɑd.ɾuˈtʰjun/",
+    "soundEn": "oo-shahd-roo-TYOON",
+    "soundRu": "у-шад-ру-тю́н",
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 18
+    },
+    "audio": {
+      "east": "audio/hy/words/ushadrutyun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zgushatsum",
+    "text": "զգուշացում",
+    "en": "Warning",
+    "ru": "Предупреждение",
+    "ipa": "/əz.ɡu.ʃɑˈt͡sʰum/",
+    "soundEn": "uhz-goo-shah-TSOOM",
+    "soundRu": "ыз-гу-ша-цу́м",
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 19
+    },
+    "audio": {
+      "east": "audio/hy/words/zgushatsum.mp3"
+    },
+    "verified": false,
+    "doubt": "Скрытый звук в начале ({{զգ|ызг}}) — проверить."
+  },
+  {
+    "id": "zeghch",
+    "text": "զեղչ",
+    "en": "Discount, sale",
+    "ru": "Скидка",
+    "ipa": "/zɛʁt͡ʃʰ/",
+    "soundEn": "zeghch",
+    "soundRu": "зэгхч",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 20
+    },
+    "audio": {
+      "east": "audio/hy/words/zeghch.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "azat-e",
+    "text": "ազատ է",
+    "en": "Free, vacant",
+    "ru": "Свободно",
+    "ipa": "/ɑˈzɑt ɛ/",
+    "soundEn": "ah-ZAHT eh",
+    "soundRu": "а-за́т э",
+    "breakdown": [
+      {
+        "text": "ազատ",
+        "soundRu": "а-за́т",
+        "en": "free",
+        "ru": "свободный"
+      },
+      {
+        "text": "է",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 21
+    },
+    "audio": {
+      "east": "audio/hy/words/azat-e.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zbaghvats-e",
+    "text": "զբաղված է",
+    "en": "Occupied, busy",
+    "ru": "Занято",
+    "ipa": "/əz.bɑʁˈvɑt͡s ɛ/",
+    "soundEn": "uhz-bahgh-VAHTS eh",
+    "soundRu": "ыз-багх-ва́ц э",
+    "breakdown": [
+      {
+        "text": "զբաղված",
+        "soundRu": "ыз-багх-ва́ц",
+        "en": "busy",
+        "ru": "занятый"
+      },
+      {
+        "text": "է",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 22
+    },
+    "audio": {
+      "east": "audio/hy/words/zbaghvats-e.mp3"
+    },
+    "verified": false
+  }
+]

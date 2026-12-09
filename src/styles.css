@@ -24,6 +24,7 @@
   --font: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-ipa: 'Charis SIL', 'Inter Variable', 'Segoe UI', serif;
   --font-ka: 'Noto Sans Georgian', 'Inter Variable', sans-serif;
+  --font-hy: 'Noto Sans Armenian', 'Inter Variable', sans-serif;
   color-scheme: light;
 }
 :root[data-theme='dark'] {
@@ -68,6 +69,7 @@ h1, h2, h3, p, figure { margin: 0; }
 [hidden] { display: none !important; }
 .icon { display: block; flex: none; }
 :lang(ka) { font-family: var(--font-ka); }
+:lang(hy) { font-family: var(--font-hy); }
 
 #app {
   max-width: 640px;
@@ -607,8 +609,12 @@ mark {
 .variant-details { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; padding: 0 0 12px 40px; }
 .variant-details .note { flex-basis: 100%; }
 
-/* Georgian letters */
+/* Letters (Georgian, Armenian) */
 .glyph-hero { font-family: var(--font-ka); font-size: 7rem; line-height: 1.1; text-align: center; }
+.glyph-hero:lang(hy) { font-family: var(--font-hy); font-size: 5.6rem; }
+.letter-value { margin-top: 6px; font-size: 0.85rem; color: var(--muted); }
+.variant-row.static { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; min-height: 48px; padding: 6px 0; }
+.variant-row.static .note { flex-basis: 100%; padding-left: 40px; }
 .letter-name { font-size: 1.2rem; margin-top: -4px; }
 .letter-name strong { font-weight: 650; }
 .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 10px; margin-top: 4px; }
@@ -629,6 +635,10 @@ mark {
 .glyph.small { font-size: 1.9rem; line-height: 1.1; }
 .form-modern { font-family: var(--font-ka); font-weight: 400; }
 .form-print, .form-asomtavruli, .form-nuskhuri { font-family: 'Noto Serif Georgian', serif; font-weight: 400; }
+.form-modern:lang(hy), .form-capital:lang(hy) { font-family: var(--font-hy); font-weight: 400; }
+.form-serif:lang(hy) { font-family: 'Noto Serif Armenian', serif; font-weight: 400; }
+.form-sign:lang(hy) { font-family: 'Handjet', var(--font-hy); font-weight: 500; }
+.form-tile .glyph:lang(hy) { font-size: 2.6rem; white-space: nowrap; }
 .handwritten { max-height: 4.5rem; }
 
 /* Quiz */
