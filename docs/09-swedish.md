@@ -108,3 +108,25 @@ köttbullar, kanelbulle, sill, smörgåstårta, knäckebröd, surströmming, sem
 Azure sv-SE. Verify with the voice test (see `05b-spanish-audio.md`) that the sj-sound, the
 retroflexes and the pitch accent come through. Test words: sju, sjuksköterska, tjugo, barn,
 anden / anden.
+
+## Decisions made while building (Phase 13)
+
+- **Readings come from hand-written IPA,** not from the spelling: Swedish spelling hides too much
+  (o is u or o, k/g/sk change before soft vowels, long or short vowels, retroflexes). Each word's IPA
+  is written with syllables and stress, then turned into `soundEn` / `soundRu` by one script, so the
+  conventions in §1 stay the same everywhere. Long vowels are doubled ("ваа́-кен", "VAA-ken");
+  retroflexes are written as plain т / д / н / л; ɧ is «хш», ɕ is «щ».
+- **Pitch accent ♪ is marked only where it decides the meaning** (the Reading tip with anden / anden
+  and tomten), not on every word: marking every accent-2 word reliably needs a dictionary, and a
+  wrong ♪ would teach the wrong melody. Cards can carry `"accent": 1 | 2` for later. A native speaker
+  should check the melody in the audio (speech-to-text can't hear it).
+- **Nouns show their forms** (`"forms"`: en/ett form, "the …", plural), shown on the full card under
+  "Forms". Each form has its reading and meaning, like every foreign word.
+- **Numbers:** the tens use the everyday reading ("трэ́-ти" for trettio, not "трэ́т-тиу"); a rule card
+  explains it. Numbers under a million are written as one word (tjugoett, tvåhundrafemtio).
+  "och" is read [ɔk], as people say it.
+- **Prices** are said "X kronor och Y öre" ("en krona" for 1), shown as "12,50 kr" in Number practice.
+- **Voice test** (Sofie and Mattias): sju, sjuksköterska, tjugo, barn and "Anden flyger. Anden i
+  flaskan." were all heard correctly by speech-to-text.
+- **🔗 Sister languages** is not built yet: it needs at least two of the three languages, so it comes
+  with Norwegian.

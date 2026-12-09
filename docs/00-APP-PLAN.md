@@ -453,9 +453,13 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   Numbers (with Number practice), Time, audio (736 files, Eastern voice). Western Armenian is a
   partial variant (letters and reading tips only); historical scripts are postponed. Details:
   `13-armenian.md` (Decisions made while building).
-- [ ] **Phase 13+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
+- [x] **Phase 13: 🇸🇪 Swedish.** Reading (5 letter cards, 5 sound cards, 3 rule cards with the
+  pitch accent), Learn First (5 word decks with noun forms, phrases), Numbers (with Number practice
+  in kronor), Time, audio (Sofie and Mattias). Details: `09-swedish.md` (Decisions made while
+  building).
+- [ ] **Phase 14+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
-  🇦🇲 Armenian (done), then 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13), then
+  🇦🇲 Armenian and 🇸🇪 Swedish (done), then 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13), then
   🇹🇷 Turkish, 🇩🇪 German, 🇵🇹 Portuguese, 🇳🇱 Dutch.
 - [ ] **Later: Categories** for every language, a few at a time (continuing batch 1).
 - [ ] **Last: Quiz add-ons** (the owner's least important item): no new quiz types are built before
@@ -525,6 +529,9 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
 - **A new language needs** (Phase 12+): its code in `LangCode` (`src/types.ts`) and `LANG_ORDER`
   (`src/data.ts`), a round flag in `src/ui/icons.ts`, `data/<code>/config.json`, its fonts if it has
   its own alphabet, and a number builder in `src/numbers.ts` for Number practice.
+- **Word forms** (decided in Phase 13): a word card can have `"forms"` (a list of text + readings +
+  meaning, e.g. a Swedish noun's en/ett form, definite and plural), shown under "Forms", and
+  `"accent": 1 | 2` (Swedish pitch accent). check-data checks both.
 - **Diagrams** (decided in Phase 10): each part a card can show has `data-part="…"` in the SVG
   (classes: `zone` = a highlight area with no outline, `line` = an outline only, `dot`, `dashed` = a
   hidden part such as the tang). A card's `"diagram": { "deck": "knife", "highlight": "tang" }` shows
