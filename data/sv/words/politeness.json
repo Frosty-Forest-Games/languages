@@ -1,0 +1,459 @@
+[
+  {
+    "id": "hej",
+    "text": "hej",
+    "en": "Hi / Hello",
+    "ru": "Привет / Здравствуйте",
+    "ipa": "/hɛj/",
+    "soundEn": "hey",
+    "soundRu": "хэй",
+    "context": "Говорят всем: друзьям, продавцу, начальнику. Шведы на «ты» почти со всеми: {{du|дюю|ты}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 1
+    },
+    "audio": "audio/sv/words/hej.mp3",
+    "verified": false
+  },
+  {
+    "id": "hej-hej",
+    "text": "hej hej",
+    "en": "Hi! / Bye! (cheerful)",
+    "ru": "Приветик! / Пока!",
+    "ipa": "/hɛj ˈhɛj/",
+    "soundEn": "hey hey",
+    "soundRu": "хэй хэй",
+    "context": "Двойное «привет» звучит приветливее. Так же часто прощаются.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 2
+    },
+    "audio": "audio/sv/words/hej-hej.mp3",
+    "verified": false
+  },
+  {
+    "id": "hejda",
+    "text": "hejdå",
+    "en": "Bye",
+    "ru": "Пока / До свидания",
+    "ipa": "/hɛjˈdoː/",
+    "soundEn": "hey-DOH",
+    "soundRu": "хэй-доо́",
+    "context": "Обычное прощание, подходит для всех.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "audio": "audio/sv/words/hejda.mp3",
+    "verified": false
+  },
+  {
+    "id": "god-morgon",
+    "text": "god morgon",
+    "en": "Good morning",
+    "ru": "Доброе утро",
+    "ipa": "/ɡuː ˈmɔ.rɔn/",
+    "soundEn": "goo MO-ron",
+    "soundRu": "гуу мо́-рон",
+    "breakdown": [
+      {
+        "text": "god",
+        "soundRu": "гуу",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "morgon",
+        "soundRu": "мо́-рон",
+        "en": "morning",
+        "ru": "утро"
+      }
+    ],
+    "context": "{{morgon|мо́-рон|утро}} читается «мо́-рон»: {{g|г}} в нём не слышно.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "audio": "audio/sv/words/god-morgon.mp3",
+    "verified": false
+  },
+  {
+    "id": "god-kvall",
+    "text": "god kväll",
+    "en": "Good evening",
+    "ru": "Добрый вечер",
+    "ipa": "/ɡuː ˈkvɛl/",
+    "soundEn": "goo kvel",
+    "soundRu": "гуу квэл",
+    "breakdown": [
+      {
+        "text": "god",
+        "soundRu": "гуу",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "kväll",
+        "soundRu": "квэл",
+        "en": "evening",
+        "ru": "вечер"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "audio": "audio/sv/words/god-kvall.mp3",
+    "verified": false
+  },
+  {
+    "id": "god-natt",
+    "text": "god natt",
+    "en": "Good night",
+    "ru": "Спокойной ночи",
+    "ipa": "/ɡuː ˈnat/",
+    "soundEn": "goo nat",
+    "soundRu": "гуу нат",
+    "breakdown": [
+      {
+        "text": "god",
+        "soundRu": "гуу",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "natt",
+        "soundRu": "нат",
+        "en": "night",
+        "ru": "ночь"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "audio": "audio/sv/words/god-natt.mp3",
+    "verified": false
+  },
+  {
+    "id": "tack",
+    "text": "tack",
+    "en": "Thank you / Please",
+    "ru": "Спасибо / Пожалуйста (в просьбе)",
+    "ipa": "/tak/",
+    "soundEn": "tak",
+    "soundRu": "так",
+    "context": "Отдельного слова «пожалуйста» в шведском нет. Просьбу заканчивают словом {{tack|так|спасибо}}: {{En kaffe, tack|эн ка́-фэ так|кофе, пожалуйста}}. Вежливость передают вопросом: {{Kan jag få…?|кан яа фоо|можно мне…?}}",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 7
+    },
+    "audio": "audio/sv/words/tack.mp3",
+    "verified": false
+  },
+  {
+    "id": "tack-sa-mycket",
+    "text": "tack så mycket",
+    "en": "Thank you very much",
+    "ru": "Большое спасибо",
+    "ipa": "/ˈtak sɔ ˈmʏ.kɛ/",
+    "soundEn": "tak so MÜ-ke",
+    "soundRu": "так со мю́-кэ",
+    "breakdown": [
+      {
+        "text": "tack",
+        "soundRu": "так",
+        "en": "thanks",
+        "ru": "спасибо"
+      },
+      {
+        "text": "så",
+        "soundRu": "со",
+        "en": "so",
+        "ru": "так"
+      },
+      {
+        "text": "mycket",
+        "soundRu": "мю́-кэ",
+        "en": "much",
+        "ru": "много"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 8
+    },
+    "audio": "audio/sv/words/tack-sa-mycket.mp3",
+    "verified": false
+  },
+  {
+    "id": "ja",
+    "text": "ja",
+    "en": "Yes",
+    "ru": "Да",
+    "ipa": "/jɑː/",
+    "soundEn": "yaa",
+    "soundRu": "яа",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 9
+    },
+    "audio": "audio/sv/words/ja.mp3",
+    "verified": false
+  },
+  {
+    "id": "nej",
+    "text": "nej",
+    "en": "No",
+    "ru": "Нет",
+    "ipa": "/nɛj/",
+    "soundEn": "ney",
+    "soundRu": "нэй",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "audio": "audio/sv/words/nej.mp3",
+    "verified": false
+  },
+  {
+    "id": "jo",
+    "text": "jo",
+    "en": "Yes (to a negative question)",
+    "ru": "Да (в ответ на вопрос с «не»)",
+    "ipa": "/juː/",
+    "soundEn": "yoo",
+    "soundRu": "юу",
+    "context": "Это «да» в ответ на вопрос с отрицанием, когда вы не согласны с ним: {{Kommer du inte?|ко́-мэр дюю и́н-тэ|ты не придёшь?}} — {{Jo!|юу|да (приду)!}} Просто {{ja|яа|да}} здесь звучало бы странно.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "audio": "audio/sv/words/jo.mp3",
+    "verified": false
+  },
+  {
+    "id": "okej",
+    "text": "okej",
+    "en": "OK",
+    "ru": "Ладно, хорошо",
+    "ipa": "/ɔˈkɛj/",
+    "soundEn": "o-KEY",
+    "soundRu": "о-кэ́й",
+    "context": "Как английское «окей». Очень часто говорят и {{okej|о-кэ́й|ладно}}, и {{bra|браа|хорошо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "audio": "audio/sv/words/okej.mp3",
+    "verified": false
+  },
+  {
+    "id": "ursakta",
+    "text": "ursäkta",
+    "en": "Excuse me",
+    "ru": "Извините (можно пройти? / скажите…)",
+    "ipa": "/ˈʉːr.ʂɛk.ta/",
+    "soundEn": "OOR-shek-ta",
+    "soundRu": "юю́р-шэк-та",
+    "context": "Чтобы привлечь внимание или пройти мимо. Если нужно извиниться за ошибку — {{förlåt|фё-лоо́т|простите}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 13
+    },
+    "audio": "audio/sv/words/ursakta.mp3",
+    "verified": false,
+    "doubt": "Ударение в {{ursäkta|юю́р-шэк-та|извините}} (на первом слоге) — проверить."
+  },
+  {
+    "id": "forlat",
+    "text": "förlåt",
+    "en": "Sorry",
+    "ru": "Простите (извинение)",
+    "ipa": "/fœˈɭoːt/",
+    "soundEn": "fu-LOHT",
+    "soundRu": "фё-лоо́т",
+    "context": "Настоящее извинение. С вопросительной интонацией {{förlåt?|фё-лоо́т|простите?}} значит «что вы сказали?».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 14
+    },
+    "audio": "audio/sv/words/forlat.mp3",
+    "verified": false
+  },
+  {
+    "id": "varsagod",
+    "text": "varsågod",
+    "en": "Here you are / Help yourself / You're welcome",
+    "ru": "Вот, пожалуйста / Угощайтесь",
+    "ipa": "/ˈvɑː.ʂɔ.ɡuː/",
+    "soundEn": "VAA-sho-goo",
+    "soundRu": "ваа́-шо-гуу",
+    "context": "Говорят, когда что-то даёте или приглашаете начать: «прошу, берите». Последнее {{d|д}} обычно не слышно.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 15
+    },
+    "audio": "audio/sv/words/varsagod.mp3",
+    "verified": false,
+    "doubt": "Конечное {{d|д}} в {{varsågod|ваа́-шо-гуу|пожалуйста}} обычно не произносится — проверить."
+  },
+  {
+    "id": "valkommen",
+    "text": "välkommen",
+    "en": "Welcome",
+    "ru": "Добро пожаловать",
+    "ipa": "/ˈvɛːl.kɔ.mɛn/",
+    "soundEn": "VEHL-ko-men",
+    "soundRu": "вээ́л-ко-мэн",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
+    },
+    "audio": "audio/sv/words/valkommen.mp3",
+    "verified": false
+  },
+  {
+    "id": "smaklig-maltid",
+    "text": "smaklig måltid",
+    "en": "Enjoy your meal",
+    "ru": "Приятного аппетита",
+    "ipa": "/ˈsmɑːk.lɪɡ ˈmoːl.tiːd/",
+    "soundEn": "SMAAK-lig MOHL-teed",
+    "soundRu": "смаа́к-лиг моо́л-тиид",
+    "breakdown": [
+      {
+        "text": "smaklig",
+        "soundRu": "смаа́к-лиг",
+        "en": "tasty",
+        "ru": "вкусный"
+      },
+      {
+        "text": "måltid",
+        "soundRu": "моо́л-тиид",
+        "en": "meal",
+        "ru": "еда, трапеза"
+      }
+    ],
+    "categories": [
+      "politeness",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "audio": "audio/sv/words/smaklig-maltid.mp3",
+    "verified": false
+  },
+  {
+    "id": "skal",
+    "text": "skål",
+    "en": "Cheers!",
+    "ru": "За здоровье! (тост)",
+    "ipa": "/skoːl/",
+    "soundEn": "skohl",
+    "soundRu": "скоол",
+    "context": "Тост. При этом принято смотреть друг другу в глаза.",
+    "categories": [
+      "politeness",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "audio": "audio/sv/words/skal.mp3",
+    "verified": false
+  },
+  {
+    "id": "hur-mar-du",
+    "text": "hur mår du?",
+    "en": "How are you?",
+    "ru": "Как дела?",
+    "ipa": "/hʉːr ˈmoːr dʉː/",
+    "soundEn": "hoor mohr doo",
+    "soundRu": "хююр моор дюю",
+    "breakdown": [
+      {
+        "text": "hur",
+        "soundRu": "хююр",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "mår",
+        "soundRu": "моор",
+        "en": "feel",
+        "ru": "чувствуешь себя"
+      },
+      {
+        "text": "du",
+        "soundRu": "дюю",
+        "en": "you",
+        "ru": "ты"
+      }
+    ],
+    "context": "Ответ: {{Bra, tack!|браа так|хорошо, спасибо!}}",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "audio": "audio/sv/words/hur-mar-du.mp3",
+    "verified": false
+  }
+]

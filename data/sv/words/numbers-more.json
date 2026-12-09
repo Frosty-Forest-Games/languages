@@ -1,0 +1,411 @@
+[
+  {
+    "id": "forsta",
+    "text": "första",
+    "en": "1st",
+    "ru": "Первый",
+    "ipa": "/ˈfœʂ.ta/",
+    "soundEn": "FUSH-ta",
+    "soundRu": "фё́ш-та",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/forsta.mp3",
+    "verified": false,
+    "context": "Даты называют порядковыми числами: {{den första maj|дэн фё́ш-та май|первое мая}}."
+  },
+  {
+    "id": "andra",
+    "text": "andra",
+    "en": "2nd",
+    "ru": "Второй",
+    "ipa": "/ˈan.dra/",
+    "soundEn": "AN-dra",
+    "soundRu": "а́н-дра",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/andra.mp3",
+    "verified": false
+  },
+  {
+    "id": "tredje",
+    "text": "tredje",
+    "en": "3rd",
+    "ru": "Третий",
+    "ipa": "/ˈtreː.djɛ/",
+    "soundEn": "TREH-dye",
+    "soundRu": "трээ́-де",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/tredje.mp3",
+    "verified": false,
+    "doubt": "В разговоре часто {{tredje|трээ́-е|третий}} без «д» — проверить."
+  },
+  {
+    "id": "fjarde",
+    "text": "fjärde",
+    "en": "4th",
+    "ru": "Четвёртый",
+    "ipa": "/ˈfjæː.ɖɛ/",
+    "soundEn": "FYAI-de",
+    "soundRu": "феэ́-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/fjarde.mp3",
+    "verified": false
+  },
+  {
+    "id": "femte",
+    "text": "femte",
+    "en": "5th",
+    "ru": "Пятый",
+    "ipa": "/ˈfɛm.tɛ/",
+    "soundEn": "FEM-te",
+    "soundRu": "фэ́м-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/femte.mp3",
+    "verified": false
+  },
+  {
+    "id": "sjatte",
+    "text": "sjätte",
+    "en": "6th",
+    "ru": "Шестой",
+    "ipa": "/ˈɧɛ.tɛ/",
+    "soundEn": "HWE-te",
+    "soundRu": "хшэ́-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/sjatte.mp3",
+    "verified": false
+  },
+  {
+    "id": "sjunde",
+    "text": "sjunde",
+    "en": "7th",
+    "ru": "Седьмой",
+    "ipa": "/ˈɧɵn.dɛ/",
+    "soundEn": "HWUN-de",
+    "soundRu": "хшю́н-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/sjunde.mp3",
+    "verified": false
+  },
+  {
+    "id": "attonde",
+    "text": "åttonde",
+    "en": "8th",
+    "ru": "Восьмой",
+    "ipa": "/ˈɔ.tɔn.dɛ/",
+    "soundEn": "O-ton-de",
+    "soundRu": "о́-тон-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/attonde.mp3",
+    "verified": false
+  },
+  {
+    "id": "nionde",
+    "text": "nionde",
+    "en": "9th",
+    "ru": "Девятый",
+    "ipa": "/ˈniː.ɔn.dɛ/",
+    "soundEn": "NEE-on-de",
+    "soundRu": "нии́-он-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/nionde.mp3",
+    "verified": false
+  },
+  {
+    "id": "tionde",
+    "text": "tionde",
+    "en": "10th",
+    "ru": "Десятый",
+    "ipa": "/ˈtiː.ɔn.dɛ/",
+    "soundEn": "TEE-on-de",
+    "soundRu": "тии́-он-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/tionde.mp3",
+    "verified": false
+  },
+  {
+    "id": "elfte",
+    "text": "elfte",
+    "en": "11th",
+    "ru": "Одиннадцатый",
+    "ipa": "/ˈɛlf.tɛ/",
+    "soundEn": "ELF-te",
+    "soundRu": "э́лф-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/elfte.mp3",
+    "verified": false
+  },
+  {
+    "id": "tolfte",
+    "text": "tolfte",
+    "en": "12th",
+    "ru": "Двенадцатый",
+    "ipa": "/ˈtɔlf.tɛ/",
+    "soundEn": "TOLF-te",
+    "soundRu": "то́лф-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/tolfte.mp3",
+    "verified": false
+  },
+  {
+    "id": "tjugonde",
+    "text": "tjugonde",
+    "en": "20th",
+    "ru": "Двадцатый",
+    "ipa": "/ˈɕʉː.ɡɔn.dɛ/",
+    "soundEn": "SHOO-gon-de",
+    "soundRu": "щюю́-гон-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/tjugonde.mp3",
+    "verified": false
+  },
+  {
+    "id": "hundrade",
+    "text": "hundrade",
+    "en": "100th",
+    "ru": "Сотый",
+    "ipa": "/ˈhɵn.dra.dɛ/",
+    "soundEn": "HUN-dra-de",
+    "soundRu": "хю́н-дра-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/hundrade.mp3",
+    "verified": false
+  },
+  {
+    "id": "sista",
+    "text": "sista",
+    "en": "Last",
+    "ru": "Последний",
+    "ipa": "/ˈsɪs.ta/",
+    "soundEn": "SIS-ta",
+    "soundRu": "си́с-та",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/sv/words/sista.mp3",
+    "verified": false
+  },
+  {
+    "id": "rule-tens-units",
+    "title": "Tens first, all in one word",
+    "rule": "Как в русском, сначала десятки, потом единицы — и всё одним словом: {{tjugoett|щюю́-гу-эт|двадцать один}}, {{trettiotvå|трэ́-ти-твоо|тридцать два}}. Даже большие числа до миллиона пишут слитно: {{tvåhundrafemtio|твоо-хю́н-дра-фэ́м-ти|двести пятьдесят}}.",
+    "examples": [
+      {
+        "text": "tjugoett",
+        "ipa": "/ˈɕʉː.ɡʊɛt/",
+        "soundRu": "щюю́-гу-эт",
+        "en": "21",
+        "ru": "двадцать один",
+        "audio": "audio/sv/words/tjugoett.mp3"
+      },
+      {
+        "text": "trettiotvå",
+        "ipa": "/ˈtrɛ.tɪtvoː/",
+        "soundRu": "трэ́-ти-твоо",
+        "en": "32",
+        "ru": "тридцать два",
+        "audio": "audio/sv/words/trettiotva.mp3"
+      },
+      {
+        "text": "fyrtiofem",
+        "ipa": "/ˈfœ.ʈɪfɛm/",
+        "soundRu": "фё́-ти-фэм",
+        "en": "45",
+        "ru": "сорок пять",
+        "audio": "audio/sv/words/fyrtiofem.mp3"
+      },
+      {
+        "text": "tvåhundrafemtio",
+        "ipa": "/tvoːˈhɵn.draˈfɛm.tɪ/",
+        "soundRu": "твоо-хю́н-дра-фэ́м-ти",
+        "en": "250",
+        "ru": "двести пятьдесят",
+        "audio": "audio/sv/words/tvahundrafemtio.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "В длинных числах ударение есть на каждой части; какая из них главная — проверить."
+  },
+  {
+    "id": "rule-tio",
+    "pattern": "-tio",
+    "title": "-tio is said “-ti”",
+    "rule": "Десятки от 30 до 90 пишутся с {{-tio|тии́-у|-десят}}, но говорят коротко: {{trettio|трэ́-ти|тридцать}} — «трэ́-ти», {{fyrtio|фё́-ти|сорок}} — «фё́-ти». {{tjugo|щюю́-гу|двадцать}} начинается со звука «щ».",
+    "examples": [
+      {
+        "text": "tjugo",
+        "ipa": "/ˈɕʉː.ɡʊ/",
+        "soundRu": "щюю́-гу",
+        "en": "20",
+        "ru": "двадцать",
+        "audio": "audio/sv/words/tjugo-rule.mp3"
+      },
+      {
+        "text": "trettio",
+        "ipa": "/ˈtrɛ.tɪ/",
+        "soundRu": "трэ́-ти",
+        "en": "30",
+        "ru": "тридцать",
+        "audio": "audio/sv/words/trettio-rule.mp3"
+      },
+      {
+        "text": "fyrtio",
+        "ipa": "/ˈfœ.ʈɪ/",
+        "soundRu": "фё́-ти",
+        "en": "40",
+        "ru": "сорок",
+        "audio": "audio/sv/words/fyrtio-rule.mp3"
+      },
+      {
+        "text": "sjuttio",
+        "ipa": "/ˈɧɵ.tɪ/",
+        "soundRu": "хшю́-ти",
+        "en": "70",
+        "ru": "семьдесят",
+        "audio": "audio/sv/words/sjuttio-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-en-ett",
+    "pattern": "en / ett",
+    "title": "One: en or ett",
+    "rule": "У существительных два рода: общий ({{en|эн|один, артикль}}) и средний ({{ett|эт|одно, артикль}}). «Один» зависит от слова: {{en kaffe|эн ка́-фэ|один кофе}}, но {{ett glas|эт глаас|один стакан}}. Род надо запоминать вместе со словом: на карточках он указан в списке форм слова.",
+    "examples": [
+      {
+        "text": "en kaffe",
+        "ipa": "/ɛn ˈka.fɛ/",
+        "soundRu": "эн ка́-фэ",
+        "en": "a coffee",
+        "ru": "один кофе",
+        "audio": "audio/sv/words/en-kaffe.mp3"
+      },
+      {
+        "text": "ett glas",
+        "ipa": "/ɛt ˈɡlɑːs/",
+        "soundRu": "эт глаас",
+        "en": "a glass",
+        "ru": "один стакан",
+        "audio": "audio/sv/words/ett-glas.mp3"
+      },
+      {
+        "text": "en biljett",
+        "ipa": "/ɛn bɪlˈjɛt/",
+        "soundRu": "эн бил-е́т",
+        "en": "a ticket",
+        "ru": "один билет",
+        "audio": "audio/sv/words/en-biljett.mp3"
+      },
+      {
+        "text": "ett kort",
+        "ipa": "/ɛt ˈkɔʈ/",
+        "soundRu": "эт кот",
+        "en": "a card",
+        "ru": "одна карта",
+        "audio": "audio/sv/words/ett-kort.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-years",
+    "title": "Years: in hundreds",
+    "rule": "Годы до 2000 называют сотнями: 1987 — {{nittonhundraåttiosju|ни́-тон-хю́н-дра-о́-ти-хшюю́|тысяча девятьсот восемьдесят семь}}, «девятнадцать сотен восемьдесят семь». После 2000 говорят и {{tjugohundra…|щюю́-гу-хю́н-дра|двадцать сотен…}}, и {{tvåtusen…|твоо-тюю́-сэн|две тысячи…}}.",
+    "examples": [
+      {
+        "text": "nittonhundraåttiosju",
+        "ipa": "/ˈnɪ.tɔn.ˈhɵn.dra.ˈɔ.tɪ.ˈɧʉː/",
+        "soundRu": "ни́-тон-хю́н-дра-о́-ти-хшюю́",
+        "en": "the year 1987",
+        "ru": "год 1987",
+        "audio": "audio/sv/words/nittonhundraattiosju.mp3"
+      },
+      {
+        "text": "tjugohundratjugosex",
+        "ipa": "/ˈɕʉː.ɡʊ.ˈhɵn.dra.ˈɕʉː.ɡʊ.ˈsɛks/",
+        "soundRu": "щюю́-гу-хю́н-дра-щюю́-гу-сэ́кс",
+        "en": "the year 2026",
+        "ru": "год 2026",
+        "audio": "audio/sv/words/tjugohundratjugosex.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Какой вариант для 2026 года обычнее: {{tjugohundratjugosex|щюю́-гу-хю́н-дра-щюю́-гу-сэ́кс|2026}} или {{tvåtusentjugosex|твоо-тюю́-сэн-щюю́-гу-сэ́кс|2026}} — проверить."
+  },
+  {
+    "id": "rule-prices",
+    "pattern": "kr",
+    "title": "Prices: kronor",
+    "rule": "Деньги — шведская крона: {{en krona|эн круу́-на|одна крона}}, {{två kronor|твоо круу́-нур|две кроны}}. Пишут {{kr|круу́-нур|кроны}} после суммы, с запятой: 49,90 {{kr|круу́-нур|кроны}}. Тысячи отделяют пробелом: 1 000. Монет в 90 эре нет, но такие цены бывают: при оплате картой платят точно. Наличными в Швеции платят редко.",
+    "examples": [
+      {
+        "text": "tjugofem kronor",
+        "ipa": "/ˈɕʉː.ɡʊ.ˈfɛm ˈkruː.nʊr/",
+        "soundRu": "щюю́-гу-фэ́м круу́-нур",
+        "en": "25 kr",
+        "ru": "двадцать пять крон",
+        "audio": "audio/sv/words/tjugofem-kronor.mp3"
+      },
+      {
+        "text": "fyrtionio kronor och nittio öre",
+        "ipa": "/ˈfœ.ʈɪ.ˈniː.ʊ ˈkruː.nʊr ɔk ˈnɪ.tɪ ˈœː.rɛ/",
+        "soundRu": "фё́-ти-нии́-у круу́-нур ок ни́-ти ёё́-рэ",
+        "en": "49,90 kr",
+        "ru": "сорок девять крон девяносто эре",
+        "audio": "audio/sv/words/fyrtionio-nittio.mp3"
+      },
+      {
+        "text": "en krona",
+        "ipa": "/ɛn ˈkruː.na/",
+        "soundRu": "эн круу́-на",
+        "en": "1 kr",
+        "ru": "одна крона",
+        "audio": "audio/sv/words/en-krona.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "В разговоре цену 49,90 часто называют короче: «сорок девять и девяносто» — проверить, что обычнее."
+  }
+]

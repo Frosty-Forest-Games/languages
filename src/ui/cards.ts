@@ -232,6 +232,9 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
       wordAudioFor(card, v, ctx).standard && audioNote(ctx)),
     rich(w.notes, card.lang, 'note center'),
     variantBlock(card, ctx, w),
+    card.forms?.length &&
+      detail('Forms', h('ul', { class: 'breakdown' }, card.forms.map((b) =>
+        h('li', null, target(card, b.text, 'target small'), b.soundRu && h('span', { class: 'reading-inline', lang: 'ru' }, b.soundRu), h('span', null, b.en), h('span', { class: 'ru', lang: 'ru' }, b.ru))))),
     w.breakdown?.length &&
       detail('Word by word', h('ul', { class: 'breakdown' }, w.breakdown.map((b) =>
         h('li', null, target(card, b.text, 'target small'), b.soundRu && h('span', { class: 'reading-inline', lang: 'ru' }, b.soundRu), h('span', null, b.en), h('span', { class: 'ru', lang: 'ru' }, b.ru))))),

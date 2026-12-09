@@ -1,0 +1,238 @@
+[
+  {
+    "id": "a-ring",
+    "pattern": "å",
+    "title": "Å: an “o” sound",
+    "ipa": "/oː/ /ɔ/",
+    "soundEn": "oh / o",
+    "soundRu": "оо / о",
+    "rule": "{{å|оо}} — это звук «о», а не «а». Долгий — как вытянутое «оо» с округлёнными губами: {{två|твоо|два}}. Краткий — обычное «о»: {{åtta|о́-та|восемь}}. Долгий звук в чтении записан двумя буквами.",
+    "examples": [
+      {
+        "text": "två",
+        "ipa": "/tvoː/",
+        "soundRu": "твоо",
+        "en": "two",
+        "ru": "два",
+        "audio": "audio/sv/reading/tva.mp3"
+      },
+      {
+        "text": "år",
+        "ipa": "/oːr/",
+        "soundRu": "оор",
+        "en": "year",
+        "ru": "год",
+        "audio": "audio/sv/reading/ar.mp3"
+      },
+      {
+        "text": "gå",
+        "ipa": "/ɡoː/",
+        "soundRu": "гоо",
+        "en": "to go, to walk",
+        "ru": "идти",
+        "audio": "audio/sv/reading/ga.mp3"
+      },
+      {
+        "text": "åtta",
+        "ipa": "/ˈɔ.ta/",
+        "soundRu": "о́-та",
+        "en": "eight",
+        "ru": "восемь",
+        "audio": "audio/sv/reading/atta.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "a-umlaut",
+    "pattern": "ä",
+    "title": "Ä: an open “e”",
+    "ipa": "/ɛː/ /ɛ/",
+    "soundEn": "e (as in 'bed')",
+    "soundRu": "э",
+    "rule": "{{ä|ээ}} — открытое «э»: {{äta|ээ́-та|есть}}. Перед {{r|р}} рот открывается ещё шире, почти «а»: {{här|хээр|здесь}}, {{är|ээр|есть (глагол)}}.",
+    "examples": [
+      {
+        "text": "äta",
+        "ipa": "/ˈɛː.ta/",
+        "soundRu": "ээ́-та",
+        "en": "to eat",
+        "ru": "есть (кушать)",
+        "audio": "audio/sv/reading/ata.mp3"
+      },
+      {
+        "text": "väska",
+        "ipa": "/ˈvɛs.ka/",
+        "soundRu": "вэ́с-ка",
+        "en": "bag",
+        "ru": "сумка",
+        "audio": "audio/sv/reading/vaska.mp3"
+      },
+      {
+        "text": "här",
+        "ipa": "/hæːr/",
+        "soundRu": "хээр",
+        "en": "here",
+        "ru": "здесь",
+        "audio": "audio/sv/reading/har.mp3"
+      },
+      {
+        "text": "säng",
+        "ipa": "/sɛŋ/",
+        "soundRu": "сэнг",
+        "en": "bed",
+        "ru": "кровать",
+        "audio": "audio/sv/reading/sang.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "o-umlaut",
+    "pattern": "ö",
+    "title": "Ö: “e” with rounded lips",
+    "ipa": "/øː/ /œ/",
+    "soundEn": "'e' with rounded lips",
+    "soundRu": "ё (без «й»)",
+    "rule": "{{ö|ёё}} — скажите «э» и округлите губы, как для «о». Похоже на «ё» в слове «мёд», но без «й» в начале. Перед {{r|р}} звук открытее: {{smör|смёёр|масло}}.",
+    "examples": [
+      {
+        "text": "öl",
+        "ipa": "/øːl/",
+        "soundRu": "ёёл",
+        "en": "beer",
+        "ru": "пиво",
+        "audio": "audio/sv/reading/ol.mp3"
+      },
+      {
+        "text": "kött",
+        "ipa": "/ɕœt/",
+        "soundRu": "щёт",
+        "en": "meat",
+        "ru": "мясо",
+        "audio": "audio/sv/reading/kott.mp3"
+      },
+      {
+        "text": "dörr",
+        "ipa": "/dœr/",
+        "soundRu": "дёр",
+        "en": "door",
+        "ru": "дверь",
+        "audio": "audio/sv/reading/dorr.mp3"
+      },
+      {
+        "text": "smör",
+        "ipa": "/smœːr/",
+        "soundRu": "смёёр",
+        "en": "butter",
+        "ru": "масло",
+        "audio": "audio/sv/reading/smor.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "u-y",
+    "pattern": "u / y",
+    "title": "U and Y: two kinds of “ю”",
+    "ipa": "/ʉː/ /yː/",
+    "soundEn": "a tight 'oo' / a rounded 'ee'",
+    "soundRu": "ю / ю",
+    "rule": "{{u|юю}} — особый шведский звук: губы сильно вытянуты и сжаты, язык как для «и». {{y|юю}} — «и», сказанное губами «у». В чтении оба записаны через «ю» (без «й» в начале). Обычное русское «у» пишется буквой {{o|уу}} (см. следующую карточку).",
+    "examples": [
+      {
+        "text": "hus",
+        "ipa": "/hʉːs/",
+        "soundRu": "хююс",
+        "en": "house",
+        "ru": "дом",
+        "audio": "audio/sv/reading/hus.mp3"
+      },
+      {
+        "text": "buss",
+        "ipa": "/bɵs/",
+        "soundRu": "бюс",
+        "en": "bus",
+        "ru": "автобус",
+        "audio": "audio/sv/reading/buss.mp3"
+      },
+      {
+        "text": "ny",
+        "ipa": "/nyː/",
+        "soundRu": "нюю",
+        "en": "new",
+        "ru": "новый",
+        "audio": "audio/sv/reading/ny.mp3"
+      },
+      {
+        "text": "syster",
+        "ipa": "/ˈsʏs.tɛr/",
+        "soundRu": "сю́с-тэр",
+        "en": "sister",
+        "ru": "сестра",
+        "audio": "audio/sv/reading/syster.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false,
+    "doubt": "Как лучше передать по-русски разницу между {{u|юю}} и {{y|юю}} — проверить с носителем."
+  },
+  {
+    "id": "o",
+    "pattern": "o",
+    "title": "O: often “u”",
+    "ipa": "/uː/ /ʊ/ /ɔ/",
+    "soundEn": "oo (often) / o",
+    "soundRu": "у (часто) / о",
+    "rule": "{{o|уу}} чаще всего читается как «у»: {{sol|суул|солнце}}, {{bo|буу|жить}}. Но во многих словах это «о»: {{kopp|коп|чашка}}, {{son|соон|сын}}. Правила нет — смотрите чтение на карточке.",
+    "examples": [
+      {
+        "text": "sol",
+        "ipa": "/suːl/",
+        "soundRu": "суул",
+        "en": "sun",
+        "ru": "солнце",
+        "audio": "audio/sv/reading/sol.mp3"
+      },
+      {
+        "text": "ost",
+        "ipa": "/ʊst/",
+        "soundRu": "уст",
+        "en": "cheese",
+        "ru": "сыр",
+        "audio": "audio/sv/reading/ost.mp3"
+      },
+      {
+        "text": "kopp",
+        "ipa": "/kɔp/",
+        "soundRu": "коп",
+        "en": "cup",
+        "ru": "чашка",
+        "audio": "audio/sv/reading/kopp.mp3"
+      },
+      {
+        "text": "son",
+        "ipa": "/soːn/",
+        "soundRu": "соон",
+        "en": "son",
+        "ru": "сын",
+        "audio": "audio/sv/reading/son.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  }
+]

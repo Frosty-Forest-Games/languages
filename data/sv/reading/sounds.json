@@ -1,0 +1,275 @@
+[
+  {
+    "id": "hard-soft",
+    "pattern": "k g sk + e i y ä ö",
+    "title": "Hard and soft vowels",
+    "rule": "Главное правило чтения. Мягкие гласные — {{e|ээ}}, {{i|ии}}, {{y|юю}}, {{ä|ээ}}, {{ö|ёё}}. Перед ними {{k|к}} читается «щ», {{g|г}} — «й», {{sk|ск}} — «хш». Перед твёрдыми ({{a|аа}}, {{o|уу}}, {{u|юю}}, {{å|оо}}) — как пишется. Сравните: {{katt|кат|кошка}} и {{kyrka|щю́р-ка|церковь}}. Есть исключения, особенно в заимствованиях: {{kille|ки́-лэ|парень}}.",
+    "examples": [
+      {
+        "text": "katt",
+        "ipa": "/kat/",
+        "soundRu": "кат",
+        "en": "cat",
+        "ru": "кошка",
+        "audio": "audio/sv/reading/katt.mp3"
+      },
+      {
+        "text": "kyrka",
+        "ipa": "/ˈɕʏr.ka/",
+        "soundRu": "щю́р-ка",
+        "en": "church",
+        "ru": "церковь",
+        "audio": "audio/sv/reading/kyrka.mp3"
+      },
+      {
+        "text": "gata",
+        "ipa": "/ˈɡɑː.ta/",
+        "soundRu": "гаа́-та",
+        "en": "street",
+        "ru": "улица",
+        "audio": "audio/sv/reading/gata.mp3"
+      },
+      {
+        "text": "göra",
+        "ipa": "/ˈjœː.ra/",
+        "soundRu": "йёё́-ра",
+        "en": "to do, to make",
+        "ru": "делать",
+        "audio": "audio/sv/reading/gora.mp3"
+      },
+      {
+        "text": "skola",
+        "ipa": "/ˈskuː.la/",
+        "soundRu": "скуу́-ла",
+        "en": "school",
+        "ru": "школа",
+        "audio": "audio/sv/reading/skola.mp3"
+      },
+      {
+        "text": "kille",
+        "ipa": "/ˈkɪ.lɛ/",
+        "soundRu": "ки́-лэ",
+        "en": "guy",
+        "ru": "парень",
+        "audio": "audio/sv/reading/kille.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "sj-sound",
+    "pattern": "sj · skj · stj · sk · -tion",
+    "title": "The sj-sound",
+    "ipa": "/ɧ/",
+    "soundEn": "a breathy 'hw-sh'",
+    "soundRu": "хш",
+    "rule": "Звук, которого нет в русском: что-то среднее между «х» и «ш», с выдохом. В чтении — «хш». Так читаются {{sj|хш}}, {{skj|хш}}, {{stj|хш}}, {{sk|хш}} перед мягкой гласной и {{-tion|хшуун|-ция}} в конце слова.",
+    "examples": [
+      {
+        "text": "sju",
+        "ipa": "/ɧʉː/",
+        "soundRu": "хшюю",
+        "en": "seven",
+        "ru": "семь",
+        "audio": "audio/sv/reading/sju.mp3"
+      },
+      {
+        "text": "skjorta",
+        "ipa": "/ˈɧʊ.ʈa/",
+        "soundRu": "хшу́-та",
+        "en": "shirt",
+        "ru": "рубашка",
+        "audio": "audio/sv/reading/skjorta.mp3"
+      },
+      {
+        "text": "stjärna",
+        "ipa": "/ˈɧæː.ɳa/",
+        "soundRu": "хшээ́-на",
+        "en": "star",
+        "ru": "звезда",
+        "audio": "audio/sv/reading/stjarna.mp3"
+      },
+      {
+        "text": "sked",
+        "ipa": "/ɧeːd/",
+        "soundRu": "хшээд",
+        "en": "spoon",
+        "ru": "ложка",
+        "audio": "audio/sv/reading/sked.mp3"
+      },
+      {
+        "text": "station",
+        "ipa": "/staˈɧuːn/",
+        "soundRu": "ста-хшуу́н",
+        "en": "station",
+        "ru": "станция",
+        "audio": "audio/sv/reading/station.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false,
+    "doubt": "Передача звука {{sj|хш}} как «хш» — условная. В Стокгольме он часто звучит ближе к «ф» с «ш»."
+  },
+  {
+    "id": "tj-sound",
+    "pattern": "tj · kj · k + e i y ä ö",
+    "title": "The tj-sound",
+    "ipa": "/ɕ/",
+    "soundEn": "a soft sh",
+    "soundRu": "щ",
+    "rule": "Мягкий звук, похожий на русское «щ» (но короче). Так читаются {{tj|щ}}, {{kj|щ}} и {{k|щ}} перед мягкой гласной.",
+    "examples": [
+      {
+        "text": "tjugo",
+        "ipa": "/ˈɕʉː.ɡʊ/",
+        "soundRu": "щюю́-гу",
+        "en": "twenty",
+        "ru": "двадцать",
+        "audio": "audio/sv/reading/tjugo.mp3"
+      },
+      {
+        "text": "kjol",
+        "ipa": "/ɕuːl/",
+        "soundRu": "щуул",
+        "en": "skirt",
+        "ru": "юбка",
+        "audio": "audio/sv/reading/kjol.mp3"
+      },
+      {
+        "text": "kök",
+        "ipa": "/ɕøːk/",
+        "soundRu": "щёёк",
+        "en": "kitchen",
+        "ru": "кухня",
+        "audio": "audio/sv/reading/kok.mp3"
+      },
+      {
+        "text": "köpa",
+        "ipa": "/ˈɕøː.pa/",
+        "soundRu": "щёё́-па",
+        "en": "to buy",
+        "ru": "покупать",
+        "audio": "audio/sv/reading/kopa.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "j-sound",
+    "pattern": "g + e i y ä ö · dj gj hj lj",
+    "title": "Silent letters before j",
+    "ipa": "/j/",
+    "soundEn": "y",
+    "soundRu": "й",
+    "rule": "{{g|й}} перед мягкой гласной читается «й»: {{ge|еэ|давать}}. В начале слова {{dj|й}}, {{gj|й}}, {{hj|й}} и {{lj|й}} — тоже просто «й»: первая буква не читается.",
+    "examples": [
+      {
+        "text": "ge",
+        "ipa": "/jeː/",
+        "soundRu": "еэ",
+        "en": "to give",
+        "ru": "давать",
+        "audio": "audio/sv/reading/ge.mp3"
+      },
+      {
+        "text": "djur",
+        "ipa": "/jʉːr/",
+        "soundRu": "ююр",
+        "en": "animal",
+        "ru": "животное",
+        "audio": "audio/sv/reading/djur.mp3"
+      },
+      {
+        "text": "gjorde",
+        "ipa": "/ˈjuː.ɖɛ/",
+        "soundRu": "юу́-дэ",
+        "en": "did, made",
+        "ru": "делал",
+        "audio": "audio/sv/reading/gjorde.mp3"
+      },
+      {
+        "text": "hjälp",
+        "ipa": "/jɛlp/",
+        "soundRu": "елп",
+        "en": "help",
+        "ru": "помощь",
+        "audio": "audio/sv/reading/hjalp.mp3"
+      },
+      {
+        "text": "ljus",
+        "ipa": "/jʉːs/",
+        "soundRu": "ююс",
+        "en": "light; candle",
+        "ru": "свет; свеча",
+        "audio": "audio/sv/reading/ljus.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "retroflex",
+    "pattern": "rs · rt · rd · rn · rl",
+    "title": "R melts into the next letter",
+    "ipa": "/ʂ ʈ ɖ ɳ ɭ/",
+    "soundEn": "sh · t · d · n · l, tongue curled back",
+    "soundRu": "ш · т · д · н · л (без «р»)",
+    "rule": "{{r|р}} перед {{s|с}}, {{t|т}}, {{d|д}}, {{n|н}}, {{l|л}} сливается со следующей буквой: язык загнут назад, а «р» не слышно. {{rs|ш}} звучит как «ш»: {{Lars|лаш|Ларс}}. Так бывает и на стыке слов: {{har du|хаа дюю|у тебя есть}}.",
+    "examples": [
+      {
+        "text": "Lars",
+        "ipa": "/laʂ/",
+        "soundRu": "лаш",
+        "en": "Lars (name)",
+        "ru": "Ларс (имя)",
+        "audio": "audio/sv/reading/lars.mp3"
+      },
+      {
+        "text": "kort",
+        "ipa": "/kɔʈ/",
+        "soundRu": "кот",
+        "en": "card; short",
+        "ru": "карта; короткий",
+        "audio": "audio/sv/reading/kort.mp3"
+      },
+      {
+        "text": "bord",
+        "ipa": "/buːɖ/",
+        "soundRu": "бууд",
+        "en": "table",
+        "ru": "стол",
+        "audio": "audio/sv/reading/bord.mp3"
+      },
+      {
+        "text": "barn",
+        "ipa": "/bɑːɳ/",
+        "soundRu": "баан",
+        "en": "child",
+        "ru": "ребёнок",
+        "audio": "audio/sv/reading/barn.mp3"
+      },
+      {
+        "text": "Karl",
+        "ipa": "/kɑːɭ/",
+        "soundRu": "каал",
+        "en": "Karl (name)",
+        "ru": "Карл (имя)",
+        "audio": "audio/sv/reading/karl.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  }
+]

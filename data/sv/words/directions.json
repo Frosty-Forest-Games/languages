@@ -1,0 +1,277 @@
+[
+  {
+    "id": "vanster",
+    "text": "vänster",
+    "en": "Left",
+    "ru": "Левый; налево",
+    "ipa": "/ˈvɛn.stɛr/",
+    "soundEn": "VEN-ster",
+    "soundRu": "вэ́н-стэр",
+    "context": "«Налево» — {{till vänster|тил вэ́н-стэр|налево}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 1
+    },
+    "audio": "audio/sv/words/vanster.mp3",
+    "verified": false
+  },
+  {
+    "id": "hoger",
+    "text": "höger",
+    "en": "Right",
+    "ru": "Правый; направо",
+    "ipa": "/ˈhøː.ɡɛr/",
+    "soundEn": "HUR-ger",
+    "soundRu": "хёё́-гэр",
+    "context": "«Направо» — {{till höger|тил хёё́-гэр|направо}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "audio": "audio/sv/words/hoger.mp3",
+    "verified": false
+  },
+  {
+    "id": "rakt-fram",
+    "text": "rakt fram",
+    "en": "Straight ahead",
+    "ru": "Прямо",
+    "ipa": "/rɑːkt ˈfram/",
+    "soundEn": "raakt fram",
+    "soundRu": "раакт фрам",
+    "breakdown": [
+      {
+        "text": "rakt",
+        "soundRu": "раакт",
+        "en": "straight",
+        "ru": "прямо"
+      },
+      {
+        "text": "fram",
+        "soundRu": "фрам",
+        "en": "forward",
+        "ru": "вперёд"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 3
+    },
+    "audio": "audio/sv/words/rakt-fram.mp3",
+    "verified": false
+  },
+  {
+    "id": "tillbaka",
+    "text": "tillbaka",
+    "en": "Back",
+    "ru": "Назад",
+    "ipa": "/tɪlˈbɑː.ka/",
+    "soundEn": "til-BAA-ka",
+    "soundRu": "тил-баа́-ка",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "audio": "audio/sv/words/tillbaka.mp3",
+    "verified": false
+  },
+  {
+    "id": "har",
+    "text": "här",
+    "en": "Here",
+    "ru": "Здесь, тут",
+    "ipa": "/hæːr/",
+    "soundEn": "hair",
+    "soundRu": "хээр",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "audio": "audio/sv/words/har.mp3",
+    "verified": false
+  },
+  {
+    "id": "dar",
+    "text": "där",
+    "en": "There",
+    "ru": "Там",
+    "ipa": "/dæːr/",
+    "soundEn": "dair",
+    "soundRu": "дээр",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": "audio/sv/words/dar.mp3",
+    "verified": false
+  },
+  {
+    "id": "upp",
+    "text": "upp",
+    "en": "Up",
+    "ru": "Вверх",
+    "ipa": "/ɵp/",
+    "soundEn": "up",
+    "soundRu": "юп",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "audio": "audio/sv/words/upp.mp3",
+    "verified": false
+  },
+  {
+    "id": "ner",
+    "text": "ner",
+    "en": "Down",
+    "ru": "Вниз",
+    "ipa": "/neːr/",
+    "soundEn": "nehr",
+    "soundRu": "нээр",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": "audio/sv/words/ner.mp3",
+    "verified": false
+  },
+  {
+    "id": "nara",
+    "text": "nära",
+    "en": "Near, close by",
+    "ru": "Близко",
+    "ipa": "/ˈnæː.ra/",
+    "soundEn": "NAI-ra",
+    "soundRu": "нээ́-ра",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "audio": "audio/sv/words/nara.mp3",
+    "verified": false
+  },
+  {
+    "id": "langt",
+    "text": "långt",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/lɔŋt/",
+    "soundEn": "longt",
+    "soundRu": "лонгт",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "audio": "audio/sv/words/langt.mp3",
+    "verified": false
+  },
+  {
+    "id": "gata",
+    "text": "gata",
+    "en": "Street",
+    "ru": "Улица",
+    "ipa": "/ˈɡɑː.ta/",
+    "soundEn": "GAA-ta",
+    "soundRu": "гаа́-та",
+    "forms": [
+      {
+        "text": "en gata",
+        "soundRu": "эн гаа́-та",
+        "en": "a street",
+        "ru": "улица"
+      },
+      {
+        "text": "gatan",
+        "soundRu": "гаа́-тан",
+        "en": "the street",
+        "ru": "эта улица"
+      },
+      {
+        "text": "gator",
+        "soundRu": "гаа́-тур",
+        "en": "streets",
+        "ru": "улицы"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "audio": "audio/sv/words/gata.mp3",
+    "verified": false
+  },
+  {
+    "id": "horn",
+    "text": "hörn",
+    "en": "Corner",
+    "ru": "Угол",
+    "ipa": "/hœːɳ/",
+    "soundEn": "hurn",
+    "soundRu": "хёён",
+    "forms": [
+      {
+        "text": "ett hörn",
+        "soundRu": "эт хёён",
+        "en": "a corner",
+        "ru": "угол"
+      },
+      {
+        "text": "hörnet",
+        "soundRu": "хёё́-нэт",
+        "en": "the corner",
+        "ru": "этот угол"
+      },
+      {
+        "text": "hörn",
+        "soundRu": "хёён",
+        "en": "corners",
+        "ru": "углы"
+      }
+    ],
+    "context": "«За углом» — {{runt hörnet|рюнт хёё́-нэт|за углом}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": "audio/sv/words/horn.mp3",
+    "verified": false
+  }
+]

@@ -8,6 +8,7 @@ import plNumberParts from '../data/pl/number-parts.json';
 import frNumberParts from '../data/fr/number-parts.json';
 import esNumberParts from '../data/es/number-parts.json';
 import hyNumberParts from '../data/hy/number-parts.json';
+import svNumberParts from '../data/sv/number-parts.json';
 import { makeQuestion, makeRound, quizOn, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -407,6 +408,28 @@ describe('Armenian numbers', () => {
     const prices = practiceCards(parts, 'hy', 3).filter((c) => c.id.startsWith('practice-price'));
     expect(prices.length).toBeGreaterThan(0);
     for (const c of prices) expect(c.en).toMatch(/^\d+ ֏$/);
+  });
+});
+
+describe('Swedish numbers', () => {
+  const parts = svNumberParts as unknown as NumberParts;
+  const n = (x: number) => buildNumber(x, parts);
+
+  it('writes every number under a million as one word, tens before units', () => {
+    expect(n(21).text).toBe('tjugoett');
+    expect(n(100).text).toBe('hundra');
+    expect(n(250).text).toBe('tvåhundrafemtio');
+    expect(n(1987).text).toBe('tusenniohundraåttiosju');
+    expect(n(21_000).text).toBe('tjugoetttusen');
+    expect(n(32).soundRu).toBe('трэ́-ти-твоо');
+  });
+
+  it('says prices with krona / kronor and öre', () => {
+    expect(buildPrice(1, 0, parts).text).toBe('en krona');
+    expect(buildPrice(2, 50, parts).text).toBe('två kronor och femtio öre');
+    expect(buildPrice(0, 50, parts).text).toBe('femtio öre');
+    const prices = practiceCards(parts, 'sv', 3).filter((c) => c.id.startsWith('practice-price'));
+    for (const c of prices) expect(c.en).toMatch(/^\d+,\d\d kr$/);
   });
 });
 

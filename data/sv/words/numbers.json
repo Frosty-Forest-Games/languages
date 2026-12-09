@@ -1,0 +1,641 @@
+[
+  {
+    "id": "n0",
+    "text": "noll",
+    "en": "0",
+    "ru": "Ноль",
+    "ipa": "/nɔl/",
+    "soundEn": "nol",
+    "soundRu": "нол",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n0.mp3",
+    "verified": false
+  },
+  {
+    "id": "n1",
+    "text": "ett",
+    "en": "1",
+    "ru": "Один",
+    "ipa": "/ɛt/",
+    "soundEn": "et",
+    "soundRu": "эт",
+    "context": "Перед словами среднего рода — {{ett|эт|один, одно}}, перед словами общего рода — {{en|эн|один}}: {{ett glas|эт глаас|один стакан}}, {{en kaffe|эн ка́-фэ|один кофе}}. При счёте — {{ett|эт|один}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n1.mp3",
+    "verified": false
+  },
+  {
+    "id": "n2",
+    "text": "två",
+    "en": "2",
+    "ru": "Два",
+    "ipa": "/tvoː/",
+    "soundEn": "tvoh",
+    "soundRu": "твоо",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n2.mp3",
+    "verified": false
+  },
+  {
+    "id": "n3",
+    "text": "tre",
+    "en": "3",
+    "ru": "Три",
+    "ipa": "/treː/",
+    "soundEn": "treh",
+    "soundRu": "трээ",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n3.mp3",
+    "verified": false
+  },
+  {
+    "id": "n4",
+    "text": "fyra",
+    "en": "4",
+    "ru": "Четыре",
+    "ipa": "/ˈfyː.ra/",
+    "soundEn": "FÜÜ-ra",
+    "soundRu": "фюю́-ра",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n4.mp3",
+    "verified": false
+  },
+  {
+    "id": "n5",
+    "text": "fem",
+    "en": "5",
+    "ru": "Пять",
+    "ipa": "/fɛm/",
+    "soundEn": "fem",
+    "soundRu": "фэм",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n5.mp3",
+    "verified": false
+  },
+  {
+    "id": "n6",
+    "text": "sex",
+    "en": "6",
+    "ru": "Шесть",
+    "ipa": "/sɛks/",
+    "soundEn": "seks",
+    "soundRu": "сэкс",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n6.mp3",
+    "verified": false
+  },
+  {
+    "id": "n7",
+    "text": "sju",
+    "en": "7",
+    "ru": "Семь",
+    "ipa": "/ɧʉː/",
+    "soundEn": "hwoo",
+    "soundRu": "хшюю",
+    "context": "{{sj|хш}} — особый шведский звук (см. раздел «Чтение»).",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n7.mp3",
+    "verified": false
+  },
+  {
+    "id": "n8",
+    "text": "åtta",
+    "en": "8",
+    "ru": "Восемь",
+    "ipa": "/ˈɔ.ta/",
+    "soundEn": "O-ta",
+    "soundRu": "о́-та",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n8.mp3",
+    "verified": false
+  },
+  {
+    "id": "n9",
+    "text": "nio",
+    "en": "9",
+    "ru": "Девять",
+    "ipa": "/ˈniː.ʊ/",
+    "soundEn": "NEE-oo",
+    "soundRu": "нии́-у",
+    "context": "В разговоре часто {{nie|нии́-э|девять (разг.)}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n9.mp3",
+    "verified": false
+  },
+  {
+    "id": "n10",
+    "text": "tio",
+    "en": "10",
+    "ru": "Десять",
+    "ipa": "/ˈtiː.ʊ/",
+    "soundEn": "TEE-oo",
+    "soundRu": "тии́-у",
+    "context": "В разговоре часто {{tie|тии́-э|десять (разг.)}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n10.mp3",
+    "verified": false
+  },
+  {
+    "id": "n11",
+    "text": "elva",
+    "en": "11",
+    "ru": "Одиннадцать",
+    "ipa": "/ˈɛl.va/",
+    "soundEn": "EL-va",
+    "soundRu": "э́л-ва",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n11.mp3",
+    "verified": false
+  },
+  {
+    "id": "n12",
+    "text": "tolv",
+    "en": "12",
+    "ru": "Двенадцать",
+    "ipa": "/tɔlv/",
+    "soundEn": "tolv",
+    "soundRu": "толв",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n12.mp3",
+    "verified": false
+  },
+  {
+    "id": "n13",
+    "text": "tretton",
+    "en": "13",
+    "ru": "Тринадцать",
+    "ipa": "/ˈtrɛ.tɔn/",
+    "soundEn": "TRE-ton",
+    "soundRu": "трэ́-тон",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n13.mp3",
+    "verified": false
+  },
+  {
+    "id": "n14",
+    "text": "fjorton",
+    "en": "14",
+    "ru": "Четырнадцать",
+    "ipa": "/ˈfjuː.ʈɔn/",
+    "soundEn": "FYOO-ton",
+    "soundRu": "фюу́-тон",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n14.mp3",
+    "verified": false
+  },
+  {
+    "id": "n15",
+    "text": "femton",
+    "en": "15",
+    "ru": "Пятнадцать",
+    "ipa": "/ˈfɛm.tɔn/",
+    "soundEn": "FEM-ton",
+    "soundRu": "фэ́м-тон",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n15.mp3",
+    "verified": false
+  },
+  {
+    "id": "n16",
+    "text": "sexton",
+    "en": "16",
+    "ru": "Шестнадцать",
+    "ipa": "/ˈsɛks.tɔn/",
+    "soundEn": "SEKS-ton",
+    "soundRu": "сэ́кс-тон",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n16.mp3",
+    "verified": false
+  },
+  {
+    "id": "n17",
+    "text": "sjutton",
+    "en": "17",
+    "ru": "Семнадцать",
+    "ipa": "/ˈɧɵ.tɔn/",
+    "soundEn": "HWU-ton",
+    "soundRu": "хшю́-тон",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n17.mp3",
+    "verified": false
+  },
+  {
+    "id": "n18",
+    "text": "arton",
+    "en": "18",
+    "ru": "Восемнадцать",
+    "ipa": "/ˈɑː.ʈɔn/",
+    "soundEn": "AA-ton",
+    "soundRu": "аа́-тон",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n18.mp3",
+    "verified": false
+  },
+  {
+    "id": "n19",
+    "text": "nitton",
+    "en": "19",
+    "ru": "Девятнадцать",
+    "ipa": "/ˈnɪ.tɔn/",
+    "soundEn": "NI-ton",
+    "soundRu": "ни́-тон",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n19.mp3",
+    "verified": false
+  },
+  {
+    "id": "n20",
+    "text": "tjugo",
+    "en": "20",
+    "ru": "Двадцать",
+    "ipa": "/ˈɕʉː.ɡʊ/",
+    "soundEn": "SHOO-goo",
+    "soundRu": "щюю́-гу",
+    "context": "В разговоре часто {{tjugo|щюю́-гю|двадцать}} звучит и как «щюю-гэ».",
+    "categories": [
+      "numbers-tens",
+      "numbers-0-20"
+    ],
+    "audio": "audio/sv/words/n20.mp3",
+    "verified": false
+  },
+  {
+    "id": "n30",
+    "text": "trettio",
+    "en": "30",
+    "ru": "Тридцать",
+    "ipa": "/ˈtrɛ.tɪ/",
+    "soundEn": "TRE-ti",
+    "soundRu": "трэ́-ти",
+    "context": "Пишется {{trettio|трэ́-ти|тридцать}} с {{-tio|тии́-у|-десят}} на конце, но в обычной речи говорят коротко, как в чтении: «-ти».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/sv/words/n30.mp3",
+    "verified": false,
+    "doubt": "Чтение с коротким «-ти» (разговорное) — проверить, так ли говорит голос в записи."
+  },
+  {
+    "id": "n40",
+    "text": "fyrtio",
+    "en": "40",
+    "ru": "Сорок",
+    "ipa": "/ˈfœ.ʈɪ/",
+    "soundEn": "FU-ti",
+    "soundRu": "фё́-ти",
+    "context": "Пишется {{fyrtio|фё́-ти|сорок}} с {{-tio|тии́-у|-десят}} на конце, но в обычной речи говорят коротко, как в чтении: «-ти».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/sv/words/n40.mp3",
+    "verified": false,
+    "doubt": "Чтение с коротким «-ти» (разговорное) — проверить, так ли говорит голос в записи."
+  },
+  {
+    "id": "n50",
+    "text": "femtio",
+    "en": "50",
+    "ru": "Пятьдесят",
+    "ipa": "/ˈfɛm.tɪ/",
+    "soundEn": "FEM-ti",
+    "soundRu": "фэ́м-ти",
+    "context": "Пишется {{femtio|фэ́м-ти|пятьдесят}} с {{-tio|тии́-у|-десят}} на конце, но в обычной речи говорят коротко, как в чтении: «-ти».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/sv/words/n50.mp3",
+    "verified": false,
+    "doubt": "Чтение с коротким «-ти» (разговорное) — проверить, так ли говорит голос в записи."
+  },
+  {
+    "id": "n60",
+    "text": "sextio",
+    "en": "60",
+    "ru": "Шестьдесят",
+    "ipa": "/ˈsɛks.tɪ/",
+    "soundEn": "SEKS-ti",
+    "soundRu": "сэ́кс-ти",
+    "context": "Пишется {{sextio|сэ́кс-ти|шестьдесят}} с {{-tio|тии́-у|-десят}} на конце, но в обычной речи говорят коротко, как в чтении: «-ти».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/sv/words/n60.mp3",
+    "verified": false,
+    "doubt": "Чтение с коротким «-ти» (разговорное) — проверить, так ли говорит голос в записи."
+  },
+  {
+    "id": "n70",
+    "text": "sjuttio",
+    "en": "70",
+    "ru": "Семьдесят",
+    "ipa": "/ˈɧɵ.tɪ/",
+    "soundEn": "HWU-ti",
+    "soundRu": "хшю́-ти",
+    "context": "Пишется {{sjuttio|хшю́-ти|семьдесят}} с {{-tio|тии́-у|-десят}} на конце, но в обычной речи говорят коротко, как в чтении: «-ти».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/sv/words/n70.mp3",
+    "verified": false,
+    "doubt": "Чтение с коротким «-ти» (разговорное) — проверить, так ли говорит голос в записи."
+  },
+  {
+    "id": "n80",
+    "text": "åttio",
+    "en": "80",
+    "ru": "Восемьдесят",
+    "ipa": "/ˈɔ.tɪ/",
+    "soundEn": "O-ti",
+    "soundRu": "о́-ти",
+    "context": "Пишется {{åttio|о́-ти|восемьдесят}} с {{-tio|тии́-у|-десят}} на конце, но в обычной речи говорят коротко, как в чтении: «-ти».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/sv/words/n80.mp3",
+    "verified": false,
+    "doubt": "Чтение с коротким «-ти» (разговорное) — проверить, так ли говорит голос в записи."
+  },
+  {
+    "id": "n90",
+    "text": "nittio",
+    "en": "90",
+    "ru": "Девяносто",
+    "ipa": "/ˈnɪ.tɪ/",
+    "soundEn": "NI-ti",
+    "soundRu": "ни́-ти",
+    "context": "Пишется {{nittio|ни́-ти|девяносто}} с {{-tio|тии́-у|-десят}} на конце, но в обычной речи говорят коротко, как в чтении: «-ти».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/sv/words/n90.mp3",
+    "verified": false,
+    "doubt": "Чтение с коротким «-ти» (разговорное) — проверить, так ли говорит голос в записи."
+  },
+  {
+    "id": "n100",
+    "text": "hundra",
+    "en": "100",
+    "ru": "Сто",
+    "ipa": "/ˈhɵn.dra/",
+    "soundEn": "HUN-dra",
+    "soundRu": "хю́н-дра",
+    "context": "Просто {{hundra|хю́н-дра|сто}}; официально и {{etthundra|эт-хю́н-дра|сто}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/sv/words/n100.mp3",
+    "verified": false
+  },
+  {
+    "id": "n200",
+    "text": "tvåhundra",
+    "en": "200",
+    "ru": "Двести",
+    "ipa": "/tvoːˈhɵn.dra/",
+    "soundEn": "tvoh-HUN-dra",
+    "soundRu": "твоо-хю́н-дра",
+    "context": "Одним словом: {{två|твоо|два}} + {{hundra|хю́н-дра|сто}}.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/sv/words/n200.mp3",
+    "verified": false
+  },
+  {
+    "id": "n300",
+    "text": "trehundra",
+    "en": "300",
+    "ru": "Триста",
+    "ipa": "/treːˈhɵn.dra/",
+    "soundEn": "treh-HUN-dra",
+    "soundRu": "трээ-хю́н-дра",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/sv/words/n300.mp3",
+    "verified": false
+  },
+  {
+    "id": "n400",
+    "text": "fyrahundra",
+    "en": "400",
+    "ru": "Четыреста",
+    "ipa": "/ˈfyː.raˈhɵn.dra/",
+    "soundEn": "FÜÜ-ra-HUN-dra",
+    "soundRu": "фюю́-ра-хю́н-дра",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/sv/words/n400.mp3",
+    "verified": false
+  },
+  {
+    "id": "n500",
+    "text": "femhundra",
+    "en": "500",
+    "ru": "Пятьсот",
+    "ipa": "/fɛmˈhɵn.dra/",
+    "soundEn": "fem-HUN-dra",
+    "soundRu": "фэм-хю́н-дра",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/sv/words/n500.mp3",
+    "verified": false
+  },
+  {
+    "id": "n600",
+    "text": "sexhundra",
+    "en": "600",
+    "ru": "Шестьсот",
+    "ipa": "/sɛksˈhɵn.dra/",
+    "soundEn": "seks-HUN-dra",
+    "soundRu": "сэкс-хю́н-дра",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/sv/words/n600.mp3",
+    "verified": false
+  },
+  {
+    "id": "n700",
+    "text": "sjuhundra",
+    "en": "700",
+    "ru": "Семьсот",
+    "ipa": "/ɧʉːˈhɵn.dra/",
+    "soundEn": "hwoo-HUN-dra",
+    "soundRu": "хшюю-хю́н-дра",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/sv/words/n700.mp3",
+    "verified": false
+  },
+  {
+    "id": "n800",
+    "text": "åttahundra",
+    "en": "800",
+    "ru": "Восемьсот",
+    "ipa": "/ˈɔ.taˈhɵn.dra/",
+    "soundEn": "O-ta-HUN-dra",
+    "soundRu": "о́-та-хю́н-дра",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/sv/words/n800.mp3",
+    "verified": false
+  },
+  {
+    "id": "n900",
+    "text": "niohundra",
+    "en": "900",
+    "ru": "Девятьсот",
+    "ipa": "/ˈniː.ʊˈhɵn.dra/",
+    "soundEn": "NEE-oo-HUN-dra",
+    "soundRu": "нии́-у-хю́н-дра",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/sv/words/n900.mp3",
+    "verified": false
+  },
+  {
+    "id": "n1000",
+    "text": "tusen",
+    "en": "1000",
+    "ru": "Тысяча",
+    "ipa": "/ˈtʉː.sɛn/",
+    "soundEn": "TOO-sen",
+    "soundRu": "тюю́-сэн",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/sv/words/n1000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n2000",
+    "text": "tvåtusen",
+    "en": "2000",
+    "ru": "Две тысячи",
+    "ipa": "/tvoːˈtʉː.sɛn/",
+    "soundEn": "tvoh-TOO-sen",
+    "soundRu": "твоо-тюю́-сэн",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/sv/words/n2000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n5000",
+    "text": "femtusen",
+    "en": "5000",
+    "ru": "Пять тысяч",
+    "ipa": "/fɛmˈtʉː.sɛn/",
+    "soundEn": "fem-TOO-sen",
+    "soundRu": "фэм-тюю́-сэн",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/sv/words/n5000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n10000",
+    "text": "tiotusen",
+    "en": "10000",
+    "ru": "Десять тысяч",
+    "ipa": "/ˈtiː.ʊˈtʉː.sɛn/",
+    "soundEn": "TEE-oo-TOO-sen",
+    "soundRu": "тии́-у-тюю́-сэн",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/sv/words/n10000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n100000",
+    "text": "hundratusen",
+    "en": "100000",
+    "ru": "Сто тысяч",
+    "ipa": "/ˈhɵn.draˈtʉː.sɛn/",
+    "soundEn": "HUN-dra-TOO-sen",
+    "soundRu": "хю́н-дра-тюю́-сэн",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/sv/words/n100000.mp3",
+    "verified": false
+  },
+  {
+    "id": "en-miljon",
+    "text": "en miljon",
+    "en": "1000000",
+    "ru": "Миллион",
+    "ipa": "/ɛn mɪlˈjuːn/",
+    "soundEn": "en mil-YOON",
+    "soundRu": "эн мил-юу́н",
+    "context": "Отдельными словами, с артиклем.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/sv/words/en-miljon.mp3",
+    "verified": false
+  },
+  {
+    "id": "en-miljard",
+    "text": "en miljard",
+    "en": "1000000000",
+    "ru": "Миллиард",
+    "ipa": "/ɛn mɪlˈjɑːɖ/",
+    "soundEn": "en mil-YAAD",
+    "soundRu": "эн мил-яа́д",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/sv/words/en-miljard.mp3",
+    "verified": false
+  }
+]

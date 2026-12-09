@@ -1,6 +1,6 @@
 // Shapes of the config and content files in data/. See docs/00-APP-PLAN.md §4 for the fields.
 
-export type LangCode = 'ka' | 'pl' | 'fr' | 'es' | 'hy' | 'en';
+export type LangCode = 'ka' | 'pl' | 'fr' | 'es' | 'hy' | 'sv' | 'en';
 export type SectionId = 'letters' | 'reading' | 'words' | 'phrases';
 export type Mode = 'learn' | 'test' | 'quiz';
 export type Gender = 'm' | 'f' | 'n';
@@ -124,6 +124,10 @@ export interface WordFields {
   notes?: string;
   example?: TextWithMeaning;
   breakdown?: TextWithMeaning[];
+  /** Swedish nouns: the en / ett form, the definite form and the plural (en bil · bilen · bilar). */
+  forms?: TextWithMeaning[];
+  /** Swedish pitch accent, where it matters: 2 = the two-peaked "melody" (marked ♪ in the readings). */
+  accent?: 1 | 2;
 }
 
 interface CardCommon {

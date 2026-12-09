@@ -1,0 +1,494 @@
+[
+  {
+    "id": "hur-dags",
+    "text": "Hur dags?",
+    "en": "At what time?",
+    "ru": "Во сколько?",
+    "ipa": "/hʉːr ˈdaks/",
+    "soundEn": "hoor daks",
+    "soundRu": "хююр дакс",
+    "breakdown": [
+      {
+        "text": "hur",
+        "soundRu": "хююр",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "dags",
+        "soundRu": "дакс",
+        "en": "time (for)",
+        "ru": "пора"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/sv/phrases/hur-dags.mp3",
+    "verified": false
+  },
+  {
+    "id": "vilket-datum",
+    "text": "Vilket datum är det i dag?",
+    "en": "What's the date today?",
+    "ru": "Какое сегодня число?",
+    "ipa": "/ˈvɪl.kɛt ˈdɑː.tɵm æːr deː ɪ ˈdɑːɡ/",
+    "soundEn": "VIL-ket DAA-tum air deh i daag",
+    "soundRu": "ви́л-кэт даа́-тюм ээр дээ и дааг",
+    "breakdown": [
+      {
+        "text": "vilket",
+        "soundRu": "ви́л-кэт",
+        "en": "which",
+        "ru": "какой"
+      },
+      {
+        "text": "datum",
+        "soundRu": "даа́-тюм",
+        "en": "date",
+        "ru": "дата"
+      },
+      {
+        "text": "är",
+        "soundRu": "ээр",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "det",
+        "soundRu": "дээ",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "i dag",
+        "soundRu": "и дааг",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/sv/phrases/vilket-datum.mp3",
+    "verified": false
+  },
+  {
+    "id": "hur-lange-oppet",
+    "text": "Hur länge har ni öppet?",
+    "en": "How long are you open?",
+    "ru": "До скольки вы работаете?",
+    "ipa": "/hʉːr ˈlɛ.ŋɛ hɑːr niː ˈœ.pɛt/",
+    "soundEn": "hoor LE-nge haar nee U-pet",
+    "soundRu": "хююр лэ́-нгэ хаар нии ё́-пэт",
+    "breakdown": [
+      {
+        "text": "hur länge",
+        "soundRu": "хююр лэ́-нгэ",
+        "en": "how long",
+        "ru": "как долго"
+      },
+      {
+        "text": "har",
+        "soundRu": "хаар",
+        "en": "have",
+        "ru": "имеете"
+      },
+      {
+        "text": "ni",
+        "soundRu": "нии",
+        "en": "you (plural)",
+        "ru": "вы"
+      },
+      {
+        "text": "öppet",
+        "soundRu": "ё́-пэт",
+        "en": "open",
+        "ru": "открыто"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/sv/phrases/hur-lange-oppet.mp3",
+    "verified": false
+  },
+  {
+    "id": "om-fem-minuter",
+    "text": "Om fem minuter.",
+    "en": "In five minutes",
+    "ru": "Через пять минут",
+    "ipa": "/ɔm fɛm mɪˈnʉː.tɛr/",
+    "soundEn": "om fem mi-NOO-ter",
+    "soundRu": "ом фэм ми-нюю́-тэр",
+    "breakdown": [
+      {
+        "text": "om",
+        "soundRu": "ом",
+        "en": "in",
+        "ru": "через"
+      },
+      {
+        "text": "fem",
+        "soundRu": "фэм",
+        "en": "five",
+        "ru": "пять"
+      },
+      {
+        "text": "minuter",
+        "soundRu": "ми-нюю́-тэр",
+        "en": "minutes",
+        "ru": "минуты"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/sv/phrases/om-fem-minuter.mp3",
+    "verified": false
+  },
+  {
+    "id": "jag-blir-sen",
+    "text": "Jag blir sen.",
+    "en": "I'll be late",
+    "ru": "Я опоздаю",
+    "ipa": "/jɑː bliːr ˈseːn/",
+    "soundEn": "yaa bleer sehn",
+    "soundRu": "яа блиир сээн",
+    "breakdown": [
+      {
+        "text": "jag",
+        "soundRu": "яа",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "blir",
+        "soundRu": "блиир",
+        "en": "become",
+        "ru": "становлюсь"
+      },
+      {
+        "text": "sen",
+        "soundRu": "сээн",
+        "en": "late",
+        "ru": "поздний"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/sv/phrases/jag-blir-sen.mp3",
+    "verified": false
+  },
+  {
+    "id": "jag-har-inte-tid",
+    "text": "Jag har inte tid.",
+    "en": "I don't have time",
+    "ru": "У меня нет времени",
+    "ipa": "/jɑː hɑːr ˈɪn.tɛ ˈtiːd/",
+    "soundEn": "yaa haar IN-te teed",
+    "soundRu": "яа хаар и́н-тэ тиид",
+    "breakdown": [
+      {
+        "text": "jag",
+        "soundRu": "яа",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "har",
+        "soundRu": "хаар",
+        "en": "have",
+        "ru": "имею"
+      },
+      {
+        "text": "inte",
+        "soundRu": "и́н-тэ",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "tid",
+        "soundRu": "тиид",
+        "en": "time",
+        "ru": "время"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/sv/phrases/jag-har-inte-tid.mp3",
+    "verified": false
+  },
+  {
+    "id": "vi-ses-i-morgon",
+    "text": "Vi ses i morgon.",
+    "en": "See you tomorrow",
+    "ru": "Увидимся завтра",
+    "ipa": "/viː seːs ɪ ˈmɔ.rɔn/",
+    "soundEn": "vee sehs i MO-ron",
+    "soundRu": "вии сээс и мо́-рон",
+    "breakdown": [
+      {
+        "text": "vi ses",
+        "soundRu": "вии сээс",
+        "en": "we'll see each other",
+        "ru": "увидимся"
+      },
+      {
+        "text": "i morgon",
+        "soundRu": "и мо́-рон",
+        "en": "tomorrow",
+        "ru": "завтра"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/sv/phrases/vi-ses-i-morgon.mp3",
+    "verified": false
+  },
+  {
+    "id": "vad-kostar-en-biljett",
+    "text": "Vad kostar en biljett?",
+    "en": "How much is a ticket?",
+    "ru": "Сколько стоит билет?",
+    "ipa": "/vɑː ˈkɔs.tar ɛn bɪlˈjɛt/",
+    "soundEn": "vaa KOS-tar en bil-YET",
+    "soundRu": "ваа ко́с-тар эн бил-е́т",
+    "breakdown": [
+      {
+        "text": "vad",
+        "soundRu": "ваа",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "kostar",
+        "soundRu": "ко́с-тар",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "en",
+        "soundRu": "эн",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "biljett",
+        "soundRu": "бил-е́т",
+        "en": "ticket",
+        "ru": "билет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/sv/phrases/vad-kostar-en-biljett.mp3",
+    "verified": false
+  },
+  {
+    "id": "tva-biljetter",
+    "text": "Två biljetter, tack.",
+    "en": "Two tickets, please",
+    "ru": "Два билета, пожалуйста",
+    "ipa": "/tvoː bɪlˈjɛ.tɛr ˈtak/",
+    "soundEn": "tvoh bil-YE-ter tak",
+    "soundRu": "твоо бил-е́-тэр так",
+    "breakdown": [
+      {
+        "text": "två",
+        "soundRu": "твоо",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "biljetter",
+        "soundRu": "бил-е́-тэр",
+        "en": "tickets",
+        "ru": "билеты"
+      },
+      {
+        "text": "tack",
+        "soundRu": "так",
+        "en": "thanks, please",
+        "ru": "спасибо, пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/sv/phrases/tva-biljetter.mp3",
+    "verified": false
+  },
+  {
+    "id": "ett-bord-for-tva",
+    "text": "Ett bord för två, tack.",
+    "en": "A table for two, please",
+    "ru": "Столик на двоих, пожалуйста",
+    "ipa": "/ɛt buːɖ fœr ˈtvoː ˈtak/",
+    "soundEn": "et bood fur tvoh tak",
+    "soundRu": "эт бууд фёр твоо так",
+    "breakdown": [
+      {
+        "text": "ett",
+        "soundRu": "эт",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "bord",
+        "soundRu": "бууд",
+        "en": "table",
+        "ru": "стол"
+      },
+      {
+        "text": "för",
+        "soundRu": "фёр",
+        "en": "for",
+        "ru": "для"
+      },
+      {
+        "text": "två",
+        "soundRu": "твоо",
+        "en": "two",
+        "ru": "двое"
+      },
+      {
+        "text": "tack",
+        "soundRu": "так",
+        "en": "thanks, please",
+        "ru": "спасибо, пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/sv/phrases/ett-bord-for-tva.mp3",
+    "verified": false
+  },
+  {
+    "id": "hur-gammal-ar-du",
+    "text": "Hur gammal är du?",
+    "en": "How old are you?",
+    "ru": "Сколько тебе лет?",
+    "ipa": "/hʉːr ˈɡa.mal æːr dʉː/",
+    "soundEn": "hoor GA-mal air doo",
+    "soundRu": "хююр га́-мал ээр дюю",
+    "breakdown": [
+      {
+        "text": "hur",
+        "soundRu": "хююр",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "gammal",
+        "soundRu": "га́-мал",
+        "en": "old",
+        "ru": "старый"
+      },
+      {
+        "text": "är",
+        "soundRu": "ээр",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "du",
+        "soundRu": "дюю",
+        "en": "you",
+        "ru": "ты"
+      }
+    ],
+    "context": "Дословно «как стар ты?».",
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/sv/phrases/hur-gammal-ar-du.mp3",
+    "verified": false
+  },
+  {
+    "id": "jag-ar-trettio",
+    "text": "Jag är trettio år.",
+    "en": "I'm thirty",
+    "ru": "Мне тридцать лет",
+    "ipa": "/jɑː æːr ˈtrɛ.tɪ ˈoːr/",
+    "soundEn": "yaa air TRE-ti ohr",
+    "soundRu": "яа ээр трэ́-ти оор",
+    "breakdown": [
+      {
+        "text": "jag",
+        "soundRu": "яа",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "är",
+        "soundRu": "ээр",
+        "en": "am",
+        "ru": "есть"
+      },
+      {
+        "text": "trettio",
+        "soundRu": "трэ́-ти",
+        "en": "thirty",
+        "ru": "тридцать"
+      },
+      {
+        "text": "år",
+        "soundRu": "оор",
+        "en": "years",
+        "ru": "лет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/sv/phrases/jag-ar-trettio.mp3",
+    "verified": false
+  },
+  {
+    "id": "klockan-ar-halv-tre",
+    "text": "Klockan är halv tre.",
+    "en": "It's half past two",
+    "ru": "Половина третьего",
+    "ipa": "/ˈklɔ.kan æːr halv ˈtreː/",
+    "soundEn": "KLO-kan air halv treh",
+    "soundRu": "кло́-кан ээр халв трээ",
+    "breakdown": [
+      {
+        "text": "klockan",
+        "soundRu": "кло́-кан",
+        "en": "the clock",
+        "ru": "часы"
+      },
+      {
+        "text": "är",
+        "soundRu": "ээр",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "halv",
+        "soundRu": "халв",
+        "en": "half",
+        "ru": "половина"
+      },
+      {
+        "text": "tre",
+        "soundRu": "трээ",
+        "en": "three",
+        "ru": "три"
+      }
+    ],
+    "context": "«Половина трёх» — 2:30, как в русском «половина третьего». В британском английском наоборот: там «половина трёх» значит 3:30.",
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/sv/phrases/klockan-ar-halv-tre.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "long-short",
+    "pattern": "tak / tack",
+    "title": "Long and short vowels",
+    "rule": "Ударная гласная бывает долгой или краткой, и от этого меняется смысл. Перед одной согласной — обычно долгая, перед двумя — краткая: {{tak|таак|крыша}} и {{tack|так|спасибо}}. После долгой гласной согласный короткий, после краткой — долгий. Долгий звук в чтении записан двумя буквами.",
+    "examples": [
+      {
+        "text": "tak",
+        "ipa": "/tɑːk/",
+        "soundRu": "таак",
+        "en": "roof",
+        "ru": "крыша",
+        "audio": "audio/sv/reading/tak.mp3"
+      },
+      {
+        "text": "tack",
+        "ipa": "/tak/",
+        "soundRu": "так",
+        "en": "thanks",
+        "ru": "спасибо",
+        "audio": "audio/sv/reading/tack.mp3"
+      },
+      {
+        "text": "vit",
+        "ipa": "/viːt/",
+        "soundRu": "виит",
+        "en": "white",
+        "ru": "белый",
+        "audio": "audio/sv/reading/vit.mp3"
+      },
+      {
+        "text": "vitt",
+        "ipa": "/vɪt/",
+        "soundRu": "вит",
+        "en": "white (ett-word)",
+        "ru": "белое",
+        "audio": "audio/sv/reading/vitt.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "pitch-accent",
+    "pattern": "♪",
+    "title": "The Swedish melody",
+    "rule": "Во многих словах из двух слогов голос делает два «пика»: сначала опускается, потом снова поднимается. Это «второй тон», в чтении он отмечен знаком ♪. Иногда только тон различает слова: {{anden|а́н-дэн|утка}} и {{anden|а́н-дэн♪|дух}}. Ошибка в тоне редко мешает пониманию, но шведскую речь узнают именно по этой мелодии.",
+    "examples": [
+      {
+        "text": "Anden simmar.",
+        "ipa": "/ˈan.dɛn ˈsɪ.mar/",
+        "soundRu": "а́н-дэн си́-мар♪",
+        "en": "The duck is swimming.",
+        "ru": "Утка плавает.",
+        "audio": "audio/sv/reading/anden-duck.mp3"
+      },
+      {
+        "text": "Anden i flaskan.",
+        "ipa": "/ˈan.dɛn ɪ ˈflas.kan/",
+        "soundRu": "а́н-дэн♪ и фла́с-кан♪",
+        "en": "The genie in the bottle.",
+        "ru": "Джинн в бутылке.",
+        "audio": "audio/sv/reading/anden-spirit.mp3"
+      },
+      {
+        "text": "tomten",
+        "ipa": "/ˈtɔm.tɛn/",
+        "soundRu": "то́м-тэн",
+        "en": "the plot of land",
+        "ru": "участок земли",
+        "audio": "audio/sv/reading/tomten-plot.mp3"
+      },
+      {
+        "text": "tomten",
+        "ipa": "/ˈtɔm.tɛn/",
+        "soundRu": "то́м-тэн♪",
+        "en": "Santa Claus, the house elf",
+        "ru": "Дед Мороз, домовой",
+        "audio": "audio/sv/reading/tomten-santa.mp3",
+        "say": "God jul, tomten!"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false,
+    "doubt": "Тон в примерах проверить на слух: правильно ли голос различает {{anden|а́н-дэн|утка}} и {{anden|а́н-дэн♪|дух}}, {{tomten|то́м-тэн|участок}} и {{tomten|то́м-тэн♪|Дед Мороз}}."
+  },
+  {
+    "id": "irregular",
+    "title": "Common words not read as written",
+    "rule": "Несколько очень частых слов читаются короче, чем пишутся: {{jag|яа|я}} — «яа», {{och|ок|и}} — «ок», а в быстрой речи просто «о». {{det|дээ|это}} — «дээ», {{mig|мэй|меня}}, {{dig|дэй|тебя}}, {{sig|сэй|себя}} — «мэй», «дэй», «сэй». {{de|дом|они}} и {{dem|дом|их}} — «дом».",
+    "examples": [
+      {
+        "text": "jag",
+        "ipa": "/jɑː/",
+        "soundRu": "яа",
+        "en": "I",
+        "ru": "я",
+        "audio": "audio/sv/reading/jag.mp3"
+      },
+      {
+        "text": "och",
+        "ipa": "/ɔk/",
+        "soundRu": "ок",
+        "en": "and",
+        "ru": "и",
+        "audio": "audio/sv/reading/och.mp3"
+      },
+      {
+        "text": "det",
+        "ipa": "/deː/",
+        "soundRu": "дээ",
+        "en": "it, that",
+        "ru": "это",
+        "audio": "audio/sv/reading/det.mp3"
+      },
+      {
+        "text": "mig",
+        "ipa": "/mɛj/",
+        "soundRu": "мэй",
+        "en": "me",
+        "ru": "меня",
+        "audio": "audio/sv/reading/mig.mp3"
+      },
+      {
+        "text": "de",
+        "ipa": "/dɔm/",
+        "soundRu": "дом",
+        "en": "they",
+        "ru": "они",
+        "audio": "audio/sv/reading/de.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  }
+]

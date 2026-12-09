@@ -156,7 +156,30 @@ export interface ArmenianParts {
   money: { sign: string; major: ArmenianPiece };
 }
 
-export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts;
+/** Swedish: every piece has its stress marked; a number under a million is written as one word. */
+export interface SwedishParts {
+  system: 'swedish';
+  /** 0 to 19. */
+  units: NumberPiece[];
+  /** 20, 30 … 90. */
+  tens: Record<string, NumberPiece>;
+  /** hundra: 100 alone (no "ett"), 200 = tvåhundra. */
+  hundred: NumberPiece;
+  /** tusen: 1000 alone, 2000 = tvåtusen. */
+  thousand: NumberPiece;
+  /** 2,50 kr = två kronor och femtio öre (1 krona). */
+  money: {
+    sign: string;
+    decimal: string;
+    major: { one: NumberPiece; many: NumberPiece };
+    /** "en" (not "ett") before krona, which is an en-word: en krona. */
+    oneMajor: NumberPiece;
+    minor: NumberPiece;
+    and: NumberPiece;
+  };
+}
+
+export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts | SwedishParts;
 
 /** One piece of a built number, as it is said, with what it stands for. */
 interface Part {
@@ -316,6 +339,34 @@ function assembleArmenian(parts: Part[]): BuiltNumber {
     soundRu: s.ru,
     breakdown: parts.map((part) => ({ text: part.piece.text, soundRu: stressArmenian(part.piece.ipa, part.piece.soundEn, part.piece.soundRu).ru, en: part.label, ru: part.piece.ru })),
   };
+}
+
+// ---------- Swedish: tens before units, all in one word ----------
+
+function swedishPieces(n: number, p: SwedishParts): Part[] {
+  if (n < 20) return [{ piece: p.units[n], label: String(n) }];
+  if (n < 100) {
+    const t = Math.floor(n / 10) * 10;
+    const r = n % 10;
+    return [{ piece: p.tens[t], label: String(t) }, ...(r ? swedishPieces(r, p) : [])];
+  }
+  if (n < 1000) {
+    const h = Math.floor(n / 100);
+    const r = n % 100;
+    const head: Part[] = h === 1 ? [{ piece: p.hundred, label: '100' }] : [...swedishPieces(h, p), { piece: p.hundred, label: '× 100' }];
+    return r ? [...head, ...swedishPieces(r, p)] : head;
+  }
+  const k = Math.floor(n / 1000);
+  const r = n % 1000;
+  const head: Part[] = k === 1 ? [{ piece: p.thousand, label: '1000' }] : [...swedishPieces(k, p), { piece: p.thousand, label: '× 1000' }];
+  return r ? [...head, ...swedishPieces(r, p)] : head;
+}
+
+/** One written word: every piece glued to the next (tjugo|fem → tjugofem). */
+function swedish(n: number, p: SwedishParts): Part[] {
+  if (!Number.isInteger(n) || n < 0 || n >= 1_000_000) throw new RangeError(`Can't build ${n}`);
+  const parts = swedishPieces(n, p);
+  return parts.map((part, i) => ({ ...part, glued: i < parts.length - 1 }));
 }
 
 // ---------- French: 70 = 60 + 10, 80 = 4 × 20; sounds change with what follows ----------
@@ -571,6 +622,7 @@ export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
   if (parts.system === 'french') return assembleFrench(french(n, parts));
   if (parts.system === 'polish') return assemble(polish(n, parts), false);
   if (parts.system === 'armenian') return assembleArmenian(armenian(n, parts));
+  if (parts.system === 'swedish') return assemble(swedish(n, parts), false);
   return assemble(georgian(n, parts), true);
 }
 
@@ -586,6 +638,17 @@ export function buildPrice(major: number, minor: number, parts: NumberParts): Bu
     return assembleArmenian([...armenian(major, parts), { piece: m, label: m.en ?? parts.money.sign }]);
   }
   const list: Part[] = [];
+  if (parts.system === 'swedish') {
+    // två kronor och femtio öre; under one krona: femtio öre
+    const m = parts.money;
+    if (major) {
+      const word = major === 1 ? m.major.one : m.major.many;
+      list.push(...(major === 1 ? [{ piece: m.oneMajor, label: '1' }] : swedish(major, parts)), { piece: word, label: word.en ?? m.sign });
+    }
+    if (major && minor) list.push({ piece: m.and, label: m.and.en ?? '+' });
+    if (minor) list.push(...swedish(minor, parts), { piece: m.minor, label: m.minor.en ?? '' });
+    return assemble(list, false);
+  }
   if (parts.system === 'french') {
     // deux euros cinquante; under one euro: cinquante centimes
     const m = parts.money;
