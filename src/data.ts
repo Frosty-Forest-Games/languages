@@ -115,6 +115,15 @@ export function loadLanguage(code: LangCode): Promise<LangData> {
  * when it exists (regional phrases have only their own region's voice).
  */
 export function audioUrl(path: string | undefined): string | undefined {
+  const src = audioSource(path);
+  return src ? audioFiles[`../${src}`] : undefined;
+}
+
+/**
+ * The file that would actually play for an audio path, with the voice and accent chosen in
+ * Settings ("audio/es/words/x.es.male.mp3"), or undefined when there is none. Used by 🚩 Report audio.
+ */
+export function audioSource(path: string | undefined): string | undefined {
   if (!path) return undefined;
   const file = `../${path.replace(/^\/+/, '')}`;
   const male = getGeneral().voice === 'male';
@@ -128,6 +137,6 @@ export function audioUrl(path: string | undefined): string | undefined {
   }
   if (male) tries.push(file.replace(/\.mp3$/, '.male.mp3'));
   tries.push(file);
-  for (const t of tries) if (audioFiles[t]) return audioFiles[t];
-  return undefined;
+  const found = tries.find((t) => audioFiles[t]);
+  return found?.slice(3);
 }

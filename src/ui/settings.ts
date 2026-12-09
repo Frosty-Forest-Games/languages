@@ -1,7 +1,7 @@
 // Settings: general ones (all languages) and the current language's own.
 import type { LangConfig } from '../types';
 import { QUIZ_TYPES, quizTypesFor } from '../quiz';
-import { getGeneral, getLangSettings, getVariants, setGeneral, setLangSettings, type GeneralSettings } from '../storage';
+import { getGeneral, getLangSettings, getReports, getVariants, setGeneral, setLangSettings, type GeneralSettings } from '../storage';
 import type { Ctx } from './app';
 import { buzz, h, toast, type Child } from './dom';
 import { flag } from './icons';
@@ -82,6 +82,7 @@ export function settingsScreen(ctx: Ctx, back: string, applyTheme: () => void): 
   const types = quizTypesFor(config);
   const accents = Object.keys(config.voices).filter((k) => k !== 'default');
   const unchecked = ctx.data.cards.filter((c) => !c.verified && !c.generated).length;
+  const reported = getReports(config.code).length;
 
   const group = (...rows: Child[]) => h('div', { class: 'group' }, ...rows);
   const body = h(
@@ -110,7 +111,12 @@ export function settingsScreen(ctx: Ctx, back: string, applyTheme: () => void): 
     h('h3', { class: 'group-title' }, 'Native-speaker check'),
     group(h('button', { class: 'setting link-row', onclick: () => ctx.go(`#/${config.code}/check`) },
       h('div', { class: 'setting-label' }, 'Cards to check', h('small', null, `${unchecked} ${config.name} cards not yet checked by a native speaker. See them, copy the list and send it.`)),
-      h('span', { class: 'chev', 'aria-hidden': 'true' }, '›'))),
+      h('span', { class: 'chev', 'aria-hidden': 'true' }, '›')),
+      h('button', { class: 'setting link-row', onclick: () => ctx.go(`#/${config.code}/reported`) },
+        h('div', { class: 'setting-label' }, 'Reported audio', h('small', null, reported
+          ? `${reported} ${reported === 1 ? 'recording' : 'recordings'} marked as wrong with 🚩. Copy the list and send it to have them fixed.`
+          : 'Recordings you mark with 🚩 Report audio (at the bottom of a card) are listed here.')),
+        h('span', { class: 'chev', 'aria-hidden': 'true' }, '›'))),
     h('p', { class: 'hint about' }, 'Everything is saved on this device only.'),
   );
   return { title: 'Settings', back, body, hideTabs: true };

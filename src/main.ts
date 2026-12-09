@@ -12,6 +12,7 @@ import { getGeneral, getLastRoute, setLastRoute } from './storage';
 import { makeCtx, parseHash, sectionHash, type Ctx, type Route } from './ui/app';
 import { archiveScreen } from './ui/archive';
 import { checkScreen } from './ui/check';
+import { reportedScreen } from './ui/reported';
 import { deckScreen } from './ui/deck';
 import { h, sheet } from './ui/dom';
 import { groupScreen, menuScreen, sectionScreen, type Screen } from './ui/home';
@@ -140,8 +141,8 @@ async function render(): Promise<void> {
   applyTheme(route.lang);
 
   const sameScreen = location.hash === lastHash;
-  // Settings' back button: the last screen that wasn't Settings or one of its own pages (Cards to check).
-  const settingsBack = [...visited].reverse().find((x) => !/\/(settings|check)$/.test(x)) ?? sectionHash(route.lang, config.sections[0].id);
+  // Settings' back button: the last screen that wasn't Settings or one of its own pages (Cards to check, Reported audio).
+  const settingsBack = [...visited].reverse().find((x) => !/\/(settings|check|reported)$/.test(x)) ?? sectionHash(route.lang, config.sections[0].id);
   const screen: Screen | null =
     route.name === 'section' ? sectionScreen(ctx, route.section)
     : route.name === 'group' ? groupScreen(ctx, route.section, route.group)
@@ -149,6 +150,7 @@ async function render(): Promise<void> {
     : route.name === 'deck' ? deckScreen(ctx, route)
     : route.name === 'archive' ? archiveScreen(ctx)
     : route.name === 'check' ? checkScreen(ctx, `#/${route.lang}/settings`)
+    : route.name === 'reported' ? reportedScreen(ctx, `#/${route.lang}/settings`)
     : settingsScreen(ctx, sameScreen ? (current?.back ?? settingsBack) : settingsBack, () => applyTheme());
 
   if (!screen) {
@@ -173,7 +175,7 @@ async function render(): Promise<void> {
     else visited.push(location.hash);
   }
   lastHash = location.hash;
-  if (route.name !== 'settings' && route.name !== 'check') setLastRoute(location.hash, route.lang);
+  if (route.name !== 'settings' && route.name !== 'check' && route.name !== 'reported') setLastRoute(location.hash, route.lang);
   document.title = `${config.flag} ${config.name} · Flash cards`;
   screen.mounted?.();
 }

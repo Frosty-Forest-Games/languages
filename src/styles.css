@@ -874,3 +874,13 @@ select {
 .check-item { cursor: pointer; }
 .check-item .doubt { color: var(--warn, #a16207); margin-top: 4px; white-space: normal; }
 .sheet-card .card { box-shadow: none; margin: 0; }
+
+/* 🚩 Report audio and the one-standard-voice note */
+.report-link { display: block; margin-top: 10px; padding: 6px 0; background: none; border: 0; color: var(--faint); font: inherit; font-size: 0.85rem; cursor: pointer; }
+.report-link:hover { color: var(--text); }
+.audio-note { margin: 10px 0 0; font-size: 0.85rem; color: var(--faint); }
+.report-list { list-style: none; margin: 0; padding: 0; }
+.report-list li { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.report-list li .target { flex: 1; }
+.report-list .report-file { color: var(--faint); font-size: 0.75rem; }
+.btn.small { padding: 6px 10px; font-size: 0.85rem; min-height: 0; }

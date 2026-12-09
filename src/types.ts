@@ -76,6 +76,14 @@ export interface LangConfig {
   regionVoices?: Record<string, Voices | string>;
   variants?: VariantDef[];
   defaultVariants?: { show: string[]; main: string };
+  /**
+   * Languages with variants: the one variant that has audio for now (docs/05b-spanish-audio.md,
+   * Phase A). Other variants play this recording where they say the same word, and their own 🔊
+   * buttons appear only once their own files exist.
+   */
+  audioStandard?: string;
+  /** Variants whose voice passed the voice test: they get their own files where they say a word differently. */
+  audioVariants?: string[];
 }
 
 // ---------- Cards (data/<lang>/<section>/*.json, each file is an array of cards) ----------

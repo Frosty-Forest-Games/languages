@@ -1,13 +1,13 @@
 // How each kind of card looks: the full card (Learn mode, or after Reveal) and the front (Test mode).
 import type { Card, EnglishCard, LangConfig, LetterCard, ReadingCard, WordCard } from '../types';
-import type { VariantChoice } from '../storage';
+import { reportAudio, unreportAudio, type VariantChoice } from '../storage';
 import { FORM_LABELS, formsOf, glyphFor, type LetterForm } from '../georgian';
 import { mainVariantFor, resolveExample, resolveWord, sameWord, shownVariantsFor, type ResolvedWord } from '../variants';
 import { parseRich } from '../rich';
 import { audioButton } from './audio';
-import { audioUrl } from '../data';
+import { audioSource, audioUrl } from '../data';
 import { diagramView } from '../diagrams';
-import { h, type Child } from './dom';
+import { buzz, h, sheet, toast, type Child } from './dom';
 
 export interface CardCtx {
   config: LangConfig;
@@ -63,11 +63,93 @@ function detail(label: string, ...content: Child[]): HTMLElement {
   return h('section', { class: 'detail' }, h('h3', null, label), ...content);
 }
 
-function footer(card: Card): HTMLElement | null {
-  if (card.verified && !card.doubt) return null;
+function footer(card: Card, ctx: CardCtx): HTMLElement | null {
+  const items = audioItems(card, ctx);
+  if (card.verified && !card.doubt && !items.length) return null;
   return h('footer', { class: 'card-foot' },
     !card.verified && h('span', { class: 'unverified', title: 'Not yet checked by a native speaker' }, 'Not yet checked by a native speaker'),
-    rich(card.doubt, card.lang, 'doubt'));
+    rich(card.doubt, card.lang, 'doubt'),
+    items.length > 0 && h('button', { class: 'report-link', onclick: (e: Event) => { e.stopPropagation(); reportFlow(card, ctx, items); } }, '🚩 Report audio'));
+}
+
+// ---------- 🚩 Report audio (docs/05b-spanish-audio.md §3) ----------
+
+interface AudioItem { label: string; path: string }
+
+/** Every recording this card can play, with what it says. */
+function audioItems(card: Card, ctx: CardCtx): AudioItem[] {
+  const items: AudioItem[] = [];
+  const add = (label: string, path: string | undefined) => {
+    if (path && audioSource(path) && !items.some((i) => i.path === path)) items.push({ label, path });
+  };
+  switch (card.kind) {
+    case 'word': {
+      const v = mainVariantFor(card, ctx.variants);
+      add(resolveWord(card, v).text, wordAudioFor(card, v, ctx).path);
+      for (const o of shownVariantsFor(card, ctx.variants)) add(resolveWord(card, o).text, resolveWord(card, o).audio);
+      break;
+    }
+    case 'letter': add(card.letter, card.audio); break;
+    case 'reading':
+      add(card.pattern ?? card.title, cardAudio(card, ctx));
+      for (const e of card.examples) {
+        add(e.text, exampleAudio(e, ctx));
+        for (const v of ctx.variants?.show ?? []) add(e.text, resolveExample(e, v).audio);
+      }
+      break;
+    case 'english': add(card.text, card.audio); break;
+  }
+  return items;
+}
+
+function report(card: Card, ctx: CardCtx, item: AudioItem): void {
+  const file = audioSource(item.path)!;
+  const code = ctx.config.code;
+  reportAudio(code, { file, text: item.label, cardId: card.id, date: new Date().toISOString().slice(0, 10) });
+  buzz();
+  toast('Reported. The list is in Settings → Reported audio.', { label: 'Undo', run: () => unreportAudio(code, file) });
+}
+
+function reportFlow(card: Card, ctx: CardCtx, items: AudioItem[]): void {
+  if (items.length === 1) return report(card, ctx, items[0]);
+  const close = sheet('Which recording sounds wrong?', h('ul', { class: 'report-list' }, items.map((it) =>
+    h('li', null,
+      audioButton(it.path),
+      h('span', { class: 'target small', lang: card.lang }, it.label),
+      h('small', { class: 'report-file' }, audioSource(it.path)!.split('/').pop()),
+      h('button', { class: 'btn', onclick: () => { close(); report(card, ctx, it); } }, '🚩 Report')))));
+}
+
+// ---------- One standard voice (docs/05b-spanish-audio.md, Phase A) ----------
+
+/**
+ * The recording for a word in a variant: its own file if there is one; otherwise, while the language
+ * has one standard voice (config.audioStandard), the standard's recording when it says the same word.
+ */
+function wordAudioFor(card: WordCard, variant: string | undefined, ctx: CardCtx): { path?: string; standard?: boolean } {
+  const own = resolveWord(card, variant);
+  if (audioUrl(own.audio)) return { path: own.audio };
+  const std = ctx.config.audioStandard;
+  if (!std || !variant || variant === std || (card.onlyIn && !card.onlyIn.includes(std))) return {};
+  const s = resolveWord(card, std);
+  return s.text === own.text && audioUrl(s.audio) ? { path: s.audio, standard: true } : {};
+}
+
+/** A reading example plays the standard's recording only where it sounds the same (the sound is the point here). */
+function exampleAudio(e: ReadingCard['examples'][number], ctx: CardCtx): string | undefined {
+  const own = resolveExample(e, ctx.variants?.main);
+  const std = ctx.config.audioStandard;
+  if (audioUrl(own.audio) || !std) return own.audio;
+  const s = resolveExample(e, std);
+  return s.ipa === own.ipa ? s.audio : undefined;
+}
+
+/** "🔊 Audio: Spanish from Spain", when the main variant isn't the one with audio. */
+function audioNote(ctx: CardCtx): HTMLElement | null {
+  const std = ctx.config.audioStandard;
+  if (!std || !ctx.variants || ctx.variants.main === std) return null;
+  const name = ctx.config.variants?.find((v) => v.code === std)?.name ?? std;
+  return h('p', { class: 'audio-note' }, `🔊 Audio: ${ctx.config.name} from ${name}`);
 }
 
 /** Wraps every occurrence of the pattern (e.g. "rz / ż") in <mark>. */
@@ -140,7 +222,8 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
       vinfo && (ctx.variants?.show.length ?? 0) > 1 && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`),
       h('div', { class: 'headword' }, target(card, w.text, 'target big'), genderBadge(w.gender)),
       pron(w.ipa, w.soundEn, w.soundRu),
-      h('div', { class: 'meaning' }, h('div', { class: 'en' }, w.en), h('div', { class: 'ru', lang: 'ru' }, w.ru))),
+      h('div', { class: 'meaning' }, h('div', { class: 'en' }, w.en), h('div', { class: 'ru', lang: 'ru' }, w.ru)),
+      wordAudioFor(card, v, ctx).standard && audioNote(ctx)),
     rich(w.notes, card.lang, 'note center'),
     variantBlock(card, ctx, w),
     w.breakdown?.length &&
@@ -148,7 +231,7 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
         h('li', null, target(card, b.text, 'target small'), b.soundRu && h('span', { class: 'reading-inline', lang: 'ru' }, b.soundRu), h('span', null, b.en), h('span', { class: 'ru', lang: 'ru' }, b.ru))))),
     w.example && detail('Example', target(card, w.example.text, 'target small'), w.example.soundRu && h('p', { class: 'reading-inline', lang: 'ru' }, w.example.soundRu), h('p', null, w.example.en), h('p', { class: 'ru', lang: 'ru' }, w.example.ru)),
     w.context && detail('Usage', rich(w.context, card.lang)),
-    footer(card),
+    footer(card, ctx),
   );
 }
 
@@ -174,7 +257,7 @@ function formTile(card: LetterCard, form: LetterForm): HTMLElement {
     h('figcaption', null, h('strong', null, FORM_LABELS[form].split(' (')[0]), h('small', null, FORM_NOTES[form] ?? '')));
 }
 
-function letterFull(card: LetterCard): HTMLElement {
+function letterFull(card: LetterCard, ctx: CardCtx): HTMLElement {
   const others = formsOf(card).filter((f) => f !== 'modern');
   const hasChurch = others.some((f) => f === 'asomtavruli' || f === 'nuskhuri');
   return h(
@@ -192,7 +275,7 @@ function letterFull(card: LetterCard): HTMLElement {
       detail('Example', h('ul', { class: 'examples' }, card.examples.map((e) =>
         h('li', null, target(card, e.text, 'target small'), e.ipa && h('span', { class: 'ipa-inline' }, e.ipa), e.soundRu && h('span', { class: 'reading-inline', lang: 'ru' }, e.soundRu), h('span', null, e.en), h('span', { class: 'ru', lang: 'ru' }, e.ru))))),
     card.context && detail('Notes', rich(card.context, card.lang)),
-    footer(card),
+    footer(card, ctx),
   );
 }
 
@@ -208,7 +291,8 @@ function readingFull(card: ReadingCard, ctx: CardCtx): HTMLElement {
     h('div', { class: 'card-hero' },
       card.pattern && target(card, card.pattern, 'target big pattern'),
       h('h2', { class: 'reading-title' }, card.title),
-      pron(card.ipa && card.ipa !== '—' ? card.ipa : undefined, card.soundEn, card.soundRu)),
+      pron(card.ipa && card.ipa !== '—' ? card.ipa : undefined, card.soundEn, card.soundRu),
+      audioNote(ctx)),
     detail('Rule', rich(card.rule, card.lang)),
     detail(
       'Examples',
@@ -221,7 +305,7 @@ function readingFull(card: ReadingCard, ctx: CardCtx): HTMLElement {
         return h(
           'li',
           null,
-          h('div', { class: 'example-head' }, h('span', { class: 'target small', lang: card.lang }, highlighted(e.text, card.pattern)), audioButton(r.audio)),
+          h('div', { class: 'example-head' }, h('span', { class: 'target small', lang: card.lang }, highlighted(e.text, card.pattern)), audioButton(exampleAudio(e, ctx))),
           h('div', { class: 'example-pron' }, h('span', { class: 'ipa-inline' }, r.ipa), h('span', { lang: 'ru' }, r.soundRu)),
           h('div', { class: 'example-meaning' }, e.en, ' · ', h('span', { lang: 'ru' }, e.ru)),
           variantRows.map(({ v, r: vr }) =>
@@ -230,13 +314,13 @@ function readingFull(card: ReadingCard, ctx: CardCtx): HTMLElement {
       })),
     ),
     card.exceptions?.length && detail('Exceptions', h('div', { class: 'exceptions' }, card.exceptions.map((e) => rich(e, card.lang)))),
-    footer(card),
+    footer(card, ctx),
   );
 }
 
 // ---------- English card ----------
 
-function englishFull(card: EnglishCard): HTMLElement {
+function englishFull(card: EnglishCard, ctx: CardCtx): HTMLElement {
   const ipa = typeof card.ipa === 'string' ? { uk: card.ipa } : card.ipa;
   const examples = typeof card.example === 'string' ? [card.example] : (card.example ?? []);
   return h(
@@ -255,16 +339,16 @@ function englishFull(card: EnglishCard): HTMLElement {
     card.notes && detail('Notes', h('p', null, card.notes)),
     card.origin && detail('Origin', h('p', null, card.origin)),
     card.related?.length && detail('Related', h('div', { class: 'tags left' }, card.related.map((r) => h('span', { class: 'tag-pill' }, r)))),
-    footer(card),
+    footer(card, ctx),
   );
 }
 
 export function renderFull(card: Card, ctx: CardCtx): HTMLElement {
   switch (card.kind) {
     case 'word': return wordFull(card, ctx);
-    case 'letter': return letterFull(card);
+    case 'letter': return letterFull(card, ctx);
     case 'reading': return readingFull(card, ctx);
-    case 'english': return englishFull(card);
+    case 'english': return englishFull(card, ctx);
   }
 }
 
@@ -318,8 +402,12 @@ export function faceNote(card: Card, face: Face): string | null {
 
 /** The audio for the card's 🔊 button in the bottom bar. */
 export function cardAudio(card: Card, ctx: CardCtx): string | undefined {
-  if (card.kind === 'word') return resolveWord(card, mainVariantFor(card, ctx.variants)).audio;
-  if (card.kind === 'reading') return typeof card.audio === 'string' ? card.audio : card.audio?.[ctx.variants?.main ?? ''];
+  if (card.kind === 'word') return wordAudioFor(card, mainVariantFor(card, ctx.variants), ctx).path;
+  if (card.kind === 'reading') {
+    if (typeof card.audio === 'string') return card.audio;
+    const own = card.audio?.[ctx.variants?.main ?? ''];
+    return audioUrl(own) || !ctx.config.audioStandard ? own : card.audio?.[ctx.config.audioStandard];
+  }
   return card.audio;
 }
 

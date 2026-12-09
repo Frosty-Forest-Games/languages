@@ -24,19 +24,19 @@ export type QuizType =
   | 'word-definition'
   | 'diagram-part';
 
-export const QUIZ_TYPES: Record<QuizType, { label: string; kind: Card['kind']; variantsOnly?: boolean }> = {
+export const QUIZ_TYPES: Record<QuizType, { label: string; kind: Card['kind']; variantsOnly?: boolean; variantAudio?: boolean }> = {
   'text-meaning': { label: 'Word → pick the meaning', kind: 'word' },
   'meaning-text': { label: 'Meaning → pick the word', kind: 'word' },
   'listen-text': { label: '🔊 Listen → pick the word', kind: 'word' },
   'variant-word': { label: '🌎 "How do they say it in…?"', kind: 'word', variantsOnly: true },
-  'which-variant': { label: '🌎 🔊 "Which variant is this?"', kind: 'word', variantsOnly: true },
+  'which-variant': { label: '🌎 🔊 "Which variant is this?"', kind: 'word', variantsOnly: true, variantAudio: true },
   'glyph-sound': { label: 'Letter (any form) → pick its sound', kind: 'letter' },
   'listen-letter': { label: '🔊 Sound → pick the letter', kind: 'letter' },
   'same-letter': { label: 'Letter → pick its church-script form', kind: 'letter' },
   'word-sound': { label: 'Word → pick the pronunciation', kind: 'reading' },
   'pattern-word': { label: 'Sound → pick the word that has it', kind: 'reading' },
   'listen-spelling': { label: '🔊 Listen → pick the spelling', kind: 'reading' },
-  'reading-variant': { label: '🌎 🔊 Reading: "Which variant is this?"', kind: 'reading', variantsOnly: true },
+  'reading-variant': { label: '🌎 🔊 Reading: "Which variant is this?"', kind: 'reading', variantsOnly: true, variantAudio: true },
   'definition-word': { label: 'Definition → pick the word', kind: 'english' },
   'word-definition': { label: 'Word → pick the definition', kind: 'english' },
   'diagram-part': { label: 'Diagram: highlighted part → pick its name', kind: 'english' },
@@ -52,7 +52,9 @@ export function quizTypesFor(config: LangConfig): QuizType[] {
     if (s.layout === 'reading') kinds.add('reading');
   }
   return (Object.keys(QUIZ_TYPES) as QuizType[]).filter(
-    (t) => kinds.has(QUIZ_TYPES[t].kind) && (!QUIZ_TYPES[t].variantsOnly || !!config.variants?.length),
+    (t) => kinds.has(QUIZ_TYPES[t].kind) && (!QUIZ_TYPES[t].variantsOnly || !!config.variants?.length)
+      // "Which variant is this?" needs every variant's own audio: off while there is one standard voice.
+      && !(QUIZ_TYPES[t].variantAudio && config.audioStandard),
   );
 }
 

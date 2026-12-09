@@ -10,6 +10,20 @@
 //   npm run audio -- --lang ka     one language only
 //   npm run audio -- --limit 5     stop after 5 files (to try it out)
 //   npm run audio -- --voice female    one voice only
+//   npm run audio -- --dry-run     the same as --dry
+//   npm run audio -- --only-missing    only files that don't exist yet (leave changed ones alone)
+//
+// Languages with variants (Spanish) have one standard voice ("audioStandard" in the language's
+// config.json, see docs/05b-spanish-audio.md). Other variants get files only once they are listed in
+// "audioVariants" (after their voice passed the voice test), and then only where the variant says the
+// word differently from the standard (its text or IPA differs); elsewhere the app plays the standard file.
+//   npm run audio -- --lang es --variant cl --dry   try a variant out before adding it to audioVariants
+//   (--only-different is accepted, but it is always how variants work)
+//
+// Housekeeping:
+//   npm run audio -- --prune       delete files this script made that no card uses any more
+//   npm run audio -- --mark-wrong list.txt   mark the files named in a pasted 🚩 Reported audio
+//                                            list as "wrong" in audio/manifest.json (--mark-ok: "ok")
 //
 // Settings come from .env (never committed):
 //   AUDIO_PROVIDER=azure            or elevenlabs
@@ -20,7 +34,7 @@
 // Your own recordings win: drop an MP3 with the same name into audio/ and the script leaves it
 // alone from then on (it notices the file isn't the one it made). Delete the file to get TTS back.
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
 const ROOT = new URL('..', import.meta.url).pathname;
@@ -46,7 +60,12 @@ const option = (name: string) => {
   const i = args.indexOf(`--${name}`);
   return i === -1 ? undefined : args[i + 1];
 };
-const DRY = flag('dry');
+const DRY = flag('dry') || flag('dry-run');
+const ONLY_MISSING = flag('only-missing');
+const ONLY_VARIANT = option('variant');
+const PRUNE = flag('prune');
+const MARK = option('mark-wrong') ? { file: option('mark-wrong')!, status: 'wrong' as const }
+  : option('mark-ok') ? { file: option('mark-ok')!, status: 'ok' as const } : undefined;
 const ONLY_LANG = option('lang');
 const LIMIT = Number(option('limit') ?? Infinity);
 const ONLY_VOICE = option('voice') as Gender | undefined;
@@ -64,6 +83,9 @@ interface Job {
   text: string;
   voices: Voices;
   where: string;
+  lang: string;
+  /** Spanish and other languages with variants: the variant this file is for. */
+  variant?: string;
 }
 
 /** The file for a voice: the data path for the female voice, <name>.male.mp3 for the male one. */
@@ -74,22 +96,27 @@ type Raw = Record<string, unknown>;
 function collectJobs(): { jobs: Job[]; warnings: string[] } {
   const jobs = new Map<string, Job>();
   const warnings: string[] = [];
-  const add = (path: unknown, text: unknown, voices: Voices | undefined, where: string) => {
+  let lang = '';
+  const add = (path: unknown, text: unknown, voices: Voices | undefined, where: string, variant?: string) => {
     if (typeof path !== 'string' || !path) return;
     if (typeof text !== 'string' || !text.trim()) return void warnings.push(`${where}: has audio "${path}" but nothing to say (add "say")`);
     if (!voices) return void warnings.push(`${where}: no voices in config.json`);
     const old = jobs.get(path);
     // The same word in capitals (Georgian Mtavruli signs) may share the file.
     if (old && old.text.toLowerCase() !== text.trim().toLowerCase()) warnings.push(`${where}: "${path}" is also used by ${old.where} with different text`);
-    if (!old) jobs.set(path, { path, text: text.trim(), voices, where });
+    if (!old) jobs.set(path, { path, text: text.trim(), voices, where, lang, variant });
   };
 
-  for (const lang of readdirSync(DATA).filter((d) => !d.startsWith('_') && statSync(join(DATA, d)).isDirectory())) {
+  for (lang of readdirSync(DATA).filter((d) => !d.startsWith('_') && statSync(join(DATA, d)).isDirectory())) {
     if (ONLY_LANG && lang !== ONLY_LANG) continue;
     const config = JSON.parse(readFileSync(join(DATA, lang, 'config.json'), 'utf8')) as {
       cardKind: string; voices: Record<string, Voices>; variants?: { code: string; voices: Voices }[];
-      regionVoices?: Record<string, Voices | string>;
+      regionVoices?: Record<string, Voices | string>; audioStandard?: string; audioVariants?: string[];
     };
+    // Which variants get files: all of them (no standard set), or the standard one plus the variants
+    // listed in audioVariants (and any asked for with --variant).
+    const std = config.audioStandard;
+    const wanted = (v: string) => !std || v === std || !!config.audioVariants?.includes(v) || v === ONLY_VARIANT;
     const accents = Object.keys(config.voices);
     // English regions without an accent of their own in Settings (Canada, Scotland…): their voice, or
     // the name of an accent whose voice they borrow.
@@ -118,16 +145,25 @@ function collectJobs(): { jobs: Job[]; warnings: string[] } {
           else if (c.audio && typeof c.audio === 'object') {
             // Spanish: one file per variant, in that variant's voice and wording.
             const vars = (c.variants ?? {}) as Record<string, Raw>;
+            const words = (v?: string) => `${(v && vars[v]?.say) ?? (v && vars[v]?.text) ?? say(c)}|${(v && vars[v]?.ipa) ?? c.ipa}`;
             for (const [v, path] of Object.entries(c.audio as Record<string, string>)) {
+              if (!wanted(v)) continue;
+              // A variant that says the word exactly like the standard one plays the standard's file.
+              if (std && v !== std && words(v) === words(std)) continue;
               const vv = config.variants?.find((x) => x.code === v);
-              add(path, vars[v]?.say ?? vars[v]?.text ?? say(c), vv?.voices, `${where} (${v})`);
+              add(path, vars[v]?.say ?? vars[v]?.text ?? say(c), vv?.voices, `${where} (${v})`, v);
             }
           }
           for (const e of (c.examples as Raw[] | undefined) ?? []) {
             if (typeof e.audio === 'string') add(e.audio, say(e), voices, `${where} example "${e.text}"`);
-            else if (e.audio && typeof e.audio === 'object')
-              for (const [v, path] of Object.entries(e.audio as Record<string, string>))
-                add(path, say(e), config.variants?.find((x) => x.code === v)?.voices, `${where} example "${e.text}" (${v})`);
+            else if (e.audio && typeof e.audio === 'object') {
+              const ipa = (v?: string) => ((v && (e.variants as Record<string, Raw> | undefined)?.[v]?.ipa) ?? e.ipa) as string;
+              for (const [v, path] of Object.entries(e.audio as Record<string, string>)) {
+                if (!wanted(v)) continue;
+                if (std && v !== std && ipa(v) === ipa(std)) continue;
+                add(path, say(e), config.variants?.find((x) => x.code === v)?.voices, `${where} example "${e.text}" (${v})`, v);
+              }
+            }
           }
         }
       }
@@ -227,21 +263,55 @@ function fake(): Provider {
 
 const sha = (b: string | Buffer) => createHash('sha256').update(b).digest('hex').slice(0, 16);
 
-interface Entry { recipe: string; mp3: string }
+/**
+ * One file in audio/manifest.json: what was asked for and a fingerprint of the result, plus (for
+ * people) what it says, which voice made it, when, and whether someone has checked it.
+ */
+interface Entry {
+  recipe: string;
+  mp3: string;
+  text?: string;
+  lang?: string;
+  variant?: string;
+  provider?: string;
+  voice?: string;
+  /** Whether SSML phoneme overrides were used (docs/05b-spanish-audio.md, Phase C). */
+  phonemes?: boolean;
+  date?: string;
+  status?: 'unchecked' | 'ok' | 'wrong';
+}
+
+const today = () => new Date().toISOString().slice(0, 10);
+const voiceName = (voice: string, g: Gender) => (PROVIDER === 'elevenlabs' ? ELEVEN.ids[g] ?? voice : voice);
+
+/** Marks the files named in a pasted list (any text with audio/….mp3 paths in it) as ok or wrong. */
+function mark(manifest: Record<string, Entry>, file: string, status: 'ok' | 'wrong'): void {
+  const paths = [...new Set(readFileSync(file, 'utf8').match(/audio\/[^\s"“”·,]+?\.mp3/g) ?? [])];
+  let n = 0;
+  for (const p of paths) {
+    if (manifest[p]) { manifest[p].status = status; n++; } else console.log(`⚠️  not in the manifest: ${p}`);
+  }
+  writeFileSync(MANIFEST, JSON.stringify(sortKeys(manifest), null, 1) + '\n');
+  console.log(`Marked ${n} files as ${status}.`);
+}
 
 async function main(): Promise<void> {
   const { jobs, warnings } = collectJobs();
   const manifest: Record<string, Entry> = existsSync(MANIFEST) ? JSON.parse(readFileSync(MANIFEST, 'utf8')) : {};
+  if (MARK) return mark(manifest, MARK.file, MARK.status);
   const provider = DRY ? undefined : PROVIDER === 'elevenlabs' ? elevenlabs() : PROVIDER === 'fake' ? fake() : azure();
 
-  interface Todo { key: string; abs: string; text: string; voice: string; g: Gender; recipe: string; why: string }
+  interface Todo { key: string; abs: string; text: string; voice: string; g: Gender; recipe: string; why: string; job: Job }
   const todo: Todo[] = [];
   let own = 0;
   let upToDate = 0;
+  let described = 0;
+  const wantedFiles = new Set<string>();
   for (const job of jobs) {
     for (const g of ['female', 'male'] as Gender[]) {
       if (ONLY_VOICE && g !== ONLY_VOICE) continue;
       const key = fileFor(job.path, g); // audio/ka/words/erti.male.mp3
+      wantedFiles.add(key);
       const abs = join(AUDIO_DIR, key.replace(/^audio\//, ''));
       const voice = job.voices[g];
       const r = sha(recipe(job.text, voice, g));
@@ -249,14 +319,46 @@ async function main(): Promise<void> {
       let why = 'new';
       if (existsSync(abs)) {
         if (!entry || entry.mp3 !== sha(readFileSync(abs))) { own++; continue; } // not made by this script: a recording
-        if (entry.recipe === r) { upToDate++; continue; }
+        if (entry.recipe === r) {
+          upToDate++;
+          // Files made before the manifest described them: fill in what they say and who said it.
+          if (!entry.voice) {
+            Object.assign(entry, { text: job.text, lang: job.lang, ...(job.variant && { variant: job.variant }), provider: PROVIDER,
+              voice: voiceName(voice, g), phonemes: false, date: statSync(abs).mtime.toISOString().slice(0, 10), status: entry.status ?? 'unchecked' });
+            described++;
+          }
+          continue;
+        }
+        if (ONLY_MISSING) continue;
         why = 'changed';
       }
-      todo.push({ key, abs, text: job.text, voice, g, recipe: r, why });
+      todo.push({ key, abs, text: job.text, voice, g, recipe: r, why, job });
     }
   }
 
   for (const w of warnings) console.log(`⚠️  ${w}`);
+  if (described && !DRY) writeFileSync(MANIFEST, JSON.stringify(sortKeys(manifest), null, 1) + '\n');
+
+  // Files this script made that no card asks for any more (a card removed, a variant switched off).
+  // Never your own recordings: only files whose fingerprint matches the manifest.
+  const langs = new Set(jobs.map((j) => j.lang));
+  // (Not worked out when only part of the audio was looked at: one voice, or a trial --variant.)
+  const orphans = ONLY_VOICE || ONLY_VARIANT ? [] : Object.keys(manifest).filter((k) => !wantedFiles.has(k)
+    && [...langs].some((l) => k.startsWith(`audio/${l}/`)));
+  if (orphans.length) {
+    if (PRUNE && !DRY) {
+      let removed = 0;
+      for (const k of orphans) {
+        const abs = join(AUDIO_DIR, k.replace(/^audio\//, ''));
+        if (existsSync(abs) && sha(readFileSync(abs)) === manifest[k].mp3) { unlinkSync(abs); removed++; }
+        if (!existsSync(abs)) delete manifest[k];
+      }
+      writeFileSync(MANIFEST, JSON.stringify(sortKeys(manifest), null, 1) + '\n');
+      console.log(`🧹 Removed ${removed} files no card uses any more.`);
+    } else console.log(`🧹 ${orphans.length} files are no longer used by any card (npm run audio -- --prune deletes them).`);
+  }
+  const wrong = Object.entries(manifest).filter(([k, e]) => e.status === 'wrong' && wantedFiles.has(k)).map(([k]) => k);
+  if (wrong.length) console.log(`🚩 ${wrong.length} files are marked wrong: ${wrong.slice(0, 5).join(', ')}${wrong.length > 5 ? ' …' : ''}`);
   const chars = todo.reduce((s, t) => s + t.text.length, 0);
   console.log(`${jobs.length} items with audio · ${upToDate} files up to date · ${own} own recordings kept · ${todo.length} to make (${chars} characters)`);
   if (DRY) {
@@ -278,7 +380,10 @@ async function main(): Promise<void> {
         const mp3 = await provider!.speak(t.text, t.voice, t.g);
         mkdirSync(dirname(t.abs), { recursive: true });
         writeFileSync(t.abs, mp3);
-        manifest[t.key] = { recipe: t.recipe, mp3: sha(mp3) };
+        manifest[t.key] = {
+          recipe: t.recipe, mp3: sha(mp3), text: t.text, lang: t.job.lang, ...(t.job.variant && { variant: t.job.variant }),
+          provider: PROVIDER, voice: voiceName(t.voice, t.g), phonemes: false, date: today(), status: 'unchecked',
+        };
         writeFileSync(MANIFEST, JSON.stringify(sortKeys(manifest), null, 1) + '\n'); // saved each time, so stopping halfway loses nothing
         made++;
         wait = Math.max(0, wait - 100); // speed back up slowly after being told to slow down

@@ -93,6 +93,35 @@ export function restoreAll(code: LangCode): void {
   write(`${code}.archive`, []);
 }
 
+// ---------- 🚩 Reported audio (docs/05b-spanish-audio.md §3) ----------
+
+export interface AudioReport {
+  /** The file that played, e.g. "audio/es/words/cerveza.es.male.mp3". */
+  file: string;
+  /** What it should say. */
+  text: string;
+  cardId: string;
+  /** When it was reported (YYYY-MM-DD). */
+  date: string;
+}
+
+export function getReports(code: LangCode): AudioReport[] {
+  return read<AudioReport[]>(`${code}.reportedAudio`, []);
+}
+
+export function reportAudio(code: LangCode, r: AudioReport): void {
+  const list = getReports(code).filter((x) => x.file !== r.file);
+  write(`${code}.reportedAudio`, [...list, r]);
+}
+
+export function unreportAudio(code: LangCode, file: string): void {
+  write(`${code}.reportedAudio`, getReports(code).filter((x) => x.file !== file));
+}
+
+export function clearReports(code: LangCode): void {
+  write(`${code}.reportedAudio`, []);
+}
+
 // ---------- Where the user was ----------
 
 export interface DeckState {

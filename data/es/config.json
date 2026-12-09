@@ -7,6 +7,8 @@
   "accent": { "light": "#c0561b", "dark": "#f8b47c" },
   "textScale": 1,
   "cardKind": "standard",
+  "audioStandard": "es",
+  "audioVariants": [],
   "sections": [
     { "id": "reading", "name": "Reading", "icon": "🗣", "layout": "reading",
       "categories": [

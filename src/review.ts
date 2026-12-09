@@ -56,3 +56,8 @@ export function reviewText(heading: string, groups: ReviewGroup[], variants: { c
   }
   return out.join('\n').trimEnd() + '\n';
 }
+
+/** The 🚩 reported audio as plain text, to send for fixing: one file per line. */
+export function reportText(heading: string, reports: { file: string; text: string; cardId: string; date: string }[]): string {
+  return [heading, '', ...reports.map((r) => `${r.file} · “${r.text}” (card ${r.cardId}, ${r.date})`)].join('\n') + '\n';
+}

@@ -2,7 +2,7 @@
 import type { Card, Mode } from '../types';
 import { audioUrl } from '../data';
 import { getDeck, sectionCards } from '../decks';
-import { makeRound, type Question, type QuizEnv } from '../quiz';
+import { makeRound, quizTypesFor, type Question, type QuizEnv } from '../quiz';
 import { newSeed, seededRandom, shuffle } from '../random';
 import { archiveCard, getDeckState, restoreCard, setDeckState, type DeckState } from '../storage';
 import { deckHash, deckParent, type Ctx, type Route } from './app';
@@ -266,7 +266,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     return {
       pool: deckCards().filter(ctx.active),
       wider: sectionCards(section, ctx.active),
-      enabled: (t) => !ctx.lang.quizOff.includes(t),
+      enabled: (t) => quizTypesFor(ctx.config).includes(t) && !ctx.lang.quizOff.includes(t),
       variants: ctx.variants,
       variantInfo: Object.fromEntries((ctx.config.variants ?? []).map((v) => [v.code, { flag: v.flag, name: v.name }])),
       audio: audioUrl,

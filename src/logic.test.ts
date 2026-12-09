@@ -10,7 +10,7 @@ import esNumberParts from '../data/es/number-parts.json';
 import { makeQuestion, makeRound, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
-import { cardLines, noteText, reviewText } from './review';
+import { cardLines, noteText, reportText, reviewText } from './review';
 import type { Card, WordCard } from './types';
 import { isVisible, mainVariantFor, resolveWord, shownVariantsFor } from './variants';
 
@@ -388,5 +388,29 @@ describe('cards to check (review list)', () => {
     expect(cardLines(withVariants, es.config.variants).length).toBeGreaterThan(2);
     const text = reviewText('Heading', [{ title: 'Deck', cards: [braai] }]);
     expect(text.startsWith('Heading\n\n== Deck (1) ==\nbraai')).toBe(true);
+  });
+});
+
+describe('one standard voice (docs/05b-spanish-audio.md)', () => {
+  it('Spanish has Spain as its only voice for now', () => {
+    expect(configs.es.audioStandard).toBe('es');
+    expect(configs.es.audioVariants ?? []).toEqual([]);
+  });
+
+  it('turns off the "Which variant is this?" quizzes while there is one voice', () => {
+    const types = quizTypesFor(configs.es);
+    expect(types).not.toContain('which-variant');
+    expect(types).not.toContain('reading-variant');
+    expect(types).toContain('variant-word');
+    expect(quizTypesFor({ ...configs.es, audioStandard: undefined })).toContain('which-variant');
+  });
+
+  it('writes the 🚩 reported audio as one file per line', () => {
+    const t = reportText('🇪🇸 Spanish: 1 recordings reported as wrong', [
+      { file: 'audio/es/words/cerveza.es.male.mp3', text: 'la cerveza', cardId: 'cerveza', date: '2026-12-09' },
+    ]);
+    expect(t).toBe('🇪🇸 Spanish: 1 recordings reported as wrong\n\naudio/es/words/cerveza.es.male.mp3 · “la cerveza” (card cerveza, 2026-12-09)\n');
+    // The audio script finds the paths in a pasted list like this one.
+    expect(t.match(/audio\/[^\s"“”·,]+?\.mp3/g)).toEqual(['audio/es/words/cerveza.es.male.mp3']);
   });
 });
