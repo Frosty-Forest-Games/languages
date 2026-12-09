@@ -7,6 +7,7 @@ import kaNumberParts from '../data/ka/number-parts.json';
 import plNumberParts from '../data/pl/number-parts.json';
 import frNumberParts from '../data/fr/number-parts.json';
 import esNumberParts from '../data/es/number-parts.json';
+import hyNumberParts from '../data/hy/number-parts.json';
 import { makeQuestion, makeRound, quizOn, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -371,6 +372,41 @@ describe('French numbers', () => {
     expect(frenchFormula(1975)).toBe('1975 = 1000 + 900 + 60 + 15');
     expect(frenchFormula(80)).toBe('80 = 4 × 20');
     expect(frenchFormula(45)).toBe('');
+  });
+});
+
+describe('Armenian numbers', () => {
+  const parts = hyNumberParts as unknown as NumberParts;
+  const n = (x: number) => buildNumber(x, parts);
+
+  it('glues tens and units into one word, and keeps hundreds and thousands apart', () => {
+    expect(n(25).text).toBe('քսանհինգ');
+    expect(n(134).text).toBe('հարյուր երեսունչորս');
+    expect(n(1987).text).toBe('հազար ինը հարյուր ութսունյոթ');
+    expect(n(2026).text).toBe('երկու հազար քսանվեց');
+    expect(n(21_000).text).toBe('քսանմեկ հազար');
+  });
+
+  it('drops the y of երկու inside a word and moves the n onto a following vowel', () => {
+    expect(n(22).soundRu).toBe('кы-са-нэр-ку́');
+    expect(n(22).ipa).toBe('/kʰə.sɑ.nɛɾˈku/');
+    expect(n(88).soundRu).toBe('ут-су-ну́т');
+    expect(n(2).soundRu).toBe('ер-ку́');
+  });
+
+  it('stresses the last syllable unless it is the schwa', () => {
+    expect(n(9).soundRu).toBe('и́-ны');
+    expect(n(9).soundEn).toBe('EE-nuh');
+    expect(n(39).soundRu).toBe('е-рэ-су-ни́-ны');
+    expect(n(10).ipa).toBe('/ˈtɑ.sə/');
+  });
+
+  it('says prices in whole drams, the noun singular', () => {
+    expect(buildPrice(500, 0, parts).text).toBe('հինգ հարյուր դրամ');
+    expect(buildPrice(2, 0, parts).text).toBe('երկու դրամ');
+    const prices = practiceCards(parts, 'hy', 3).filter((c) => c.id.startsWith('practice-price'));
+    expect(prices.length).toBeGreaterThan(0);
+    for (const c of prices) expect(c.en).toMatch(/^\d+ ֏$/);
   });
 });
 

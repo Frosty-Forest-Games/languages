@@ -106,6 +106,40 @@ native-speaker check confirms it. Otherwise write the unaspirated stops plainly 
    vowel), **՜** an exclamation, **՝** a comma-like pause
 9. **Look-alike letters** (ո/ռ/ղ, ի/ւ/ս/ն, դ/գ/զ, Ս/Տ…)
 
+### Decisions made while building (Phase 12)
+
+- **Western Armenian is a partial variant** (`"partial": true` in the config, master plan §12):
+  for now it appears only on the letter cards (the "In other variants" row) and the reading-tip
+  examples, and it can't be the main variant. Western words and phrases need their own spelling
+  and grammar, so they wait for a native speaker. Western rows have no 🔊 (no Western voice).
+- **Historical scripts and handwriting are postponed.** No trustworthy open-licensed fonts were
+  found for Erkatagir, Bolorgir or Notrgir, and invented shapes would break the accuracy rule. The
+  card shows the capital and small letter (Noto Sans Armenian), **Serif print** (Noto Serif
+  Armenian) and **Sign style** (Handjet, a display font for screens and signs).
+- **Letter names** use the Eastern pronunciation (ayb, ben, gim… yi, vyun). Doubts on յի / հի and
+  վյուն / հյուն are noted on the cards.
+- **Readings** come from one set of rules (a helper outside the app):
+  - the hidden ը is written into the pronunciation, in all three readings: մկրատ → мык-ра́т
+    (/məkˈɾɑt/); before an initial ս / շ / զ + consonant it comes first: սպիտակ → ыс-пи-та́к;
+  - stress on the last syllable of each word, unless its vowel is ը (տասը → та́-сы);
+  - initial ե = "е" (je), initial ո = "во" (vo), except ով and the forms of "to be" (եմ = эм…);
+    և = "ев" at the start, "эв" inside a word; ու = "у"; n before գ / կ / ք = ŋ;
+  - Russian: հ = "һ" (a light h, not "х"), ղ = "гх", ը = "ы", է / inner ե = "э";
+  - plain (unaspirated) and breathy stops are both written with the plain Russian letter
+    (п, т, к, ц, ч); the notes say which is "без придыхания". No apostrophe until a native speaker
+    confirms the sound.
+- **Numbers:** a number builder for Number practice (`src/numbers.ts`, system `armenian`): tens
+  and units are one word (քսանհինգ), երկու and երեք lose their "y" inside a word (քսաներկու =
+  кы-са-нэр-ку́), 11–19 are whole words, 100 and 1000 have no "one". Prices are in **whole drams**
+  (50–20 000 ֏); luma coins aren't used.
+- **Audio:** Azure hy-AM (Anahit, female; Hayk, male), Eastern only. The voice test passed except
+  the ligature **և**: the voice skips it (Բարև came out as "bar"), so the audio text writes it as
+  **եւ** (`audioReplace` in the config). A ՞ ՛ ՜ at the end of a word made the voice stop as if
+  the sentence ended ("Քանի՞ տարեկան ես" sounded like two questions); the audio text leaves those
+  marks out. A speech-to-text check of a sample matched everywhere except the letter name վյուն
+  (noted on the card).
+- **Quiz** is greyed out (`"quiz": false`) until the quiz phase at the end.
+
 ---
 
 ## 2. Words: Armenian specifics

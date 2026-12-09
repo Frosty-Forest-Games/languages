@@ -10,7 +10,7 @@
   "quiz": false,
   "audioStandard": "east",
   "audioVariants": [],
-  "audioReplace": { "և": "եւ" },
+  "audioReplace": { "և": "եւ", "՞ ": " ", "՛ ": " ", "՜ ": " " },
   "sections": [
     { "id": "letters", "name": "Letters", "icon": "🔤", "layout": "letters",
       "categories": [

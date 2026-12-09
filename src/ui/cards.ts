@@ -164,10 +164,14 @@ const variantInfo = (ctx: CardCtx) => Object.fromEntries((ctx.config.variants ??
 
 // ---------- Word / phrase card ----------
 
-function variantBlock(card: WordCard, ctx: CardCtx, main: ResolvedWord): HTMLElement | null {
-  // A partial variant (Western Armenian) only appears on cards that have its data.
+/** The shown variants that apply to this card: a partial variant (Western Armenian) only where the card has its data. */
+function cardVariants(card: WordCard, ctx: CardCtx): string[] {
   const partial = new Set((ctx.config.variants ?? []).filter((v) => v.partial).map((v) => v.code));
-  const codes = shownVariantsFor(card, ctx.variants).filter((v) => !partial.has(v) || card.variants?.[v] || card.onlyIn?.includes(v));
+  return shownVariantsFor(card, ctx.variants).filter((v) => !partial.has(v) || card.variants?.[v] || card.onlyIn?.includes(v));
+}
+
+function variantBlock(card: WordCard, ctx: CardCtx, main: ResolvedWord): HTMLElement | null {
+  const codes = cardVariants(card, ctx);
   if (codes.length < 2) return null;
   const info = variantInfo(ctx);
   const all = codes.map((c) => resolveWord(card, c));
@@ -221,7 +225,7 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
     'article',
     { class: 'card word' },
     h('div', { class: 'card-hero' },
-      vinfo && (ctx.variants?.show.length ?? 0) > 1 && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`),
+      vinfo && cardVariants(card, ctx).length > 1 && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`),
       h('div', { class: 'headword' }, target(card, w.text, 'target big'), genderBadge(w.gender)),
       pron(w.ipa, w.soundEn, w.soundRu),
       h('div', { class: 'meaning' }, h('div', { class: 'en' }, w.en), h('div', { class: 'ru', lang: 'ru' }, w.ru)),
@@ -397,7 +401,7 @@ export function renderFront(card: Card, ctx: CardCtx, face: Face): HTMLElement {
   switch (card.kind) {
     case 'word': {
       const v = mainVariantFor(card, ctx.variants);
-      const vinfo = v && (ctx.variants?.show.length ?? 0) > 1 ? variantInfo(ctx)[v] : undefined;
+      const vinfo = v && cardVariants(card, ctx).length > 1 ? variantInfo(ctx)[v] : undefined;
       main = [vinfo && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`), target(card, resolveWord(card, v).text, 'target huge')];
       break;
     }

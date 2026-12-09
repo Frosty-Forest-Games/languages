@@ -448,9 +448,14 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **Phase 11: Many languages:** Settings → **My languages** and the new language menu (§3); the
   variant system checked to be generic (§12); a per-language **`"quiz": false`** switch that greys out
   Quiz (new languages start with it, since all quiz work comes last).
-- [ ] **Phase 12+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
+- [x] **Phase 12: 🇦🇲 Armenian.** Letters (40 cards: capital and small letter, serif and sign
+  styles, number value, Western sound), 9 reading tips, Learn First (5 word decks, phrases),
+  Numbers (with Number practice), Time, audio (736 files, Eastern voice). Western Armenian is a
+  partial variant (letters and reading tips only); historical scripts are postponed. Details:
+  `13-armenian.md` (Decisions made while building).
+- [ ] **Phase 13+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
-  🇦🇲 Armenian, then 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13), then
+  🇦🇲 Armenian (done), then 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13), then
   🇹🇷 Turkish, 🇩🇪 German, 🇵🇹 Portuguese, 🇳🇱 Dutch.
 - [ ] **Later: Categories** for every language, a few at a time (continuing batch 1).
 - [ ] **Last: Quiz add-ons** (the owner's least important item): no new quiz types are built before
@@ -562,6 +567,9 @@ language can use it from its config:
 - Languages without variants just skip all of this
 - **Checked in Phase 11:** the code only uses the config (`variants`, `defaultVariants`,
   `audioStandard`, `audioVariants`); nothing is tied to Spanish except the Spanish number builder.
+- **Partial variants (decided in Phase 12):** a variant with `"partial": true` (Western Armenian)
+  appears only on cards that have data for it, and can't be the main variant. `audioReplace` in a
+  config fixes the audio text only (Armenian: և → եւ, no ՞ at the end of a word).
   A new language with variants needs only its config and data.
 
 ## 13. 🔗 Sister languages (Swedish, Norwegian, Danish)
