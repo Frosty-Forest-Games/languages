@@ -32,6 +32,14 @@ Find out which of these is happening and **report the cause to the owner in plai
 4. **Wrong file played?** Check that the app actually plays `<id>.<variant>.mp3` for the tapped
    row, and not always the main variant's file.
 
+**Result (Phase 10b, December 2026):** not 1, 3 or 4. The app plays real MP3 files and never the
+browser's voice; each variant's files were made by its own Azure voice (es-ES Elvira / Álvaro,
+es-MX Dalia / Jorge, es-CU Belkys / Manuel, es-CO Salomé / Gonzalo, es-AR Elena / Tomás, es-CL
+Catalina / Lorenzo); no two variants' files are the same (cerveza: six different files); and the
+app plays `<id>.<variant>.mp3` for the tapped row. So it's 2 in a milder form: the voices are
+different, but they don't produce their regional features clearly enough to hear. The voice test
+(Phase B) will show which features each voice really has.
+
 Fix whatever is wrong. **Remove all fake variant audio** (pitch/speed tweaks, copies) and hide
 variant audio buttons until real audio exists.
 

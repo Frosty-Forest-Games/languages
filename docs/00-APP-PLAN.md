@@ -314,7 +314,10 @@ Categories are defined in each language's config file, so adding one later is ea
 ### How it works (decided in Phase 6)
 
 - **Commands:** `npm run audio` makes what's missing or changed; `npm run audio -- --dry` only lists
-  it and counts the characters; `--lang ka`, `--limit 5` and `--voice female` narrow it down.
+  it and counts the characters (`--dry-run` is the same); `--lang ka`, `--limit 5` and `--voice female`
+  narrow it down; `--only-missing` makes only files that don't exist yet. Housekeeping (Phase 10b):
+  `--prune` deletes files the script made that no card uses any more (never human recordings);
+  `--mark-wrong <list>` / `--mark-ok <list>` set the status of the files named in a pasted 🚩 list.
 - **`.env` settings:** `AUDIO_PROVIDER` (`azure`, default, or `elevenlabs`), `AZURE_SPEECH_KEY`,
   `AZURE_SPEECH_REGION`, `AUDIO_RATE` (default `-10%`, slightly slow for learners). ElevenLabs needs
   `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_FEMALE` and `ELEVENLABS_VOICE_MALE`. **The ElevenLabs path
@@ -324,6 +327,17 @@ Categories are defined in each language's config file, so adding one later is ea
   female file if there is no male one.
 - **What is said:** a card's `text` (Spanish: the variant's text, in the variant's voice; English: the
   voice of the card's `region`, else the first accent).
+- **One standard voice for languages with variants** (decided in Phase 10b): `audioStandard` in the
+  config names the variant that has audio (Spanish: `"es"`, Spain). The data still names a file per
+  variant (`x.mx.mp3`…), but files are made only for the standard and for the variants listed in
+  `audioVariants` (empty for now; a variant is added after its voice passes the voice test of
+  `05b-spanish-audio.md`), and only where that variant says the word differently from the standard
+  (its text or IPA differs). In the app, a variant without its own file plays the standard's
+  recording **when it is the same word**, with a note "🔊 Audio: Spanish from Spain"; a different word
+  (papa vs patata) has no 🔊 except on the 🇪🇸 row. Reading examples play the standard's file only
+  where the IPA is the same, since the sound is the point there. Cards that exist only in other
+  variants (tacos, mate, che…) have no audio for now. `npm run audio -- --lang es --variant cl --dry`
+  tries a variant without adding it.
 - **English accents** (decided in Phase 10): a card without a `region` also gets one pair of files
   per other accent in `voices` (`x.us.mp3`, `x.us.male.mp3`, `x.au…`, `x.ie…`); the app plays the
   one for Settings → Accent and falls back to the UK file. A regional card has only its region's
@@ -336,8 +350,13 @@ Categories are defined in each language's config file, so adding one later is ea
   A TTS voice can't reliably say a consonant sound on its own, so the sound is heard in the word.
   A human recording of the bare sound can replace the file.
 - **`audio/manifest.json`** (committed) remembers, for each file, what was asked for and a fingerprint
-  of the file. A file whose text, voice or speed changed is made again. A file that isn't the one
+  of the file, plus (since Phase 10b) the text, language, variant, provider, voice, whether SSML
+  phonemes were used, the date and a `status` (`unchecked`, `ok` or `wrong`). A file whose text, voice or speed changed is made again. A file that isn't the one
   the script made (a human recording dropped in) is left alone for good; delete it to get TTS back.
+- **🚩 Report audio** (Phase 10b): a small link at the bottom of every card with audio. One recording
+  is reported straight away (with Undo); a card with several asks which. Reports are saved per
+  language on the device and listed in Settings → **Reported audio** (`#/xx/reported`), with ▶, copy,
+  share and clear. The copied text has one file path per line, ready for `--mark-wrong`.
 - **Phased audio, a voice test, an audio manifest and a 🚩 report button:** follow
   `05b-spanish-audio.md` for every language. Each language starts with **one standard voice**; a
   language with variants gets the other variants' audio only after their voices pass a voice test.
@@ -414,8 +433,12 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
     (Spanish dishes each shown only for their own variant). 🌈 Colors and shapes: Georgian 23,
     Polish 23, French 22, Spanish 23. English phrases: Slang 16, Proverbs 15, Euphemisms 14,
     Old-fashioned 15.
-- [ ] **Phase 10b: Spanish audio fix** (`05b-spanish-audio.md`): one standard voice (🇪🇸 Spain),
-  variant 🔊 buttons hidden until their voices pass a test, the audio manifest and the 🚩 report button.
+- [x] **Phase 10b: Spanish audio fix** (`05b-spanish-audio.md` Phase A and §3): the cause found
+  (real, separate Azure voices per variant, played correctly: the voices themselves sound too
+  alike; see 05b §1). One standard voice (🇪🇸 Spain) with the infrastructure for variant audio kept
+  (§8), 5,046 regional files removed, the "Which variant is this?" quizzes off, the richer audio
+  manifest, 🚩 Report audio and Settings → Reported audio. The voice test and variant audio (05b
+  Phases B–D) are for later.
 - [ ] **Phase 11: Many languages:** the variant system made generic (§12; Spanish already works this
   way) and Settings → **My languages** (§3).
 - [ ] **Phase 12+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
