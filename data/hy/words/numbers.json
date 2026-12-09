@@ -1,0 +1,728 @@
+[
+  {
+    "id": "zro",
+    "text": "զրո",
+    "en": "0",
+    "ru": "Ноль",
+    "ipa": "/zəˈɾɔ/",
+    "soundEn": "zuh-ROH",
+    "soundRu": "зы-ро́",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/zro.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mek",
+    "text": "մեկ",
+    "en": "1",
+    "ru": "Один",
+    "ipa": "/mɛk/",
+    "soundEn": "mek",
+    "soundRu": "мэк",
+    "context": "Перед словом часто короче: {{մի|ми|один, какой-то}} — {{մի սուրճ|ми сурч|один кофе}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/mek.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yerku",
+    "text": "երկու",
+    "en": "2",
+    "ru": "Два",
+    "ipa": "/jɛɾˈku/",
+    "soundEn": "yer-KOO",
+    "soundRu": "ер-ку́",
+    "context": "Внутри слова «й» пропадает: {{քսաներկու|кса-нэр-ку́|двадцать два}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yerku.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yereq",
+    "text": "երեք",
+    "en": "3",
+    "ru": "Три",
+    "ipa": "/jɛˈɾɛkʰ/",
+    "soundEn": "yeh-REK",
+    "soundRu": "е-рэ́к",
+    "context": "Внутри слова «й» пропадает: {{քսաներեք|кса-нэ-рэ́к|двадцать три}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yereq.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "chors",
+    "text": "չորս",
+    "en": "4",
+    "ru": "Четыре",
+    "ipa": "/t͡ʃʰɔɾs/",
+    "soundEn": "chors",
+    "soundRu": "чорс",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/chors.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hing",
+    "text": "հինգ",
+    "en": "5",
+    "ru": "Пять",
+    "ipa": "/hiŋɡ/",
+    "soundEn": "heeng",
+    "soundRu": "һинг",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hing.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vets",
+    "text": "վեց",
+    "en": "6",
+    "ru": "Шесть",
+    "ipa": "/vɛt͡sʰ/",
+    "soundEn": "vets",
+    "soundRu": "вэц",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/vets.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yot",
+    "text": "յոթ",
+    "en": "7",
+    "ru": "Семь",
+    "ipa": "/jɔtʰ/",
+    "soundEn": "yot",
+    "soundRu": "йот",
+    "context": "Читается «йот»: {{յ|й}} в начале слова.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yot.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ut",
+    "text": "ութ",
+    "en": "8",
+    "ru": "Восемь",
+    "ipa": "/utʰ/",
+    "soundEn": "oot",
+    "soundRu": "ут",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/ut.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "iny",
+    "text": "ինը",
+    "en": "9",
+    "ru": "Девять",
+    "ipa": "/ˈi.nə/",
+    "soundEn": "EE-nuh",
+    "soundRu": "и́-ны",
+    "context": "Последний звук — краткий {{ը|ы}}; ударение на первом слоге.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/iny.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tasy",
+    "text": "տասը",
+    "en": "10",
+    "ru": "Десять",
+    "ipa": "/ˈtɑ.sə/",
+    "soundEn": "TAH-suh",
+    "soundRu": "та́-сы",
+    "context": "В числах 11–19 — {{տասն|та́-сын|десять (в числах 11–19)}}: {{տասնմեկ|та-сын-мэ́к|одиннадцать}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasy.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tasnmek",
+    "text": "տասնմեկ",
+    "en": "11",
+    "ru": "Одиннадцать",
+    "ipa": "/tɑ.sənˈmɛk/",
+    "soundEn": "tah-suhn-MEK",
+    "soundRu": "та-сын-мэ́к",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasnmek.mp3"
+    },
+    "verified": false,
+    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+  },
+  {
+    "id": "tasnerku",
+    "text": "տասներկու",
+    "en": "12",
+    "ru": "Двенадцать",
+    "ipa": "/tɑs.nɛɾˈku/",
+    "soundEn": "tahs-ner-KOO",
+    "soundRu": "тас-нэр-ку́",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasnerku.mp3"
+    },
+    "verified": false,
+    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+  },
+  {
+    "id": "tasnereq",
+    "text": "տասներեք",
+    "en": "13",
+    "ru": "Тринадцать",
+    "ipa": "/tɑs.nɛˈɾɛkʰ/",
+    "soundEn": "tahs-neh-REK",
+    "soundRu": "тас-нэ-рэ́к",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasnereq.mp3"
+    },
+    "verified": false,
+    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+  },
+  {
+    "id": "tasnchors",
+    "text": "տասնչորս",
+    "en": "14",
+    "ru": "Четырнадцать",
+    "ipa": "/tɑ.sənˈt͡ʃʰɔɾs/",
+    "soundEn": "tah-suhn-CHORS",
+    "soundRu": "та-сын-чо́рс",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasnchors.mp3"
+    },
+    "verified": false,
+    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+  },
+  {
+    "id": "tasnhing",
+    "text": "տասնհինգ",
+    "en": "15",
+    "ru": "Пятнадцать",
+    "ipa": "/tɑ.sənˈhiŋɡ/",
+    "soundEn": "tah-suhn-HEENG",
+    "soundRu": "та-сын-һи́нг",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasnhing.mp3"
+    },
+    "verified": false,
+    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+  },
+  {
+    "id": "tasnvets",
+    "text": "տասնվեց",
+    "en": "16",
+    "ru": "Шестнадцать",
+    "ipa": "/tɑ.sənˈvɛt͡sʰ/",
+    "soundEn": "tah-suhn-VETS",
+    "soundRu": "та-сын-вэ́ц",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasnvets.mp3"
+    },
+    "verified": false,
+    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+  },
+  {
+    "id": "tasnyot",
+    "text": "տասնյոթ",
+    "en": "17",
+    "ru": "Семнадцать",
+    "ipa": "/tɑ.sənˈjɔtʰ/",
+    "soundEn": "tah-suhn-YOT",
+    "soundRu": "та-сын-йо́т",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasnyot.mp3"
+    },
+    "verified": false,
+    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+  },
+  {
+    "id": "tasnut",
+    "text": "տասնութ",
+    "en": "18",
+    "ru": "Восемнадцать",
+    "ipa": "/tɑsˈnutʰ/",
+    "soundEn": "tahs-NOOT",
+    "soundRu": "тас-ну́т",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasnut.mp3"
+    },
+    "verified": false,
+    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+  },
+  {
+    "id": "tasniny",
+    "text": "տասնինը",
+    "en": "19",
+    "ru": "Девятнадцать",
+    "ipa": "/tɑsˈni.nə/",
+    "soundEn": "tahs-NEE-nuh",
+    "soundRu": "тас-ни́-ны",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasniny.mp3"
+    },
+    "verified": false,
+    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+  },
+  {
+    "id": "qsan",
+    "text": "քսան",
+    "en": "20",
+    "ru": "Двадцать",
+    "ipa": "/kʰəˈsɑn/",
+    "soundEn": "kuh-SAHN",
+    "soundRu": "кы-са́н",
+    "context": "Единицы пишутся слитно: {{քսանհինգ|кы-сан-һи́нг|двадцать пять}}.",
+    "categories": [
+      "numbers-0-20",
+      "numbers-tens"
+    ],
+    "audio": {
+      "east": "audio/hy/words/qsan.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yeresun",
+    "text": "երեսուն",
+    "en": "30",
+    "ru": "Тридцать",
+    "ipa": "/jɛ.ɾɛˈsun/",
+    "soundEn": "yeh-reh-SOON",
+    "soundRu": "е-рэ-су́н",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yeresun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "qarasun",
+    "text": "քառասուն",
+    "en": "40",
+    "ru": "Сорок",
+    "ipa": "/kʰɑ.rɑˈsun/",
+    "soundEn": "kah-rah-SOON",
+    "soundRu": "ка-ра-су́н",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "east": "audio/hy/words/qarasun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hisun",
+    "text": "հիսուն",
+    "en": "50",
+    "ru": "Пятьдесят",
+    "ipa": "/hiˈsun/",
+    "soundEn": "hee-SOON",
+    "soundRu": "һи-су́н",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hisun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vatsun",
+    "text": "վաթսուն",
+    "en": "60",
+    "ru": "Шестьдесят",
+    "ipa": "/vɑtʰˈsun/",
+    "soundEn": "vaht-SOON",
+    "soundRu": "ват-су́н",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "east": "audio/hy/words/vatsun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yotanasun",
+    "text": "յոթանասուն",
+    "en": "70",
+    "ru": "Семьдесят",
+    "ipa": "/jɔ.tʰɑ.nɑˈsun/",
+    "soundEn": "yoh-tah-nah-SOON",
+    "soundRu": "йо-та-на-су́н",
+    "context": "Дословно «семь» + {{-անասուն|а-на-су́н|-десят}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yotanasun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "utsun",
+    "text": "ութսուն",
+    "en": "80",
+    "ru": "Восемьдесят",
+    "ipa": "/utʰˈsun/",
+    "soundEn": "oot-SOON",
+    "soundRu": "ут-су́н",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "east": "audio/hy/words/utsun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "innsun",
+    "text": "իննսուն",
+    "en": "90",
+    "ru": "Девяносто",
+    "ipa": "/innˈsun/",
+    "soundEn": "eenn-SOON",
+    "soundRu": "инн-су́н",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "east": "audio/hy/words/innsun.mp3"
+    },
+    "verified": false,
+    "doubt": "Как читается двойное {{նն|нн}} в {{իննսուն|инн-су́н|90}} — проверить."
+  },
+  {
+    "id": "haryur",
+    "text": "հարյուր",
+    "en": "100",
+    "ru": "Сто",
+    "ipa": "/hɑɾˈjuɾ/",
+    "soundEn": "hahr-YOOR",
+    "soundRu": "һар-ю́р",
+    "context": "Сто — просто {{հարյուր|һар-ю́р|сто}}, без «один».",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "east": "audio/hy/words/haryur.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yerku-haryur",
+    "text": "երկու հարյուր",
+    "en": "200",
+    "ru": "Двести",
+    "ipa": "/jɛɾˈku hɑɾˈjuɾ/",
+    "soundEn": "yer-KOO hahr-YOOR",
+    "soundRu": "ер-ку́ һар-ю́р",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yerku-haryur.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yereq-haryur",
+    "text": "երեք հարյուր",
+    "en": "300",
+    "ru": "Триста",
+    "ipa": "/jɛˈɾɛkʰ hɑɾˈjuɾ/",
+    "soundEn": "yeh-REK hahr-YOOR",
+    "soundRu": "е-рэ́к һар-ю́р",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yereq-haryur.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "chors-haryur",
+    "text": "չորս հարյուր",
+    "en": "400",
+    "ru": "Четыреста",
+    "ipa": "/t͡ʃʰɔɾs hɑɾˈjuɾ/",
+    "soundEn": "chors hahr-YOOR",
+    "soundRu": "чорс һар-ю́р",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "east": "audio/hy/words/chors-haryur.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hing-haryur",
+    "text": "հինգ հարյուր",
+    "en": "500",
+    "ru": "Пятьсот",
+    "ipa": "/hiŋɡ hɑɾˈjuɾ/",
+    "soundEn": "heeng hahr-YOOR",
+    "soundRu": "һинг һар-ю́р",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hing-haryur.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vets-haryur",
+    "text": "վեց հարյուր",
+    "en": "600",
+    "ru": "Шестьсот",
+    "ipa": "/vɛt͡sʰ hɑɾˈjuɾ/",
+    "soundEn": "vets hahr-YOOR",
+    "soundRu": "вэц һар-ю́р",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "east": "audio/hy/words/vets-haryur.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yot-haryur",
+    "text": "յոթ հարյուր",
+    "en": "700",
+    "ru": "Семьсот",
+    "ipa": "/jɔtʰ hɑɾˈjuɾ/",
+    "soundEn": "yot hahr-YOOR",
+    "soundRu": "йот һар-ю́р",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yot-haryur.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ut-haryur",
+    "text": "ութ հարյուր",
+    "en": "800",
+    "ru": "Восемьсот",
+    "ipa": "/utʰ hɑɾˈjuɾ/",
+    "soundEn": "oot hahr-YOOR",
+    "soundRu": "ут һар-ю́р",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "east": "audio/hy/words/ut-haryur.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "iny-haryur",
+    "text": "ինը հարյուր",
+    "en": "900",
+    "ru": "Девятьсот",
+    "ipa": "/ˈi.nə hɑɾˈjuɾ/",
+    "soundEn": "EE-nuh hahr-YOOR",
+    "soundRu": "и́-ны һар-ю́р",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "east": "audio/hy/words/iny-haryur.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hazar",
+    "text": "հազար",
+    "en": "1000",
+    "ru": "Тысяча",
+    "ipa": "/hɑˈzɑɾ/",
+    "soundEn": "hah-ZAHR",
+    "soundRu": "һа-за́р",
+    "context": "Тысяча — просто {{հազար|һа-за́р|тысяча}}, без «один».",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hazar.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yerku-hazar",
+    "text": "երկու հազար",
+    "en": "2000",
+    "ru": "Две тысячи",
+    "ipa": "/jɛɾˈku hɑˈzɑɾ/",
+    "soundEn": "yer-KOO hah-ZAHR",
+    "soundRu": "ер-ку́ һа-за́р",
+    "context": "После числа {{հազար|һа-за́р|тысяча}} не меняется: «две тысяча».",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yerku-hazar.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hing-hazar",
+    "text": "հինգ հազար",
+    "en": "5000",
+    "ru": "Пять тысяч",
+    "ipa": "/hiŋɡ hɑˈzɑɾ/",
+    "soundEn": "heeng hah-ZAHR",
+    "soundRu": "һинг һа-за́р",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hing-hazar.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tasy-hazar",
+    "text": "տասը հազար",
+    "en": "10000",
+    "ru": "Десять тысяч",
+    "ipa": "/ˈtɑ.sə hɑˈzɑɾ/",
+    "soundEn": "TAH-suh hah-ZAHR",
+    "soundRu": "та́-сы һа-за́р",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasy-hazar.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "haryur-hazar",
+    "text": "հարյուր հազար",
+    "en": "100000",
+    "ru": "Сто тысяч",
+    "ipa": "/hɑɾˈjuɾ hɑˈzɑɾ/",
+    "soundEn": "hahr-YOOR hah-ZAHR",
+    "soundRu": "һар-ю́р һа-за́р",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "east": "audio/hy/words/haryur-hazar.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "milion",
+    "text": "միլիոն",
+    "en": "1000000",
+    "ru": "Миллион",
+    "ipa": "/mi.liˈɔn/",
+    "soundEn": "mee-lee-ON",
+    "soundRu": "ми-ли-о́н",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "east": "audio/hy/words/milion.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "miliard",
+    "text": "միլիարդ",
+    "en": "1000000000",
+    "ru": "Миллиард",
+    "ipa": "/mi.liˈɑɾd/",
+    "soundEn": "mee-lee-AHRD",
+    "soundRu": "ми-ли-а́рд",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "east": "audio/hy/words/miliard.mp3"
+    },
+    "verified": false
+  }
+]

@@ -1,0 +1,375 @@
+[
+  {
+    "id": "yerkushabti",
+    "text": "երկուշաբթի",
+    "en": "Monday",
+    "ru": "Понедельник",
+    "ipa": "/jɛɾ.ku.ʃɑbˈtʰi/",
+    "soundEn": "yer-koo-shahb-TEE",
+    "soundRu": "ер-ку-шаб-ти́",
+    "context": "Дословно «второй день недели»: {{երկու|ер-ку́|два}} + {{շաբաթ|ша-ба́т|неделя; суббота}}. Так же устроены вторник, среда и четверг.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yerkushabti.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yereqshabti",
+    "text": "երեքշաբթի",
+    "en": "Tuesday",
+    "ru": "Вторник",
+    "ipa": "/jɛ.ɾɛkʰ.ʃɑbˈtʰi/",
+    "soundEn": "yeh-rek-shahb-TEE",
+    "soundRu": "е-рэк-шаб-ти́",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yereqshabti.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "choreqshabti",
+    "text": "չորեքշաբթի",
+    "en": "Wednesday",
+    "ru": "Среда",
+    "ipa": "/t͡ʃʰɔ.ɾɛkʰ.ʃɑbˈtʰi/",
+    "soundEn": "choh-rek-shahb-TEE",
+    "soundRu": "чо-рэк-шаб-ти́",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "east": "audio/hy/words/choreqshabti.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hingshabti",
+    "text": "հինգշաբթի",
+    "en": "Thursday",
+    "ru": "Четверг",
+    "ipa": "/hiŋɡ.ʃɑbˈtʰi/",
+    "soundEn": "heeng-shahb-TEE",
+    "soundRu": "һинг-шаб-ти́",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hingshabti.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "urbat",
+    "text": "ուրբաթ",
+    "en": "Friday",
+    "ru": "Пятница",
+    "ipa": "/uɾˈbɑtʰ/",
+    "soundEn": "oor-BAHT",
+    "soundRu": "ур-ба́т",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "east": "audio/hy/words/urbat.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "shabat",
+    "text": "շաբաթ",
+    "en": "Saturday / Week",
+    "ru": "Суббота / неделя",
+    "ipa": "/ʃɑˈbɑtʰ/",
+    "soundEn": "shah-BAHT",
+    "soundRu": "ша-ба́т",
+    "context": "Одно слово — и «суббота», и «неделя». Понятно по смыслу.",
+    "categories": [
+      "time-days",
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/shabat.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kiraki",
+    "text": "կիրակի",
+    "en": "Sunday",
+    "ru": "Воскресенье",
+    "ipa": "/ki.ɾɑˈki/",
+    "soundEn": "kee-rah-KEE",
+    "soundRu": "ки-ра-ки́",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "east": "audio/hy/words/kiraki.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hunvar",
+    "text": "հունվար",
+    "en": "January",
+    "ru": "Январь",
+    "ipa": "/hunˈvɑɾ/",
+    "soundEn": "hoon-VAHR",
+    "soundRu": "һун-ва́р",
+    "context": "Названия месяцев похожи на русские, кроме января и февраля.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hunvar.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "petrvar",
+    "text": "փետրվար",
+    "en": "February",
+    "ru": "Февраль",
+    "ipa": "/pʰɛt.ɾəˈvɑɾ/",
+    "soundEn": "pet-ruh-VAHR",
+    "soundRu": "пэт-ры-ва́р",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/petrvar.mp3"
+    },
+    "verified": false,
+    "doubt": "Скрытый звук в {{փետրվար|пэт-ры-ва́р|февраль}} — проверить."
+  },
+  {
+    "id": "mart",
+    "text": "մարտ",
+    "en": "March",
+    "ru": "Март",
+    "ipa": "/mɑɾt/",
+    "soundEn": "mahrt",
+    "soundRu": "март",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/mart.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "april",
+    "text": "ապրիլ",
+    "en": "April",
+    "ru": "Апрель",
+    "ipa": "/ɑpˈɾil/",
+    "soundEn": "ahp-REEL",
+    "soundRu": "ап-ри́л",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/april.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mayis",
+    "text": "մայիս",
+    "en": "May",
+    "ru": "Май",
+    "ipa": "/mɑˈjis/",
+    "soundEn": "mah-YEES",
+    "soundRu": "ма-йи́с",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/mayis.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hunis",
+    "text": "հունիս",
+    "en": "June",
+    "ru": "Июнь",
+    "ipa": "/huˈnis/",
+    "soundEn": "hoo-NEES",
+    "soundRu": "һу-ни́с",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hunis.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hulis",
+    "text": "հուլիս",
+    "en": "July",
+    "ru": "Июль",
+    "ipa": "/huˈlis/",
+    "soundEn": "hoo-LEES",
+    "soundRu": "һу-ли́с",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hulis.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ogostos",
+    "text": "օգոստոս",
+    "en": "August",
+    "ru": "Август",
+    "ipa": "/ɔ.ɡɔsˈtɔs/",
+    "soundEn": "oh-gos-TOS",
+    "soundRu": "о-гос-то́с",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/ogostos.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "september",
+    "text": "սեպտեմբեր",
+    "en": "September",
+    "ru": "Сентябрь",
+    "ipa": "/sɛp.tɛmˈbɛɾ/",
+    "soundEn": "sep-tem-BER",
+    "soundRu": "сэп-тэм-бэ́р",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/september.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hoktember",
+    "text": "հոկտեմբեր",
+    "en": "October",
+    "ru": "Октябрь",
+    "ipa": "/hɔk.tɛmˈbɛɾ/",
+    "soundEn": "hok-tem-BER",
+    "soundRu": "һок-тэм-бэ́р",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hoktember.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "noyember",
+    "text": "նոյեմբեր",
+    "en": "November",
+    "ru": "Ноябрь",
+    "ipa": "/nɔ.jɛmˈbɛɾ/",
+    "soundEn": "noh-yem-BER",
+    "soundRu": "но-ем-бэ́р",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/noyember.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dektember",
+    "text": "դեկտեմբեր",
+    "en": "December",
+    "ru": "Декабрь",
+    "ipa": "/dɛk.tɛmˈbɛɾ/",
+    "soundEn": "dek-tem-BER",
+    "soundRu": "дэк-тэм-бэ́р",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "east": "audio/hy/words/dektember.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "garun",
+    "text": "գարուն",
+    "en": "Spring",
+    "ru": "Весна",
+    "ipa": "/ɡɑˈɾun/",
+    "soundEn": "gah-ROON",
+    "soundRu": "га-ру́н",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "east": "audio/hy/words/garun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "amar",
+    "text": "ամառ",
+    "en": "Summer",
+    "ru": "Лето",
+    "ipa": "/ɑˈmɑr/",
+    "soundEn": "ah-MAHR",
+    "soundRu": "а-ма́р",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "east": "audio/hy/words/amar.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ashun",
+    "text": "աշուն",
+    "en": "Autumn",
+    "ru": "Осень",
+    "ipa": "/ɑˈʃun/",
+    "soundEn": "ah-SHOON",
+    "soundRu": "а-шу́н",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "east": "audio/hy/words/ashun.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dzmer",
+    "text": "ձմեռ",
+    "en": "Winter",
+    "ru": "Зима",
+    "ipa": "/d͡zəˈmɛr/",
+    "soundEn": "dzuh-MER",
+    "soundRu": "дзы-мэ́р",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "east": "audio/hy/words/dzmer.mp3"
+    },
+    "verified": false
+  }
+]

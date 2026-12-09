@@ -1,0 +1,533 @@
+[
+  {
+    "id": "aysor",
+    "text": "այսօր",
+    "en": "Today",
+    "ru": "Сегодня",
+    "ipa": "/ɑjˈsɔɾ/",
+    "soundEn": "ahy-SOR",
+    "soundRu": "ай-со́р",
+    "context": "Дословно «этот день»: {{այս|айс|этот}} + {{օր|ор|день}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/aysor.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vaghe",
+    "text": "վաղը",
+    "en": "Tomorrow",
+    "ru": "Завтра",
+    "ipa": "/ˈvɑ.ʁə/",
+    "soundEn": "VAH-ghuh",
+    "soundRu": "ва́-гхы",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/vaghe.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yerek",
+    "text": "երեկ",
+    "en": "Yesterday",
+    "ru": "Вчера",
+    "ipa": "/jɛˈɾɛk/",
+    "soundEn": "yeh-REK",
+    "soundRu": "е-рэ́к",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yerek.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hima",
+    "text": "հիմա",
+    "en": "Now",
+    "ru": "Сейчас",
+    "ipa": "/hiˈmɑ/",
+    "soundEn": "hee-MAH",
+    "soundRu": "һи-ма́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hima.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "heto",
+    "text": "հետո",
+    "en": "Later, then",
+    "ru": "Потом",
+    "ipa": "/hɛˈtɔ/",
+    "soundEn": "heh-TOH",
+    "soundRu": "һэ-то́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/heto.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "shut",
+    "text": "շուտ",
+    "en": "Early; soon",
+    "ru": "Рано; скоро",
+    "ipa": "/ʃut/",
+    "soundEn": "shoot",
+    "soundRu": "шут",
+    "context": "Также «быстро»: {{շուտ արի|шут а-ри́|иди скорее}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/shut.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ush",
+    "text": "ուշ",
+    "en": "Late",
+    "ru": "Поздно",
+    "ipa": "/uʃ/",
+    "soundEn": "oosh",
+    "soundRu": "уш",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/ush.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "arden",
+    "text": "արդեն",
+    "en": "Already",
+    "ru": "Уже",
+    "ipa": "/ɑɾˈdɛn/",
+    "soundEn": "ahr-DEN",
+    "soundRu": "ар-дэ́н",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/arden.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "der",
+    "text": "դեռ",
+    "en": "Still, yet",
+    "ru": "Ещё, пока",
+    "ipa": "/dɛr/",
+    "soundEn": "der",
+    "soundRu": "дэр",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/der.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "misht",
+    "text": "միշտ",
+    "en": "Always",
+    "ru": "Всегда",
+    "ipa": "/miʃt/",
+    "soundEn": "meesht",
+    "soundRu": "мишт",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/misht.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yerbeq",
+    "text": "երբեք",
+    "en": "Never",
+    "ru": "Никогда",
+    "ipa": "/jɛɾˈbɛkʰ/",
+    "soundEn": "yer-BEK",
+    "soundRu": "ер-бэ́к",
+    "context": "С глаголом в отрицании: {{երբեք չեմ եղել|ер-бэ́к чэм е-гхэ́л|никогда не был}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yerbeq.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hachakh",
+    "text": "հաճախ",
+    "en": "Often",
+    "ru": "Часто",
+    "ipa": "/hɑˈt͡ʃɑχ/",
+    "soundEn": "hah-CHAHKH",
+    "soundRu": "һа-ча́х",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hachakh.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yerbemn",
+    "text": "երբեմն",
+    "en": "Sometimes",
+    "ru": "Иногда",
+    "ipa": "/jɛɾˈbɛ.mən/",
+    "soundEn": "yer-BEH-muhn",
+    "soundRu": "ер-бэ́-мын",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yerbemn.mp3"
+    },
+    "verified": false,
+    "doubt": "Скрытый звук в конце {{երբեմն|ер-бэ́-мын|иногда}} — проверить."
+  },
+  {
+    "id": "aravot",
+    "text": "առավոտ",
+    "en": "Morning",
+    "ru": "Утро",
+    "ipa": "/ɑ.rɑˈvɔt/",
+    "soundEn": "ah-rah-VOT",
+    "soundRu": "а-ра-во́т",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/aravot.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kesor",
+    "text": "կեսօր",
+    "en": "Noon",
+    "ru": "Полдень",
+    "ipa": "/kɛˈsɔɾ/",
+    "soundEn": "keh-SOR",
+    "soundRu": "кэ-со́р",
+    "context": "Дословно «полдня»: {{կես|кэс|половина}} + {{օր|ор|день}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/kesor.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yereko",
+    "text": "երեկո",
+    "en": "Evening",
+    "ru": "Вечер",
+    "ipa": "/jɛ.ɾɛˈkɔ/",
+    "soundEn": "yeh-reh-KOH",
+    "soundRu": "е-рэ-ко́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yereko.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "gisher",
+    "text": "գիշեր",
+    "en": "Night",
+    "ru": "Ночь",
+    "ipa": "/ɡiˈʃɛɾ/",
+    "soundEn": "gee-SHER",
+    "soundRu": "ги-шэ́р",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/gisher.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "or",
+    "text": "օր",
+    "en": "Day",
+    "ru": "День",
+    "ipa": "/ɔɾ/",
+    "soundEn": "or",
+    "soundRu": "ор",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/or.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "amis",
+    "text": "ամիս",
+    "en": "Month",
+    "ru": "Месяц",
+    "ipa": "/ɑˈmis/",
+    "soundEn": "ah-MEES",
+    "soundRu": "а-ми́с",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/amis.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tari",
+    "text": "տարի",
+    "en": "Year",
+    "ru": "Год",
+    "ipa": "/tɑˈɾi/",
+    "soundEn": "tah-REE",
+    "soundRu": "та-ри́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tari.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zham",
+    "text": "ժամ",
+    "en": "Hour; o'clock",
+    "ru": "Час",
+    "ipa": "/ʒɑm/",
+    "soundEn": "zhahm",
+    "soundRu": "жам",
+    "context": "И «час», и «время на часах»: {{Ժամը քանի՞սն է|жа́-мы ка-ни́-сын э|который час?}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/zham.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rope",
+    "text": "րոպե",
+    "en": "Minute",
+    "ru": "Минута",
+    "ipa": "/ɾɔˈpɛ/",
+    "soundEn": "roh-PEH",
+    "soundRu": "ро-пэ́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/rope.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vayrkyan",
+    "text": "վայրկյան",
+    "en": "Second",
+    "ru": "Секунда",
+    "ipa": "/vɑjɾˈkjɑn/",
+    "soundEn": "vahyr-KYAHN",
+    "soundRu": "вайр-кя́н",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "east": "audio/hy/words/vayrkyan.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rule-what-time",
+    "title": "What time is it? It's three",
+    "rule": "«Который час?» — {{Ժամը քանի՞սն է|жа́-мы ка-ни́-сын э|который час?}}. Ответ: {{ժամը|жа́-мы|час}} + число с артиклем {{ն|н|н}} + {{է|э|есть}}: {{Ժամը երեքն է|жа́-мы е-рэ́-кын э|сейчас три часа}}.",
+    "examples": [
+      {
+        "text": "Ժամը քանի՞սն է։",
+        "ipa": "/ˈʒɑ.mə kʰɑˈni.sən ɛ/",
+        "soundRu": "жа́-мы ка-ни́-сын э",
+        "en": "What time is it?",
+        "ru": "Который час?",
+        "audio": {
+          "east": "audio/hy/words/zhame-qanisn-e.mp3"
+        }
+      },
+      {
+        "text": "Ժամը երեքն է։",
+        "ipa": "/ˈʒɑ.mə jɛˈɾɛ.kʰən ɛ/",
+        "soundRu": "жа́-мы е-рэ́-кын э",
+        "en": "It's three o'clock",
+        "ru": "Три часа",
+        "audio": {
+          "east": "audio/hy/words/zhame-yereqn-e.mp3"
+        }
+      },
+      {
+        "text": "Ժամը տասն է։",
+        "ipa": "/ˈʒɑ.mə ˈtɑ.sən ɛ/",
+        "soundRu": "жа́-мы та́-сын э",
+        "en": "It's ten o'clock",
+        "ru": "Десять часов",
+        "audio": {
+          "east": "audio/hy/words/zhame-tasn-e.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false,
+    "doubt": "Скрытый звук перед артиклем {{ն|н}} ({{երեքն|е-рэ́-кын|три (с артиклем)}}) — проверить."
+  },
+  {
+    "id": "rule-at-oclock",
+    "pattern": "-ին",
+    "title": "At … o'clock: -ին",
+    "rule": "«В три часа» — {{ժամը երեքին|жа́-мы е-рэ-ки́н|в три часа}}: к числу добавляют {{-ին|ин|-ин}}. {{Ժամը քանիսի՞ն|жа́-мы ка-ни-си́н|во сколько?}} — «во сколько?».",
+    "examples": [
+      {
+        "text": "ժամը երեքին",
+        "ipa": "/ˈʒɑ.mə jɛ.ɾɛˈkʰin/",
+        "soundRu": "жа́-мы е-рэ-ки́н",
+        "en": "at three o'clock",
+        "ru": "в три часа",
+        "audio": {
+          "east": "audio/hy/words/zhame-yereqin.mp3"
+        }
+      },
+      {
+        "text": "ժամը յոթին",
+        "ipa": "/ˈʒɑ.mə jɔˈtʰin/",
+        "soundRu": "жа́-мы йо-ти́н",
+        "en": "at seven o'clock",
+        "ru": "в семь часов",
+        "audio": {
+          "east": "audio/hy/words/zhame-yotin.mp3"
+        }
+      },
+      {
+        "text": "ժամը տասին",
+        "ipa": "/ˈʒɑ.mə tɑˈsin/",
+        "soundRu": "жа́-мы та-си́н",
+        "en": "at ten o'clock",
+        "ru": "в десять часов",
+        "audio": {
+          "east": "audio/hy/words/zhame-tasin.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-half-past",
+    "title": "Half past and minutes",
+    "rule": "Минуты считают от прошедшего часа: {{անց|анц|после}} — «после». {{Երեքն անց կես|е-рэ́-кын анц кэс|половина четвёртого}} — дословно «три после, половина», то есть 3:30. {{Երեքն անց տասը|е-рэ́-кын анц та́-сы|десять минут четвёртого}} — 3:10.",
+    "examples": [
+      {
+        "text": "երեքն անց կես",
+        "ipa": "/jɛˈɾɛ.kʰən ɑnt͡sʰ kɛs/",
+        "soundRu": "е-рэ́-кын анц кэс",
+        "en": "half past three (3:30)",
+        "ru": "половина четвёртого",
+        "audio": {
+          "east": "audio/hy/words/yereqn-ants-kes.mp3"
+        }
+      },
+      {
+        "text": "երեքն անց տասը",
+        "ipa": "/jɛˈɾɛ.kʰən ɑnt͡sʰ ˈtɑ.sə/",
+        "soundRu": "е-рэ́-кын анц та́-сы",
+        "en": "ten past three (3:10)",
+        "ru": "десять минут четвёртого",
+        "audio": {
+          "east": "audio/hy/words/yereqn-ants-tase.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false,
+    "doubt": "Как говорят «без десяти четыре» — проверить у носителя, прежде чем добавлять."
+  },
+  {
+    "id": "rule-dates",
+    "title": "Dates: 1st of January",
+    "rule": "Дата: месяц в родительном падеже ({{-ի|и|-и}}) + число с артиклем: {{հունվարի մեկը|һун-ва-ри́ мэ́-кы|первое января}}. Число — обычное, не порядковое. «В понедельник» — {{երկուշաբթի օրը|ер-ку-шаб-ти́ о́-ры|в понедельник}}.",
+    "examples": [
+      {
+        "text": "հունվարի մեկը",
+        "ipa": "/hun.vɑˈɾi ˈmɛ.kə/",
+        "soundRu": "һун-ва-ри́ мэ́-кы",
+        "en": "1st of January",
+        "ru": "первое января",
+        "audio": {
+          "east": "audio/hy/words/hunvari-meke.mp3"
+        }
+      },
+      {
+        "text": "մարտի ութը",
+        "ipa": "/mɑɾˈti ˈu.tʰə/",
+        "soundRu": "мар-ти́ у́-ты",
+        "en": "8th of March",
+        "ru": "восьмое марта",
+        "audio": {
+          "east": "audio/hy/words/marti-ute.mp3"
+        }
+      },
+      {
+        "text": "երկուշաբթի օրը",
+        "ipa": "/jɛɾ.ku.ʃɑbˈtʰi ˈɔ.ɾə/",
+        "soundRu": "ер-ку-шаб-ти́ о́-ры",
+        "en": "on Monday",
+        "ru": "в понедельник",
+        "audio": {
+          "east": "audio/hy/words/yerkushabti-ore.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
+  }
+]

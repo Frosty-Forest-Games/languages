@@ -133,7 +133,30 @@ export interface SpanishParts {
   money: Record<string, SpanishMoney>;
 }
 
-export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts;
+/**
+ * An Armenian number word. Sounds have no stress marks; syllables are split with "-" ("." in the
+ * IPA), so the app can join the words and put the stress on the last syllable of each word.
+ */
+export interface ArmenianPiece extends NumberPiece {
+  /** How a unit sounds glued after a ten (քսան|երկու): երկու and երեք lose their "y" inside a word. */
+  joined?: NumberSound;
+}
+
+export interface ArmenianParts {
+  system: 'armenian';
+  /** 0 to 19 (11–19 are whole words: տասնմեկ…). */
+  units: ArmenianPiece[];
+  /** 20, 30 … 90; a unit is glued on as one word (քսանհինգ). */
+  tens: Record<string, ArmenianPiece>;
+  /** հարյուր: 100 alone, 200 = երկու հարյուր. */
+  hundred: ArmenianPiece;
+  /** հազար: 1000 alone, 2000 = երկու հազար. */
+  thousand: ArmenianPiece;
+  /** Whole drams only; the noun stays singular (հինգ դրամ). */
+  money: { sign: string; major: ArmenianPiece };
+}
+
+export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts;
 
 /** One piece of a built number, as it is said, with what it stands for. */
 interface Part {
@@ -217,6 +240,82 @@ function polish(n: number, p: PolishParts): Part[] {
   const th = p.thousand[pluralForm(k)];
   const head: Part[] = k === 1 ? [{ piece: th, label: '1000' }] : [...polish(k, p), { piece: th, label: th.en ?? '× 1000' }];
   return r ? [...head, ...polish(r, p)] : head;
+}
+
+// ---------- Armenian: decimal; tens and units are one word ----------
+
+function armenian(n: number, p: ArmenianParts): Part[] {
+  if (!Number.isInteger(n) || n < 0 || n >= 1_000_000) throw new RangeError(`Can't build ${n}`);
+  if (n < 20) return [{ piece: p.units[n], label: String(n) }];
+  if (n < 100) {
+    const t = Math.floor(n / 10) * 10;
+    const r = n % 10;
+    const ten: Part = { piece: p.tens[t], label: String(t) };
+    if (!r) return [ten];
+    const u = p.units[r];
+    return [{ ...ten, label: `${t} +`, glued: true }, { piece: u.joined ? { ...u, ...u.joined } : u, label: String(r) }];
+  }
+  if (n < 1000) {
+    const h = Math.floor(n / 100);
+    const r = n % 100;
+    const head: Part[] = h === 1 ? [{ piece: p.hundred, label: '100' }] : [...armenian(h, p), { piece: p.hundred, label: '× 100' }];
+    return r ? [...head, ...armenian(r, p)] : head;
+  }
+  const k = Math.floor(n / 1000);
+  const r = n % 1000;
+  const head: Part[] = k === 1 ? [{ piece: p.thousand, label: '1000' }] : [...armenian(k, p), { piece: p.thousand, label: '× 1000' }];
+  return r ? [...head, ...armenian(r, p)] : head;
+}
+
+const HY_VOWEL = /[аэиоуыеёюяaeiouɑɛɔəɐ]/i;
+
+/** Glues two syllable chains into one word; a final consonant moves on to a vowel that follows (քսան|ութ → kʰə.sɑ.nutʰ). */
+function glue(a: string, b: string, sep: string): string {
+  const last = a.slice(-1);
+  if (HY_VOWEL.test(b[0]) && /\p{L}/u.test(last) && !HY_VOWEL.test(last) && last !== 'ʰ') return a.slice(0, -1) + sep + last + b;
+  return a + sep + b;
+}
+
+/**
+ * Armenian stress: the last syllable of each word, unless its vowel is the schwa (ը); then the one
+ * before. The same syllable is marked in all three readings.
+ */
+function stressArmenian(ipa: string, en: string, ru: string): { ipa: string; en: string; ru: string } {
+  const iw = ipa.split(' '), ew = en.split(' '), rw = ru.split(' ');
+  iw.forEach((w, k) => {
+    const is = w.split('.'), es = ew[k].split('-'), rs = rw[k].split('-');
+    if (is.length < 2) return;
+    let st = is.length - 1;
+    if (is[st].includes('ə')) st -= 1;
+    is[st] = `ˈ${is[st]}`;
+    es[st] = es[st].toUpperCase();
+    rs[st] = rs[st].replace(/[аэиоуыеёюя]/, (v) => `${v}\u0301`);
+    iw[k] = is.join('.').replace('.ˈ', 'ˈ');
+    ew[k] = es.join('-');
+    rw[k] = rs.join('-');
+  });
+  return { ipa: iw.join(' '), en: ew.join(' '), ru: rw.join(' ') };
+}
+
+function assembleArmenian(parts: Part[]): BuiltNumber {
+  let text = '', ipa = '', en = '', ru = '';
+  parts.forEach((part, i) => {
+    const glued = i > 0 && parts[i - 1].glued;
+    const p = part.piece;
+    if (i === 0) { text = p.text; ipa = p.ipa; en = p.soundEn; ru = p.soundRu; return; }
+    text += (glued ? '' : ' ') + p.text;
+    ipa = glued ? glue(ipa, p.ipa, '.') : `${ipa} ${p.ipa}`;
+    en = glued ? glue(en, p.soundEn, '-') : `${en} ${p.soundEn}`;
+    ru = glued ? glue(ru, p.soundRu, '-') : `${ru} ${p.soundRu}`;
+  });
+  const s = stressArmenian(ipa, en, ru);
+  return {
+    text,
+    ipa: `/${s.ipa}/`,
+    soundEn: s.en,
+    soundRu: s.ru,
+    breakdown: parts.map((part) => ({ text: part.piece.text, soundRu: stressArmenian(part.piece.ipa, part.piece.soundEn, part.piece.soundRu).ru, en: part.label, ru: part.piece.ru })),
+  };
 }
 
 // ---------- French: 70 = 60 + 10, 80 = 4 × 20; sounds change with what follows ----------
@@ -471,6 +570,7 @@ export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
   if (parts.system === 'spanish') return assembleSpanish(spanish(n, parts), spanishVariants(parts));
   if (parts.system === 'french') return assembleFrench(french(n, parts));
   if (parts.system === 'polish') return assemble(polish(n, parts), false);
+  if (parts.system === 'armenian') return assembleArmenian(armenian(n, parts));
   return assemble(georgian(n, parts), true);
 }
 
@@ -480,6 +580,11 @@ export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
  */
 export function buildPrice(major: number, minor: number, parts: NumberParts): BuiltNumber {
   if (parts.system === 'spanish') return spanishPrice(major, minor, parts);
+  if (parts.system === 'armenian') {
+    // Whole drams: հինգ հարյուր դրամ (the small coins, luma, aren't used).
+    const m = parts.money.major;
+    return assembleArmenian([...armenian(major, parts), { piece: m, label: m.en ?? parts.money.sign }]);
+  }
   const list: Part[] = [];
   if (parts.system === 'french') {
     // deux euros cinquante; under one euro: cinquante centimes
@@ -575,7 +680,8 @@ export function practiceCards(parts: NumberParts, lang: LangCode, seed: number, 
     [7, () => int(100, 999)],
     [5, () => int(1900, 2030)],
     [3, () => int(1000, 99_999)],
-    [5, () => [int(0, 60), pick10(rng)]],
+    // Prices: tetri, grosze and cents for most; whole drams (50 to 20 000) for Armenian.
+    [5, () => (parts.system === 'armenian' ? [pickDram(rng), 0] : [int(0, 60), pick10(rng)])],
   ];
   const total = kinds.reduce((s, [w]) => s + w, 0);
   const seen = new Set<string>();
@@ -593,6 +699,7 @@ export function practiceCards(parts: NumberParts, lang: LangCode, seed: number, 
       const built = buildPrice(major, minor, parts);
       const label = parts.system === 'spanish'
         ? built.variants![Object.keys(built.variants!)[0]].label!
+        : parts.system === 'armenian' ? `${major} ${parts.money.sign}`
         : `${major}${parts.system === 'georgian' ? '.' : parts.money.decimal}${String(minor).padStart(2, '0')} ${parts.money.sign}`;
       cards.push(practiceCard(lang, id, label, built));
     } else {
@@ -613,5 +720,11 @@ export function practiceCards(parts: NumberParts, lang: LangCode, seed: number, 
 /** Small coins (tetri, grosze): usually a round amount (10, 20, 50…), sometimes none. */
 function pick10(rng: () => number): number {
   const options = [0, 0, 10, 20, 30, 40, 50, 50, 60, 70, 80, 90, 5, 25, 75, 95];
+  return options[Math.floor(rng() * options.length)];
+}
+
+/** Armenian prices: everyday amounts in drams, round to 50 or 100 (1 dram is far too small to see). */
+function pickDram(rng: () => number): number {
+  const options = [50, 100, 150, 200, 250, 300, 350, 400, 500, 600, 700, 800, 900, 1000, 1200, 1500, 1800, 2000, 2500, 3000, 3500, 4000, 4500, 5000, 6000, 7500, 8000, 10000, 12000, 15000, 20000];
   return options[Math.floor(rng() * options.length)];
 }

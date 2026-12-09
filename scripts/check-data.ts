@@ -235,6 +235,13 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         ['cent', p.hundred], ['cents', p.hundreds], ['mille', p.thousand],
         ['euro', p.money.major.one], ['euros', p.money.major.many], ['centime', p.money.minor.one], ['centimes', p.money.minor.many],
       ];
+    } else if (parts.system === 'armenian') {
+      const p = parts;
+      pieces = [
+        ...units,
+        ...[20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), p.tens[t]]),
+        ['100', p.hundred], ['1000', p.thousand], ['money', p.money.major],
+      ];
     } else {
       pieces = [
         ...units,

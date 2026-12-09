@@ -1,0 +1,238 @@
+{
+  "system": "armenian",
+  "units": [
+    {
+      "text": "զրո",
+      "ipa": "zə.ɾɔ",
+      "soundEn": "zuh-roh",
+      "soundRu": "зы-ро",
+      "ru": "ноль"
+    },
+    {
+      "text": "մեկ",
+      "ipa": "mɛk",
+      "soundEn": "mek",
+      "soundRu": "мэк",
+      "ru": "один"
+    },
+    {
+      "text": "երկու",
+      "ipa": "jɛɾ.ku",
+      "soundEn": "yer-koo",
+      "soundRu": "ер-ку",
+      "ru": "два",
+      "joined": {
+        "ipa": "ɛɾ.ku",
+        "soundEn": "er-koo",
+        "soundRu": "эр-ку"
+      }
+    },
+    {
+      "text": "երեք",
+      "ipa": "jɛ.ɾɛkʰ",
+      "soundEn": "yeh-rek",
+      "soundRu": "е-рэк",
+      "ru": "три",
+      "joined": {
+        "ipa": "ɛ.ɾɛkʰ",
+        "soundEn": "eh-rek",
+        "soundRu": "э-рэк"
+      }
+    },
+    {
+      "text": "չորս",
+      "ipa": "t͡ʃʰɔɾs",
+      "soundEn": "chors",
+      "soundRu": "чорс",
+      "ru": "четыре"
+    },
+    {
+      "text": "հինգ",
+      "ipa": "hiŋɡ",
+      "soundEn": "heeng",
+      "soundRu": "һинг",
+      "ru": "пять"
+    },
+    {
+      "text": "վեց",
+      "ipa": "vɛt͡sʰ",
+      "soundEn": "vets",
+      "soundRu": "вэц",
+      "ru": "шесть"
+    },
+    {
+      "text": "յոթ",
+      "ipa": "jɔtʰ",
+      "soundEn": "yot",
+      "soundRu": "йот",
+      "ru": "семь"
+    },
+    {
+      "text": "ութ",
+      "ipa": "utʰ",
+      "soundEn": "oot",
+      "soundRu": "ут",
+      "ru": "восемь"
+    },
+    {
+      "text": "ինը",
+      "ipa": "i.nə",
+      "soundEn": "ee-nuh",
+      "soundRu": "и-ны",
+      "ru": "девять"
+    },
+    {
+      "text": "տասը",
+      "ipa": "tɑ.sə",
+      "soundEn": "tah-suh",
+      "soundRu": "та-сы",
+      "ru": "десять"
+    },
+    {
+      "text": "տասնմեկ",
+      "ipa": "tɑ.sən.mɛk",
+      "soundEn": "tah-suhn-mek",
+      "soundRu": "та-сын-мэк",
+      "ru": "одиннадцать"
+    },
+    {
+      "text": "տասներկու",
+      "ipa": "tɑs.nɛɾ.ku",
+      "soundEn": "tahs-ner-koo",
+      "soundRu": "тас-нэр-ку",
+      "ru": "двенадцать"
+    },
+    {
+      "text": "տասներեք",
+      "ipa": "tɑs.nɛ.ɾɛkʰ",
+      "soundEn": "tahs-neh-rek",
+      "soundRu": "тас-нэ-рэк",
+      "ru": "тринадцать"
+    },
+    {
+      "text": "տասնչորս",
+      "ipa": "tɑ.sən.t͡ʃʰɔɾs",
+      "soundEn": "tah-suhn-chors",
+      "soundRu": "та-сын-чорс",
+      "ru": "четырнадцать"
+    },
+    {
+      "text": "տասնհինգ",
+      "ipa": "tɑ.sən.hiŋɡ",
+      "soundEn": "tah-suhn-heeng",
+      "soundRu": "та-сын-һинг",
+      "ru": "пятнадцать"
+    },
+    {
+      "text": "տասնվեց",
+      "ipa": "tɑ.sən.vɛt͡sʰ",
+      "soundEn": "tah-suhn-vets",
+      "soundRu": "та-сын-вэц",
+      "ru": "шестнадцать"
+    },
+    {
+      "text": "տասնյոթ",
+      "ipa": "tɑ.sən.jɔtʰ",
+      "soundEn": "tah-suhn-yot",
+      "soundRu": "та-сын-йот",
+      "ru": "семнадцать"
+    },
+    {
+      "text": "տասնութ",
+      "ipa": "tɑs.nutʰ",
+      "soundEn": "tahs-noot",
+      "soundRu": "тас-нут",
+      "ru": "восемнадцать"
+    },
+    {
+      "text": "տասնինը",
+      "ipa": "tɑs.ni.nə",
+      "soundEn": "tahs-nee-nuh",
+      "soundRu": "тас-ни-ны",
+      "ru": "девятнадцать"
+    }
+  ],
+  "tens": {
+    "20": {
+      "text": "քսան",
+      "ipa": "kʰə.sɑn",
+      "soundEn": "kuh-sahn",
+      "soundRu": "кы-сан",
+      "ru": "двадцать"
+    },
+    "30": {
+      "text": "երեսուն",
+      "ipa": "jɛ.ɾɛ.sun",
+      "soundEn": "yeh-reh-soon",
+      "soundRu": "е-рэ-сун",
+      "ru": "тридцать"
+    },
+    "40": {
+      "text": "քառասուն",
+      "ipa": "kʰɑ.rɑ.sun",
+      "soundEn": "kah-rah-soon",
+      "soundRu": "ка-ра-сун",
+      "ru": "сорок"
+    },
+    "50": {
+      "text": "հիսուն",
+      "ipa": "hi.sun",
+      "soundEn": "hee-soon",
+      "soundRu": "һи-сун",
+      "ru": "пятьдесят"
+    },
+    "60": {
+      "text": "վաթսուն",
+      "ipa": "vɑtʰ.sun",
+      "soundEn": "vaht-soon",
+      "soundRu": "ват-сун",
+      "ru": "шестьдесят"
+    },
+    "70": {
+      "text": "յոթանասուն",
+      "ipa": "jɔ.tʰɑ.nɑ.sun",
+      "soundEn": "yoh-tah-nah-soon",
+      "soundRu": "йо-та-на-сун",
+      "ru": "семьдесят"
+    },
+    "80": {
+      "text": "ութսուն",
+      "ipa": "utʰ.sun",
+      "soundEn": "oot-soon",
+      "soundRu": "ут-сун",
+      "ru": "восемьдесят"
+    },
+    "90": {
+      "text": "իննսուն",
+      "ipa": "inn.sun",
+      "soundEn": "eenn-soon",
+      "soundRu": "инн-сун",
+      "ru": "девяносто"
+    }
+  },
+  "hundred": {
+    "text": "հարյուր",
+    "ipa": "hɑɾ.juɾ",
+    "soundEn": "hahr-yoor",
+    "soundRu": "һар-юр",
+    "ru": "сто"
+  },
+  "thousand": {
+    "text": "հազար",
+    "ipa": "hɑ.zɑɾ",
+    "soundEn": "hah-zahr",
+    "soundRu": "һа-зар",
+    "ru": "тысяча"
+  },
+  "money": {
+    "sign": "֏",
+    "major": {
+      "text": "դրամ",
+      "ipa": "də.ɾɑm",
+      "soundEn": "duh-rahm",
+      "soundRu": "ды-рам",
+      "ru": "драм",
+      "en": "dram"
+    }
+  }
+}

@@ -1,0 +1,485 @@
+[
+  {
+    "id": "arajin",
+    "text": "առաջին",
+    "en": "1st",
+    "ru": "Первый",
+    "ipa": "/ɑ.rɑˈd͡ʒin/",
+    "soundEn": "ah-rah-JEEN",
+    "soundRu": "а-ра-джи́н",
+    "context": "Особая форма, как «первый» в русском. Остальные — число + {{-երորդ|э-ро́рд|-ый}}, кроме 2, 3, 4.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/arajin.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yerkrord",
+    "text": "երկրորդ",
+    "en": "2nd",
+    "ru": "Второй",
+    "ipa": "/jɛɾ.kəˈɾɔɾd/",
+    "soundEn": "yer-kuh-RORD",
+    "soundRu": "ер-кы-ро́рд",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yerkrord.mp3"
+    },
+    "verified": false,
+    "doubt": "Скрытый звук в {{երկրորդ|ер-кы-ро́рд|второй}} — проверить."
+  },
+  {
+    "id": "yerrord",
+    "text": "երրորդ",
+    "en": "3rd",
+    "ru": "Третий",
+    "ipa": "/jɛɾˈɾɔɾd/",
+    "soundEn": "yer-RORD",
+    "soundRu": "ер-ро́рд",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yerrord.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "chorrord",
+    "text": "չորրորդ",
+    "en": "4th",
+    "ru": "Четвёртый",
+    "ipa": "/t͡ʃʰɔɾˈɾɔɾd/",
+    "soundEn": "chor-RORD",
+    "soundRu": "чор-ро́рд",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/chorrord.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hingerord",
+    "text": "հինգերորդ",
+    "en": "5th",
+    "ru": "Пятый",
+    "ipa": "/hiŋ.ɡɛˈɾɔɾd/",
+    "soundEn": "heen-geh-RORD",
+    "soundRu": "һин-гэ-ро́рд",
+    "context": "{{հինգ|һинг|пять}} + {{-երորդ|э-ро́рд|-ый}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/hingerord.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vetserord",
+    "text": "վեցերորդ",
+    "en": "6th",
+    "ru": "Шестой",
+    "ipa": "/vɛ.t͡sʰɛˈɾɔɾd/",
+    "soundEn": "veh-tseh-RORD",
+    "soundRu": "вэ-цэ-ро́рд",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/vetserord.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "yoterord",
+    "text": "յոթերորդ",
+    "en": "7th",
+    "ru": "Седьмой",
+    "ipa": "/jɔ.tʰɛˈɾɔɾd/",
+    "soundEn": "yoh-teh-RORD",
+    "soundRu": "йо-тэ-ро́рд",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/yoterord.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "uterord",
+    "text": "ութերորդ",
+    "en": "8th",
+    "ru": "Восьмой",
+    "ipa": "/u.tʰɛˈɾɔɾd/",
+    "soundEn": "oo-teh-RORD",
+    "soundRu": "у-тэ-ро́рд",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/uterord.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "innerord",
+    "text": "իններորդ",
+    "en": "9th",
+    "ru": "Девятый",
+    "ipa": "/in.nɛˈɾɔɾd/",
+    "soundEn": "een-neh-RORD",
+    "soundRu": "ин-нэ-ро́рд",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/innerord.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tasnerord",
+    "text": "տասներորդ",
+    "en": "10th",
+    "ru": "Десятый",
+    "ipa": "/tɑs.nɛˈɾɔɾd/",
+    "soundEn": "tahs-neh-RORD",
+    "soundRu": "тас-нэ-ро́рд",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/tasnerord.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "qsanerord",
+    "text": "քսաներորդ",
+    "en": "20th",
+    "ru": "Двадцатый",
+    "ipa": "/kʰə.sɑ.nɛˈɾɔɾd/",
+    "soundEn": "kuh-sah-neh-RORD",
+    "soundRu": "кы-са-нэ-ро́рд",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/qsanerord.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "haryurerord",
+    "text": "հարյուրերորդ",
+    "en": "100th",
+    "ru": "Сотый",
+    "ipa": "/hɑɾ.ju.ɾɛˈɾɔɾd/",
+    "soundEn": "hahr-yoo-reh-RORD",
+    "soundRu": "һар-ю-рэ-ро́рд",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/haryurerord.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "verjin",
+    "text": "վերջին",
+    "en": "Last",
+    "ru": "Последний",
+    "ipa": "/vɛɾˈd͡ʒin/",
+    "soundEn": "ver-JEEN",
+    "soundRu": "вэр-джи́н",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "east": "audio/hy/words/verjin.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rule-tens-units",
+    "title": "Tens and units: one word",
+    "rule": "Десятки и единицы пишутся слитно, одним словом: {{քսանհինգ|кы-сан-һи́нг|25}}, {{երեսունչորս|е-рэ-сун-чо́рс|34}}. Внутри слова {{երկու|ер-ку́|два}} и {{երեք|е-рэ́к|три}} теряют «й»: {{քսաներկու|кы-са-нэр-ку́|22}}. Ударение — на последний слог.",
+    "examples": [
+      {
+        "text": "քսանհինգ",
+        "ipa": "/kʰə.sɑnˈhiŋɡ/",
+        "soundRu": "кы-сан-һи́нг",
+        "en": "25",
+        "ru": "двадцать пять",
+        "audio": {
+          "east": "audio/hy/words/qsanhing.mp3"
+        }
+      },
+      {
+        "text": "երեսունչորս",
+        "ipa": "/jɛ.ɾɛ.sunˈt͡ʃʰɔɾs/",
+        "soundRu": "е-рэ-сун-чо́рс",
+        "en": "34",
+        "ru": "тридцать четыре",
+        "audio": {
+          "east": "audio/hy/words/yeresunchors.mp3"
+        }
+      },
+      {
+        "text": "քսաներկու",
+        "ipa": "/kʰə.sɑ.nɛɾˈku/",
+        "soundRu": "кы-са-нэр-ку́",
+        "en": "22",
+        "ru": "двадцать два",
+        "audio": {
+          "east": "audio/hy/words/qsanerku.mp3"
+        }
+      },
+      {
+        "text": "ութսունմեկ",
+        "ipa": "/utʰ.sunˈmɛk/",
+        "soundRu": "ут-сун-мэ́к",
+        "en": "81",
+        "ru": "восемьдесят один",
+        "audio": {
+          "east": "audio/hy/words/utsunmek.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-teens",
+    "pattern": "տասն",
+    "title": "11 to 19: տասն + unit",
+    "rule": "Числа 11–19 — это {{տասն|та́-сын|десять (в числах 11–19)}} + единица, одним словом: {{տասնմեկ|та-сын-мэ́к|11}}, {{տասնհինգ|та-сын-һи́нг|15}}. Перед гласной скрытого звука нет: {{տասնութ|тас-ну́т|18}}.",
+    "examples": [
+      {
+        "text": "տասնմեկ",
+        "ipa": "/tɑ.sənˈmɛk/",
+        "soundRu": "та-сын-мэ́к",
+        "en": "11",
+        "ru": "одиннадцать",
+        "audio": {
+          "east": "audio/hy/words/tasnmek.mp3"
+        }
+      },
+      {
+        "text": "տասներկու",
+        "ipa": "/tɑs.nɛɾˈku/",
+        "soundRu": "тас-нэр-ку́",
+        "en": "12",
+        "ru": "двенадцать",
+        "audio": {
+          "east": "audio/hy/words/tasnerku.mp3"
+        }
+      },
+      {
+        "text": "տասնհինգ",
+        "ipa": "/tɑ.sənˈhiŋɡ/",
+        "soundRu": "та-сын-һи́нг",
+        "en": "15",
+        "ru": "пятнадцать",
+        "audio": {
+          "east": "audio/hy/words/tasnhing.mp3"
+        }
+      },
+      {
+        "text": "տասնինը",
+        "ipa": "/tɑsˈni.nə/",
+        "soundRu": "тас-ни́-ны",
+        "en": "19",
+        "ru": "девятнадцать",
+        "audio": {
+          "east": "audio/hy/words/tasniny.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+  },
+  {
+    "id": "rule-hundreds-thousands",
+    "title": "Hundreds and thousands",
+    "rule": "Сотни и тысячи — отдельными словами: число + {{հարյուր|һар-ю́р|сто}} или {{հազար|һа-за́р|тысяча}}. 100 и 1000 — без «один». Год 1987 читается как обычное число.",
+    "examples": [
+      {
+        "text": "հարյուր երեսունչորս",
+        "ipa": "/hɑɾˈjuɾ jɛ.ɾɛ.sunˈt͡ʃʰɔɾs/",
+        "soundRu": "һар-ю́р е-рэ-сун-чо́рс",
+        "en": "134",
+        "ru": "сто тридцать четыре",
+        "audio": {
+          "east": "audio/hy/words/haryur-yeresunchors.mp3"
+        }
+      },
+      {
+        "text": "երեք հարյուր",
+        "ipa": "/jɛˈɾɛkʰ hɑɾˈjuɾ/",
+        "soundRu": "е-рэ́к һар-ю́р",
+        "en": "300",
+        "ru": "триста",
+        "audio": {
+          "east": "audio/hy/words/yereq-haryur.mp3"
+        }
+      },
+      {
+        "text": "երկու հազար քսանվեց",
+        "ipa": "/jɛɾˈku hɑˈzɑɾ kʰə.sɑnˈvɛt͡sʰ/",
+        "soundRu": "ер-ку́ һа-за́р кы-сан-вэ́ц",
+        "en": "2026",
+        "ru": "две тысячи двадцать шесть",
+        "audio": {
+          "east": "audio/hy/words/yerku-hazar-qsanvets.mp3"
+        }
+      },
+      {
+        "text": "հազար ինը հարյուր ութսունյոթ",
+        "ipa": "/hɑˈzɑɾ ˈi.nə hɑɾˈjuɾ utʰ.sunˈjɔtʰ/",
+        "soundRu": "һа-за́р и́-ны һар-ю́р ут-сун-йо́т",
+        "en": "1987",
+        "ru": "тысяча девятьсот восемьдесят семь",
+        "audio": {
+          "east": "audio/hy/words/hazar-iny-haryur-utsunyot.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-singular",
+    "title": "After a number: singular",
+    "rule": "После числа существительное остаётся в единственном числе: дословно «два книга», «пять минута». Множественное число ({{գրքեր|гыр-кэ́р|книги}}) после чисел не нужно.",
+    "examples": [
+      {
+        "text": "երկու գիրք",
+        "ipa": "/jɛɾˈku ɡiɾkʰ/",
+        "soundRu": "ер-ку́ гирк",
+        "en": "two books",
+        "ru": "две книги",
+        "audio": {
+          "east": "audio/hy/words/yerku-girq.mp3"
+        }
+      },
+      {
+        "text": "հինգ րոպե",
+        "ipa": "/hiŋɡ ɾɔˈpɛ/",
+        "soundRu": "һинг ро-пэ́",
+        "en": "five minutes",
+        "ru": "пять минут",
+        "audio": {
+          "east": "audio/hy/words/hing-rope.mp3"
+        }
+      },
+      {
+        "text": "երեք տոմս",
+        "ipa": "/jɛˈɾɛkʰ tɔms/",
+        "soundRu": "е-рэ́к томс",
+        "en": "three tickets",
+        "ru": "три билета",
+        "audio": {
+          "east": "audio/hy/words/yereq-toms.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-prices",
+    "pattern": "֏",
+    "title": "Prices: dram ֏",
+    "rule": "Деньги Армении — драм ({{դրամ|ды-ра́м|драм}}), знак ֏. Цены называют в целых драмах: копеек (лум) на практике нет. После числа {{դրամ|ды-ра́м|драм}} не меняется.",
+    "examples": [
+      {
+        "text": "հինգ հարյուր դրամ",
+        "ipa": "/hiŋɡ hɑɾˈjuɾ dəˈɾɑm/",
+        "soundRu": "һинг һар-ю́р ды-ра́м",
+        "en": "500 ֏",
+        "ru": "пятьсот драмов",
+        "audio": {
+          "east": "audio/hy/words/hing-haryur-dram.mp3"
+        }
+      },
+      {
+        "text": "հազար դրամ",
+        "ipa": "/hɑˈzɑɾ dəˈɾɑm/",
+        "soundRu": "һа-за́р ды-ра́м",
+        "en": "1000 ֏",
+        "ru": "тысяча драмов",
+        "audio": {
+          "east": "audio/hy/words/hazar-dram.mp3"
+        }
+      },
+      {
+        "text": "երկու հազար հինգ հարյուր դրամ",
+        "ipa": "/jɛɾˈku hɑˈzɑɾ hiŋɡ hɑɾˈjuɾ dəˈɾɑm/",
+        "soundRu": "ер-ку́ һа-за́р һинг һар-ю́р ды-ра́м",
+        "en": "2500 ֏",
+        "ru": "две тысячи пятьсот драмов",
+        "audio": {
+          "east": "audio/hy/words/yerku-hazar-hing-haryur-dram.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Проверить, что монеты-лумы действительно не в ходу."
+  },
+  {
+    "id": "rule-letters-as-numbers",
+    "title": "Letters as numbers",
+    "rule": "Раньше армянскими буквами записывали и числа: {{Ա|айб|1}}, {{Բ|бэн|2}} … {{Ժ|жэ|10}}, {{Ի|и-ни́|20}} … {{Ճ|чэ|100}} … {{Ռ|ра|1000}}. Число пишут от большего к меньшему и складывают. Так и сейчас нумеруют главы и пункты, а на старых надписях так пишут годы. Числовое значение каждой буквы есть на её карточке.",
+    "examples": [
+      {
+        "text": "ԺԲ",
+        "ipa": "/tɑs.nɛɾˈku/",
+        "soundRu": "тас-нэр-ку́",
+        "en": "12 = 10 + 2",
+        "ru": "двенадцать",
+        "say": "տասներկու",
+        "audio": {
+          "east": "audio/hy/words/letters-12.mp3"
+        }
+      },
+      {
+        "text": "ՌՋՁԷ",
+        "ipa": "/hɑˈzɑɾ ˈi.nə hɑɾˈjuɾ utʰ.sunˈjɔtʰ/",
+        "soundRu": "һа-за́р и́-ны һар-ю́р ут-сун-йо́т",
+        "en": "1987 = 1000 + 900 + 80 + 7",
+        "ru": "тысяча девятьсот восемьдесят семь",
+        "say": "հազար ինը հարյուր ութսունյոթ",
+        "audio": {
+          "east": "audio/hy/words/letters-1987.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  }
+]
