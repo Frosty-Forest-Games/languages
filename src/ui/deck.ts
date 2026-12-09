@@ -2,7 +2,7 @@
 import type { Card, Mode } from '../types';
 import { audioUrl } from '../data';
 import { getDeck, sectionCards } from '../decks';
-import { makeRound, quizTypesFor, type Question, type QuizEnv } from '../quiz';
+import { makeRound, quizOn, quizTypesFor, type Question, type QuizEnv } from '../quiz';
 import { newSeed, seededRandom, shuffle } from '../random';
 import { archiveCard, getDeckState, restoreCard, setDeckState, type DeckState } from '../storage';
 import { deckHash, deckParent, type Ctx, type Route } from './app';
@@ -45,10 +45,14 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
   const deckId = `${route.section}/${route.key}`;
   const runKey = `${lang}/${deckId}`;
   const state: DeckState = getDeckState(lang, deckId) ?? { mode: 'learn', shuffle: deck.shuffleDefault, seed: newSeed() };
+  if (!quizOn(ctx.config) && state.mode === 'quiz') state.mode = 'learn';
   if (route.quiz) {
-    // Opened from a "Quiz" shortcut: start a fresh round, and drop /quiz from the address.
-    state.mode = 'quiz';
-    quizRuns.delete(runKey);
+    // Opened from a "Quiz" shortcut: start a fresh round (if the language has quizzes), and drop
+    // /quiz from the address.
+    if (quizOn(ctx.config)) {
+      state.mode = 'quiz';
+      quizRuns.delete(runKey);
+    }
     history.replaceState(null, '', deckHash(lang, route.section, route.key));
   }
   const save = () => setDeckState(lang, deckId, state);
@@ -382,7 +386,9 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
       'div',
       { class: 'mode-bar' },
       h('div', { class: 'segmented', role: 'tablist' }, MODES.map((m) =>
-        h('button', { role: 'tab', 'aria-selected': String(state.mode === m.id), class: state.mode === m.id ? 'on' : '', onclick: () => setMode(m.id) }, m.label))),
+        m.id === 'quiz' && !quizOn(ctx.config)
+          ? h('button', { role: 'tab', 'aria-disabled': 'true', class: 'later', onclick: () => toast(`Quizzes for ${ctx.config.name} come later.`) }, m.label)
+          : h('button', { role: 'tab', 'aria-selected': String(state.mode === m.id), class: state.mode === m.id ? 'on' : '', onclick: () => setMode(m.id) }, m.label))),
       state.mode !== 'quiz' &&
         h('button', {
           class: `icon-btn ${state.shuffle ? 'on' : ''}`,
@@ -431,8 +437,8 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
   const variantsButton = ctx.config.variants?.length
     ? h('button', {
         class: 'icon-btn',
-        'aria-label': 'Choose Spanish variants',
-        onclick: () => sheet('Spanish variants', variantPicker(ctx.config), () => ctx.refresh()),
+        'aria-label': `Choose ${ctx.config.name} variants`,
+        onclick: () => sheet(`${ctx.config.name} variants`, variantPicker(ctx.config), () => ctx.refresh()),
       }, icon('globe', 22))
     : null;
 

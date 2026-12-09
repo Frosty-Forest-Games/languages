@@ -7,12 +7,13 @@ import '@fontsource/noto-serif-georgian/georgian-400.css';
 import './styles.css';
 
 import type { LangCode } from './types';
-import { LANG_ORDER, configs, loadLanguage } from './data';
+import { configs, loadLanguage, myLanguages } from './data';
 import { getGeneral, getLastRoute, setLastRoute } from './storage';
 import { makeCtx, parseHash, sectionHash, type Ctx, type Route } from './ui/app';
 import { archiveScreen } from './ui/archive';
 import { checkScreen } from './ui/check';
 import { reportedScreen } from './ui/reported';
+import { languagesScreen } from './ui/languages';
 import { deckScreen } from './ui/deck';
 import { h, sheet } from './ui/dom';
 import { groupScreen, menuScreen, sectionScreen, type Screen } from './ui/home';
@@ -67,20 +68,26 @@ darkQuery.addEventListener('change', () => applyTheme());
 
 // ---------- Shell ----------
 
+/** The language menu: the user's languages (Settings → My languages) as a grid, in their order. */
 function languageSheet(currentLang: LangCode): void {
+  const { active } = myLanguages();
+  // The open language stays in the menu even if it was just switched off.
+  const shown = active.includes(currentLang) ? active : [currentLang, ...active];
   const close = sheet(
     'Language',
-    h('div', { class: 'lang-list' }, LANG_ORDER.map((code) => {
-      const c = configs[code];
-      return h('button', {
-        class: `lang-option ${code === currentLang ? 'on' : ''}`,
-        onclick: () => {
-          close();
-          if (code !== currentLang) go(firstRoute(code));
-        },
-      }, flag(code, 40), h('span', { class: 'lang-names' }, h('strong', null, c.name), h('small', { lang: code }, c.nativeName)),
-        code === currentLang && h('span', { class: 'lang-check' }, icon('check', 20)));
-    })),
+    h('div', null,
+      h('div', { class: 'lang-grid' }, shown.map((code) => {
+        const c = configs[code];
+        return h('button', {
+          class: `lang-option ${code === currentLang ? 'on' : ''}`,
+          'aria-current': code === currentLang ? 'true' : undefined,
+          onclick: () => {
+            close();
+            if (code !== currentLang) go(firstRoute(code));
+          },
+        }, flag(code, 36), h('span', { class: 'lang-names' }, h('strong', null, c.name), h('small', { lang: code }, c.nativeName)));
+      })),
+      h('button', { class: 'btn lang-more', onclick: () => { close(); go(`#/${currentLang}/languages`); } }, 'My languages…')),
   );
 }
 
@@ -122,7 +129,7 @@ async function render(): Promise<void> {
   const route = parseHash(location.hash);
   if (!route) {
     const last = getLastRoute();
-    const fallback = last && parseHash(last) ? last : firstRoute('ka');
+    const fallback = last && parseHash(last) ? last : firstRoute(myLanguages().active[0]);
     history.replaceState(null, '', fallback);
     if (fallback === location.hash) return render();
     return;
@@ -142,7 +149,7 @@ async function render(): Promise<void> {
 
   const sameScreen = location.hash === lastHash;
   // Settings' back button: the last screen that wasn't Settings or one of its own pages (Cards to check, Reported audio).
-  const settingsBack = [...visited].reverse().find((x) => !/\/(settings|check|reported)$/.test(x)) ?? sectionHash(route.lang, config.sections[0].id);
+  const settingsBack = [...visited].reverse().find((x) => !/\/(settings|check|reported|languages)$/.test(x)) ?? sectionHash(route.lang, config.sections[0].id);
   const screen: Screen | null =
     route.name === 'section' ? sectionScreen(ctx, route.section)
     : route.name === 'group' ? groupScreen(ctx, route.section, route.group)
@@ -151,6 +158,7 @@ async function render(): Promise<void> {
     : route.name === 'archive' ? archiveScreen(ctx)
     : route.name === 'check' ? checkScreen(ctx, `#/${route.lang}/settings`)
     : route.name === 'reported' ? reportedScreen(ctx, `#/${route.lang}/settings`)
+    : route.name === 'languages' ? languagesScreen(ctx, `#/${route.lang}/settings`)
     : settingsScreen(ctx, sameScreen ? (current?.back ?? settingsBack) : settingsBack, () => applyTheme());
 
   if (!screen) {
@@ -175,7 +183,7 @@ async function render(): Promise<void> {
     else visited.push(location.hash);
   }
   lastHash = location.hash;
-  if (route.name !== 'settings' && route.name !== 'check' && route.name !== 'reported') setLastRoute(location.hash, route.lang);
+  if (!['settings', 'check', 'reported', 'languages'].includes(route.name)) setLastRoute(location.hash, route.lang);
   document.title = `${config.flag} ${config.name} · Flash cards`;
   screen.mounted?.();
 }

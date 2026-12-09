@@ -1,8 +1,9 @@
 // Settings: general ones (all languages) and the current language's own.
 import type { LangConfig } from '../types';
-import { QUIZ_TYPES, quizTypesFor } from '../quiz';
+import { QUIZ_TYPES, quizOn, quizTypesFor } from '../quiz';
 import { getGeneral, getLangSettings, getReports, getVariants, setGeneral, setLangSettings, type GeneralSettings } from '../storage';
 import type { Ctx } from './app';
+import { myLanguages } from '../data';
 import { buzz, h, toast, type Child } from './dom';
 import { flag } from './icons';
 import type { Screen } from './home';
@@ -26,7 +27,7 @@ function row(label: string, control: HTMLElement, hint?: string): HTMLElement {
   return h('div', { class: 'setting' }, h('div', { class: 'setting-label' }, label, hint && h('small', null, hint)), control);
 }
 
-/** Spanish: pick the variants to show and the main one. Saves on every change. */
+/** Languages with regional variants: pick the variants to show and the main one. Saves on every change. */
 export function variantPicker(config: LangConfig, onChange?: () => void): HTMLElement {
   const el = h('div', { class: 'variant-picker' });
   const variants = config.variants ?? [];
@@ -89,6 +90,9 @@ export function settingsScreen(ctx: Ctx, back: string, applyTheme: () => void): 
     'div',
     { class: 'settings' },
     h('h2', { class: 'section-title' }, 'All languages'),
+    group(h('button', { class: 'setting link-row', onclick: () => ctx.go(`#/${config.code}/languages`) },
+      h('div', { class: 'setting-label' }, 'My languages', h('small', null, `${myLanguages().active.length} of ${myLanguages().all.length} in the language menu. Choose them and their order.`)),
+      h('span', { class: 'chev', 'aria-hidden': 'true' }, '›'))),
     group(
       row('Theme', segmented([{ value: 'auto', label: 'Auto' }, { value: 'light', label: 'Light' }, { value: 'dark', label: 'Dark' }], g.theme, (v) => { setG({ theme: v }); applyTheme(); })),
       toggle('Play audio automatically', g.autoplay, (v) => setG({ autoplay: v }), 'Plays the card as it appears in Learn mode, and after Reveal or an answer.'),
@@ -99,8 +103,8 @@ export function settingsScreen(ctx: Ctx, back: string, applyTheme: () => void): 
     accents.length > 1 &&
       group(row('Accent for audio', segmented(accents.map((a) => ({ value: a, label: a.toUpperCase() })), ls.accent ?? accents[0], (v) => setLangSettings(config.code, { accent: v })))),
     config.variants?.length && [h('h3', { class: 'group-title' }, 'Regional variants'), group(variantPicker(config))],
-    h('h3', { class: 'group-title' }, 'Quiz question types'),
-    group(
+    quizOn(config) && h('h3', { class: 'group-title' }, 'Quiz question types'),
+    quizOn(config) && group(
       types.map((t) =>
         toggle(QUIZ_TYPES[t].label, !ls.quizOff.includes(t), (on) => {
           const off = new Set(getLangSettings(config.code).quizOff);

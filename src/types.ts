@@ -84,6 +84,11 @@ export interface LangConfig {
   audioStandard?: string;
   /** Variants whose voice passed the voice test: they get their own files where they say a word differently. */
   audioVariants?: string[];
+  /**
+   * false: Quiz mode isn't built for this language yet (all quiz work comes last, see the plan §10).
+   * The Quiz button is greyed out and the Quiz shortcuts are hidden.
+   */
+  quiz?: boolean;
 }
 
 // ---------- Cards (data/<lang>/<section>/*.json, each file is an array of cards) ----------

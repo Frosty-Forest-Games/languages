@@ -39,6 +39,22 @@ export function setGeneral(patch: Partial<GeneralSettings>): void {
   write('settings', { ...getGeneral(), ...patch });
 }
 
+// ---------- My languages (Settings → My languages) ----------
+
+/** The user's own order of the languages, and the ones switched off (hidden from the language menu). */
+export interface LangChoice {
+  order: LangCode[];
+  off: LangCode[];
+}
+
+export function getLangChoice(): LangChoice {
+  return read<LangChoice>('languages', { order: [], off: [] });
+}
+
+export function setLangChoice(choice: LangChoice): void {
+  write('languages', choice);
+}
+
 // ---------- Per-language settings ----------
 
 export interface VariantChoice {
@@ -51,7 +67,7 @@ export interface LangSettings {
   quizOff: string[];
   /** English: accent for audio (uk, us, au, ie…). */
   accent?: string;
-  /** Spanish: which variants to show, and the main one. */
+  /** Languages with regional variants: which variants to show, and the main one. */
   variants?: VariantChoice;
 }
 
@@ -63,7 +79,7 @@ export function setLangSettings(code: LangCode, patch: Partial<LangSettings>): v
   write(`${code}.settings`, { ...getLangSettings(code), ...patch });
 }
 
-/** The Spanish variant choice, always valid: 1–6 known variants, and main is one of them. */
+/** The variant choice, always valid: at least one known variant, and main is one of them. */
 export function getVariants(config: LangConfig): VariantChoice | null {
   if (!config.variants?.length) return null;
   const known = config.variants.map((v) => v.code);

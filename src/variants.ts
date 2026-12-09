@@ -1,5 +1,6 @@
-// Spanish regional variants: one card = one concept, with per-variant text and pronunciation.
-// For other languages these helpers just return the card's own fields.
+// Regional variants (Spanish now; later Portuguese, Dutch, Armenian): one card = one concept, with
+// per-variant text and pronunciation, set up in the language's config. For languages without variants
+// these helpers just return the card's own fields.
 import type { ReadingExample, WordCard, WordFields } from './types';
 import type { VariantChoice } from './storage';
 

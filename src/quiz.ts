@@ -42,6 +42,9 @@ export const QUIZ_TYPES: Record<QuizType, { label: string; kind: Card['kind']; v
   'diagram-part': { label: 'Diagram: highlighted part → pick its name', kind: 'english' },
 };
 
+/** Whether a language has Quiz mode yet (config "quiz": false = it comes later). */
+export const quizOn = (config: LangConfig): boolean => config.quiz !== false;
+
 /** The question types that make sense for a language (shown in Settings). */
 export function quizTypesFor(config: LangConfig): QuizType[] {
   const kinds = new Set<Card['kind']>();

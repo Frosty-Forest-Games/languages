@@ -5,6 +5,7 @@ import { categoryCards, getMenu, learnFirstCards, sectionCards, wordOfTheDay } f
 import { deckHash, groupHash, menuHash, sectionHash, type Ctx } from './app';
 import { cardSummary } from './cards';
 import { h, toast, type Child } from './dom';
+import { quizOn } from '../quiz';
 import { icon, type IconName } from './icons';
 
 export interface Screen {
@@ -31,7 +32,8 @@ function counts(ctx: Ctx, cards: Card[]): { active: number; archived: number } {
 
 const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
 
-function quizButton(ctx: Ctx, href: string, cls: string, label = true): HTMLElement {
+function quizButton(ctx: Ctx, href: string, cls: string, label = true): HTMLElement | null {
+  if (!quizOn(ctx.config)) return null;
   return h('button', { class: cls, 'aria-label': 'Start a quiz', onclick: (e: Event) => { e.stopPropagation(); ctx.go(href); } }, icon('quiz', 16), label && h('span', null, 'Quiz'));
 }
 

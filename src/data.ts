@@ -2,7 +2,7 @@
 import type { Card, CategoryDef, LangCode, LangConfig, SectionConfig, SectionId } from './types';
 import sharedCategories from '../data/_shared/categories.json';
 import { PRACTICE_DECK, practiceCards, type NumberParts } from './numbers';
-import { getGeneral, getLangSettings } from './storage';
+import { getGeneral, getLangChoice, getLangSettings } from './storage';
 import { loadDiagrams } from './diagrams';
 
 // Configs are small and needed at start-up (language switcher), so they load right away.
@@ -139,4 +139,16 @@ export function audioSource(path: string | undefined): string | undefined {
   tries.push(file);
   const found = tries.find((t) => audioFiles[t]);
   return found?.slice(3);
+}
+
+/**
+ * The languages in the user's order (Settings → My languages), and which are switched on. A language
+ * the user hasn't placed yet (one added in an update) comes at the end, switched on. At least one
+ * language is always on.
+ */
+export function myLanguages(): { all: LangCode[]; active: LangCode[] } {
+  const { order, off } = getLangChoice();
+  const all = [...order.filter((c) => LANG_ORDER.includes(c)), ...LANG_ORDER.filter((c) => !order.includes(c))];
+  const active = all.filter((c) => !off.includes(c));
+  return { all, active: active.length ? active : [all[0]] };
 }

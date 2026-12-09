@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { LANG_ORDER, configs, loadLanguage, mergeCategories } from './data';
+import { LANG_ORDER, configs, loadLanguage, mergeCategories, myLanguages } from './data';
 import { getDeck, getMenu, learnFirstCards } from './decks';
 import { formsOf, glyphFor, letterForms } from './georgian';
 import { buildNumber, buildPrice, formula, frenchFormula, pluralForm, practiceCards, stressRu, type NumberParts } from './numbers';
@@ -7,7 +7,7 @@ import kaNumberParts from '../data/ka/number-parts.json';
 import plNumberParts from '../data/pl/number-parts.json';
 import frNumberParts from '../data/fr/number-parts.json';
 import esNumberParts from '../data/es/number-parts.json';
-import { makeQuestion, makeRound, quizTypesFor, type QuizEnv } from './quiz';
+import { makeQuestion, makeRound, quizOn, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
 import { cardLines, noteText, reportText, reviewText } from './review';
@@ -412,5 +412,37 @@ describe('one standard voice (docs/05b-spanish-audio.md)', () => {
     expect(t).toBe('🇪🇸 Spanish: 1 recordings reported as wrong\n\naudio/es/words/cerveza.es.male.mp3 · “la cerveza” (card cerveza, 2026-12-09)\n');
     // The audio script finds the paths in a pasted list like this one.
     expect(t.match(/audio\/[^\s"“”·,]+?\.mp3/g)).toEqual(['audio/es/words/cerveza.es.male.mp3']);
+  });
+});
+
+describe('My languages', () => {
+  const store = new Map<string, string>();
+  const ls = { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v) };
+  const withStorage = (value: unknown, fn: () => void) => {
+    const old = (globalThis as { localStorage?: unknown }).localStorage;
+    (globalThis as { localStorage?: unknown }).localStorage = ls;
+    store.clear();
+    if (value) store.set('cards.languages', JSON.stringify(value));
+    try { fn(); } finally { (globalThis as { localStorage?: unknown }).localStorage = old; }
+  };
+
+  it('starts with every language on, in the default order', () => {
+    withStorage(null, () => expect(myLanguages()).toEqual({ all: LANG_ORDER, active: LANG_ORDER }));
+  });
+
+  it('keeps the user order, adds new languages at the end (switched on) and never ends up empty', () => {
+    withStorage({ order: ['es', 'ka'], off: ['ka'] }, () => {
+      const { all, active } = myLanguages();
+      expect(all.slice(0, 2)).toEqual(['es', 'ka']);
+      expect(all).toHaveLength(LANG_ORDER.length);
+      expect(active).not.toContain('ka');
+      expect(active).toContain('pl');
+    });
+    withStorage({ order: [], off: [...LANG_ORDER] }, () => expect(myLanguages().active).toEqual([LANG_ORDER[0]]));
+  });
+
+  it('a language can have Quiz switched off (quizzes come last)', () => {
+    expect(quizOn(configs.ka)).toBe(true);
+    expect(quizOn({ ...configs.ka, quiz: false })).toBe(false);
   });
 });

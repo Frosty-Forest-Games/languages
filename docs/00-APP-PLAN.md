@@ -90,8 +90,14 @@ Bottom tab bar (changes per language):
 ### Language picker (many languages)
 - **Settings → My languages:** a list of all languages with on/off switches and drag-to-reorder.
   Only active languages appear in the switcher, so the user studying 3 languages sees just 3.
-- The switcher opens as a compact sheet: a flag + name grid, with active languages first.
+- The switcher opens as a compact sheet: a flag + name grid of the active languages in the user's
+  order, and a "My languages…" button at the bottom for the rest.
 - Each language's data and audio load only when that language is opened.
+- **Built in Phase 11:** `#/xx/languages`, reached from Settings and from the language menu. Each row
+  has a ⠿ handle (drag it, or use the arrow keys on it) and a switch. Saved on the device as
+  `cards.languages` = `{ order, off }`. A language the user hasn't placed yet (one added in an update)
+  comes last and is switched on, so new languages show up. At least one language stays on; the open
+  language stays in the menu even if it was just switched off.
 
 ### Words / Phrases tab layout (Georgian, Polish, French)
 
@@ -439,8 +445,9 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   (§8), 5,046 regional files removed, the "Which variant is this?" quizzes off, the richer audio
   manifest, 🚩 Report audio and Settings → Reported audio. The voice test and variant audio (05b
   Phases B–D) are for later.
-- [ ] **Phase 11: Many languages:** the variant system made generic (§12; Spanish already works this
-  way) and Settings → **My languages** (§3).
+- [x] **Phase 11: Many languages:** Settings → **My languages** and the new language menu (§3); the
+  variant system checked to be generic (§12); a per-language **`"quiz": false`** switch that greys out
+  Quiz (new languages start with it, since all quiz work comes last).
 - [ ] **Phase 12+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, then 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13), then
@@ -505,8 +512,14 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
   no audio, and no Archive button. A new seed (shuffle, "New numbers", a new quiz round) gives new
   numbers. `npm run check-data` checks that every number card and rule example says the number
   exactly as the builder does, so the two can't drift apart. Number cards show the digits as `en`.
-- **Settings:** theme, audio autoplay, voice and quiz round length apply to all languages. Quiz
-  question types, the English accent and the Spanish variants are saved per language.
+- **Settings:** theme, audio autoplay, voice, quiz round length and My languages apply to all
+  languages. Quiz question types, the English accent and the variants are saved per language.
+- **`"quiz": false`** in a language's config (Phase 11): the Quiz button is greyed out ("Quizzes for
+  … come later"), the Quiz shortcuts on tiles are hidden, and Settings has no quiz section. Every new
+  language starts with it until the Quiz add-ons (§10).
+- **A new language needs** (Phase 12+): its code in `LangCode` (`src/types.ts`) and `LANG_ORDER`
+  (`src/data.ts`), a round flag in `src/ui/icons.ts`, `data/<code>/config.json`, its fonts if it has
+  its own alphabet, and a number builder in `src/numbers.ts` for Number practice.
 - **Diagrams** (decided in Phase 10): each part a card can show has `data-part="…"` in the SVG
   (classes: `zone` = a highlight area with no outline, `line` = an outline only, `dot`, `dashed` = a
   hidden part such as the tang). A card's `"diagram": { "deck": "knife", "highlight": "tang" }` shows
@@ -547,6 +560,9 @@ language can use it from its config:
 - The same data format (shared core + `variants` overrides + `onlyIn`), the same comparison block
   on the card (the extra quiz types come with the Quiz add-ons, §10)
 - Languages without variants just skip all of this
+- **Checked in Phase 11:** the code only uses the config (`variants`, `defaultVariants`,
+  `audioStandard`, `audioVariants`); nothing is tied to Spanish except the Spanish number builder.
+  A new language with variants needs only its config and data.
 
 ## 13. 🔗 Sister languages (Swedish, Norwegian, Danish)
 
