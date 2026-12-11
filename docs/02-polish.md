@@ -258,3 +258,32 @@ Built on the shared verb system (master plan §16). Decisions:
   south (= południe, already the "noon" card, which now says both), forgive me and sorry (both
   przepraszam), good morning (Poles say dzień dobry), not (nie), like (jak), while, lane, block (of a
   building), trying on, calling a taxi.
+
+## 8. Fill-in Session C (Dec 2026)
+
+- **406 new cards, all `"verified": false`, with audio:** verbs 23 (with 📖 Forms tables), home and
+  bills 31, household 33, bank 22, offices and documents 27 (light), places 11, health 20,
+  emergencies 9, body 28, people 21, feelings 15, culture 21, clothes 21, weather 26, animals 28,
+  work and study 25, phone and tech 19, time 12, food 11, colors 1, Learn First needs 2
+  (proszę poczekać, proszę mi pomóc).
+- **New word files:** `home-bills.json`, `household.json`, `bank.json`, `documents.json`, `places.json`,
+  `health.json`, `emergencies.json`, `body.json`, `people.json`, `feelings.json`, `culture.json`,
+  `clothes.json`, `weather.json`, `animals.json`, `work.json`, `tech.json`.
+- **New categories** in the config: 🔑 Home and bills, 🏦 Bank, 🏛 Offices and documents.
+- **Verbs:** find, sit, stand, call, ask, answer, learn (uczyć się), sell, bring, begin, finish, cook,
+  wash, put on, forget, remember, think, listen, watch, play, return, send, arrive. Same table format as
+  Session A (§6).
+- **Localized, not translated:** BLIK, przelew, bez przewalutowania (pay in złoty at a card terminal),
+  zbliżeniowo, the cash-machine buttons (włóż kartę, zatwierdź, anuluj); czynsz, wspólnota mieszkaniowa,
+  domofon; numerek (the queue ticket), zameldowanie, dowód osobisty; przychodnia, SOR (A&E), apteka
+  dyżurna (the late-night pharmacy); paczkomat; Wigilia, opłatek, Wszystkich Świętych, imieniny,
+  Tłusty Czwartek, śmigus-dyngus, pisanki, majówka, Święto Niepodległości, andrzejki, Mikołajki, Chopin;
+  żubr, bocian.
+- **Offices are light** (about 25 cards, as planned): no residence permit, notary, apostille, state fee,
+  decision, approved, refusal, extension, marital status, tax office, father's name or personal number.
+  Add them later if the owner needs them.
+- **Doubts noted in the data:** czynsz (whether bills are included varies by flat).
+- **Skipped on purpose:** stray dog and son-or-daughter (Georgian-specific), "in the morning" (rano
+  covers it), midnight (the północ card), "yet", and the verbs give-me, to-say (mówić / powiedzieć
+  covers it), run, walk, leave, sign: they come with the phrases in Session D. The remaining bank,
+  culture and emergencies gaps are phrases, also for Session D.

@@ -532,7 +532,10 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   Details: `02-polish.md` §6. **🇵🇱 Polish Session B:** the existing Polish cards linked to their
   concepts, Learn First completed, and ~280 new cards (Describing and Connecting words, City, Shopping,
   Supermarket and labels, Restaurant with "Reading a Polish menu", Transport, Read it in the wild,
-  International words, Small talk phrases), localized to Poland, with audio. Details: `02-polish.md` §7.
+  International words, Small talk phrases), localized to Poland, with audio. Details: `02-polish.md` §7. **🇵🇱 Polish
+  Session C:** 406 more cards (23 verbs, Home and bills, Household, Bank, Offices (light), Places,
+  Health, Emergencies, Body, People, Feelings, Culture, Clothes, Weather, Animals, Work, Tech, and the
+  gaps in Time and Food), localized to Poland, with audio. Details: `02-polish.md` §8.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.
