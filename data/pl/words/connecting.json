@@ -1,0 +1,306 @@
+[
+  {
+    "id": "bo",
+    "concept": "because",
+    "text": "bo",
+    "en": "Because",
+    "ru": "Потому что",
+    "ipa": "/bɔ/",
+    "soundEn": "boh",
+    "soundRu": "бо",
+    "context": "Разговорное. Книжнее: {{ponieważ|по-нье́-ваш|поскольку, так как}}. {{Nie idę, bo pada|нье и́-дэ бо па́-да|не иду, потому что идёт дождь}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/bo.mp3",
+    "verified": false
+  },
+  {
+    "id": "dlatego",
+    "concept": "so",
+    "text": "dlatego",
+    "en": "So, that is why",
+    "ru": "Поэтому",
+    "ipa": "/dlaˈtɛɡɔ/",
+    "soundEn": "dlah-TEH-goh",
+    "soundRu": "дла-тэ́-го",
+    "context": "{{Dlatego że…|дла-тэ́-го жэ|потому что…}} — тоже «потому что».",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/dlatego.mp3",
+    "verified": false
+  },
+  {
+    "id": "wiec",
+    "text": "więc",
+    "en": "So, therefore",
+    "ru": "Итак, значит, так что",
+    "ipa": "/vjɛnt͡s/",
+    "soundEn": "vyents",
+    "soundRu": "вьенц",
+    "context": "{{No więc…|но вьенц|ну так вот…}} — так часто начинают рассказ.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/wiec.mp3",
+    "verified": false
+  },
+  {
+    "id": "jesli",
+    "concept": "if",
+    "text": "jeśli",
+    "en": "If",
+    "ru": "Если",
+    "ipa": "/ˈjɛɕli/",
+    "soundEn": "YEH-shlee",
+    "soundRu": "е́-сьли",
+    "context": "То же самое: {{jeżeli|е-жэ́-ли|если}}. «Если бы» — {{gdyby|гды́-бы|если бы}}. «Ли» в вопросе — {{czy|чы|ли}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/jesli.mp3",
+    "verified": false
+  },
+  {
+    "id": "ze",
+    "concept": "that",
+    "text": "że",
+    "en": "That (I know that…)",
+    "ru": "Что (союз)",
+    "ipa": "/ʐɛ/",
+    "soundEn": "zheh",
+    "soundRu": "жэ",
+    "context": "{{Wiem, że…|вьем жэ|я знаю, что…}} Не путать с {{co|цо|что (вопрос)}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/ze.mp3",
+    "verified": false
+  },
+  {
+    "id": "zeby",
+    "text": "żeby",
+    "en": "So that, in order to",
+    "ru": "Чтобы",
+    "ipa": "/ˈʐɛbɨ/",
+    "soundEn": "ZHEH-bih",
+    "soundRu": "жэ́-бы",
+    "context": "{{Przyszedłem, żeby pomóc|пшы-шэ́-ду̯эм жэ́-бы по́-муц|я пришёл, чтобы помочь}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/zeby.mp3",
+    "verified": false
+  },
+  {
+    "id": "czyli",
+    "text": "czyli",
+    "en": "That is, so",
+    "ru": "То есть, значит",
+    "ipa": "/ˈt͡ʂɨli/",
+    "soundEn": "CHIH-lee",
+    "soundRu": "чы́-ли",
+    "context": "{{Czyli jutro?|чы́-ли ю́-тро|значит, завтра?}} — уточнение в разговоре.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/czyli.mp3",
+    "verified": false
+  },
+  {
+    "id": "ja-tez",
+    "concept": "me-too",
+    "text": "ja też",
+    "en": "Me too",
+    "ru": "Я тоже",
+    "ipa": "/ja tɛʂ/",
+    "soundEn": "yah tesh",
+    "soundRu": "я тэш",
+    "context": "«Я тоже нет» — {{ja też nie|я тэш нье|я тоже нет}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/ja-tez.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeszcze-nie",
+    "concept": "not-yet",
+    "text": "jeszcze nie",
+    "en": "Not yet",
+    "ru": "Ещё нет",
+    "ipa": "/ˈjɛʂt͡ʂɛ ɲɛ/",
+    "soundEn": "YESH-cheh nyeh",
+    "soundRu": "е́ш-чэ нье",
+    "context": "Ответ на {{Już?|юш|уже?}} — {{Jeszcze nie|е́ш-чэ нье|ещё нет}}.",
+    "categories": [
+      "connecting",
+      "time-words"
+    ],
+    "audio": "audio/pl/words/jeszcze-nie.mp3",
+    "verified": false
+  },
+  {
+    "id": "moze",
+    "concept": "maybe",
+    "text": "może",
+    "en": "Maybe",
+    "ru": "Может быть",
+    "ipa": "/ˈmɔʐɛ/",
+    "soundEn": "MOH-zheh",
+    "soundRu": "мо́-жэ",
+    "context": "Также «может» (он, она): {{On może|он мо́-жэ|он может}}. {{Może jutro|мо́-жэ ю́-тро|может, завтра}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/moze.mp3",
+    "verified": false
+  },
+  {
+    "id": "chyba",
+    "concept": "probably",
+    "text": "chyba",
+    "en": "Probably, I think",
+    "ru": "Наверное, кажется",
+    "ipa": "/ˈxɨba/",
+    "soundEn": "KHIH-bah",
+    "soundRu": "хы́-ба",
+    "context": "Очень частое слово: {{Chyba tak|хы́-ба так|кажется, да}}, {{Chyba nie|хы́-ба нье|вряд ли}}. «Наверняка» — {{na pewno|на пэ́в-но|точно, наверняка}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/chyba.mp3",
+    "verified": false
+  },
+  {
+    "id": "oczywiscie",
+    "concept": "of-course",
+    "text": "oczywiście",
+    "en": "Of course",
+    "ru": "Конечно",
+    "ipa": "/ɔt͡ʂɨˈviɕt͡ɕɛ/",
+    "soundEn": "oh-chih-VEESH-cheh",
+    "soundRu": "о-чы-ви́сь-че",
+    "context": "Короче, в разговоре: {{jasne|я́с-нэ|конечно, ясно}}, {{pewnie|пэ́в-нье|конечно}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/oczywiscie.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-przyklad",
+    "concept": "for-example",
+    "text": "na przykład",
+    "en": "For example",
+    "ru": "Например",
+    "ipa": "/na ˈpʂɨkwat/",
+    "soundEn": "nah PSHIH-kwaht",
+    "soundRu": "на пшы́-ку̯ат",
+    "context": "На письме — сокращение {{np.|на пшы́-ку̯ат|например}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/na-przyklad.mp3",
+    "verified": false
+  },
+  {
+    "id": "potem",
+    "concept": "after",
+    "text": "potem",
+    "en": "Afterwards, then",
+    "ru": "Потом",
+    "ipa": "/ˈpɔtɛm/",
+    "soundEn": "POH-tem",
+    "soundRu": "по́-тэм",
+    "context": "«После» (предлог) — {{po|по|после}}: {{po obiedzie|по о-бье́-дже|после обеда}}.",
+    "categories": [
+      "connecting",
+      "time-words"
+    ],
+    "audio": "audio/pl/words/potem.mp3",
+    "verified": false
+  },
+  {
+    "id": "najpierw",
+    "text": "najpierw",
+    "en": "First (of all)",
+    "ru": "Сначала",
+    "ipa": "/ˈnajpjɛrf/",
+    "soundEn": "NAI-pyerf",
+    "soundRu": "на́й-пьерф",
+    "context": "{{Najpierw… potem…|на́й-пьерф по́-тэм|сначала… потом…}}",
+    "categories": [
+      "connecting",
+      "time-words"
+    ],
+    "audio": "audio/pl/words/najpierw.mp3",
+    "verified": false
+  },
+  {
+    "id": "chociaz",
+    "concept": "although",
+    "text": "chociaż",
+    "en": "Although",
+    "ru": "Хотя",
+    "ipa": "/ˈxɔt͡ɕaʂ/",
+    "soundEn": "KHOH-chahsh",
+    "soundRu": "хо́-чаш",
+    "context": "Короче: {{choć|хочь|хотя}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/chociaz.mp3",
+    "verified": false
+  },
+  {
+    "id": "prawie",
+    "concept": "almost",
+    "text": "prawie",
+    "en": "Almost",
+    "ru": "Почти",
+    "ipa": "/ˈpravjɛ/",
+    "soundEn": "PRAH-vyeh",
+    "soundRu": "пра́-вье",
+    "context": "{{prawie nic|пра́-вье ниц|почти ничего}}. Не путать с {{prawda|пра́в-да|правда}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/prawie.mp3",
+    "verified": false
+  },
+  {
+    "id": "dokladnie",
+    "concept": "exactly",
+    "text": "dokładnie",
+    "en": "Exactly",
+    "ru": "Точно, именно",
+    "ipa": "/dɔˈkwadɲɛ/",
+    "soundEn": "doh-KWAHD-nyeh",
+    "soundRu": "до-ку̯а́д-нье",
+    "context": "Частый ответ-согласие: {{Dokładnie!|до-ку̯а́д-нье|именно!, точно!}} Также {{właśnie|ву̯а́сь-нье|именно, как раз}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/pl/words/dokladnie.mp3",
+    "verified": false
+  },
+  {
+    "id": "miedzy",
+    "concept": "between",
+    "text": "między",
+    "en": "Between",
+    "ru": "Между",
+    "ipa": "/ˈmjɛnd͡zɨ/",
+    "soundEn": "MYEN-dzih",
+    "soundRu": "мье́н-дзы",
+    "context": "{{między domem a pracą|мье́н-дзы до́-мэм а пра́-цон|между домом и работой}}.",
+    "categories": [
+      "connecting",
+      "city"
+    ],
+    "audio": "audio/pl/words/miedzy.mp3",
+    "verified": false
+  }
+]

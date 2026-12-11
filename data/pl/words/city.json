@@ -1,0 +1,174 @@
+[
+  {
+    "id": "rzeka",
+    "concept": "river",
+    "text": "rzeka",
+    "gender": "f",
+    "en": "River",
+    "ru": "Река",
+    "ipa": "/ˈʐɛka/",
+    "soundEn": "ZHEH-kah",
+    "soundRu": "жэ́-ка",
+    "context": "Главная река Польши — {{Wisła|ви́-су̯а|Висла}}: на ней Варшава и Краков.",
+    "categories": [
+      "city",
+      "weather"
+    ],
+    "audio": "audio/pl/words/rzeka.mp3",
+    "verified": false
+  },
+  {
+    "id": "swiatla",
+    "concept": "traffic-light",
+    "text": "światła",
+    "en": "Traffic lights",
+    "ru": "Светофор",
+    "ipa": "/ˈɕfjatwa/",
+    "soundEn": "SHFYAH-twah",
+    "soundRu": "сьфья́-ту̯а",
+    "context": "Множественное число от {{światło|сьфья́-ту̯о|свет}}: {{na światłach|на сьфья́-ту̯ах|на светофоре}}. Официально — {{sygnalizacja świetlna|сыг-на-ли-за́-цья сьфье́т-лна|светофор}}.",
+    "categories": [
+      "city",
+      "transport"
+    ],
+    "audio": "audio/pl/words/swiatla.mp3",
+    "verified": false
+  },
+  {
+    "id": "polnoc",
+    "concept": "north",
+    "text": "północ",
+    "gender": "f",
+    "en": "North; midnight",
+    "ru": "Север; полночь",
+    "ipa": "/ˈpuwnɔt͡s/",
+    "soundEn": "POOW-nohts",
+    "soundRu": "пу́у̯-ноц",
+    "context": "Два значения: {{na północ|на пу́у̯-ноц|на север}} и {{o północy|о пуу̯-но́-цы|в полночь}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/pl/words/polnoc.mp3",
+    "verified": false
+  },
+  {
+    "id": "wschod",
+    "concept": "east",
+    "text": "wschód",
+    "gender": "m",
+    "en": "East; sunrise",
+    "ru": "Восток; восход",
+    "ipa": "/fsxut/",
+    "soundEn": "fskhoot",
+    "soundRu": "фсхут",
+    "context": "{{na wschód|на фсхут|на восток}}, {{wschód słońca|фсхут су̯о́нь-ца|восход солнца}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/pl/words/wschod.mp3",
+    "verified": false
+  },
+  {
+    "id": "zachod",
+    "concept": "west",
+    "text": "zachód",
+    "gender": "m",
+    "en": "West; sunset",
+    "ru": "Запад; закат",
+    "ipa": "/ˈzaxut/",
+    "soundEn": "ZAH-khoot",
+    "soundRu": "за́-хут",
+    "context": "{{na zachód|на за́-хут|на запад}}, {{zachód słońca|за́-хут су̯о́нь-ца|закат}}. Юг — {{południe|по-у̯у́д-нье|юг; полдень}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/pl/words/zachod.mp3",
+    "verified": false
+  },
+  {
+    "id": "mapa",
+    "concept": "map",
+    "text": "mapa",
+    "gender": "f",
+    "en": "Map",
+    "ru": "Карта (местности)",
+    "ipa": "/ˈmapa/",
+    "soundEn": "MAH-pah",
+    "soundRu": "ма́-па",
+    "context": "Не путать: {{karta|ка́р-та|карточка, банковская карта}} — это не карта местности.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/pl/words/mapa.mp3",
+    "verified": false
+  },
+  {
+    "id": "stare-miasto",
+    "concept": "old-town",
+    "text": "Stare Miasto",
+    "gender": "n",
+    "en": "Old Town",
+    "ru": "Старый город",
+    "ipa": "/ˈstarɛ ˈmjastɔ/",
+    "soundEn": "STAH-reh MYAHS-toh",
+    "soundRu": "ста́-рэ мья́с-то",
+    "context": "Исторический центр Варшавы, Кракова, Гданьска… Его главная площадь — {{Rynek|ры́-нэк|рыночная площадь}}.",
+    "categories": [
+      "city",
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/stare-miasto.mp3",
+    "verified": false
+  },
+  {
+    "id": "miasto",
+    "concept": "city",
+    "text": "miasto",
+    "gender": "n",
+    "en": "City, town",
+    "ru": "Город",
+    "ipa": "/ˈmjastɔ/",
+    "soundEn": "MYAHS-toh",
+    "soundRu": "мья́с-то",
+    "context": "{{w mieście|вмье́сь-че|в городе}}. Ловушка: «место» по-польски — {{miejsce|мье́й-сцэ|место}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/pl/words/miasto.mp3",
+    "verified": false
+  },
+  {
+    "id": "wies",
+    "concept": "village",
+    "text": "wieś",
+    "gender": "f",
+    "en": "Village; countryside",
+    "ru": "Деревня, село",
+    "ipa": "/vjɛɕ/",
+    "soundEn": "vyesh",
+    "soundRu": "вьесь",
+    "context": "{{na wsi|на фси|в деревне}}, {{na wieś|на вьесь|в деревню}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/pl/words/wies.mp3",
+    "verified": false
+  },
+  {
+    "id": "rog",
+    "concept": "corner",
+    "text": "róg",
+    "gender": "m",
+    "en": "Corner",
+    "ru": "Угол",
+    "ipa": "/ruk/",
+    "soundEn": "rook",
+    "soundRu": "рук",
+    "context": "{{na rogu|на ро́-гу|на углу}}, {{za rogiem|за ро́-гьем|за углом}}. Также «рог».",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/pl/words/rog.mp3",
+    "verified": false
+  }
+]

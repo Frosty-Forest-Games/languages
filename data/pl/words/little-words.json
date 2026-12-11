@@ -1,6 +1,7 @@
 [
   {
     "id": "gdzie",
+    "concept": "where",
     "text": "gdzie",
     "en": "Where",
     "ru": "Где",
@@ -20,6 +21,7 @@
   },
   {
     "id": "ile",
+    "concept": "how-much",
     "text": "ile",
     "en": "How much / How many",
     "ru": "Сколько",
@@ -39,6 +41,7 @@
   },
   {
     "id": "co",
+    "concept": "what",
     "text": "co",
     "en": "What",
     "ru": "Что",
@@ -58,6 +61,7 @@
   },
   {
     "id": "kiedy",
+    "concept": "when-little-words",
     "text": "kiedy",
     "en": "When",
     "ru": "Когда",
@@ -77,6 +81,7 @@
   },
   {
     "id": "kto",
+    "concept": "who",
     "text": "kto",
     "en": "Who",
     "ru": "Кто",
@@ -95,6 +100,7 @@
   },
   {
     "id": "jak",
+    "concept": "how",
     "text": "jak",
     "en": "How",
     "ru": "Как",
@@ -114,6 +120,7 @@
   },
   {
     "id": "dlaczego",
+    "concept": "why",
     "text": "dlaczego",
     "en": "Why",
     "ru": "Почему",
@@ -132,6 +139,7 @@
   },
   {
     "id": "ktory",
+    "concept": "which-little-words",
     "text": "który",
     "en": "Which",
     "ru": "Который, какой",
@@ -151,6 +159,7 @@
   },
   {
     "id": "to",
+    "concept": "this",
     "text": "to",
     "en": "This / It",
     "ru": "Это",
@@ -189,6 +198,7 @@
   },
   {
     "id": "ja",
+    "concept": "i",
     "text": "ja",
     "en": "I",
     "ru": "Я",
@@ -207,6 +217,7 @@
   },
   {
     "id": "ty",
+    "concept": "you",
     "text": "ty",
     "en": "You (informal)",
     "ru": "Ты",
@@ -226,6 +237,7 @@
   },
   {
     "id": "on-ona",
+    "concept": "that-he-she",
     "text": "on / ona",
     "en": "He / She",
     "ru": "Он / Она",
@@ -244,6 +256,7 @@
   },
   {
     "id": "my",
+    "concept": "we",
     "text": "my",
     "en": "We",
     "ru": "Мы",
@@ -262,6 +275,7 @@
   },
   {
     "id": "wy",
+    "concept": "you-polite-plural",
     "text": "wy",
     "en": "You (plural, informal)",
     "ru": "Вы (многим, неформально)",
@@ -281,6 +295,7 @@
   },
   {
     "id": "i",
+    "concept": "and",
     "text": "i",
     "en": "And",
     "ru": "И",
@@ -318,6 +333,7 @@
   },
   {
     "id": "ale",
+    "concept": "but",
     "text": "ale",
     "en": "But",
     "ru": "Но",
@@ -336,6 +352,7 @@
   },
   {
     "id": "albo",
+    "concept": "or",
     "text": "albo",
     "en": "Or",
     "ru": "Или",
@@ -373,6 +390,7 @@
   },
   {
     "id": "tez",
+    "concept": "also-too",
     "text": "też",
     "en": "Also, too",
     "ru": "Тоже",
@@ -391,6 +409,7 @@
   },
   {
     "id": "bardzo",
+    "concept": "much",
     "text": "bardzo",
     "en": "Very",
     "ru": "Очень",
@@ -410,6 +429,7 @@
   },
   {
     "id": "tylko",
+    "concept": "only",
     "text": "tylko",
     "en": "Only",
     "ru": "Только",
@@ -462,6 +482,68 @@
       "order": 25
     },
     "audio": "audio/pl/words/nie-ma.mp3",
+    "verified": false
+  },
+  {
+    "id": "troche",
+    "concept": "a-little",
+    "text": "trochę",
+    "en": "A little",
+    "ru": "Немного",
+    "ipa": "/ˈtrɔxɛ/",
+    "soundEn": "TROH-kheh",
+    "soundRu": "тро́-хэ",
+    "context": "{{Mówię trochę po polsku|му́-вье тро́-хэ по по́л-ску|я немного говорю по-польски}}. Противоположное — {{dużo|ду́-жо|много}}.",
+    "categories": [
+      "little-words",
+      "connecting"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 26
+    },
+    "audio": "audio/pl/words/troche.mp3",
+    "verified": false
+  },
+  {
+    "id": "duzo",
+    "concept": "a-lot",
+    "text": "dużo",
+    "en": "A lot, many",
+    "ru": "Много",
+    "ipa": "/ˈduʐɔ/",
+    "soundEn": "DOO-zhoh",
+    "soundRu": "ду́-жо",
+    "context": "После него — родительный падеж: {{dużo ludzi|ду́-жо лу́-джи|много людей}}, {{dużo pracy|ду́-жо пра́-цы|много работы}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 27
+    },
+    "audio": "audio/pl/words/duzo.mp3",
+    "verified": false
+  },
+  {
+    "id": "wiecej",
+    "concept": "more",
+    "text": "więcej",
+    "en": "More",
+    "ru": "Больше (о количестве)",
+    "ipa": "/ˈvjɛnt͡sɛj/",
+    "soundEn": "VYEN-tsey",
+    "soundRu": "вье́н-цэй",
+    "context": "{{trochę więcej|тро́-хэ вье́н-цэй|немного больше}}. «Ещё раз», «ещё один» — это {{jeszcze|е́ш-чэ|ещё}}: {{jeszcze raz|е́ш-чэ рас|ещё раз}}.",
+    "categories": [
+      "little-words",
+      "connecting"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 28
+    },
+    "audio": "audio/pl/words/wiecej.mp3",
     "verified": false
   }
 ]

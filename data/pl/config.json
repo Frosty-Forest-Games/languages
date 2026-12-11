@@ -98,6 +98,42 @@
           "id": "false-friends",
           "name": "False friends (RU–PL)",
           "icon": "⚠️"
+        },
+        {
+          "id": "connecting",
+          "name": "Connecting words",
+          "icon": "🔗",
+          "after": "little-words"
+        },
+        {
+          "id": "restaurant",
+          "name": "Restaurant and café",
+          "icon": "☕",
+          "subdecks": [
+            {
+              "id": "restaurant-menu",
+              "name": "Reading a Polish menu",
+              "icon": "📜"
+            }
+          ]
+        },
+        {
+          "id": "international",
+          "name": "International words",
+          "icon": "🔤",
+          "after": "connecting"
+        },
+        {
+          "id": "supermarket",
+          "name": "Supermarket and labels",
+          "icon": "🛒",
+          "after": "food"
+        },
+        {
+          "id": "in-the-wild",
+          "name": "Read it in the wild",
+          "icon": "🪧",
+          "after": "city"
         }
       ]
     },

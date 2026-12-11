@@ -1,13 +1,14 @@
 [
   {
     "id": "dzien-dobry",
+    "concept": "hello",
     "text": "dzień dobry",
     "en": "Hello / Good day",
     "ru": "Здравствуйте / Добрый день",
     "ipa": "/d͡ʑɛɲ ˈdɔbrɨ/",
     "soundEn": "jen DOH-brih",
     "soundRu": "джень до́-бры",
-    "context": "Вежливое приветствие до вечера: в магазине, с незнакомыми, со старшими. Вечером — {{dobry wieczór|до́-бры вье́-чур|добрый вечер}}. С друзьями — {{cześć|чэсьчь|привет}}.",
+    "context": "Вежливое приветствие до вечера: в магазине, с незнакомыми, со старшими. Вечером — {{dobry wieczór|до́-бры вье́-чур|добрый вечер}}. С друзьями — {{cześć|чэсьчь|привет}}. Отдельного «доброе утро» в обычной речи нет: утром тоже говорят {{dzień dobry|джень до́-бры|добрый день}}.",
     "categories": [
       "politeness"
     ],
@@ -20,6 +21,7 @@
   },
   {
     "id": "dziekuje",
+    "concept": "thank-you",
     "text": "dziękuję",
     "en": "Thank you",
     "ru": "Спасибо",
@@ -39,6 +41,7 @@
   },
   {
     "id": "prosze",
+    "concept": "please-when-asking",
     "text": "proszę",
     "en": "Please / Here you are / You're welcome",
     "ru": "Пожалуйста / Вот, держите / Не за что",
@@ -58,6 +61,7 @@
   },
   {
     "id": "przepraszam",
+    "concept": "excuse-me",
     "text": "przepraszam",
     "en": "Sorry / Excuse me",
     "ru": "Извините / Простите",
@@ -77,6 +81,7 @@
   },
   {
     "id": "tak",
+    "concept": "yes",
     "text": "tak",
     "en": "Yes",
     "ru": "Да",
@@ -97,6 +102,7 @@
   },
   {
     "id": "nie",
+    "concept": "no",
     "text": "nie",
     "en": "No / Not",
     "ru": "Нет / Не",
@@ -136,6 +142,7 @@
   },
   {
     "id": "do-widzenia",
+    "concept": "goodbye",
     "text": "do widzenia",
     "en": "Goodbye",
     "ru": "До свидания",
@@ -174,6 +181,7 @@
   },
   {
     "id": "dobrze",
+    "concept": "ok",
     "text": "dobrze",
     "en": "Good / OK / Fine",
     "ru": "Хорошо / Ладно",
@@ -212,6 +220,7 @@
   },
   {
     "id": "nie-ma-za-co",
+    "concept": "youre-welcome",
     "text": "nie ma za co",
     "en": "You're welcome / Don't mention it",
     "ru": "Не за что",
@@ -231,6 +240,7 @@
   },
   {
     "id": "pan",
+    "concept": "sir",
     "text": "pan",
     "gender": "m",
     "en": "You (to a man, polite) / Sir / Mr",
@@ -251,6 +261,7 @@
   },
   {
     "id": "pani",
+    "concept": "madam",
     "text": "pani",
     "gender": "f",
     "en": "You (to a woman, polite) / Madam / Mrs",
@@ -308,6 +319,7 @@
   },
   {
     "id": "dobry-wieczor",
+    "concept": "good-evening",
     "text": "dobry wieczór",
     "en": "Good evening",
     "ru": "Добрый вечер",
@@ -345,6 +357,7 @@
   },
   {
     "id": "dobranoc",
+    "concept": "good-night",
     "text": "dobranoc",
     "en": "Good night",
     "ru": "Спокойной ночи",
@@ -382,6 +395,7 @@
   },
   {
     "id": "na-zdrowie",
+    "concept": "cheers",
     "text": "na zdrowie",
     "en": "Cheers! / Bless you!",
     "ru": "Ваше здоровье! / Будьте здоровы!",
@@ -416,6 +430,106 @@
       "order": 22
     },
     "audio": "audio/pl/words/witam.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziekuje-bardzo",
+    "concept": "thank-you-very-much",
+    "text": "dziękuję bardzo",
+    "en": "Thank you very much",
+    "ru": "Большое спасибо",
+    "ipa": "/d͡ʑɛŋˈkujɛ ˈbard͡zɔ/",
+    "soundEn": "jen-KOO-yeh BAHR-dzoh",
+    "soundRu": "джен-ку́-е ба́р-дзо",
+    "context": "Можно и в другом порядке: {{bardzo dziękuję|ба́р-дзо джен-ку́-е|большое спасибо}}. Коротко и по-дружески: {{dzięki|дже́н-ки|спасибо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 23
+    },
+    "audio": "audio/pl/words/dziekuje-bardzo.mp3",
+    "verified": false
+  },
+  {
+    "id": "nic-nie-szkodzi",
+    "concept": "no-problem",
+    "text": "nic nie szkodzi",
+    "en": "No problem, it's OK",
+    "ru": "Ничего страшного",
+    "ipa": "/ɲit͡s ɲɛ ˈʂkɔd͡ʑi/",
+    "soundEn": "nyeets nyeh SHKOH-jee",
+    "soundRu": "ниц нье шко́-джи",
+    "context": "Ответ на извинение: {{Przepraszam!|пшэ-пра́-шам|извините!}} — {{Nic nie szkodzi|ниц нье шко́-джи|ничего страшного}}. Похоже: {{Nie ma problemu|нье ма про-бле́-му|нет проблем}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 24
+    },
+    "audio": "audio/pl/words/nic-nie-szkodzi.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-bardzo",
+    "concept": "here-you-are",
+    "text": "proszę bardzo",
+    "en": "Here you are / You're welcome",
+    "ru": "Вот, пожалуйста / Пожалуйста (в ответ на «спасибо»)",
+    "ipa": "/ˈprɔʂɛ ˈbard͡zɔ/",
+    "soundEn": "PROH-sheh BAHR-dzoh",
+    "soundRu": "про́-шэ ба́р-дзо",
+    "context": "Говорят, когда что-то подают, и в ответ на «спасибо». Чуть теплее, чем просто {{proszę|про́-шэ|пожалуйста}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 25
+    },
+    "audio": "audio/pl/words/prosze-bardzo.mp3",
+    "verified": false
+  },
+  {
+    "id": "milo-mi",
+    "concept": "nice-to-meet-you",
+    "text": "miło mi",
+    "en": "Nice to meet you",
+    "ru": "Приятно познакомиться",
+    "ipa": "/ˈmiwɔ mi/",
+    "soundEn": "MEE-woh mee",
+    "soundRu": "ми́-у̯о ми",
+    "context": "Дословно «мне приятно». Полнее: {{bardzo mi miło|ба́р-дзо ми ми́-у̯о|очень приятно}}. Ответ: {{mnie też|мнье тэш|мне тоже}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 26
+    },
+    "audio": "audio/pl/words/milo-mi.mp3",
+    "verified": false
+  },
+  {
+    "id": "no",
+    "concept": "yeah",
+    "text": "no",
+    "en": "Yeah; well",
+    "ru": "Ага, да; ну",
+    "ipa": "/nɔ/",
+    "soundEn": "noh",
+    "soundRu": "но",
+    "context": "Ловушка: в разговоре {{no|но|ага}} значит «да», а не «нет»! «Нет» — {{nie|нье|нет}}. Ещё {{no to…|но то|ну тогда…}}, {{no dobrze|но до́-бжэ|ну ладно}}. Только между своими; вежливо — {{tak|так|да}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 27
+    },
+    "audio": "audio/pl/words/no.mp3",
     "verified": false
   }
 ]

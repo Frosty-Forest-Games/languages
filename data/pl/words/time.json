@@ -1,6 +1,7 @@
 [
   {
     "id": "dzisiaj",
+    "concept": "today",
     "text": "dzisiaj",
     "en": "Today",
     "ru": "Сегодня",
@@ -16,6 +17,7 @@
   },
   {
     "id": "jutro",
+    "concept": "tomorrow",
     "text": "jutro",
     "en": "Tomorrow",
     "ru": "Завтра",
@@ -31,6 +33,7 @@
   },
   {
     "id": "wczoraj",
+    "concept": "yesterday",
     "text": "wczoraj",
     "en": "Yesterday",
     "ru": "Вчера",
@@ -46,6 +49,7 @@
   },
   {
     "id": "przedwczoraj",
+    "concept": "the-day-before-yesterday",
     "text": "przedwczoraj",
     "en": "The day before yesterday",
     "ru": "Позавчера",
@@ -60,6 +64,7 @@
   },
   {
     "id": "pojutrze",
+    "concept": "the-day-after-tomorrow",
     "text": "pojutrze",
     "en": "The day after tomorrow",
     "ru": "Послезавтра",
@@ -75,6 +80,7 @@
   },
   {
     "id": "teraz",
+    "concept": "now",
     "text": "teraz",
     "en": "Now",
     "ru": "Сейчас",
@@ -84,6 +90,10 @@
     "categories": [
       "time-words"
     ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 29
+    },
     "audio": "audio/pl/words/teraz.mp3",
     "verified": false
   },
@@ -104,6 +114,7 @@
   },
   {
     "id": "pozniej",
+    "concept": "later",
     "text": "później",
     "en": "Later",
     "ru": "Позже",
@@ -113,11 +124,16 @@
     "categories": [
       "time-words"
     ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 30
+    },
     "audio": "audio/pl/words/pozniej.mp3",
     "verified": false
   },
   {
     "id": "wczesnie",
+    "concept": "early",
     "text": "wcześnie",
     "en": "Early",
     "ru": "Рано",
@@ -132,6 +148,7 @@
   },
   {
     "id": "pozno",
+    "concept": "late",
     "text": "późno",
     "en": "Late",
     "ru": "Поздно",
@@ -146,6 +163,7 @@
   },
   {
     "id": "juz",
+    "concept": "already",
     "text": "już",
     "en": "Already",
     "ru": "Уже",
@@ -161,6 +179,7 @@
   },
   {
     "id": "jeszcze",
+    "concept": "still",
     "text": "jeszcze",
     "en": "Still, yet, more",
     "ru": "Ещё",
@@ -176,6 +195,7 @@
   },
   {
     "id": "zawsze",
+    "concept": "always",
     "text": "zawsze",
     "en": "Always",
     "ru": "Всегда",
@@ -190,6 +210,7 @@
   },
   {
     "id": "nigdy",
+    "concept": "never",
     "text": "nigdy",
     "en": "Never",
     "ru": "Никогда",
@@ -218,6 +239,7 @@
   },
   {
     "id": "czasem",
+    "concept": "sometimes",
     "text": "czasem",
     "en": "Sometimes",
     "ru": "Иногда",
@@ -233,6 +255,7 @@
   },
   {
     "id": "rano",
+    "concept": "morning",
     "text": "rano",
     "en": "Morning; in the morning",
     "ru": "Утро; утром",
@@ -248,14 +271,15 @@
   },
   {
     "id": "poludnie",
+    "concept": "noon",
     "text": "południe",
     "gender": "n",
-    "en": "Noon",
-    "ru": "Полдень",
+    "en": "Noon; south",
+    "ru": "Полдень; юг",
     "ipa": "/pɔˈwud͡ʑɲɛ/",
     "soundEn": "poh-WOOJ-nyeh",
     "soundRu": "по-у̯у́дж-нье",
-    "context": "{{po południu|по по-у̯у́дж-ню|после обеда, днём}}.",
+    "context": "Два значения: «полдень» и «юг». {{po południu|по по-у̯у́д-ню|после обеда, днём}}; {{na południe|на по-у̯у́д-нье|на юг}}, {{na południu Polski|на по-у̯у́д-ню по́л-ски|на юге Польши}}.",
     "categories": [
       "time-words"
     ],
@@ -264,6 +288,7 @@
   },
   {
     "id": "wieczor",
+    "concept": "evening",
     "text": "wieczór",
     "gender": "m",
     "en": "Evening",
@@ -280,6 +305,7 @@
   },
   {
     "id": "noc",
+    "concept": "night",
     "text": "noc",
     "gender": "f",
     "en": "Night",
@@ -296,6 +322,7 @@
   },
   {
     "id": "dzien",
+    "concept": "day",
     "text": "dzień",
     "gender": "m",
     "en": "Day",
@@ -312,6 +339,7 @@
   },
   {
     "id": "tydzien",
+    "concept": "week",
     "text": "tydzień",
     "gender": "m",
     "en": "Week",
@@ -328,6 +356,7 @@
   },
   {
     "id": "miesiac",
+    "concept": "month",
     "text": "miesiąc",
     "gender": "m",
     "en": "Month",
@@ -343,6 +372,7 @@
   },
   {
     "id": "rok",
+    "concept": "year",
     "text": "rok",
     "gender": "m",
     "en": "Year",
@@ -359,6 +389,7 @@
   },
   {
     "id": "godzina",
+    "concept": "hour",
     "text": "godzina",
     "gender": "f",
     "en": "Hour",
@@ -375,6 +406,7 @@
   },
   {
     "id": "minuta",
+    "concept": "minute",
     "text": "minuta",
     "gender": "f",
     "en": "Minute",

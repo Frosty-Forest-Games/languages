@@ -1,6 +1,7 @@
 [
   {
     "id": "w-lewo",
+    "concept": "to-the-left",
     "text": "w lewo",
     "en": "To the left",
     "ru": "Налево",
@@ -20,6 +21,7 @@
   },
   {
     "id": "w-prawo",
+    "concept": "to-the-right",
     "text": "w prawo",
     "en": "To the right",
     "ru": "Направо",
@@ -39,6 +41,7 @@
   },
   {
     "id": "prosto",
+    "concept": "straight-ahead",
     "text": "prosto",
     "en": "Straight ahead",
     "ru": "Прямо",
@@ -58,6 +61,7 @@
   },
   {
     "id": "z-powrotem",
+    "concept": "back-behind",
     "text": "z powrotem",
     "en": "Back",
     "ru": "Обратно, назад",
@@ -77,6 +81,7 @@
   },
   {
     "id": "tutaj",
+    "concept": "here",
     "text": "tutaj",
     "en": "Here",
     "ru": "Здесь, сюда",
@@ -97,6 +102,7 @@
   },
   {
     "id": "tam",
+    "concept": "there",
     "text": "tam",
     "en": "There",
     "ru": "Там, туда",
@@ -153,6 +159,7 @@
   },
   {
     "id": "blisko",
+    "concept": "near-close-by",
     "text": "blisko",
     "en": "Near, close by",
     "ru": "Близко",
@@ -171,6 +178,7 @@
   },
   {
     "id": "daleko",
+    "concept": "far",
     "text": "daleko",
     "en": "Far",
     "ru": "Далеко",
@@ -189,6 +197,7 @@
   },
   {
     "id": "obok",
+    "concept": "next-to",
     "text": "obok",
     "en": "Next to",
     "ru": "Рядом",
@@ -208,6 +217,7 @@
   },
   {
     "id": "naprzeciwko",
+    "concept": "opposite",
     "text": "naprzeciwko",
     "en": "Opposite",
     "ru": "Напротив",
@@ -245,6 +255,7 @@
   },
   {
     "id": "w-gore",
+    "concept": "up",
     "text": "w górę",
     "en": "Up",
     "ru": "Вверх, наверх",
@@ -263,6 +274,7 @@
   },
   {
     "id": "w-dol",
+    "concept": "down",
     "text": "w dół",
     "en": "Down",
     "ru": "Вниз",
@@ -296,6 +308,92 @@
       "order": 16
     },
     "audio": "audio/pl/words/skrzyzowanie.mp3",
+    "verified": false
+  },
+  {
+    "id": "ulica",
+    "concept": "street",
+    "text": "ulica",
+    "gender": "f",
+    "en": "Street",
+    "ru": "Улица",
+    "ipa": "/uˈlit͡sa/",
+    "soundEn": "oo-LEE-tsah",
+    "soundRu": "у-ли́-ца",
+    "context": "На табличках и в адресах — сокращение {{ul.|ул|улица}}: {{ul. Długa|ул ду̯у́-га|улица Длуга}}. {{na ulicy|на у-ли́-цы|на улице}}.",
+    "categories": [
+      "city",
+      "in-the-wild"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 17
+    },
+    "audio": "audio/pl/words/ulica.mp3",
+    "verified": false
+  },
+  {
+    "id": "centrum",
+    "concept": "town-centre",
+    "text": "centrum",
+    "gender": "n",
+    "en": "Town centre",
+    "ru": "Центр (города)",
+    "ipa": "/ˈt͡sɛntrum/",
+    "soundEn": "TSEN-troom",
+    "soundRu": "цэ́н-трум",
+    "context": "В единственном числе не склоняется: {{w centrum|фцэ́н-трум|в центре}}, {{do centrum|до цэ́н-трум|в центр}}. Центральный район часто называется {{Śródmieście|сьруд-мье́сь-че|центр города (район)}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 18
+    },
+    "audio": "audio/pl/words/centrum.mp3",
+    "verified": false
+  },
+  {
+    "id": "przejscie-dla-pieszych",
+    "concept": "pedestrian-crossing",
+    "text": "przejście dla pieszych",
+    "gender": "n",
+    "en": "Pedestrian crossing",
+    "ru": "Пешеходный переход",
+    "ipa": "/ˈpʂɛjɕt͡ɕɛ dla ˈpjɛʂɨx/",
+    "soundEn": "PSHEY-shcheh dlah PYEH-shikh",
+    "soundRu": "пшэ́й-сьче дла пье́-шых",
+    "context": "{{przejście|пшэ́й-сьче|переход}} + {{dla pieszych|дла пье́-шых|для пешеходов}}. Подземный переход — {{przejście podziemne|пшэ́й-сьче по-дже́м-нэ|подземный переход}}.",
+    "categories": [
+      "city",
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 19
+    },
+    "audio": "audio/pl/words/przejscie-dla-pieszych.mp3",
+    "verified": false
+  },
+  {
+    "id": "przed",
+    "concept": "ahead",
+    "text": "przed",
+    "en": "In front of; before",
+    "ru": "Перед; до",
+    "ipa": "/pʂɛt/",
+    "soundEn": "pshet",
+    "soundRu": "пшэт",
+    "context": "{{przed dworcem|пшэт дво́р-цэм|перед вокзалом}}, {{przed piątą|пшэт пьо́н-тон|до пяти (часов)}}. «Впереди» — {{z przodu|спшо́-ду|впереди, спереди}}; «прямо» — {{prosto|про́с-то|прямо}}.",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 20
+    },
+    "audio": "audio/pl/words/przed.mp3",
     "verified": false
   }
 ]

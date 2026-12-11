@@ -1808,6 +1808,7 @@
   },
   {
     "id": "pomocy",
+    "concept": "help",
     "text": "pomocy!",
     "en": "Help!",
     "ru": "Помогите!",
@@ -1827,6 +1828,7 @@
   },
   {
     "id": "pieniadze",
+    "concept": "money",
     "text": "pieniądze",
     "en": "Money",
     "ru": "Деньги",
@@ -1846,6 +1848,7 @@
   },
   {
     "id": "karta",
+    "concept": "card",
     "text": "karta",
     "gender": "f",
     "en": "Card",
@@ -1866,6 +1869,7 @@
   },
   {
     "id": "gotowka",
+    "concept": "cash",
     "text": "gotówka",
     "gender": "f",
     "en": "Cash",
@@ -1886,6 +1890,7 @@
   },
   {
     "id": "rachunek",
+    "concept": "the-bill",
     "text": "rachunek",
     "gender": "m",
     "en": "The bill",
@@ -1926,6 +1931,7 @@
   },
   {
     "id": "bilet",
+    "concept": "ticket",
     "text": "bilet",
     "gender": "m",
     "en": "Ticket",
@@ -1946,6 +1952,7 @@
   },
   {
     "id": "jedzenie",
+    "concept": "food",
     "text": "jedzenie",
     "gender": "n",
     "en": "Food",
@@ -1965,6 +1972,7 @@
   },
   {
     "id": "lekarz",
+    "concept": "doctor-health",
     "text": "lekarz",
     "gender": "m",
     "en": "Doctor",
@@ -1985,6 +1993,7 @@
   },
   {
     "id": "policja",
+    "concept": "police",
     "text": "policja",
     "gender": "f",
     "en": "Police",
@@ -2004,6 +2013,7 @@
   },
   {
     "id": "klucz",
+    "concept": "key",
     "text": "klucz",
     "gender": "m",
     "en": "Key",
@@ -2019,6 +2029,111 @@
       "order": 23
     },
     "audio": "audio/pl/words/klucz.mp3",
+    "verified": false
+  },
+  {
+    "id": "cena",
+    "concept": "price",
+    "text": "cena",
+    "gender": "f",
+    "en": "Price",
+    "ru": "Цена",
+    "ipa": "/ˈt͡sɛna/",
+    "soundEn": "TSEH-nah",
+    "soundRu": "цэ́-на",
+    "context": "Чаще спрашивают: {{Ile to kosztuje?|и́-ле то кош-ту́-е|сколько это стоит?}} На ценниках: {{cena za kilogram|цэ́-на за ки-ло́-грам|цена за килограмм}}.",
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 25
+    },
+    "audio": "audio/pl/words/cena.mp3",
+    "verified": false
+  },
+  {
+    "id": "taksowka",
+    "concept": "taxi",
+    "text": "taksówka",
+    "gender": "f",
+    "en": "Taxi",
+    "ru": "Такси",
+    "ipa": "/takˈsufka/",
+    "soundEn": "tahk-SOOF-kah",
+    "soundRu": "так-су́ф-ка",
+    "context": "В разговоре и на табличках также {{taxi|та́к-си|такси}}. Сегодня такси чаще вызывают через приложения в телефоне.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 26
+    },
+    "audio": "audio/pl/words/taksowka.mp3",
+    "verified": false
+  },
+  {
+    "id": "mozna",
+    "concept": "may-i",
+    "text": "można",
+    "en": "One may; may I?",
+    "ru": "Можно",
+    "ipa": "/ˈmɔʐna/",
+    "soundEn": "MOHZH-nah",
+    "soundRu": "мо́ж-на",
+    "context": "{{Można?|мо́ж-на|можно?}} — войти, сесть, взять. Ответ: {{proszę|про́-шэ|пожалуйста}}. «Нельзя» — {{nie można|нье мо́ж-на|нельзя}}.",
+    "categories": [
+      "verbs",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 27
+    },
+    "audio": "audio/pl/words/mozna.mp3",
+    "verified": false
+  },
+  {
+    "id": "jestem-glodny",
+    "concept": "im-hungry",
+    "text": "jestem głodny / jestem głodna",
+    "en": "I'm hungry (man / woman)",
+    "ru": "Я голоден / голодна",
+    "ipa": "/ˈjɛstɛm ˈɡwɔdnɨ ‖ ˈjɛstɛm ˈɡwɔdna/",
+    "soundEn": "YES-tem GWOHD-nih / YES-tem GWOHD-nah",
+    "soundRu": "е́с-тэм гу̯о́д-ны / е́с-тэм гу̯о́д-на",
+    "context": "Мужчина: {{głodny|гу̯о́д-ны|голодный}}, женщина: {{głodna|гу̯о́д-на|голодная}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 28
+    },
+    "say": "jestem głodny | jestem głodna",
+    "audio": "audio/pl/words/jestem-glodny.mp3",
+    "verified": false
+  },
+  {
+    "id": "chce-mi-sie-pic",
+    "concept": "im-thirsty",
+    "text": "chce mi się pić",
+    "en": "I'm thirsty",
+    "ru": "Хочу пить",
+    "ipa": "/xt͡sɛ mi ɕɛ pit͡ɕ/",
+    "soundEn": "khtseh mee sheh peech",
+    "soundRu": "хцэ ми сье пичь",
+    "context": "Дословно «хочется мне пить». Так же: {{chce mi się spać|хцэ ми сье спачь|хочется спать}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 29
+    },
+    "audio": "audio/pl/words/chce-mi-sie-pic.mp3",
     "verified": false
   }
 ]

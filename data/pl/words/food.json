@@ -1,6 +1,7 @@
 [
   {
     "id": "woda",
+    "concept": "water",
     "text": "woda",
     "gender": "f",
     "en": "Water",
@@ -21,6 +22,7 @@
   },
   {
     "id": "piwo",
+    "concept": "beer",
     "text": "piwo",
     "gender": "n",
     "en": "Beer",
@@ -37,6 +39,7 @@
   },
   {
     "id": "chleb",
+    "concept": "bread",
     "text": "chleb",
     "gender": "m",
     "en": "Bread",
@@ -53,6 +56,7 @@
   },
   {
     "id": "owoce",
+    "concept": "fruit",
     "text": "owoce",
     "en": "Fruit",
     "ru": "Фрукты",
@@ -68,6 +72,7 @@
   },
   {
     "id": "jablko",
+    "concept": "apple",
     "text": "jabłko",
     "gender": "n",
     "en": "Apple",
@@ -84,6 +89,7 @@
   },
   {
     "id": "gruszka",
+    "concept": "pear",
     "text": "gruszka",
     "gender": "f",
     "en": "Pear",
@@ -131,6 +137,7 @@
   },
   {
     "id": "czeresnia",
+    "concept": "sweet-cherry",
     "text": "czereśnia",
     "gender": "f",
     "en": "Sweet cherry",
@@ -146,6 +153,7 @@
   },
   {
     "id": "truskawka",
+    "concept": "strawberry",
     "text": "truskawka",
     "gender": "f",
     "en": "Strawberry",
@@ -193,6 +201,7 @@
   },
   {
     "id": "pomarancza",
+    "concept": "orange-food-fruit",
     "text": "pomarańcza",
     "gender": "f",
     "en": "Orange",
@@ -208,6 +217,7 @@
   },
   {
     "id": "cytryna",
+    "concept": "lemon",
     "text": "cytryna",
     "gender": "f",
     "en": "Lemon",
@@ -224,6 +234,7 @@
   },
   {
     "id": "arbuz",
+    "concept": "watermelon",
     "text": "arbuz",
     "gender": "m",
     "en": "Watermelon",
@@ -240,6 +251,7 @@
   },
   {
     "id": "winogrona",
+    "concept": "grapes",
     "text": "winogrona",
     "en": "Grapes",
     "ru": "Виноград",
@@ -255,6 +267,7 @@
   },
   {
     "id": "warzywa",
+    "concept": "vegetables",
     "text": "warzywa",
     "en": "Vegetables",
     "ru": "Овощи",
@@ -270,6 +283,7 @@
   },
   {
     "id": "ziemniaki",
+    "concept": "potato",
     "text": "ziemniaki",
     "en": "Potatoes",
     "ru": "Картофель",
@@ -285,6 +299,7 @@
   },
   {
     "id": "pomidor",
+    "concept": "tomato",
     "text": "pomidor",
     "gender": "m",
     "en": "Tomato",
@@ -300,6 +315,7 @@
   },
   {
     "id": "ogorek",
+    "concept": "cucumber",
     "text": "ogórek",
     "gender": "m",
     "en": "Cucumber",
@@ -316,6 +332,7 @@
   },
   {
     "id": "cebula",
+    "concept": "onion",
     "text": "cebula",
     "gender": "f",
     "en": "Onion",
@@ -331,6 +348,7 @@
   },
   {
     "id": "czosnek",
+    "concept": "garlic",
     "text": "czosnek",
     "gender": "m",
     "en": "Garlic",
@@ -346,6 +364,7 @@
   },
   {
     "id": "marchewka",
+    "concept": "carrot",
     "text": "marchewka",
     "gender": "f",
     "en": "Carrot",
@@ -361,6 +380,7 @@
   },
   {
     "id": "kapusta",
+    "concept": "cabbage",
     "text": "kapusta",
     "gender": "f",
     "en": "Cabbage",
@@ -377,6 +397,7 @@
   },
   {
     "id": "papryka",
+    "concept": "pepper",
     "text": "papryka",
     "gender": "f",
     "en": "Bell pepper",
@@ -409,6 +430,7 @@
   },
   {
     "id": "grzyby",
+    "concept": "mushroom",
     "text": "grzyby",
     "en": "Mushrooms",
     "ru": "Грибы",
@@ -424,6 +446,7 @@
   },
   {
     "id": "fasola",
+    "concept": "beans",
     "text": "fasola",
     "gender": "f",
     "en": "Beans",
@@ -455,6 +478,7 @@
   },
   {
     "id": "maslo",
+    "concept": "butter",
     "text": "masło",
     "gender": "n",
     "en": "Butter",
@@ -471,6 +495,7 @@
   },
   {
     "id": "ser",
+    "concept": "cheese",
     "text": "ser",
     "gender": "m",
     "en": "Cheese",
@@ -487,6 +512,7 @@
   },
   {
     "id": "twarog",
+    "concept": "cottage-cheese",
     "text": "twaróg",
     "gender": "m",
     "en": "Curd cheese (quark)",
@@ -503,6 +529,7 @@
   },
   {
     "id": "jajko",
+    "concept": "egg",
     "text": "jajko",
     "gender": "n",
     "en": "Egg",
@@ -519,6 +546,7 @@
   },
   {
     "id": "sol",
+    "concept": "salt",
     "text": "sól",
     "gender": "f",
     "en": "Salt",
@@ -534,6 +562,7 @@
   },
   {
     "id": "cukier",
+    "concept": "sugar",
     "text": "cukier",
     "gender": "m",
     "en": "Sugar",
@@ -549,6 +578,7 @@
   },
   {
     "id": "pieprz",
+    "concept": "black-pepper",
     "text": "pieprz",
     "gender": "m",
     "en": "Black pepper",
@@ -565,6 +595,7 @@
   },
   {
     "id": "ryz",
+    "concept": "rice",
     "text": "ryż",
     "gender": "m",
     "en": "Rice",
@@ -581,6 +612,7 @@
   },
   {
     "id": "makaron",
+    "concept": "pasta",
     "text": "makaron",
     "gender": "m",
     "en": "Pasta / noodles",
@@ -597,6 +629,7 @@
   },
   {
     "id": "maka",
+    "concept": "flour",
     "text": "mąka",
     "gender": "f",
     "en": "Flour",
@@ -613,6 +646,7 @@
   },
   {
     "id": "miod",
+    "concept": "honey",
     "text": "miód",
     "gender": "m",
     "en": "Honey",
@@ -629,6 +663,7 @@
   },
   {
     "id": "olej",
+    "concept": "oil",
     "text": "olej",
     "gender": "m",
     "en": "Cooking oil",
@@ -645,6 +680,7 @@
   },
   {
     "id": "smietana",
+    "concept": "sour-cream",
     "text": "śmietana",
     "gender": "f",
     "en": "Sour cream",
@@ -677,6 +713,7 @@
   },
   {
     "id": "mieso",
+    "concept": "meat",
     "text": "mięso",
     "gender": "n",
     "en": "Meat",
@@ -693,6 +730,7 @@
   },
   {
     "id": "kurczak",
+    "concept": "chicken",
     "text": "kurczak",
     "gender": "m",
     "en": "Chicken",
@@ -709,6 +747,7 @@
   },
   {
     "id": "wieprzowina",
+    "concept": "pork",
     "text": "wieprzowina",
     "gender": "f",
     "en": "Pork",
@@ -725,6 +764,7 @@
   },
   {
     "id": "wolowina",
+    "concept": "beef",
     "text": "wołowina",
     "gender": "f",
     "en": "Beef",
@@ -756,6 +796,7 @@
   },
   {
     "id": "kielbasa",
+    "concept": "sausage",
     "text": "kiełbasa",
     "gender": "f",
     "en": "Sausage (kielbasa)",
@@ -772,6 +813,7 @@
   },
   {
     "id": "ryba",
+    "concept": "fish",
     "text": "ryba",
     "gender": "f",
     "en": "Fish",
@@ -819,6 +861,7 @@
   },
   {
     "id": "kawa",
+    "concept": "coffee",
     "text": "kawa",
     "gender": "f",
     "en": "Coffee",
@@ -835,6 +878,7 @@
   },
   {
     "id": "herbata",
+    "concept": "tea",
     "text": "herbata",
     "gender": "f",
     "en": "Tea",
@@ -850,6 +894,7 @@
   },
   {
     "id": "sok",
+    "concept": "juice",
     "text": "sok",
     "gender": "m",
     "en": "Juice",
@@ -866,6 +911,7 @@
   },
   {
     "id": "mleko",
+    "concept": "milk",
     "text": "mleko",
     "gender": "n",
     "en": "Milk",
@@ -881,6 +927,7 @@
   },
   {
     "id": "wino",
+    "concept": "wine",
     "text": "wino",
     "gender": "n",
     "en": "Wine",

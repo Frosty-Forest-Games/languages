@@ -1,6 +1,7 @@
 [
   {
     "id": "ile-to-kosztuje",
+    "concept": "how-much-is-it",
     "text": "Ile to kosztuje?",
     "en": "How much is it?",
     "ru": "Сколько это стоит?",
@@ -40,6 +41,7 @@
   },
   {
     "id": "nie-rozumiem",
+    "concept": "i-dont-understand-phrase",
     "text": "Nie rozumiem",
     "en": "I don't understand",
     "ru": "Я не понимаю",
@@ -72,6 +74,7 @@
   },
   {
     "id": "poprosze-rachunek",
+    "concept": "the-bill-please",
     "text": "Poproszę rachunek",
     "en": "The bill, please",
     "ru": "Счёт, пожалуйста",
@@ -105,6 +108,7 @@
   },
   {
     "id": "gdzie-jest",
+    "concept": "where-is",
     "text": "Gdzie jest…?",
     "en": "Where is…?",
     "ru": "Где находится…?",
@@ -178,7 +182,7 @@
         "soundEn": "chih MOO-vee PAH-nee poh ahn-GYEL-skoo",
         "soundRu": "чы му́-ви па́-ни по ан-гье́л-ску",
         "ipa": "/t͡ʂɨ ˈmuvi ˈpaɲi pɔ anˈɡjɛlsku/",
-        "note": "женщине (вежливо)",
+        "note": "вежливая форма для женщины (не разговорный вариант)",
         "audio": "audio/pl/phrases/czy-mowi-pan-po-angielsku.also-1.mp3"
       },
       {
@@ -186,7 +190,7 @@
         "soundEn": "MOO-veesh poh ahn-GYEL-skoo",
         "soundRu": "му́-виш по ан-гье́л-ску",
         "ipa": "/ˈmuviʂ pɔ anˈɡjɛlsku/",
-        "note": "на «ты»: другу, ровеснику, молодым",
+        "note": "разговорно, на «ты»: другу, ровеснику, молодым",
         "audio": "audio/pl/phrases/czy-mowi-pan-po-angielsku.also-2.mp3"
       }
     ],
@@ -242,7 +246,7 @@
         "soundEn": "chih MOO-vee pahn poh roh-SIY-skoo",
         "soundRu": "чы му́-ви пан по ро-сы́й-ску",
         "ipa": "/t͡ʂɨ ˈmuvi pan pɔ rɔˈsɨjsku/",
-        "note": "мужчине (вежливо)",
+        "note": "вежливая форма для мужчины (не разговорный вариант)",
         "audio": "audio/pl/phrases/czy-mowi-pani-po-rosyjsku.also-1.mp3"
       },
       {
@@ -250,7 +254,7 @@
         "soundEn": "MOO-veesh poh roh-SIY-skoo",
         "soundRu": "му́-виш по ро-сы́й-ску",
         "ipa": "/ˈmuviʂ pɔ rɔˈsɨjsku/",
-        "note": "на «ты»: другу, ровеснику, молодым",
+        "note": "разговорно, на «ты»: другу, ровеснику, молодым",
         "audio": "audio/pl/phrases/czy-mowi-pani-po-rosyjsku.also-2.mp3"
       }
     ],
@@ -266,6 +270,7 @@
   },
   {
     "id": "prosze-mowic-wolniej",
+    "concept": "speak-slower",
     "text": "Proszę mówić wolniej",
     "en": "Please speak more slowly",
     "ru": "Говорите, пожалуйста, медленнее",
@@ -304,6 +309,7 @@
   },
   {
     "id": "prosze-powtorzyc",
+    "concept": "please-repeat",
     "text": "Proszę powtórzyć",
     "en": "Please repeat",
     "ru": "Повторите, пожалуйста",
@@ -337,6 +343,7 @@
   },
   {
     "id": "czy-moge-zaplacic-karta",
+    "concept": "can-i-pay-by-card",
     "text": "Czy mogę zapłacić kartą?",
     "en": "Can I pay by card?",
     "ru": "Можно заплатить картой?",
@@ -381,6 +388,7 @@
   },
   {
     "id": "gdzie-jest-toaleta",
+    "concept": "where-is-the-toilet",
     "text": "Gdzie jest toaleta?",
     "en": "Where is the toilet?",
     "ru": "Где туалет?",
@@ -419,6 +427,7 @@
   },
   {
     "id": "poprosze-to",
+    "concept": "id-like-this",
     "text": "Poproszę to",
     "en": "I'd like this",
     "ru": "Дайте вот это",
@@ -452,6 +461,7 @@
   },
   {
     "id": "co-to-jest",
+    "concept": "what-is-this",
     "text": "Co to jest?",
     "en": "What is this?",
     "ru": "Что это?",
@@ -490,6 +500,7 @@
   },
   {
     "id": "nie-wiem",
+    "concept": "i-dont-know",
     "text": "Nie wiem",
     "en": "I don't know",
     "ru": "Я не знаю",
@@ -522,6 +533,7 @@
   },
   {
     "id": "jasne",
+    "concept": "got-it-understood",
     "text": "Jasne",
     "en": "Sure / Got it",
     "ru": "Конечно / Понятно",
@@ -541,6 +553,7 @@
   },
   {
     "id": "nie-mowie-po-polsku",
+    "concept": "i-dont-speak-the-language",
     "text": "Nie mówię po polsku",
     "en": "I don't speak Polish",
     "ru": "Я не говорю по-польски",
@@ -579,6 +592,7 @@
   },
   {
     "id": "mowie-troche-po-polsku",
+    "concept": "i-speak-a-little-the-language",
     "text": "Mówię trochę po polsku",
     "en": "I speak a little Polish",
     "ru": "Я немного говорю по-польски",
@@ -617,6 +631,7 @@
   },
   {
     "id": "jak-sie-masz",
+    "concept": "how-are-you",
     "text": "Jak się masz?",
     "en": "How are you? (informal)",
     "ru": "Как дела? (на «ты»)",
@@ -656,6 +671,7 @@
   },
   {
     "id": "dobrze-dziekuje",
+    "concept": "fine-thanks",
     "text": "Dobrze, dziękuję",
     "en": "Fine, thanks",
     "ru": "Хорошо, спасибо",
@@ -688,6 +704,7 @@
   },
   {
     "id": "jak-masz-na-imie",
+    "concept": "whats-your-name",
     "text": "Jak masz na imię?",
     "en": "What's your name? (informal)",
     "ru": "Как тебя зовут?",
@@ -733,6 +750,7 @@
   },
   {
     "id": "mam-na-imie",
+    "concept": "my-name-is",
     "text": "Mam na imię…",
     "en": "My name is…",
     "ru": "Меня зовут…",
@@ -771,6 +789,7 @@
   },
   {
     "id": "skad-pan-jest",
+    "concept": "where-are-you-from",
     "text": "Skąd pan jest?",
     "en": "Where are you from? (to a man)",
     "ru": "Откуда вы? (мужчине)",
@@ -843,6 +862,7 @@
   },
   {
     "id": "poprosze-menu",
+    "concept": "the-menu-please",
     "text": "Poproszę menu",
     "en": "The menu, please",
     "ru": "Меню, пожалуйста",
@@ -876,6 +896,7 @@
   },
   {
     "id": "poprosze-kawe",
+    "concept": "one-coffee-please",
     "text": "Poproszę kawę",
     "en": "A coffee, please",
     "ru": "Кофе, пожалуйста",
@@ -909,6 +930,7 @@
   },
   {
     "id": "poprosze-wode",
+    "concept": "water-please",
     "text": "Poproszę wodę",
     "en": "Water, please",
     "ru": "Воды, пожалуйста",
@@ -941,6 +963,7 @@
   },
   {
     "id": "jeszcze-jedno",
+    "concept": "one-more-please",
     "text": "Jeszcze jedno, proszę",
     "en": "One more, please",
     "ru": "Ещё одно, пожалуйста",
@@ -980,6 +1003,7 @@
   },
   {
     "id": "bardzo-smaczne",
+    "concept": "its-delicious",
     "text": "Bardzo smaczne",
     "en": "It's delicious",
     "ru": "Очень вкусно",
@@ -1012,6 +1036,7 @@
   },
   {
     "id": "nie-dziekuje",
+    "concept": "no-thank-you",
     "text": "Nie, dziękuję",
     "en": "No, thank you",
     "ru": "Нет, спасибо",
@@ -1044,6 +1069,7 @@
   },
   {
     "id": "chwileczke",
+    "concept": "just-a-moment",
     "text": "Chwileczkę",
     "en": "Just a moment",
     "ru": "Минутку",
@@ -1063,6 +1089,7 @@
   },
   {
     "id": "podoba-mi-sie",
+    "concept": "i-like-it",
     "text": "Podoba mi się",
     "en": "I like it",
     "ru": "Мне нравится",
@@ -1102,6 +1129,7 @@
   },
   {
     "id": "nie-mam-drobnych",
+    "concept": "i-dont-have-change",
     "text": "Nie mam drobnych",
     "en": "I don't have change",
     "ru": "У меня нет мелочи",
@@ -1140,6 +1168,7 @@
   },
   {
     "id": "jak-dojsc-do-centrum",
+    "concept": "how-do-i-get-to-the-centre",
     "text": "Jak dojść do centrum?",
     "en": "How do I get to the centre?",
     "ru": "Как пройти в центр?",
@@ -1185,6 +1214,7 @@
   },
   {
     "id": "czy-to-daleko",
+    "concept": "is-it-far",
     "text": "Czy to daleko?",
     "en": "Is it far?",
     "ru": "Это далеко?",
@@ -1223,6 +1253,7 @@
   },
   {
     "id": "prosze-sie-tu-zatrzymac",
+    "concept": "stop-here-please",
     "text": "Proszę się tu zatrzymać",
     "en": "Stop here, please",
     "ru": "Остановите здесь, пожалуйста",
@@ -1268,6 +1299,7 @@
   },
   {
     "id": "przepraszam-ze-przeszkadzam",
+    "concept": "sorry-to-bother-you",
     "text": "Przepraszam, że przeszkadzam",
     "en": "Sorry to bother you",
     "ru": "Извините, что беспокою",
@@ -1306,6 +1338,7 @@
   },
   {
     "id": "czy-moze-mi-pan-pomoc",
+    "concept": "can-you-help-me",
     "text": "Czy może mi pan pomóc?",
     "en": "Can you help me? (to a man)",
     "ru": "Вы не могли бы мне помочь? (мужчине)",
@@ -1357,6 +1390,7 @@
   },
   {
     "id": "potrzebuje-pomocy",
+    "concept": "i-need-help",
     "text": "Potrzebuję pomocy",
     "en": "I need help",
     "ru": "Мне нужна помощь",
@@ -1389,6 +1423,7 @@
   },
   {
     "id": "prosze-wezwac-lekarza",
+    "concept": "call-a-doctor",
     "text": "Proszę wezwać lekarza!",
     "en": "Call a doctor!",
     "ru": "Вызовите врача!",
@@ -1428,6 +1463,7 @@
   },
   {
     "id": "prosze-wezwac-policje",
+    "concept": "call-the-police",
     "text": "Proszę wezwać policję!",
     "en": "Call the police!",
     "ru": "Вызовите полицию!",
@@ -1466,6 +1502,7 @@
   },
   {
     "id": "zgubilem-sie",
+    "concept": "im-lost",
     "text": "Zgubiłem się / Zgubiłam się",
     "en": "I'm lost (man / woman)",
     "ru": "Я заблудился / заблудилась",
@@ -1505,6 +1542,7 @@
   },
   {
     "id": "zle-sie-czuje",
+    "concept": "i-dont-feel-well",
     "text": "Źle się czuję",
     "en": "I feel unwell",
     "ru": "Мне плохо",
@@ -1543,6 +1581,7 @@
   },
   {
     "id": "ktora-godzina",
+    "concept": "what-time-is-it",
     "text": "Która godzina?",
     "en": "What time is it?",
     "ru": "Который час?",
@@ -1572,6 +1611,318 @@
       "order": 42
     },
     "audio": "audio/pl/phrases/ktora-godzina.mp3",
+    "verified": false
+  },
+  {
+    "id": "jak-sie-pan-ma",
+    "concept": "how-are-you-polite",
+    "text": "Jak się pan ma?",
+    "en": "How are you? (polite, to a man)",
+    "ru": "Как поживаете? (мужчине)",
+    "ipa": "/jak ɕɛ pan ma/",
+    "soundEn": "yahk sheh pahn mah",
+    "soundRu": "як сье пан ма",
+    "context": "Так спрашивают знакомых; незнакомому человеку этот вопрос не задают. Ответ: {{Dobrze, dziękuję|до́-бжэ джен-ку́-е|хорошо, спасибо}}.",
+    "breakdown": [
+      {
+        "text": "jak",
+        "soundRu": "як",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "się",
+        "soundRu": "сье",
+        "en": "(oneself)",
+        "ru": "-ся"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "ma",
+        "soundRu": "ма",
+        "en": "has",
+        "ru": "имеет"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Jak się pani ma?",
+        "soundEn": "yahk sheh PAH-nyee mah",
+        "soundRu": "як сье па́-ни ма",
+        "ipa": "/jak ɕɛ ˈpaɲi ma/",
+        "note": "вежливо, женщине",
+        "audio": "audio/pl/phrases/jak-sie-pan-ma.also-1.mp3"
+      },
+      {
+        "text": "Co słychać?",
+        "soundEn": "tsoh SWIH-khahch",
+        "soundRu": "цо су̯ы́-хачь",
+        "ipa": "/t͡sɔ ˈswɨxat͡ɕ/",
+        "note": "по-дружески: «как дела?», «что нового?»",
+        "audio": "audio/pl/phrases/jak-sie-pan-ma.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 43
+    },
+    "audio": "audio/pl/phrases/jak-sie-pan-ma.mp3",
+    "verified": false
+  },
+  {
+    "id": "jak-to-sie-mowi-po-polsku",
+    "concept": "how-do-you-say-this-in-the-language",
+    "text": "Jak to się mówi po polsku?",
+    "en": "How do you say this in Polish?",
+    "ru": "Как это сказать по-польски?",
+    "ipa": "/jak tɔ ɕɛ ˈmuvi pɔ ˈpɔlsku/",
+    "soundEn": "yahk toh sheh MOO-vee poh POHL-skoo",
+    "soundRu": "як то сье му́-ви по по́л-ску",
+    "breakdown": [
+      {
+        "text": "jak",
+        "soundRu": "як",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "się mówi",
+        "soundRu": "сье му́-ви",
+        "en": "is said",
+        "ru": "говорится"
+      },
+      {
+        "text": "po polsku",
+        "soundRu": "по по́л-ску",
+        "en": "in Polish",
+        "ru": "по-польски"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Jak to jest po polsku?",
+        "soundEn": "yahk toh yest poh POHL-skoo",
+        "soundRu": "як то ест по по́л-ску",
+        "ipa": "/jak tɔ jɛst pɔ ˈpɔlsku/",
+        "note": "проще: «как это по-польски?»",
+        "audio": "audio/pl/phrases/jak-to-sie-mowi-po-polsku.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 44
+    },
+    "audio": "audio/pl/phrases/jak-to-sie-mowi-po-polsku.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-mowie-dobrze-po-polsku",
+    "concept": "i-dont-speak-the-language-well",
+    "text": "Nie mówię dobrze po polsku",
+    "en": "I don’t speak Polish well",
+    "ru": "Я плохо говорю по-польски",
+    "ipa": "/ɲɛ ˈmuvjɛ ˈdɔbʐɛ pɔ ˈpɔlsku/",
+    "soundEn": "nyeh MOO-vyeh DOH-bzheh poh POHL-skoo",
+    "soundRu": "нье му́-вье до́-бжэ по по́л-ску",
+    "breakdown": [
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "mówię",
+        "soundRu": "му́-вье",
+        "en": "I speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "dobrze",
+        "soundRu": "до́-бжэ",
+        "en": "well",
+        "ru": "хорошо"
+      },
+      {
+        "text": "po polsku",
+        "soundRu": "по по́л-ску",
+        "en": "in Polish",
+        "ru": "по-польски"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Słabo mówię po polsku",
+        "soundEn": "SWAH-boh MOO-vyeh poh POHL-skoo",
+        "soundRu": "су̯а́-бо му́-вье по по́л-ску",
+        "ipa": "/ˈswabɔ ˈmuvjɛ pɔ ˈpɔlsku/",
+        "note": "«слабо говорю по-польски»",
+        "audio": "audio/pl/phrases/nie-mowie-dobrze-po-polsku.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 45
+    },
+    "audio": "audio/pl/phrases/nie-mowie-dobrze-po-polsku.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-chce-tego",
+    "concept": "i-dont-want-this",
+    "text": "Nie chcę tego",
+    "en": "I don't want this",
+    "ru": "Я не хочу это",
+    "ipa": "/ɲɛ xt͡sɛ ˈtɛɡɔ/",
+    "soundEn": "nyeh khtseh TEH-goh",
+    "soundRu": "нье хцэ тэ́-го",
+    "context": "После {{nie|нье|не}} — родительный падеж: {{to|то|это}} → {{tego|тэ́-го|этого}}. Звучит прямо; мягче — {{Nie, dziękuję|нье джен-ку́-е|нет, спасибо}}.",
+    "breakdown": [
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "chcę",
+        "soundRu": "хцэ",
+        "en": "I want",
+        "ru": "хочу"
+      },
+      {
+        "text": "tego",
+        "soundRu": "тэ́-го",
+        "en": "this",
+        "ru": "этого"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 46
+    },
+    "audio": "audio/pl/phrases/nie-chce-tego.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-mi-to-napisac",
+    "concept": "write-it-down-for-me-please",
+    "text": "Proszę mi to napisać",
+    "en": "Write it down for me, please",
+    "ru": "Напишите мне это, пожалуйста",
+    "ipa": "/ˈprɔʂɛ mi tɔ naˈpisat͡ɕ/",
+    "soundEn": "PROH-sheh mee toh nah-PEE-sahch",
+    "soundRu": "про́-шэ ми то на-пи́-сачь",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "mi",
+        "soundRu": "ми",
+        "en": "for me",
+        "ru": "мне"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "napisać",
+        "soundRu": "на-пи́-сачь",
+        "en": "to write (down)",
+        "ru": "написать"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Może pan to napisać?",
+        "soundEn": "MOH-zheh pahn toh nah-PEE-sahch",
+        "soundRu": "мо́-жэ пан то на-пи́-сачь",
+        "ipa": "/ˈmɔʐɛ pan tɔ naˈpisat͡ɕ/",
+        "note": "мужчине: «можете это написать?»",
+        "audio": "audio/pl/phrases/prosze-mi-to-napisac.also-1.mp3"
+      },
+      {
+        "text": "Może pani to napisać?",
+        "soundEn": "MOH-zheh PAH-nyee toh nah-PEE-sahch",
+        "soundRu": "мо́-жэ па́-ни то на-пи́-сачь",
+        "ipa": "/ˈmɔʐɛ ˈpaɲi tɔ naˈpisat͡ɕ/",
+        "note": "женщине: «можете это написать?»",
+        "audio": "audio/pl/phrases/prosze-mi-to-napisac.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 47
+    },
+    "audio": "audio/pl/phrases/prosze-mi-to-napisac.mp3",
+    "verified": false
+  },
+  {
+    "id": "tak-poprosze",
+    "concept": "yes-please",
+    "text": "Tak, poproszę",
+    "en": "Yes, please",
+    "ru": "Да, пожалуйста",
+    "ipa": "/tak pɔˈprɔʂɛ/",
+    "soundEn": "tahk poh-PROH-sheh",
+    "soundRu": "так по-про́-шэ",
+    "context": "Ответ на предложение: {{Może kawy?|мо́-жэ ка́-вы|может, кофе?}} — {{Tak, poproszę|так по-про́-шэ|да, пожалуйста}}.",
+    "breakdown": [
+      {
+        "text": "tak",
+        "soundRu": "так",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like (please)",
+        "ru": "пожалуйста (прошу)"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 48
+    },
+    "audio": "audio/pl/phrases/tak-poprosze.mp3",
     "verified": false
   }
 ]

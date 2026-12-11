@@ -1,0 +1,692 @@
+[
+  {
+    "id": "duzy",
+    "concept": "big",
+    "text": "duży",
+    "en": "Big",
+    "ru": "Большой",
+    "ipa": "/ˈduʐɨ/",
+    "soundEn": "DOO-zhih",
+    "soundRu": "ду́-жы",
+    "context": "Формы: {{duża|ду́-жа|ж. р.}}, {{duże|ду́-жэ|ср. р.}}. Также {{wielki|вье́л-ки|огромный, великий}}. Противоположное — {{mały|ма́-у̯ы|маленький}}.",
+    "categories": [
+      "adjectives",
+      "clothes"
+    ],
+    "audio": "audio/pl/words/duzy.mp3",
+    "verified": false
+  },
+  {
+    "id": "maly",
+    "concept": "small",
+    "text": "mały",
+    "en": "Small",
+    "ru": "Маленький",
+    "ipa": "/ˈmawɨ/",
+    "soundEn": "MAH-wih",
+    "soundRu": "ма́-у̯ы",
+    "context": "Формы: {{mała|ма́-у̯а|ж. р.}}, {{małe|ма́-у̯э|ср. р.}}. {{mała kawa|ма́-у̯а ка́-ва|маленький кофе}}.",
+    "categories": [
+      "adjectives",
+      "clothes"
+    ],
+    "audio": "audio/pl/words/maly.mp3",
+    "verified": false
+  },
+  {
+    "id": "dobry",
+    "text": "dobry",
+    "en": "Good",
+    "ru": "Хороший",
+    "ipa": "/ˈdɔbrɨ/",
+    "soundEn": "DOH-brih",
+    "soundRu": "до́-бры",
+    "context": "Формы: {{dobra|до́-бра|ж. р.}}, {{dobre|до́-брэ|ср. р.}}. «Хорошо» — {{dobrze|до́-бжэ|хорошо}}. Также «вкусный» и «добрый»: {{dobra zupa|до́-бра зу́-па|вкусный суп}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/dobry.mp3",
+    "verified": false
+  },
+  {
+    "id": "zly",
+    "concept": "bad",
+    "text": "zły",
+    "en": "Bad; angry",
+    "ru": "Плохой; злой, сердитый",
+    "ipa": "/zwɨ/",
+    "soundEn": "zwih",
+    "soundRu": "зу̯ы",
+    "context": "Формы: {{zła|зу̯а|ж. р.}}, {{złe|зу̯э|ср. р.}}. {{Jestem zły|е́с-тэм зу̯ы|я сержусь}} (мужчина). «Плохо» — {{źle|зьле|плохо}}: {{Źle się czuję|зьле сье чу́-е|мне плохо}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/zly.mp3",
+    "verified": false
+  },
+  {
+    "id": "nowy",
+    "concept": "new",
+    "text": "nowy",
+    "en": "New",
+    "ru": "Новый",
+    "ipa": "/ˈnɔvɨ/",
+    "soundEn": "NOH-vih",
+    "soundRu": "но́-вы",
+    "context": "Формы: {{nowa|но́-ва|ж. р.}}, {{nowe|но́-вэ|ср. р.}}. {{Nowy Rok|но́-вы рок|Новый год}}. На этикетках: {{nowość|но́-восьчь|новинка}}.",
+    "categories": [
+      "adjectives",
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/nowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "stary",
+    "concept": "old",
+    "text": "stary",
+    "en": "Old",
+    "ru": "Старый",
+    "ipa": "/ˈstarɨ/",
+    "soundEn": "STAH-rih",
+    "soundRu": "ста́-ры",
+    "context": "Формы: {{stara|ста́-ра|ж. р.}}, {{stare|ста́-рэ|ср. р.}}. О людях вежливее {{starszy|ста́р-шы|пожилой}}. {{Stare Miasto|ста́-рэ мья́с-то|Старый город}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/stary.mp3",
+    "verified": false
+  },
+  {
+    "id": "mlody",
+    "concept": "young",
+    "text": "młody",
+    "en": "Young",
+    "ru": "Молодой",
+    "ipa": "/ˈmwɔdɨ/",
+    "soundEn": "MWOH-dih",
+    "soundRu": "му̯о́-ды",
+    "context": "Формы: {{młoda|му̯о́-да|ж. р.}}, {{młode|му̯о́-дэ|ср. р.}}. {{młodzi ludzie|му̯о́-джи лу́-дже|молодые люди}}. {{Pan Młody|пан му̯о́-ды|жених}}, {{Panna Młoda|па́н-на му̯о́-да|невеста}}.",
+    "categories": [
+      "adjectives",
+      "people"
+    ],
+    "audio": "audio/pl/words/mlody.mp3",
+    "verified": false
+  },
+  {
+    "id": "starszy",
+    "concept": "old-person-elderly",
+    "text": "starszy",
+    "en": "Elderly; older",
+    "ru": "Пожилой; старший",
+    "ipa": "/ˈstarʂɨ/",
+    "soundEn": "STAHR-shih",
+    "soundRu": "ста́р-шы",
+    "context": "Формы: {{starsza|ста́р-ша|ж. р.}}, {{starsze|ста́р-шэ|ср. р.}}. Вежливо о пожилых: {{starsza pani|ста́р-ша па́-ни|пожилая женщина}}, {{starszy pan|ста́р-шы пан|пожилой мужчина}}. Также «старше»: {{starszy brat|ста́р-шы брат|старший брат}}.",
+    "categories": [
+      "adjectives",
+      "people"
+    ],
+    "audio": "audio/pl/words/starszy.mp3",
+    "verified": false
+  },
+  {
+    "id": "goracy",
+    "concept": "hot",
+    "text": "gorący",
+    "en": "Hot",
+    "ru": "Горячий, жаркий",
+    "ipa": "/ɡɔˈrɔnt͡sɨ/",
+    "soundEn": "goh-ROHN-tsih",
+    "soundRu": "го-ро́н-цы",
+    "context": "Формы: {{gorąca|го-ро́н-ца|ж. р.}}, {{gorące|го-ро́н-цэ|ср. р.}}. {{gorąca herbata|го-ро́н-ца хэр-ба́-та|горячий чай}}. О погоде: {{Jest gorąco|ест го-ро́н-цо|жарко}}.",
+    "categories": [
+      "adjectives",
+      "weather"
+    ],
+    "audio": "audio/pl/words/goracy.mp3",
+    "verified": false
+  },
+  {
+    "id": "zimny",
+    "concept": "cold",
+    "text": "zimny",
+    "en": "Cold",
+    "ru": "Холодный",
+    "ipa": "/ˈʑimnɨ/",
+    "soundEn": "ZHEEM-nih",
+    "soundRu": "зи́м-ны",
+    "context": "Формы: {{zimna|зи́м-на|ж. р.}}, {{zimne|зи́м-нэ|ср. р.}}. {{zimna woda|зи́м-на во́-да|холодная вода}}. О погоде: {{Jest zimno|ест зи́м-но|холодно}}.",
+    "categories": [
+      "adjectives",
+      "weather"
+    ],
+    "audio": "audio/pl/words/zimny.mp3",
+    "verified": false
+  },
+  {
+    "id": "cieply",
+    "concept": "warm",
+    "text": "ciepły",
+    "en": "Warm",
+    "ru": "Тёплый",
+    "ipa": "/ˈt͡ɕɛpwɨ/",
+    "soundEn": "CHEH-pwih",
+    "soundRu": "че́-пу̯ы",
+    "context": "Формы: {{ciepła|че́-пу̯а|ж. р.}}, {{ciepłe|че́-пу̯э|ср. р.}}. {{ciepła woda|че́-пу̯а во́-да|тёплая вода}}. О погоде: {{Jest ciepło|ест че́-пу̯о|тепло}}.",
+    "categories": [
+      "adjectives",
+      "weather"
+    ],
+    "audio": "audio/pl/words/cieply.mp3",
+    "verified": false
+  },
+  {
+    "id": "chlodny",
+    "concept": "cool",
+    "text": "chłodny",
+    "en": "Cool",
+    "ru": "Прохладный",
+    "ipa": "/ˈxwɔdnɨ/",
+    "soundEn": "KHWOHD-nih",
+    "soundRu": "ху̯о́д-ны",
+    "context": "Формы: {{chłodna|ху̯о́д-на|ж. р.}}, {{chłodne|ху̯о́д-нэ|ср. р.}}. О погоде: {{Jest chłodno|ест ху̯о́д-но|прохладно}}.",
+    "categories": [
+      "adjectives",
+      "weather"
+    ],
+    "audio": "audio/pl/words/chlodny.mp3",
+    "verified": false
+  },
+  {
+    "id": "tani",
+    "concept": "cheap",
+    "text": "tani",
+    "en": "Cheap",
+    "ru": "Дешёвый",
+    "ipa": "/ˈtaɲi/",
+    "soundEn": "TAH-nyee",
+    "soundRu": "та́-ни",
+    "context": "Формы: {{tania|та́-ня|ж. р.}}, {{tanie|та́-нье|ср. р.}}. «Дешевле» — {{taniej|та́-ньей|дешевле}}: {{Czy jest coś taniej?|чы ест цось та́-ньей|есть что-нибудь подешевле?}}",
+    "categories": [
+      "adjectives",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/tani.mp3",
+    "verified": false
+  },
+  {
+    "id": "drogi",
+    "concept": "expensive",
+    "text": "drogi",
+    "en": "Expensive; dear",
+    "ru": "Дорогой",
+    "ipa": "/ˈdrɔɡi/",
+    "soundEn": "DROH-gee",
+    "soundRu": "дро́-ги",
+    "context": "Формы: {{droga|дро́-га|ж. р.}}, {{drogie|дро́-гье|ср. р.}}. {{Za drogo|за дро́-го|слишком дорого}}. Как и в русском, ещё и «дорогой» (милый). Не путать с {{droga|дро́-га|дорога}}.",
+    "categories": [
+      "adjectives",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/drogi.mp3",
+    "verified": false
+  },
+  {
+    "id": "szybki",
+    "concept": "fast",
+    "text": "szybki",
+    "en": "Fast",
+    "ru": "Быстрый",
+    "ipa": "/ˈʂɨpki/",
+    "soundEn": "SHIP-kee",
+    "soundRu": "шы́п-ки",
+    "context": "Формы: {{szybka|шы́п-ка|ж. р.}}, {{szybkie|шы́п-ке|ср. р.}}. «Быстро» — {{szybko|шы́п-ко|быстро}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/szybki.mp3",
+    "verified": false
+  },
+  {
+    "id": "wolny",
+    "concept": "slow",
+    "text": "wolny",
+    "en": "Slow; free",
+    "ru": "Медленный; свободный",
+    "ipa": "/ˈvɔlnɨ/",
+    "soundEn": "VOHL-nih",
+    "soundRu": "во́л-ны",
+    "context": "Формы: {{wolna|во́л-на|ж. р.}}, {{wolne|во́л-нэ|ср. р.}}. Два значения: «медленный» и «свободный»: {{wolne miejsce|во́л-нэ мье́й-сцэ|свободное место}}. «Медленнее» — {{wolniej|во́л-ньей|медленнее}}: {{Proszę mówić wolniej|про́-шэ му́-вичь во́л-ньей|говорите медленнее, пожалуйста}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/wolny.mp3",
+    "verified": false
+  },
+  {
+    "id": "latwy",
+    "concept": "easy",
+    "text": "łatwy",
+    "en": "Easy",
+    "ru": "Лёгкий, простой",
+    "ipa": "/ˈwatfɨ/",
+    "soundEn": "WAHT-fih",
+    "soundRu": "у̯а́т-фы",
+    "context": "Формы: {{łatwa|у̯а́т-фа|ж. р.}}, {{łatwe|у̯а́т-фэ|ср. р.}}. «Легко» — {{łatwo|у̯а́т-фо|легко}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/latwy.mp3",
+    "verified": false
+  },
+  {
+    "id": "trudny",
+    "concept": "difficult",
+    "text": "trudny",
+    "en": "Difficult",
+    "ru": "Трудный, сложный",
+    "ipa": "/ˈtrudnɨ/",
+    "soundEn": "TROOD-nih",
+    "soundRu": "тру́д-ны",
+    "context": "Формы: {{trudna|тру́д-на|ж. р.}}, {{trudne|тру́д-нэ|ср. р.}}. {{Polski jest trudny|по́л-ски ест тру́д-ны|польский трудный}}. «Трудно» — {{trudno|тру́д-но|трудно; ну что ж поделаешь}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/trudny.mp3",
+    "verified": false
+  },
+  {
+    "id": "pelny",
+    "concept": "full",
+    "text": "pełny",
+    "en": "Full",
+    "ru": "Полный",
+    "ipa": "/ˈpɛwnɨ/",
+    "soundEn": "PEW-nih",
+    "soundRu": "пэ́у̯-ны",
+    "context": "Формы: {{pełna|пэ́у̯-на|ж. р.}}, {{pełne|пэ́у̯-нэ|ср. р.}}. Противоположное — {{pusty|пу́с-ты|пустой}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/pelny.mp3",
+    "verified": false
+  },
+  {
+    "id": "pusty",
+    "concept": "empty",
+    "text": "pusty",
+    "en": "Empty",
+    "ru": "Пустой",
+    "ipa": "/ˈpustɨ/",
+    "soundEn": "POOS-tih",
+    "soundRu": "пу́с-ты",
+    "context": "Формы: {{pusta|пу́с-та|ж. р.}}, {{puste|пу́с-тэ|ср. р.}}. {{pusta butelka|пу́с-та бу-тэ́л-ка|пустая бутылка}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/pusty.mp3",
+    "verified": false
+  },
+  {
+    "id": "czysty",
+    "concept": "clean",
+    "text": "czysty",
+    "en": "Clean",
+    "ru": "Чистый",
+    "ipa": "/ˈt͡ʂɨstɨ/",
+    "soundEn": "CHIS-tih",
+    "soundRu": "чы́с-ты",
+    "context": "Формы: {{czysta|чы́с-та|ж. р.}}, {{czyste|чы́с-тэ|ср. р.}}. {{czysta woda|чы́с-та во́-да|чистая вода}}.",
+    "categories": [
+      "adjectives",
+      "home"
+    ],
+    "audio": "audio/pl/words/czysty.mp3",
+    "verified": false
+  },
+  {
+    "id": "brudny",
+    "concept": "dirty",
+    "text": "brudny",
+    "en": "Dirty",
+    "ru": "Грязный",
+    "ipa": "/ˈbrudnɨ/",
+    "soundEn": "BROOD-nih",
+    "soundRu": "бру́д-ны",
+    "context": "Формы: {{brudna|бру́д-на|ж. р.}}, {{brudne|бру́д-нэ|ср. р.}}. {{brudny talerz|бру́д-ны та́-леш|грязная тарелка}}.",
+    "categories": [
+      "adjectives",
+      "home"
+    ],
+    "audio": "audio/pl/words/brudny.mp3",
+    "verified": false
+  },
+  {
+    "id": "dlugi",
+    "concept": "long",
+    "text": "długi",
+    "en": "Long",
+    "ru": "Длинный",
+    "ipa": "/ˈdwuɡi/",
+    "soundEn": "DWOO-gee",
+    "soundRu": "ду̯у́-ги",
+    "context": "Формы: {{długa|ду̯у́-га|ж. р.}}, {{długie|ду̯у́-гье|ср. р.}}. «Долго» — {{długo|ду̯у́-го|долго}}. {{dług|ду̯ук|долг}} — другое слово.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/dlugi.mp3",
+    "verified": false
+  },
+  {
+    "id": "krotki",
+    "concept": "short",
+    "text": "krótki",
+    "en": "Short (length)",
+    "ru": "Короткий",
+    "ipa": "/ˈkrutki/",
+    "soundEn": "KROOT-kee",
+    "soundRu": "кру́т-ки",
+    "context": "Формы: {{krótka|кру́т-ка|ж. р.}}, {{krótkie|кру́т-ке|ср. р.}}. «Коротко», «недолго» — {{krótko|кру́т-ко|коротко}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/krotki.mp3",
+    "verified": false
+  },
+  {
+    "id": "wysoki",
+    "concept": "tall",
+    "text": "wysoki",
+    "en": "Tall, high",
+    "ru": "Высокий",
+    "ipa": "/vɨˈsɔki/",
+    "soundEn": "vih-SOH-kee",
+    "soundRu": "вы-со́-ки",
+    "context": "Формы: {{wysoka|вы-со́-ка|ж. р.}}, {{wysokie|вы-со́-ке|ср. р.}}. О людях и о вещах: {{wysoki dom|вы-со́-ки дом|высокий дом}}, {{wysoka cena|вы-со́-ка цэ́-на|высокая цена}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/wysoki.mp3",
+    "verified": false
+  },
+  {
+    "id": "niski",
+    "concept": "short-height-low",
+    "text": "niski",
+    "en": "Short (height), low",
+    "ru": "Низкий",
+    "ipa": "/ˈɲiski/",
+    "soundEn": "NYEES-kee",
+    "soundRu": "ни́с-ки",
+    "context": "Формы: {{niska|ни́с-ка|ж. р.}}, {{niskie|ни́с-ке|ср. р.}}. {{niska cena|ни́с-ка цэ́-на|низкая цена}}; о человеке — «невысокий».",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/niski.mp3",
+    "verified": false
+  },
+  {
+    "id": "ciezki",
+    "concept": "heavy",
+    "text": "ciężki",
+    "en": "Heavy",
+    "ru": "Тяжёлый",
+    "ipa": "/ˈt͡ɕɛ̃ʂki/",
+    "soundEn": "CHENSH-kee",
+    "soundRu": "че́нш-ки",
+    "context": "Формы: {{ciężka|че́нш-ка|ж. р.}}, {{ciężkie|че́нш-ке|ср. р.}}. Также «трудный»: {{ciężki dzień|че́нш-ки джень|тяжёлый день}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/ciezki.mp3",
+    "verified": false
+  },
+  {
+    "id": "lekki",
+    "concept": "light-weight",
+    "text": "lekki",
+    "en": "Light (weight)",
+    "ru": "Лёгкий (по весу)",
+    "ipa": "/ˈlɛkki/",
+    "soundEn": "LEK-kee",
+    "soundRu": "ле́к-ки",
+    "context": "Формы: {{lekka|ле́к-ка|ж. р.}}, {{lekkie|ле́к-ке|ср. р.}}. «Лёгкий» в смысле «простой» — {{łatwy|у̯а́т-фы|лёгкий, простой}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/lekki.mp3",
+    "verified": false
+  },
+  {
+    "id": "prawidlowy",
+    "concept": "right",
+    "text": "prawidłowy",
+    "en": "Right, correct",
+    "ru": "Правильный, верный",
+    "ipa": "/praviˈdwɔvɨ/",
+    "soundEn": "prah-vee-DWOH-vih",
+    "soundRu": "пра-ви-ду̯о́-вы",
+    "context": "Формы: {{prawidłowa|пра-ви-ду̯о́-ва|ж. р.}}, {{prawidłowe|пра-ви-ду̯о́-вэ|ср. р.}}. В разговоре проще: {{Dobrze!|до́-бжэ|правильно!}}, {{Zgadza się|зга́-дза сье|верно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/prawidlowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "nieprawidlowy",
+    "concept": "wrong",
+    "text": "nieprawidłowy",
+    "en": "Wrong, incorrect",
+    "ru": "Неправильный, неверный",
+    "ipa": "/ɲɛpraviˈdwɔvɨ/",
+    "soundEn": "nyeh-prah-vee-DWOH-vih",
+    "soundRu": "нье-пра-ви-ду̯о́-вы",
+    "context": "Формы: {{nieprawidłowa|нье-пра-ви-ду̯о́-ва|ж. р.}}, {{nieprawidłowe|нье-пра-ви-ду̯о́-вэ|ср. р.}}. На экране банкомата: {{nieprawidłowy PIN|нье-пра-ви-ду̯о́-вы пин|неверный ПИН-код}}. По телефону «не тот номер» — {{pomyłka|по-мы́у̯-ка|ошибка}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/nieprawidlowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "smaczny",
+    "concept": "tasty",
+    "text": "smaczny",
+    "en": "Tasty, delicious",
+    "ru": "Вкусный",
+    "ipa": "/ˈsmat͡ʂnɨ/",
+    "soundEn": "SMAHCH-nih",
+    "soundRu": "сма́ч-ны",
+    "context": "Формы: {{smaczna|сма́ч-на|ж. р.}}, {{smaczne|сма́ч-нэ|ср. р.}}. Очень вкусно — {{pyszne|пы́ш-нэ|очень вкусное}}. {{Smacznego!|смач-нэ́-го|приятного аппетита!}}",
+    "categories": [
+      "adjectives",
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/smaczny.mp3",
+    "verified": false
+  },
+  {
+    "id": "piekny",
+    "concept": "beautiful",
+    "text": "piękny",
+    "en": "Beautiful",
+    "ru": "Красивый, прекрасный",
+    "ipa": "/ˈpjɛŋknɨ/",
+    "soundEn": "PYENK-nih",
+    "soundRu": "пье́нк-ны",
+    "context": "Формы: {{piękna|пье́н-кна|ж. р.}}, {{piękne|пье́н-кнэ|ср. р.}}. На каждый день чаще {{ładny|у̯а́д-ны|красивый, симпатичный}}. {{Pięknie!|пье́н-кнье|прекрасно!}}",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/piekny.mp3",
+    "verified": false
+  },
+  {
+    "id": "ciekawy",
+    "concept": "interesting",
+    "text": "ciekawy",
+    "en": "Interesting",
+    "ru": "Интересный",
+    "ipa": "/t͡ɕɛˈkavɨ/",
+    "soundEn": "cheh-KAH-vih",
+    "soundRu": "че-ка́-вы",
+    "context": "Формы: {{ciekawa|че-ка́-ва|ж. р.}}, {{ciekawe|че-ка́-вэ|ср. р.}}. {{To ciekawe|то че-ка́-вэ|это интересно}}. Также «любопытный».",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/ciekawy.mp3",
+    "verified": false
+  },
+  {
+    "id": "nudny",
+    "concept": "boring",
+    "text": "nudny",
+    "en": "Boring",
+    "ru": "Скучный",
+    "ipa": "/ˈnudnɨ/",
+    "soundEn": "NOOD-nih",
+    "soundRu": "ну́д-ны",
+    "context": "Формы: {{nudna|ну́д-на|ж. р.}}, {{nudne|ну́д-нэ|ср. р.}}. Похоже на «нудный», но значит просто «скучный». {{Nudzę się|ну́-дзэ сье|мне скучно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/nudny.mp3",
+    "verified": false
+  },
+  {
+    "id": "zmeczony",
+    "concept": "tired",
+    "text": "zmęczony",
+    "en": "Tired",
+    "ru": "Усталый",
+    "ipa": "/zmɛnˈt͡ʂɔnɨ/",
+    "soundEn": "zmen-CHOH-nih",
+    "soundRu": "змэн-чо́-ны",
+    "context": "Формы: {{zmęczona|змэн-чо́-на|ж. р.}}, {{zmęczone|змэн-чо́-нэ|ср. р.}}. {{Jestem zmęczony|е́с-тэм змэн-чо́-ны|я устал}} (мужчина), {{Jestem zmęczona|е́с-тэм змэн-чо́-на|я устала}} (женщина).",
+    "categories": [
+      "adjectives",
+      "feelings"
+    ],
+    "audio": "audio/pl/words/zmeczony.mp3",
+    "verified": false
+  },
+  {
+    "id": "gotowy",
+    "concept": "ready",
+    "text": "gotowy",
+    "en": "Ready",
+    "ru": "Готовый",
+    "ipa": "/ɡɔˈtɔvɨ/",
+    "soundEn": "goh-TOH-vih",
+    "soundRu": "го-то́-вы",
+    "context": "Формы: {{gotowa|го-то́-ва|ж. р.}}, {{gotowe|го-то́-вэ|ср. р.}}. {{Jestem gotowy|е́с-тэм го-то́-вы|я готов}}. «Готовить (еду)» — {{gotować|го-то́-вачь|варить, готовить}}. А {{gotówka|го-ту́ф-ка|наличные}} — «готовые» деньги.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/gotowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "wazny",
+    "concept": "important",
+    "text": "ważny",
+    "en": "Important; valid",
+    "ru": "Важный; действительный",
+    "ipa": "/ˈvaʐnɨ/",
+    "soundEn": "VAHZH-nih",
+    "soundRu": "ва́ж-ны",
+    "context": "Формы: {{ważna|ва́ж-на|ж. р.}}, {{ważne|ва́ж-нэ|ср. р.}}. Второе значение — «действительный» (о билете, документе): {{Bilet jest ważny|би́-лет ест ва́ж-ны|билет действителен}}, {{ważny do|ва́ж-ны до|действителен до}}.",
+    "categories": [
+      "adjectives",
+      "transport"
+    ],
+    "audio": "audio/pl/words/wazny.mp3",
+    "verified": false
+  },
+  {
+    "id": "mozliwy",
+    "concept": "possible",
+    "text": "możliwy",
+    "en": "Possible",
+    "ru": "Возможный",
+    "ipa": "/mɔˈʐlivɨ/",
+    "soundEn": "moh-ZHLEE-vih",
+    "soundRu": "мо-жли́-вы",
+    "context": "Формы: {{możliwa|мо-жли́-ва|ж. р.}}, {{możliwe|мо-жли́-вэ|ср. р.}}. {{To możliwe|то мо-жли́-вэ|это возможно}}. «Можно» — {{można|мо́ж-на|можно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/mozliwy.mp3",
+    "verified": false
+  },
+  {
+    "id": "niemozliwy",
+    "concept": "impossible",
+    "text": "niemożliwy",
+    "en": "Impossible",
+    "ru": "Невозможный",
+    "ipa": "/ɲɛmɔˈʐlivɨ/",
+    "soundEn": "nyeh-moh-ZHLEE-vih",
+    "soundRu": "нье-мо-жли́-вы",
+    "context": "Формы: {{niemożliwa|нье-мо-жли́-ва|ж. р.}}, {{niemożliwe|нье-мо-жли́-вэ|ср. р.}}. {{To niemożliwe!|то нье-мо-жли́-вэ|это невозможно!}}",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/niemozliwy.mp3",
+    "verified": false
+  },
+  {
+    "id": "ostry",
+    "concept": "spicy",
+    "text": "ostry",
+    "en": "Spicy (hot); sharp",
+    "ru": "Острый",
+    "ipa": "/ˈɔstrɨ/",
+    "soundEn": "OHS-trih",
+    "soundRu": "о́с-тры",
+    "context": "Формы: {{ostra|о́с-тра|ж. р.}}, {{ostre|о́с-трэ|ср. р.}}. {{ostry sos|о́с-тры сос|острый соус}}. Неострый, мягкий — {{łagodny|у̯а-го́д-ны|мягкий, неострый}}.",
+    "categories": [
+      "adjectives",
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/ostry.mp3",
+    "verified": false
+  },
+  {
+    "id": "slodki",
+    "concept": "sweet",
+    "text": "słodki",
+    "en": "Sweet",
+    "ru": "Сладкий",
+    "ipa": "/ˈswɔtki/",
+    "soundEn": "SWOHT-kee",
+    "soundRu": "су̯о́т-ки",
+    "context": "Формы: {{słodka|су̯о́т-ка|ж. р.}}, {{słodkie|су̯о́т-ке|ср. р.}}. Также «милый» (о ребёнке). {{bez cukru|бэс цу́-кру|без сахара}} — на этикетках.",
+    "categories": [
+      "adjectives",
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/slodki.mp3",
+    "verified": false
+  },
+  {
+    "id": "bezplatny",
+    "concept": "free-of-charge",
+    "text": "bezpłatny",
+    "en": "Free (of charge)",
+    "ru": "Бесплатный",
+    "ipa": "/bɛsˈpwatnɨ/",
+    "soundEn": "bes-PWAHT-nih",
+    "soundRu": "бэс-пу̯а́т-ны",
+    "context": "Формы: {{bezpłatna|бэс-пу̯а́т-на|ж. р.}}, {{bezpłatne|бэс-пу̯а́т-нэ|ср. р.}}. На табличках: {{wstęp bezpłatny|фстэмп бэс-пу̯а́т-ны|вход бесплатный}}. Синоним — {{darmowy|дар-мо́-вы|бесплатный}}; в разговоре {{za darmo|за да́р-мо|бесплатно, даром}}.",
+    "categories": [
+      "adjectives",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/bezplatny.mp3",
+    "verified": false
+  }
+]

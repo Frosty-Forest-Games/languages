@@ -1,6 +1,7 @@
 [
   {
     "id": "wejscie",
+    "concept": "entrance-in-the-wild",
     "text": "wejście",
     "gender": "n",
     "en": "Entrance",
@@ -21,6 +22,7 @@
   },
   {
     "id": "wyjscie",
+    "concept": "exit",
     "text": "wyjście",
     "gender": "n",
     "en": "Exit",
@@ -41,6 +43,7 @@
   },
   {
     "id": "otwarte",
+    "concept": "open",
     "text": "otwarte",
     "en": "Open",
     "ru": "Открыто",
@@ -60,6 +63,7 @@
   },
   {
     "id": "zamkniete",
+    "concept": "closed",
     "text": "zamknięte",
     "en": "Closed",
     "ru": "Закрыто",
@@ -79,6 +83,7 @@
   },
   {
     "id": "toaleta",
+    "concept": "toilet",
     "text": "toaleta",
     "gender": "f",
     "en": "Toilet",
@@ -99,6 +104,7 @@
   },
   {
     "id": "damska",
+    "concept": "woman",
     "text": "damska",
     "en": "Women's (toilet)",
     "ru": "Женский (туалет)",
@@ -118,6 +124,7 @@
   },
   {
     "id": "meska",
+    "concept": "man",
     "text": "męska",
     "en": "Men's (toilet)",
     "ru": "Мужской (туалет)",
@@ -137,6 +144,7 @@
   },
   {
     "id": "pchac",
+    "concept": "push",
     "text": "pchać",
     "en": "Push",
     "ru": "От себя",
@@ -156,6 +164,7 @@
   },
   {
     "id": "ciagnac",
+    "concept": "pull",
     "text": "ciągnąć",
     "en": "Pull",
     "ru": "На себя",
@@ -175,6 +184,7 @@
   },
   {
     "id": "apteka",
+    "concept": "pharmacy",
     "text": "apteka",
     "gender": "f",
     "en": "Pharmacy",
@@ -194,6 +204,7 @@
   },
   {
     "id": "kasa",
+    "concept": "cash-desk-checkout",
     "text": "kasa",
     "gender": "f",
     "en": "Cash desk, checkout",
@@ -252,6 +263,7 @@
   },
   {
     "id": "wstep-wzbroniony",
+    "concept": "no-entry",
     "text": "wstęp wzbroniony",
     "en": "No entry",
     "ru": "Вход воспрещён",
@@ -271,6 +283,7 @@
   },
   {
     "id": "wyjscie-awaryjne",
+    "concept": "emergency-exit",
     "text": "wyjście awaryjne",
     "gender": "n",
     "en": "Emergency exit",
@@ -290,6 +303,7 @@
   },
   {
     "id": "przystanek",
+    "concept": "stop",
     "text": "przystanek",
     "gender": "m",
     "en": "Bus or tram stop",
@@ -309,6 +323,7 @@
   },
   {
     "id": "dworzec",
+    "concept": "station",
     "text": "dworzec",
     "gender": "m",
     "en": "Station",
@@ -329,6 +344,7 @@
   },
   {
     "id": "kantor",
+    "concept": "currency-exchange",
     "text": "kantor",
     "gender": "m",
     "en": "Currency exchange",
@@ -349,6 +365,7 @@
   },
   {
     "id": "bankomat",
+    "concept": "atm",
     "text": "bankomat",
     "gender": "m",
     "en": "Cash machine, ATM",
@@ -368,6 +385,7 @@
   },
   {
     "id": "promocja",
+    "concept": "special-offer",
     "text": "promocja",
     "gender": "f",
     "en": "Special offer",
@@ -388,6 +406,7 @@
   },
   {
     "id": "wyprzedaz",
+    "concept": "sale",
     "text": "wyprzedaż",
     "gender": "f",
     "en": "Sale",
@@ -407,6 +426,7 @@
   },
   {
     "id": "uwaga",
+    "concept": "attention",
     "text": "uwaga",
     "gender": "f",
     "en": "Caution! / Attention",
@@ -427,6 +447,7 @@
   },
   {
     "id": "informacja",
+    "concept": "information",
     "text": "informacja",
     "gender": "f",
     "en": "Information (desk)",
@@ -446,6 +467,7 @@
   },
   {
     "id": "szpital",
+    "concept": "hospital",
     "text": "szpital",
     "gender": "m",
     "en": "Hospital",
@@ -465,6 +487,7 @@
   },
   {
     "id": "godziny-otwarcia",
+    "concept": "opening-hours",
     "text": "godziny otwarcia",
     "en": "Opening hours",
     "ru": "Часы работы",
@@ -483,6 +506,7 @@
   },
   {
     "id": "wolne",
+    "concept": "free",
     "text": "wolne",
     "en": "Free / Vacant",
     "ru": "Свободно",
@@ -502,6 +526,7 @@
   },
   {
     "id": "zajete",
+    "concept": "busy",
     "text": "zajęte",
     "en": "Occupied / Taken",
     "ru": "Занято",
@@ -516,6 +541,71 @@
       "order": 27
     },
     "audio": "audio/pl/words/zajete.mp3",
+    "verified": false
+  },
+  {
+    "id": "przerwa",
+    "concept": "break",
+    "text": "przerwa",
+    "gender": "f",
+    "en": "Break (closed for a break)",
+    "ru": "Перерыв",
+    "ipa": "/ˈpʂɛrva/",
+    "soundEn": "PSHER-vah",
+    "soundRu": "пшэ́р-ва",
+    "context": "Табличка на двери: {{Przerwa|пшэ́р-ва|перерыв}} 13:00–13:30. Также перемена в школе и антракт.",
+    "categories": [
+      "shopping",
+      "in-the-wild"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 28
+    },
+    "audio": "audio/pl/words/przerwa.mp3",
+    "verified": false
+  },
+  {
+    "id": "zakaz-palenia",
+    "concept": "no-smoking",
+    "text": "zakaz palenia",
+    "gender": "m",
+    "en": "No smoking",
+    "ru": "Курить запрещено",
+    "ipa": "/ˈzakas paˈlɛɲa/",
+    "soundEn": "ZAH-kahs pah-LEH-nyah",
+    "soundRu": "за́-кас па-ле́-ня",
+    "context": "{{zakaz|за́-кас|запрет}} — частое слово на табличках: {{zakaz wstępu|за́-кас фстэ́м-пу|вход запрещён}}, {{zakaz parkowania|за́-кас пар-ко-ва́-ня|стоянка запрещена}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 29
+    },
+    "audio": "audio/pl/words/zakaz-palenia.mp3",
+    "verified": false
+  },
+  {
+    "id": "metro",
+    "concept": "metro",
+    "text": "metro",
+    "gender": "n",
+    "en": "Metro",
+    "ru": "Метро",
+    "ipa": "/ˈmɛtrɔ/",
+    "soundEn": "MEH-troh",
+    "soundRu": "мэ́-тро",
+    "context": "Метро есть только в Варшаве (две линии); знак — красная буква {{M|м}}. В отличие от русского, слово склоняется: {{w metrze|вмэ́-тшэ|в метро}}, {{do metra|до мэ́-тра|к метро}}.",
+    "categories": [
+      "transport",
+      "international"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 30
+    },
+    "audio": "audio/pl/words/metro.mp3",
     "verified": false
   }
 ]

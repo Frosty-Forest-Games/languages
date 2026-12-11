@@ -1,6 +1,7 @@
 [
   {
     "id": "poniedzialek",
+    "concept": "monday",
     "text": "poniedziałek",
     "gender": "m",
     "en": "Monday",
@@ -17,6 +18,7 @@
   },
   {
     "id": "wtorek",
+    "concept": "tuesday",
     "text": "wtorek",
     "gender": "m",
     "en": "Tuesday",
@@ -33,6 +35,7 @@
   },
   {
     "id": "sroda",
+    "concept": "wednesday",
     "text": "środa",
     "gender": "f",
     "en": "Wednesday",
@@ -49,6 +52,7 @@
   },
   {
     "id": "czwartek",
+    "concept": "thursday",
     "text": "czwartek",
     "gender": "m",
     "en": "Thursday",
@@ -65,6 +69,7 @@
   },
   {
     "id": "piatek",
+    "concept": "friday",
     "text": "piątek",
     "gender": "m",
     "en": "Friday",
@@ -81,6 +86,7 @@
   },
   {
     "id": "sobota",
+    "concept": "saturday",
     "text": "sobota",
     "gender": "f",
     "en": "Saturday",
@@ -97,6 +103,7 @@
   },
   {
     "id": "niedziela",
+    "concept": "sunday",
     "text": "niedziela",
     "gender": "f",
     "en": "Sunday",
@@ -113,6 +120,7 @@
   },
   {
     "id": "styczen",
+    "concept": "january",
     "text": "styczeń",
     "gender": "m",
     "en": "January",
@@ -129,6 +137,7 @@
   },
   {
     "id": "luty",
+    "concept": "february",
     "text": "luty",
     "gender": "m",
     "en": "February",
@@ -145,6 +154,7 @@
   },
   {
     "id": "marzec",
+    "concept": "march",
     "text": "marzec",
     "gender": "m",
     "en": "March",
@@ -161,6 +171,7 @@
   },
   {
     "id": "kwiecien",
+    "concept": "april",
     "text": "kwiecień",
     "gender": "m",
     "en": "April",
@@ -177,6 +188,7 @@
   },
   {
     "id": "maj",
+    "concept": "may",
     "text": "maj",
     "gender": "m",
     "en": "May",
@@ -193,6 +205,7 @@
   },
   {
     "id": "czerwiec",
+    "concept": "june",
     "text": "czerwiec",
     "gender": "m",
     "en": "June",
@@ -209,6 +222,7 @@
   },
   {
     "id": "lipiec",
+    "concept": "july",
     "text": "lipiec",
     "gender": "m",
     "en": "July",
@@ -225,6 +239,7 @@
   },
   {
     "id": "sierpien",
+    "concept": "august",
     "text": "sierpień",
     "gender": "m",
     "en": "August",
@@ -241,6 +256,7 @@
   },
   {
     "id": "wrzesien",
+    "concept": "september",
     "text": "wrzesień",
     "gender": "m",
     "en": "September",
@@ -257,6 +273,7 @@
   },
   {
     "id": "pazdziernik",
+    "concept": "october",
     "text": "październik",
     "gender": "m",
     "en": "October",
@@ -273,6 +290,7 @@
   },
   {
     "id": "listopad",
+    "concept": "november",
     "text": "listopad",
     "gender": "m",
     "en": "November",
@@ -289,6 +307,7 @@
   },
   {
     "id": "grudzien",
+    "concept": "december",
     "text": "grudzień",
     "gender": "m",
     "en": "December",
@@ -305,6 +324,7 @@
   },
   {
     "id": "wiosna",
+    "concept": "spring",
     "text": "wiosna",
     "gender": "f",
     "en": "Spring",
@@ -321,6 +341,7 @@
   },
   {
     "id": "lato",
+    "concept": "summer",
     "text": "lato",
     "gender": "n",
     "en": "Summer",
@@ -337,6 +358,7 @@
   },
   {
     "id": "jesien",
+    "concept": "autumn",
     "text": "jesień",
     "gender": "f",
     "en": "Autumn",
@@ -353,6 +375,7 @@
   },
   {
     "id": "zima",
+    "concept": "winter",
     "text": "zima",
     "gender": "f",
     "en": "Winter",
