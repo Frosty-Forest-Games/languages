@@ -1,0 +1,438 @@
+[
+  {
+    "id": "temps-weather",
+    "concept": "weather",
+    "text": "le temps",
+    "gender": "m",
+    "en": "Weather; time",
+    "ru": "Погода; время",
+    "ipa": "/lə tɑ̃/",
+    "soundEn": "luh TAHⁿ",
+    "soundRu": "лё та́ⁿ",
+    "context": "То же слово, что «время». {{Quel temps fait-il ?|кэль таⁿ фэ-ти́ль|какая погода?}} — {{Il fait beau|иль фэ бо́|хорошая погода}}, {{Il fait mauvais|иль фэ мо-вэ́|плохая погода}}. {{p|пэ}} и {{s|эс}} не читаются.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/temps-weather.mp3",
+    "verified": false
+  },
+  {
+    "id": "meteo",
+    "concept": "weather-forecast",
+    "text": "la météo",
+    "gender": "f",
+    "en": "Weather forecast",
+    "ru": "Прогноз погоды",
+    "ipa": "/la me.te.o/",
+    "soundEn": "lah may-tay-OH",
+    "soundRu": "ла мэ-тэ-о́",
+    "context": "Сокращение от {{la météorologie|ла мэ-тэ-о-ро-ло-жи́|метеорология}}. Предупреждения: {{vigilance orange|ви-жи-лаⁿс о-ра́ⁿж|оранжевый уровень опасности}} — серьёзно, {{vigilance rouge|ви-жи-лаⁿс ру́ж|красный уровень}} — очень опасно.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/meteo.mp3",
+    "verified": false
+  },
+  {
+    "id": "soleil",
+    "concept": "sun",
+    "text": "le soleil",
+    "gender": "m",
+    "en": "Sun",
+    "ru": "Солнце",
+    "ipa": "/lə sɔ.lɛj/",
+    "soundEn": "luh soh-LEHY",
+    "soundRu": "лё со-лэ́й",
+    "context": "Конец слова читается «эй»: «со-лэ́й». {{Il y a du soleil|и-ли-я дю со-лэ́й|солнечно}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/soleil.mp3",
+    "verified": false
+  },
+  {
+    "id": "ensoleille",
+    "concept": "sunny",
+    "text": "ensoleillé",
+    "en": "Sunny",
+    "ru": "Солнечный",
+    "ipa": "/ɑ̃.sɔ.le.je/",
+    "soundEn": "ahⁿ-soh-lay-YAY",
+    "soundRu": "аⁿ-со-лэ-йэ́",
+    "context": "Ж. р.: {{ensoleillée|аⁿ-со-лэ-йэ́|солнечная}}. Чаще говорят просто {{Il fait beau|иль фэ бо́|хорошая погода}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/ensoleille.mp3",
+    "verified": false
+  },
+  {
+    "id": "pluie",
+    "concept": "rain",
+    "text": "la pluie",
+    "gender": "f",
+    "en": "Rain",
+    "ru": "Дождь",
+    "ipa": "/la plɥi/",
+    "soundEn": "lah PLWEE",
+    "soundRu": "ла плюи́",
+    "context": "Идёт дождь — {{Il pleut|иль плё́|идёт дождь}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/pluie.mp3",
+    "verified": false
+  },
+  {
+    "id": "pluvieux",
+    "concept": "rainy",
+    "text": "pluvieux",
+    "en": "Rainy",
+    "ru": "Дождливый",
+    "ipa": "/ply.vjø/",
+    "soundEn": "plü-VYUH",
+    "soundRu": "плю-вьё́",
+    "context": "Ж. р.: {{pluvieuse|плю-вьё́з|дождливая}}. {{un temps pluvieux|эⁿ таⁿ плю-вьё́|дождливая погода}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/pluvieux.mp3",
+    "verified": false
+  },
+  {
+    "id": "neige",
+    "concept": "snow",
+    "text": "la neige",
+    "gender": "f",
+    "en": "Snow",
+    "ru": "Снег",
+    "ipa": "/la nɛʒ/",
+    "soundEn": "lah NEZH",
+    "soundRu": "ла нэ́ж",
+    "context": "Идёт снег — {{Il neige|иль нэ́ж|идёт снег}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/neige.mp3",
+    "verified": false
+  },
+  {
+    "id": "vent",
+    "concept": "wind",
+    "text": "le vent",
+    "gender": "m",
+    "en": "Wind",
+    "ru": "Ветер",
+    "ipa": "/lə vɑ̃/",
+    "soundEn": "luh VAHⁿ",
+    "soundRu": "лё ва́ⁿ",
+    "context": "{{t|тэ}} не читается. Ветрено — {{Il y a du vent|и-ли-я дю ва́ⁿ|ветрено}}. Холодный северный ветер на юге — {{le mistral|лё мис-тра́ль|мистраль}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/vent.mp3",
+    "verified": false
+  },
+  {
+    "id": "nuage",
+    "concept": "cloud",
+    "text": "le nuage",
+    "gender": "m",
+    "en": "Cloud",
+    "ru": "Облако, туча",
+    "ipa": "/lə nɥaʒ/",
+    "soundEn": "luh NWAHZH",
+    "soundRu": "лё нюа́ж",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/nuage.mp3",
+    "verified": false
+  },
+  {
+    "id": "nuageux",
+    "concept": "cloudy",
+    "text": "nuageux",
+    "en": "Cloudy",
+    "ru": "Облачный",
+    "ipa": "/nɥa.ʒø/",
+    "soundEn": "nwah-ZHUH",
+    "soundRu": "нюа-жё́",
+    "context": "Ж. р.: {{nuageuse|нюа-жё́з|облачная}}. Пасмурно — {{Le ciel est couvert|лё сьэ-лэ ку-вэ́р|пасмурно}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/nuageux.mp3",
+    "verified": false
+  },
+  {
+    "id": "brouillard",
+    "concept": "fog",
+    "text": "le brouillard",
+    "gender": "m",
+    "en": "Fog",
+    "ru": "Туман",
+    "ipa": "/lə bʁu.jaʁ/",
+    "soundEn": "luh broo-YAHR",
+    "soundRu": "лё бру-я́р",
+    "context": "{{d|дэ}} не читается.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/brouillard.mp3",
+    "verified": false
+  },
+  {
+    "id": "orage",
+    "concept": "thunderstorm",
+    "text": "l'orage",
+    "gender": "m",
+    "en": "Thunderstorm",
+    "ru": "Гроза",
+    "ipa": "/lɔ.ʁaʒ/",
+    "soundEn": "loh-RAHZH",
+    "soundRu": "ло-ра́ж",
+    "context": "М. р. Ловушка: не «ураган». Гром — {{le tonnerre|лё то-нэ́р|гром}}, молния — {{l'éclair|лэ-клэ́р|молния; эклер}} (и пирожное!).",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/orage.mp3",
+    "verified": false
+  },
+  {
+    "id": "gel",
+    "concept": "frost",
+    "text": "le gel",
+    "gender": "m",
+    "en": "Frost",
+    "ru": "Мороз, заморозки",
+    "ipa": "/lə ʒɛl/",
+    "soundEn": "luh ZHEL",
+    "soundRu": "лё жэ́ль",
+    "context": "Подмораживает — {{Il gèle|иль жэ́ль|подмораживает}}. Сильные морозы во Франции редки, кроме гор. Ещё — гель: {{le gel douche|лё жэль ду́ш|гель для душа}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/gel.mp3",
+    "verified": false
+  },
+  {
+    "id": "degre",
+    "concept": "degree",
+    "text": "le degré",
+    "gender": "m",
+    "en": "Degree",
+    "ru": "Градус",
+    "ipa": "/lə də.ɡʁe/",
+    "soundEn": "luh duh-GRAY",
+    "soundRu": "лё дё-грэ́",
+    "context": "По Цельсию. {{Il fait vingt degrés|иль фэ вэⁿ дё-грэ́|двадцать градусов}}; ниже нуля — {{moins cinq|муэⁿ сэ́ⁿк|минус пять}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/degre.mp3",
+    "verified": false
+  },
+  {
+    "id": "nature",
+    "concept": "nature",
+    "text": "la nature",
+    "gender": "f",
+    "en": "Nature",
+    "ru": "Природа",
+    "ipa": "/la na.tyʁ/",
+    "soundEn": "lah nah-TÜR",
+    "soundRu": "ла на-тю́р",
+    "context": "В кафе: {{un yaourt nature|эⁿ я-урт на-тю́р|йогурт без добавок}} — «простой, без добавок».",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/nature.mp3",
+    "verified": false
+  },
+  {
+    "id": "ciel",
+    "concept": "sky",
+    "text": "le ciel",
+    "gender": "m",
+    "en": "Sky",
+    "ru": "Небо",
+    "ipa": "/lə sjɛl/",
+    "soundEn": "luh SYEL",
+    "soundRu": "лё сьэ́ль",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/ciel.mp3",
+    "verified": false
+  },
+  {
+    "id": "lune",
+    "concept": "moon",
+    "text": "la lune",
+    "gender": "f",
+    "en": "Moon",
+    "ru": "Луна",
+    "ipa": "/la lyn/",
+    "soundEn": "lah LÜN",
+    "soundRu": "ла лю́н",
+    "context": "Понедельник — {{lundi|лэⁿ-ди́|понедельник}}, «день луны».",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/lune.mp3",
+    "verified": false
+  },
+  {
+    "id": "montagne",
+    "concept": "mountain",
+    "text": "la montagne",
+    "gender": "f",
+    "en": "Mountain",
+    "ru": "Гора; горы",
+    "ipa": "/la mɔ̃.taɲ/",
+    "soundEn": "lah mohⁿ-TAHNY",
+    "soundRu": "ла моⁿ-та́нь",
+    "context": "{{à la montagne|а ла моⁿ-та́нь|в горах}} — и «в горах» вообще: Альпы, Пиренеи.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/montagne.mp3",
+    "verified": false
+  },
+  {
+    "id": "mer",
+    "concept": "sea",
+    "text": "la mer",
+    "gender": "f",
+    "en": "Sea",
+    "ru": "Море",
+    "ipa": "/la mɛʁ/",
+    "soundEn": "lah MEHR",
+    "soundRu": "ла мэ́р",
+    "context": "Звучит как {{la mère|ла мэ́р|мать}}. {{au bord de la mer|о бор дё ла мэ́р|на море, у моря}}. Морепродукты — {{les fruits de mer|лэ фрюи дё мэ́р|морепродукты}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/mer.mp3",
+    "verified": false
+  },
+  {
+    "id": "lac",
+    "concept": "lake",
+    "text": "le lac",
+    "gender": "m",
+    "en": "Lake",
+    "ru": "Озеро",
+    "ipa": "/lə lak/",
+    "soundEn": "luh LAHK",
+    "soundRu": "лё ла́к",
+    "context": "Здесь {{c|сэ}} читается: «лак».",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/lac.mp3",
+    "verified": false
+  },
+  {
+    "id": "foret",
+    "concept": "forest",
+    "text": "la forêt",
+    "gender": "f",
+    "en": "Forest",
+    "ru": "Лес",
+    "ipa": "/la fɔ.ʁɛ/",
+    "soundEn": "lah foh-REH",
+    "soundRu": "ла фо-рэ́",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/foret.mp3",
+    "verified": false
+  },
+  {
+    "id": "arbre",
+    "concept": "tree",
+    "text": "l'arbre",
+    "gender": "m",
+    "en": "Tree",
+    "ru": "Дерево",
+    "ipa": "/laʁbʁ/",
+    "soundEn": "lahrbr",
+    "soundRu": "ларбр",
+    "context": "М. р.: {{un arbre|эⁿ-на́рбр|дерево}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/arbre.mp3",
+    "verified": false
+  },
+  {
+    "id": "fleur",
+    "concept": "flower",
+    "text": "la fleur",
+    "gender": "f",
+    "en": "Flower",
+    "ru": "Цветок",
+    "ipa": "/la flœʁ/",
+    "soundEn": "lah FLUHR",
+    "soundRu": "ла флё́р",
+    "context": "Цветочный магазин — {{le fleuriste|лё флё-ри́ст|цветочник}}. Не дарят хризантемы: это цветы для кладбища.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/fleur.mp3",
+    "verified": false
+  },
+  {
+    "id": "herbe",
+    "concept": "grass",
+    "text": "l'herbe",
+    "gender": "f",
+    "en": "Grass",
+    "ru": "Трава",
+    "ipa": "/lɛʁb/",
+    "soundEn": "lehrb",
+    "soundRu": "лэрб",
+    "context": "{{h|аш}} не читается. Табличка в парке: {{Pelouse interdite|пё-лу-зэⁿ-тэр-ди́т|по газону не ходить}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/herbe.mp3",
+    "verified": false
+  },
+  {
+    "id": "pierre",
+    "concept": "stone",
+    "text": "la pierre",
+    "gender": "f",
+    "en": "Stone",
+    "ru": "Камень",
+    "ipa": "/la pjɛʁ/",
+    "soundEn": "lah PYEHR",
+    "soundRu": "ла пьэ́р",
+    "context": "Ещё и имя: {{Pierre|пьэр|Пьер}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/pierre.mp3",
+    "verified": false
+  },
+  {
+    "id": "terre",
+    "concept": "earth",
+    "text": "la terre",
+    "gender": "f",
+    "en": "Earth, soil, ground",
+    "ru": "Земля",
+    "ipa": "/la tɛʁ/",
+    "soundEn": "lah TEHR",
+    "soundRu": "ла тэ́р",
+    "context": "И почва, и пол: {{par terre|пар тэ́р|на полу, на земле}}. Планета — {{la Terre|ла тэ́р|Земля (планета)}}. Картофель — {{la pomme de terre|ла пом дё тэ́р|картофель}}, «земляное яблоко».",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/fr/words/terre.mp3",
+    "verified": false
+  }
+]

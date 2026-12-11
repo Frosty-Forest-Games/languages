@@ -1,0 +1,456 @@
+[
+  {
+    "id": "animal",
+    "concept": "animal",
+    "text": "l'animal",
+    "gender": "m",
+    "en": "Animal",
+    "ru": "Животное",
+    "ipa": "/la.ni.mal/",
+    "soundEn": "lah-nee-MAHL",
+    "soundRu": "ла-ни-ма́ль",
+    "context": "Мн. ч. — {{les animaux|лэ-за-ни-мо́|животные}}. Домашний питомец — {{un animal de compagnie|эⁿ-на-ни-маль дё коⁿ-па-ньи́|домашнее животное}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/animal.mp3",
+    "verified": false
+  },
+  {
+    "id": "chien",
+    "concept": "dog",
+    "text": "le chien",
+    "gender": "m",
+    "en": "Dog",
+    "ru": "Собака",
+    "ipa": "/lə ʃjɛ̃/",
+    "soundEn": "luh SHYAⁿ",
+    "soundRu": "лё шьэ́ⁿ",
+    "context": "Табличка на калитке: {{Attention, chien méchant|а-таⁿ-сьоⁿ шьэⁿ мэ-ша́ⁿ|осторожно, злая собака}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/chien.mp3",
+    "verified": false
+  },
+  {
+    "id": "chiot",
+    "concept": "puppy",
+    "text": "le chiot",
+    "gender": "m",
+    "en": "Puppy",
+    "ru": "Щенок",
+    "ipa": "/lə ʃjo/",
+    "soundEn": "luh SHYOH",
+    "soundRu": "лё шьо́",
+    "context": "{{t|тэ}} не читается: «шьё».",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/chiot.mp3",
+    "verified": false
+  },
+  {
+    "id": "chien-errant",
+    "concept": "stray-dog",
+    "text": "le chien errant",
+    "gender": "m",
+    "en": "Stray dog",
+    "ru": "Бездомная собака",
+    "ipa": "/lə ʃjɛ̃ ɛ.ʁɑ̃/",
+    "soundEn": "luh shyaⁿ eh-RAHⁿ",
+    "soundRu": "лё шьэⁿ э-ра́ⁿ",
+    "context": "Во Франции бездомных собак на улицах почти нет; собак водят на поводке — {{en laisse|аⁿ лэ́с|на поводке}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/chien-errant.mp3",
+    "verified": false
+  },
+  {
+    "id": "chat",
+    "concept": "cat",
+    "text": "le chat",
+    "gender": "m",
+    "en": "Cat",
+    "ru": "Кот, кошка",
+    "ipa": "/lə ʃa/",
+    "soundEn": "luh SHAH",
+    "soundRu": "лё ша́",
+    "context": "{{t|тэ}} не читается: «ша». Обычно так говорят и о кошке: слово для самки в разговоре грубое, его лучше избегать.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/chat.mp3",
+    "verified": false
+  },
+  {
+    "id": "chaton",
+    "concept": "kitten",
+    "text": "le chaton",
+    "gender": "m",
+    "en": "Kitten",
+    "ru": "Котёнок",
+    "ipa": "/lə ʃa.tɔ̃/",
+    "soundEn": "luh shah-TOHⁿ",
+    "soundRu": "лё ша-то́ⁿ",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/chaton.mp3",
+    "verified": false
+  },
+  {
+    "id": "oiseau",
+    "concept": "bird",
+    "text": "l'oiseau",
+    "gender": "m",
+    "en": "Bird",
+    "ru": "Птица",
+    "ipa": "/lwa.zo/",
+    "soundEn": "lwah-ZOH",
+    "soundRu": "луа-зо́",
+    "context": "Мн. ч. — {{les oiseaux|лэ-зуа-зо́|птицы}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/oiseau.mp3",
+    "verified": false
+  },
+  {
+    "id": "cheval",
+    "concept": "horse",
+    "text": "le cheval",
+    "gender": "m",
+    "en": "Horse",
+    "ru": "Лошадь",
+    "ipa": "/lə ʃə.val/",
+    "soundEn": "luh shuh-VAHL",
+    "soundRu": "лё шё-ва́ль",
+    "context": "Мн. ч. — {{les chevaux|лэ шё-во́|лошади}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/cheval.mp3",
+    "verified": false
+  },
+  {
+    "id": "ane",
+    "concept": "donkey",
+    "text": "l'âne",
+    "gender": "m",
+    "en": "Donkey",
+    "ru": "Осёл",
+    "ipa": "/lan/",
+    "soundEn": "lahn",
+    "soundRu": "лан",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/ane.mp3",
+    "verified": false
+  },
+  {
+    "id": "vache",
+    "concept": "cow",
+    "text": "la vache",
+    "gender": "f",
+    "en": "Cow",
+    "ru": "Корова",
+    "ipa": "/la vaʃ/",
+    "soundEn": "lah VAHSH",
+    "soundRu": "ла ва́ш",
+    "context": "Разг. восклицание: {{La vache !|ла ва́ш|ничего себе!}} — «вот это да!»",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/vache.mp3",
+    "verified": false
+  },
+  {
+    "id": "mouton",
+    "concept": "sheep",
+    "text": "le mouton",
+    "gender": "m",
+    "en": "Sheep",
+    "ru": "Овца, баран",
+    "ipa": "/lə mu.tɔ̃/",
+    "soundEn": "luh moo-TOHⁿ",
+    "soundRu": "лё му-то́ⁿ",
+    "context": "Баранина — {{l'agneau|ла-ньо́|ягнёнок, ягнятина}} или {{le mouton|лё му-то́ⁿ|баранина}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/mouton.mp3",
+    "verified": false
+  },
+  {
+    "id": "cochon",
+    "concept": "pig",
+    "text": "le cochon",
+    "gender": "m",
+    "en": "Pig",
+    "ru": "Свинья",
+    "ipa": "/lə kɔ.ʃɔ̃/",
+    "soundEn": "luh koh-SHOHⁿ",
+    "soundRu": "лё ко-шо́ⁿ",
+    "context": "Свинина в меню — {{le porc|лё по́р|свинина}}. Морская свинка — {{le cochon d'Inde|лё ко-шоⁿ дэ́ⁿд|морская свинка}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/cochon.mp3",
+    "verified": false
+  },
+  {
+    "id": "chevre",
+    "concept": "goat",
+    "text": "la chèvre",
+    "gender": "f",
+    "en": "Goat",
+    "ru": "Коза",
+    "ipa": "/la ʃɛvʁ/",
+    "soundEn": "lah SHEVR",
+    "soundRu": "ла шэ́вр",
+    "context": "И козий сыр: {{le chèvre|лё шэ́вр|козий сыр}} — м. р.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/chevre.mp3",
+    "verified": false
+  },
+  {
+    "id": "coq",
+    "concept": "rooster",
+    "text": "le coq",
+    "gender": "m",
+    "en": "Rooster",
+    "ru": "Петух",
+    "ipa": "/lə kɔk/",
+    "soundEn": "luh KOK",
+    "soundRu": "лё ко́к",
+    "context": "Символ Франции. Блюдо — {{le coq au vin|лё ко-ко вэ́ⁿ|петух в вине}}. Кукареку — {{cocorico|ко-ко-ри-ко́|кукареку}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/coq.mp3",
+    "verified": false
+  },
+  {
+    "id": "souris",
+    "concept": "mouse",
+    "text": "la souris",
+    "gender": "f",
+    "en": "Mouse",
+    "ru": "Мышь",
+    "ipa": "/la su.ʁi/",
+    "soundEn": "lah soo-REE",
+    "soundRu": "ла су-ри́",
+    "context": "{{s|эс}} на конце не читается. И компьютерная мышь.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/souris.mp3",
+    "verified": false
+  },
+  {
+    "id": "lapin",
+    "concept": "rabbit",
+    "text": "le lapin",
+    "gender": "m",
+    "en": "Rabbit",
+    "ru": "Кролик",
+    "ipa": "/lə la.pɛ̃/",
+    "soundEn": "luh lah-PAⁿ",
+    "soundRu": "лё ла-пэ́ⁿ",
+    "context": "Заяц — {{le lièvre|лё льэ́вр|заяц}}. Разг.: {{poser un lapin|по-зэ эⁿ ла-пэ́ⁿ|не прийти на встречу}} — «продинамить».",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/lapin.mp3",
+    "verified": false
+  },
+  {
+    "id": "ours",
+    "concept": "bear",
+    "text": "l'ours",
+    "gender": "m",
+    "en": "Bear",
+    "ru": "Медведь",
+    "ipa": "/luʁs/",
+    "soundEn": "loors",
+    "soundRu": "лурс",
+    "context": "Здесь {{s|эс}} читается: «урс». Плюшевый мишка — {{le nounours|лё ну-ну́рс|плюшевый мишка}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/ours.mp3",
+    "verified": false
+  },
+  {
+    "id": "loup",
+    "concept": "wolf",
+    "text": "le loup",
+    "gender": "m",
+    "en": "Wolf",
+    "ru": "Волк",
+    "ipa": "/lə lu/",
+    "soundEn": "luh LOO",
+    "soundRu": "лё лу́",
+    "context": "{{p|пэ}} не читается.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/loup.mp3",
+    "verified": false
+  },
+  {
+    "id": "renard",
+    "concept": "fox",
+    "text": "le renard",
+    "gender": "m",
+    "en": "Fox",
+    "ru": "Лиса",
+    "ipa": "/lə ʁə.naʁ/",
+    "soundEn": "luh ruh-NAHR",
+    "soundRu": "лё рё-на́р",
+    "context": "М. р. {{d|дэ}} не читается.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/renard.mp3",
+    "verified": false
+  },
+  {
+    "id": "tigre",
+    "concept": "tiger",
+    "text": "le tigre",
+    "gender": "m",
+    "en": "Tiger",
+    "ru": "Тигр",
+    "ipa": "/lə tiɡʁ/",
+    "soundEn": "luh TEEGR",
+    "soundRu": "лё ти́гр",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/tigre.mp3",
+    "verified": false
+  },
+  {
+    "id": "lion",
+    "concept": "lion",
+    "text": "le lion",
+    "gender": "m",
+    "en": "Lion",
+    "ru": "Лев",
+    "ipa": "/lə ljɔ̃/",
+    "soundEn": "luh LYOHⁿ",
+    "soundRu": "лё льо́ⁿ",
+    "context": "Город Лион пишется иначе: {{Lyon|льоⁿ|Лион}}, но звучит так же.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/lion.mp3",
+    "verified": false
+  },
+  {
+    "id": "aigle",
+    "concept": "eagle",
+    "text": "l'aigle",
+    "gender": "m",
+    "en": "Eagle",
+    "ru": "Орёл",
+    "ipa": "/lɛɡl/",
+    "soundEn": "legl",
+    "soundRu": "лэгль",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/aigle.mp3",
+    "verified": false
+  },
+  {
+    "id": "serpent",
+    "concept": "snake",
+    "text": "le serpent",
+    "gender": "m",
+    "en": "Snake",
+    "ru": "Змея",
+    "ipa": "/lə sɛʁ.pɑ̃/",
+    "soundEn": "luh sehr-PAHⁿ",
+    "soundRu": "лё сэр-па́ⁿ",
+    "context": "М. р. Гадюка — {{la vipère|ла ви-пэ́р|гадюка}}: встречается в горах и на юге.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/serpent.mp3",
+    "verified": false
+  },
+  {
+    "id": "abeille",
+    "concept": "bee",
+    "text": "l'abeille",
+    "gender": "f",
+    "en": "Bee",
+    "ru": "Пчела",
+    "ipa": "/la.bɛj/",
+    "soundEn": "lah-BEHY",
+    "soundRu": "ла-бэ́й",
+    "context": "Оса — {{la guêpe|ла гэ́п|оса}}: летом часто прилетает к столикам кафе.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/abeille.mp3",
+    "verified": false
+  },
+  {
+    "id": "mouche",
+    "concept": "fly",
+    "text": "la mouche",
+    "gender": "f",
+    "en": "Fly",
+    "ru": "Муха",
+    "ipa": "/la muʃ/",
+    "soundEn": "lah MOOSH",
+    "soundRu": "ла му́ш",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/mouche.mp3",
+    "verified": false
+  },
+  {
+    "id": "moustique",
+    "concept": "mosquito",
+    "text": "le moustique",
+    "gender": "m",
+    "en": "Mosquito",
+    "ru": "Комар",
+    "ipa": "/lə mus.tik/",
+    "soundEn": "luh moos-TEEK",
+    "soundRu": "лё мус-ти́к",
+    "context": "На юге летом — тигровый комар; помогает средство {{l'anti-moustique|лаⁿ-ти-мус-ти́к|средство от комаров}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/moustique.mp3",
+    "verified": false
+  },
+  {
+    "id": "fourmi",
+    "concept": "ant",
+    "text": "la fourmi",
+    "gender": "f",
+    "en": "Ant",
+    "ru": "Муравей",
+    "ipa": "/la fuʁ.mi/",
+    "soundEn": "lah foor-MEE",
+    "soundRu": "ла фур-ми́",
+    "context": "Ж. р.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/fr/words/fourmi.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,391 @@
+[
+  {
+    "id": "vetements",
+    "concept": "clothes",
+    "text": "les vêtements",
+    "gender": "m",
+    "en": "Clothes",
+    "ru": "Одежда",
+    "ipa": "/le vɛt.mɑ̃/",
+    "soundEn": "lay vet-MAHⁿ",
+    "soundRu": "лэ вэт-ма́ⁿ",
+    "context": "Обычно во мн. ч. Магазин одежды — {{un magasin de vêtements|эⁿ ма-га-зэⁿ дё вэт-ма́ⁿ|магазин одежды}}. Разг. — {{les fringues|лэ фрэ́ⁿг|шмотки}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/vetements.mp3",
+    "verified": false
+  },
+  {
+    "id": "chemise",
+    "concept": "shirt",
+    "text": "la chemise",
+    "gender": "f",
+    "en": "Shirt",
+    "ru": "Рубашка",
+    "ipa": "/la ʃə.miz/",
+    "soundEn": "lah shuh-MEEZ",
+    "soundRu": "ла шё-ми́з",
+    "context": "Ловушка: не «сорочка». Блузка — {{le chemisier|лё шё-ми-зьэ́|блузка}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/chemise.mp3",
+    "verified": false
+  },
+  {
+    "id": "tee-shirt",
+    "concept": "t-shirt",
+    "text": "le tee-shirt",
+    "gender": "m",
+    "en": "T-shirt",
+    "ru": "Футболка",
+    "ipa": "/lə ti.ʃœʁt/",
+    "soundEn": "luh tee-SHUHRT",
+    "soundRu": "лё ти-шё́рт",
+    "context": "Пишут и {{le t-shirt|лё ти-шё́рт|футболка}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/tee-shirt.mp3",
+    "verified": false
+  },
+  {
+    "id": "pantalon",
+    "concept": "trousers",
+    "text": "le pantalon",
+    "gender": "m",
+    "en": "Trousers",
+    "ru": "Брюки",
+    "ipa": "/lə pɑ̃.ta.lɔ̃/",
+    "soundEn": "luh pahⁿ-tah-LOHⁿ",
+    "soundRu": "лё паⁿ-та-ло́ⁿ",
+    "context": "В ед. ч.: {{un pantalon|эⁿ паⁿ-та-ло́ⁿ|одни брюки}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/pantalon.mp3",
+    "verified": false
+  },
+  {
+    "id": "jean",
+    "concept": "jeans",
+    "text": "le jean",
+    "gender": "m",
+    "en": "Jeans",
+    "ru": "Джинсы",
+    "ipa": "/lə dʒin/",
+    "soundEn": "luh DZHEEN",
+    "soundRu": "лё джи́н",
+    "context": "Читается «джин», в ед. ч.: {{un jean|эⁿ джи́н|джинсы (одни)}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/jean.mp3",
+    "verified": false
+  },
+  {
+    "id": "robe",
+    "concept": "dress",
+    "text": "la robe",
+    "gender": "f",
+    "en": "Dress",
+    "ru": "Платье",
+    "ipa": "/la ʁɔb/",
+    "soundEn": "lah ROB",
+    "soundRu": "ла ро́б",
+    "context": "Халат — {{la robe de chambre|ла роб дё ша́ⁿбр|халат}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/robe.mp3",
+    "verified": false
+  },
+  {
+    "id": "jupe",
+    "concept": "skirt",
+    "text": "la jupe",
+    "gender": "f",
+    "en": "Skirt",
+    "ru": "Юбка",
+    "ipa": "/la ʒyp/",
+    "soundEn": "lah ZHÜP",
+    "soundRu": "ла жю́п",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/jupe.mp3",
+    "verified": false
+  },
+  {
+    "id": "veste",
+    "concept": "jacket",
+    "text": "la veste",
+    "gender": "f",
+    "en": "Jacket",
+    "ru": "Куртка, пиджак",
+    "ipa": "/la vɛst/",
+    "soundEn": "lah VEST",
+    "soundRu": "ла вэ́ст",
+    "context": "И пиджак, и лёгкая куртка. Тёплая куртка — {{le blouson|лё блу-зо́ⁿ|куртка}}, пуховик — {{la doudoune|ла ду-ду́н|пуховик}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/veste.mp3",
+    "verified": false
+  },
+  {
+    "id": "manteau",
+    "concept": "coat",
+    "text": "le manteau",
+    "gender": "m",
+    "en": "Coat",
+    "ru": "Пальто",
+    "ipa": "/lə mɑ̃.to/",
+    "soundEn": "luh mahⁿ-TOH",
+    "soundRu": "лё маⁿ-то́",
+    "context": "Мн. ч. — {{les manteaux|лэ маⁿ-то́|пальто (мн. ч.)}}, с {{x|икс}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/manteau.mp3",
+    "verified": false
+  },
+  {
+    "id": "pull",
+    "concept": "sweater",
+    "text": "le pull",
+    "gender": "m",
+    "en": "Sweater, jumper",
+    "ru": "Свитер",
+    "ipa": "/lə pyl/",
+    "soundEn": "luh PÜL",
+    "soundRu": "лё пю́ль",
+    "context": "Читается «пюль». Полностью — {{le pull-over|лё пюль-о-вэ́р|пуловер}}, но так говорят редко.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/pull.mp3",
+    "verified": false
+  },
+  {
+    "id": "chaussures",
+    "concept": "shoes",
+    "text": "les chaussures",
+    "gender": "f",
+    "en": "Shoes",
+    "ru": "Обувь, туфли",
+    "ipa": "/le ʃo.syʁ/",
+    "soundEn": "lay shoh-SÜR",
+    "soundRu": "лэ шо-сю́р",
+    "context": "Один ботинок или туфля — {{la chaussure|ла шо-сю́р|туфля}}. Размер обуви — {{la pointure|ла пуэⁿ-тю́р|размер обуви}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/chaussures.mp3",
+    "verified": false
+  },
+  {
+    "id": "botte",
+    "concept": "boot",
+    "text": "la botte",
+    "gender": "f",
+    "en": "Boot",
+    "ru": "Сапог",
+    "ipa": "/la bɔt/",
+    "soundEn": "lah BOT",
+    "soundRu": "ла бо́т",
+    "context": "Ботинки — {{les bottines|лэ бо-ти́н|ботинки}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/botte.mp3",
+    "verified": false
+  },
+  {
+    "id": "baskets",
+    "concept": "trainers",
+    "text": "les baskets",
+    "gender": "f",
+    "en": "Trainers, sneakers",
+    "ru": "Кроссовки",
+    "ipa": "/le bas.kɛt/",
+    "soundEn": "lay bahs-KET",
+    "soundRu": "лэ бас-кэ́т",
+    "context": "Ж. р. {{t|тэ}} на конце читается.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/baskets.mp3",
+    "verified": false
+  },
+  {
+    "id": "chaussette",
+    "concept": "sock",
+    "text": "la chaussette",
+    "gender": "f",
+    "en": "Sock",
+    "ru": "Носок",
+    "ipa": "/la ʃo.sɛt/",
+    "soundEn": "lah shoh-SET",
+    "soundRu": "ла шо-сэ́т",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/chaussette.mp3",
+    "verified": false
+  },
+  {
+    "id": "sous-vetements",
+    "concept": "underwear",
+    "text": "les sous-vêtements",
+    "gender": "m",
+    "en": "Underwear",
+    "ru": "Нижнее бельё",
+    "ipa": "/le su.vɛt.mɑ̃/",
+    "soundEn": "lay soo-vet-MAHⁿ",
+    "soundRu": "лэ су-вэт-ма́ⁿ",
+    "context": "Трусы: мужские — {{le caleçon|лё каль-со́ⁿ|трусы-боксеры}} или {{le slip|лё сли́п|трусы}}, женские — {{la culotte|ла кю-ло́т|трусики}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/sous-vetements.mp3",
+    "verified": false
+  },
+  {
+    "id": "chapeau",
+    "concept": "hat",
+    "text": "le chapeau",
+    "gender": "m",
+    "en": "Hat",
+    "ru": "Шляпа",
+    "ipa": "/lə ʃa.po/",
+    "soundEn": "luh shah-POH",
+    "soundRu": "лё ша-по́",
+    "context": "Шляпа. Вязаная шапка — {{le bonnet|лё бо-нэ́|шапка}}, кепка — {{la casquette|ла кас-кэ́т|кепка}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/chapeau.mp3",
+    "verified": false
+  },
+  {
+    "id": "echarpe",
+    "concept": "scarf",
+    "text": "l'écharpe",
+    "gender": "f",
+    "en": "Scarf",
+    "ru": "Шарф",
+    "ipa": "/le.ʃaʁp/",
+    "soundEn": "lay-SHAHRP",
+    "soundRu": "лэ-ша́рп",
+    "context": "Платок — {{le foulard|лё фу-ла́р|платок}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/echarpe.mp3",
+    "verified": false
+  },
+  {
+    "id": "gant",
+    "concept": "glove",
+    "text": "le gant",
+    "gender": "m",
+    "en": "Glove",
+    "ru": "Перчатка",
+    "ipa": "/lə ɡɑ̃/",
+    "soundEn": "luh GAHⁿ",
+    "soundRu": "лё га́ⁿ",
+    "context": "{{t|тэ}} не читается. Варежки — {{les moufles|лэ му́фль|варежки}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/gant.mp3",
+    "verified": false
+  },
+  {
+    "id": "ceinture",
+    "concept": "belt",
+    "text": "la ceinture",
+    "gender": "f",
+    "en": "Belt",
+    "ru": "Ремень, пояс",
+    "ipa": "/la sɛ̃.tyʁ/",
+    "soundEn": "lah saⁿ-TÜR",
+    "soundRu": "ла сэⁿ-тю́р",
+    "context": "В машине — ремень безопасности: {{Attachez votre ceinture|а-та-шэ во-трё сэⁿ-тю́р|пристегнитесь}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/ceinture.mp3",
+    "verified": false
+  },
+  {
+    "id": "lunettes",
+    "concept": "glasses",
+    "text": "les lunettes",
+    "gender": "f",
+    "en": "Glasses",
+    "ru": "Очки",
+    "ipa": "/le ly.nɛt/",
+    "soundEn": "lay lü-NET",
+    "soundRu": "лэ лю-нэ́т",
+    "context": "Всегда во мн. ч. Тёмные очки — {{les lunettes de soleil|лэ лю-нэт дё со-лэ́й|солнечные очки}}. Оптика — {{l'opticien|лоп-ти-сьэ́ⁿ|оптика, оптик}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/lunettes.mp3",
+    "verified": false
+  },
+  {
+    "id": "parapluie",
+    "concept": "umbrella",
+    "text": "le parapluie",
+    "gender": "m",
+    "en": "Umbrella",
+    "ru": "Зонт",
+    "ipa": "/lə pa.ʁa.plɥi/",
+    "soundEn": "luh pah-rah-PLWEE",
+    "soundRu": "лё па-ра-плюи́",
+    "context": "Букв. «против дождя»: {{la pluie|ла плюи́|дождь}}. От солнца — {{le parasol|лё па-ра-со́ль|зонт от солнца}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/parapluie.mp3",
+    "verified": false
+  },
+  {
+    "id": "poche",
+    "concept": "pocket",
+    "text": "la poche",
+    "gender": "f",
+    "en": "Pocket",
+    "ru": "Карман",
+    "ipa": "/la pɔʃ/",
+    "soundEn": "lah POSH",
+    "soundRu": "ла по́ш",
+    "context": "Карманный фонарик — {{la lampe de poche|ла лаⁿп дё по́ш|фонарик}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/poche.mp3",
+    "verified": false
+  },
+  {
+    "id": "bouton",
+    "concept": "button",
+    "text": "le bouton",
+    "gender": "m",
+    "en": "Button",
+    "ru": "Пуговица; кнопка; прыщ",
+    "ipa": "/lə bu.tɔ̃/",
+    "soundEn": "luh boo-TOHⁿ",
+    "soundRu": "лё бу-то́ⁿ",
+    "context": "И пуговица, и кнопка, и прыщик. {{Appuyez sur le bouton|а-пюи-йэ сюр лё бу-то́ⁿ|нажмите кнопку}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/fr/words/bouton.mp3",
+    "verified": false
+  }
+]
