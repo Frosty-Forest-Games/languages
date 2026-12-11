@@ -1,0 +1,360 @@
+[
+  {
+    "id": "to-pilne",
+    "concept": "its-urgent",
+    "text": "To pilne!",
+    "en": "It's urgent!",
+    "ru": "Это срочно!",
+    "ipa": "/tɔ ˈpilnɛ/",
+    "soundEn": "toh PEEL-neh",
+    "soundRu": "то пи́л-нэ",
+    "breakdown": [
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "pilne",
+        "soundRu": "пи́л-нэ",
+        "en": "urgent",
+        "ru": "срочное"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/phrases/to-pilne.mp3",
+    "verified": false
+  },
+  {
+    "id": "pali-sie",
+    "concept": "fire-phrase",
+    "text": "Pali się!",
+    "en": "Fire!",
+    "ru": "Пожар!",
+    "ipa": "/ˈpali ɕɛ/",
+    "soundEn": "PAH-lee sheh",
+    "soundRu": "па́-ли сье",
+    "context": "Пожарные — 998 или общий номер 112.",
+    "breakdown": [
+      {
+        "text": "pali się",
+        "soundRu": "па́-ли сье",
+        "en": "is burning",
+        "ru": "горит"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Pożar!",
+        "soundEn": "POH-zhahr",
+        "soundRu": "по́-жар",
+        "ipa": "/ˈpɔʐar/",
+        "note": "«пожар!»",
+        "audio": "audio/pl/phrases/pali-sie.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/phrases/pali-sie.mp3",
+    "verified": false
+  },
+  {
+    "id": "co-sie-stalo",
+    "concept": "what-happened",
+    "text": "Co się stało?",
+    "en": "What happened?",
+    "ru": "Что случилось?",
+    "ipa": "/t͡sɔ ɕɛ ˈstawɔ/",
+    "soundEn": "tsoh sheh STAH-woh",
+    "soundRu": "цо сье ста́-у̯о",
+    "breakdown": [
+      {
+        "text": "co",
+        "soundRu": "цо",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "się stało",
+        "soundRu": "сье ста́-у̯о",
+        "en": "happened",
+        "ru": "случилось"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/phrases/co-sie-stalo.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-sie-uspokoic",
+    "concept": "calm-down",
+    "text": "Proszę się uspokoić",
+    "en": "Calm down, please",
+    "ru": "Успокойтесь, пожалуйста",
+    "ipa": "/ˈprɔʂɛ ɕɛ uspɔˈkɔit͡ɕ/",
+    "soundEn": "PROH-sheh sheh oos-poh-KOH-eech",
+    "soundRu": "про́-шэ сье ус-по-ко́-ичь",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "się uspokoić",
+        "soundRu": "сье ус-по-ко́-ичь",
+        "en": "to calm down",
+        "ru": "успокоиться"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Spokojnie!",
+        "soundEn": "spoh-KOY-nyeh",
+        "soundRu": "спо-ко́й-нье",
+        "ipa": "/spɔˈkɔjɲɛ/",
+        "note": "«спокойно!»",
+        "audio": "audio/pl/phrases/prosze-sie-uspokoic.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/phrases/prosze-sie-uspokoic.mp3",
+    "verified": false
+  },
+  {
+    "id": "potrzebuje-lekarza",
+    "concept": "i-need-a-doctor",
+    "text": "Potrzebuję lekarza",
+    "en": "I need a doctor",
+    "ru": "Мне нужен врач",
+    "ipa": "/pɔtʂɛˈbujɛ lɛˈkaʐa/",
+    "soundEn": "poh-tsheh-BOO-yeh leh-KAH-zhah",
+    "soundRu": "по-тшэ-бу́-е ле-ка́-жа",
+    "breakdown": [
+      {
+        "text": "potrzebuję",
+        "soundRu": "по-тшэ-бу́-е",
+        "en": "I need",
+        "ru": "нуждаюсь"
+      },
+      {
+        "text": "lekarza",
+        "soundRu": "ле-ка́-жа",
+        "en": "a doctor",
+        "ru": "врача"
+      }
+    ],
+    "categories": [
+      "emergencies",
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/potrzebuje-lekarza.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-jest-szpital",
+    "concept": "where-is-the-hospital",
+    "text": "Gdzie jest szpital?",
+    "en": "Where is the hospital?",
+    "ru": "Где больница?",
+    "ipa": "/ɡd͡ʑɛ jɛst ˈʂpital/",
+    "soundEn": "gjeh yest SHPEE-tahl",
+    "soundRu": "гдже ест шпи́-тал",
+    "context": "Неотложная помощь в больнице — {{SOR|сор|приёмный покой}}.",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "szpital",
+        "soundRu": "шпи́-тал",
+        "en": "hospital",
+        "ru": "больница"
+      }
+    ],
+    "categories": [
+      "emergencies",
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/gdzie-jest-szpital.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-wezwac-karetke",
+    "concept": "call-an-ambulance",
+    "text": "Proszę wezwać karetkę!",
+    "en": "Call an ambulance!",
+    "ru": "Вызовите скорую!",
+    "ipa": "/ˈprɔʂɛ ˈvɛzvat͡ɕ kaˈrɛtkɛ/",
+    "soundEn": "PROH-sheh VEZ-vahch kah-RET-keh",
+    "soundRu": "про́-шэ вэ́з-вачь ка-рэ́т-кэ",
+    "context": "Скорая — 999, общий номер — 112.",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "wezwać",
+        "soundRu": "вэ́з-вачь",
+        "en": "to call",
+        "ru": "вызвать"
+      },
+      {
+        "text": "karetkę",
+        "soundRu": "ка-рэ́т-кэ",
+        "en": "an ambulance",
+        "ru": "скорую"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/phrases/prosze-wezwac-karetke.mp3",
+    "verified": false
+  },
+  {
+    "id": "ukradli-mi-telefon",
+    "concept": "my-phone-was-stolen",
+    "text": "Ukradli mi telefon",
+    "en": "My phone was stolen",
+    "ru": "У меня украли телефон",
+    "ipa": "/uˈkradli mi tɛˈlɛfɔn/",
+    "soundEn": "oo-KRAH-dlee mee teh-LEH-fohn",
+    "soundRu": "у-кра́-дли ми тэ-ле́-фон",
+    "breakdown": [
+      {
+        "text": "ukradli",
+        "soundRu": "у-кра́-дли",
+        "en": "they stole",
+        "ru": "украли"
+      },
+      {
+        "text": "mi",
+        "soundRu": "ми",
+        "en": "from me",
+        "ru": "у меня"
+      },
+      {
+        "text": "telefon",
+        "soundRu": "тэ-ле́-фон",
+        "en": "phone",
+        "ru": "телефон"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Skradziono mi telefon",
+        "soundEn": "skrah-JOH-noh mee teh-LEH-fohn",
+        "soundRu": "скра-джо́-но ми тэ-ле́-фон",
+        "ipa": "/skraˈd͡ʑɔnɔ mi tɛˈlɛfɔn/",
+        "note": "официально, для полиции",
+        "audio": "audio/pl/phrases/ukradli-mi-telefon.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies",
+      "phone"
+    ],
+    "audio": "audio/pl/phrases/ukradli-mi-telefon.mp3",
+    "verified": false
+  },
+  {
+    "id": "zgubilem-torbe-zgubilam-torbe",
+    "concept": "i-lost-my-bag",
+    "text": "Zgubiłem torbę / Zgubiłam torbę",
+    "en": "I lost my bag (man / woman)",
+    "ru": "Я потерял / потеряла сумку",
+    "ipa": "/zɡuˈbiwɛm ˈtɔrbɛ ‖ zɡuˈbiwam ˈtɔrbɛ/",
+    "soundEn": "zgoo-BEE-wem TOHR-beh / zgoo-BEE-wahm TOHR-beh",
+    "soundRu": "згу-би́-у̯эм то́р-бэ / згу-би́-у̯ам то́р-бэ",
+    "context": "Бюро находок — {{biuro rzeczy znalezionych|бью́-ро жэ́-чы зна-ле-зьо́-ных|бюро находок}}.",
+    "breakdown": [
+      {
+        "text": "zgubiłem",
+        "soundRu": "згу-би́-у̯эм",
+        "en": "I lost (man)",
+        "ru": "я потерял"
+      },
+      {
+        "text": "zgubiłam",
+        "soundRu": "згу-би́-у̯ам",
+        "en": "I lost (woman)",
+        "ru": "я потеряла"
+      },
+      {
+        "text": "torbę",
+        "soundRu": "то́р-бэ",
+        "en": "bag",
+        "ru": "сумку"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/phrases/zgubilem-torbe-zgubilam-torbe.mp3",
+    "verified": false
+  },
+  {
+    "id": "byl-wypadek",
+    "concept": "theres-been-an-accident",
+    "text": "Był wypadek",
+    "en": "There's been an accident",
+    "ru": "Произошла авария",
+    "ipa": "/bɨw vɨˈpadɛk/",
+    "soundEn": "biw vih-PAH-dek",
+    "soundRu": "быу̯ вы-па́-дэк",
+    "context": "Полиция — 997 или 112.",
+    "breakdown": [
+      {
+        "text": "był",
+        "soundRu": "быу̯",
+        "en": "there was",
+        "ru": "был"
+      },
+      {
+        "text": "wypadek",
+        "soundRu": "вы-па́-дэк",
+        "en": "accident",
+        "ru": "авария, несчастный случай"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Zdarzył się wypadek",
+        "soundEn": "ZDAH-zhiw sheh vih-PAH-dek",
+        "soundRu": "зда́-жыу̯ сье вы-па́-дэк",
+        "ipa": "/ˈzdaʐɨw ɕɛ vɨˈpadɛk/",
+        "note": "«случилась авария»",
+        "audio": "audio/pl/phrases/byl-wypadek.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/phrases/byl-wypadek.mp3",
+    "verified": false
+  }
+]

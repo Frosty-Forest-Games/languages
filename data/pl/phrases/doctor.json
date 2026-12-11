@@ -1,0 +1,803 @@
+[
+  {
+    "id": "jestem-uczulony-na-penicyline-jestem-uczulona-na-penicyline",
+    "concept": "im-allergic-to-penicillin",
+    "text": "Jestem uczulony na penicylinę / Jestem uczulona na penicylinę",
+    "en": "I'm allergic to penicillin (man / woman)",
+    "ru": "У меня аллергия на пенициллин",
+    "ipa": "/ˈjɛstɛm ut͡ʂuˈlɔnɨ na pɛɲit͡sɨˈlinɛ ‖ ˈjɛstɛm ut͡ʂuˈlɔna na pɛɲit͡sɨˈlinɛ/",
+    "soundEn": "YES-tem oo-choo-LOH-nih nah peh-nyee-tsih-LEE-neh / YES-tem oo-choo-LOH-nah nah peh-nyee-tsih-LEE-neh",
+    "soundRu": "е́с-тэм у-чу-ло́-ны на пэ-ни-цы-ли́-нэ / е́с-тэм у-чу-ло́-на на пэ-ни-цы-ли́-нэ",
+    "context": "«Аллергия на…» по-польски обычно {{jestem uczulony na|е́с-тэм у-чу-ло́-ны на|у меня аллергия на}}; само слово — {{alergia|а-ле́р-гья|аллергия}}.",
+    "breakdown": [
+      {
+        "text": "jestem",
+        "soundRu": "е́с-тэм",
+        "en": "I am",
+        "ru": "я есть"
+      },
+      {
+        "text": "uczulony",
+        "soundRu": "у-чу-ло́-ны",
+        "en": "allergic (man)",
+        "ru": "с аллергией (м.)"
+      },
+      {
+        "text": "uczulona",
+        "soundRu": "у-чу-ло́-на",
+        "en": "allergic (woman)",
+        "ru": "с аллергией (ж.)"
+      },
+      {
+        "text": "na",
+        "soundRu": "на",
+        "en": "to",
+        "ru": "на"
+      },
+      {
+        "text": "penicylinę",
+        "soundRu": "пэ-ни-цы-ли́-нэ",
+        "en": "penicillin",
+        "ru": "пенициллин"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/jestem-uczulony-na-penicyline-jestem-uczulona-na-penicyline.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-jest-cos-na-bol-glowy",
+    "concept": "do-you-have-anything-for-a-headache",
+    "text": "Czy jest coś na ból głowy?",
+    "en": "Do you have anything for a headache?",
+    "ru": "Есть что-нибудь от головной боли?",
+    "ipa": "/t͡ʂɨ jɛst t͡sɔɕ na bul ˈɡwɔvɨ/",
+    "soundEn": "chih yest tsohsh nah bool GWOH-vih",
+    "soundRu": "чы ест цось на бул гу̯о́-вы",
+    "context": "Лекарство «от» чего-то — по-польски {{na|на|на}}: {{coś na kaszel|цось на ка́-шэл|что-нибудь от кашля}}.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is there",
+        "ru": "есть"
+      },
+      {
+        "text": "coś",
+        "soundRu": "цось",
+        "en": "something",
+        "ru": "что-нибудь"
+      },
+      {
+        "text": "na",
+        "soundRu": "на",
+        "en": "for",
+        "ru": "от"
+      },
+      {
+        "text": "ból głowy",
+        "soundRu": "бул гу̯о́-вы",
+        "en": "headache",
+        "ru": "головную боль"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Poproszę coś na ból głowy",
+        "soundEn": "poh-PROH-sheh tsohsh nah bool GWOH-vih",
+        "soundRu": "по-про́-шэ цось на бул гу̯о́-вы",
+        "ipa": "/pɔˈprɔʂɛ t͡sɔɕ na bul ˈɡwɔvɨ/",
+        "note": "«дайте что-нибудь от головной боли»",
+        "audio": "audio/pl/phrases/czy-jest-cos-na-bol-glowy.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/czy-jest-cos-na-bol-glowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "przed-jedzeniem-czy-po-jedzeniu",
+    "concept": "before-or-after-food",
+    "text": "Przed jedzeniem czy po jedzeniu?",
+    "en": "Before or after food?",
+    "ru": "До еды или после?",
+    "ipa": "/pʂɛt jɛˈd͡zɛɲɛm t͡ʂɨ pɔ jɛˈd͡zɛɲu/",
+    "soundEn": "pshet yeh-DZEH-nyem chih poh yeh-DZEH-nyoo",
+    "soundRu": "пшэт е-дзэ́-ньем чы по е-дзэ́-ню",
+    "context": "На упаковке: {{przed posiłkiem|пшэт по-си́у̯-кем|перед едой}}, {{po posiłku|по по-си́у̯-ку|после еды}}.",
+    "breakdown": [
+      {
+        "text": "przed jedzeniem",
+        "soundRu": "пшэт е-дзэ́-ньем",
+        "en": "before eating",
+        "ru": "перед едой"
+      },
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "or",
+        "ru": "или"
+      },
+      {
+        "text": "po jedzeniu",
+        "soundRu": "по е-дзэ́-ню",
+        "en": "after eating",
+        "ru": "после еды"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/przed-jedzeniem-czy-po-jedzeniu.mp3",
+    "verified": false
+  },
+  {
+    "id": "chcialbym-zapisac-sie-do-lekarza-chcialabym-zapisac-sie-do-lekarza",
+    "concept": "i-want-to-make-an-appointment-with-a-doctor",
+    "text": "Chciałbym zapisać się do lekarza / Chciałabym zapisać się do lekarza",
+    "en": "I'd like to make an appointment with a doctor (man / woman)",
+    "ru": "Я хотел / хотела бы записаться к врачу",
+    "ipa": "/ˈxt͡ɕawbɨm zaˈpisat͡ɕ ɕɛ dɔ lɛˈkaʐa ‖ ˈxt͡ɕawabɨm zaˈpisat͡ɕ ɕɛ dɔ lɛˈkaʐa/",
+    "soundEn": "KHCHAHW-bim zah-PEE-sahch sheh doh leh-KAH-zhah / KHCHAH-wah-bim zah-PEE-sahch sheh doh leh-KAH-zhah",
+    "soundRu": "хча́у̯-бым за-пи́-сачь сье до ле-ка́-жа / хча́-у̯а-бым за-пи́-сачь сье до ле-ка́-жа",
+    "context": "Записываются в {{przychodnia|пшы-хо́д-ня|поликлиника}} по телефону или в приложении; частные клиники принимают быстрее.",
+    "breakdown": [
+      {
+        "text": "chciałbym",
+        "soundRu": "хча́у̯-бым",
+        "en": "I'd like (man)",
+        "ru": "я хотел бы"
+      },
+      {
+        "text": "chciałabym",
+        "soundRu": "хча́-у̯а-бым",
+        "en": "I'd like (woman)",
+        "ru": "я хотела бы"
+      },
+      {
+        "text": "zapisać się",
+        "soundRu": "за-пи́-сачь сье",
+        "en": "to sign up",
+        "ru": "записаться"
+      },
+      {
+        "text": "do lekarza",
+        "soundRu": "до ле-ка́-жа",
+        "en": "to the doctor",
+        "ru": "к врачу"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/chcialbym-zapisac-sie-do-lekarza-chcialabym-zapisac-sie-do-lekarza.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-jest-pan-ubezpieczony",
+    "concept": "do-you-have-insurance",
+    "text": "Czy jest pan ubezpieczony?",
+    "en": "Do you have insurance? (to a man)",
+    "ru": "У вас есть страховка? (мужчине)",
+    "ipa": "/t͡ʂɨ jɛst pan ubɛspjɛˈt͡ʂɔnɨ/",
+    "soundEn": "chih yest pahn oo-bes-pyeh-CHOH-nih",
+    "soundRu": "чы ест пан у-бэс-пье-чо́-ны",
+    "context": "Государственная страховка — {{NFZ|эн-эф-зэ́т|национальный фонд здоровья}}. Иначе визит платный или по частной страховке.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "ubezpieczony",
+        "soundRu": "у-бэс-пье-чо́-ны",
+        "en": "insured",
+        "ru": "застрахован"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Czy jest pani ubezpieczona?",
+        "soundEn": "chih yest PAH-nyee oo-bes-pyeh-CHOH-nah",
+        "soundRu": "чы ест па́-ни у-бэс-пье-чо́-на",
+        "ipa": "/t͡ʂɨ jɛst ˈpaɲi ubɛspjɛˈt͡ʂɔna/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/czy-jest-pan-ubezpieczony.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/czy-jest-pan-ubezpieczony.mp3",
+    "verified": false
+  },
+  {
+    "id": "co-panu-dolega",
+    "concept": "whats-bothering-you",
+    "text": "Co panu dolega?",
+    "en": "What's bothering you? (to a man)",
+    "ru": "Что вас беспокоит? (мужчине)",
+    "ipa": "/t͡sɔ ˈpanu dɔˈlɛɡa/",
+    "soundEn": "tsoh PAH-noo doh-LEH-gah",
+    "soundRu": "цо па́-ну до-ле́-га",
+    "breakdown": [
+      {
+        "text": "co",
+        "soundRu": "цо",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "panu",
+        "soundRu": "па́-ну",
+        "en": "you (to a man)",
+        "ru": "вам (мужчине)"
+      },
+      {
+        "text": "dolega",
+        "soundRu": "до-ле́-га",
+        "en": "troubles",
+        "ru": "беспокоит"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Co pani dolega?",
+        "soundEn": "tsoh PAH-nyee doh-LEH-gah",
+        "soundRu": "цо па́-ни до-ле́-га",
+        "ipa": "/t͡sɔ ˈpaɲi dɔˈlɛɡa/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/co-panu-dolega.also-1.mp3"
+      },
+      {
+        "text": "Na co się pan skarży?",
+        "soundEn": "nah tsoh sheh pahn SKAHR-zhih",
+        "soundRu": "на цо сье пан ска́р-жы",
+        "ipa": "/na t͡sɔ ɕɛ pan ˈskarʐɨ/",
+        "note": "«на что жалуетесь?»",
+        "audio": "audio/pl/phrases/co-panu-dolega.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/co-panu-dolega.mp3",
+    "verified": false
+  },
+  {
+    "id": "jedna-tabletka-trzy-razy-dziennie",
+    "concept": "take-one-tablet-three-times-a-day",
+    "text": "Jedna tabletka trzy razy dziennie",
+    "en": "One tablet three times a day",
+    "ru": "По одной таблетке три раза в день",
+    "ipa": "/ˈjɛdna taˈblɛtka tʂɨ ˈrazɨ ˈd͡ʑɛnɲɛ/",
+    "soundEn": "YED-nah tah-BLET-kah tshih RAH-zih JEN-nyeh",
+    "soundRu": "е́д-на та-бле́т-ка тшы ра́-зы дже́н-нье",
+    "breakdown": [
+      {
+        "text": "jedna",
+        "soundRu": "е́д-на",
+        "en": "one",
+        "ru": "одна"
+      },
+      {
+        "text": "tabletka",
+        "soundRu": "та-бле́т-ка",
+        "en": "tablet",
+        "ru": "таблетка"
+      },
+      {
+        "text": "trzy razy",
+        "soundRu": "тшы ра́-зы",
+        "en": "three times",
+        "ru": "три раза"
+      },
+      {
+        "text": "dziennie",
+        "soundRu": "дже́н-нье",
+        "en": "a day",
+        "ru": "в день"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Proszę brać jedną tabletkę trzy razy dziennie",
+        "soundEn": "PROH-sheh brahch YED-non tah-BLET-keh tshih RAH-zih JEN-nyeh",
+        "soundRu": "про́-шэ брачь е́д-нон та-бле́т-кэ тшы ра́-зы дже́н-нье",
+        "ipa": "/ˈprɔʂɛ brat͡ɕ ˈjɛdnɔ̃ taˈblɛtkɛ tʂɨ ˈrazɨ ˈd͡ʑɛnɲɛ/",
+        "note": "полностью: «принимайте по одной…»",
+        "audio": "audio/pl/phrases/jedna-tabletka-trzy-razy-dziennie.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/jedna-tabletka-trzy-razy-dziennie.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-jest-najblizsza-apteka-calodobowa",
+    "concept": "is-there-a-24-hour-pharmacy-nearby",
+    "text": "Gdzie jest najbliższa apteka całodobowa?",
+    "en": "Where's the nearest 24-hour pharmacy?",
+    "ru": "Где ближайшая круглосуточная аптека?",
+    "ipa": "/ɡd͡ʑɛ jɛst najˈbliʂʂa apˈtɛka t͡sawɔdɔˈbɔva/",
+    "soundEn": "gjeh yest nai-BLEESH-shah ahp-TEH-kah tsah-woh-doh-BOH-vah",
+    "soundRu": "гдже ест най-бли́ш-ша ап-тэ́-ка ца-у̯о-до-бо́-ва",
+    "context": "Ночью работает {{apteka dyżurna|ап-тэ́-ка ды-жу́р-на|дежурная аптека}}; список висит на дверях аптек.",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "najbliższa",
+        "soundRu": "най-бли́ш-ша",
+        "en": "the nearest",
+        "ru": "ближайшая"
+      },
+      {
+        "text": "apteka",
+        "soundRu": "ап-тэ́-ка",
+        "en": "pharmacy",
+        "ru": "аптека"
+      },
+      {
+        "text": "całodobowa",
+        "soundRu": "ца-у̯о-до-бо́-ва",
+        "en": "24-hour",
+        "ru": "круглосуточная"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/gdzie-jest-najblizsza-apteka-calodobowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "tutaj-boli",
+    "concept": "it-hurts-here",
+    "text": "Tutaj boli",
+    "en": "It hurts here",
+    "ru": "Здесь болит",
+    "ipa": "/ˈtutaj ˈbɔli/",
+    "soundEn": "TOO-tai BOH-lee",
+    "soundRu": "ту́-тай бо́-ли",
+    "breakdown": [
+      {
+        "text": "tutaj",
+        "soundRu": "ту́-тай",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "boli",
+        "soundRu": "бо́-ли",
+        "en": "hurts",
+        "ru": "болит"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Boli mnie tutaj",
+        "soundEn": "BOH-lee mnyeh TOO-tai",
+        "soundRu": "бо́-ли мнье ту́-тай",
+        "ipa": "/ˈbɔli mɲɛ ˈtutaj/",
+        "note": "«у меня здесь болит»",
+        "audio": "audio/pl/phrases/tutaj-boli.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/tutaj-boli.mp3",
+    "verified": false
+  },
+  {
+    "id": "boli-mnie-glowa",
+    "concept": "i-have-a-headache",
+    "text": "Boli mnie głowa",
+    "en": "I have a headache",
+    "ru": "У меня болит голова",
+    "ipa": "/ˈbɔli mɲɛ ˈɡwɔva/",
+    "soundEn": "BOH-lee mnyeh GWOH-vah",
+    "soundRu": "бо́-ли мнье гу̯о́-ва",
+    "context": "Дословно «болит меня голова». Так же: {{Boli mnie ząb|бо́-ли мнье зомп|болит зуб}}.",
+    "breakdown": [
+      {
+        "text": "boli",
+        "soundRu": "бо́-ли",
+        "en": "hurts",
+        "ru": "болит"
+      },
+      {
+        "text": "mnie",
+        "soundRu": "мнье",
+        "en": "me",
+        "ru": "меня"
+      },
+      {
+        "text": "głowa",
+        "soundRu": "гу̯о́-ва",
+        "en": "head",
+        "ru": "голова"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/boli-mnie-glowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "boli-mnie-brzuch",
+    "concept": "i-have-a-stomach-ache",
+    "text": "Boli mnie brzuch",
+    "en": "I have a stomach ache",
+    "ru": "У меня болит живот",
+    "ipa": "/ˈbɔli mɲɛ bʐux/",
+    "soundEn": "BOH-lee mnyeh bzhookh",
+    "soundRu": "бо́-ли мнье бжух",
+    "breakdown": [
+      {
+        "text": "boli",
+        "soundRu": "бо́-ли",
+        "en": "hurts",
+        "ru": "болит"
+      },
+      {
+        "text": "mnie",
+        "soundRu": "мнье",
+        "en": "me",
+        "ru": "меня"
+      },
+      {
+        "text": "brzuch",
+        "soundRu": "бжух",
+        "en": "stomach",
+        "ru": "живот"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/boli-mnie-brzuch.mp3",
+    "verified": false
+  },
+  {
+    "id": "boli-mnie-gardlo",
+    "concept": "i-have-a-sore-throat",
+    "text": "Boli mnie gardło",
+    "en": "I have a sore throat",
+    "ru": "У меня болит горло",
+    "ipa": "/ˈbɔli mɲɛ ˈɡardwɔ/",
+    "soundEn": "BOH-lee mnyeh GAHR-dwoh",
+    "soundRu": "бо́-ли мнье га́р-ду̯о",
+    "breakdown": [
+      {
+        "text": "boli",
+        "soundRu": "бо́-ли",
+        "en": "hurts",
+        "ru": "болит"
+      },
+      {
+        "text": "mnie",
+        "soundRu": "мнье",
+        "en": "me",
+        "ru": "меня"
+      },
+      {
+        "text": "gardło",
+        "soundRu": "га́р-ду̯о",
+        "en": "throat",
+        "ru": "горло"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/boli-mnie-gardlo.mp3",
+    "verified": false
+  },
+  {
+    "id": "mam-goraczke",
+    "concept": "i-have-a-fever",
+    "text": "Mam gorączkę",
+    "en": "I have a fever",
+    "ru": "У меня температура",
+    "ipa": "/mam ɡɔˈrɔnt͡ʂkɛ/",
+    "soundEn": "mahm goh-ROHN-chkeh",
+    "soundRu": "мам го-ро́н-чкэ",
+    "breakdown": [
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I have",
+        "ru": "у меня есть"
+      },
+      {
+        "text": "gorączkę",
+        "soundRu": "го-ро́н-чкэ",
+        "en": "fever",
+        "ru": "жар, температуру"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Mam temperaturę",
+        "soundEn": "mahm tem-peh-rah-TOO-reh",
+        "soundRu": "мам тэм-пэ-ра-ту́-рэ",
+        "ipa": "/mam tɛmpɛraˈturɛ/",
+        "note": "«у меня температура»",
+        "audio": "audio/pl/phrases/mam-goraczke.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/mam-goraczke.mp3",
+    "verified": false
+  },
+  {
+    "id": "mam-alergie",
+    "concept": "i-have-an-allergy",
+    "text": "Mam alergię",
+    "en": "I have an allergy",
+    "ru": "У меня аллергия",
+    "ipa": "/mam aˈlɛrɡjɛ/",
+    "soundEn": "mahm ah-LER-gyeh",
+    "soundRu": "мам а-ле́р-гье",
+    "breakdown": [
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I have",
+        "ru": "у меня есть"
+      },
+      {
+        "text": "alergię",
+        "soundRu": "а-ле́р-гье",
+        "en": "allergy",
+        "ru": "аллергию"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/mam-alergie.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-jest-cos-przeciwbolowego",
+    "concept": "do-you-have-a-painkiller",
+    "text": "Czy jest coś przeciwbólowego?",
+    "en": "Do you have a painkiller?",
+    "ru": "Есть что-нибудь обезболивающее?",
+    "ipa": "/t͡ʂɨ jɛst t͡sɔɕ pʂɛt͡ɕivbulɔˈvɛɡɔ/",
+    "soundEn": "chih yest tsohsh psheh-cheev-boo-loh-VEH-goh",
+    "soundRu": "чы ест цось пшэ-чив-бу-ло-вэ́-го",
+    "context": "Многое продают без рецепта: {{bez recepty|бэс рэ-цэ́п-ты|без рецепта}}.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is there",
+        "ru": "есть"
+      },
+      {
+        "text": "coś",
+        "soundRu": "цось",
+        "en": "something",
+        "ru": "что-нибудь"
+      },
+      {
+        "text": "przeciwbólowego",
+        "soundRu": "пшэ-чив-бу-ло-вэ́-го",
+        "en": "painkilling",
+        "ru": "обезболивающего"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Poproszę coś przeciwbólowego",
+        "soundEn": "poh-PROH-sheh tsohsh psheh-cheev-boo-loh-VEH-goh",
+        "soundRu": "по-про́-шэ цось пшэ-чив-бу-ло-вэ́-го",
+        "ipa": "/pɔˈprɔʂɛ t͡sɔɕ pʂɛt͡ɕivbulɔˈvɛɡɔ/",
+        "note": "«дайте что-нибудь обезболивающее»",
+        "audio": "audio/pl/phrases/czy-jest-cos-przeciwbolowego.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/czy-jest-cos-przeciwbolowego.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-potrzebna-jest-recepta",
+    "concept": "do-i-need-a-prescription",
+    "text": "Czy potrzebna jest recepta?",
+    "en": "Do I need a prescription?",
+    "ru": "Нужен рецепт?",
+    "ipa": "/t͡ʂɨ pɔˈtʂɛbna jɛst rɛˈt͡sɛpta/",
+    "soundEn": "chih poh-TSHEB-nah yest reh-TSEP-tah",
+    "soundRu": "чы по-тшэ́б-на ест рэ-цэ́п-та",
+    "context": "Рецепты электронные: {{e-recepta|э-рэ-цэ́п-та|электронный рецепт}}. В аптеке называют четырёхзначный код и {{PESEL|пэ́-сэл|личный номер}}.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "potrzebna",
+        "soundRu": "по-тшэ́б-на",
+        "en": "needed",
+        "ru": "нужен"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "recepta",
+        "soundRu": "рэ-цэ́п-та",
+        "en": "prescription",
+        "ru": "рецепт"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Czy to jest na receptę?",
+        "soundEn": "chih toh yest nah reh-TSEP-teh",
+        "soundRu": "чы то ест на рэ-цэ́п-тэ",
+        "ipa": "/t͡ʂɨ tɔ jɛst na rɛˈt͡sɛptɛ/",
+        "note": "«это по рецепту?»",
+        "audio": "audio/pl/phrases/czy-potrzebna-jest-recepta.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/czy-potrzebna-jest-recepta.mp3",
+    "verified": false
+  },
+  {
+    "id": "ile-razy-dziennie",
+    "concept": "how-many-times-a-day",
+    "text": "Ile razy dziennie?",
+    "en": "How many times a day?",
+    "ru": "Сколько раз в день?",
+    "ipa": "/ˈilɛ ˈrazɨ ˈd͡ʑɛnɲɛ/",
+    "soundEn": "EE-leh RAH-zih JEN-nyeh",
+    "soundRu": "и́-ле ра́-зы дже́н-нье",
+    "breakdown": [
+      {
+        "text": "ile",
+        "soundRu": "и́-ле",
+        "en": "how many",
+        "ru": "сколько"
+      },
+      {
+        "text": "razy",
+        "soundRu": "ра́-зы",
+        "en": "times",
+        "ru": "раз"
+      },
+      {
+        "text": "dziennie",
+        "soundRu": "дже́н-нье",
+        "en": "a day",
+        "ru": "в день"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/ile-razy-dziennie.mp3",
+    "verified": false
+  },
+  {
+    "id": "czuje-sie-lepiej",
+    "concept": "i-feel-better",
+    "text": "Czuję się lepiej",
+    "en": "I feel better",
+    "ru": "Мне лучше",
+    "ipa": "/ˈt͡ʂujɛ ɕɛ ˈlɛpjɛj/",
+    "soundEn": "CHOO-yeh sheh LEH-pyey",
+    "soundRu": "чу́-е сье ле́-пьей",
+    "breakdown": [
+      {
+        "text": "czuję się",
+        "soundRu": "чу́-е сье",
+        "en": "I feel",
+        "ru": "чувствую себя"
+      },
+      {
+        "text": "lepiej",
+        "soundRu": "ле́-пьей",
+        "en": "better",
+        "ru": "лучше"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/czuje-sie-lepiej.mp3",
+    "verified": false
+  },
+  {
+    "id": "mam-ubezpieczenie",
+    "concept": "i-have-insurance",
+    "text": "Mam ubezpieczenie",
+    "en": "I have insurance",
+    "ru": "У меня есть страховка",
+    "ipa": "/mam ubɛspjɛˈt͡ʂɛɲɛ/",
+    "soundEn": "mahm oo-bes-pyeh-CHEH-nyeh",
+    "soundRu": "мам у-бэс-пье-чэ́-нье",
+    "breakdown": [
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I have",
+        "ru": "у меня есть"
+      },
+      {
+        "text": "ubezpieczenie",
+        "soundRu": "у-бэс-пье-чэ́-нье",
+        "en": "insurance",
+        "ru": "страховку"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/pl/phrases/mam-ubezpieczenie.mp3",
+    "verified": false
+  }
+]
