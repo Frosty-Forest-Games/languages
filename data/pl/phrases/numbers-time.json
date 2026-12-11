@@ -66,6 +66,7 @@
   },
   {
     "id": "do-ktorej-jest-otwarte",
+    "concept": "what-time-does-it-close",
     "text": "Do której jest otwarte?",
     "en": "Until what time is it open?",
     "ru": "До скольки открыто?",
@@ -175,6 +176,7 @@
   },
   {
     "id": "spoznie-sie",
+    "concept": "sorry-im-running-late",
     "text": "Spóźnię się",
     "en": "I'll be late",
     "ru": "Я опоздаю",
@@ -409,6 +411,7 @@
   },
   {
     "id": "jaki-jest-pana-numer-telefonu",
+    "concept": "whats-your-number",
     "text": "Jaki jest pana numer telefonu?",
     "en": "What's your phone number? (to a man)",
     "ru": "Какой у вас номер телефона? (мужчине)",
@@ -627,6 +630,7 @@
   },
   {
     "id": "jest-wpol-do-drugiej",
+    "concept": "its-half-past-three",
     "text": "Jest wpół do drugiej",
     "en": "It's half past one",
     "ru": "Сейчас половина второго",
@@ -658,6 +662,597 @@
       "time"
     ],
     "audio": "audio/pl/phrases/jest-wpol-do-drugiej.mp3",
+    "verified": false
+  },
+  {
+    "id": "o-ktorej-otwieraja",
+    "concept": "what-time-does-it-open",
+    "text": "O której otwierają?",
+    "en": "What time does it open?",
+    "ru": "Во сколько открывается?",
+    "ipa": "/ɔ ˈkturɛj ɔtfjɛˈrajɔ̃/",
+    "soundEn": "oh KTOO-rey oht-fyeh-RAH-yon",
+    "soundRu": "о кту́-рэй от-фье-ра́-йон",
+    "breakdown": [
+      {
+        "text": "o której",
+        "soundRu": "о кту́-рэй",
+        "en": "at what (hour)",
+        "ru": "во сколько"
+      },
+      {
+        "text": "otwierają",
+        "soundRu": "от-фье-ра́-йон",
+        "en": "they open",
+        "ru": "открывают"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Od której jest otwarte?",
+        "soundEn": "oht KTOO-rey yest oht-FAHR-teh",
+        "soundRu": "от кту́-рэй ест от-фа́р-тэ",
+        "ipa": "/ɔt ˈkturɛj jɛst ɔtˈfartɛ/",
+        "note": "«с которого часа открыто?»",
+        "audio": "audio/pl/phrases/o-ktorej-otwieraja.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/o-ktorej-otwieraja.mp3",
+    "verified": false
+  },
+  {
+    "id": "jest-trzecia",
+    "concept": "its-three-oclock",
+    "text": "Jest trzecia",
+    "en": "It's three o'clock",
+    "ru": "Три часа",
+    "ipa": "/jɛst ˈtʂɛt͡ɕa/",
+    "soundEn": "yest TSHEH-chah",
+    "soundRu": "ест тшэ́-ча",
+    "context": "Часы называют порядковыми числительными женского рода, ведь {{godzina|го-джи́-на|час}} женского рода: {{pierwsza|пье́р-фша|первый (час)}}, {{druga|дру́-га|второй}}.",
+    "breakdown": [
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "it is",
+        "ru": "есть"
+      },
+      {
+        "text": "trzecia",
+        "soundRu": "тшэ́-ча",
+        "en": "third (hour)",
+        "ru": "третья (час)"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Jest godzina trzecia",
+        "soundEn": "yest goh-JEE-nah TSHEH-chah",
+        "soundRu": "ест го-джи́-на тшэ́-ча",
+        "ipa": "/jɛst ɡɔˈd͡ʑina ˈtʂɛt͡ɕa/",
+        "note": "полностью",
+        "audio": "audio/pl/phrases/jest-trzecia.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/jest-trzecia.mp3",
+    "verified": false
+  },
+  {
+    "id": "o-trzeciej",
+    "concept": "at-three-oclock",
+    "text": "O trzeciej",
+    "en": "At three o'clock",
+    "ru": "В три часа",
+    "ipa": "/ɔ ˈtʂɛt͡ɕɛj/",
+    "soundEn": "oh TSHEH-chey",
+    "soundRu": "о тшэ́-чей",
+    "breakdown": [
+      {
+        "text": "o",
+        "soundRu": "о",
+        "en": "at",
+        "ru": "в"
+      },
+      {
+        "text": "trzeciej",
+        "soundRu": "тшэ́-чей",
+        "en": "third (hour)",
+        "ru": "третьем (часу)"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "O godzinie trzeciej",
+        "soundEn": "oh goh-JEE-nyeh TSHEH-chey",
+        "soundRu": "о го-джи́-нье тшэ́-чей",
+        "ipa": "/ɔ ɡɔˈd͡ʑiɲɛ ˈtʂɛt͡ɕɛj/",
+        "note": "полностью",
+        "audio": "audio/pl/phrases/o-trzeciej.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/o-trzeciej.mp3",
+    "verified": false
+  },
+  {
+    "id": "jaki-dzis-jest-dzien",
+    "concept": "what-day-is-it-today",
+    "text": "Jaki dziś jest dzień?",
+    "en": "What day is it today?",
+    "ru": "Какой сегодня день?",
+    "ipa": "/ˈjaki d͡ʑiɕ jɛst d͡ʑɛɲ/",
+    "soundEn": "YAH-kee jeesh yest jen",
+    "soundRu": "я́-ки джись ест джень",
+    "breakdown": [
+      {
+        "text": "jaki",
+        "soundRu": "я́-ки",
+        "en": "what",
+        "ru": "какой"
+      },
+      {
+        "text": "dziś",
+        "soundRu": "джись",
+        "en": "today",
+        "ru": "сегодня"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "dzień",
+        "soundRu": "джень",
+        "en": "day",
+        "ru": "день"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Jaki dzisiaj dzień?",
+        "soundEn": "YAH-kee JEE-shai jen",
+        "soundRu": "я́-ки джи́-сяй джень",
+        "ipa": "/ˈjaki ˈd͡ʑiɕaj d͡ʑɛɲ/",
+        "note": "тоже",
+        "audio": "audio/pl/phrases/jaki-dzis-jest-dzien.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/jaki-dzis-jest-dzien.mp3",
+    "verified": false
+  },
+  {
+    "id": "dzis-jest-poniedzialek",
+    "concept": "today-is-monday",
+    "text": "Dziś jest poniedziałek",
+    "en": "Today is Monday",
+    "ru": "Сегодня понедельник",
+    "ipa": "/d͡ʑiɕ jɛst pɔɲɛˈd͡ʑawɛk/",
+    "soundEn": "jeesh yest poh-nyeh-JAH-wek",
+    "soundRu": "джись ест по-нье-джа́-у̯эк",
+    "breakdown": [
+      {
+        "text": "dziś",
+        "soundRu": "джись",
+        "en": "today",
+        "ru": "сегодня"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "poniedziałek",
+        "soundRu": "по-нье-джа́-у̯эк",
+        "en": "Monday",
+        "ru": "понедельник"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Dzisiaj poniedziałek",
+        "soundEn": "JEE-shai poh-nyeh-JAH-wek",
+        "soundRu": "джи́-сяй по-нье-джа́-у̯эк",
+        "ipa": "/ˈd͡ʑiɕaj pɔɲɛˈd͡ʑawɛk/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/dzis-jest-poniedzialek.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/dzis-jest-poniedzialek.mp3",
+    "verified": false
+  },
+  {
+    "id": "minutke",
+    "concept": "just-a-minute",
+    "text": "Minutkę!",
+    "en": "Just a minute!",
+    "ru": "Минутку!",
+    "ipa": "/miˈnutkɛ/",
+    "soundEn": "mee-NOOT-keh",
+    "soundRu": "ми-ну́т-кэ",
+    "breakdown": [
+      {
+        "text": "minutkę",
+        "soundRu": "ми-ну́т-кэ",
+        "en": "a minute",
+        "ru": "минутку"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Momencik!",
+        "soundEn": "moh-MEN-cheek",
+        "soundRu": "мо-мэ́н-чик",
+        "ipa": "/mɔˈmɛnt͡ɕik/",
+        "note": "тоже, разговорно",
+        "audio": "audio/pl/phrases/minutke.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/minutke.mp3",
+    "verified": false
+  },
+  {
+    "id": "za-chwile",
+    "concept": "in-a-little-while",
+    "text": "Za chwilę",
+    "en": "In a little while",
+    "ru": "Скоро, через минутку",
+    "ipa": "/za ˈxfilɛ/",
+    "soundEn": "zah KHFEE-leh",
+    "soundRu": "за хфи́-ле",
+    "context": "{{zaraz|за́-рас|сейчас}} может значить и пять минут, и полчаса.",
+    "breakdown": [
+      {
+        "text": "za",
+        "soundRu": "за",
+        "en": "in (time)",
+        "ru": "через"
+      },
+      {
+        "text": "chwilę",
+        "soundRu": "хфи́-ле",
+        "en": "a moment",
+        "ru": "мгновение"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Zaraz",
+        "soundEn": "ZAH-rahs",
+        "soundRu": "за́-рас",
+        "ipa": "/ˈzaras/",
+        "note": "«сейчас, скоро»",
+        "audio": "audio/pl/phrases/za-chwile.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/za-chwile.mp3",
+    "verified": false
+  },
+  {
+    "id": "jutro-rano",
+    "concept": "tomorrow-morning",
+    "text": "Jutro rano",
+    "en": "Tomorrow morning",
+    "ru": "Завтра утром",
+    "ipa": "/ˈjutrɔ ˈranɔ/",
+    "soundEn": "YOO-troh RAH-noh",
+    "soundRu": "ю́-тро ра́-но",
+    "breakdown": [
+      {
+        "text": "jutro",
+        "soundRu": "ю́-тро",
+        "en": "tomorrow",
+        "ru": "завтра"
+      },
+      {
+        "text": "rano",
+        "soundRu": "ра́-но",
+        "en": "in the morning",
+        "ru": "утром"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/jutro-rano.mp3",
+    "verified": false
+  },
+  {
+    "id": "jest-juz-pozno",
+    "concept": "its-already-late",
+    "text": "Jest już późno",
+    "en": "It's already late",
+    "ru": "Уже поздно",
+    "ipa": "/jɛst juʂ ˈpuʑnɔ/",
+    "soundEn": "yest yoosh POOZH-noh",
+    "soundRu": "ест юш пу́зь-но",
+    "breakdown": [
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "it is",
+        "ru": "есть"
+      },
+      {
+        "text": "już",
+        "soundRu": "юш",
+        "en": "already",
+        "ru": "уже"
+      },
+      {
+        "text": "późno",
+        "soundRu": "пу́зь-но",
+        "en": "late",
+        "ru": "поздно"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/jest-juz-pozno.mp3",
+    "verified": false
+  },
+  {
+    "id": "przyjde-w-poniedzialek",
+    "concept": "ill-come-on-monday",
+    "text": "Przyjdę w poniedziałek",
+    "en": "I'll come on Monday",
+    "ru": "Я приду в понедельник",
+    "ipa": "/ˈpʂɨjdɛ fpɔɲɛˈd͡ʑawɛk/",
+    "soundEn": "PSHIY-deh fpoh-nyeh-JAH-wek",
+    "soundRu": "пшы́й-дэ фпо-нье-джа́-у̯эк",
+    "context": "Дни недели — с {{w|ф|в}}: {{we wtorek|вэ фто́-рэк|во вторник}}, {{w środę|фсьро́-дэ|в среду}}.",
+    "breakdown": [
+      {
+        "text": "przyjdę",
+        "soundRu": "пшы́й-дэ",
+        "en": "I'll come",
+        "ru": "приду"
+      },
+      {
+        "text": "w",
+        "soundRu": "ф",
+        "en": "on",
+        "ru": "в"
+      },
+      {
+        "text": "poniedziałek",
+        "soundRu": "по-нье-джа́-у̯эк",
+        "en": "Monday",
+        "ru": "понедельник"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/przyjde-w-poniedzialek.mp3",
+    "verified": false
+  },
+  {
+    "id": "bede-za-dziesiec-minut",
+    "concept": "ill-be-there-in-ten-minutes",
+    "text": "Będę za dziesięć minut",
+    "en": "I'll be there in ten minutes",
+    "ru": "Буду через десять минут",
+    "ipa": "/ˈbɛndɛ za ˈd͡ʑɛɕɛɲt͡ɕ ˈminut/",
+    "soundEn": "BEN-deh zah JEH-shench MEE-noot",
+    "soundRu": "бэ́н-дэ за дже́-сьенчь ми́-нут",
+    "breakdown": [
+      {
+        "text": "będę",
+        "soundRu": "бэ́н-дэ",
+        "en": "I will be",
+        "ru": "буду"
+      },
+      {
+        "text": "za",
+        "soundRu": "за",
+        "en": "in (time)",
+        "ru": "через"
+      },
+      {
+        "text": "dziesięć",
+        "soundRu": "дже́-сьенчь",
+        "en": "ten",
+        "ru": "десять"
+      },
+      {
+        "text": "minut",
+        "soundRu": "ми́-нут",
+        "en": "minutes",
+        "ru": "минут"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/bede-za-dziesiec-minut.mp3",
+    "verified": false
+  },
+  {
+    "id": "mamy-teraz-przerwe",
+    "concept": "were-closed-for-lunch",
+    "text": "Mamy teraz przerwę",
+    "en": "We're on a break now",
+    "ru": "У нас сейчас перерыв",
+    "ipa": "/ˈmamɨ ˈtɛras ˈpʂɛrvɛ/",
+    "soundEn": "MAH-mih TEH-rahs PSHER-veh",
+    "soundRu": "ма́-мы тэ́-рас пшэ́р-вэ",
+    "context": "На двери пишут {{Przerwa|пшэ́р-ва|перерыв}} или {{Zaraz wracam|за́-рас вра́-цам|сейчас вернусь}}. Обеденный перерыв в Польше редкость.",
+    "breakdown": [
+      {
+        "text": "mamy",
+        "soundRu": "ма́-мы",
+        "en": "we have",
+        "ru": "у нас"
+      },
+      {
+        "text": "teraz",
+        "soundRu": "тэ́-рас",
+        "en": "now",
+        "ru": "сейчас"
+      },
+      {
+        "text": "przerwę",
+        "soundRu": "пшэ́р-вэ",
+        "en": "a break",
+        "ru": "перерыв"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/mamy-teraz-przerwe.mp3",
+    "verified": false
+  },
+  {
+    "id": "jestesmy-otwarci-od-dziewiatej-do-osiemnastej",
+    "concept": "were-open-from-nine-to-six",
+    "text": "Jesteśmy otwarci od dziewiątej do osiemnastej",
+    "en": "We're open from nine to six",
+    "ru": "Мы работаем с девяти до шести",
+    "ipa": "/jɛsˈtɛɕmɨ ɔtˈfart͡ɕi ɔt d͡ʑɛˈvjɔntɛj dɔ ɔɕɛmˈnastɛj/",
+    "soundEn": "yes-TESH-mih oht-FAHR-chee oht jeh-VYOHN-tey doh oh-shem-NAHS-tey",
+    "soundRu": "ес-тэ́сь-мы от-фа́р-чи от дже-вьо́н-тэй до о-сьем-на́с-тэй",
+    "context": "Время говорят по 24-часовой системе. Большинство магазинов по воскресеньям закрыто: {{niedziela niehandlowa|нье-дже́-ла нье-хан-дло́-ва|неторговое воскресенье}}.",
+    "breakdown": [
+      {
+        "text": "jesteśmy",
+        "soundRu": "ес-тэ́сь-мы",
+        "en": "we are",
+        "ru": "мы есть"
+      },
+      {
+        "text": "otwarci",
+        "soundRu": "от-фа́р-чи",
+        "en": "open",
+        "ru": "открыты"
+      },
+      {
+        "text": "od dziewiątej",
+        "soundRu": "от дже-вьо́н-тэй",
+        "en": "from nine",
+        "ru": "с девяти"
+      },
+      {
+        "text": "do osiemnastej",
+        "soundRu": "до о-сьем-на́с-тэй",
+        "en": "to eighteen (6 pm)",
+        "ru": "до восемнадцати"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Czynne od dziewiątej do osiemnastej",
+        "soundEn": "CHIN-neh oht jeh-VYOHN-tey doh oh-shem-NAHS-tey",
+        "soundRu": "чы́н-нэ от дже-вьо́н-тэй до о-сьем-на́с-тэй",
+        "ipa": "/ˈt͡ʂɨnnɛ ɔt d͡ʑɛˈvjɔntɛj dɔ ɔɕɛmˈnastɛj/",
+        "note": "как на табличке: «открыто с 9 до 18»",
+        "audio": "audio/pl/phrases/jestesmy-otwarci-od-dziewiatej-do-osiemnastej.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/pl/phrases/jestesmy-otwarci-od-dziewiatej-do-osiemnastej.mp3",
+    "verified": false
+  },
+  {
+    "id": "dwie-kawy-prosze",
+    "concept": "two-coffees-please",
+    "text": "Dwie kawy, proszę",
+    "en": "Two coffees, please",
+    "ru": "Два кофе, пожалуйста",
+    "ipa": "/dvjɛ ˈkavɨ ˈprɔʂɛ/",
+    "soundEn": "dvyeh KAH-vih PROH-sheh",
+    "soundRu": "двье ка́-вы про́-шэ",
+    "context": "{{kawa|ка́-ва|кофе}} женского рода и склоняется: {{dwie kawy|двье ка́-вы|два кофе}}, {{pięć kaw|пьенчь каф|пять кофе}}.",
+    "breakdown": [
+      {
+        "text": "dwie",
+        "soundRu": "двье",
+        "en": "two (feminine)",
+        "ru": "две"
+      },
+      {
+        "text": "kawy",
+        "soundRu": "ка́-вы",
+        "en": "coffees",
+        "ru": "кофе"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/dwie-kawy-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-trzecim-pietrze",
+    "concept": "on-the-third-floor",
+    "text": "Na trzecim piętrze",
+    "en": "On the third floor",
+    "ru": "На третьем этаже (по-нашему на четвёртом)",
+    "ipa": "/na ˈtʂɛt͡ɕim ˈpjɛntʂɛ/",
+    "soundEn": "nah TSHEH-cheem PYEN-tsheh",
+    "soundRu": "на тшэ́-чим пье́н-тшэ",
+    "context": "Счёт этажей как в Европе: первый этаж — {{parter|па́р-тэр|партер, первый этаж}}, а {{pierwsze piętro|пье́р-фшэ пье́н-тро|первый этаж}} — наш второй.",
+    "breakdown": [
+      {
+        "text": "na",
+        "soundRu": "на",
+        "en": "on",
+        "ru": "на"
+      },
+      {
+        "text": "trzecim",
+        "soundRu": "тшэ́-чим",
+        "en": "third",
+        "ru": "третьем"
+      },
+      {
+        "text": "piętrze",
+        "soundRu": "пье́н-тшэ",
+        "en": "floor",
+        "ru": "этаже"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/pl/phrases/na-trzecim-pietrze.mp3",
     "verified": false
   }
 ]

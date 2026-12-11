@@ -1,0 +1,808 @@
+[
+  {
+    "id": "prosze-mnie-zawiezc-na-lotnisko",
+    "concept": "take-me-to-the-airport-please",
+    "text": "Proszę mnie zawieźć na lotnisko",
+    "en": "Take me to the airport, please",
+    "ru": "Отвезите меня в аэропорт, пожалуйста",
+    "ipa": "/ˈprɔʂɛ mɲɛ ˈzavjɛɕt͡ɕ na lɔtˈɲiskɔ/",
+    "soundEn": "PROH-sheh mnyeh ZAH-vyeshch nah loht-NYEES-koh",
+    "soundRu": "про́-шэ мнье за́-вьесьчь на лот-ни́с-ко",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "mnie",
+        "soundRu": "мнье",
+        "en": "me",
+        "ru": "меня"
+      },
+      {
+        "text": "zawieźć",
+        "soundRu": "за́-вьесьчь",
+        "en": "to take (by car)",
+        "ru": "отвезти"
+      },
+      {
+        "text": "na lotnisko",
+        "soundRu": "на лот-ни́с-ко",
+        "en": "to the airport",
+        "ru": "в аэропорт"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Na lotnisko, proszę",
+        "soundEn": "nah loht-NYEES-koh PROH-sheh",
+        "soundRu": "на лот-ни́с-ко про́-шэ",
+        "ipa": "/na lɔtˈɲiskɔ ˈprɔʂɛ/",
+        "note": "коротко, таксисту",
+        "audio": "audio/pl/phrases/prosze-mnie-zawiezc-na-lotnisko.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/prosze-mnie-zawiezc-na-lotnisko.mp3",
+    "verified": false
+  },
+  {
+    "id": "ktory-autobus-jedzie-na-stare-miasto",
+    "concept": "which-bus-goes-to",
+    "text": "Który autobus jedzie na Stare Miasto?",
+    "en": "Which bus goes to the Old Town?",
+    "ru": "Какой автобус идёт в Старый город?",
+    "ipa": "/ˈkturɨ awˈtɔbus ˈjɛd͡ʑɛ na ˈstarɛ ˈmjastɔ/",
+    "soundEn": "KTOO-rih ahw-TOH-boos YEH-jeh nah STAH-reh MYAHS-toh",
+    "soundRu": "кту́-ры ау̯-то́-бус е́-дже на ста́-рэ мья́с-то",
+    "context": "{{Stare Miasto|ста́-рэ мья́с-то|Старый город}} есть в Варшаве, Кракове, Гданьске, Вроцлаве.",
+    "breakdown": [
+      {
+        "text": "który",
+        "soundRu": "кту́-ры",
+        "en": "which",
+        "ru": "который"
+      },
+      {
+        "text": "autobus",
+        "soundRu": "ау̯-то́-бус",
+        "en": "bus",
+        "ru": "автобус"
+      },
+      {
+        "text": "jedzie",
+        "soundRu": "е́-дже",
+        "en": "goes",
+        "ru": "едет"
+      },
+      {
+        "text": "na",
+        "soundRu": "на",
+        "en": "to",
+        "ru": "на, в"
+      },
+      {
+        "text": "Stare Miasto",
+        "soundRu": "ста́-рэ мья́с-то",
+        "en": "Old Town",
+        "ru": "Старый город"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Który tramwaj jedzie na Stare Miasto?",
+        "soundEn": "KTOO-rih TRAHM-vai YEH-jeh nah STAH-reh MYAHS-toh",
+        "soundRu": "кту́-ры тра́м-вай е́-дже на ста́-рэ мья́с-то",
+        "ipa": "/ˈkturɨ ˈtramvaj ˈjɛd͡ʑɛ na ˈstarɛ ˈmjastɔ/",
+        "note": "«какой трамвай…?»",
+        "audio": "audio/pl/phrases/ktory-autobus-jedzie-na-stare-miasto.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/ktory-autobus-jedzie-na-stare-miasto.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-jest-metro",
+    "concept": "where-is-the-metro",
+    "text": "Gdzie jest metro?",
+    "en": "Where is the metro?",
+    "ru": "Где метро?",
+    "ipa": "/ɡd͡ʑɛ jɛst ˈmɛtrɔ/",
+    "soundEn": "gjeh yest MEH-troh",
+    "soundRu": "гдже ест мэ́-тро",
+    "context": "Метро есть только в Варшаве; вход отмечен большой буквой {{M|эм}}.",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "metro",
+        "soundRu": "мэ́-тро",
+        "en": "metro",
+        "ru": "метро"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/gdzie-jest-metro.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-mam-wysiasc",
+    "concept": "where-do-i-get-off",
+    "text": "Gdzie mam wysiąść?",
+    "en": "Where do I get off?",
+    "ru": "Где мне выходить?",
+    "ipa": "/ɡd͡ʑɛ mam ˈvɨɕɔ̃ɕt͡ɕ/",
+    "soundEn": "gjeh mahm VIH-shonshch",
+    "soundRu": "гдже мам вы́-сьонсьчь",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I should",
+        "ru": "мне нужно"
+      },
+      {
+        "text": "wysiąść",
+        "soundRu": "вы́-сьонсьчь",
+        "en": "to get off",
+        "ru": "выйти"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Gdzie wysiąść?",
+        "soundEn": "gjeh VIH-shonshch",
+        "soundRu": "гдже вы́-сьонсьчь",
+        "ipa": "/ɡd͡ʑɛ ˈvɨɕɔ̃ɕt͡ɕ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/gdzie-mam-wysiasc.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/gdzie-mam-wysiasc.mp3",
+    "verified": false
+  },
+  {
+    "id": "wysiadam",
+    "concept": "im-getting-off",
+    "text": "Wysiadam",
+    "en": "I'm getting off",
+    "ru": "Я выхожу",
+    "ipa": "/vɨˈɕadam/",
+    "soundEn": "vih-SHAH-dahm",
+    "soundRu": "вы-ся́-дам",
+    "context": "Вас спросят в толпе: {{Wysiada pan|вы-ся́-да пан|вы выходите (мужчине)}} или {{Wysiada pani|вы-ся́-да па́-ни|вы выходите (женщине)}}.",
+    "breakdown": [
+      {
+        "text": "wysiadam",
+        "soundRu": "вы-ся́-дам",
+        "en": "I'm getting off",
+        "ru": "выхожу"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Przepraszam, wysiadam",
+        "soundEn": "psheh-PRAH-shahm vih-SHAH-dahm",
+        "soundRu": "пшэ-пра́-шам вы-ся́-дам",
+        "ipa": "/pʂɛˈpraʂam vɨˈɕadam/",
+        "note": "вежливо, пробираясь к двери",
+        "audio": "audio/pl/phrases/wysiadam.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/wysiadam.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-tu-poczekac",
+    "concept": "wait-here-please",
+    "text": "Proszę tu poczekać",
+    "en": "Wait here, please",
+    "ru": "Подождите здесь, пожалуйста",
+    "ipa": "/ˈprɔʂɛ tu pɔˈt͡ʂɛkat͡ɕ/",
+    "soundEn": "PROH-sheh too poh-CHEH-kahch",
+    "soundRu": "про́-шэ ту по-чэ́-качь",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "tu",
+        "soundRu": "ту",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "poczekać",
+        "soundRu": "по-чэ́-качь",
+        "en": "to wait",
+        "ru": "подождать"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/prosze-tu-poczekac.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-moge-doladowac-karte-miejska",
+    "concept": "where-do-i-top-up-my-metro-card",
+    "text": "Gdzie mogę doładować kartę miejską?",
+    "en": "Where can I top up my city transport card?",
+    "ru": "Где пополнить проездную карту?",
+    "ipa": "/ɡd͡ʑɛ ˈmɔɡɛ dɔwaˈdɔvat͡ɕ ˈkartɛ ˈmjɛjskɔ̃/",
+    "soundEn": "gjeh MOH-geh doh-wah-DOH-vahch KAHR-teh MYEY-skon",
+    "soundRu": "гдже мо́-гэ до-у̯а-до́-вачь ка́р-тэ мье́й-скон",
+    "context": "Разовые билеты чаще берут в автомате — {{biletomat|би-ле-то́-мат|билетный автомат}} — или в приложении.",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "mogę",
+        "soundRu": "мо́-гэ",
+        "en": "I can",
+        "ru": "могу"
+      },
+      {
+        "text": "doładować",
+        "soundRu": "до-у̯а-до́-вачь",
+        "en": "to top up",
+        "ru": "пополнить"
+      },
+      {
+        "text": "kartę miejską",
+        "soundRu": "ка́р-тэ мье́й-скон",
+        "en": "city card",
+        "ru": "городскую карту"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/gdzie-moge-doladowac-karte-miejska.mp3",
+    "verified": false
+  },
+  {
+    "id": "dokad-jedziemy",
+    "concept": "where-to",
+    "text": "Dokąd jedziemy?",
+    "en": "Where to?",
+    "ru": "Куда едем?",
+    "ipa": "/ˈdɔkɔnt jɛˈd͡ʑɛmɨ/",
+    "soundEn": "DOH-kohnt yeh-JEH-mih",
+    "soundRu": "до́-конт е-дже́-мы",
+    "context": "Так спрашивает таксист.",
+    "breakdown": [
+      {
+        "text": "dokąd",
+        "soundRu": "до́-конт",
+        "en": "where to",
+        "ru": "куда"
+      },
+      {
+        "text": "jedziemy",
+        "soundRu": "е-дже́-мы",
+        "en": "we go",
+        "ru": "едем"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Gdzie jedziemy?",
+        "soundEn": "gjeh yeh-JEH-mih",
+        "soundRu": "гдже е-дже́-мы",
+        "ipa": "/ɡd͡ʑɛ jɛˈd͡ʑɛmɨ/",
+        "note": "разговорно",
+        "audio": "audio/pl/phrases/dokad-jedziemy.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/dokad-jedziemy.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-wsiadac",
+    "concept": "get-in",
+    "text": "Proszę wsiadać",
+    "en": "Get in, please",
+    "ru": "Садитесь, пожалуйста",
+    "ipa": "/ˈprɔʂɛ ˈfɕadat͡ɕ/",
+    "soundEn": "PROH-sheh FSHAH-dahch",
+    "soundRu": "про́-шэ фся́-дачь",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "wsiadać",
+        "soundRu": "фся́-дачь",
+        "en": "to get in",
+        "ru": "садиться"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Zapraszam",
+        "soundEn": "zah-PRAH-shahm",
+        "soundRu": "за-пра́-шам",
+        "ipa": "/zaˈpraʂam/",
+        "note": "«прошу» — приглашают войти, сесть, подойти",
+        "audio": "audio/pl/phrases/prosze-wsiadac.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/prosze-wsiadac.mp3",
+    "verified": false
+  },
+  {
+    "id": "jestesmy-na-miejscu",
+    "concept": "weve-arrived",
+    "text": "Jesteśmy na miejscu",
+    "en": "We've arrived",
+    "ru": "Приехали",
+    "ipa": "/jɛsˈtɛɕmɨ na ˈmjɛjst͡su/",
+    "soundEn": "yes-TESH-mih nah MYEY-stsoo",
+    "soundRu": "ес-тэ́сь-мы на мье́й-сцу",
+    "breakdown": [
+      {
+        "text": "jesteśmy",
+        "soundRu": "ес-тэ́сь-мы",
+        "en": "we are",
+        "ru": "мы есть"
+      },
+      {
+        "text": "na miejscu",
+        "soundRu": "на мье́й-сцу",
+        "en": "at the place",
+        "ru": "на месте"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Jesteśmy",
+        "soundEn": "yes-TESH-mih",
+        "soundRu": "ес-тэ́сь-мы",
+        "ipa": "/jɛsˈtɛɕmɨ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/jestesmy-na-miejscu.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/jestesmy-na-miejscu.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-ten-autobus-jedzie-do-centrum",
+    "concept": "does-this-bus-go-to-the-centre",
+    "text": "Czy ten autobus jedzie do centrum?",
+    "en": "Does this bus go to the centre?",
+    "ru": "Этот автобус идёт в центр?",
+    "ipa": "/t͡ʂɨ tɛn awˈtɔbus ˈjɛd͡ʑɛ dɔ ˈt͡sɛntrum/",
+    "soundEn": "chih ten ahw-TOH-boos YEH-jeh doh TSEN-troom",
+    "soundRu": "чы тэн ау̯-то́-бус е́-дже до цэ́н-трум",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "ten",
+        "soundRu": "тэн",
+        "en": "this",
+        "ru": "этот"
+      },
+      {
+        "text": "autobus",
+        "soundRu": "ау̯-то́-бус",
+        "en": "bus",
+        "ru": "автобус"
+      },
+      {
+        "text": "jedzie",
+        "soundRu": "е́-дже",
+        "en": "goes",
+        "ru": "едет"
+      },
+      {
+        "text": "do centrum",
+        "soundRu": "до цэ́н-трум",
+        "en": "to the centre",
+        "ru": "в центр"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Do centrum?",
+        "soundEn": "doh TSEN-troom",
+        "soundRu": "до цэ́н-трум",
+        "ipa": "/dɔ ˈt͡sɛntrum/",
+        "note": "коротко, водителю",
+        "audio": "audio/pl/phrases/czy-ten-autobus-jedzie-do-centrum.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/czy-ten-autobus-jedzie-do-centrum.mp3",
+    "verified": false
+  },
+  {
+    "id": "ile-kosztuje-kurs-na-lotnisko",
+    "concept": "how-much-to-the-airport",
+    "text": "Ile kosztuje kurs na lotnisko?",
+    "en": "How much to the airport?",
+    "ru": "Сколько стоит поездка в аэропорт?",
+    "ipa": "/ˈilɛ kɔʂˈtujɛ kurs na lɔtˈɲiskɔ/",
+    "soundEn": "EE-leh kohsh-TOO-yeh koors nah loht-NYEES-koh",
+    "soundRu": "и́-ле кош-ту́-е курс на лот-ни́с-ко",
+    "context": "Такси чаще заказывают в приложении, и цена видна заранее.",
+    "breakdown": [
+      {
+        "text": "ile",
+        "soundRu": "и́-ле",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "kosztuje",
+        "soundRu": "кош-ту́-е",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "kurs",
+        "soundRu": "курс",
+        "en": "ride (taxi)",
+        "ru": "поездка"
+      },
+      {
+        "text": "na lotnisko",
+        "soundRu": "на лот-ни́с-ко",
+        "en": "to the airport",
+        "ru": "в аэропорт"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Ile na lotnisko?",
+        "soundEn": "EE-leh nah loht-NYEES-koh",
+        "soundRu": "и́-ле на лот-ни́с-ко",
+        "ipa": "/ˈilɛ na lɔtˈɲiskɔ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/ile-kosztuje-kurs-na-lotnisko.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/ile-kosztuje-kurs-na-lotnisko.mp3",
+    "verified": false
+  },
+  {
+    "id": "ile-jeszcze-bedziemy-jechac",
+    "concept": "how-long-until-we-get-there",
+    "text": "Ile jeszcze będziemy jechać?",
+    "en": "How long until we get there?",
+    "ru": "Сколько ещё ехать?",
+    "ipa": "/ˈilɛ ˈjɛʂt͡ʂɛ bɛɲˈd͡ʑɛmɨ ˈjɛxat͡ɕ/",
+    "soundEn": "EE-leh YESH-cheh ben-JEH-mih YEH-khahch",
+    "soundRu": "и́-ле е́ш-чэ бэн-дже́-мы е́-хачь",
+    "breakdown": [
+      {
+        "text": "ile",
+        "soundRu": "и́-ле",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "jeszcze",
+        "soundRu": "е́ш-чэ",
+        "en": "still",
+        "ru": "ещё"
+      },
+      {
+        "text": "będziemy jechać",
+        "soundRu": "бэн-дже́-мы е́-хачь",
+        "en": "we will be driving",
+        "ru": "будем ехать"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Daleko jeszcze?",
+        "soundEn": "dah-LEH-koh YESH-cheh",
+        "soundRu": "да-ле́-ко е́ш-чэ",
+        "ipa": "/daˈlɛkɔ ˈjɛʂt͡ʂɛ/",
+        "note": "«ещё далеко?»",
+        "audio": "audio/pl/phrases/ile-jeszcze-bedziemy-jechac.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/ile-jeszcze-bedziemy-jechac.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-skrecic-w-prawo",
+    "concept": "turn-right",
+    "text": "Proszę skręcić w prawo",
+    "en": "Turn right, please",
+    "ru": "Поверните направо, пожалуйста",
+    "ipa": "/ˈprɔʂɛ ˈskrɛɲt͡ɕit͡ɕ ˈfpravɔ/",
+    "soundEn": "PROH-sheh SKREN-cheech FPRAH-voh",
+    "soundRu": "про́-шэ скрэ́н-чичь фпра́-во",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "skręcić",
+        "soundRu": "скрэ́н-чичь",
+        "en": "to turn",
+        "ru": "повернуть"
+      },
+      {
+        "text": "w prawo",
+        "soundRu": "фпра́-во",
+        "en": "right",
+        "ru": "направо"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "W prawo",
+        "soundEn": "FPRAH-voh",
+        "soundRu": "фпра́-во",
+        "ipa": "/ˈfpravɔ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/prosze-skrecic-w-prawo.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/prosze-skrecic-w-prawo.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-skrecic-w-lewo",
+    "concept": "turn-left",
+    "text": "Proszę skręcić w lewo",
+    "en": "Turn left, please",
+    "ru": "Поверните налево, пожалуйста",
+    "ipa": "/ˈprɔʂɛ ˈskrɛɲt͡ɕit͡ɕ ˈvlɛvɔ/",
+    "soundEn": "PROH-sheh SKREN-cheech VLEH-voh",
+    "soundRu": "про́-шэ скрэ́н-чичь вле́-во",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "skręcić",
+        "soundRu": "скрэ́н-чичь",
+        "en": "to turn",
+        "ru": "повернуть"
+      },
+      {
+        "text": "w lewo",
+        "soundRu": "вле́-во",
+        "en": "left",
+        "ru": "налево"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "W lewo",
+        "soundEn": "VLEH-voh",
+        "soundRu": "вле́-во",
+        "ipa": "/ˈvlɛvɔ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/prosze-skrecic-w-lewo.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/prosze-skrecic-w-lewo.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-jechac-prosto",
+    "concept": "go-straight-on",
+    "text": "Proszę jechać prosto",
+    "en": "Go straight on, please",
+    "ru": "Езжайте прямо, пожалуйста",
+    "ipa": "/ˈprɔʂɛ ˈjɛxat͡ɕ ˈprɔstɔ/",
+    "soundEn": "PROH-sheh YEH-khahch PROHS-toh",
+    "soundRu": "про́-шэ е́-хачь про́с-то",
+    "context": "Пешеходу говорят {{Proszę iść prosto|про́-шэ исьчь про́с-то|идите прямо}}.",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "jechać",
+        "soundRu": "е́-хачь",
+        "en": "to drive",
+        "ru": "ехать"
+      },
+      {
+        "text": "prosto",
+        "soundRu": "про́с-то",
+        "en": "straight",
+        "ru": "прямо"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Prosto",
+        "soundEn": "PROHS-toh",
+        "soundRu": "про́с-то",
+        "ipa": "/ˈprɔstɔ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/prosze-jechac-prosto.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/prosze-jechac-prosto.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-sie-zatrzymac-na-nastepnym-przystanku",
+    "concept": "stop-at-the-next-stop-please",
+    "text": "Proszę się zatrzymać na następnym przystanku",
+    "en": "Stop at the next stop, please",
+    "ru": "Остановите на следующей остановке, пожалуйста",
+    "ipa": "/ˈprɔʂɛ ɕɛ zaˈtʂɨmat͡ɕ na nasˈtɛmpnɨm pʂɨsˈtanku/",
+    "soundEn": "PROH-sheh sheh zah-TSHIH-mahch nah nahs-TEM-pnim pshis-TAHN-koo",
+    "soundRu": "про́-шэ сье за-тшы́-мачь на нас-тэ́м-пным пшыс-та́н-ку",
+    "context": "В автобусе обычно просто нажимают кнопку: многие остановки {{na żądanie|на жон-да́-нье|по требованию}}.",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "się zatrzymać",
+        "soundRu": "сье за-тшы́-мачь",
+        "en": "to stop",
+        "ru": "остановиться"
+      },
+      {
+        "text": "na następnym",
+        "soundRu": "на нас-тэ́м-пным",
+        "en": "at the next",
+        "ru": "на следующей"
+      },
+      {
+        "text": "przystanku",
+        "soundRu": "пшыс-та́н-ку",
+        "en": "stop",
+        "ru": "остановке"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/prosze-sie-zatrzymac-na-nastepnym-przystanku.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeden-bilet-do-krakowa-prosze",
+    "concept": "one-ticket-to-please",
+    "text": "Jeden bilet do Krakowa, proszę",
+    "en": "One ticket to Kraków, please",
+    "ru": "Один билет до Кракова, пожалуйста",
+    "ipa": "/ˈjɛdɛn ˈbilɛt dɔ kraˈkɔva ˈprɔʂɛ/",
+    "soundEn": "YEH-den BEE-let doh krah-KOH-vah PROH-sheh",
+    "soundRu": "е́-дэн би́-лет до кра-ко́-ва про́-шэ",
+    "context": "Кассир спросит: {{normalny czy ulgowy|нор-ма́л-ны чы ул-го́-вы|обычный или льготный}}, {{w jedną stronę|вье́д-нон стро́-нэ|в одну сторону}} или {{w obie strony|во́-бье стро́-ны|туда и обратно}}.",
+    "breakdown": [
+      {
+        "text": "jeden",
+        "soundRu": "е́-дэн",
+        "en": "one",
+        "ru": "один"
+      },
+      {
+        "text": "bilet",
+        "soundRu": "би́-лет",
+        "en": "ticket",
+        "ru": "билет"
+      },
+      {
+        "text": "do Krakowa",
+        "soundRu": "до кра-ко́-ва",
+        "en": "to Kraków",
+        "ru": "до Кракова"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Poproszę bilet do Krakowa",
+        "soundEn": "poh-PROH-sheh BEE-let doh krah-KOH-vah",
+        "soundRu": "по-про́-шэ би́-лет до кра-ко́-ва",
+        "ipa": "/pɔˈprɔʂɛ ˈbilɛt dɔ kraˈkɔva/",
+        "note": "«попрошу билет до Кракова»",
+        "audio": "audio/pl/phrases/jeden-bilet-do-krakowa-prosze.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/phrases/jeden-bilet-do-krakowa-prosze.mp3",
+    "verified": false
+  }
+]
