@@ -1,0 +1,789 @@
+[
+  {
+    "id": "jestem-zmeczony-jestem-zmeczona",
+    "concept": "im-tired",
+    "text": "Jestem zmęczony / Jestem zmęczona",
+    "en": "I'm tired (man / woman)",
+    "ru": "Я устал / устала",
+    "ipa": "/ˈjɛstɛm zmɛnˈt͡ʂɔnɨ ‖ ˈjɛstɛm zmɛnˈt͡ʂɔna/",
+    "soundEn": "YES-tem zmen-CHOH-nih / YES-tem zmen-CHOH-nah",
+    "soundRu": "е́с-тэм змэн-чо́-ны / е́с-тэм змэн-чо́-на",
+    "breakdown": [
+      {
+        "text": "jestem",
+        "soundRu": "е́с-тэм",
+        "en": "I am",
+        "ru": "я есть"
+      },
+      {
+        "text": "zmęczony",
+        "soundRu": "змэн-чо́-ны",
+        "en": "tired (man)",
+        "ru": "усталый"
+      },
+      {
+        "text": "zmęczona",
+        "soundRu": "змэн-чо́-на",
+        "en": "tired (woman)",
+        "ru": "усталая"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/jestem-zmeczony-jestem-zmeczona.mp3",
+    "verified": false
+  },
+  {
+    "id": "jestem-zajety-jestem-zajeta",
+    "concept": "im-busy",
+    "text": "Jestem zajęty / Jestem zajęta",
+    "en": "I'm busy (man / woman)",
+    "ru": "Я занят / занята",
+    "ipa": "/ˈjɛstɛm zaˈjɛntɨ ‖ ˈjɛstɛm zaˈjɛnta/",
+    "soundEn": "YES-tem zah-YEHN-tih / YES-tem zah-YEHN-tah",
+    "soundRu": "е́с-тэм за-е́н-ты / е́с-тэм за-е́н-та",
+    "context": "Так же говорят о месте или туалете: {{zajęte|за-е́н-тэ|занято}}.",
+    "breakdown": [
+      {
+        "text": "jestem",
+        "soundRu": "е́с-тэм",
+        "en": "I am",
+        "ru": "я есть"
+      },
+      {
+        "text": "zajęty",
+        "soundRu": "за-е́н-ты",
+        "en": "busy (man)",
+        "ru": "занят"
+      },
+      {
+        "text": "zajęta",
+        "soundRu": "за-е́н-та",
+        "en": "busy (woman)",
+        "ru": "занята"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/jestem-zajety-jestem-zajeta.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-to-miejsce-jest-wolne",
+    "concept": "is-this-seat-free",
+    "text": "Czy to miejsce jest wolne?",
+    "en": "Is this seat free?",
+    "ru": "Это место свободно?",
+    "ipa": "/t͡ʂɨ tɔ ˈmjɛjst͡sɛ jɛst ˈvɔlnɛ/",
+    "soundEn": "chih toh MYEY-stseh yest VOHL-neh",
+    "soundRu": "чы то мье́й-сцэ ест во́л-нэ",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "miejsce",
+        "soundRu": "мье́й-сцэ",
+        "en": "seat, place",
+        "ru": "место"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "wolne",
+        "soundRu": "во́л-нэ",
+        "en": "free",
+        "ru": "свободное"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Czy tu jest wolne?",
+        "soundEn": "chih too yest VOHL-neh",
+        "soundRu": "чы ту ест во́л-нэ",
+        "ipa": "/t͡ʂɨ tu jɛst ˈvɔlnɛ/",
+        "note": "«здесь свободно?»",
+        "audio": "audio/pl/phrases/czy-to-miejsce-jest-wolne.also-1.mp3"
+      },
+      {
+        "text": "Wolne?",
+        "soundEn": "VOHL-neh",
+        "soundRu": "во́л-нэ",
+        "ipa": "/ˈvɔlnɛ/",
+        "note": "коротко, показывая на место",
+        "audio": "audio/pl/phrases/czy-to-miejsce-jest-wolne.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday",
+      "transport",
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/czy-to-miejsce-jest-wolne.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-tak-jest-dobrze",
+    "concept": "is-this-right",
+    "text": "Czy tak jest dobrze?",
+    "en": "Is this right?",
+    "ru": "Так правильно?",
+    "ipa": "/t͡ʂɨ tak jɛst ˈdɔbʐɛ/",
+    "soundEn": "chih tahk yest DOH-bzheh",
+    "soundRu": "чы так ест до́-бжэ",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "tak",
+        "soundRu": "так",
+        "en": "like this",
+        "ru": "так"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "dobrze",
+        "soundRu": "до́-бжэ",
+        "en": "right, well",
+        "ru": "хорошо, правильно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Dobrze?",
+        "soundEn": "DOH-bzheh",
+        "soundRu": "до́-бжэ",
+        "ipa": "/ˈdɔbʐɛ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/czy-tak-jest-dobrze.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/czy-tak-jest-dobrze.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeszcze-nie-wiem",
+    "concept": "i-dont-know-yet",
+    "text": "Jeszcze nie wiem",
+    "en": "I don't know yet",
+    "ru": "Я ещё не знаю",
+    "ipa": "/ˈjɛʂt͡ʂɛ ɲɛ vjɛm/",
+    "soundEn": "YESH-cheh nyeh vyem",
+    "soundRu": "е́ш-чэ нье вьем",
+    "breakdown": [
+      {
+        "text": "jeszcze",
+        "soundRu": "е́ш-чэ",
+        "en": "yet, still",
+        "ru": "ещё"
+      },
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "wiem",
+        "soundRu": "вьем",
+        "en": "I know",
+        "ru": "знаю"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/jeszcze-nie-wiem.mp3",
+    "verified": false
+  },
+  {
+    "id": "moze-jutro",
+    "concept": "maybe-tomorrow",
+    "text": "Może jutro",
+    "en": "Maybe tomorrow",
+    "ru": "Может быть, завтра",
+    "ipa": "/ˈmɔʐɛ ˈjutrɔ/",
+    "soundEn": "MOH-zheh YOO-troh",
+    "soundRu": "мо́-жэ ю́-тро",
+    "breakdown": [
+      {
+        "text": "może",
+        "soundRu": "мо́-жэ",
+        "en": "maybe",
+        "ru": "может"
+      },
+      {
+        "text": "jutro",
+        "soundRu": "ю́-тро",
+        "en": "tomorrow",
+        "ru": "завтра"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/moze-jutro.mp3",
+    "verified": false
+  },
+  {
+    "id": "naprawde",
+    "concept": "really",
+    "text": "Naprawdę?",
+    "en": "Really?",
+    "ru": "Правда?",
+    "ipa": "/naˈpravdɛ/",
+    "soundEn": "nah-PRAHV-deh",
+    "soundRu": "на-пра́в-дэ",
+    "breakdown": [
+      {
+        "text": "naprawdę",
+        "soundRu": "на-пра́в-дэ",
+        "en": "really",
+        "ru": "правда"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Czyżby?",
+        "soundEn": "CHIZH-bih",
+        "soundRu": "чы́ж-бы",
+        "ipa": "/ˈt͡ʂɨʐbɨ/",
+        "note": "с сомнением: «неужели?»",
+        "audio": "audio/pl/phrases/naprawde.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/naprawde.mp3",
+    "verified": false
+  },
+  {
+    "id": "chyba-tak",
+    "concept": "i-think-so",
+    "text": "Chyba tak",
+    "en": "I think so",
+    "ru": "Думаю, да",
+    "ipa": "/ˈxɨba tak/",
+    "soundEn": "KHIH-bah tahk",
+    "soundRu": "хы́-ба так",
+    "context": "{{chyba|хы́-ба|наверное}} — одно из самых частых слов: {{Chyba nie|хы́-ба нье|наверное, нет}}.",
+    "breakdown": [
+      {
+        "text": "chyba",
+        "soundRu": "хы́-ба",
+        "en": "probably, I think",
+        "ru": "наверное"
+      },
+      {
+        "text": "tak",
+        "soundRu": "так",
+        "en": "yes",
+        "ru": "да"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Myślę, że tak",
+        "soundEn": "MIH-shleh zheh tahk",
+        "soundRu": "мы́-сьле жэ так",
+        "ipa": "/ˈmɨɕlɛ ʐɛ tak/",
+        "note": "«думаю, что да»",
+        "audio": "audio/pl/phrases/chyba-tak.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/chyba-tak.mp3",
+    "verified": false
+  },
+  {
+    "id": "wszystko-jedno",
+    "concept": "it-doesnt-matter",
+    "text": "Wszystko jedno",
+    "en": "It doesn't matter",
+    "ru": "Всё равно",
+    "ipa": "/ˈfʂɨstkɔ ˈjɛdnɔ/",
+    "soundEn": "FSHIST-koh YED-noh",
+    "soundRu": "фшы́ст-ко е́д-но",
+    "breakdown": [
+      {
+        "text": "wszystko",
+        "soundRu": "фшы́ст-ко",
+        "en": "everything",
+        "ru": "всё"
+      },
+      {
+        "text": "jedno",
+        "soundRu": "е́д-но",
+        "en": "one (and the same)",
+        "ru": "одно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Nieważne",
+        "soundEn": "nyeh-VAHZH-neh",
+        "soundRu": "нье-ва́ж-нэ",
+        "ipa": "/ɲɛˈvaʐnɛ/",
+        "note": "«неважно»",
+        "audio": "audio/pl/phrases/wszystko-jedno.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/wszystko-jedno.mp3",
+    "verified": false
+  },
+  {
+    "id": "chodzmy",
+    "concept": "lets-go",
+    "text": "Chodźmy",
+    "en": "Let's go",
+    "ru": "Пойдём",
+    "ipa": "/ˈxɔd͡ʑmɨ/",
+    "soundEn": "KHOHJ-mih",
+    "soundRu": "хо́дж-мы",
+    "breakdown": [
+      {
+        "text": "chodźmy",
+        "soundRu": "хо́дж-мы",
+        "en": "let's go (on foot)",
+        "ru": "пойдём"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Idziemy!",
+        "soundEn": "ee-JEH-mih",
+        "soundRu": "и-дже́-мы",
+        "ipa": "/iˈd͡ʑɛmɨ/",
+        "note": "«идём!»",
+        "audio": "audio/pl/phrases/chodzmy.also-1.mp3"
+      },
+      {
+        "text": "Jedziemy!",
+        "soundEn": "yeh-JEH-mih",
+        "soundRu": "е-дже́-мы",
+        "ipa": "/jɛˈd͡ʑɛmɨ/",
+        "note": "на машине, в дорогу: «едем!»",
+        "audio": "audio/pl/phrases/chodzmy.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/chodzmy.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-wejsc",
+    "concept": "come-in",
+    "text": "Proszę wejść",
+    "en": "Come in, please",
+    "ru": "Проходите, входите",
+    "ipa": "/ˈprɔʂɛ vɛjɕt͡ɕ/",
+    "soundEn": "PROH-sheh veyshch",
+    "soundRu": "про́-шэ вэйсьчь",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "wejść",
+        "soundRu": "вэйсьчь",
+        "en": "to come in",
+        "ru": "войти"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Zapraszam",
+        "soundEn": "zah-PRAH-shahm",
+        "soundRu": "за-пра́-шам",
+        "ipa": "/zaˈpraʂam/",
+        "note": "«прошу», «заходите»",
+        "audio": "audio/pl/phrases/prosze-wejsc.also-1.mp3"
+      },
+      {
+        "text": "Proszę!",
+        "soundEn": "PROH-sheh",
+        "soundRu": "про́-шэ",
+        "ipa": "/ˈprɔʂɛ/",
+        "note": "на стук в дверь: «войдите!»",
+        "audio": "audio/pl/phrases/prosze-wejsc.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/prosze-wejsc.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-sie-nie-martwic",
+    "concept": "dont-worry",
+    "text": "Proszę się nie martwić",
+    "en": "Don't worry",
+    "ru": "Не волнуйтесь",
+    "ipa": "/ˈprɔʂɛ ɕɛ ɲɛ ˈmartfit͡ɕ/",
+    "soundEn": "PROH-sheh sheh nyeh MAHR-tfeech",
+    "soundRu": "про́-шэ сье нье ма́р-тфичь",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "się nie martwić",
+        "soundRu": "сье нье ма́р-тфичь",
+        "en": "not to worry",
+        "ru": "не волноваться"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Nie martw się",
+        "soundEn": "nyeh mahrtf sheh",
+        "soundRu": "нье мартф сье",
+        "ipa": "/ɲɛ martf ɕɛ/",
+        "note": "на «ты»",
+        "audio": "audio/pl/phrases/prosze-sie-nie-martwic.also-1.mp3"
+      },
+      {
+        "text": "Spoko",
+        "soundEn": "SPOH-koh",
+        "soundRu": "спо́-ко",
+        "ipa": "/ˈspɔkɔ/",
+        "note": "молодёжное: «спокойно, всё нормально»",
+        "audio": "audio/pl/phrases/prosze-sie-nie-martwic.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/prosze-sie-nie-martwic.mp3",
+    "verified": false
+  },
+  {
+    "id": "wszystko-w-porzadku",
+    "concept": "everythings-fine",
+    "text": "Wszystko w porządku",
+    "en": "Everything's fine",
+    "ru": "Всё в порядке",
+    "ipa": "/ˈfʂɨstkɔ fpɔˈʐɔntku/",
+    "soundEn": "FSHIST-koh fpoh-ZHOHNT-koo",
+    "soundRu": "фшы́ст-ко фпо-жо́нт-ку",
+    "breakdown": [
+      {
+        "text": "wszystko",
+        "soundRu": "фшы́ст-ко",
+        "en": "everything",
+        "ru": "всё"
+      },
+      {
+        "text": "w porządku",
+        "soundRu": "фпо-жо́нт-ку",
+        "en": "in order",
+        "ru": "в порядке"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Wszystko dobrze",
+        "soundEn": "FSHIST-koh DOH-bzheh",
+        "soundRu": "фшы́ст-ко до́-бжэ",
+        "ipa": "/ˈfʂɨstkɔ ˈdɔbʐɛ/",
+        "note": "«всё хорошо»",
+        "audio": "audio/pl/phrases/wszystko-w-porzadku.also-1.mp3"
+      },
+      {
+        "text": "Wszystko gra",
+        "soundEn": "FSHIST-koh grah",
+        "soundRu": "фшы́ст-ко гра",
+        "ipa": "/ˈfʂɨstkɔ ɡra/",
+        "note": "разговорно: «всё путём»",
+        "audio": "audio/pl/phrases/wszystko-w-porzadku.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/wszystko-w-porzadku.mp3",
+    "verified": false
+  },
+  {
+    "id": "swietnie",
+    "concept": "great",
+    "text": "Świetnie!",
+    "en": "Great!",
+    "ru": "Отлично!",
+    "ipa": "/ˈɕfjɛtɲɛ/",
+    "soundEn": "SHFYET-nyeh",
+    "soundRu": "сьфье́т-нье",
+    "breakdown": [
+      {
+        "text": "świetnie",
+        "soundRu": "сьфье́т-нье",
+        "en": "great",
+        "ru": "отлично"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Super!",
+        "soundEn": "SOO-per",
+        "soundRu": "су́-пэр",
+        "ipa": "/ˈsupɛr/",
+        "note": "разговорно",
+        "audio": "audio/pl/phrases/swietnie.also-1.mp3"
+      },
+      {
+        "text": "Ekstra!",
+        "soundEn": "EK-strah",
+        "soundRu": "э́к-стра",
+        "ipa": "/ˈɛkstra/",
+        "note": "разговорно: «классно!»",
+        "audio": "audio/pl/phrases/swietnie.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/swietnie.mp3",
+    "verified": false
+  },
+  {
+    "id": "jaka-szkoda",
+    "concept": "what-a-pity",
+    "text": "Jaka szkoda!",
+    "en": "What a pity!",
+    "ru": "Как жаль!",
+    "ipa": "/ˈjaka ˈʂkɔda/",
+    "soundEn": "YAH-kah SHKOH-dah",
+    "soundRu": "я́-ка шко́-да",
+    "context": "{{szkoda|шко́-да|жаль}} — ещё и «вред», «ущерб».",
+    "breakdown": [
+      {
+        "text": "jaka",
+        "soundRu": "я́-ка",
+        "en": "what (a)",
+        "ru": "какая"
+      },
+      {
+        "text": "szkoda",
+        "soundRu": "шко́-да",
+        "en": "pity",
+        "ru": "жалость"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Szkoda",
+        "soundEn": "SHKOH-dah",
+        "soundRu": "шко́-да",
+        "ipa": "/ˈʂkɔda/",
+        "note": "просто: «жаль»",
+        "audio": "audio/pl/phrases/jaka-szkoda.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/jaka-szkoda.mp3",
+    "verified": false
+  },
+  {
+    "id": "serio",
+    "concept": "seriously",
+    "text": "Serio?",
+    "en": "Seriously?",
+    "ru": "Серьёзно?",
+    "ipa": "/ˈsɛrjɔ/",
+    "soundEn": "SEH-ryoh",
+    "soundRu": "сэ́-рьо",
+    "breakdown": [
+      {
+        "text": "serio",
+        "soundRu": "сэ́-рьо",
+        "en": "seriously",
+        "ru": "серьёзно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Poważnie?",
+        "soundEn": "poh-VAHZH-nyeh",
+        "soundRu": "по-ва́ж-нье",
+        "ipa": "/pɔˈvaʐɲɛ/",
+        "note": "«серьёзно?»",
+        "audio": "audio/pl/phrases/serio.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/serio.mp3",
+    "verified": false
+  },
+  {
+    "id": "jak-bog-da",
+    "concept": "god-willing",
+    "text": "Jak Bóg da",
+    "en": "God willing",
+    "ru": "Как Бог даст",
+    "ipa": "/jak buɡ da/",
+    "soundEn": "yahk boog dah",
+    "soundRu": "як буг да",
+    "breakdown": [
+      {
+        "text": "jak",
+        "soundRu": "як",
+        "en": "as",
+        "ru": "как"
+      },
+      {
+        "text": "Bóg",
+        "soundRu": "бук",
+        "en": "God",
+        "ru": "Бог"
+      },
+      {
+        "text": "da",
+        "soundRu": "да",
+        "en": "gives",
+        "ru": "даст"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Daj Boże",
+        "soundEn": "dai BOH-zheh",
+        "soundRu": "дай бо́-жэ",
+        "ipa": "/daj ˈbɔʐɛ/",
+        "note": "«дай Бог»",
+        "audio": "audio/pl/phrases/jak-bog-da.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/jak-bog-da.mp3",
+    "verified": false
+  },
+  {
+    "id": "no-dalej",
+    "concept": "come-on",
+    "text": "No, dalej!",
+    "en": "Come on!",
+    "ru": "Ну, давай!",
+    "ipa": "/nɔ ˈdalɛj/",
+    "soundEn": "noh DAH-ley",
+    "soundRu": "но да́-лей",
+    "breakdown": [
+      {
+        "text": "no",
+        "soundRu": "но",
+        "en": "well",
+        "ru": "ну"
+      },
+      {
+        "text": "dalej",
+        "soundRu": "да́-лей",
+        "en": "further, on",
+        "ru": "дальше"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Dawaj!",
+        "soundEn": "DAH-vai",
+        "soundRu": "да́-вай",
+        "ipa": "/ˈdavaj/",
+        "note": "разговорно, как русское «давай!»",
+        "audio": "audio/pl/phrases/no-dalej.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/no-dalej.mp3",
+    "verified": false
+  },
+  {
+    "id": "co-tam",
+    "concept": "whats-up",
+    "text": "Co tam?",
+    "en": "What's up?",
+    "ru": "Как дела? Что там?",
+    "ipa": "/t͡sɔ tam/",
+    "soundEn": "tsoh tahm",
+    "soundRu": "цо там",
+    "context": "Ответ: {{Nic nowego|ниц но-вэ́-го|ничего нового}} или {{Wszystko po staremu|фшы́ст-ко по ста-рэ́-му|всё по-старому}}.",
+    "breakdown": [
+      {
+        "text": "co",
+        "soundRu": "цо",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "tam",
+        "soundRu": "там",
+        "en": "there",
+        "ru": "там"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Co u ciebie?",
+        "soundEn": "tsoh oo CHEH-byeh",
+        "soundRu": "цо у че́-бье",
+        "ipa": "/t͡sɔ u ˈt͡ɕɛbjɛ/",
+        "note": "«как у тебя дела?»",
+        "audio": "audio/pl/phrases/co-tam.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/pl/phrases/co-tam.mp3",
+    "verified": false
+  }
+]
