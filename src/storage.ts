@@ -111,6 +111,36 @@ export function restoreAll(code: LangCode): void {
   write(`${code}.archive`, []);
 }
 
+// ---------- ⭐ Starred cards (docs/00-APP-PLAN.md §14) ----------
+
+/** The starred card ids of a language, oldest first. */
+export function getStarred(code: LangCode): string[] {
+  return read<string[]>(`${code}.starred`, []);
+}
+
+export function setStarred(code: LangCode, ids: string[]): void {
+  write(`${code}.starred`, ids);
+}
+
+// ---------- 📌 My packs (docs/00-APP-PLAN.md §14) ----------
+
+export interface Pack {
+  id: string;
+  name: string;
+  /** Card ids (references, never copies), in the order they were added. */
+  cardIds: string[];
+  /** When it was made (ISO time). */
+  createdAt: string;
+}
+
+export function getPacks(code: LangCode): Pack[] {
+  return read<Pack[]>(`${code}.packs`, []);
+}
+
+export function setPacks(code: LangCode, packs: Pack[]): void {
+  write(`${code}.packs`, packs);
+}
+
 // ---------- 🚩 Reported audio (docs/05b-spanish-audio.md §3) ----------
 
 export interface AudioReport {
@@ -147,6 +177,8 @@ export interface DeckState {
   shuffle: boolean;
   seed: number;
   cardId?: string;
+  /** "⭐ only": the deck shows only its starred cards. */
+  starOnly?: boolean;
 }
 
 export function getDeckState(code: LangCode, deckId: string): DeckState | undefined {

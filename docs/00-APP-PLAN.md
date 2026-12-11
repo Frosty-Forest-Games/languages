@@ -80,11 +80,11 @@ Top bar:   [🇬🇪 Georgian ▾]                         [⚙️]
 Content:   the current tab
 
 Bottom tab bar (changes per language):
-  🇬🇪  🔤 Letters | 📖 Words | 💬 Phrases | 📦 Archive
-  🇵🇱  🗣 Reading | 📖 Words | 💬 Phrases | 📦 Archive
-  🇫🇷  🗣 Reading | 📖 Words | 💬 Phrases | 📦 Archive
-  🇪🇸  🗣 Reading | 📖 Words | 💬 Phrases | 📦 Archive   (+ 🌎 variant picker)
-  🇬🇧              📖 Words | 💬 Phrases | 📦 Archive
+  🇬🇪  🔤 Letters | 📖 Words | 💬 Phrases | 📌 My packs | 📦 Archive
+  🇵🇱  🗣 Reading | 📖 Words | 💬 Phrases | 📌 My packs | 📦 Archive
+  🇫🇷  🗣 Reading | 📖 Words | 💬 Phrases | 📌 My packs | 📦 Archive
+  🇪🇸  🗣 Reading | 📖 Words | 💬 Phrases | 📌 My packs | 📦 Archive   (+ 🌎 variant picker)
+  🇬🇧              📖 Words | 💬 Phrases | 📌 My packs | 📦 Archive
 ```
 
 ### Language picker (many languages)
@@ -119,12 +119,13 @@ English uses a different layout. See `04-english.md`.
 ### Deck screen
 
 ```
-[ Learn | Test | Quiz ]   [🔀]      ← mode switch + order/shuffle, one tap each
-┌─────────────────────────────┐
-│          the card           │
-│                             │
-│  [🔊]  [Reveal]  [📦 Archive] │  ← main buttons at the bottom, within thumb reach
-└─────────────────────────────┘
+[ Learn | Test | Quiz ]                    ← mode switch
+[ ▶ In order ] [ 🔀 Random ] [ ☆ only (3) ]  ← start row (§14), on every deck
+┌───────────────────────────────────┐
+│          the card            ⭐    │  ← a starred card: gold edge, faint tint, ⭐ in the corner
+│                                   │
+│ [‹] [🔊] [Reveal/Next] [☆] [📌] [📦] │  ← one bottom row within thumb reach, each ≥ 44 px
+└───────────────────────────────────┘
         42 cards · 8 archived
 ```
 
@@ -253,8 +254,10 @@ The card shows everything. Tap or swipe to go through the cards.
 - The Archive tab lists archived cards, filterable by section and category. Each has a
   **Restore** button, plus "Restore all" (with confirmation).
 - A fully archived deck shows "All cards archived 🎉" with a link to the archive.
+- The owner kept the name **"📦 Archive"** (not "✓ Know it"). An archived card keeps its ⭐, stays in
+  its 📌 packs with a 📦 mark, and leaves every other deck, ⭐ Starred included (§14).
 
-There is no other progress tracking.
+There is no other progress tracking apart from ⭐ stars (§14).
 
 ---
 
@@ -461,6 +464,11 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian and 🇸🇪 Swedish (done), then 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13), then
   🇹🇷 Turkish, 🇩🇪 German, 🇵🇹 Portuguese, 🇳🇱 Dutch.
+- [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
+  in shared code for every language; tested in Georgian. The other languages are checked with the
+  new-language checklist (§15) in a later session.
+- [ ] **Later: backup and pack order** (§14, not built yet): export / import of packs and stars, and
+  reordering the cards inside a pack.
 - [ ] **Later: Categories** for every language, a few at a time (continuing batch 1).
 - [ ] **Last: Quiz add-ons** (the owner's least important item): no new quiz types are built before
   this. It covers the quiz types for new card kinds (Armenian letters, Swedish pitch accent…), the
@@ -526,7 +534,7 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
 - **`"quiz": false`** in a language's config (Phase 11): the Quiz button is greyed out ("Quizzes for
   … come later"), the Quiz shortcuts on tiles are hidden, and Settings has no quiz section. Every new
   language starts with it until the Quiz add-ons (§10).
-- **A new language needs** (Phase 12+): its code in `LangCode` (`src/types.ts`) and `LANG_ORDER`
+- **A new language needs** (Phase 12+, and run the checklist in §15): its code in `LangCode` (`src/types.ts`) and `LANG_ORDER`
   (`src/data.ts`), a round flag in `src/ui/icons.ts`, `data/<code>/config.json`, its fonts if it has
   its own alphabet, and a number builder in `src/numbers.ts` for Number practice.
 - **Word forms** (decided in Phase 13): a word card can have `"forms"` (a list of text + readings +
@@ -588,3 +596,82 @@ These three languages are closely related, and a learner of one benefits from se
   (identical spelling, very different sounds).
 - Later, with the Quiz add-ons (§10): a "Scandinavian comparison" quiz type.
 - The same mechanism can link Spanish and Portuguese (and others) later.
+
+## 14. Shared features: deck start buttons, ⭐ Starred, 📌 My packs (Dec 2026)
+
+**Rule:** these features, like the Archive, the modes, audio and variants, are built **once** in the
+shared code (`src/ui/deck.ts`, `src/ui/packs.ts`, `src/packs.ts`, `src/decks.ts`) and work in every
+language, today's and future ones. There is no language-specific code for them.
+
+### Deck start buttons
+- Every deck (categories, sub-decks, Learn First, Random, ⭐ Starred, 📌 packs) has one compact row
+  under the mode switch: **[▶ In order] [🔀 Random] [☆ only (N)]**.
+- ▶ starts again from the first card in the deck's own order; 🔀 shuffles and starts from the first
+  card. The one in use is highlighted. (They replace the old 🔀 toggle in the mode bar.)
+- **☆ only (N)** limits the deck to its starred cards; N counts them. With N = 0 it's greyed out and a
+  tap explains how to star. Taking the last star away switches it off. It's saved with the deck.
+- In Quiz mode only ☆ only shows (a new round starts with the starred cards).
+- Number practice has no ☆ only (its cards are made up each time, so they can't be starred) and its 🔀
+  says "New numbers".
+
+### ⭐ Starred cards (bookmarks for hard cards)
+- Every card in every mode (Learn, Test front, Quiz) has a **☆ Star** button in the bottom row: tap to
+  star, tap again to unstar, with Undo.
+- A star belongs to the card id, so the card is highlighted **everywhere** it appears: a gold edge, a
+  faint gold tint and a ⭐ in the corner (light and dark mode), and a gold row in pack lists. Starring
+  never moves or copies a card.
+- **⭐ Starred** is an automatic pack at the top of 📌 My packs, listing every starred card in the
+  order they were starred. It can't be renamed or deleted, and is hidden while empty.
+- Archived cards keep their star but stay out of ⭐ Starred, like every normal deck.
+- Saved in localStorage as `cards.<lang>.starred` (a list of card ids), next to `cards.<lang>.archive`.
+
+### 📌 My packs (the user's own card stacks)
+- **Where:** a **📌 My packs** tab in the bottom bar, between the sections and 📦 Archive
+  (`#/<lang>/packs`; a pack opens at `#/<lang>/packs/deck/<id>`, ⭐ Starred at `…/deck/starred`).
+- A pack is a list of **card ids** (references, never copies) picked by hand from anywhere in one
+  language: it can mix letters, reading cards, words and phrases. A card can be in several packs.
+  Adding or removing never changes the card in its own deck. Packs are per language.
+- **📌 Pack** on every card opens "Add to a pack": a name box with **＋ New pack** at the top (an empty
+  name gives "Pack 1", "Pack 2"…, the first free one) that makes the pack with the card in it, then
+  every pack with a checkbox (tick = add, untick = remove). A card in at least one pack shows a
+  filled 📌.
+- A pack opens like any other deck: the same start row, card view, modes and buttons. The pack's
+  **✏️ Edit** (in the top bar of the pack, and on its row in My packs) is its list view: rename, ✕ to
+  remove one card, and 🗑 Delete pack (with a confirmation). Deleting a pack never deletes, archives
+  or unstars a card. ＋ New pack in the tab makes an empty pack.
+- Archived cards stay in packs with a "📦 Archived · still in this pack" note, and their 📦 button
+  becomes **Restore**.
+- Languages with variants: cards follow the current variant settings; an `onlyIn` card whose variant
+  is hidden still shows in a pack, with a note ("Only in 🇲🇽 Mexico · hidden by your variant
+  settings").
+- A card id that no longer exists is skipped quietly and logged to the console.
+- Quiz in a pack takes wrong answers from the pack first, then from the sections its cards come from.
+- Saved in localStorage as `cards.<lang>.packs`: a list of `{ id, name, cardIds[], createdAt }`.
+
+### Card ids
+- Stars and packs remember cards **by id**, so ids must be unique within a language, simple
+  (lowercase letters, digits, `.`, `_`, `-`) and **never renamed** once published. A renamed id
+  silently drops the card from stars and packs. `npm run check-data` and `npm test` check this for
+  every language. (Checked in Dec 2026: all existing ids already met it; nothing changed.)
+
+### Not built yet (planned)
+- **Backup:** export / import of packs and stars (for example a file to save and load).
+- **Reordering** the cards inside a pack (they're in the order they were added).
+
+## 15. New-language checklist
+
+Run this for every new language (and for the existing ones in the session that checks them):
+
+1. Code in `LangCode` and `LANG_ORDER`, round flag, `data/<code>/config.json`, fonts, number builder
+   (§11). `npm run check-data` and `npm test` pass (the tests loop over every configured language).
+2. **Card ids** are unique within the language, simple and stable (§14).
+3. **⭐ ☆ / 📌 / 📦** appear on every card type the language has (letters, reading, words, phrases),
+   in Learn, on the Test front and in Quiz, each at least 44 px; a starred card is highlighted.
+4. **The start row** shows on every deck: Learn First, its sub-decks, categories, sub-decks,
+   Random / All, Number practice ("New numbers", no ☆ only).
+5. **A test pack:** create one from 📌 with an empty name ("Pack 1"), add a card from each section,
+   open it from 📌 My packs, try ▶ / 🔀 / ☆ only and Quiz, rename it, ✕ one card, archive one card
+   (it stays with 📦), then delete the pack (the cards keep their stars).
+6. ⭐ Starred appears at the top of My packs after starring, and disappears when the last star goes.
+7. Languages with variants: an `onlyIn` card of a hidden variant still shows in a pack, with its note.
+

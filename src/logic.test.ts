@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { LANG_ORDER, configs, loadLanguage, mergeCategories, myLanguages } from './data';
-import { getDeck, getMenu, learnFirstCards } from './decks';
+import { getDeck, getMenu, getPackDeck, learnFirstCards } from './decks';
+import { STARRED, createPack, deletePack, inAnyPack, nextPackName, removeFromPack, renamePack, resolveIds, toggleId, togglePackCard } from './packs';
+import type { LangCode } from './types';
 import { formsOf, glyphFor, letterForms } from './letters';
 import { buildNumber, buildPrice, formula, frenchFormula, pluralForm, practiceCards, stressRu, type NumberParts } from './numbers';
 import kaNumberParts from '../data/ka/number-parts.json';
@@ -504,4 +506,97 @@ describe('My languages', () => {
     expect(quizOn(configs.ka)).toBe(true);
     expect(quizOn({ ...configs.ka, quiz: false })).toBe(false);
   });
+});
+
+// ---------- ⭐ Starred and 📌 My packs (docs/00-APP-PLAN.md §14) ----------
+
+describe('packs and stars: the rules', () => {
+  it('names new packs Pack 1, Pack 2… and skips names in use', () => {
+    let packs = createPack([], '').packs;
+    expect(packs[0].name).toBe('Pack 1');
+    packs = createPack(packs, '  ').packs;
+    expect(packs[1].name).toBe('Pack 2');
+    packs = createPack(packs, ' Hard verbs ', 'x').packs;
+    expect(packs[2]).toMatchObject({ name: 'Hard verbs', cardIds: ['x'] });
+    expect(nextPackName(deletePack(packs, packs[0].id))).toBe('Pack 1');
+    expect(new Set(packs.map((p) => p.id)).size).toBe(3);
+    expect(packs.some((p) => p.id === STARRED)).toBe(false);
+  });
+
+  it('adds, removes, renames and deletes without touching other packs', () => {
+    const a = createPack([], 'A', 'c1');
+    const b = createPack(a.packs, 'B', 'c1');
+    let packs = togglePackCard(b.packs, a.pack.id, 'c2');
+    expect(packs[0].cardIds).toEqual(['c1', 'c2']);
+    packs = togglePackCard(packs, a.pack.id, 'c1');
+    expect(packs[0].cardIds).toEqual(['c2']);
+    expect(packs[1].cardIds).toEqual(['c1']);
+    expect(inAnyPack(packs, 'c1')).toBe(true);
+    packs = removeFromPack(packs, b.pack.id, 'c1');
+    expect(inAnyPack(packs, 'c1')).toBe(false);
+    expect(renamePack(packs, a.pack.id, '')[0].name).toBe('A');
+    expect(renamePack(packs, a.pack.id, ' New ')[0].name).toBe('New');
+    expect(deletePack(packs, a.pack.id).map((p) => p.name)).toEqual(['B']);
+  });
+
+  it('stars and unstars by id', () => {
+    expect(toggleId([], 'a')).toEqual({ ids: ['a'], on: true });
+    expect(toggleId(['a', 'b'], 'a')).toEqual({ ids: ['b'], on: false });
+  });
+});
+
+// One loop over every configured language, so a new language is checked without new tests.
+const rawCardFiles = import.meta.glob<{ id?: unknown }[]>('../data/*/*/*.json', { eager: true, import: 'default' });
+
+describe('every language works with stars and packs', () => {
+  const codes = Object.keys(configs) as LangCode[];
+
+  it('covers every language in the menu', () => {
+    expect([...codes].sort()).toEqual([...LANG_ORDER].sort());
+  });
+
+  for (const code of codes) {
+    it(`${code}: card ids are simple and unique in the language`, () => {
+      const ids = Object.entries(rawCardFiles)
+        .filter(([path]) => path.startsWith(`../data/${code}/`))
+        .flatMap(([, cards]) => (Array.isArray(cards) ? cards.map((c) => c.id) : []));
+      expect(ids.length).toBeGreaterThan(0);
+      for (const id of ids) expect(typeof id === 'string' && /^[a-z0-9][a-z0-9._-]*$/.test(id), `${code}: id ${String(id)}`).toBe(true);
+      const dupes = ids.filter((id, i) => ids.indexOf(id) !== i);
+      expect(dupes, `${code}: duplicate ids`).toEqual([]);
+    });
+
+    it(`${code}: a pack mixes cards from every section, skips missing ids, and Starred follows the stars`, async () => {
+      const data = await loadLanguage(code);
+      const picks = configs[code].sections.map((s) => data.sections[s.id]!.cards[0].id);
+      const { packs, pack } = createPack([], '', picks[0]);
+      let all = packs;
+      for (const id of [...picks.slice(1), 'no-such-card']) all = togglePackCard(all, pack.id, id);
+      const warn = console.warn;
+      console.warn = () => {};
+      const deck = getPackDeck(data, pack.id, [], all, () => false)!;
+      console.warn = warn;
+      expect(deck.cards.map((c) => c.id)).toEqual(picks);
+      expect(new Set(deck.cards.map((c) => c.section)).size).toBe(configs[code].sections.length);
+      expect(deck.pack).toBe('own');
+      expect(resolveIds(data.byId, ['no-such-card']).missing).toEqual(['no-such-card']);
+
+      const starred = new Set([picks[0]]);
+      const sdeck = getPackDeck(data, STARRED, [...starred], [], (id) => starred.has(id))!;
+      expect(sdeck.cards.map((c) => c.id)).toEqual([picks[0]]);
+      starred.clear();
+      expect(sdeck.cards.filter((c) => sdeck.keep!(c))).toEqual([]);
+      expect(getPackDeck(data, 'unknown-pack', [], all, () => false)).toBeNull();
+    });
+
+    it(`${code}: every deck and sub-deck opens (the start row works on any deck)`, async () => {
+      const data = await loadLanguage(code);
+      for (const s of configs[code].sections) {
+        const sec = data.sections[s.id]!;
+        const keys = ['random', ...(s.learnFirst ? ['lf', ...s.learnFirst.decks.map((d) => `lf.${d.id}`)] : []),
+          ...sec.categories.flatMap((c) => [`cat.${c.id}`, ...(c.subdecks ?? []).map((d) => `cat.${d.id}`)])];
+        for (const key of keys) expect(getDeck(data, s.id, key, all), `${code}/${s.id}/${key}`).not.toBeNull();
+      }
+    });
+  }
 });

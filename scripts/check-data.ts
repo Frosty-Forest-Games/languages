@@ -114,6 +114,8 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         const at = `${where} "${id || '?'}"`;
         total++;
         if (!id) warn(at, 'missing id');
+        // ⭐ stars and 📌 packs remember cards by id: ids must be simple, unique in the language, and never renamed.
+        else if (!/^[a-z0-9][a-z0-9._-]*$/.test(id)) warn(at, 'id must be lowercase letters, digits, ".", "_" or "-" (stars and packs store it)');
         else if (ids.has(id)) warn(at, `duplicate id (also in ${ids.get(id)})`);
         else ids.set(id, where);
         if (typeof c.verified !== 'boolean') warn(at, 'missing "verified": true/false');

@@ -1,11 +1,15 @@
-// The deck screen: mode switch, the card, and the buttons at the bottom.
+// The deck screen: mode switch, the start row (▶ In order · 🔀 Random · ⭐ only), the card, and the
+// buttons at the bottom. The same screen shows every deck, ⭐ Starred and 📌 personal packs included.
 import type { Card, Mode } from '../types';
 import { audioUrl } from '../data';
-import { getDeck, sectionCards } from '../decks';
+import { getDeck, getPackDeck, sectionCards, type Deck } from '../decks';
+import { inAnyPack, toggleId } from '../packs';
 import { makeRound, quizOn, quizTypesFor, type Question, type QuizEnv } from '../quiz';
 import { newSeed, seededRandom, shuffle } from '../random';
-import { archiveCard, getDeckState, restoreCard, setDeckState, type DeckState } from '../storage';
-import { deckHash, deckParent, type Ctx, type Route } from './app';
+import { archiveCard, getDeckState, getPacks, getStarred, restoreCard, setDeckState, setStarred, type DeckState } from '../storage';
+import { deckHash, deckParent, packHash, packsHash, type Ctx, type Route } from './app';
+import { editPackSheet, pinSheet } from './packs';
+import { isVisible } from '../variants';
 import { play, playUrl } from './audio';
 import { cardAudio, faceNote, pickFace, renderFront, renderFull, type Face } from './cards';
 import { buzz, h, sheet, toast, type Child } from './dom';
@@ -37,12 +41,15 @@ const MODES: { id: Mode; label: string }[] = [
   { id: 'quiz', label: 'Quiz' },
 ];
 
-export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): Screen | null {
-  const found = getDeck(ctx.data, route.section, route.key, ctx.visible);
+export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pack' }>): Screen | null {
+  const lang = ctx.config.code;
+  const found: Deck | null = route.name === 'pack'
+    ? getPackDeck(ctx.data, route.key, getStarred(lang), getPacks(lang), (id) => ctx.starred.has(id))
+    : getDeck(ctx.data, route.section, route.key, ctx.visible);
   if (!found) return null;
   const deck = found;
-  const lang = ctx.config.code;
-  const deckId = `${route.section}/${route.key}`;
+  const deckId = route.name === 'pack' ? `packs/${route.key}` : `${route.section}/${route.key}`;
+  const selfHash = route.name === 'pack' ? packHash(lang, route.key) : deckHash(lang, route.section, route.key);
   const runKey = `${lang}/${deckId}`;
   const state: DeckState = getDeckState(lang, deckId) ?? { mode: 'learn', shuffle: deck.shuffleDefault, seed: newSeed() };
   if (!quizOn(ctx.config) && state.mode === 'quiz') state.mode = 'learn';
@@ -53,7 +60,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
       state.mode = 'quiz';
       quizRuns.delete(runKey);
     }
-    history.replaceState(null, '', deckHash(lang, route.section, route.key));
+    history.replaceState(null, '', selfHash);
   }
   const save = () => setDeckState(lang, deckId, state);
   save();
@@ -75,8 +82,17 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     return made;
   };
 
+  /** In this deck now: visible and not archived (packs: see Deck.pack), and still starred in ⭐ Starred. */
+  const inDeck = (c: Card): boolean =>
+    (!!deck.pack || ctx.visible(c)) && (deck.pack === 'own' || !ctx.archived.has(c.id)) && (!deck.keep || deck.keep(c));
+  const starredHere = (): number => (deck.generate ? 0 : deckCards().filter((c) => inDeck(c) && ctx.starred.has(c.id)).length);
+  /** The deck's cards with "⭐ only" applied, in the deck's own order. */
+  const pool = (): Card[] => {
+    if (state.starOnly && !starredHere()) state.starOnly = false; // the last star was taken away
+    return deckCards().filter((c) => inDeck(c) && (!state.starOnly || ctx.starred.has(c.id)));
+  };
   const ordered = (): Card[] => {
-    const cards = deckCards().filter(ctx.active);
+    const cards = pool();
     return state.shuffle ? shuffle(cards, seededRandom(state.seed)) : cards;
   };
 
@@ -129,21 +145,45 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     if (card && ctx.general.autoplay) play(cardAudio(card, ctx));
   }
 
+  /** After the current card left the deck (archived, or unstarred under "⭐ only"): show the one that took its place. */
+  function afterRemoval(i: number) {
+    const rest = ordered();
+    if (i >= rest.length) {
+      atEnd = rest.length > 0;
+      state.cardId = rest.at(-1)?.id;
+      save();
+      draw('next');
+    } else show(rest[i], 'next');
+  }
+
+  /** Brings a card back after Undo: show it again if it's in the deck. */
+  function comeBack(card: Card) {
+    atEnd = false;
+    if (state.mode !== 'quiz' && ordered().some((c) => c.id === card.id)) show(card, 'prev');
+    else draw();
+  }
+
   function archive(card: Card, after: () => void) {
     archiveCard(lang, card.id);
     ctx.archived.add(card.id);
     buzz(15);
     after();
-    toast('Card archived', {
+    toast(deck.pack === 'own' ? 'Archived. It stays in this pack with a 📦 mark.' : 'Card archived', {
       label: 'Undo',
       run: () => {
         restoreCard(lang, card.id);
         ctx.archived.delete(card.id);
-        atEnd = false;
-        if (state.mode !== 'quiz') show(card, 'prev');
-        else draw();
+        comeBack(card);
       },
     });
+  }
+
+  /** Index of the card in the current order (Learn and Test), or -1 (Quiz). */
+  const indexOf = (card: Card) => (state.mode === 'quiz' ? -1 : ordered().findIndex((c) => c.id === card.id));
+  /** Redraws after a change to the card; moves on if the card is no longer in the deck. */
+  function refreshAfter(card: Card, i: number) {
+    if (i === -1 || ordered().some((c) => c.id === card.id)) draw();
+    else afterRemoval(i);
   }
 
   function archiveCurrent() {
@@ -151,16 +191,125 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     const i = currentIndex(cards);
     const card = cards[i];
     if (!card) return;
-    archive(card, () => {
-      const rest = ordered();
-      if (i >= rest.length) {
-        atEnd = rest.length > 0;
-        state.cardId = rest.at(-1)?.id;
-        save();
-        draw('next');
-      } else show(rest[i], 'next');
-    });
+    archive(card, () => refreshAfter(card, i));
   }
+
+  /** A personal pack shows archived cards: their button puts them back in the decks. */
+  function restore(card: Card) {
+    restoreCard(lang, card.id);
+    ctx.archived.delete(card.id);
+    buzz();
+    toast('Restored to your decks', undefined, 2000);
+    draw();
+  }
+
+  function toggleStar(card: Card) {
+    const i = indexOf(card);
+    const flip = () => {
+      const { ids, on } = toggleId(getStarred(lang), card.id);
+      setStarred(lang, ids);
+      if (on) ctx.starred.add(card.id);
+      else ctx.starred.delete(card.id);
+      return on;
+    };
+    const on = flip();
+    buzz(on ? 12 : 8);
+    refreshAfter(card, i);
+    toast(on ? '⭐ Starred' : 'Star removed', { label: 'Undo', run: () => { flip(); comeBack(card); } }, 2500);
+  }
+
+  function pin(card: Card) {
+    pinSheet(ctx, card, () => draw());
+  }
+
+  // ---------- The start row: ▶ In order · 🔀 Random · ⭐ only ----------
+
+  function startInOrder() {
+    state.shuffle = false;
+    atEnd = false;
+    buzz();
+    show(ordered()[0], 'next');
+  }
+
+  function startRandom() {
+    state.shuffle = true;
+    state.seed = newSeed();
+    atEnd = false;
+    buzz();
+    if (deck.generate) toast('New numbers', undefined, 1500);
+    show(ordered()[0], 'next');
+  }
+
+  function toggleStarOnly() {
+    if (!state.starOnly && !starredHere()) {
+      toast('No starred cards in this deck yet. Tap ☆ Star on a card to star it.');
+      return;
+    }
+    state.starOnly = !state.starOnly;
+    atEnd = false;
+    buzz();
+    if (state.mode === 'quiz') {
+      newRun();
+      draw();
+    } else show(ordered()[0], 'next');
+  }
+
+  function startRow(): HTMLElement {
+    const n = starredHere();
+    const quiz = state.mode === 'quiz';
+    return h('div', { class: 'start-row' },
+      !quiz && h('button', { class: `start-btn ${state.shuffle ? '' : 'on'}`, 'aria-pressed': String(!state.shuffle), onclick: startInOrder },
+        icon('play', 15, true), h('span', null, 'In order')),
+      !quiz && h('button', { class: `start-btn ${state.shuffle ? 'on' : ''}`, 'aria-pressed': String(state.shuffle), onclick: startRandom },
+        icon('shuffle', 16), h('span', null, deck.generate ? 'New numbers' : 'Random')),
+      !deck.generate && h('button', {
+        class: `start-btn star-only ${state.starOnly ? 'on' : ''} ${n ? '' : 'none'}`,
+        'aria-pressed': String(!!state.starOnly),
+        'aria-disabled': n ? undefined : 'true',
+        'aria-label': `Only starred cards (${n})`,
+        onclick: toggleStarOnly,
+      }, icon('star', 16, !!state.starOnly), h('span', null, 'only'), h('span', { class: 'start-count' }, `(${n})`)));
+  }
+
+  /** The card's own marks above it: archived (in a pack), or a variant hidden by the settings. */
+  function cardNotes(card: Card): HTMLElement | null {
+    const notes: string[] = [];
+    if (ctx.archived.has(card.id)) notes.push('📦 Archived · still in this pack');
+    if (card.kind === 'word' && card.onlyIn && !isVisible(card, ctx.variants)) {
+      const names = card.onlyIn.map((v) => ctx.config.variants?.find((x) => x.code === v)).map((v) => (v ? `${v.flag} ${v.name}` : '')).filter(Boolean);
+      notes.push(`Only in ${names.join(', ')} · hidden by your variant settings`);
+    }
+    return notes.length ? h('p', { class: 'card-marks' }, notes.join(' · ')) : null;
+  }
+
+  /** ⭐ A starred card is highlighted wherever it appears. */
+  function marked(view: HTMLElement, card: Card): HTMLElement {
+    if (ctx.starred.has(card.id)) {
+      view.classList.add('is-starred');
+      view.prepend(h('span', { class: 'star-badge', title: 'Starred' }, icon('star', 18, true)));
+    }
+    return view;
+  }
+
+  /** ⭐ 📌 📦 for a card, in the bottom row. Generated cards (Number practice) have none. */
+  function cardButtons(card: Card | undefined): Child[] {
+    if (!card || card.generated) return [h('span', { class: 'ctl-spacer' }), h('span', { class: 'ctl-spacer' }), h('span', { class: 'ctl-spacer' })];
+    const starred = ctx.starred.has(card.id);
+    const pinned = inAnyPack(getPacks(lang), card.id);
+    const archived = ctx.archived.has(card.id);
+    return [
+      h('button', { class: `ctl round labelled star-btn ${starred ? 'on' : ''}`, 'aria-pressed': String(starred), 'aria-label': starred ? 'Starred: tap to unstar' : 'Star this card', onclick: () => toggleStar(card) },
+        icon('star', 22, starred), h('span', { class: 'ctl-label' }, 'Star')),
+      h('button', { class: `ctl round labelled pin-btn ${pinned ? 'on' : ''}`, 'aria-label': pinned ? 'In a pack: tap to change packs' : 'Add to a pack', onclick: () => pin(card) },
+        icon('pin', 22, pinned), h('span', { class: 'ctl-label' }, 'Pack')),
+      archived
+        ? h('button', { class: 'ctl round labelled', 'aria-label': 'Restore this card to your decks', onclick: () => restore(card) }, icon('restore', 22), h('span', { class: 'ctl-label' }, 'Restore'))
+        : h('button', { class: 'ctl round labelled', 'aria-label': 'Archive this card', onclick: state.mode === 'quiz' ? () => archiveQuizCard(card) : archiveCurrent }, icon('archive', 22), h('span', { class: 'ctl-label' }, 'Archive')),
+    ];
+  }
+
+  /** Set by the quiz screen: archives the question's card and moves on. */
+  let archiveQuizCard: (card: Card) => void = () => {};
 
   function attachGestures(stage: HTMLElement) {
     let x0 = 0;
@@ -196,7 +345,12 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     const archivedHere = all.filter((c) => ctx.archived.has(c.id)).length;
     const status = h('p', { class: 'deck-status' }, `${cards.length} ${cards.length === 1 ? 'card' : 'cards'}${archivedHere ? ` · ${archivedHere} archived` : ''}`);
 
-    if (!all.length) return [h('div', { class: 'stage empty-state' }, h('p', null, 'No cards here yet.'))];
+    if (!all.length || (deck.pack && !all.some(inDeck))) {
+      return [h('div', { class: 'stage empty-state' },
+        deck.pack && h('p', { class: 'big-emoji' }, deck.pack === 'own' ? '📌' : '⭐'),
+        h('p', null, deck.pack === 'own' ? 'This pack is empty.' : deck.pack === 'starred' ? 'No starred cards.' : 'No cards here yet.'),
+        deck.pack && h('p', { class: 'hint' }, deck.pack === 'own' ? 'Tap 📌 Pack on any card to add it here.' : 'Tap ☆ Star on any card to star it.'))];
+    }
     if (!cards.length) {
       return [
         h('div', { class: 'stage empty-state' },
@@ -230,8 +384,8 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     }
     const showFull = state.mode === 'learn' || revealed;
     const note = revealed ? faceNote(card, face) : null;
-    const view = showFull ? renderFull(card, ctx) : renderFront(card, ctx, face);
-    const stage = h('div', { class: `stage ${direction ? `slide-${direction}` : revealed ? 'flip' : ''}` }, note && h('p', { class: 'face-note' }, note), view);
+    const view = marked(showFull ? renderFull(card, ctx) : renderFront(card, ctx, face), card);
+    const stage = h('div', { class: `stage ${direction ? `slide-${direction}` : revealed ? 'flip' : ''}` }, cardNotes(card), note && h('p', { class: 'face-note' }, note), view);
     attachGestures(stage);
     return [
       progress(i + 1, cards.length, `${i + 1} of ${cards.length}`),
@@ -244,7 +398,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
   function controls(card: Card | undefined): HTMLElement {
     const audio = card && (state.mode === 'learn' || revealed) ? cardAudio(card, ctx) : undefined;
     const testFront = state.mode === 'test' && !revealed && card;
-    // Layout: [previous] [audio, or "skip" on a Test front] [Reveal / Next] [Archive]
+    // Layout: [previous] [audio, or "skip" on a Test front] [Reveal / Next] [⭐ Star] [📌 Pack] [📦 Archive]
     return h(
       'div',
       { class: 'controls' },
@@ -257,19 +411,22 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
       testFront
         ? h('button', { class: 'ctl primary wide', onclick: reveal }, icon('eye', 20), h('span', null, 'Reveal'))
         : h('button', { class: 'ctl primary wide', onclick: next, disabled: atEnd || !card }, h('span', null, 'Next'), icon('next', 20)),
-      card && !card.generated
-        ? h('button', { class: 'ctl round labelled', 'aria-label': 'Archive this card', onclick: archiveCurrent }, icon('archive', 22), h('span', { class: 'ctl-label' }, 'Archive'))
-        : h('span', { class: 'ctl-spacer' }),
+      cardButtons(card),
     );
   }
 
   // ---------- Quiz ----------
 
   function quizEnv(): QuizEnv {
-    const section = ctx.data.sections[route.section]!;
+    // Wrong answers come from the deck first, then from its section (a pack: from the sections its cards are in).
+    const pool_ = pool();
+    const sections = new Set(pool_.map((c) => c.section));
+    const wider = route.name === 'pack'
+      ? ctx.data.cards.filter((c) => ctx.active(c) && sections.has(c.section))
+      : sectionCards(ctx.data.sections[route.section]!, ctx.active);
     return {
-      pool: deckCards().filter(ctx.active),
-      wider: sectionCards(section, ctx.active),
+      pool: pool_,
+      wider,
       enabled: (t) => quizTypesFor(ctx.config).includes(t) && !ctx.lang.quizOff.includes(t),
       variants: ctx.variants,
       variantInfo: Object.fromEntries((ctx.config.variants ?? []).map((v) => [v.code, { flag: v.flag, name: v.name }])),
@@ -283,7 +440,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
       state.seed = newSeed(); // a new round of Number practice gets new numbers
       save();
     }
-    const questions = makeRound(cards ?? deckCards().filter(ctx.active), quizEnv(), ctx.general.roundLength);
+    const questions = makeRound(cards ?? pool(), quizEnv(), ctx.general.roundLength);
     const run = { questions, i: 0, picked: questions.map(() => null) };
     quizRuns.set(runKey, run);
     return run;
@@ -307,7 +464,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     let run = quizRuns.get(runKey);
     if (!run) run = newRun();
     if (!run.questions.length) {
-      const enough = deckCards().filter(ctx.active).length;
+      const enough = pool().length;
       return [h('div', { class: 'stage empty-state' },
         h('p', null, enough ? 'No quiz questions fit these cards with the question types turned on.' : 'No cards to quiz.'),
         enough ? h('button', { class: 'btn', onclick: () => ctx.go(`#/${lang}/settings`) }, 'Quiz settings') : null)];
@@ -328,6 +485,8 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
     const picked = r.picked[r.i];
     const answered = picked !== null;
     if (!answered && q.prompt.kind === 'audio') queueMicrotask(() => playUrl((q.prompt as { src: string }).src));
+
+    archiveQuizCard = (card) => archive(card, () => { if (r.picked[r.i] === null) r.picked[r.i] = q.correct; nextQ(); });
 
     const choose = (k: number) => {
       if (r.picked[r.i] !== null) return;
@@ -356,12 +515,12 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
             h('span', { class: o.form ? `glyph small form-${o.form}` : o.target ? 'target small' : '', lang: o.target || o.form ? lang : undefined }, o.label),
             o.sub && h('span', { class: 'option-sub' }, o.sub),
             answered && o.reveal && h('span', { class: 'option-reveal', lang: 'ru' }, o.reveal))))),
-        answered && h('div', { class: 'quiz-reveal' }, renderFull(q.card, ctx))),
+        answered && h('div', { class: 'quiz-reveal' }, marked(renderFull(q.card, ctx), q.card))),
       h('div', { class: 'controls' },
         answered
           ? h('button', { class: 'ctl primary wide', onclick: nextQ }, h('span', null, r.i + 1 < r.questions.length ? 'Next question' : 'See score'), icon('next', 20))
           : h('span', { class: 'ctl-hint' }, `Score so far: ${score}`),
-        !q.card.generated && h('button', { class: 'ctl round labelled', 'aria-label': 'Archive this card', onclick: () => archive(q.card, () => { if (r.picked[r.i] === null) r.picked[r.i] = q.correct; nextQ(); }) }, icon('archive', 22), h('span', { class: 'ctl-label' }, 'Archive'))),
+        cardButtons(q.card)),
     ];
   }
 
@@ -389,24 +548,11 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
         m.id === 'quiz' && !quizOn(ctx.config)
           ? h('button', { role: 'tab', 'aria-disabled': 'true', class: 'later', onclick: () => toast(`Quizzes for ${ctx.config.name} come later.`) }, m.label)
           : h('button', { role: 'tab', 'aria-selected': String(state.mode === m.id), class: state.mode === m.id ? 'on' : '', onclick: () => setMode(m.id) }, m.label))),
-      state.mode !== 'quiz' &&
-        h('button', {
-          class: `icon-btn ${state.shuffle ? 'on' : ''}`,
-          'aria-label': state.shuffle ? 'Shuffled: tap for original order' : 'In order: tap to shuffle',
-          title: state.shuffle ? 'Shuffled' : 'In order',
-          onclick: () => {
-            state.shuffle = !state.shuffle;
-            if (state.shuffle) state.seed = newSeed();
-            save();
-            toast(state.shuffle ? (deck.generate ? 'New numbers' : 'Shuffled') : 'In order', undefined, 1500);
-            draw();
-          },
-        }, icon(state.shuffle ? 'shuffle' : 'ordered', 22)),
     );
   }
 
   function draw(direction?: 'next' | 'prev') {
-    root.replaceChildren(modeBar(), ...(state.mode === 'quiz' ? quizStage() : cardStage(direction)).filter(Boolean) as Node[]);
+    root.replaceChildren(modeBar(), startRow(), ...(state.mode === 'quiz' ? quizStage() : cardStage(direction)).filter(Boolean) as Node[]);
   }
 
   function onKey(e: KeyboardEvent) {
@@ -442,12 +588,20 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' }>): S
       }, icon('globe', 22))
     : null;
 
+  const editButton = route.name === 'pack' && deck.pack === 'own'
+    ? h('button', {
+        class: 'icon-btn',
+        'aria-label': 'Edit this pack: rename, remove cards, delete',
+        onclick: () => editPackSheet(ctx, route.key, (deleted) => (deleted ? ctx.go(packsHash(lang), true) : ctx.refresh())),
+      }, icon('edit', 22))
+    : null;
+
   return {
-    title: deck.title,
-    back: deckParent(ctx, route.section, route.key),
+    title: deck.pack === 'starred' ? '⭐ Starred' : deck.pack === 'own' ? `📌 ${deck.title}` : deck.title,
+    back: route.name === 'pack' ? packsHash(lang) : deckParent(ctx, route.section, route.key),
     body: root,
     hideTabs: true,
-    actions: variantsButton,
+    actions: variantsButton || editButton ? h('div', { class: 'subbar-actions' }, variantsButton, editButton) : null,
     mounted: () => document.addEventListener('keydown', onKey),
     unmount: () => document.removeEventListener('keydown', onKey),
   };

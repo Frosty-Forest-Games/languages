@@ -16,6 +16,10 @@
 - Commit to git after each working step, with a clear message.
 - Keep content in JSON data files, never hard-coded in components.
 - Generate language content in batches (one category or ~50 cards at a time).
+- Shared features (Archive, Starred, My packs, deck start buttons, modes, audio, variants) are built
+  once in shared code and must work in every language. When adding a new language, run the
+  new-language checklist (`docs/00-APP-PLAN.md` §15).
+- Card ids are what stars and packs remember: keep them unique in a language and never rename them.
 
 ## Content accuracy
 - Accuracy of foreign-language content matters more than speed. Never invent words.

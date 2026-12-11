@@ -3,13 +3,15 @@
 //   #/en/words/group/specialist    English General / Specialist deck grid
 //   #/ka/words/menu/lf             a list of sub-decks (Learn First, or a category with sub-decks)
 //   #/ka/words/deck/cat.food       a deck (add /quiz to open it straight in Quiz mode)
+//   #/ka/packs                     📌 My packs (with ⭐ Starred)
+//   #/ka/packs/deck/starred        a pack as a deck (starred, or a pack id; add /quiz as above)
 //   #/ka/archive   #/ka/settings   #/ka/check (cards not yet checked by a native speaker)   #/ka/reported (🚩 reported audio)   #/ka/languages (My languages)
 import type { Card, LangCode, LangConfig, SectionId } from '../types';
 import type { LangData } from '../data';
 import { LANG_ORDER } from '../data';
 import { findCategory, type Visible } from '../decks';
 import type { GeneralSettings, LangSettings, VariantChoice } from '../storage';
-import { getArchive, getGeneral, getLangSettings, getVariants } from '../storage';
+import { getArchive, getGeneral, getLangSettings, getStarred, getVariants } from '../storage';
 import { isVisible } from '../variants';
 import type { CardCtx } from './cards';
 
@@ -18,6 +20,8 @@ export type Route =
   | { name: 'group'; lang: LangCode; section: SectionId; group: string }
   | { name: 'menu'; lang: LangCode; section: SectionId; key: string }
   | { name: 'deck'; lang: LangCode; section: SectionId; key: string; quiz: boolean }
+  | { name: 'packs'; lang: LangCode }
+  | { name: 'pack'; lang: LangCode; key: string; quiz: boolean }
   | { name: 'archive'; lang: LangCode }
   | { name: 'settings'; lang: LangCode }
   | { name: 'check'; lang: LangCode }
@@ -31,6 +35,7 @@ export function parseHash(hash: string): Route | null {
   if (!LANG_ORDER.includes(lang as LangCode)) return null;
   const l = lang as LangCode;
   if (a === 'archive') return { name: 'archive', lang: l };
+  if (a === 'packs') return b === 'deck' && c ? { name: 'pack', lang: l, key: c, quiz: d === 'quiz' } : { name: 'packs', lang: l };
   if (a === 'settings') return { name: 'settings', lang: l };
   if (a === 'check') return { name: 'check', lang: l };
   if (a === 'reported') return { name: 'reported', lang: l };
@@ -46,6 +51,8 @@ export function parseHash(hash: string): Route | null {
 
 export const sectionHash = (lang: LangCode, section: SectionId) => `#/${lang}/${section}`;
 export const deckHash = (lang: LangCode, section: SectionId, key: string, quiz = false) => `#/${lang}/${section}/deck/${key}${quiz ? '/quiz' : ''}`;
+export const packsHash = (lang: LangCode) => `#/${lang}/packs`;
+export const packHash = (lang: LangCode, key: string, quiz = false) => `#/${lang}/packs/deck/${encodeURIComponent(key)}${quiz ? '/quiz' : ''}`;
 export const menuHash = (lang: LangCode, section: SectionId, key: string) => `#/${lang}/${section}/menu/${key}`;
 export const groupHash = (lang: LangCode, section: SectionId, group: string) => `#/${lang}/${section}/group/${group}`;
 
@@ -57,6 +64,8 @@ export interface Ctx extends CardCtx {
   lang: LangSettings;
   variants: VariantChoice | null;
   archived: Set<string>;
+  /** ⭐ Starred card ids. */
+  starred: Set<string>;
   /** Card applies with the current settings (Spanish variant-only cards can be hidden). */
   visible: Visible;
   /** Visible and not archived. */
@@ -79,6 +88,7 @@ export function makeCtx(data: LangData, route: Route, go: Ctx['go'], refresh: Ct
     lang: getLangSettings(config.code),
     variants,
     archived,
+    starred: new Set(getStarred(config.code)),
     visible,
     active: (c) => visible(c) && !archived.has(c.id),
     go,

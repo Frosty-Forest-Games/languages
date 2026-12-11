@@ -15,6 +15,7 @@ import { configs, loadLanguage, myLanguages } from './data';
 import { getGeneral, getLastRoute, setLastRoute } from './storage';
 import { makeCtx, parseHash, sectionHash, type Ctx, type Route } from './ui/app';
 import { archiveScreen } from './ui/archive';
+import { packsScreen } from './ui/packs';
 import { checkScreen } from './ui/check';
 import { reportedScreen } from './ui/reported';
 import { languagesScreen } from './ui/languages';
@@ -113,10 +114,11 @@ function subBar(screen: Screen): HTMLElement | null {
 
 function tabBar(ctx: Ctx, route: Route): HTMLElement {
   const c = ctx.config;
-  const active = route.name === 'archive' ? 'archive' : 'section' in route ? route.section : '';
-  const TAB_ICONS: Record<string, IconName> = { reading: 'sound', words: 'book', phrases: 'chat', archive: 'archive' };
+  const active = route.name === 'archive' ? 'archive' : route.name === 'packs' ? 'packs' : 'section' in route ? route.section : '';
+  const TAB_ICONS: Record<string, IconName> = { reading: 'sound', words: 'book', phrases: 'chat', packs: 'pin', archive: 'archive' };
   const tabs = [
     ...c.sections.map((s) => ({ id: s.id as string, name: s.name, hash: sectionHash(c.code, s.id) })),
+    { id: 'packs', name: 'My packs', hash: `#/${c.code}/packs` },
     { id: 'archive', name: 'Archive', hash: `#/${c.code}/archive` },
   ];
   return h('nav', { class: 'tabbar', 'aria-label': 'Sections' }, h('div', { class: 'tabbar-inner' }, tabs.map((t) =>
@@ -158,7 +160,8 @@ async function render(): Promise<void> {
     route.name === 'section' ? sectionScreen(ctx, route.section)
     : route.name === 'group' ? groupScreen(ctx, route.section, route.group)
     : route.name === 'menu' ? menuScreen(ctx, route.section, route.key)
-    : route.name === 'deck' ? deckScreen(ctx, route)
+    : route.name === 'deck' || route.name === 'pack' ? deckScreen(ctx, route)
+    : route.name === 'packs' ? packsScreen(ctx)
     : route.name === 'archive' ? archiveScreen(ctx)
     : route.name === 'check' ? checkScreen(ctx, `#/${route.lang}/settings`)
     : route.name === 'reported' ? reportedScreen(ctx, `#/${route.lang}/settings`)

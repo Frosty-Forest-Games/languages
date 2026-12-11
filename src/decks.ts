@@ -4,9 +4,12 @@
 //   lf            Learn First, all sub-decks in order;  lf.<id>  one Learn First sub-deck
 //   cat.<id>      a category (with all its sub-decks) or a single sub-deck
 //   wotd          English word of the day
+// 📌 Packs are decks of the whole language, not of one section: see getPackDeck.
 import type { Card, CategoryDef, SectionId, SubdeckDef } from './types';
 import type { LangData, SectionData } from './data';
 import { PRACTICE_DECK } from './numbers';
+import { STARRED, resolveIds } from './packs';
+import type { Pack } from './storage';
 
 export interface Deck {
   key: string;
@@ -16,6 +19,14 @@ export interface Deck {
   shuffleDefault: boolean;
   /** Number practice: the cards are made by the app, a new set for each seed. */
   generate?: (seed: number) => Card[];
+  /**
+   * ⭐ Starred or a 📌 personal pack. Both show variant-only cards whose variant is hidden (with a
+   * note). A personal pack also keeps archived cards (with a 📦 mark); Starred leaves them out, as
+   * every other deck does.
+   */
+  pack?: 'starred' | 'own';
+  /** A condition checked each time the deck is drawn (⭐ Starred: the card is still starred). */
+  keep?: (card: Card) => boolean;
 }
 
 export interface MenuItem {
@@ -173,4 +184,18 @@ export function getMenu(data: LangData, sectionId: SectionId, key: string, visib
     };
   }
   return null;
+}
+
+/**
+ * ⭐ Starred (key "starred") or a 📌 personal pack (key = its id) as a deck. Cards whose id no longer
+ * exists (renamed or removed from the data) are skipped quietly and logged to the console.
+ */
+export function getPackDeck(data: LangData, key: string, starred: string[], packs: Pack[], isStarred: (id: string) => boolean): Deck | null {
+  const pack = key === STARRED ? undefined : packs.find((p) => p.id === key);
+  if (key !== STARRED && !pack) return null;
+  const { cards, missing } = resolveIds(data.byId, pack ? pack.cardIds : starred);
+  if (missing.length) console.warn(`${data.config.code} ${pack ? `pack "${pack.name}"` : 'starred cards'}: skipped ids that no longer exist:`, missing);
+  return pack
+    ? { key, title: pack.name, icon: '📌', cards, shuffleDefault: false, pack: 'own' }
+    : { key, title: 'Starred', icon: '⭐', cards, shuffleDefault: false, pack: 'starred', keep: (c) => isStarred(c.id) };
 }
