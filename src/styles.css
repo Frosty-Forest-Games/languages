@@ -135,7 +135,8 @@ h1, h2, h3, p, figure { margin: 0; }
 .subbar {
   top: calc(62px + env(safe-area-inset-top));
   display: grid;
-  grid-template-columns: 48px 1fr 48px;
+  /* The sides grow when there are two buttons (🌎 variants and ✏️ edit pack). */
+  grid-template-columns: minmax(48px, max-content) 1fr minmax(48px, max-content);
   align-items: center;
   padding: 0 8px 4px;
 }
@@ -968,7 +969,7 @@ select {
 }
 
 /* Two buttons on the right of the top bar (variants, edit pack). */
-.subbar-actions { display: flex; gap: 2px; }
+.subbar-actions { display: flex; gap: 2px; justify-self: end; }
 
 /* My packs */
 .pack-row .tile-text { padding-right: 96px; }

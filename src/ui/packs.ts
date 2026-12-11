@@ -163,7 +163,8 @@ export function packsScreen(ctx: Ctx): Screen {
   const packs = getPacks(lang);
   const body = h('div', { class: 'home' },
     h('header', { class: 'page-head' }, h('h1', null, 'My packs'), h('p', null, `Your own stacks of cards from anywhere in ${ctx.config.name}`)),
-    starred.length > 0 && packRow(ctx, {
+    // Hidden while empty. Archived cards keep their star but aren't in ⭐ Starred, so they don't count.
+    starredActive.length > 0 && packRow(ctx, {
       emoji: '⭐',
       title: 'Starred',
       sub: `Every card you starred${starred.length > starredActive.length ? ` · ${starred.length - starredActive.length} archived` : ''}`,

@@ -149,9 +149,9 @@ function standardHome(ctx: Ctx, section: SectionData): HTMLElement {
       primary: true,
     }),
     feature(ctx, {
-      icon: 'dice',
-      title: 'Random',
-      subtitle: `Every ${unit}, shuffled`,
+      icon: 'layers',
+      title: `All ${unit}s`,
+      subtitle: `Every ${unit}, from every category`,
       cards: section.cards,
       href: deckHash(lang, sid, 'random'),
       quizHref: deckHash(lang, sid, 'random', true),
@@ -171,15 +171,14 @@ function lettersHome(ctx: Ctx, section: SectionData): HTMLElement {
     { class: 'home' },
     pageHead(section.config.name, `${ctx.config.nativeName} · ${plural(letters.length, 'letter')}`),
     feature(ctx, {
-      icon: 'ordered',
-      title: 'The alphabet, in order',
+      icon: 'layers',
+      title: 'The alphabet',
       subtitle: range,
       cards: letters,
       href: deckHash(lang, sid, 'cat.alphabet'),
       quizHref: deckHash(lang, sid, 'cat.alphabet', true),
       primary: true,
     }),
-    feature(ctx, { icon: 'dice', title: 'Random', subtitle: 'The alphabet, shuffled', cards: letters, href: deckHash(lang, sid, 'random'), quizHref: deckHash(lang, sid, 'random', true) }),
     sectionTitle('More'),
     h('div', { class: 'grid' }, section.categories.filter((c) => c.id !== 'alphabet').map((c) => categoryTile(ctx, section, c))),
   );
@@ -193,8 +192,7 @@ function readingHome(ctx: Ctx, section: SectionData): HTMLElement {
     'div',
     { class: 'home' },
     pageHead(section.config.name, `How ${ctx.config.name} sounds · ${plural(all.length, 'rule')}`),
-    feature(ctx, { icon: 'ordered', title: 'All, in order', subtitle: 'Every sound and rule, deck by deck', cards: all, href: deckHash(lang, sid, 'all'), quizHref: deckHash(lang, sid, 'all', true), primary: true }),
-    feature(ctx, { icon: 'dice', title: 'All, random', subtitle: 'Every sound and rule, shuffled', cards: all, href: deckHash(lang, sid, 'random') }),
+    feature(ctx, { icon: 'layers', title: 'All sounds and rules', subtitle: 'Every card, deck by deck', cards: all, href: deckHash(lang, sid, 'all'), quizHref: deckHash(lang, sid, 'all', true), primary: true }),
     sectionTitle('Decks'),
     h('div', { class: 'grid' }, section.categories.map((c) => categoryTile(ctx, section, c))),
   );
@@ -216,7 +214,7 @@ function englishHome(ctx: Ctx, section: SectionData): HTMLElement {
         h('span', { class: 'wotd-label' }, icon('sparkle', 16), 'Word of the day'),
         h('span', { class: 'wotd-word' }, summary.text),
         h('span', { class: 'wotd-def' }, summary.sub)),
-    feature(ctx, { icon: 'dice', title: 'Random', subtitle: `Every ${unit}, shuffled`, cards: section.cards, href: deckHash(lang, sid, 'random'), quizHref: deckHash(lang, sid, 'random', true) }),
+    feature(ctx, { icon: 'layers', title: `All ${unit}s`, subtitle: `Every ${unit}, from every deck`, cards: section.cards, href: deckHash(lang, sid, 'random'), quizHref: deckHash(lang, sid, 'random', true) }),
     section.config.groups?.length
       ? [sectionTitle('Decks'), h('div', { class: 'grid groups' }, section.config.groups.map((g) => {
           const ids = new Set(g.headings.flatMap((hd) => hd.categories));
@@ -262,7 +260,7 @@ export function menuScreen(ctx: Ctx, sid: SectionId, key: string): Screen | null
     title: menu.title,
     back: group ? groupHash(lang, sid, group.id) : sectionHash(lang, sid),
     body: h('div', { class: 'home' },
-      feature(ctx, { icon: 'layers', title: key === 'lf' ? 'All, in order' : `All ${menu.title.toLowerCase()}`, subtitle: `Every card in ${menu.title}`, cards: first.cards, href: deckHash(lang, sid, first.key), quizHref: deckHash(lang, sid, first.key, true), primary: true }),
+      feature(ctx, { icon: 'layers', title: key === 'lf' ? first.title : `All ${menu.title.toLowerCase()}`, subtitle: `Every card in ${menu.title}`, cards: first.cards, href: deckHash(lang, sid, first.key), quizHref: deckHash(lang, sid, first.key, true), primary: true }),
       sectionTitle(key === 'lf' ? 'Step by step' : 'Decks'),
       h('div', { class: 'list' }, rest.map((it) =>
         tile(ctx, { emoji: it.icon, title: it.title, cards: it.cards, href: deckHash(lang, sid, it.key), quizHref: deckHash(lang, sid, it.key, true), cls: 'row' })))),

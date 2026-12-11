@@ -44,7 +44,7 @@ There are no sound-alikes; IPA plus audio is enough.
 │ ✨ WORD OF THE DAY          │  ← optional small card, a different word each day
 └─────────────────────────────┘
 ┌─────────────────────────────┐
-│ 🎲 RANDOM                   │  ← every English word, shuffled
+│ 📚 ALL WORDS                │  ← every English word (shuffled at first)
 └─────────────────────────────┘
  [🌐 General]   [🔬 Specialist]  ← two big tiles, each opens a grid of decks
 ```
@@ -109,7 +109,7 @@ handle / scales, rivets, pommel, ricasso, fuller, guard, bevel.
 ## 3. 💬 Phrases tab
 
 ```
- 🎲 RANDOM
+ 📚 ALL WORDS
  CATEGORIES grid
 ```
 

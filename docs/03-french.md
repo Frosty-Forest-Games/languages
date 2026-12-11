@@ -48,8 +48,8 @@ gender is always visible, even for l' words. `context` is in Russian.
 ## 2. 🗣 Reading section
 
 It uses Reading cards (master plan §4.3). Each card has the sound explanation, a rule in Russian,
-**3–6 example words with audio**, and exceptions. Decks (in this order), plus "All, in order"
-and "All, random":
+**3–6 example words with audio**, and exceptions. Decks (in this order), plus "All sounds and rules"
+(the start row picks the order, §14):
 
 ### 1. Vowel combinations
 ou [u] · oi [wa] · ai / ei [ɛ] · au / eau [o] · eu / œu [ø / œ] · ui [ɥi] · oy / ay (before a vowel) · u [y] vs ou [u]

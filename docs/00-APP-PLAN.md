@@ -107,7 +107,7 @@ Bottom tab bar (changes per language):
 │    Essential survival words │
 └─────────────────────────────┘
 ┌─────────────────────────────┐
-│ 🎲 RANDOM                   │  ← every word in this language, shuffled
+│ 📚 ALL WORDS                │  ← every word in this section (shuffled at first)
 └─────────────────────────────┘
 CATEGORIES
  [🔢 Numbers]  [🕐 Time]                         ← pinned, larger tiles
@@ -611,6 +611,10 @@ language, today's and future ones. There is no language-specific code for them.
 - **☆ only (N)** limits the deck to its starred cards; N counts them. With N = 0 it's greyed out and a
   tap explains how to star. Taking the last star away switches it off. It's saved with the deck.
 - In Quiz mode only ☆ only shows (a new round starts with the starred cards).
+- Because the start row sets the order, whole-section decks are named without one (Dec 2026): **All
+  words** / **All phrases** (was "Random"), **All sounds and rules** (Reading; "All, in order" and
+  "All, random" became one), **The alphabet** (Letters; the extra "Random" button went), and "All
+  words" at the top of Learn First (was "All, in order").
 - Number practice has no ☆ only (its cards are made up each time, so they can't be starred) and its 🔀
   says "New numbers".
 
@@ -621,7 +625,8 @@ language, today's and future ones. There is no language-specific code for them.
   faint gold tint and a ⭐ in the corner (light and dark mode), and a gold row in pack lists. Starring
   never moves or copies a card.
 - **⭐ Starred** is an automatic pack at the top of 📌 My packs, listing every starred card in the
-  order they were starred. It can't be renamed or deleted, and is hidden while empty.
+  order they were starred. It can't be renamed or deleted, and is hidden while empty (starred cards
+  that are archived don't count).
 - Archived cards keep their star but stay out of ⭐ Starred, like every normal deck.
 - Saved in localStorage as `cards.<lang>.starred` (a list of card ids), next to `cards.<lang>.archive`.
 
@@ -660,7 +665,10 @@ language, today's and future ones. There is no language-specific code for them.
 
 ## 15. New-language checklist
 
-Run this for every new language (and for the existing ones in the session that checks them):
+Run this for every new language. Steps 2–7 are automated: `npm run build`, then
+`npx vite preview --port 4177`, then **`npm run checklist -- <codes>`** (no codes = every language). It
+opens every deck in a phone-sized browser and runs the test pack (`scripts/checklist.cjs`). Checked for
+all seven languages in Dec 2026.
 
 1. Code in `LangCode` and `LANG_ORDER`, round flag, `data/<code>/config.json`, fonts, number builder
    (§11). `npm run check-data` and `npm test` pass (the tests loop over every configured language).

@@ -9,10 +9,12 @@
     "preview": "vite preview",
     "check-data": "node scripts/check-data.ts",
     "test": "vitest run",
-    "audio": "node scripts/generate-audio.ts"
+    "audio": "node scripts/generate-audio.ts",
+    "checklist": "node scripts/checklist.cjs"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
+    "playwright": "^1.66.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.1",
     "vitest": "^5.1.2"

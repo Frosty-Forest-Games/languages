@@ -1,6 +1,6 @@
 // Works out which cards are in a deck. Deck keys:
-//   random        every card in the section, shuffled (Letters: the alphabet)
-//   all           every card in the section, in order (Reading: deck by deck)
+//   random        every card in the section ("All words"; Letters: the alphabet), shuffled at first
+//   all           every card in the section, deck by deck (Reading: "All sounds and rules")
 //   lf            Learn First, all sub-decks in order;  lf.<id>  one Learn First sub-deck
 //   cat.<id>      a category (with all its sub-decks) or a single sub-deck
 //   wotd          English word of the day
@@ -97,6 +97,14 @@ export function wordOfTheDay(section: SectionData, visible: Visible, today = new
   return cards[day % cards.length];
 }
 
+/** The name of a whole-section deck. (The start row sets the order, so the name doesn't say it.) */
+function allTitle(section: SectionData): string {
+  const layout = section.config.layout;
+  if (layout === 'letters') return 'The alphabet';
+  if (layout === 'reading') return 'All sounds and rules';
+  return section.config.id === 'phrases' ? 'All phrases' : 'All words';
+}
+
 export function getDeck(data: LangData, sectionId: SectionId, key: string, visible: Visible): Deck | null {
   const section = data.sections[sectionId];
   if (!section) return null;
@@ -104,10 +112,10 @@ export function getDeck(data: LangData, sectionId: SectionId, key: string, visib
 
   if (key === 'random') {
     const cards = layout === 'letters' ? section.cards.filter((c) => visible(c) && c.kind === 'letter') : sectionCards(section, visible);
-    return { key, title: layout === 'letters' ? 'Alphabet, random' : 'Random', icon: '🎲', cards, shuffleDefault: true };
+    return { key, title: allTitle(section), icon: '📚', cards, shuffleDefault: true };
   }
   if (key === 'all') {
-    return { key, title: 'All, in order', icon: '📚', cards: sectionCards(section, visible), shuffleDefault: false };
+    return { key, title: allTitle(section), icon: '📚', cards: sectionCards(section, visible), shuffleDefault: false };
   }
   if (key === 'wotd') {
     const card = wordOfTheDay(section, visible);
@@ -155,7 +163,7 @@ export function getMenu(data: LangData, sectionId: SectionId, key: string, visib
       title: lf.title,
       icon: '⭐',
       items: [
-        { key: 'lf', title: 'All, in order', icon: '📚', cards: learnFirstCards(section, visible) },
+        { key: 'lf', title: allTitle(section), icon: '📚', cards: learnFirstCards(section, visible) },
         ...lf.decks.map((d, i) => ({
           key: `lf.${d.id}`,
           title: `${i + 1}. ${d.name}`,
