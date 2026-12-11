@@ -679,6 +679,14 @@ describe('📖 verb forms', () => {
     expect(verbFormAudio(give, 'future', '3pl')).toBe('audio/ka/verbs/v-give/future-3pl.mp3');
   });
 
+  it('leaves the pronoun out of a row when the forms already include it (pronounsInForms)', async () => {
+    const ka = await loadLanguage('ka');
+    const give = ka.byId.get('v-give') as WordCard;
+    const t = verbTables(give, { ...configs.ka.conjugation!, pronounsInForms: true });
+    expect(t.main[0].rows.every((r) => r.pronoun === undefined)).toBe(true);
+    expect(t.main[0].rows[0].en).toBe(configs.ka.conjugation!.persons[0].en);
+  });
+
   it('puts a tense marked "more" under More tenses once a verb has it (no code change needed)', async () => {
     const ka = await loadLanguage('ka');
     const conj = configs.ka.conjugation!;

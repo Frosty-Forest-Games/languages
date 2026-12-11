@@ -49,7 +49,7 @@ export function verbTables(card: WordCard, conj: ConjugationConfig): VerbTables 
     const pronouns = conj.pronouns[data.pronouns ?? 'default'] ?? conj.pronouns.default ?? {};
     const rows = conj.persons
       .filter((p) => data.forms[p.id])
-      .map((p) => ({ person: p.id, en: p.en, ru: p.ru, pronoun: pronouns[p.id], form: data.forms[p.id], audio: verbFormAudio(card, t.id, p.id) }));
+      .map((p) => ({ person: p.id, en: p.en, ru: p.ru, pronoun: conj.pronounsInForms ? undefined : pronouns[p.id], form: data.forms[p.id], audio: verbFormAudio(card, t.id, p.id) }));
     (t.more ? out.more : out.main).push({ id: t.id, name: t.name, ru: t.ru, note: data.note, rows });
   }
   return out;

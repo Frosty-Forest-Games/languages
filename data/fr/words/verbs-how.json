@@ -1,0 +1,234 @@
+[
+  {
+    "id": "verbs-how-card",
+    "title": "The card shows the \"je\" form",
+    "rule": "Крупно на карточке — форма «я» в настоящем, вместе с местоимением: {{je parle|жё па́рль|я говорю}}. Под ней мелко — словарная форма (инфинитив): {{parler|пар-лэ́|говорить}}. Все формы — по кнопке 📖.",
+    "examples": [
+      {
+        "text": "parler",
+        "ipa": "/paʁ.le/",
+        "soundRu": "пар-лэ́",
+        "en": "to speak",
+        "ru": "говорить",
+        "audio": "audio/fr/grammar/parler.mp3"
+      },
+      {
+        "text": "je parle",
+        "ipa": "/ʒə paʁl/",
+        "soundRu": "жё па́рль",
+        "en": "I speak",
+        "ru": "я говорю",
+        "audio": "audio/fr/grammar/je-parle.mp3"
+      },
+      {
+        "text": "finir",
+        "ipa": "/fi.niʁ/",
+        "soundRu": "фи-ни́р",
+        "en": "to finish",
+        "ru": "заканчивать",
+        "audio": "audio/fr/grammar/finir.mp3"
+      },
+      {
+        "text": "je finis",
+        "ipa": "/ʒə fi.ni/",
+        "soundRu": "жё фи-ни́",
+        "en": "I finish",
+        "ru": "я заканчиваю",
+        "audio": "audio/fr/grammar/je-finis.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  },
+  {
+    "id": "verbs-how-pronoun",
+    "title": "The pronoun is a must",
+    "rule": "Окончания часто не слышны: {{je parle|жё па́рль|я говорю}}, {{tu parles|тю па́рль|ты говоришь}}, {{ils parlent|иль па́рль|они говорят}} звучат одинаково, и кто действует, понятно только по местоимению. Поэтому в таблицах 📖 форма дана вместе с ним. Перед гласной {{je|жё|я}} теряет гласную: {{j'aime|жэм|я люблю}}, а {{nous|ну|мы}}, {{vous|ву|вы}}, {{ils|иль|они}} связываются со следующим словом звуком «з»: {{nous avons|ну-за-во́ⁿ|у нас есть}}.",
+    "examples": [
+      {
+        "text": "tu parles",
+        "ipa": "/ty paʁl/",
+        "soundRu": "тю па́рль",
+        "en": "you speak",
+        "ru": "ты говоришь",
+        "audio": "audio/fr/grammar/tu-parles.mp3"
+      },
+      {
+        "text": "ils parlent",
+        "ipa": "/il paʁl/",
+        "soundRu": "иль па́рль",
+        "en": "they speak",
+        "ru": "они говорят",
+        "audio": "audio/fr/grammar/ils-parlent.mp3"
+      },
+      {
+        "text": "ils ont",
+        "ipa": "/il.zɔ̃/",
+        "soundRu": "иль-зо́ⁿ",
+        "en": "they have",
+        "ru": "у них есть",
+        "audio": "audio/fr/grammar/ils-ont.mp3"
+      },
+      {
+        "text": "ils sont",
+        "ipa": "/il sɔ̃/",
+        "soundRu": "иль со́ⁿ",
+        "en": "they are",
+        "ru": "они есть",
+        "audio": "audio/fr/grammar/ils-sont.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  },
+  {
+    "id": "verbs-how-groups",
+    "title": "Three kinds of verbs",
+    "rule": "Большинство глаголов — на {{-er|э}}, и все они спрягаются одинаково: {{parler|пар-лэ́|говорить}}. Второй тип — на {{-ir|ир}}, с {{-iss-|ис}} во множественном числе: {{nous finissons|ну фи-ни-со́ⁿ|мы заканчиваем}}. Остальные — неправильные, и это самые частые: {{être|этр|быть}}, {{avoir|а-вуа́р|иметь}}, {{aller|а-лэ́|идти}}, {{faire|фэр|делать}}. Тип написан на карточке глагола.",
+    "examples": [
+      {
+        "text": "nous parlons",
+        "ipa": "/nu paʁ.lɔ̃/",
+        "soundRu": "ну пар-ло́ⁿ",
+        "en": "we speak",
+        "ru": "мы говорим",
+        "audio": "audio/fr/grammar/nous-parlons.mp3"
+      },
+      {
+        "text": "nous finissons",
+        "ipa": "/nu fi.ni.sɔ̃/",
+        "soundRu": "ну фи-ни-со́ⁿ",
+        "en": "we finish",
+        "ru": "мы заканчиваем",
+        "audio": "audio/fr/grammar/nous-finissons.mp3"
+      },
+      {
+        "text": "nous faisons",
+        "ipa": "/nu fə.zɔ̃/",
+        "soundRu": "ну фё-зо́ⁿ",
+        "en": "we do",
+        "ru": "мы делаем",
+        "audio": "audio/fr/grammar/nous-faisons.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  },
+  {
+    "id": "verbs-how-past",
+    "title": "The past: avoir or être + participle",
+    "rule": "Разговорное прошедшее — {{avoir|а-вуа́р|иметь}} + причастие: {{j'ai mangé|жэ маⁿ-жэ́|я поел}}. Глаголы движения ({{aller|а-лэ́|идти}}, {{venir|вё-ни́р|приходить}}, {{arriver|а-ри-вэ́|приезжать}}, {{partir|пар-ти́р|уезжать}}) берут {{être|этр|быть}}, и тогда причастие согласуется: {{elle est allée|э-лэ-та-лэ́|она пошла}}. На слух окончание не меняется.",
+    "examples": [
+      {
+        "text": "j'ai mangé",
+        "ipa": "/ʒe mɑ̃.ʒe/",
+        "soundRu": "жэ маⁿ-жэ́",
+        "en": "I ate",
+        "ru": "я поел",
+        "audio": "audio/fr/grammar/jai-mange.mp3"
+      },
+      {
+        "text": "je suis allé",
+        "ipa": "/ʒə sɥi a.le/",
+        "soundRu": "жё сюи а-лэ́",
+        "en": "I went (man)",
+        "ru": "я пошёл",
+        "audio": "audio/fr/grammar/je-suis-alle.mp3"
+      },
+      {
+        "text": "elle est allée",
+        "ipa": "/ɛ.lɛ.ta.le/",
+        "soundRu": "э-лэ-та-лэ́",
+        "en": "she went",
+        "ru": "она пошла",
+        "audio": "audio/fr/grammar/elle-est-allee.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  },
+  {
+    "id": "verbs-how-future",
+    "title": "Two futures",
+    "rule": "В разговоре чаще всего {{aller|а-лэ́|идти}} + инфинитив: {{je vais manger|жё вэ маⁿ-жэ́|я буду есть}}. Простое будущее — инфинитив + {{-ai|э}}, {{-as|а}}, {{-a|а}}, {{-ons|оⁿ}}, {{-ez|э}}, {{-ont|оⁿ}}: {{je mangerai|жё маⁿж-рэ́|я поем}}. У неправильных глаголов своя основа: {{j'irai|жи-рэ́|я пойду}}, {{je serai|жё сё-рэ́|я буду}}.",
+    "examples": [
+      {
+        "text": "je vais manger",
+        "ipa": "/ʒə vɛ mɑ̃.ʒe/",
+        "soundRu": "жё вэ маⁿ-жэ́",
+        "en": "I'm going to eat",
+        "ru": "я буду есть",
+        "audio": "audio/fr/grammar/je-vais-manger.mp3"
+      },
+      {
+        "text": "je mangerai",
+        "ipa": "/ʒə mɑ̃ʒ.ʁe/",
+        "soundRu": "жё маⁿж-рэ́",
+        "en": "I will eat",
+        "ru": "я поем",
+        "audio": "audio/fr/grammar/je-mangerai.mp3"
+      },
+      {
+        "text": "j'irai",
+        "ipa": "/ʒi.ʁe/",
+        "soundRu": "жи-рэ́",
+        "en": "I will go",
+        "ru": "я пойду",
+        "audio": "audio/fr/grammar/jirai.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  },
+  {
+    "id": "verbs-how-vous",
+    "title": "Vous, tu and on",
+    "rule": "{{vous|ву|вы}} — и «вы» многим людям, и вежливое «вы» одному: с незнакомыми, в магазине, в офисе. {{tu|тю|ты}} — друзьям, детям, близким. В разговоре вместо {{nous|ну|мы}} часто говорят {{on|оⁿ|мы (разг.)}} с формой «он»: {{On y va ?|оⁿ-ни-ва́|пошли?}}",
+    "examples": [
+      {
+        "text": "Vous parlez anglais ?",
+        "ipa": "/vu paʁ.le ɑ̃.ɡlɛ/",
+        "soundRu": "ву пар-лэ аⁿ-глэ́",
+        "en": "Do you speak English?",
+        "ru": "Вы говорите по-английски?",
+        "audio": "audio/fr/grammar/vous-parlez-anglais.mp3"
+      },
+      {
+        "text": "Tu parles anglais ?",
+        "ipa": "/ty paʁ.lɑ̃.ɡlɛ/",
+        "soundRu": "тю пар-лаⁿ-глэ́",
+        "en": "Do you speak English? (informal)",
+        "ru": "Ты говоришь по-английски?",
+        "audio": "audio/fr/grammar/tu-parles-anglais.mp3"
+      },
+      {
+        "text": "On y va ?",
+        "ipa": "/ɔ̃.ni.va/",
+        "soundRu": "оⁿ-ни-ва́",
+        "en": "Shall we go?",
+        "ru": "Пошли?",
+        "audio": "audio/fr/grammar/on-y-va.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  }
+]

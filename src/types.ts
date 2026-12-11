@@ -133,6 +133,11 @@ export interface ConjugationConfig {
    */
   pronouns: Record<string, Record<string, ReadWord>>;
   /**
+   * The forms already start with their pronoun (French "j'ai", "nous avons": the pronoun changes the
+   * sound), so the table doesn't show the pronoun again; the row keeps its small "I · я" label.
+   */
+  pronounsInForms?: boolean;
+  /**
    * Every tense the language can show, in order. The ones without `more` are the tabs; the ones
    * with `more` sit under "More tenses ▾". A tense appears only on verbs that have its forms.
    */

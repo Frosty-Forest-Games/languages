@@ -4,37 +4,236 @@
   "nativeName": "français",
   "flag": "🇫🇷",
   "motif": "é",
-  "accent": { "light": "#3346a8", "dark": "#a3b3ff" },
+  "accent": {
+    "light": "#3346a8",
+    "dark": "#a3b3ff"
+  },
   "textScale": 1,
   "cardKind": "standard",
   "sections": [
-    { "id": "reading", "name": "Reading", "icon": "🗣", "layout": "reading",
+    {
+      "id": "reading",
+      "name": "Reading",
+      "icon": "🗣",
+      "layout": "reading",
       "categories": [
-        { "id": "vowels", "name": "Vowel combinations", "icon": "🅰️" },
-        { "id": "nasals", "name": "Nasal sounds", "icon": "👃" },
-        { "id": "consonants", "name": "Consonant combinations", "icon": "🔗" },
-        { "id": "changing", "name": "Letters that change their sound", "icon": "🔀" },
-        { "id": "accents", "name": "Accents", "icon": "✒️" },
-        { "id": "silent", "name": "Silent letters", "icon": "🤫" },
-        { "id": "linking", "name": "Linking words", "icon": "🔗" },
-        { "id": "rhythm", "name": "Rhythm and real speech", "icon": "🎵" }
-      ] },
-    { "id": "words", "name": "Words", "icon": "📖", "layout": "standard", "sharedCategories": "words",
-      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival words", "decks": [
-        { "id": "politeness", "name": "Politeness and basics", "icon": "👋" },
-        { "id": "signs", "name": "Signs", "icon": "🪧" },
-        { "id": "directions", "name": "Directions", "icon": "🧭" },
-        { "id": "little-words", "name": "Question words and little words", "icon": "❓" },
-        { "id": "needs", "name": "Essential verbs and needs", "icon": "🙋" }
-      ] },
+        {
+          "id": "vowels",
+          "name": "Vowel combinations",
+          "icon": "🅰️"
+        },
+        {
+          "id": "nasals",
+          "name": "Nasal sounds",
+          "icon": "👃"
+        },
+        {
+          "id": "consonants",
+          "name": "Consonant combinations",
+          "icon": "🔗"
+        },
+        {
+          "id": "changing",
+          "name": "Letters that change their sound",
+          "icon": "🔀"
+        },
+        {
+          "id": "accents",
+          "name": "Accents",
+          "icon": "✒️"
+        },
+        {
+          "id": "silent",
+          "name": "Silent letters",
+          "icon": "🤫"
+        },
+        {
+          "id": "linking",
+          "name": "Linking words",
+          "icon": "🔗"
+        },
+        {
+          "id": "rhythm",
+          "name": "Rhythm and real speech",
+          "icon": "🎵"
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "name": "Words",
+      "icon": "📖",
+      "layout": "standard",
+      "sharedCategories": "words",
+      "learnFirst": {
+        "title": "Learn first",
+        "subtitle": "Essential survival words",
+        "decks": [
+          {
+            "id": "politeness",
+            "name": "Politeness and basics",
+            "icon": "👋"
+          },
+          {
+            "id": "signs",
+            "name": "Signs",
+            "icon": "🪧"
+          },
+          {
+            "id": "directions",
+            "name": "Directions",
+            "icon": "🧭"
+          },
+          {
+            "id": "little-words",
+            "name": "Question words and little words",
+            "icon": "❓"
+          },
+          {
+            "id": "needs",
+            "name": "Essential verbs and needs",
+            "icon": "🙋"
+          }
+        ]
+      },
       "categories": [
-        { "id": "false-friends", "name": "False friends (EN–FR)", "icon": "⚠️" }
-      ] },
-    { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
-      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] } }
+        {
+          "id": "false-friends",
+          "name": "False friends (EN–FR)",
+          "icon": "⚠️"
+        },
+        {
+          "id": "verbs",
+          "name": "Verbs",
+          "icon": "🏃",
+          "subdecks": [
+            {
+              "id": "verbs-how",
+              "name": "How French verbs work",
+              "icon": "📘"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "name": "Phrases",
+      "icon": "💬",
+      "layout": "standard",
+      "sharedCategories": "phrases",
+      "learnFirst": {
+        "title": "Learn first",
+        "subtitle": "Essential survival phrases",
+        "decks": []
+      }
+    }
   ],
   "readingSigns": {
     "ⁿ": "Носовой гласный: гласная звучит «в нос», а «н» не произносится. «эⁿ» — это «э», сказанное в нос: {{vingt|вэⁿ|двадцать}}."
   },
-  "voices": { "default": { "female": "fr-FR-DeniseNeural", "male": "fr-FR-HenriNeural" } }
+  "voices": {
+    "default": {
+      "female": "fr-FR-DeniseNeural",
+      "male": "fr-FR-HenriNeural"
+    }
+  },
+  "conjugation": {
+    "persons": [
+      {
+        "id": "1sg",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "id": "2sg",
+        "en": "you",
+        "ru": "ты"
+      },
+      {
+        "id": "3sg",
+        "en": "he, she",
+        "ru": "он, она"
+      },
+      {
+        "id": "1pl",
+        "en": "we",
+        "ru": "мы"
+      },
+      {
+        "id": "2pl",
+        "en": "you (all)",
+        "ru": "вы"
+      },
+      {
+        "id": "3pl",
+        "en": "they",
+        "ru": "они"
+      }
+    ],
+    "pronouns": {
+      "default": {
+        "1sg": {
+          "text": "je",
+          "soundRu": "жё"
+        },
+        "2sg": {
+          "text": "tu",
+          "soundRu": "тю"
+        },
+        "3sg": {
+          "text": "il / elle",
+          "soundRu": "иль / эль"
+        },
+        "1pl": {
+          "text": "nous",
+          "soundRu": "ну"
+        },
+        "2pl": {
+          "text": "vous",
+          "soundRu": "ву"
+        },
+        "3pl": {
+          "text": "ils / elles",
+          "soundRu": "иль / эль"
+        }
+      }
+    },
+    "pronounsInForms": true,
+    "tenses": [
+      {
+        "id": "present",
+        "name": "Présent",
+        "ru": "Настоящее"
+      },
+      {
+        "id": "past",
+        "name": "Passé composé",
+        "ru": "Прошедшее (разговорное)"
+      },
+      {
+        "id": "future",
+        "name": "Futur",
+        "ru": "Будущее"
+      }
+    ],
+    "tags": {
+      "er": {
+        "name": "-er",
+        "ru": "Правильный на {{-er|э}}: {{parler|пар-лэ́|говорить}} → {{je parle|жё па́рль|я говорю}}. Так спрягается большинство глаголов."
+      },
+      "ir": {
+        "name": "-ir (-iss-)",
+        "ru": "Тип {{finir|фи-ни́р|заканчивать}}: во множественном числе появляется {{-iss-|ис}}: {{nous finissons|ну фи-ни-со́ⁿ|мы заканчиваем}}."
+      },
+      "re": {
+        "name": "-re",
+        "ru": "Тип {{attendre|а-та́ⁿдр|ждать}}: {{j'attends|жа-та́ⁿ|я жду}}, {{il attend|и-ла-та́ⁿ|он ждёт}} — в «он» окончания нет."
+      },
+      "irregular": {
+        "name": "irregular",
+        "ru": "Неправильный глагол: формы надо запомнить."
+      }
+    }
+  }
 }
