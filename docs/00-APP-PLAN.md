@@ -479,6 +479,9 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **🇬🇪 Bigger Georgian, Session 4 (Dec 2026):** 🔤 International words (62), 🪧 Read it in the wild
   (56, with Tbilisi metro stations; door signs moved here from City), 🛒 Supermarket and labels (44),
   14 supermarket phrases.
+- [x] **🇬🇪 Bigger Georgian, Session 5 (Dec 2026):** verb batch 2 (18 new verbs, 40 verb cards in all),
+  👋 Small talk phrases (34), ☕ Restaurant and café (68) with the 📜 Reading a Georgian menu sub-deck (34),
+  18 restaurant phrases.
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then

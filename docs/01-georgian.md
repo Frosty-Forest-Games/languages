@@ -202,28 +202,34 @@ The shared verb system is described in the plan, §16. Georgian specifics:
   (`audio/ka/grammar/`). The table rows get audio in Session 8.
 - **Readings** of verb forms are made by rule from the letters (the table in §1), stress on the
   first syllable, so every verb card's `doubt` asks to check the stress and the forms.
-- **Batches 2 and 3** (Sessions 5 and 8): the lists are in `TASK-georgian-expansion.md` §1.
+- **Batch 2 (18 new verbs, done, Session 5):** love / like მიყვარს (upside-down), wait ველოდები,
+  look for ვეძებ, find ვპოულობ, read ვკითხულობ, write ვწერ, sleep მძინავს (upside-down), sit ვზივარ,
+  stand ვდგავარ, open ვაღებ, close ვხურავ, call ვრეკავ, ask ვეკითხები, answer ვპასუხობ, help
+  ვეხმარები, learn ვსწავლობ, sell ვყიდი, bring მომაქვს. "Can" შემიძლია and "need" მჭირდება were
+  already cards. Sit and sleep are taught as "I am sitting / sleeping"; their future and past are
+  "sit down / fall asleep". Ask has the written ჰ- forms (ჰკითხა), with a doubt that speech drops it.
+- **Batch 3** (Session 8): the list is in `TASK-georgian-expansion.md` §1.
 
 ### Categories: card counts (`TASK-georgian-expansion.md` §4)
 Counted the way the app counts (a card in two sub-decks counts once). "Start" is the state before
-Session 2; "Session" is the session of the task file that fills the category. New categories still
-to come: 💬 Small talk words (Session 5).
+Session 2; "Session" is the session of the task file that fills the category. The 💬 Small talk list of the task file
+is whole sentences, so it went into the 👋 Small talk phrases (Session 5), not a new word category.
 
 | Section | Category | Start (before Session 2) | Now | Target | Session |
 |---|---|---|---|---|---|
 | Words | 🔢 Numbers | 67 | 67 | — | — |
 | Words | 🕐 Time | 70 | 70 | — | — |
 | Words | 👋 Greetings and politeness | 26 | 26 | — | — |
-| Words | 🏃 Verbs | 33 | 33 | 60 (3 batches) | 1, 5, 8 |
+| Words | 🏃 Verbs | 33 | 51 | 60 (3 batches) | 1, 5, 8 |
 | Words | 🎨 Describing words | 0 | 50 | 50 | 2 |
 | Words | 🔤 Little words | 27 | 27 | — | — |
-| Words | 🍽 Food and drink | 68 | 76 | — | — |
-| Words | ☕ Restaurant and café | 1 | 9 | 40 (+ menu sub-deck) | 5 |
+| Words | 🍽 Food and drink | 68 | 94 | — | — |
+| Words | ☕ Restaurant and café | 1 | 68 | 40 (+ menu sub-deck) | 5 |
 | Words | 🛒 Shopping and money | 13 | 24 | 30 | 6 |
 | Words | 🚕 Transport | 5 | 11 | 35 | 6 |
 | Words | 🏙 City and directions | 22 | 24 | 30 | 6 |
 | Words | 🏛 Places | 1 | 0 | 30 | 6 |
-| Words | 🏠 Home and household | 0 | 1 | 35 | 7 |
+| Words | 🏠 Home and household | 0 | 4 | 35 | 7 |
 | Words | 🫀 Body | 0 | 0 | 30 | 7 |
 | Words | 💊 Health and pharmacy | 3 | 7 | 30 | 6 |
 | Words | 👪 People and family | 2 | 4 | 30 | 6 |
@@ -236,14 +242,17 @@ to come: 💬 Small talk words (Session 5).
 | Words | 📱 Phone and tech | 0 | 2 | 25 | 7 |
 | Words | 🚨 Emergencies and safety | 4 | 4 | 20 | 6 |
 | Words | 🎭 Culture | 1 | 10 | 30 | 6 |
-| Words | 🔗 Connecting words | 0 | 30 | 30 | 2 |
+| Words | 🔗 Connecting words | 0 | 31 | 30 | 2 |
 | Words | 🏦 Bank and money | 0 | 31 | 30 | 3 |
 | Words | 🏛 Documents and Public Service Hall | 0 | 49 | 40 | 3 |
 | Words | 🔑 Home and bills | 0 | 43 | 40 | 3 |
+| Words | 🔤 International words | 0 | 66 | 40 | 4 |
+| Words | 🛒 Supermarket and labels | 0 | 44 | 35 | 4 |
+| Words | 🪧 Read it in the wild | 0 | 56 | 40 | 4 |
 | Phrases | 🔢 Numbers | 7 | 7 | — | — |
 | Phrases | 🕐 Time | 13 | 13 | — | — |
-| Phrases | 👋 Small talk | 7 | 10 | 10–15 phrases | 5 |
-| Phrases | ☕ Restaurant | 6 | 8 | 10–15 phrases | 5 |
+| Phrases | 👋 Small talk | 7 | 34 | 10–15 phrases | 5 |
+| Phrases | ☕ Restaurant | 6 | 18 | 10–15 phrases | 5 |
 | Phrases | 🛒 Shopping | 5 | 10 | — | — |
 | Phrases | 🚕 Transport and taxi | 4 | 4 | — | — |
 | Phrases | 🏨 Hotel and renting | 0 | 11 | 10–15 phrases | 3 |
@@ -335,6 +344,29 @@ to come: 💬 Small talk words (Session 5).
   a bag, card or cash, by card please, do you have change, I don't need the receipt, where is the
   milk, where is the checkout, loyalty card, a kilo of tomatoes, half a kilo of cheese, please weigh
   it, is this fresh; plus the existing "I don't have change".
+
+### Session 5 (Dec 2026): verb batch 2, 👋 Small talk, ☕ Restaurant with 📜 Reading a Georgian menu
+- **🏃 Verbs:** batch 2, 18 new verb cards with Present / Future / Past tables (see Verbs above),
+  appended to `words/verbs.json`.
+- **👋 Small talk (phrases, 34):** 21 new (`phrases/small-talk.json`): and you (informal / polite),
+  I'm from Russia (with the -იდან pattern), I live in Tbilisi, how long have you been here, I've lived
+  here a year, I'm learning Georgian, I didn't catch that, nice to meet you too, the weather, it's
+  raining, congratulations (informal / polite), happy birthday, good luck, see you soon, do you have a
+  family / children, where do you work, I really like Georgia. Added: slowly please, say it again,
+  see you tomorrow.
+- **☕ Restaurant and café (68):** the Georgian config now overrides the shared category to give it the
+  sub-deck **📜 Reading a Georgian menu** (`restaurant-menu`, 34): 22 new cards (`words/menu.json`):
+  the menu sections (salads, cold dishes, hot dishes, soups, baked goods, side dish, drinks, desserts)
+  and dishes (Imeruli, Megruli, Adjaruli, Penovani khachapuri, kubdari, kharcho, chikhirtma, ojakhuri,
+  chashushuli, shkmeruli, ajapsandali, kebab, sulguni, tklapi), plus the 12 dishes already in Food.
+  Service words: 16 new (`words/restaurant.json`): menu, waiter, table, order, tip ჩაის ფული, service
+  charge, to take away, vegetarian, without, sparkling / still water, red / white wine, glass, bottle,
+  napkin; plus reservation and the drinks (water, mineral water, coffee, tea, beer, juice, lemonade,
+  chacha).
+- **☕ Restaurant phrases (18):** 10 new (`phrases/restaurant-phrases.json`): a table for two, what do
+  you recommend, nothing spicy, without meat, I'm vegetarian, to take away, a glass of red wine, bring
+  the bill, is service included, it was very tasty.
+- Left out: "can we order?" (unsure of the natural wording).
 
 ### 🎭 Culture category
 Supra, tamada, toasts (გაუმარჯოს!), holidays (Giorgoba, Easter, New Year), saints, churches,
