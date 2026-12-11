@@ -140,6 +140,7 @@
   },
   {
     "id": "angleren-khosum-eq",
+    "concept": "do-you-speak-english",
     "text": "Անգլերեն խոսու՞մ եք։",
     "en": "Do you speak English?",
     "ru": "Вы говорите по-английски?",
@@ -166,6 +167,16 @@
         "ru": "вы есть"
       }
     ],
+    "alsoSaid": [
+      {
+        "text": "Անգլերեն խոսու՞մ ես։",
+        "soundEn": "ahng-leh-REN khoh-SOOM es",
+        "soundRu": "анг-лэ-рэ́н хо-су́м эс",
+        "ipa": "/ɑŋɡ.lɛˈɾɛn χɔˈsum ɛs/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/hy/phrases/angleren-khosum-eq.also-1.mp3"
+      }
+    ],
     "categories": [
       "everyday"
     ],
@@ -180,6 +191,7 @@
   },
   {
     "id": "rusaren-khosum-eq",
+    "concept": "do-you-speak-russian",
     "text": "Ռուսերեն խոսու՞մ եք։",
     "en": "Do you speak Russian?",
     "ru": "Вы говорите по-русски?",
@@ -205,6 +217,16 @@
         "soundRu": "эк",
         "en": "you are (polite)",
         "ru": "вы есть"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Ռուսերեն խոսու՞մ ես։",
+        "soundEn": "roo-seh-REN khoh-SOOM es",
+        "soundRu": "ру-сэ-рэ́н хо-су́м эс",
+        "ipa": "/ru.sɛˈɾɛn χɔˈsum ɛs/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/hy/phrases/rusaren-khosum-eq.also-1.mp3"
       }
     ],
     "categories": [

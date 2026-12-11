@@ -1,0 +1,282 @@
+[
+  {
+    "id": "verbs-how-dictionary",
+    "title": "The card shows the \"I\" form",
+    "rule": "Крупно на карточке глагола — форма «я» в настоящем: {{robię|ро́-бье|я делаю}}. Под ней мелко — словарная форма на {{-ć|чь}}: {{robić|ро́-бичь|делать}} (у нескольких глаголов — на {{-c|ц}}: {{móc|муц|мочь}}). Все формы — по кнопке 📖.",
+    "examples": [
+      {
+        "text": "robić",
+        "ipa": "/ˈrɔbit͡ɕ/",
+        "soundRu": "ро́-бичь",
+        "en": "to do",
+        "ru": "делать",
+        "audio": "audio/pl/grammar/robic.mp3"
+      },
+      {
+        "text": "robię",
+        "ipa": "/ˈrɔbjɛ/",
+        "soundRu": "ро́-бье",
+        "en": "I do",
+        "ru": "я делаю",
+        "audio": "audio/pl/words/v-do.mp3"
+      },
+      {
+        "text": "czytać",
+        "ipa": "/ˈt͡ʂɨtat͡ɕ/",
+        "soundRu": "чы́-тачь",
+        "en": "to read",
+        "ru": "читать",
+        "audio": "audio/pl/grammar/czytac.mp3"
+      },
+      {
+        "text": "czytam",
+        "ipa": "/ˈt͡ʂɨtam/",
+        "soundRu": "чы́-там",
+        "en": "I read",
+        "ru": "я читаю",
+        "audio": "audio/pl/words/v-read.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  },
+  {
+    "id": "verbs-how-present",
+    "title": "The present: three patterns",
+    "rule": "Окончание само показывает лицо, поэтому «я», «ты» обычно не говорят: {{Rozumiem|ро-зу́-мьем|я понимаю}}, а не {{ja rozumiem|я ро-зу́-мьем|я понимаю}}. Три типа, по окончаниям «я» и «ты»: {{-m|м}}, {{-sz|ш}} ({{czytam|чы́-там|я читаю}}, {{czytasz|чы́-таш|ты читаешь}}), {{-ę|э}}, {{-esz|эш}} ({{piszę|пи́-шэ|я пишу}}, {{piszesz|пи́-шэш|ты пишешь}}) и {{-ę|э}}, {{-isz|иш}} ({{robię|ро́-бье|я делаю}}, {{robisz|ро́-биш|ты делаешь}}). Тип указан маленькой меткой на карточке.",
+    "examples": [
+      {
+        "text": "czytam",
+        "ipa": "/ˈt͡ʂɨtam/",
+        "soundRu": "чы́-там",
+        "en": "I read",
+        "ru": "я читаю",
+        "audio": "audio/pl/words/v-read.mp3"
+      },
+      {
+        "text": "czytasz",
+        "ipa": "/ˈt͡ʂɨtaʂ/",
+        "soundRu": "чы́-таш",
+        "en": "you read",
+        "ru": "ты читаешь",
+        "audio": "audio/pl/grammar/czytasz.mp3"
+      },
+      {
+        "text": "piszę",
+        "ipa": "/ˈpiʂɛ/",
+        "soundRu": "пи́-шэ",
+        "en": "I write",
+        "ru": "я пишу",
+        "audio": "audio/pl/words/v-write.mp3"
+      },
+      {
+        "text": "piszesz",
+        "ipa": "/ˈpiʂɛʂ/",
+        "soundRu": "пи́-шэш",
+        "en": "you write",
+        "ru": "ты пишешь",
+        "audio": "audio/pl/grammar/piszesz.mp3"
+      },
+      {
+        "text": "robię",
+        "ipa": "/ˈrɔbjɛ/",
+        "soundRu": "ро́-бье",
+        "en": "I do",
+        "ru": "я делаю",
+        "audio": "audio/pl/words/v-do.mp3"
+      },
+      {
+        "text": "robisz",
+        "ipa": "/ˈrɔbiʂ/",
+        "soundRu": "ро́-биш",
+        "en": "you do",
+        "ru": "ты делаешь",
+        "audio": "audio/pl/grammar/robisz.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  },
+  {
+    "id": "verbs-how-pan",
+    "title": "Polite \"you\": pan / pani + the \"he / she\" form",
+    "rule": "Вежливое «вы» одному человеку — {{pan|пан|господин}} (мужчине) или {{pani|па́-ни|госпожа}} (женщине), а глагол — как для «он / она»: {{Czy pan wie?|чы пан вье|вы знаете? (мужчине)}}, дословно «знает ли господин». Группе — {{państwo|па́нь-стфо|господа}} и форма «они»: {{Czy państwo wiedzą?|чы па́нь-стфо вье́-дзон|вы знаете? (группе)}}. Форма «вы» из таблицы, {{wiecie|вье́-че|вы знаете}}, — для нескольких людей, с которыми вы на «ты».",
+    "examples": [
+      {
+        "text": "Czy pan wie?",
+        "ipa": "/t͡ʂɨ pan vjɛ/",
+        "soundRu": "чы пан вье",
+        "en": "Do you know? (to a man)",
+        "ru": "Вы знаете? (мужчине)",
+        "audio": "audio/pl/grammar/czy-pan-wie.mp3"
+      },
+      {
+        "text": "Czy pani wie?",
+        "ipa": "/t͡ʂɨ ˈpaɲi vjɛ/",
+        "soundRu": "чы па́-ни вье",
+        "en": "Do you know? (to a woman)",
+        "ru": "Вы знаете? (женщине)",
+        "audio": "audio/pl/grammar/czy-pani-wie.mp3"
+      },
+      {
+        "text": "Czy państwo wiedzą?",
+        "ipa": "/t͡ʂɨ ˈpaɲstfɔ ˈvjɛd͡zɔ̃/",
+        "soundRu": "чы па́нь-стфо вье́-дзон",
+        "en": "Do you know? (to a group)",
+        "ru": "Вы знаете? (группе)",
+        "audio": "audio/pl/grammar/czy-panstwo-wiedza.mp3"
+      },
+      {
+        "text": "Wiesz?",
+        "ipa": "/vjɛʂ/",
+        "soundRu": "вьеш",
+        "en": "Do you know? (casual)",
+        "ru": "Знаешь?",
+        "audio": "audio/pl/grammar/wiesz.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  },
+  {
+    "id": "verbs-how-past",
+    "title": "The past: a man's and a woman's form",
+    "rule": "Как в русском, прошедшее зависит от рода, но окончание ещё и показывает лицо: {{byłem|бы́-у̯эм|я был}} говорит мужчина, {{byłam|бы́-у̯ам|я была}} — женщина; {{byłeś|бы́-у̯эсь|ты был}}, {{byłaś|бы́-у̯ась|ты была}}. Во множественном {{byli|бы́-ли|они были}} — если среди них есть хоть один мужчина, {{były|бы́-у̯ы|они были}} — только женщины (или вещи). В таблицах 📖 обе формы стоят в одной строке: мужская / женская. По норме {{byliśmy|бы́-лись-мы|мы были}} ударяется на третий слог с конца.",
+    "examples": [
+      {
+        "text": "byłem",
+        "ipa": "/ˈbɨwɛm/",
+        "soundRu": "бы́-у̯эм",
+        "en": "I was (man)",
+        "ru": "я был",
+        "audio": "audio/pl/grammar/bylem.mp3"
+      },
+      {
+        "text": "byłam",
+        "ipa": "/ˈbɨwam/",
+        "soundRu": "бы́-у̯ам",
+        "en": "I was (woman)",
+        "ru": "я была",
+        "audio": "audio/pl/grammar/bylam.mp3"
+      },
+      {
+        "text": "byliśmy",
+        "ipa": "/ˈbɨliɕmɨ/",
+        "soundRu": "бы́-лись-мы",
+        "en": "we were (men or mixed)",
+        "ru": "мы были (мужчины)",
+        "audio": "audio/pl/grammar/bylismy.mp3"
+      },
+      {
+        "text": "byłyśmy",
+        "ipa": "/ˈbɨwɨɕmɨ/",
+        "soundRu": "бы́-у̯ысь-мы",
+        "en": "we were (women)",
+        "ru": "мы были (только женщины)",
+        "audio": "audio/pl/grammar/bylysmy.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  },
+  {
+    "id": "verbs-how-aspect",
+    "title": "Pairs: robić / zrobić, like делать / сделать",
+    "rule": "Как в русском, у большинства глаголов есть пара: {{robić|ро́-бичь|делать}} — {{zrobić|зро́-бичь|сделать}}, {{kupować|ку-по́-вачь|покупать}} — {{kupić|ку́-пичь|купить}}, {{płacić|пу̯а́-чичь|платить}} — {{zapłacić|за-пу̯а́-чичь|заплатить}}. У «сделать» нет настоящего: его форма «я» означает будущее, {{zrobię|зро́-бье|я сделаю}}, {{kupię|ку́-пье|я куплю}}. Таблицы 📖 даны для первого глагола пары, а «сделал» и «сделаю» — в заметке под таблицей.",
+    "examples": [
+      {
+        "text": "robić",
+        "ipa": "/ˈrɔbit͡ɕ/",
+        "soundRu": "ро́-бичь",
+        "en": "to do",
+        "ru": "делать",
+        "audio": "audio/pl/grammar/robic.mp3"
+      },
+      {
+        "text": "zrobić",
+        "ipa": "/ˈzrɔbit͡ɕ/",
+        "soundRu": "зро́-бичь",
+        "en": "to do (and finish)",
+        "ru": "сделать",
+        "audio": "audio/pl/grammar/zrobic.mp3"
+      },
+      {
+        "text": "zrobię",
+        "ipa": "/ˈzrɔbjɛ/",
+        "soundRu": "зро́-бье",
+        "en": "I'll do it",
+        "ru": "я сделаю",
+        "audio": "audio/pl/grammar/zrobie.mp3"
+      },
+      {
+        "text": "kupię",
+        "ipa": "/ˈkupjɛ/",
+        "soundRu": "ку́-пье",
+        "en": "I'll buy",
+        "ru": "я куплю",
+        "audio": "audio/pl/grammar/kupie.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  },
+  {
+    "id": "verbs-how-future",
+    "title": "The future: będę + verb",
+    "rule": "«Буду делать» — {{będę robić|бэ́н-дэ ро́-бичь|я буду делать}}: будущее от {{być|бычь|быть}} ({{będę|бэ́н-дэ|я буду}}, {{będziesz|бэ́н-джеш|ты будешь}}, {{będzie|бэ́н-дже|он будет}}) и словарная форма. Можно и с прошедшей формой, значение то же: {{będę robił|бэ́н-дэ ро́-биу̯|я буду делать (мужчина)}}, {{będę robiła|бэ́н-дэ ро-би́-у̯а|я буду делать (женщина)}}. «Сделаю» — одно слово из пары: {{zrobię|зро́-бье|я сделаю}}.",
+    "examples": [
+      {
+        "text": "będę",
+        "ipa": "/ˈbɛndɛ/",
+        "soundRu": "бэ́н-дэ",
+        "en": "I will be",
+        "ru": "я буду",
+        "audio": "audio/pl/grammar/bede.mp3"
+      },
+      {
+        "text": "będę robić",
+        "ipa": "/ˈbɛndɛ ˈrɔbit͡ɕ/",
+        "soundRu": "бэ́н-дэ ро́-бичь",
+        "en": "I will be doing",
+        "ru": "я буду делать",
+        "audio": "audio/pl/grammar/bede-robic.mp3"
+      },
+      {
+        "text": "będziemy czekać",
+        "ipa": "/bɛɲˈd͡ʑɛmɨ ˈt͡ʂɛkat͡ɕ/",
+        "soundRu": "бэн-дже́-мы чэ́-качь",
+        "en": "we will wait",
+        "ru": "мы будем ждать",
+        "audio": "audio/pl/grammar/bedziemy-czekac.mp3"
+      },
+      {
+        "text": "zrobię",
+        "ipa": "/ˈzrɔbjɛ/",
+        "soundRu": "зро́-бье",
+        "en": "I'll do it",
+        "ru": "я сделаю",
+        "audio": "audio/pl/grammar/zrobie.mp3"
+      }
+    ],
+    "categories": [
+      "verbs-how"
+    ],
+    "verified": false,
+    "doubt": "Правило составлено без носителя языка — проверить."
+  }
+]

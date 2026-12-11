@@ -139,6 +139,7 @@
   },
   {
     "id": "vous-parlez-anglais",
+    "concept": "do-you-speak-english",
     "text": "Vous parlez anglais ?",
     "en": "Do you speak English?",
     "ru": "Вы говорите по-английски?",
@@ -166,6 +167,16 @@
         "ru": "английский"
       }
     ],
+    "alsoSaid": [
+      {
+        "text": "Tu parles anglais ?",
+        "soundEn": "tü pahr-lahⁿ-GLEH",
+        "soundRu": "тю пар-лаⁿ-глэ́",
+        "ipa": "/ty paʁ.l‿ɑ̃.ɡlɛ/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/fr/phrases/vous-parlez-anglais.also-1.mp3"
+      }
+    ],
     "categories": [
       "everyday"
     ],
@@ -178,6 +189,7 @@
   },
   {
     "id": "vous-parlez-russe",
+    "concept": "do-you-speak-russian",
     "text": "Vous parlez russe ?",
     "en": "Do you speak Russian?",
     "ru": "Вы говорите по-русски?",
@@ -202,6 +214,16 @@
         "soundRu": "рюс",
         "en": "Russian",
         "ru": "русский"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Tu parles russe ?",
+        "soundEn": "tü pahrl RÜS",
+        "soundRu": "тю парль рю́с",
+        "ipa": "/ty paʁl ʁys/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/fr/phrases/vous-parlez-russe.also-1.mp3"
       }
     ],
     "categories": [

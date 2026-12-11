@@ -149,6 +149,8 @@ export interface VerbForm {
   ipa?: string;
   en: string;
   ru: string;
+  /** What the recording says when it differs from `text` (Polish "robiłem / robiłam" is said "robiłem, robiłam"). */
+  say?: string;
 }
 
 /** One tense of a verb: a form per person, an optional pronoun set, and one Russian line about the pattern. */

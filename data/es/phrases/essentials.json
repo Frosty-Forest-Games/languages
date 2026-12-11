@@ -571,13 +571,14 @@
   },
   {
     "id": "habla-ingles",
+    "concept": "do-you-speak-english",
     "text": "¿Habla inglés?",
     "en": "Do you speak English?",
     "ru": "Вы говорите по-английски?",
     "ipa": "/ˈa.βla iŋˈɡles/",
     "soundEn": "AH-blah een-GLES",
     "soundRu": "а́-бла ин-гле́с",
-    "context": "На «вы», так спрашивают незнакомых. На «ты» — {{¿Hablas inglés?|а́-блас ин-гле́с|ты говоришь по-английски?}}",
+    "context": "На «вы», так спрашивают незнакомых.",
     "breakdown": [
       {
         "text": "habla",
@@ -590,6 +591,16 @@
         "soundRu": "ин-гле́с",
         "en": "English",
         "ru": "по-английски"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "¿Hablas inglés?",
+        "soundEn": "AH-blahs een-GLES",
+        "soundRu": "а́-блас ин-гле́с",
+        "ipa": "/ˈa.βlas iŋˈɡles/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/es/phrases/habla-ingles.also-1.mp3"
       }
     ],
     "categories": [
@@ -654,13 +665,13 @@
   },
   {
     "id": "habla-ruso",
+    "concept": "do-you-speak-russian",
     "text": "¿Habla ruso?",
     "en": "Do you speak Russian?",
     "ru": "Вы говорите по-русски?",
     "ipa": "/ˈa.βla ˈru.so/",
     "soundEn": "AH-blah RROO-soh",
     "soundRu": "а́-бла рру́-со",
-    "context": "На «ты» — {{¿Hablas ruso?|а́-блас рру́-со|ты говоришь по-русски?}}",
     "breakdown": [
       {
         "text": "habla",
@@ -673,6 +684,16 @@
         "soundRu": "рру́-со",
         "en": "Russian",
         "ru": "по-русски"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "¿Hablas ruso?",
+        "soundEn": "AH-blahs RROO-soh",
+        "soundRu": "а́-блас рру́-со",
+        "ipa": "/ˈa.βlas ˈru.so/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/es/phrases/habla-ruso.also-1.mp3"
       }
     ],
     "categories": [

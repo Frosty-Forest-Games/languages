@@ -194,3 +194,32 @@ Reading card:
   "verified": false
 }
 ```
+
+---
+
+## 6. Verbs (Fill-in Session A, Dec 2026)
+
+Built on the shared verb system (master plan §16). Decisions:
+
+- **The card** shows the "I" form of the present (robię), and small under it the infinitive (`noun`:
+  robić · to do · делать), the type tag and 📖 Forms.
+- **Tables are for the imperfective verb** (robić), like a Russian textbook: Present (robię),
+  Past (robiłem / robiłam), Future (będę robić = буду делать). The **perfective partner** (zrobić) is in
+  the notes under the tables: «сделал» under Past (zrobiłem / zrobiłam), «сделаю» under Future (zrobię).
+  Exceptions: iść's Future is pójdę (from pójść, like Russian пойду); móc's Future is «będę mógł /
+  będę mogła» (it has no infinitive future).
+- **The past has the man's and the woman's form in one row**, man first: "robiłem / robiłam",
+  plural "robiliśmy / robiłyśmy" (men or mixed / only women). The recording says both, with a pause
+  (`say`: "robiłem, robiłam").
+- **Persons:** ja, ty, on / ona, my, wy, oni / one. Polite pan / pani take the "on / ona" form (rule card).
+- **Tags:** "-m, -sz" (czytam), "-ę, -esz" (piszę, kupuję), "-ę, -isz" (robię), "irregular".
+- **Stress:** the past "we / you (all)" forms (byliśmy, robiliście) are stressed by the norm on the
+  third syllable from the end (бы́-лись-мы); a `doubt` note says that speech often moves it to the
+  second-to-last.
+- **Silent ł:** a final ł after a consonant isn't heard: mógł = мук, szedł = шэт, jadł = ят.
+- The Learn First verbs (chcę, mam, potrzebuję, rozumiem, mówię, płacę, mogę, wiem, szukam) became
+  verb cards with tables; their ids, texts and places stay. 20 new verbs in `words/verbs.json`
+  (ids `v-be`, `v-go`…, with the Georgian concept ids), the 📘 "How Polish verbs work" deck
+  (6 rule cards) in `words/verbs-how.json`.
+- Session C adds the remaining ~20 verbs (find, say is covered by mówię / powiedzieć, sit, stand, call,
+  ask, answer, learn, sell, bring, begin, finish, cook, wash, wear, forget, remember, think…).

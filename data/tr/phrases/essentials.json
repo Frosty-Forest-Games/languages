@@ -202,6 +202,7 @@
   },
   {
     "id": "ingilizce-biliyor-musunuz",
+    "concept": "do-you-speak-english",
     "text": "İngilizce biliyor musunuz?",
     "en": "Do you speak English?",
     "ru": "Вы говорите по-английски?",
@@ -229,6 +230,16 @@
       }
     ],
     "context": "Дословно «английский знаете ли?». Языки по-турецки «знают».",
+    "alsoSaid": [
+      {
+        "text": "İngilizce biliyor musun?",
+        "soundEn": "een-gee-LEEZ-jeh bee-LEE-yor moo-soon",
+        "soundRu": "ин-ги-ли́з-джэ би-ли́-йор му-сун",
+        "ipa": "/in.ɡi.ˈliz.d͡ʒe bi.ˈli.joɾ mu.sun/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/tr/phrases/ingilizce-biliyor-musunuz.also-1.mp3"
+      }
+    ],
     "categories": [
       "everyday"
     ],
@@ -241,6 +252,7 @@
   },
   {
     "id": "rusca-biliyor-musunuz",
+    "concept": "do-you-speak-russian",
     "text": "Rusça biliyor musunuz?",
     "en": "Do you speak Russian?",
     "ru": "Вы говорите по-русски?",
@@ -265,6 +277,16 @@
         "soundRu": "му-су-нуз",
         "en": "(question) you?",
         "ru": "ли вы"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Rusça biliyor musun?",
+        "soundEn": "ROOS-cha bee-LEE-yor moo-soon",
+        "soundRu": "ру́с-ча би-ли́-йор му-сун",
+        "ipa": "/ˈɾus.t͡ʃa bi.ˈli.joɾ mu.sun/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/tr/phrases/rusca-biliyor-musunuz.also-1.mp3"
       }
     ],
     "categories": [

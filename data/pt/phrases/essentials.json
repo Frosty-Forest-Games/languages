@@ -242,6 +242,7 @@
   },
   {
     "id": "voce-fala-ingles",
+    "concept": "do-you-speak-english",
     "text": "Você fala inglês?",
     "en": "Do you speak English?",
     "ru": "Вы говорите по-английски?",
@@ -269,6 +270,16 @@
       }
     ],
     "context": "В Португалии {{você|во-сэ́|вы}} с незнакомыми лучше опустить: {{Fala inglês?|фа́-ла иⁿ-глэ́ш|говорите по-английски?}}.",
+    "alsoSaid": [
+      {
+        "text": "Fala inglês?",
+        "soundEn": "FAH-luh eeⁿ-GLAYS",
+        "soundRu": "фа́-ла иⁿ-глэ́йс",
+        "ipa": "/ˈfa.lɐ ĩ.ˈɡlejs/",
+        "note": "коротко, без {{você|во-сэ́|вы}}: так спрашивают чаще всего",
+        "audio": "audio/pt/phrases/voce-fala-ingles.also-1.mp3"
+      }
+    ],
     "categories": [
       "everyday"
     ],
@@ -306,6 +317,7 @@
   },
   {
     "id": "voce-fala-russo",
+    "concept": "do-you-speak-russian",
     "text": "Você fala russo?",
     "en": "Do you speak Russian?",
     "ru": "Вы говорите по-русски?",
@@ -330,6 +342,16 @@
         "soundRu": "ху́-су",
         "en": "Russian",
         "ru": "русский"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Fala russo?",
+        "soundEn": "FAH-luh HOO-soo",
+        "soundRu": "фа́-ла ху́-су",
+        "ipa": "/ˈfa.lɐ ˈhu.su/",
+        "note": "коротко, без {{você|во-сэ́|вы}}: так спрашивают чаще всего",
+        "audio": "audio/pt/phrases/voce-fala-russo.also-1.mp3"
       }
     ],
     "categories": [

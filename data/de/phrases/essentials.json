@@ -176,6 +176,7 @@
   },
   {
     "id": "sprechen-sie-englisch",
+    "concept": "do-you-speak-english",
     "text": "Sprechen Sie Englisch?",
     "en": "Do you speak English?",
     "ru": "Вы говорите по-английски?",
@@ -203,6 +204,16 @@
       }
     ],
     "context": "В вопросе глагол стоит первым.",
+    "alsoSaid": [
+      {
+        "text": "Sprichst du Englisch?",
+        "soundEn": "shprikhst doo ENG-lish",
+        "soundRu": "шприхьст дуу э́нг-лиш",
+        "ipa": "/ʃpʁɪçst duː ˈɛŋ.lɪʃ/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/de/phrases/sprechen-sie-englisch.also-1.mp3"
+      }
+    ],
     "categories": [
       "everyday"
     ],
@@ -215,6 +226,7 @@
   },
   {
     "id": "sprechen-sie-russisch",
+    "concept": "do-you-speak-russian",
     "text": "Sprechen Sie Russisch?",
     "en": "Do you speak Russian?",
     "ru": "Вы говорите по-русски?",
@@ -239,6 +251,16 @@
         "soundRu": "ру́-сиш",
         "en": "Russian",
         "ru": "русский"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Sprichst du Russisch?",
+        "soundEn": "shprikhst doo RU-sish",
+        "soundRu": "шприхьст дуу ру́-сиш",
+        "ipa": "/ʃpʁɪçst duː ˈʁʊ.sɪʃ/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/de/phrases/sprechen-sie-russisch.also-1.mp3"
       }
     ],
     "categories": [

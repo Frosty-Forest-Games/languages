@@ -138,13 +138,14 @@
   },
   {
     "id": "czy-mowi-pan-po-angielsku",
+    "concept": "do-you-speak-english",
     "text": "Czy mówi pan po angielsku?",
     "en": "Do you speak English? (to a man)",
     "ru": "Вы говорите по-английски? (мужчине)",
     "ipa": "/t͡ʂɨ ˈmuvi pan pɔ anˈɡjɛlsku/",
     "soundEn": "chih MOO-vee pahn poh ahn-GYEL-skoo",
     "soundRu": "чы му́-ви пан по ан-гье́л-ску",
-    "context": "Женщине: {{Czy mówi pani po angielsku?|чы му́-ви па́-ни по ан-гье́л-ску|вы говорите по-английски?}} Глагол — в третьем лице, как «говорит ли пан».",
+    "context": "Вежливо: глагол в третьем лице, дословно «говорит ли пан». {{czy|чы|ли (частица вопроса)}} в разговоре часто опускают.",
     "breakdown": [
       {
         "text": "czy",
@@ -171,6 +172,24 @@
         "ru": "по-английски"
       }
     ],
+    "alsoSaid": [
+      {
+        "text": "Czy mówi pani po angielsku?",
+        "soundEn": "chih MOO-vee PAH-nee poh ahn-GYEL-skoo",
+        "soundRu": "чы му́-ви па́-ни по ан-гье́л-ску",
+        "ipa": "/t͡ʂɨ ˈmuvi ˈpaɲi pɔ anˈɡjɛlsku/",
+        "note": "женщине (вежливо)",
+        "audio": "audio/pl/phrases/czy-mowi-pan-po-angielsku.also-1.mp3"
+      },
+      {
+        "text": "Mówisz po angielsku?",
+        "soundEn": "MOO-veesh poh ahn-GYEL-skoo",
+        "soundRu": "му́-виш по ан-гье́л-ску",
+        "ipa": "/ˈmuviʂ pɔ anˈɡjɛlsku/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/pl/phrases/czy-mowi-pan-po-angielsku.also-2.mp3"
+      }
+    ],
     "categories": [
       "everyday"
     ],
@@ -183,13 +202,14 @@
   },
   {
     "id": "czy-mowi-pani-po-rosyjsku",
+    "concept": "do-you-speak-russian",
     "text": "Czy mówi pani po rosyjsku?",
     "en": "Do you speak Russian? (to a woman)",
     "ru": "Вы говорите по-русски? (женщине)",
     "ipa": "/t͡ʂɨ ˈmuvi ˈpaɲi pɔ rɔˈsɨjsku/",
     "soundEn": "chih MOO-vee PAH-nee poh roh-SIY-skoo",
     "soundRu": "чы му́-ви па́-ни по ро-сы́й-ску",
-    "context": "Мужчине: {{Czy mówi pan po rosyjsku?|чы му́-ви пан по ро-сы́й-ску|вы говорите по-русски?}} Многие поляки старшего поколения учили русский в школе.",
+    "context": "Многие поляки старшего поколения учили русский в школе.",
     "breakdown": [
       {
         "text": "czy",
@@ -214,6 +234,24 @@
         "soundRu": "по ро-сы́й-ску",
         "en": "in Russian",
         "ru": "по-русски"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Czy mówi pan po rosyjsku?",
+        "soundEn": "chih MOO-vee pahn poh roh-SIY-skoo",
+        "soundRu": "чы му́-ви пан по ро-сы́й-ску",
+        "ipa": "/t͡ʂɨ ˈmuvi pan pɔ rɔˈsɨjsku/",
+        "note": "мужчине (вежливо)",
+        "audio": "audio/pl/phrases/czy-mowi-pani-po-rosyjsku.also-1.mp3"
+      },
+      {
+        "text": "Mówisz po rosyjsku?",
+        "soundEn": "MOO-veesh poh roh-SIY-skoo",
+        "soundRu": "му́-виш по ро-сы́й-ску",
+        "ipa": "/ˈmuviʂ pɔ rɔˈsɨjsku/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/pl/phrases/czy-mowi-pani-po-rosyjsku.also-2.mp3"
       }
     ],
     "categories": [

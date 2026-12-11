@@ -523,6 +523,13 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
   🇹🇷 Turkish (done), 🇩🇪 German (done), 🇵🇹 Portuguese (done), 🇳🇱 Dutch (done).
+- [x] **Fill-in, all languages (Dec 2026, `TASK-fill-all-languages.md`):** Step 0, the concept backbone
+  (§11). Two rules for every learning language: phrases name *that* language and country ("I don't
+  speak Polish", never "the language"), and "Do you speak English / Russian?" sit in Learn First with
+  casual "Also said" versions and audio (added to all 12). **🇵🇱 Polish Session A:** the verb tables
+  (Present, Past with man / woman forms, Future; the perfective partner in the notes), 29 verb cards
+  (20 new, 9 Learn First verbs converted) and the 📘 "How Polish verbs work" deck (6 cards), with audio.
+  Details: `02-polish.md` §6.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.

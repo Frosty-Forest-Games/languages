@@ -275,6 +275,7 @@
   },
   {
     "id": "spreekt-u-engels",
+    "concept": "do-you-speak-english",
     "text": "Spreekt u Engels?",
     "en": "Do you speak English?",
     "ru": "Вы говорите по-английски?",
@@ -302,6 +303,16 @@
       }
     ],
     "context": "В вопросе глагол стоит первым. По-английски в Нидерландах говорят почти все.",
+    "alsoSaid": [
+      {
+        "text": "Spreek je Engels?",
+        "soundEn": "sprayk yuh ENG-uhls",
+        "soundRu": "спрээк е э́нг-элс",
+        "ipa": "/ˈspreːk jə ˈɛŋ.əls/",
+        "note": "на «ты»: другу, ровеснику, молодым; в Нидерландах на «ты» говорят очень многие",
+        "audio": "audio/nl/phrases/spreekt-u-engels.also-1.mp3"
+      }
+    ],
     "categories": [
       "everyday"
     ],
@@ -317,6 +328,7 @@
   },
   {
     "id": "spreekt-u-russisch",
+    "concept": "do-you-speak-russian",
     "text": "Spreekt u Russisch?",
     "en": "Do you speak Russian?",
     "ru": "Вы говорите по-русски?",
@@ -344,6 +356,16 @@
       }
     ],
     "context": "{{-isch|ис|окончание прилагательных}} в конце читается «-ис».",
+    "alsoSaid": [
+      {
+        "text": "Spreek je Russisch?",
+        "soundEn": "sprayk yuh RU-sees",
+        "soundRu": "спрээк е рю́-сис",
+        "ipa": "/ˈspreːk jə ˈrʏ.sis/",
+        "note": "на «ты»: другу, ровеснику, молодым",
+        "audio": "audio/nl/phrases/spreekt-u-russisch.also-1.mp3"
+      }
+    ],
     "categories": [
       "everyday"
     ],

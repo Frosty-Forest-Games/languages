@@ -115,6 +115,15 @@ categories. These are **starting ideas only**; replace any that are wrong or out
 - Variant languages (Spanish, Portuguese, Dutch, Armenian): fill the main variant fully; add
   variant overrides only where they really differ. Don't duplicate cards.
 - No duplicates: one card can have several categories.
+- **Name the language and the country.** A phrase that names the language or the country names
+  *that* language or country in the card text: "I don't speak Polish", "I'm learning Polish",
+  "I really like Poland", never "the language" or "the country". The generic wording is only for
+  the hidden `concept` id (`i-really-like-the-country`). (Checked in every language, Dec 2026.)
+- **"Do you speak English?" and "Do you speak Russian?"** are phrases in every learning language
+  (all except English), in Learn First (`learnFirst.deck: "essentials"`), with the concepts
+  `do-you-speak-english` / `do-you-speak-russian`: the polite form as the card, and the casual
+  versions ("ты"-form, the short everyday question) under "Also said", with audio. (Added to every
+  language, Dec 2026.)
 
 ## 5. Audio
 At the end of each session, generate audio for the new cards (main form and "Also said" variants), following
@@ -128,6 +137,7 @@ concept count per category.
 `npm run missing-concepts -- --lang <code>` (master plan §11 "Concept backbone").
 
 **Then per language, 4 sessions:**
+**Done:** 🇵🇱 Polish Session A (Dec 2026).
 1. **Session A:** run `missing-concepts`, show the table (what the language has vs Georgian),
    then the **verb system** for this language (§3.2: config, tables) + ~20 verbs + the "How verbs work" deck
 2. **Session B:** categories, first half: Learn First check, Small talk, Shop / Supermarket, Restaurant

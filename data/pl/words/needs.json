@@ -1,13 +1,188 @@
 [
   {
     "id": "chce",
+    "concept": "minda",
+    "type": "verb",
     "text": "chcę",
+    "noun": {
+      "text": "chcieć",
+      "soundRu": "хчечь",
+      "soundEn": "khchech",
+      "en": "to want",
+      "ru": "хотеть"
+    },
+    "verbTag": "e-esz",
     "en": "I want",
     "ru": "Я хочу",
     "ipa": "/xt͡sɛ/",
     "soundEn": "khtseh",
     "soundRu": "хцэ",
     "context": "Прямо и немного резко. В кафе и магазине вежливее {{poproszę|по-про́-шэ|дайте, пожалуйста}} или {{chciałbym|хча́у̯-бым|я бы хотел}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "chcę",
+            "soundEn": "khtseh",
+            "soundRu": "хцэ",
+            "ipa": "/xt͡sɛ/",
+            "en": "I want",
+            "ru": "я хочу"
+          },
+          "2sg": {
+            "text": "chcesz",
+            "soundEn": "khtsesh",
+            "soundRu": "хцэш",
+            "ipa": "/xt͡sɛʂ/",
+            "en": "you want",
+            "ru": "ты хочешь"
+          },
+          "3sg": {
+            "text": "chce",
+            "soundEn": "khtseh",
+            "soundRu": "хцэ",
+            "ipa": "/xt͡sɛ/",
+            "en": "he/she wants",
+            "ru": "он/она хочет"
+          },
+          "1pl": {
+            "text": "chcemy",
+            "soundEn": "KHTSEH-mih",
+            "soundRu": "хцэ́-мы",
+            "ipa": "/ˈxt͡sɛmɨ/",
+            "en": "we want",
+            "ru": "мы хотим"
+          },
+          "2pl": {
+            "text": "chcecie",
+            "soundEn": "KHTSEH-cheh",
+            "soundRu": "хцэ́-че",
+            "ipa": "/ˈxt͡sɛt͡ɕɛ/",
+            "en": "you (all) want",
+            "ru": "вы хотите"
+          },
+          "3pl": {
+            "text": "chcą",
+            "soundEn": "khtson",
+            "soundRu": "хцон",
+            "ipa": "/xt͡sɔ̃/",
+            "en": "they want",
+            "ru": "они хотят"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "chciałem / chciałam",
+            "soundEn": "KHCHAH-wem / KHCHAH-wahm",
+            "soundRu": "хча́-у̯эм / хча́-у̯ам",
+            "ipa": "/ˈxt͡ɕawɛm ‖ ˈxt͡ɕawam/",
+            "en": "I wanted",
+            "ru": "я хотел / хотела",
+            "say": "chciałem, chciałam"
+          },
+          "2sg": {
+            "text": "chciałeś / chciałaś",
+            "soundEn": "KHCHAH-wesh / KHCHAH-wahsh",
+            "soundRu": "хча́-у̯эсь / хча́-у̯ась",
+            "ipa": "/ˈxt͡ɕawɛɕ ‖ ˈxt͡ɕawaɕ/",
+            "en": "you wanted",
+            "ru": "ты хотел / хотела",
+            "say": "chciałeś, chciałaś"
+          },
+          "3sg": {
+            "text": "chciał / chciała",
+            "soundEn": "khchahw / KHCHAH-wah",
+            "soundRu": "хчау̯ / хча́-у̯а",
+            "ipa": "/xt͡ɕaw ‖ ˈxt͡ɕawa/",
+            "en": "he/she wanted",
+            "ru": "он хотел / она хотела",
+            "say": "chciał, chciała"
+          },
+          "1pl": {
+            "text": "chcieliśmy / chciałyśmy",
+            "soundEn": "KHCHEH-leesh-mih / KHCHAH-wish-mih",
+            "soundRu": "хче́-лись-мы / хча́-у̯ысь-мы",
+            "ipa": "/ˈxt͡ɕɛliɕmɨ ‖ ˈxt͡ɕawɨɕmɨ/",
+            "en": "we wanted",
+            "ru": "мы хотели",
+            "say": "chcieliśmy, chciałyśmy"
+          },
+          "2pl": {
+            "text": "chcieliście / chciałyście",
+            "soundEn": "KHCHEH-leesh-cheh / KHCHAH-wish-cheh",
+            "soundRu": "хче́-лись-че / хча́-у̯ысь-че",
+            "ipa": "/ˈxt͡ɕɛliɕt͡ɕɛ ‖ ˈxt͡ɕawɨɕt͡ɕɛ/",
+            "en": "you (all) wanted",
+            "ru": "вы хотели",
+            "say": "chcieliście, chciałyście"
+          },
+          "3pl": {
+            "text": "chcieli / chciały",
+            "soundEn": "KHCHEH-lee / KHCHAH-wih",
+            "soundRu": "хче́-ли / хча́-у̯ы",
+            "ipa": "/ˈxt͡ɕɛli ‖ ˈxt͡ɕawɨ/",
+            "en": "they wanted",
+            "ru": "они хотели",
+            "say": "chcieli, chciały"
+          }
+        },
+        "note": "{{chciałem|хча́-у̯эм|я хотел}} — говорит мужчина, {{chciałam|хча́-у̯ам|я хотела}} — женщина."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "będę chcieć",
+            "soundEn": "BEN-deh khchech",
+            "soundRu": "бэ́н-дэ хчечь",
+            "ipa": "/ˈbɛndɛ xt͡ɕɛt͡ɕ/",
+            "en": "I will want",
+            "ru": "я буду хотеть"
+          },
+          "2sg": {
+            "text": "będziesz chcieć",
+            "soundEn": "BEN-jesh khchech",
+            "soundRu": "бэ́н-джеш хчечь",
+            "ipa": "/ˈbɛɲd͡ʑɛʂ xt͡ɕɛt͡ɕ/",
+            "en": "you will want",
+            "ru": "ты будешь хотеть"
+          },
+          "3sg": {
+            "text": "będzie chcieć",
+            "soundEn": "BEN-jeh khchech",
+            "soundRu": "бэ́н-дже хчечь",
+            "ipa": "/ˈbɛɲd͡ʑɛ xt͡ɕɛt͡ɕ/",
+            "en": "he/she will want",
+            "ru": "он/она будет хотеть"
+          },
+          "1pl": {
+            "text": "będziemy chcieć",
+            "soundEn": "ben-JEH-mih khchech",
+            "soundRu": "бэн-дже́-мы хчечь",
+            "ipa": "/bɛɲˈd͡ʑɛmɨ xt͡ɕɛt͡ɕ/",
+            "en": "we will want",
+            "ru": "мы будем хотеть"
+          },
+          "2pl": {
+            "text": "będziecie chcieć",
+            "soundEn": "ben-JEH-cheh khchech",
+            "soundRu": "бэн-дже́-че хчечь",
+            "ipa": "/bɛɲˈd͡ʑɛt͡ɕɛ xt͡ɕɛt͡ɕ/",
+            "en": "you (all) will want",
+            "ru": "вы будете хотеть"
+          },
+          "3pl": {
+            "text": "będą chcieć",
+            "soundEn": "BEN-don khchech",
+            "soundRu": "бэ́н-дон хчечь",
+            "ipa": "/ˈbɛndɔ̃ xt͡ɕɛt͡ɕ/",
+            "en": "they will want",
+            "ru": "они будут хотеть"
+          }
+        }
+      }
+    },
     "categories": [
       "verbs"
     ],
@@ -16,7 +191,8 @@
       "order": 2
     },
     "audio": "audio/pl/words/chce.mp3",
-    "verified": false
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Ударение в прошедшем «мы / вы» ({{byliśmy|бы́-лись-мы|мы были}}, {{byliście|бы́-лись-че|вы были}}) поставлено по норме, на третий слог с конца; в разговоре его часто ставят на предпоследний."
   },
   {
     "id": "poprosze",
@@ -59,13 +235,188 @@
   },
   {
     "id": "mam",
+    "concept": "makvs",
+    "type": "verb",
     "text": "mam",
+    "noun": {
+      "text": "mieć",
+      "soundRu": "мьечь",
+      "soundEn": "myech",
+      "en": "to have",
+      "ru": "иметь"
+    },
+    "verbTag": "m-sz",
     "en": "I have",
     "ru": "У меня есть",
     "ipa": "/mam/",
     "soundEn": "mahm",
     "soundRu": "мам",
-    "context": "{{Nie mam|нье мам|у меня нет}}. {{Mam pytanie|мам пы-та́-нье|у меня вопрос}}.",
+    "context": "{{Nie mam|нье мам|у меня нет}}. {{Mam pytanie|мам пы-та́-нье|у меня вопрос}}. По-польски не «у меня есть», а «я имею».",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "mam",
+            "soundEn": "mahm",
+            "soundRu": "мам",
+            "ipa": "/mam/",
+            "en": "I have",
+            "ru": "у меня есть"
+          },
+          "2sg": {
+            "text": "masz",
+            "soundEn": "mahsh",
+            "soundRu": "маш",
+            "ipa": "/maʂ/",
+            "en": "you have",
+            "ru": "у тебя есть"
+          },
+          "3sg": {
+            "text": "ma",
+            "soundEn": "mah",
+            "soundRu": "ма",
+            "ipa": "/ma/",
+            "en": "he/she has",
+            "ru": "у него/неё есть"
+          },
+          "1pl": {
+            "text": "mamy",
+            "soundEn": "MAH-mih",
+            "soundRu": "ма́-мы",
+            "ipa": "/ˈmamɨ/",
+            "en": "we have",
+            "ru": "у нас есть"
+          },
+          "2pl": {
+            "text": "macie",
+            "soundEn": "MAH-cheh",
+            "soundRu": "ма́-че",
+            "ipa": "/ˈmat͡ɕɛ/",
+            "en": "you (all) have",
+            "ru": "у вас есть"
+          },
+          "3pl": {
+            "text": "mają",
+            "soundEn": "MAH-yon",
+            "soundRu": "ма́-йон",
+            "ipa": "/ˈmajɔ̃/",
+            "en": "they have",
+            "ru": "у них есть"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "miałem / miałam",
+            "soundEn": "MYAH-wem / MYAH-wahm",
+            "soundRu": "мья́-у̯эм / мья́-у̯ам",
+            "ipa": "/ˈmjawɛm ‖ ˈmjawam/",
+            "en": "I had",
+            "ru": "у меня был(о)",
+            "say": "miałem, miałam"
+          },
+          "2sg": {
+            "text": "miałeś / miałaś",
+            "soundEn": "MYAH-wesh / MYAH-wahsh",
+            "soundRu": "мья́-у̯эсь / мья́-у̯ась",
+            "ipa": "/ˈmjawɛɕ ‖ ˈmjawaɕ/",
+            "en": "you had",
+            "ru": "у тебя был(о)",
+            "say": "miałeś, miałaś"
+          },
+          "3sg": {
+            "text": "miał / miała",
+            "soundEn": "myahw / MYAH-wah",
+            "soundRu": "мьяу̯ / мья́-у̯а",
+            "ipa": "/mjaw ‖ ˈmjawa/",
+            "en": "he/she had",
+            "ru": "у него / у неё был(о)",
+            "say": "miał, miała"
+          },
+          "1pl": {
+            "text": "mieliśmy / miałyśmy",
+            "soundEn": "MYEH-leesh-mih / MYAH-wish-mih",
+            "soundRu": "мье́-лись-мы / мья́-у̯ысь-мы",
+            "ipa": "/ˈmjɛliɕmɨ ‖ ˈmjawɨɕmɨ/",
+            "en": "we had",
+            "ru": "у нас был(о)",
+            "say": "mieliśmy, miałyśmy"
+          },
+          "2pl": {
+            "text": "mieliście / miałyście",
+            "soundEn": "MYEH-leesh-cheh / MYAH-wish-cheh",
+            "soundRu": "мье́-лись-че / мья́-у̯ысь-че",
+            "ipa": "/ˈmjɛliɕt͡ɕɛ ‖ ˈmjawɨɕt͡ɕɛ/",
+            "en": "you (all) had",
+            "ru": "у вас был(о)",
+            "say": "mieliście, miałyście"
+          },
+          "3pl": {
+            "text": "mieli / miały",
+            "soundEn": "MYEH-lee / MYAH-wih",
+            "soundRu": "мье́-ли / мья́-у̯ы",
+            "ipa": "/ˈmjɛli ‖ ˈmjawɨ/",
+            "en": "they had",
+            "ru": "у них был(о)",
+            "say": "mieli, miały"
+          }
+        },
+        "note": "{{miałem|мья́-у̯эм|у меня было}} — говорит мужчина, {{miałam|мья́-у̯ам|у меня было}} — женщина."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "będę mieć",
+            "soundEn": "BEN-deh myech",
+            "soundRu": "бэ́н-дэ мьечь",
+            "ipa": "/ˈbɛndɛ mjɛt͡ɕ/",
+            "en": "I will have",
+            "ru": "у меня будет"
+          },
+          "2sg": {
+            "text": "będziesz mieć",
+            "soundEn": "BEN-jesh myech",
+            "soundRu": "бэ́н-джеш мьечь",
+            "ipa": "/ˈbɛɲd͡ʑɛʂ mjɛt͡ɕ/",
+            "en": "you will have",
+            "ru": "у тебя будет"
+          },
+          "3sg": {
+            "text": "będzie mieć",
+            "soundEn": "BEN-jeh myech",
+            "soundRu": "бэ́н-дже мьечь",
+            "ipa": "/ˈbɛɲd͡ʑɛ mjɛt͡ɕ/",
+            "en": "he/she will have",
+            "ru": "у него/неё будет"
+          },
+          "1pl": {
+            "text": "będziemy mieć",
+            "soundEn": "ben-JEH-mih myech",
+            "soundRu": "бэн-дже́-мы мьечь",
+            "ipa": "/bɛɲˈd͡ʑɛmɨ mjɛt͡ɕ/",
+            "en": "we will have",
+            "ru": "у нас будет"
+          },
+          "2pl": {
+            "text": "będziecie mieć",
+            "soundEn": "ben-JEH-cheh myech",
+            "soundRu": "бэн-дже́-че мьечь",
+            "ipa": "/bɛɲˈd͡ʑɛt͡ɕɛ mjɛt͡ɕ/",
+            "en": "you (all) will have",
+            "ru": "у вас будет"
+          },
+          "3pl": {
+            "text": "będą mieć",
+            "soundEn": "BEN-don myech",
+            "soundRu": "бэ́н-дон мьечь",
+            "ipa": "/ˈbɛndɔ̃ mjɛt͡ɕ/",
+            "en": "they will have",
+            "ru": "у них будет"
+          }
+        }
+      }
+    },
     "categories": [
       "verbs"
     ],
@@ -74,17 +425,193 @@
       "order": 5
     },
     "audio": "audio/pl/words/mam.mp3",
-    "verified": false
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Ударение в прошедшем «мы / вы» ({{byliśmy|бы́-лись-мы|мы были}}, {{byliście|бы́-лись-че|вы были}}) поставлено по норме, на третий слог с конца; в разговоре его часто ставят на предпоследний."
   },
   {
     "id": "potrzebuje",
+    "concept": "mchirdeba",
+    "type": "verb",
     "text": "potrzebuję",
+    "noun": {
+      "text": "potrzebować",
+      "soundRu": "по-тшэ-бо́-вачь",
+      "soundEn": "poh-tsheh-BOH-vahch",
+      "en": "to need",
+      "ru": "нуждаться"
+    },
+    "verbTag": "e-esz",
     "en": "I need",
     "ru": "Мне нужно",
     "ipa": "/pɔtʂɛˈbujɛ/",
     "soundEn": "poh-tsheh-BOO-yeh",
     "soundRu": "по-тшэ-бу́-е",
     "context": "{{Potrzebuję lekarza|по-тшэ-бу́-е ле-ка́-жа|мне нужен врач}}. {{trz|тш}}: {{rz|ж}} после {{t|т}} — «ш».",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "potrzebuję",
+            "soundEn": "poh-tsheh-BOO-yeh",
+            "soundRu": "по-тшэ-бу́-е",
+            "ipa": "/pɔtʂɛˈbujɛ/",
+            "en": "I need",
+            "ru": "мне нужно"
+          },
+          "2sg": {
+            "text": "potrzebujesz",
+            "soundEn": "poh-tsheh-BOO-yehsh",
+            "soundRu": "по-тшэ-бу́-еш",
+            "ipa": "/pɔtʂɛˈbujɛʂ/",
+            "en": "you need",
+            "ru": "тебе нужно"
+          },
+          "3sg": {
+            "text": "potrzebuje",
+            "soundEn": "poh-tsheh-BOO-yeh",
+            "soundRu": "по-тшэ-бу́-е",
+            "ipa": "/pɔtʂɛˈbujɛ/",
+            "en": "he/she needs",
+            "ru": "ему/ей нужно"
+          },
+          "1pl": {
+            "text": "potrzebujemy",
+            "soundEn": "poh-tsheh-boo-YEH-mih",
+            "soundRu": "по-тшэ-бу-е́-мы",
+            "ipa": "/pɔtʂɛbuˈjɛmɨ/",
+            "en": "we need",
+            "ru": "нам нужно"
+          },
+          "2pl": {
+            "text": "potrzebujecie",
+            "soundEn": "poh-tsheh-boo-YEH-cheh",
+            "soundRu": "по-тшэ-бу-е́-че",
+            "ipa": "/pɔtʂɛbuˈjɛt͡ɕɛ/",
+            "en": "you (all) need",
+            "ru": "вам нужно"
+          },
+          "3pl": {
+            "text": "potrzebują",
+            "soundEn": "poh-tsheh-BOO-yon",
+            "soundRu": "по-тшэ-бу́-йон",
+            "ipa": "/pɔtʂɛˈbujɔ̃/",
+            "en": "they need",
+            "ru": "им нужно"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "potrzebowałem / potrzebowałam",
+            "soundEn": "poh-tsheh-boh-VAH-wem / poh-tsheh-boh-VAH-wahm",
+            "soundRu": "по-тшэ-бо-ва́-у̯эм / по-тшэ-бо-ва́-у̯ам",
+            "ipa": "/pɔtʂɛbɔˈvawɛm ‖ pɔtʂɛbɔˈvawam/",
+            "en": "I needed",
+            "ru": "мне было нужно",
+            "say": "potrzebowałem, potrzebowałam"
+          },
+          "2sg": {
+            "text": "potrzebowałeś / potrzebowałaś",
+            "soundEn": "poh-tsheh-boh-VAH-wesh / poh-tsheh-boh-VAH-wahsh",
+            "soundRu": "по-тшэ-бо-ва́-у̯эсь / по-тшэ-бо-ва́-у̯ась",
+            "ipa": "/pɔtʂɛbɔˈvawɛɕ ‖ pɔtʂɛbɔˈvawaɕ/",
+            "en": "you needed",
+            "ru": "тебе было нужно",
+            "say": "potrzebowałeś, potrzebowałaś"
+          },
+          "3sg": {
+            "text": "potrzebował / potrzebowała",
+            "soundEn": "poh-tsheh-BOH-vahw / poh-tsheh-boh-VAH-wah",
+            "soundRu": "по-тшэ-бо́-вау̯ / по-тшэ-бо-ва́-у̯а",
+            "ipa": "/pɔtʂɛˈbɔvaw ‖ pɔtʂɛbɔˈvawa/",
+            "en": "he/she needed",
+            "ru": "ему / ей было нужно",
+            "say": "potrzebował, potrzebowała"
+          },
+          "1pl": {
+            "text": "potrzebowaliśmy / potrzebowałyśmy",
+            "soundEn": "poh-tsheh-boh-VAH-leesh-mih / poh-tsheh-boh-VAH-wish-mih",
+            "soundRu": "по-тшэ-бо-ва́-лись-мы / по-тшэ-бо-ва́-у̯ысь-мы",
+            "ipa": "/pɔtʂɛbɔˈvaliɕmɨ ‖ pɔtʂɛbɔˈvawɨɕmɨ/",
+            "en": "we needed",
+            "ru": "нам было нужно",
+            "say": "potrzebowaliśmy, potrzebowałyśmy"
+          },
+          "2pl": {
+            "text": "potrzebowaliście / potrzebowałyście",
+            "soundEn": "poh-tsheh-boh-VAH-leesh-cheh / poh-tsheh-boh-VAH-wish-cheh",
+            "soundRu": "по-тшэ-бо-ва́-лись-че / по-тшэ-бо-ва́-у̯ысь-че",
+            "ipa": "/pɔtʂɛbɔˈvaliɕt͡ɕɛ ‖ pɔtʂɛbɔˈvawɨɕt͡ɕɛ/",
+            "en": "you (all) needed",
+            "ru": "вам было нужно",
+            "say": "potrzebowaliście, potrzebowałyście"
+          },
+          "3pl": {
+            "text": "potrzebowali / potrzebowały",
+            "soundEn": "poh-tsheh-boh-VAH-lee / poh-tsheh-boh-VAH-wih",
+            "soundRu": "по-тшэ-бо-ва́-ли / по-тшэ-бо-ва́-у̯ы",
+            "ipa": "/pɔtʂɛbɔˈvali ‖ pɔtʂɛbɔˈvawɨ/",
+            "en": "they needed",
+            "ru": "им было нужно",
+            "say": "potrzebowali, potrzebowały"
+          }
+        },
+        "note": "{{potrzebowałem|по-тшэ-бо-ва́-у̯эм|мне было нужно}} — говорит мужчина, {{potrzebowałam|по-тшэ-бо-ва́-у̯ам|мне было нужно}} — женщина."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "będę potrzebować",
+            "soundEn": "BEN-deh poh-tsheh-BOH-vahch",
+            "soundRu": "бэ́н-дэ по-тшэ-бо́-вачь",
+            "ipa": "/ˈbɛndɛ pɔtʂɛˈbɔvat͡ɕ/",
+            "en": "I will need",
+            "ru": "мне будет нужно"
+          },
+          "2sg": {
+            "text": "będziesz potrzebować",
+            "soundEn": "BEN-jesh poh-tsheh-BOH-vahch",
+            "soundRu": "бэ́н-джеш по-тшэ-бо́-вачь",
+            "ipa": "/ˈbɛɲd͡ʑɛʂ pɔtʂɛˈbɔvat͡ɕ/",
+            "en": "you will need",
+            "ru": "тебе будет нужно"
+          },
+          "3sg": {
+            "text": "będzie potrzebować",
+            "soundEn": "BEN-jeh poh-tsheh-BOH-vahch",
+            "soundRu": "бэ́н-дже по-тшэ-бо́-вачь",
+            "ipa": "/ˈbɛɲd͡ʑɛ pɔtʂɛˈbɔvat͡ɕ/",
+            "en": "he/she will need",
+            "ru": "ему/ей будет нужно"
+          },
+          "1pl": {
+            "text": "będziemy potrzebować",
+            "soundEn": "ben-JEH-mih poh-tsheh-BOH-vahch",
+            "soundRu": "бэн-дже́-мы по-тшэ-бо́-вачь",
+            "ipa": "/bɛɲˈd͡ʑɛmɨ pɔtʂɛˈbɔvat͡ɕ/",
+            "en": "we will need",
+            "ru": "нам будет нужно"
+          },
+          "2pl": {
+            "text": "będziecie potrzebować",
+            "soundEn": "ben-JEH-cheh poh-tsheh-BOH-vahch",
+            "soundRu": "бэн-дже́-че по-тшэ-бо́-вачь",
+            "ipa": "/bɛɲˈd͡ʑɛt͡ɕɛ pɔtʂɛˈbɔvat͡ɕ/",
+            "en": "you (all) will need",
+            "ru": "вам будет нужно"
+          },
+          "3pl": {
+            "text": "będą potrzebować",
+            "soundEn": "BEN-don poh-tsheh-BOH-vahch",
+            "soundRu": "бэ́н-дон по-тшэ-бо́-вачь",
+            "ipa": "/ˈbɛndɔ̃ pɔtʂɛˈbɔvat͡ɕ/",
+            "en": "they will need",
+            "ru": "им будет нужно"
+          }
+        }
+      }
+    },
     "categories": [
       "verbs"
     ],
@@ -93,17 +620,194 @@
       "order": 6
     },
     "audio": "audio/pl/words/potrzebuje.mp3",
-    "verified": false
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Ударение в прошедшем «мы / вы» ({{byliśmy|бы́-лись-мы|мы были}}, {{byliście|бы́-лись-че|вы были}}) поставлено по норме, на третий слог с конца; в разговоре его часто ставят на предпоследний."
   },
   {
     "id": "rozumiem",
+    "concept": "mesmis",
+    "type": "verb",
     "text": "rozumiem",
+    "noun": {
+      "text": "rozumieć",
+      "soundRu": "ро-зу́-мьечь",
+      "soundEn": "roh-ZOO-myech",
+      "en": "to understand",
+      "ru": "понимать"
+    },
+    "verbTag": "m-sz",
     "en": "I understand",
     "ru": "Я понимаю",
     "ipa": "/rɔˈzumjɛm/",
     "soundEn": "roh-ZOO-myem",
     "soundRu": "ро-зу́-мьем",
-    "context": "{{Nie rozumiem|нье ро-зу́-мьем|я не понимаю}} — одна из самых нужных фраз.",
+    "context": "{{Nie rozumiem|нье ро-зу́-мьем|я не понимаю}} — одна из самых нужных фраз. {{Rozumiesz?|ро-зу́-мьеш|понимаешь?}}",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "rozumiem",
+            "soundEn": "roh-ZOO-myem",
+            "soundRu": "ро-зу́-мьем",
+            "ipa": "/rɔˈzumjɛm/",
+            "en": "I understand",
+            "ru": "я понимаю"
+          },
+          "2sg": {
+            "text": "rozumiesz",
+            "soundEn": "roh-ZOO-myesh",
+            "soundRu": "ро-зу́-мьеш",
+            "ipa": "/rɔˈzumjɛʂ/",
+            "en": "you understand",
+            "ru": "ты понимаешь"
+          },
+          "3sg": {
+            "text": "rozumie",
+            "soundEn": "roh-ZOO-myeh",
+            "soundRu": "ро-зу́-мье",
+            "ipa": "/rɔˈzumjɛ/",
+            "en": "he/she understands",
+            "ru": "он/она понимает"
+          },
+          "1pl": {
+            "text": "rozumiemy",
+            "soundEn": "roh-zoo-MYEH-mih",
+            "soundRu": "ро-зу-мье́-мы",
+            "ipa": "/rɔzuˈmjɛmɨ/",
+            "en": "we understand",
+            "ru": "мы понимаем"
+          },
+          "2pl": {
+            "text": "rozumiecie",
+            "soundEn": "roh-zoo-MYEH-cheh",
+            "soundRu": "ро-зу-мье́-че",
+            "ipa": "/rɔzuˈmjɛt͡ɕɛ/",
+            "en": "you (all) understand",
+            "ru": "вы понимаете"
+          },
+          "3pl": {
+            "text": "rozumieją",
+            "soundEn": "roh-zoo-MYEH-yon",
+            "soundRu": "ро-зу-мье́-йон",
+            "ipa": "/rɔzuˈmjɛjɔ̃/",
+            "en": "they understand",
+            "ru": "они понимают"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "rozumiałem / rozumiałam",
+            "soundEn": "roh-zoo-MYAH-wem / roh-zoo-MYAH-wahm",
+            "soundRu": "ро-зу-мья́-у̯эм / ро-зу-мья́-у̯ам",
+            "ipa": "/rɔzuˈmjawɛm ‖ rɔzuˈmjawam/",
+            "en": "I understood",
+            "ru": "я понимал / понимала",
+            "say": "rozumiałem, rozumiałam"
+          },
+          "2sg": {
+            "text": "rozumiałeś / rozumiałaś",
+            "soundEn": "roh-zoo-MYAH-wesh / roh-zoo-MYAH-wahsh",
+            "soundRu": "ро-зу-мья́-у̯эсь / ро-зу-мья́-у̯ась",
+            "ipa": "/rɔzuˈmjawɛɕ ‖ rɔzuˈmjawaɕ/",
+            "en": "you understood",
+            "ru": "ты понимал / понимала",
+            "say": "rozumiałeś, rozumiałaś"
+          },
+          "3sg": {
+            "text": "rozumiał / rozumiała",
+            "soundEn": "roh-ZOO-myahw / roh-zoo-MYAH-wah",
+            "soundRu": "ро-зу́-мьяу̯ / ро-зу-мья́-у̯а",
+            "ipa": "/rɔˈzumjaw ‖ rɔzuˈmjawa/",
+            "en": "he/she understood",
+            "ru": "он понимал / она понимала",
+            "say": "rozumiał, rozumiała"
+          },
+          "1pl": {
+            "text": "rozumieliśmy / rozumiałyśmy",
+            "soundEn": "roh-zoo-MYEH-leesh-mih / roh-zoo-MYAH-wish-mih",
+            "soundRu": "ро-зу-мье́-лись-мы / ро-зу-мья́-у̯ысь-мы",
+            "ipa": "/rɔzuˈmjɛliɕmɨ ‖ rɔzuˈmjawɨɕmɨ/",
+            "en": "we understood",
+            "ru": "мы понимали",
+            "say": "rozumieliśmy, rozumiałyśmy"
+          },
+          "2pl": {
+            "text": "rozumieliście / rozumiałyście",
+            "soundEn": "roh-zoo-MYEH-leesh-cheh / roh-zoo-MYAH-wish-cheh",
+            "soundRu": "ро-зу-мье́-лись-че / ро-зу-мья́-у̯ысь-че",
+            "ipa": "/rɔzuˈmjɛliɕt͡ɕɛ ‖ rɔzuˈmjawɨɕt͡ɕɛ/",
+            "en": "you (all) understood",
+            "ru": "вы понимали",
+            "say": "rozumieliście, rozumiałyście"
+          },
+          "3pl": {
+            "text": "rozumieli / rozumiały",
+            "soundEn": "roh-zoo-MYEH-lee / roh-zoo-MYAH-wih",
+            "soundRu": "ро-зу-мье́-ли / ро-зу-мья́-у̯ы",
+            "ipa": "/rɔzuˈmjɛli ‖ rɔzuˈmjawɨ/",
+            "en": "they understood",
+            "ru": "они понимали",
+            "say": "rozumieli, rozumiały"
+          }
+        },
+        "note": "{{rozumiałem|ро-зу-мья́-у̯эм|я понимал}} — говорит мужчина, {{rozumiałam|ро-зу-мья́-у̯ам|я понимала}} — женщина. Понял (один раз, до конца): {{zrozumiałem / zrozumiałam|зро-зу-мья́-у̯эм / зро-зу-мья́-у̯ам|я понял / поняла}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "będę rozumieć",
+            "soundEn": "BEN-deh roh-ZOO-myech",
+            "soundRu": "бэ́н-дэ ро-зу́-мьечь",
+            "ipa": "/ˈbɛndɛ rɔˈzumjɛt͡ɕ/",
+            "en": "I will understand",
+            "ru": "я буду понимать"
+          },
+          "2sg": {
+            "text": "będziesz rozumieć",
+            "soundEn": "BEN-jesh roh-ZOO-myech",
+            "soundRu": "бэ́н-джеш ро-зу́-мьечь",
+            "ipa": "/ˈbɛɲd͡ʑɛʂ rɔˈzumjɛt͡ɕ/",
+            "en": "you will understand",
+            "ru": "ты будешь понимать"
+          },
+          "3sg": {
+            "text": "będzie rozumieć",
+            "soundEn": "BEN-jeh roh-ZOO-myech",
+            "soundRu": "бэ́н-дже ро-зу́-мьечь",
+            "ipa": "/ˈbɛɲd͡ʑɛ rɔˈzumjɛt͡ɕ/",
+            "en": "he/she will understand",
+            "ru": "он/она будет понимать"
+          },
+          "1pl": {
+            "text": "będziemy rozumieć",
+            "soundEn": "ben-JEH-mih roh-ZOO-myech",
+            "soundRu": "бэн-дже́-мы ро-зу́-мьечь",
+            "ipa": "/bɛɲˈd͡ʑɛmɨ rɔˈzumjɛt͡ɕ/",
+            "en": "we will understand",
+            "ru": "мы будем понимать"
+          },
+          "2pl": {
+            "text": "będziecie rozumieć",
+            "soundEn": "ben-JEH-cheh roh-ZOO-myech",
+            "soundRu": "бэн-дже́-че ро-зу́-мьечь",
+            "ipa": "/bɛɲˈd͡ʑɛt͡ɕɛ rɔˈzumjɛt͡ɕ/",
+            "en": "you (all) will understand",
+            "ru": "вы будете понимать"
+          },
+          "3pl": {
+            "text": "będą rozumieć",
+            "soundEn": "BEN-don roh-ZOO-myech",
+            "soundRu": "бэ́н-дон ро-зу́-мьечь",
+            "ipa": "/ˈbɛndɔ̃ rɔˈzumjɛt͡ɕ/",
+            "en": "they will understand",
+            "ru": "они будут понимать"
+          }
+        },
+        "note": "«Пойму» (один раз, до конца) — одним словом, от пары {{zrozumieć|зро-зу́-мьечь|понять}}: {{zrozumiem|зро-зу́-мьем|я пойму}}."
+      }
+    },
     "categories": [
       "verbs"
     ],
@@ -112,17 +816,194 @@
       "order": 7
     },
     "audio": "audio/pl/words/rozumiem.mp3",
-    "verified": false
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Ударение в прошедшем «мы / вы» ({{byliśmy|бы́-лись-мы|мы были}}, {{byliście|бы́-лись-че|вы были}}) поставлено по норме, на третий слог с конца; в разговоре его часто ставят на предпоследний."
   },
   {
     "id": "mowie",
+    "concept": "vlaparakob",
+    "type": "verb",
     "text": "mówię",
+    "noun": {
+      "text": "mówić",
+      "soundRu": "му́-вичь",
+      "soundEn": "MOO-veech",
+      "en": "to speak, say",
+      "ru": "говорить"
+    },
+    "verbTag": "e-isz",
     "en": "I speak",
     "ru": "Я говорю",
     "ipa": "/ˈmuvjɛ/",
     "soundEn": "MOO-vyeh",
     "soundRu": "му́-вье",
-    "context": "{{Mówię po rosyjsku|му́-вье по ро-сы́й-ску|я говорю по-русски}}. {{Nie mówię po polsku|нье му́-вье по по́л-ску|я не говорю по-польски}}.",
+    "context": "{{Mówię po rosyjsku|му́-вье по ро-сы́й-ску|я говорю по-русски}}. {{Nie mówię po polsku|нье му́-вье по по́л-ску|я не говорю по-польски}}. Это и «говорить», и «сказать» по смыслу; «сказал» — {{powiedziałem|по-вье-джа́-у̯эм|я сказал}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "mówię",
+            "soundEn": "MOO-vyeh",
+            "soundRu": "му́-вье",
+            "ipa": "/ˈmuvjɛ/",
+            "en": "I speak",
+            "ru": "я говорю"
+          },
+          "2sg": {
+            "text": "mówisz",
+            "soundEn": "MOO-veesh",
+            "soundRu": "му́-виш",
+            "ipa": "/ˈmuviʂ/",
+            "en": "you speak",
+            "ru": "ты говоришь"
+          },
+          "3sg": {
+            "text": "mówi",
+            "soundEn": "MOO-vee",
+            "soundRu": "му́-ви",
+            "ipa": "/ˈmuvi/",
+            "en": "he/she speaks",
+            "ru": "он/она говорит"
+          },
+          "1pl": {
+            "text": "mówimy",
+            "soundEn": "moo-VEE-mih",
+            "soundRu": "му-ви́-мы",
+            "ipa": "/muˈvimɨ/",
+            "en": "we speak",
+            "ru": "мы говорим"
+          },
+          "2pl": {
+            "text": "mówicie",
+            "soundEn": "moo-VEE-cheh",
+            "soundRu": "му-ви́-че",
+            "ipa": "/muˈvit͡ɕɛ/",
+            "en": "you (all) speak",
+            "ru": "вы говорите"
+          },
+          "3pl": {
+            "text": "mówią",
+            "soundEn": "MOO-vyon",
+            "soundRu": "му́-вьон",
+            "ipa": "/ˈmuvjɔ̃/",
+            "en": "they speak",
+            "ru": "они говорят"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "mówiłem / mówiłam",
+            "soundEn": "moo-VEE-wem / moo-VEE-wahm",
+            "soundRu": "му-ви́-у̯эм / му-ви́-у̯ам",
+            "ipa": "/muˈviwɛm ‖ muˈviwam/",
+            "en": "I spoke",
+            "ru": "я говорил / говорила",
+            "say": "mówiłem, mówiłam"
+          },
+          "2sg": {
+            "text": "mówiłeś / mówiłaś",
+            "soundEn": "moo-VEE-wesh / moo-VEE-wahsh",
+            "soundRu": "му-ви́-у̯эсь / му-ви́-у̯ась",
+            "ipa": "/muˈviwɛɕ ‖ muˈviwaɕ/",
+            "en": "you spoke",
+            "ru": "ты говорил / говорила",
+            "say": "mówiłeś, mówiłaś"
+          },
+          "3sg": {
+            "text": "mówił / mówiła",
+            "soundEn": "MOO-veew / moo-VEE-wah",
+            "soundRu": "му́-виу̯ / му-ви́-у̯а",
+            "ipa": "/ˈmuviw ‖ muˈviwa/",
+            "en": "he/she spoke",
+            "ru": "он говорил / она говорила",
+            "say": "mówił, mówiła"
+          },
+          "1pl": {
+            "text": "mówiliśmy / mówiłyśmy",
+            "soundEn": "moo-VEE-leesh-mih / moo-VEE-wish-mih",
+            "soundRu": "му-ви́-лись-мы / му-ви́-у̯ысь-мы",
+            "ipa": "/muˈviliɕmɨ ‖ muˈviwɨɕmɨ/",
+            "en": "we spoke",
+            "ru": "мы говорили",
+            "say": "mówiliśmy, mówiłyśmy"
+          },
+          "2pl": {
+            "text": "mówiliście / mówiłyście",
+            "soundEn": "moo-VEE-leesh-cheh / moo-VEE-wish-cheh",
+            "soundRu": "му-ви́-лись-че / му-ви́-у̯ысь-че",
+            "ipa": "/muˈviliɕt͡ɕɛ ‖ muˈviwɨɕt͡ɕɛ/",
+            "en": "you (all) spoke",
+            "ru": "вы говорили",
+            "say": "mówiliście, mówiłyście"
+          },
+          "3pl": {
+            "text": "mówili / mówiły",
+            "soundEn": "moo-VEE-lee / moo-VEE-wih",
+            "soundRu": "му-ви́-ли / му-ви́-у̯ы",
+            "ipa": "/muˈvili ‖ muˈviwɨ/",
+            "en": "they spoke",
+            "ru": "они говорили",
+            "say": "mówili, mówiły"
+          }
+        },
+        "note": "{{mówiłem|му-ви́-у̯эм|я говорил}} — говорит мужчина, {{mówiłam|му-ви́-у̯ам|я говорила}} — женщина. Сказал (один раз, до конца): {{powiedziałem / powiedziałam|по-вье-джа́-у̯эм / по-вье-джа́-у̯ам|я сказал / сказала}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "będę mówić",
+            "soundEn": "BEN-deh MOO-veech",
+            "soundRu": "бэ́н-дэ му́-вичь",
+            "ipa": "/ˈbɛndɛ ˈmuvit͡ɕ/",
+            "en": "I will speak",
+            "ru": "я буду говорить"
+          },
+          "2sg": {
+            "text": "będziesz mówić",
+            "soundEn": "BEN-jesh MOO-veech",
+            "soundRu": "бэ́н-джеш му́-вичь",
+            "ipa": "/ˈbɛɲd͡ʑɛʂ ˈmuvit͡ɕ/",
+            "en": "you will speak",
+            "ru": "ты будешь говорить"
+          },
+          "3sg": {
+            "text": "będzie mówić",
+            "soundEn": "BEN-jeh MOO-veech",
+            "soundRu": "бэ́н-дже му́-вичь",
+            "ipa": "/ˈbɛɲd͡ʑɛ ˈmuvit͡ɕ/",
+            "en": "he/she will speak",
+            "ru": "он/она будет говорить"
+          },
+          "1pl": {
+            "text": "będziemy mówić",
+            "soundEn": "ben-JEH-mih MOO-veech",
+            "soundRu": "бэн-дже́-мы му́-вичь",
+            "ipa": "/bɛɲˈd͡ʑɛmɨ ˈmuvit͡ɕ/",
+            "en": "we will speak",
+            "ru": "мы будем говорить"
+          },
+          "2pl": {
+            "text": "będziecie mówić",
+            "soundEn": "ben-JEH-cheh MOO-veech",
+            "soundRu": "бэн-дже́-че му́-вичь",
+            "ipa": "/bɛɲˈd͡ʑɛt͡ɕɛ ˈmuvit͡ɕ/",
+            "en": "you (all) will speak",
+            "ru": "вы будете говорить"
+          },
+          "3pl": {
+            "text": "będą mówić",
+            "soundEn": "BEN-don MOO-veech",
+            "soundRu": "бэ́н-дон му́-вичь",
+            "ipa": "/ˈbɛndɔ̃ ˈmuvit͡ɕ/",
+            "en": "they will speak",
+            "ru": "они будут говорить"
+          }
+        },
+        "note": "«Скажу» (один раз, до конца) — одним словом, от пары {{powiedzieć|по-вье́-джечь|сказать}}: {{powiem|по́-вьем|я скажу}}."
+      }
+    },
     "categories": [
       "verbs"
     ],
@@ -131,17 +1012,194 @@
       "order": 8
     },
     "audio": "audio/pl/words/mowie.mp3",
-    "verified": false
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Ударение в прошедшем «мы / вы» ({{byliśmy|бы́-лись-мы|мы были}}, {{byliście|бы́-лись-че|вы были}}) поставлено по норме, на третий слог с конца; в разговоре его часто ставят на предпоследний."
   },
   {
     "id": "place",
+    "concept": "gadavikhdi",
+    "type": "verb",
     "text": "płacę",
+    "noun": {
+      "text": "płacić",
+      "soundRu": "пу̯а́-чичь",
+      "soundEn": "PWAH-cheech",
+      "en": "to pay",
+      "ru": "платить"
+    },
+    "verbTag": "e-isz",
     "en": "I'm paying / I'll pay",
     "ru": "Я плачу",
     "ipa": "/ˈpwat͡sɛ/",
     "soundEn": "PWAH-tseh",
     "soundRu": "пу̯а́-цэ",
-    "context": "{{Płacę kartą|пу̯а́-цэ ка́р-тон|плачу картой}}, {{płacę gotówką|пу̯а́-цэ го-ту́ф-кон|плачу наличными}}.",
+    "context": "{{Płacę kartą|пу̯а́-цэ ка́р-тон|плачу картой}}, {{płacę gotówką|пу̯а́-цэ го-ту́ф-кон|плачу наличными}}. {{Czy mogę zapłacić kartą?|чы мо́-гэ за-пу̯а́-чичь ка́р-тон|можно заплатить картой?}}",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "płacę",
+            "soundEn": "PWAH-tseh",
+            "soundRu": "пу̯а́-цэ",
+            "ipa": "/ˈpwat͡sɛ/",
+            "en": "I pay",
+            "ru": "я плачу"
+          },
+          "2sg": {
+            "text": "płacisz",
+            "soundEn": "PWAH-cheesh",
+            "soundRu": "пу̯а́-чиш",
+            "ipa": "/ˈpwat͡ɕiʂ/",
+            "en": "you pay",
+            "ru": "ты платишь"
+          },
+          "3sg": {
+            "text": "płaci",
+            "soundEn": "PWAH-chee",
+            "soundRu": "пу̯а́-чи",
+            "ipa": "/ˈpwat͡ɕi/",
+            "en": "he/she pays",
+            "ru": "он/она платит"
+          },
+          "1pl": {
+            "text": "płacimy",
+            "soundEn": "pwah-CHEE-mih",
+            "soundRu": "пу̯а-чи́-мы",
+            "ipa": "/pwaˈt͡ɕimɨ/",
+            "en": "we pay",
+            "ru": "мы платим"
+          },
+          "2pl": {
+            "text": "płacicie",
+            "soundEn": "pwah-CHEE-cheh",
+            "soundRu": "пу̯а-чи́-че",
+            "ipa": "/pwaˈt͡ɕit͡ɕɛ/",
+            "en": "you (all) pay",
+            "ru": "вы платите"
+          },
+          "3pl": {
+            "text": "płacą",
+            "soundEn": "PWAH-tson",
+            "soundRu": "пу̯а́-цон",
+            "ipa": "/ˈpwat͡sɔ̃/",
+            "en": "they pay",
+            "ru": "они платят"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "płaciłem / płaciłam",
+            "soundEn": "pwah-CHEE-wem / pwah-CHEE-wahm",
+            "soundRu": "пу̯а-чи́-у̯эм / пу̯а-чи́-у̯ам",
+            "ipa": "/pwaˈt͡ɕiwɛm ‖ pwaˈt͡ɕiwam/",
+            "en": "I paid",
+            "ru": "я платил / платила",
+            "say": "płaciłem, płaciłam"
+          },
+          "2sg": {
+            "text": "płaciłeś / płaciłaś",
+            "soundEn": "pwah-CHEE-wesh / pwah-CHEE-wahsh",
+            "soundRu": "пу̯а-чи́-у̯эсь / пу̯а-чи́-у̯ась",
+            "ipa": "/pwaˈt͡ɕiwɛɕ ‖ pwaˈt͡ɕiwaɕ/",
+            "en": "you paid",
+            "ru": "ты платил / платила",
+            "say": "płaciłeś, płaciłaś"
+          },
+          "3sg": {
+            "text": "płacił / płaciła",
+            "soundEn": "PWAH-cheew / pwah-CHEE-wah",
+            "soundRu": "пу̯а́-чиу̯ / пу̯а-чи́-у̯а",
+            "ipa": "/ˈpwat͡ɕiw ‖ pwaˈt͡ɕiwa/",
+            "en": "he/she paid",
+            "ru": "он платил / она платила",
+            "say": "płacił, płaciła"
+          },
+          "1pl": {
+            "text": "płaciliśmy / płaciłyśmy",
+            "soundEn": "pwah-CHEE-leesh-mih / pwah-CHEE-wish-mih",
+            "soundRu": "пу̯а-чи́-лись-мы / пу̯а-чи́-у̯ысь-мы",
+            "ipa": "/pwaˈt͡ɕiliɕmɨ ‖ pwaˈt͡ɕiwɨɕmɨ/",
+            "en": "we paid",
+            "ru": "мы платили",
+            "say": "płaciliśmy, płaciłyśmy"
+          },
+          "2pl": {
+            "text": "płaciliście / płaciłyście",
+            "soundEn": "pwah-CHEE-leesh-cheh / pwah-CHEE-wish-cheh",
+            "soundRu": "пу̯а-чи́-лись-че / пу̯а-чи́-у̯ысь-че",
+            "ipa": "/pwaˈt͡ɕiliɕt͡ɕɛ ‖ pwaˈt͡ɕiwɨɕt͡ɕɛ/",
+            "en": "you (all) paid",
+            "ru": "вы платили",
+            "say": "płaciliście, płaciłyście"
+          },
+          "3pl": {
+            "text": "płacili / płaciły",
+            "soundEn": "pwah-CHEE-lee / pwah-CHEE-wih",
+            "soundRu": "пу̯а-чи́-ли / пу̯а-чи́-у̯ы",
+            "ipa": "/pwaˈt͡ɕili ‖ pwaˈt͡ɕiwɨ/",
+            "en": "they paid",
+            "ru": "они платили",
+            "say": "płacili, płaciły"
+          }
+        },
+        "note": "{{płaciłem|пу̯а-чи́-у̯эм|я платил}} — говорит мужчина, {{płaciłam|пу̯а-чи́-у̯ам|я платила}} — женщина. Заплатил (один раз, до конца): {{zapłaciłem / zapłaciłam|за-пу̯а-чи́-у̯эм / за-пу̯а-чи́-у̯ам|я заплатил / заплатила}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "będę płacić",
+            "soundEn": "BEN-deh PWAH-cheech",
+            "soundRu": "бэ́н-дэ пу̯а́-чичь",
+            "ipa": "/ˈbɛndɛ ˈpwat͡ɕit͡ɕ/",
+            "en": "I will pay",
+            "ru": "я буду платить"
+          },
+          "2sg": {
+            "text": "będziesz płacić",
+            "soundEn": "BEN-jesh PWAH-cheech",
+            "soundRu": "бэ́н-джеш пу̯а́-чичь",
+            "ipa": "/ˈbɛɲd͡ʑɛʂ ˈpwat͡ɕit͡ɕ/",
+            "en": "you will pay",
+            "ru": "ты будешь платить"
+          },
+          "3sg": {
+            "text": "będzie płacić",
+            "soundEn": "BEN-jeh PWAH-cheech",
+            "soundRu": "бэ́н-дже пу̯а́-чичь",
+            "ipa": "/ˈbɛɲd͡ʑɛ ˈpwat͡ɕit͡ɕ/",
+            "en": "he/she will pay",
+            "ru": "он/она будет платить"
+          },
+          "1pl": {
+            "text": "będziemy płacić",
+            "soundEn": "ben-JEH-mih PWAH-cheech",
+            "soundRu": "бэн-дже́-мы пу̯а́-чичь",
+            "ipa": "/bɛɲˈd͡ʑɛmɨ ˈpwat͡ɕit͡ɕ/",
+            "en": "we will pay",
+            "ru": "мы будем платить"
+          },
+          "2pl": {
+            "text": "będziecie płacić",
+            "soundEn": "ben-JEH-cheh PWAH-cheech",
+            "soundRu": "бэн-дже́-че пу̯а́-чичь",
+            "ipa": "/bɛɲˈd͡ʑɛt͡ɕɛ ˈpwat͡ɕit͡ɕ/",
+            "en": "you (all) will pay",
+            "ru": "вы будете платить"
+          },
+          "3pl": {
+            "text": "będą płacić",
+            "soundEn": "BEN-don PWAH-cheech",
+            "soundRu": "бэ́н-дон пу̯а́-чичь",
+            "ipa": "/ˈbɛndɔ̃ ˈpwat͡ɕit͡ɕ/",
+            "en": "they will pay",
+            "ru": "они будут платить"
+          }
+        },
+        "note": "«Заплачу» (один раз, до конца) — одним словом, от пары {{zapłacić|за-пу̯а́-чичь|заплатить}}: {{zapłacę|за-пу̯а́-цэ|я заплачу}}."
+      }
+    },
     "categories": [
       "verbs"
     ],
@@ -150,17 +1208,201 @@
       "order": 9
     },
     "audio": "audio/pl/words/place.mp3",
-    "verified": false
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Ударение в прошедшем «мы / вы» ({{byliśmy|бы́-лись-мы|мы были}}, {{byliście|бы́-лись-че|вы были}}) поставлено по норме, на третий слог с конца; в разговоре его часто ставят на предпоследний."
   },
   {
     "id": "moge",
+    "concept": "shemidzlia",
+    "type": "verb",
     "text": "mogę",
+    "noun": {
+      "text": "móc",
+      "soundRu": "муц",
+      "soundEn": "moots",
+      "en": "to be able to",
+      "ru": "мочь"
+    },
+    "verbTag": "irregular",
     "en": "I can / May I",
     "ru": "Я могу / можно",
     "ipa": "/ˈmɔɡɛ/",
     "soundEn": "MOH-geh",
     "soundRu": "мо́-гэ",
-    "context": "Спросить разрешения: {{Czy mogę…?|чы мо́-гэ|можно мне…?}}",
+    "context": "Спросить разрешения: {{Czy mogę…?|чы мо́-гэ|можно мне…?}} {{Czy mogę zapłacić kartą?|чы мо́-гэ за-пу̯а́-чичь ка́р-тон|можно заплатить картой?}}",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "mogę",
+            "soundEn": "MOH-geh",
+            "soundRu": "мо́-гэ",
+            "ipa": "/ˈmɔgɛ/",
+            "en": "I can",
+            "ru": "я могу"
+          },
+          "2sg": {
+            "text": "możesz",
+            "soundEn": "MOH-zhesh",
+            "soundRu": "мо́-жэш",
+            "ipa": "/ˈmɔʐɛʂ/",
+            "en": "you can",
+            "ru": "ты можешь"
+          },
+          "3sg": {
+            "text": "może",
+            "soundEn": "MOH-zheh",
+            "soundRu": "мо́-жэ",
+            "ipa": "/ˈmɔʐɛ/",
+            "en": "he/she can",
+            "ru": "он/она может"
+          },
+          "1pl": {
+            "text": "możemy",
+            "soundEn": "moh-ZHEH-mih",
+            "soundRu": "мо-жэ́-мы",
+            "ipa": "/mɔˈʐɛmɨ/",
+            "en": "we can",
+            "ru": "мы можем"
+          },
+          "2pl": {
+            "text": "możecie",
+            "soundEn": "moh-ZHEH-cheh",
+            "soundRu": "мо-жэ́-че",
+            "ipa": "/mɔˈʐɛt͡ɕɛ/",
+            "en": "you (all) can",
+            "ru": "вы можете"
+          },
+          "3pl": {
+            "text": "mogą",
+            "soundEn": "MOH-gon",
+            "soundRu": "мо́-гон",
+            "ipa": "/ˈmɔgɔ̃/",
+            "en": "they can",
+            "ru": "они могут"
+          }
+        },
+        "note": "Как в русском «могу — можешь»: {{mogę|мо́-гэ|я могу}}, {{możesz|мо́-жэш|ты можешь}}."
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "mogłem / mogłam",
+            "soundEn": "MOH-gwem / MOH-gwahm",
+            "soundRu": "мо́-гу̯эм / мо́-гу̯ам",
+            "ipa": "/ˈmɔgwɛm ‖ ˈmɔgwam/",
+            "en": "I could",
+            "ru": "я мог / могла",
+            "say": "mogłem, mogłam"
+          },
+          "2sg": {
+            "text": "mogłeś / mogłaś",
+            "soundEn": "MOH-gwesh / MOH-gwahsh",
+            "soundRu": "мо́-гу̯эсь / мо́-гу̯ась",
+            "ipa": "/ˈmɔgwɛɕ ‖ ˈmɔgwaɕ/",
+            "en": "you could",
+            "ru": "ты мог / могла",
+            "say": "mogłeś, mogłaś"
+          },
+          "3sg": {
+            "text": "mógł / mogła",
+            "soundEn": "mook / MOH-gwah",
+            "soundRu": "мук / мо́-гу̯а",
+            "ipa": "/muk ‖ ˈmɔgwa/",
+            "en": "he/she could",
+            "ru": "он мог / она могла",
+            "say": "mógł, mogła"
+          },
+          "1pl": {
+            "text": "mogliśmy / mogłyśmy",
+            "soundEn": "MOH-gleesh-mih / MOH-gwish-mih",
+            "soundRu": "мо́-глись-мы / мо́-гу̯ысь-мы",
+            "ipa": "/ˈmɔgliɕmɨ ‖ ˈmɔgwɨɕmɨ/",
+            "en": "we could",
+            "ru": "мы могли",
+            "say": "mogliśmy, mogłyśmy"
+          },
+          "2pl": {
+            "text": "mogliście / mogłyście",
+            "soundEn": "MOH-gleesh-cheh / MOH-gwish-cheh",
+            "soundRu": "мо́-глись-че / мо́-гу̯ысь-че",
+            "ipa": "/ˈmɔgliɕt͡ɕɛ ‖ ˈmɔgwɨɕt͡ɕɛ/",
+            "en": "you (all) could",
+            "ru": "вы могли",
+            "say": "mogliście, mogłyście"
+          },
+          "3pl": {
+            "text": "mogli / mogły",
+            "soundEn": "MOH-glee / MOH-gwih",
+            "soundRu": "мо́-гли / мо́-гу̯ы",
+            "ipa": "/ˈmɔgli ‖ ˈmɔgwɨ/",
+            "en": "they could",
+            "ru": "они могли",
+            "say": "mogli, mogły"
+          }
+        },
+        "note": "{{mogłem|мо́-гу̯эм|я мог}} — говорит мужчина, {{mogłam|мо́-гу̯ам|я могла}} — женщина."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "będę mógł / będę mogła",
+            "soundEn": "BEN-deh mook / BEN-deh MOH-gwah",
+            "soundRu": "бэ́н-дэ мук / бэ́н-дэ мо́-гу̯а",
+            "ipa": "/ˈbɛndɛ muk ‖ ˈbɛndɛ ˈmɔgwa/",
+            "en": "I will be able to",
+            "ru": "я смогу",
+            "say": "będę mógł, będę mogła"
+          },
+          "2sg": {
+            "text": "będziesz mógł / będziesz mogła",
+            "soundEn": "BEN-jesh mook / BEN-jesh MOH-gwah",
+            "soundRu": "бэ́н-джеш мук / бэ́н-джеш мо́-гу̯а",
+            "ipa": "/ˈbɛɲd͡ʑɛʂ muk ‖ ˈbɛɲd͡ʑɛʂ ˈmɔgwa/",
+            "en": "you will be able to",
+            "ru": "ты сможешь",
+            "say": "będziesz mógł, będziesz mogła"
+          },
+          "3sg": {
+            "text": "będzie mógł / będzie mogła",
+            "soundEn": "BEN-jeh mook / BEN-jeh MOH-gwah",
+            "soundRu": "бэ́н-дже мук / бэ́н-дже мо́-гу̯а",
+            "ipa": "/ˈbɛɲd͡ʑɛ muk ‖ ˈbɛɲd͡ʑɛ ˈmɔgwa/",
+            "en": "he/she will be able to",
+            "ru": "он/она сможет",
+            "say": "będzie mógł, będzie mogła"
+          },
+          "1pl": {
+            "text": "będziemy mogli / będziemy mogły",
+            "soundEn": "ben-JEH-mih MOH-glee / ben-JEH-mih MOH-gwih",
+            "soundRu": "бэн-дже́-мы мо́-гли / бэн-дже́-мы мо́-гу̯ы",
+            "ipa": "/bɛɲˈd͡ʑɛmɨ ˈmɔgli ‖ bɛɲˈd͡ʑɛmɨ ˈmɔgwɨ/",
+            "en": "we will be able to",
+            "ru": "мы сможем",
+            "say": "będziemy mogli, będziemy mogły"
+          },
+          "2pl": {
+            "text": "będziecie mogli / będziecie mogły",
+            "soundEn": "ben-JEH-cheh MOH-glee / ben-JEH-cheh MOH-gwih",
+            "soundRu": "бэн-дже́-че мо́-гли / бэн-дже́-че мо́-гу̯ы",
+            "ipa": "/bɛɲˈd͡ʑɛt͡ɕɛ ˈmɔgli ‖ bɛɲˈd͡ʑɛt͡ɕɛ ˈmɔgwɨ/",
+            "en": "you (all) will be able to",
+            "ru": "вы сможете",
+            "say": "będziecie mogli, będziecie mogły"
+          },
+          "3pl": {
+            "text": "będą mogli / będą mogły",
+            "soundEn": "BEN-don MOH-glee / BEN-don MOH-gwih",
+            "soundRu": "бэ́н-дон мо́-гли / бэ́н-дон мо́-гу̯ы",
+            "ipa": "/ˈbɛndɔ̃ ˈmɔgli ‖ ˈbɛndɔ̃ ˈmɔgwɨ/",
+            "en": "they will be able to",
+            "ru": "они смогут",
+            "say": "będą mogli, będą mogły"
+          }
+        },
+        "note": "Будущее — «буду + прошедшая форма», поэтому мужская и женская: {{będę mógł|бэ́н-дэ мук|я смогу (мужчина)}}, {{będę mogła|бэ́н-дэ мо́-гу̯а|я смогу (женщина)}}."
+      }
+    },
     "categories": [
       "verbs"
     ],
@@ -169,17 +1411,194 @@
       "order": 10
     },
     "audio": "audio/pl/words/moge.mp3",
-    "verified": false
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Ударение в прошедшем «мы / вы» ({{byliśmy|бы́-лись-мы|мы были}}, {{byliście|бы́-лись-че|вы были}}) поставлено по норме, на третий слог с конца; в разговоре его часто ставят на предпоследний."
   },
   {
     "id": "wiem",
+    "concept": "vitsi",
+    "type": "verb",
     "text": "wiem",
+    "noun": {
+      "text": "wiedzieć",
+      "soundRu": "вье́-джечь",
+      "soundEn": "VYEH-jech",
+      "en": "to know",
+      "ru": "знать"
+    },
+    "verbTag": "irregular",
     "en": "I know",
     "ru": "Я знаю",
     "ipa": "/vjɛm/",
     "soundEn": "vyem",
     "soundRu": "вьем",
-    "context": "{{Nie wiem|нье вьем|я не знаю}}.",
+    "context": "{{Nie wiem|нье вьем|я не знаю}}. Знать человека или место — другой глагол: {{Znam Kraków|знам кра́-куф|я знаю Краков}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "wiem",
+            "soundEn": "vyem",
+            "soundRu": "вьем",
+            "ipa": "/vjɛm/",
+            "en": "I know",
+            "ru": "я знаю"
+          },
+          "2sg": {
+            "text": "wiesz",
+            "soundEn": "vyesh",
+            "soundRu": "вьеш",
+            "ipa": "/vjɛʂ/",
+            "en": "you know",
+            "ru": "ты знаешь"
+          },
+          "3sg": {
+            "text": "wie",
+            "soundEn": "vyeh",
+            "soundRu": "вье",
+            "ipa": "/vjɛ/",
+            "en": "he/she knows",
+            "ru": "он/она знает"
+          },
+          "1pl": {
+            "text": "wiemy",
+            "soundEn": "VYEH-mih",
+            "soundRu": "вье́-мы",
+            "ipa": "/ˈvjɛmɨ/",
+            "en": "we know",
+            "ru": "мы знаем"
+          },
+          "2pl": {
+            "text": "wiecie",
+            "soundEn": "VYEH-cheh",
+            "soundRu": "вье́-че",
+            "ipa": "/ˈvjɛt͡ɕɛ/",
+            "en": "you (all) know",
+            "ru": "вы знаете"
+          },
+          "3pl": {
+            "text": "wiedzą",
+            "soundEn": "VYEH-dzon",
+            "soundRu": "вье́-дзон",
+            "ipa": "/ˈvjɛd͡zɔ̃/",
+            "en": "they know",
+            "ru": "они знают"
+          }
+        },
+        "note": "Неправильный: {{wiem|вьем|я знаю}}, но {{wiedzą|вье́-дзон|они знают}}."
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "wiedziałem / wiedziałam",
+            "soundEn": "vyeh-JAH-wem / vyeh-JAH-wahm",
+            "soundRu": "вье-джа́-у̯эм / вье-джа́-у̯ам",
+            "ipa": "/vjɛˈd͡ʑawɛm ‖ vjɛˈd͡ʑawam/",
+            "en": "I knew",
+            "ru": "я знал / знала",
+            "say": "wiedziałem, wiedziałam"
+          },
+          "2sg": {
+            "text": "wiedziałeś / wiedziałaś",
+            "soundEn": "vyeh-JAH-wesh / vyeh-JAH-wahsh",
+            "soundRu": "вье-джа́-у̯эсь / вье-джа́-у̯ась",
+            "ipa": "/vjɛˈd͡ʑawɛɕ ‖ vjɛˈd͡ʑawaɕ/",
+            "en": "you knew",
+            "ru": "ты знал / знала",
+            "say": "wiedziałeś, wiedziałaś"
+          },
+          "3sg": {
+            "text": "wiedział / wiedziała",
+            "soundEn": "VYEH-jahw / vyeh-JAH-wah",
+            "soundRu": "вье́-джау̯ / вье-джа́-у̯а",
+            "ipa": "/ˈvjɛd͡ʑaw ‖ vjɛˈd͡ʑawa/",
+            "en": "he/she knew",
+            "ru": "он знал / она знала",
+            "say": "wiedział, wiedziała"
+          },
+          "1pl": {
+            "text": "wiedzieliśmy / wiedziałyśmy",
+            "soundEn": "vyeh-JEH-leesh-mih / vyeh-JAH-wish-mih",
+            "soundRu": "вье-дже́-лись-мы / вье-джа́-у̯ысь-мы",
+            "ipa": "/vjɛˈd͡ʑɛliɕmɨ ‖ vjɛˈd͡ʑawɨɕmɨ/",
+            "en": "we knew",
+            "ru": "мы знали",
+            "say": "wiedzieliśmy, wiedziałyśmy"
+          },
+          "2pl": {
+            "text": "wiedzieliście / wiedziałyście",
+            "soundEn": "vyeh-JEH-leesh-cheh / vyeh-JAH-wish-cheh",
+            "soundRu": "вье-дже́-лись-че / вье-джа́-у̯ысь-че",
+            "ipa": "/vjɛˈd͡ʑɛliɕt͡ɕɛ ‖ vjɛˈd͡ʑawɨɕt͡ɕɛ/",
+            "en": "you (all) knew",
+            "ru": "вы знали",
+            "say": "wiedzieliście, wiedziałyście"
+          },
+          "3pl": {
+            "text": "wiedzieli / wiedziały",
+            "soundEn": "vyeh-JEH-lee / vyeh-JAH-wih",
+            "soundRu": "вье-дже́-ли / вье-джа́-у̯ы",
+            "ipa": "/vjɛˈd͡ʑɛli ‖ vjɛˈd͡ʑawɨ/",
+            "en": "they knew",
+            "ru": "они знали",
+            "say": "wiedzieli, wiedziały"
+          }
+        },
+        "note": "{{wiedziałem|вье-джа́-у̯эм|я знал}} — говорит мужчина, {{wiedziałam|вье-джа́-у̯ам|я знала}} — женщина."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "będę wiedzieć",
+            "soundEn": "BEN-deh VYEH-jech",
+            "soundRu": "бэ́н-дэ вье́-джечь",
+            "ipa": "/ˈbɛndɛ ˈvjɛd͡ʑɛt͡ɕ/",
+            "en": "I will know",
+            "ru": "я буду знать"
+          },
+          "2sg": {
+            "text": "będziesz wiedzieć",
+            "soundEn": "BEN-jesh VYEH-jech",
+            "soundRu": "бэ́н-джеш вье́-джечь",
+            "ipa": "/ˈbɛɲd͡ʑɛʂ ˈvjɛd͡ʑɛt͡ɕ/",
+            "en": "you will know",
+            "ru": "ты будешь знать"
+          },
+          "3sg": {
+            "text": "będzie wiedzieć",
+            "soundEn": "BEN-jeh VYEH-jech",
+            "soundRu": "бэ́н-дже вье́-джечь",
+            "ipa": "/ˈbɛɲd͡ʑɛ ˈvjɛd͡ʑɛt͡ɕ/",
+            "en": "he/she will know",
+            "ru": "он/она будет знать"
+          },
+          "1pl": {
+            "text": "będziemy wiedzieć",
+            "soundEn": "ben-JEH-mih VYEH-jech",
+            "soundRu": "бэн-дже́-мы вье́-джечь",
+            "ipa": "/bɛɲˈd͡ʑɛmɨ ˈvjɛd͡ʑɛt͡ɕ/",
+            "en": "we will know",
+            "ru": "мы будем знать"
+          },
+          "2pl": {
+            "text": "będziecie wiedzieć",
+            "soundEn": "ben-JEH-cheh VYEH-jech",
+            "soundRu": "бэн-дже́-че вье́-джечь",
+            "ipa": "/bɛɲˈd͡ʑɛt͡ɕɛ ˈvjɛd͡ʑɛt͡ɕ/",
+            "en": "you (all) will know",
+            "ru": "вы будете знать"
+          },
+          "3pl": {
+            "text": "będą wiedzieć",
+            "soundEn": "BEN-don VYEH-jech",
+            "soundRu": "бэ́н-дон вье́-джечь",
+            "ipa": "/ˈbɛndɔ̃ ˈvjɛd͡ʑɛt͡ɕ/",
+            "en": "they will know",
+            "ru": "они будут знать"
+          }
+        }
+      }
+    },
     "categories": [
       "verbs"
     ],
@@ -188,17 +1607,194 @@
       "order": 11
     },
     "audio": "audio/pl/words/wiem.mp3",
-    "verified": false
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Ударение в прошедшем «мы / вы» ({{byliśmy|бы́-лись-мы|мы были}}, {{byliście|бы́-лись-че|вы были}}) поставлено по норме, на третий слог с конца; в разговоре его часто ставят на предпоследний."
   },
   {
     "id": "szukam",
+    "concept": "to-look-for",
+    "type": "verb",
     "text": "szukam",
+    "noun": {
+      "text": "szukać",
+      "soundRu": "шу́-качь",
+      "soundEn": "SHOO-kahch",
+      "en": "to look for",
+      "ru": "искать"
+    },
+    "verbTag": "m-sz",
     "en": "I'm looking for",
     "ru": "Я ищу",
     "ipa": "/ˈʂukam/",
     "soundEn": "SHOO-kahm",
     "soundRu": "шу́-кам",
     "context": "{{Szukam dworca|шу́-кам дво́р-ца|я ищу вокзал}}: после {{szukam|шу́-кам|ищу}} слово меняет окончание, но вас поймут и без этого.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "szukam",
+            "soundEn": "SHOO-kahm",
+            "soundRu": "шу́-кам",
+            "ipa": "/ˈʂukam/",
+            "en": "I'm looking for",
+            "ru": "я ищу"
+          },
+          "2sg": {
+            "text": "szukasz",
+            "soundEn": "SHOO-kahsh",
+            "soundRu": "шу́-каш",
+            "ipa": "/ˈʂukaʂ/",
+            "en": "you're looking for",
+            "ru": "ты ищешь"
+          },
+          "3sg": {
+            "text": "szuka",
+            "soundEn": "SHOO-kah",
+            "soundRu": "шу́-ка",
+            "ipa": "/ˈʂuka/",
+            "en": "he/she is looking for",
+            "ru": "он/она ищет"
+          },
+          "1pl": {
+            "text": "szukamy",
+            "soundEn": "shoo-KAH-mih",
+            "soundRu": "шу-ка́-мы",
+            "ipa": "/ʂuˈkamɨ/",
+            "en": "we're looking for",
+            "ru": "мы ищем"
+          },
+          "2pl": {
+            "text": "szukacie",
+            "soundEn": "shoo-KAH-cheh",
+            "soundRu": "шу-ка́-че",
+            "ipa": "/ʂuˈkat͡ɕɛ/",
+            "en": "you're (all) looking for",
+            "ru": "вы ищете"
+          },
+          "3pl": {
+            "text": "szukają",
+            "soundEn": "shoo-KAH-yon",
+            "soundRu": "шу-ка́-йон",
+            "ipa": "/ʂuˈkajɔ̃/",
+            "en": "they're looking for",
+            "ru": "они ищут"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "szukałem / szukałam",
+            "soundEn": "shoo-KAH-wem / shoo-KAH-wahm",
+            "soundRu": "шу-ка́-у̯эм / шу-ка́-у̯ам",
+            "ipa": "/ʂuˈkawɛm ‖ ʂuˈkawam/",
+            "en": "I looked for",
+            "ru": "я искал / искала",
+            "say": "szukałem, szukałam"
+          },
+          "2sg": {
+            "text": "szukałeś / szukałaś",
+            "soundEn": "shoo-KAH-wesh / shoo-KAH-wahsh",
+            "soundRu": "шу-ка́-у̯эсь / шу-ка́-у̯ась",
+            "ipa": "/ʂuˈkawɛɕ ‖ ʂuˈkawaɕ/",
+            "en": "you looked for",
+            "ru": "ты искал / искала",
+            "say": "szukałeś, szukałaś"
+          },
+          "3sg": {
+            "text": "szukał / szukała",
+            "soundEn": "SHOO-kahw / shoo-KAH-wah",
+            "soundRu": "шу́-кау̯ / шу-ка́-у̯а",
+            "ipa": "/ˈʂukaw ‖ ʂuˈkawa/",
+            "en": "he/she looked for",
+            "ru": "он искал / она искала",
+            "say": "szukał, szukała"
+          },
+          "1pl": {
+            "text": "szukaliśmy / szukałyśmy",
+            "soundEn": "shoo-KAH-leesh-mih / shoo-KAH-wish-mih",
+            "soundRu": "шу-ка́-лись-мы / шу-ка́-у̯ысь-мы",
+            "ipa": "/ʂuˈkaliɕmɨ ‖ ʂuˈkawɨɕmɨ/",
+            "en": "we looked for",
+            "ru": "мы искали",
+            "say": "szukaliśmy, szukałyśmy"
+          },
+          "2pl": {
+            "text": "szukaliście / szukałyście",
+            "soundEn": "shoo-KAH-leesh-cheh / shoo-KAH-wish-cheh",
+            "soundRu": "шу-ка́-лись-че / шу-ка́-у̯ысь-че",
+            "ipa": "/ʂuˈkaliɕt͡ɕɛ ‖ ʂuˈkawɨɕt͡ɕɛ/",
+            "en": "you (all) looked for",
+            "ru": "вы искали",
+            "say": "szukaliście, szukałyście"
+          },
+          "3pl": {
+            "text": "szukali / szukały",
+            "soundEn": "shoo-KAH-lee / shoo-KAH-wih",
+            "soundRu": "шу-ка́-ли / шу-ка́-у̯ы",
+            "ipa": "/ʂuˈkali ‖ ʂuˈkawɨ/",
+            "en": "they looked for",
+            "ru": "они искали",
+            "say": "szukali, szukały"
+          }
+        },
+        "note": "{{szukałem|шу-ка́-у̯эм|я искал}} — говорит мужчина, {{szukałam|шу-ка́-у̯ам|я искала}} — женщина. Нашёл — от другого глагола: {{znalazłem / znalazłam|зна-ла́-зу̯эм / зна-ла́-зу̯ам|я нашёл / нашла}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "będę szukać",
+            "soundEn": "BEN-deh SHOO-kahch",
+            "soundRu": "бэ́н-дэ шу́-качь",
+            "ipa": "/ˈbɛndɛ ˈʂukat͡ɕ/",
+            "en": "I will look for",
+            "ru": "я буду искать"
+          },
+          "2sg": {
+            "text": "będziesz szukać",
+            "soundEn": "BEN-jesh SHOO-kahch",
+            "soundRu": "бэ́н-джеш шу́-качь",
+            "ipa": "/ˈbɛɲd͡ʑɛʂ ˈʂukat͡ɕ/",
+            "en": "you will look for",
+            "ru": "ты будешь искать"
+          },
+          "3sg": {
+            "text": "będzie szukać",
+            "soundEn": "BEN-jeh SHOO-kahch",
+            "soundRu": "бэ́н-дже шу́-качь",
+            "ipa": "/ˈbɛɲd͡ʑɛ ˈʂukat͡ɕ/",
+            "en": "he/she will look for",
+            "ru": "он/она будет искать"
+          },
+          "1pl": {
+            "text": "będziemy szukać",
+            "soundEn": "ben-JEH-mih SHOO-kahch",
+            "soundRu": "бэн-дже́-мы шу́-качь",
+            "ipa": "/bɛɲˈd͡ʑɛmɨ ˈʂukat͡ɕ/",
+            "en": "we will look for",
+            "ru": "мы будем искать"
+          },
+          "2pl": {
+            "text": "będziecie szukać",
+            "soundEn": "ben-JEH-cheh SHOO-kahch",
+            "soundRu": "бэн-дже́-че шу́-качь",
+            "ipa": "/bɛɲˈd͡ʑɛt͡ɕɛ ˈʂukat͡ɕ/",
+            "en": "you (all) will look for",
+            "ru": "вы будете искать"
+          },
+          "3pl": {
+            "text": "będą szukać",
+            "soundEn": "BEN-don SHOO-kahch",
+            "soundRu": "бэ́н-дон шу́-качь",
+            "ipa": "/ˈbɛndɔ̃ ˈʂukat͡ɕ/",
+            "en": "they will look for",
+            "ru": "они будут искать"
+          }
+        },
+        "note": "Найду — {{znajdę|зна́й-дэ|я найду}}."
+      }
+    },
     "categories": [
       "verbs"
     ],
@@ -207,7 +1803,8 @@
       "order": 12
     },
     "audio": "audio/pl/words/szukam.mp3",
-    "verified": false
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Ударение в прошедшем «мы / вы» ({{byliśmy|бы́-лись-мы|мы были}}, {{byliście|бы́-лись-че|вы были}}) поставлено по норме, на третий слог с конца; в разговоре его часто ставят на предпоследний."
   },
   {
     "id": "pomocy",

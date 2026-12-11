@@ -4,34 +4,220 @@
   "nativeName": "polski",
   "flag": "🇵🇱",
   "motif": "ł",
-  "accent": { "light": "#bf3a6b", "dark": "#f39ac0" },
+  "accent": {
+    "light": "#bf3a6b",
+    "dark": "#f39ac0"
+  },
   "textScale": 1,
   "cardKind": "standard",
   "sections": [
-    { "id": "reading", "name": "Reading", "icon": "🗣", "layout": "reading",
+    {
+      "id": "reading",
+      "name": "Reading",
+      "icon": "🗣",
+      "layout": "reading",
       "categories": [
-        { "id": "special-letters", "name": "Special letters", "icon": "🔤" },
-        { "id": "combinations", "name": "Letter combinations", "icon": "🔗" },
-        { "id": "same-sound", "name": "Same sound, different spelling", "icon": "🔁" },
-        { "id": "rules", "name": "Reading rules", "icon": "📏" },
-        { "id": "tongue-twisters", "name": "Tongue twisters and clusters", "icon": "👅" }
-      ] },
-    { "id": "words", "name": "Words", "icon": "📖", "layout": "standard", "sharedCategories": "words",
-      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival words", "decks": [
-        { "id": "politeness", "name": "Politeness and basics", "icon": "👋" },
-        { "id": "signs", "name": "Signs", "icon": "🪧" },
-        { "id": "directions", "name": "Directions", "icon": "🧭" },
-        { "id": "little-words", "name": "Question words and little words", "icon": "❓" },
-        { "id": "needs", "name": "Essential verbs and needs", "icon": "🙋" }
-      ] },
+        {
+          "id": "special-letters",
+          "name": "Special letters",
+          "icon": "🔤"
+        },
+        {
+          "id": "combinations",
+          "name": "Letter combinations",
+          "icon": "🔗"
+        },
+        {
+          "id": "same-sound",
+          "name": "Same sound, different spelling",
+          "icon": "🔁"
+        },
+        {
+          "id": "rules",
+          "name": "Reading rules",
+          "icon": "📏"
+        },
+        {
+          "id": "tongue-twisters",
+          "name": "Tongue twisters and clusters",
+          "icon": "👅"
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "name": "Words",
+      "icon": "📖",
+      "layout": "standard",
+      "sharedCategories": "words",
+      "learnFirst": {
+        "title": "Learn first",
+        "subtitle": "Essential survival words",
+        "decks": [
+          {
+            "id": "politeness",
+            "name": "Politeness and basics",
+            "icon": "👋"
+          },
+          {
+            "id": "signs",
+            "name": "Signs",
+            "icon": "🪧"
+          },
+          {
+            "id": "directions",
+            "name": "Directions",
+            "icon": "🧭"
+          },
+          {
+            "id": "little-words",
+            "name": "Question words and little words",
+            "icon": "❓"
+          },
+          {
+            "id": "needs",
+            "name": "Essential verbs and needs",
+            "icon": "🙋"
+          }
+        ]
+      },
       "categories": [
-        { "id": "false-friends", "name": "False friends (RU–PL)", "icon": "⚠️" }
-      ] },
-    { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
-      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] } }
+        {
+          "id": "verbs",
+          "name": "Verbs",
+          "icon": "🏃",
+          "subdecks": [
+            {
+              "id": "verbs-how",
+              "name": "How Polish verbs work",
+              "icon": "📘"
+            }
+          ]
+        },
+        {
+          "id": "false-friends",
+          "name": "False friends (RU–PL)",
+          "icon": "⚠️"
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "name": "Phrases",
+      "icon": "💬",
+      "layout": "standard",
+      "sharedCategories": "phrases",
+      "learnFirst": {
+        "title": "Learn first",
+        "subtitle": "Essential survival phrases",
+        "decks": []
+      }
+    }
   ],
+  "conjugation": {
+    "persons": [
+      {
+        "id": "1sg",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "id": "2sg",
+        "en": "you",
+        "ru": "ты"
+      },
+      {
+        "id": "3sg",
+        "en": "he, she",
+        "ru": "он, она"
+      },
+      {
+        "id": "1pl",
+        "en": "we",
+        "ru": "мы"
+      },
+      {
+        "id": "2pl",
+        "en": "you (all)",
+        "ru": "вы"
+      },
+      {
+        "id": "3pl",
+        "en": "they",
+        "ru": "они"
+      }
+    ],
+    "pronouns": {
+      "default": {
+        "1sg": {
+          "text": "ja",
+          "soundRu": "я"
+        },
+        "2sg": {
+          "text": "ty",
+          "soundRu": "ты"
+        },
+        "3sg": {
+          "text": "on / ona",
+          "soundRu": "он / о́-на"
+        },
+        "1pl": {
+          "text": "my",
+          "soundRu": "мы"
+        },
+        "2pl": {
+          "text": "wy",
+          "soundRu": "вы"
+        },
+        "3pl": {
+          "text": "oni / one",
+          "soundRu": "о́-ни / о́-нэ"
+        }
+      }
+    },
+    "tenses": [
+      {
+        "id": "present",
+        "name": "Present",
+        "ru": "Настоящее"
+      },
+      {
+        "id": "past",
+        "name": "Past",
+        "ru": "Прошедшее (мужчина / женщина)"
+      },
+      {
+        "id": "future",
+        "name": "Future",
+        "ru": "Будущее"
+      }
+    ],
+    "tags": {
+      "m-sz": {
+        "name": "-m, -sz",
+        "ru": "Тип на {{-m|м}}, {{-sz|ш}}: {{czytam|чы́-там|я читаю}}, {{czytasz|чы́-таш|ты читаешь}}, {{czytają|чы-та́-йон|они читают}}. Самый простой."
+      },
+      "e-esz": {
+        "name": "-ę, -esz",
+        "ru": "Тип на {{-ę|э}}, {{-esz|эш}}: {{piszę|пи́-шэ|я пишу}}, {{piszesz|пи́-шэш|ты пишешь}}. Сюда же глаголы на {{-ować|о-вачь}}: {{kupuję|ку-пу́-е|я покупаю}}."
+      },
+      "e-isz": {
+        "name": "-ę, -isz",
+        "ru": "Тип на {{-ę|э}}, {{-isz|иш}} (или {{-ysz|ыш}}): {{robię|ро́-бье|я делаю}}, {{robisz|ро́-биш|ты делаешь}}."
+      },
+      "irregular": {
+        "name": "irregular",
+        "ru": "Неправильный глагол: формы надо запомнить."
+      }
+    }
+  },
   "readingSigns": {
     "у̯": "Краткое «у», которое сливается с соседней гласной в один слог, как английское {{en:w}}: так звучит {{ł|у̯}} — {{złoty|зу̯о́-ты|злотый}}."
   },
-  "voices": { "default": { "female": "pl-PL-ZofiaNeural", "male": "pl-PL-MarekNeural" } }
+  "voices": {
+    "default": {
+      "female": "pl-PL-ZofiaNeural",
+      "male": "pl-PL-MarekNeural"
+    }
+  }
 }
