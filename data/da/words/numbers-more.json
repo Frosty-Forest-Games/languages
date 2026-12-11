@@ -39,7 +39,7 @@
     "ru": "Третий",
     "ipa": "/ˈtʁɛð.jə/",
     "soundEn": "TRETH-ye",
-    "soundRu": "трэ́д-е",
+    "soundRu": "трэ́ð-е",
     "categories": [
       "numbers-ordinals"
     ],
@@ -199,7 +199,7 @@
       {
         "text": "femogtredive",
         "ipa": "/fɛmˀ.ʌ.ˈtʁɑð.və/",
-        "soundRu": "фэмˀ-о-тра́д-вэ",
+        "soundRu": "фэмˀ-о-тра́ð-вэ",
         "en": "35",
         "ru": "тридцать пять",
         "audio": "audio/da/words/femogtredive-rule.mp3"
@@ -310,12 +310,12 @@
     "id": "rule-og",
     "pattern": "og",
     "title": "“og” before the last part",
-    "rule": "Сотни и тысячи пишутся отдельными словами, а перед последней частью меньше ста ставят {{og|о|и}}: {{hundrede og fem|ху́н-ра-дэ о фэмˀ|сто пять}}.",
+    "rule": "Сотни и тысячи пишутся отдельными словами, а перед последней частью меньше ста ставят {{og|о|и}}: {{hundrede og fem|ху́н-ра-ðэ о фэмˀ|сто пять}}.",
     "examples": [
       {
         "text": "hundrede og fem",
         "ipa": "/ˈhun.ʁɐ.ðə ʌ ˈfɛmˀ/",
-        "soundRu": "ху́н-ра-дэ о фэмˀ",
+        "soundRu": "ху́н-ра-ðэ о фэмˀ",
         "en": "105",
         "ru": "сто пять",
         "audio": "audio/da/words/hundrede-og-fem-rule.mp3"
@@ -323,7 +323,7 @@
       {
         "text": "to hundrede og halvtreds",
         "ipa": "/toˀ ˈhun.ʁɐ.ðə ʌ hælˈtʁɛs/",
-        "soundRu": "тоˀ ху́н-ра-дэ о хэл-трэ́с",
+        "soundRu": "тоˀ ху́н-ра-ðэ о хэл-трэ́с",
         "en": "250",
         "ru": "двести пятьдесят",
         "audio": "audio/da/words/to-hundrede-og-halvtreds-rule.mp3"
@@ -373,12 +373,12 @@
   {
     "id": "rule-years",
     "title": "Years: in hundreds",
-    "rule": "Годы до 2000 говорят сотнями: 1987 — {{nitten hundrede og syvogfirs|нэ́-тэн ху́н-ра-дэ о сюуˀ-о-фиаˀс|тысяча девятьсот восемьдесят семь}}. После 2000 — как обычное число: {{to tusind og fireogtyve|тоˀ туу́ˀ-сэн о фии́-а-о-тюю́-вэ|две тысячи двадцать четыре}}.",
+    "rule": "Годы до 2000 говорят сотнями: 1987 — {{nitten hundrede og syvogfirs|нэ́-тэн ху́н-ра-ðэ о сюуˀ-о-фиаˀс|тысяча девятьсот восемьдесят семь}}. После 2000 — как обычное число: {{to tusind og fireogtyve|тоˀ туу́ˀ-сэн о фии́-а-о-тюю́-вэ|две тысячи двадцать четыре}}.",
     "examples": [
       {
         "text": "nitten hundrede og syvogfirs",
         "ipa": "/ˈne.tən ˈhun.ʁɐ.ðə ʌ sywˀ.ʌ.fiɐ̯ˀs/",
-        "soundRu": "нэ́-тэн ху́н-ра-дэ о сюуˀ-о-фиаˀс",
+        "soundRu": "нэ́-тэн ху́н-ра-ðэ о сюуˀ-о-фиаˀс",
         "en": "the year 1987",
         "ru": "1987 год",
         "audio": "audio/da/words/nitten-hundrede-og-syvogfirs-rule.mp3"
