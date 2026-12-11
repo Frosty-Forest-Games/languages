@@ -134,6 +134,24 @@
           "name": "Read it in the wild",
           "icon": "🪧",
           "after": "city"
+        },
+        {
+          "id": "bank",
+          "name": "Bank and money",
+          "icon": "🏦",
+          "after": "shopping"
+        },
+        {
+          "id": "documents",
+          "name": "Offices and documents",
+          "icon": "🏛",
+          "after": "places"
+        },
+        {
+          "id": "home-bills",
+          "name": "Home and bills",
+          "icon": "🔑",
+          "after": "home"
         }
       ]
     },

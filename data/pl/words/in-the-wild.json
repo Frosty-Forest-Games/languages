@@ -318,6 +318,7 @@
   },
   {
     "id": "remont",
+    "concept": "repairs",
     "text": "remont",
     "gender": "m",
     "en": "Renovation; roadworks",
@@ -327,7 +328,8 @@
     "soundRu": "рэ́-монт",
     "context": "Табличка: {{Remont|рэ́-монт|ремонт}} — закрыто на ремонт или ремонт дороги.",
     "categories": [
-      "in-the-wild"
+      "in-the-wild",
+      "home-bills"
     ],
     "audio": "audio/pl/words/remont.mp3",
     "verified": false

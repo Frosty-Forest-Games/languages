@@ -1,0 +1,555 @@
+[
+  {
+    "id": "meble",
+    "concept": "furniture",
+    "text": "meble",
+    "en": "Furniture",
+    "ru": "Мебель",
+    "ipa": "/ˈmɛblɛ/",
+    "soundEn": "MEH-bleh",
+    "soundRu": "мэ́-бле",
+    "context": "Только множественное число.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/meble.mp3",
+    "verified": false
+  },
+  {
+    "id": "lozko",
+    "concept": "bed",
+    "text": "łóżko",
+    "gender": "n",
+    "en": "Bed",
+    "ru": "Кровать",
+    "ipa": "/ˈwuʂkɔ/",
+    "soundEn": "WOOSH-koh",
+    "soundRu": "у̯у́ш-ко",
+    "context": "{{iść do łóżka|исьчь до у̯у́ш-ка|лечь спать}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/lozko.mp3",
+    "verified": false
+  },
+  {
+    "id": "krzeslo",
+    "concept": "chair",
+    "text": "krzesło",
+    "gender": "n",
+    "en": "Chair",
+    "ru": "Стул",
+    "ipa": "/ˈkʂɛswɔ/",
+    "soundEn": "KSHEH-swoh",
+    "soundRu": "кшэ́-су̯о",
+    "context": "Кресло — {{fotel|фо́-тэл|кресло}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/krzeslo.mp3",
+    "verified": false
+  },
+  {
+    "id": "kanapa",
+    "concept": "sofa",
+    "text": "kanapa",
+    "gender": "f",
+    "en": "Sofa",
+    "ru": "Диван",
+    "ipa": "/kaˈnapa/",
+    "soundEn": "kah-NAH-pah",
+    "soundRu": "ка-на́-па",
+    "context": "Также {{sofa|со́-фа|диван}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/kanapa.mp3",
+    "verified": false
+  },
+  {
+    "id": "szafa",
+    "concept": "wardrobe",
+    "text": "szafa",
+    "gender": "f",
+    "en": "Wardrobe",
+    "ru": "Шкаф",
+    "ipa": "/ˈʂafa/",
+    "soundEn": "SHAH-fah",
+    "soundRu": "ша́-фа",
+    "context": "Шкафчик на кухне — {{szafka|ша́ф-ка|шкафчик}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/szafa.mp3",
+    "verified": false
+  },
+  {
+    "id": "lodowka",
+    "concept": "fridge",
+    "text": "lodówka",
+    "gender": "f",
+    "en": "Fridge",
+    "ru": "Холодильник",
+    "ipa": "/lɔˈdufka/",
+    "soundEn": "loh-DOOF-kah",
+    "soundRu": "ло-ду́ф-ка",
+    "context": "От {{lód|лут|лёд}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/lodowka.mp3",
+    "verified": false
+  },
+  {
+    "id": "kuchenka",
+    "concept": "stove",
+    "text": "kuchenka",
+    "gender": "f",
+    "en": "Cooker, stove",
+    "ru": "Плита",
+    "ipa": "/kuˈxɛnka/",
+    "soundEn": "koo-KHEN-kah",
+    "soundRu": "ку-хэ́н-ка",
+    "context": "{{kuchenka gazowa|ку-хэ́н-ка га-зо́-ва|газовая плита}}, {{kuchenka mikrofalowa|ку-хэ́н-ка ми-кро-фа-ло́-ва|микроволновка}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/kuchenka.mp3",
+    "verified": false
+  },
+  {
+    "id": "piekarnik",
+    "concept": "oven",
+    "text": "piekarnik",
+    "gender": "m",
+    "en": "Oven",
+    "ru": "Духовка",
+    "ipa": "/pjɛˈkarɲik/",
+    "soundEn": "pyeh-KAHR-nyeek",
+    "soundRu": "пье-ка́р-ник",
+    "context": "От {{piec|пьец|печь}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/piekarnik.mp3",
+    "verified": false
+  },
+  {
+    "id": "pralka",
+    "concept": "washing-machine",
+    "text": "pralka",
+    "gender": "f",
+    "en": "Washing machine",
+    "ru": "Стиральная машина",
+    "ipa": "/ˈpralka/",
+    "soundEn": "PRAHL-kah",
+    "soundRu": "пра́л-ка",
+    "context": "От {{prać|прачь|стирать}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/pralka.mp3",
+    "verified": false
+  },
+  {
+    "id": "naczynia",
+    "concept": "dishes",
+    "text": "naczynia",
+    "en": "Dishes",
+    "ru": "Посуда",
+    "ipa": "/naˈt͡ʂɨɲa/",
+    "soundEn": "nah-CHIH-nyah",
+    "soundRu": "на-чы́-ня",
+    "context": "Множественное число. Мыть посуду — {{zmywać naczynia|змы́-вачь на-чы́-ня|мыть посуду}}; посудомойка — {{zmywarka|змы-ва́р-ка|посудомоечная машина}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/naczynia.mp3",
+    "verified": false
+  },
+  {
+    "id": "kubek",
+    "concept": "cup",
+    "text": "kubek",
+    "gender": "m",
+    "en": "Mug, cup",
+    "ru": "Кружка, чашка",
+    "ipa": "/ˈkubɛk/",
+    "soundEn": "KOO-bek",
+    "soundRu": "ку́-бэк",
+    "context": "Чашка с блюдцем — {{filiżanka|фи-ли-жа́н-ка|чашка}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/kubek.mp3",
+    "verified": false
+  },
+  {
+    "id": "talerz",
+    "concept": "plate",
+    "text": "talerz",
+    "gender": "m",
+    "en": "Plate",
+    "ru": "Тарелка",
+    "ipa": "/ˈtalɛʂ/",
+    "soundEn": "TAH-lesh",
+    "soundRu": "та́-леш",
+    "context": "Мужской род!",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/talerz.mp3",
+    "verified": false
+  },
+  {
+    "id": "lyzka",
+    "concept": "spoon",
+    "text": "łyżka",
+    "gender": "f",
+    "en": "Spoon",
+    "ru": "Ложка",
+    "ipa": "/ˈwɨʂka/",
+    "soundEn": "WISH-kah",
+    "soundRu": "у̯ы́ш-ка",
+    "context": "Чайная ложка — {{łyżeczka|у̯ы-жэ́ч-ка|ложечка}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/lyzka.mp3",
+    "verified": false
+  },
+  {
+    "id": "widelec",
+    "concept": "fork",
+    "text": "widelec",
+    "gender": "m",
+    "en": "Fork",
+    "ru": "Вилка",
+    "ipa": "/viˈdɛlɛt͡s/",
+    "soundEn": "vee-DEH-lets",
+    "soundRu": "ви-дэ́-лец",
+    "context": "Мужской род.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/widelec.mp3",
+    "verified": false
+  },
+  {
+    "id": "noz",
+    "concept": "knife",
+    "text": "nóż",
+    "gender": "m",
+    "en": "Knife",
+    "ru": "Нож",
+    "ipa": "/nuʂ/",
+    "soundEn": "noosh",
+    "soundRu": "нуш",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/noz.mp3",
+    "verified": false
+  },
+  {
+    "id": "patelnia",
+    "concept": "frying-pan",
+    "text": "patelnia",
+    "gender": "f",
+    "en": "Frying pan",
+    "ru": "Сковорода",
+    "ipa": "/paˈtɛlɲa/",
+    "soundEn": "pah-TEL-nyah",
+    "soundRu": "па-тэ́л-ня",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/patelnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "garnek",
+    "concept": "pot",
+    "text": "garnek",
+    "gender": "m",
+    "en": "Pot, saucepan",
+    "ru": "Кастрюля",
+    "ipa": "/ˈɡarnɛk/",
+    "soundEn": "GAHR-nek",
+    "soundRu": "га́р-нэк",
+    "context": "Похоже на русское «горшок».",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/garnek.mp3",
+    "verified": false
+  },
+  {
+    "id": "recznik",
+    "concept": "towel",
+    "text": "ręcznik",
+    "gender": "m",
+    "en": "Towel",
+    "ru": "Полотенце",
+    "ipa": "/ˈrɛnt͡ʂɲik/",
+    "soundEn": "REN-chnyeek",
+    "soundRu": "рэ́н-чник",
+    "context": "От {{ręka|рэ́н-ка|рука}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/recznik.mp3",
+    "verified": false
+  },
+  {
+    "id": "mydlo",
+    "concept": "soap",
+    "text": "mydło",
+    "gender": "n",
+    "en": "Soap",
+    "ru": "Мыло",
+    "ipa": "/ˈmɨdwɔ/",
+    "soundEn": "MIH-dwoh",
+    "soundRu": "мы́-ду̯о",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/mydlo.mp3",
+    "verified": false
+  },
+  {
+    "id": "papier-toaletowy",
+    "concept": "toilet-paper",
+    "text": "papier toaletowy",
+    "gender": "m",
+    "en": "Toilet paper",
+    "ru": "Туалетная бумага",
+    "ipa": "/ˈpapjɛr tɔalɛˈtɔvɨ/",
+    "soundEn": "PAH-pyer toh-ah-leh-TOH-vih",
+    "soundRu": "па́-пьер то-а-ле-то́-вы",
+    "categories": [
+      "home",
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/papier-toaletowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "zarowka",
+    "concept": "light-bulb",
+    "text": "żarówka",
+    "gender": "f",
+    "en": "Light bulb",
+    "ru": "Лампочка",
+    "ipa": "/ʐaˈrufka/",
+    "soundEn": "zhah-ROOF-kah",
+    "soundRu": "жа-ру́ф-ка",
+    "context": "Похоже на русское «жар».",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/zarowka.mp3",
+    "verified": false
+  },
+  {
+    "id": "lampa",
+    "concept": "lamp",
+    "text": "lampa",
+    "gender": "f",
+    "en": "Lamp",
+    "ru": "Лампа",
+    "ipa": "/ˈlampa/",
+    "soundEn": "LAHM-pah",
+    "soundRu": "ла́м-па",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/lampa.mp3",
+    "verified": false
+  },
+  {
+    "id": "gniazdko",
+    "concept": "socket",
+    "text": "gniazdko",
+    "gender": "n",
+    "en": "Socket (power point)",
+    "ru": "Розетка",
+    "ipa": "/ˈɡɲastkɔ/",
+    "soundEn": "GNYAHST-koh",
+    "soundRu": "гня́ст-ко",
+    "context": "Дословно «гнёздышко». Напряжение в Польше — 230 вольт, как в России.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/gniazdko.mp3",
+    "verified": false
+  },
+  {
+    "id": "kosz-na-smieci",
+    "concept": "rubbish-bin",
+    "text": "kosz na śmieci",
+    "gender": "m",
+    "en": "Rubbish bin",
+    "ru": "Мусорное ведро",
+    "ipa": "/kɔʂ na ˈɕmjɛt͡ɕi/",
+    "soundEn": "kohsh nah SHMYEH-chee",
+    "soundRu": "кош на сьмье́-чи",
+    "context": "{{kosz|кош|корзина}} + {{na śmieci|на сьмье́-чи|для мусора}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/kosz-na-smieci.mp3",
+    "verified": false
+  },
+  {
+    "id": "lustro",
+    "concept": "mirror",
+    "text": "lustro",
+    "gender": "n",
+    "en": "Mirror",
+    "ru": "Зеркало",
+    "ipa": "/ˈlustrɔ/",
+    "soundEn": "LOOS-troh",
+    "soundRu": "лу́с-тро",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/lustro.mp3",
+    "verified": false
+  },
+  {
+    "id": "poduszka",
+    "concept": "pillow",
+    "text": "poduszka",
+    "gender": "f",
+    "en": "Pillow",
+    "ru": "Подушка",
+    "ipa": "/pɔˈduʂka/",
+    "soundEn": "poh-DOOSH-kah",
+    "soundRu": "по-ду́ш-ка",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/poduszka.mp3",
+    "verified": false
+  },
+  {
+    "id": "koldra",
+    "concept": "blanket",
+    "text": "kołdra",
+    "gender": "f",
+    "en": "Duvet",
+    "ru": "Одеяло",
+    "ipa": "/ˈkɔwdra/",
+    "soundEn": "KOHW-drah",
+    "soundRu": "ко́у̯-дра",
+    "context": "Плед — {{koc|коц|плед, одеяло}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/koldra.mp3",
+    "verified": false
+  },
+  {
+    "id": "dywan",
+    "concept": "carpet",
+    "text": "dywan",
+    "gender": "m",
+    "en": "Carpet, rug",
+    "ru": "Ковёр",
+    "ipa": "/ˈdɨvan/",
+    "soundEn": "DIH-vahn",
+    "soundRu": "ды́-ван",
+    "context": "Ложный друг: не «диван», а «ковёр»! Диван — {{kanapa|ка-на́-па|диван}}.",
+    "categories": [
+      "home",
+      "false-friends"
+    ],
+    "audio": "audio/pl/words/dywan.mp3",
+    "verified": false
+  },
+  {
+    "id": "zaslona",
+    "concept": "curtain",
+    "text": "zasłona",
+    "gender": "f",
+    "en": "Curtain",
+    "ru": "Штора",
+    "ipa": "/zaˈswɔna/",
+    "soundEn": "zah-SWOH-nah",
+    "soundRu": "за-су̯о́-на",
+    "context": "Тюль — {{firanka|фи-ра́н-ка|тюль, занавеска}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/zaslona.mp3",
+    "verified": false
+  },
+  {
+    "id": "odkurzacz",
+    "concept": "vacuum-cleaner",
+    "text": "odkurzacz",
+    "gender": "m",
+    "en": "Vacuum cleaner",
+    "ru": "Пылесос",
+    "ipa": "/ɔtˈkuʐat͡ʂ/",
+    "soundEn": "oht-KOO-zhahch",
+    "soundRu": "от-ку́-жач",
+    "context": "От {{kurz|куш|пыль}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/odkurzacz.mp3",
+    "verified": false
+  },
+  {
+    "id": "zelazko",
+    "concept": "iron",
+    "text": "żelazko",
+    "gender": "n",
+    "en": "Iron (for clothes)",
+    "ru": "Утюг",
+    "ipa": "/ʐɛˈlaskɔ/",
+    "soundEn": "zheh-LAHS-koh",
+    "soundRu": "жэ-ла́с-ко",
+    "context": "От {{żelazo|жэ-ла́-зо|железо}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/zelazko.mp3",
+    "verified": false
+  },
+  {
+    "id": "prysznic",
+    "concept": "shower",
+    "text": "prysznic",
+    "gender": "m",
+    "en": "Shower",
+    "ru": "Душ",
+    "ipa": "/ˈprɨʂɲit͡s/",
+    "soundEn": "PRISH-nyeets",
+    "soundRu": "пры́ш-ниц",
+    "context": "{{wziąć prysznic|взьончь пры́ш-ниц|принять душ}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/prysznic.mp3",
+    "verified": false
+  },
+  {
+    "id": "kran",
+    "concept": "tap",
+    "text": "kran",
+    "gender": "m",
+    "en": "Tap",
+    "ru": "Кран",
+    "ipa": "/kran/",
+    "soundEn": "krahn",
+    "soundRu": "кран",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/pl/words/kran.mp3",
+    "verified": false
+  }
+]

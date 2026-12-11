@@ -1,0 +1,525 @@
+[
+  {
+    "id": "mieszkanie",
+    "concept": "apartment",
+    "text": "mieszkanie",
+    "gender": "n",
+    "en": "Apartment, flat",
+    "ru": "Квартира",
+    "ipa": "/mjɛʂˈkaɲɛ/",
+    "soundEn": "myesh-KAH-nyeh",
+    "soundRu": "мьеш-ка́-нье",
+    "context": "Снимать квартиру — {{wynajmować mieszkanie|вы-най-мо́-вачь мьеш-ка́-нье|снимать квартиру}}. От {{mieszkać|мье́ш-качь|жить}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/mieszkanie.mp3",
+    "verified": false
+  },
+  {
+    "id": "pokoj",
+    "concept": "room",
+    "text": "pokój",
+    "gender": "m",
+    "en": "Room",
+    "ru": "Комната",
+    "ipa": "/ˈpɔkuj/",
+    "soundEn": "POH-kooy",
+    "soundRu": "по́-куй",
+    "context": "Второе значение — «мир»: {{pokój|по́-куй|комната; мир}}. В гостинице: {{pokój dwuosobowy|по́-куй дву-о-со-бо́-вы|двухместный номер}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/pokoj.mp3",
+    "verified": false
+  },
+  {
+    "id": "sypialnia",
+    "concept": "bedroom",
+    "text": "sypialnia",
+    "gender": "f",
+    "en": "Bedroom",
+    "ru": "Спальня",
+    "ipa": "/sɨˈpjalɲa/",
+    "soundEn": "sih-PYAHL-nyah",
+    "soundRu": "сы-пья́л-ня",
+    "context": "От {{spać|спачь|спать}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/sypialnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "salon",
+    "concept": "living-room",
+    "text": "salon",
+    "gender": "m",
+    "en": "Living room",
+    "ru": "Гостиная",
+    "ipa": "/ˈsalɔn/",
+    "soundEn": "SAH-lohn",
+    "soundRu": "са́-лон",
+    "context": "Также {{pokój dzienny|по́-куй дже́н-ны|гостиная}}. И «салон» (магазин): {{salon fryzjerski|са́-лон фры-зье́р-ски|парикмахерская}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/salon.mp3",
+    "verified": false
+  },
+  {
+    "id": "kuchnia",
+    "concept": "kitchen",
+    "text": "kuchnia",
+    "gender": "f",
+    "en": "Kitchen; cuisine",
+    "ru": "Кухня",
+    "ipa": "/ˈkuxɲa/",
+    "soundEn": "KOOKH-nyah",
+    "soundRu": "ку́х-ня",
+    "context": "{{kuchnia polska|ку́х-ня по́л-ска|польская кухня}}. Плита — {{kuchenka|ку-хэ́н-ка|плита}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/kuchnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "lazienka",
+    "concept": "bathroom",
+    "text": "łazienka",
+    "gender": "f",
+    "en": "Bathroom",
+    "ru": "Ванная",
+    "ipa": "/waˈʑɛnka/",
+    "soundEn": "wah-ZHEN-kah",
+    "soundRu": "у̯а-зье́н-ка",
+    "context": "Сама ванна — {{wanna|ва́н-на|ванна}}. Туалет часто отдельно: {{ubikacja|у-би-ка́-цья|туалет (дома)}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/lazienka.mp3",
+    "verified": false
+  },
+  {
+    "id": "balkon",
+    "concept": "balcony",
+    "text": "balkon",
+    "gender": "m",
+    "en": "Balcony",
+    "ru": "Балкон",
+    "ipa": "/ˈbalkɔn/",
+    "soundEn": "BAHL-kohn",
+    "soundRu": "ба́л-кон",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/balkon.mp3",
+    "verified": false
+  },
+  {
+    "id": "drzwi",
+    "concept": "door",
+    "text": "drzwi",
+    "en": "Door",
+    "ru": "Дверь",
+    "ipa": "/dʐvi/",
+    "soundEn": "dzhvee",
+    "soundRu": "джви",
+    "context": "Только множественное число: {{Drzwi są zamknięte|джви сон зам-кнье́н-тэ|дверь закрыта}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/drzwi.mp3",
+    "verified": false
+  },
+  {
+    "id": "okno",
+    "concept": "window",
+    "text": "okno",
+    "gender": "n",
+    "en": "Window",
+    "ru": "Окно",
+    "ipa": "/ˈɔknɔ/",
+    "soundEn": "OHK-noh",
+    "soundRu": "о́к-но",
+    "context": "{{przy oknie|пшы о́к-нье|у окна}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/okno.mp3",
+    "verified": false
+  },
+  {
+    "id": "pietro",
+    "concept": "floor",
+    "text": "piętro",
+    "gender": "n",
+    "en": "Floor, storey",
+    "ru": "Этаж",
+    "ipa": "/ˈpjɛntrɔ/",
+    "soundEn": "PYEN-troh",
+    "soundRu": "пье́н-тро",
+    "context": "Ловушка: первый этаж — {{parter|па́р-тэр|первый этаж}}, а {{pierwsze piętro|пье́р-фшэ пье́н-тро|второй этаж}} — это уже второй! Счёт как в Европе.",
+    "categories": [
+      "home-bills",
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/pietro.mp3",
+    "verified": false
+  },
+  {
+    "id": "winda",
+    "concept": "lift",
+    "text": "winda",
+    "gender": "f",
+    "en": "Lift, elevator",
+    "ru": "Лифт",
+    "ipa": "/ˈvinda/",
+    "soundEn": "VEEN-dah",
+    "soundRu": "ви́н-да",
+    "context": "Не «лифт»! {{winda|ви́н-да|лифт}} — женского рода.",
+    "categories": [
+      "home-bills",
+      "international"
+    ],
+    "audio": "audio/pl/words/winda.mp3",
+    "verified": false
+  },
+  {
+    "id": "schody",
+    "concept": "stairs",
+    "text": "schody",
+    "en": "Stairs",
+    "ru": "Лестница",
+    "ipa": "/ˈsxɔdɨ/",
+    "soundEn": "SKHOH-dih",
+    "soundRu": "схо́-ды",
+    "context": "Только множественное число. Приставная лестница — {{drabina|дра-би́-на|стремянка}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/schody.mp3",
+    "verified": false
+  },
+  {
+    "id": "wlasciciel",
+    "concept": "landlord",
+    "text": "właściciel",
+    "gender": "m",
+    "en": "Landlord, owner",
+    "ru": "Хозяин, владелец",
+    "ipa": "/vwaɕˈt͡ɕit͡ɕɛl/",
+    "soundEn": "vwahsh-CHEE-chel",
+    "soundRu": "ву̯ась-чи́-чел",
+    "context": "Хозяйка — {{właścicielka|ву̯ась-чи-че́л-ка|хозяйка, владелица}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/wlasciciel.mp3",
+    "verified": false
+  },
+  {
+    "id": "najemca",
+    "concept": "tenant",
+    "text": "najemca",
+    "gender": "m",
+    "en": "Tenant",
+    "ru": "Съёмщик, арендатор",
+    "ipa": "/naˈjɛmt͡sa/",
+    "soundEn": "nah-YEHM-tsah",
+    "soundRu": "на-е́м-ца",
+    "context": "Договор аренды — {{umowa najmu|у-мо́-ва на́й-му|договор найма}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/najemca.mp3",
+    "verified": false
+  },
+  {
+    "id": "czynsz",
+    "concept": "rent",
+    "text": "czynsz",
+    "gender": "m",
+    "en": "Rent; service charge",
+    "ru": "Квартплата",
+    "ipa": "/t͡ʂɨnʂ/",
+    "soundEn": "chinsh",
+    "soundRu": "чынш",
+    "context": "Часто два платежа: хозяину за аренду и {{czynsz administracyjny|чынш ад-ми-нис-тра-цы́й-ны|плата за содержание дома}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/czynsz.mp3",
+    "verified": false,
+    "doubt": "{{czynsz|чынш|квартплата}} — и аренда, и плата управляющей компании; уточнить, как говорят съёмщики."
+  },
+  {
+    "id": "rachunki",
+    "concept": "utility-bill",
+    "text": "rachunki",
+    "en": "Bills (utilities)",
+    "ru": "Счета, коммунальные платежи",
+    "ipa": "/raˈxunki/",
+    "soundEn": "rah-KHOON-kee",
+    "soundRu": "ра-ху́н-ки",
+    "context": "Свет, газ, вода, интернет вместе — {{media|мэ́-дья|коммунальные услуги}}. Один счёт — {{rachunek|ра-ху́-нэк|счёт}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/rachunki.mp3",
+    "verified": false
+  },
+  {
+    "id": "prad",
+    "concept": "electricity",
+    "text": "prąd",
+    "gender": "m",
+    "en": "Electricity",
+    "ru": "Электричество, ток",
+    "ipa": "/prɔnt/",
+    "soundEn": "prohnt",
+    "soundRu": "пронт",
+    "context": "{{Nie ma prądu|нье ма про́н-ду|нет света (электричества)}}. Свет (лампа) — {{światło|сьфья́-ту̯о|свет}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/prad.mp3",
+    "verified": false
+  },
+  {
+    "id": "gaz",
+    "concept": "gas",
+    "text": "gaz",
+    "gender": "m",
+    "en": "Gas",
+    "ru": "Газ",
+    "ipa": "/ɡas/",
+    "soundEn": "gahs",
+    "soundRu": "гас",
+    "context": "Запах газа — звоните 992, аварийная газовая служба. Газовая плита — {{kuchenka gazowa|ку-хэ́н-ка га-зо́-ва|газовая плита}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/gaz.mp3",
+    "verified": false
+  },
+  {
+    "id": "ciepla-woda",
+    "concept": "hot-water",
+    "text": "ciepła woda",
+    "gender": "f",
+    "en": "Hot water",
+    "ru": "Горячая вода",
+    "ipa": "/ˈt͡ɕɛpwa ˈvɔda/",
+    "soundEn": "CHEH-pwah VOH-dah",
+    "soundRu": "че́-пу̯а во́-да",
+    "context": "{{Nie ma ciepłej wody|нье ма че́-пу̯эй во́-ды|нет горячей воды}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/ciepla-woda.mp3",
+    "verified": false
+  },
+  {
+    "id": "ogrzewanie",
+    "concept": "heating",
+    "text": "ogrzewanie",
+    "gender": "n",
+    "en": "Heating",
+    "ru": "Отопление",
+    "ipa": "/ɔɡʐɛˈvaɲɛ/",
+    "soundEn": "oh-gzheh-VAH-nyeh",
+    "soundRu": "о-гжэ-ва́-нье",
+    "context": "В многоэтажках часто центральное. Батарея — {{kaloryfer|ка-ло-ры́-фэр|батарея}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/ogrzewanie.mp3",
+    "verified": false
+  },
+  {
+    "id": "bojler",
+    "concept": "water-heater",
+    "text": "bojler",
+    "gender": "m",
+    "en": "Water heater (boiler)",
+    "ru": "Бойлер, водонагреватель",
+    "ipa": "/ˈbɔjlɛr/",
+    "soundEn": "BOY-ler",
+    "soundRu": "бо́й-лер",
+    "context": "Газовая колонка — {{piecyk gazowy|пье́-цык га-зо́-вы|газовая колонка}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/bojler.mp3",
+    "verified": false
+  },
+  {
+    "id": "klimatyzacja",
+    "concept": "air-conditioner",
+    "text": "klimatyzacja",
+    "gender": "f",
+    "en": "Air conditioning",
+    "ru": "Кондиционер",
+    "ipa": "/klimatɨˈzat͡sja/",
+    "soundEn": "klee-mah-tih-ZAH-tsyah",
+    "soundRu": "кли-ма-ты-за́-цья",
+    "context": "Сам прибор — {{klimatyzator|кли-ма-ты-за́-тор|кондиционер}}.",
+    "categories": [
+      "home-bills",
+      "international"
+    ],
+    "audio": "audio/pl/words/klimatyzacja.mp3",
+    "verified": false
+  },
+  {
+    "id": "licznik",
+    "concept": "meter",
+    "text": "licznik",
+    "gender": "m",
+    "en": "Meter",
+    "ru": "Счётчик",
+    "ipa": "/ˈlit͡ʂɲik/",
+    "soundEn": "LEECH-nyeek",
+    "soundRu": "ли́ч-ник",
+    "context": "{{licznik prądu|ли́ч-ник про́н-ду|счётчик электричества}}, {{licznik wody|ли́ч-ник во́-ды|счётчик воды}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/licznik.mp3",
+    "verified": false
+  },
+  {
+    "id": "sasiad",
+    "concept": "neighbour",
+    "text": "sąsiad",
+    "gender": "m",
+    "en": "Neighbour",
+    "ru": "Сосед",
+    "ipa": "/ˈsɔ̃ɕat/",
+    "soundEn": "SON-shaht",
+    "soundRu": "со́н-сят",
+    "context": "Соседка — {{sąsiadka|сон-ся́т-ка|соседка}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/sasiad.mp3",
+    "verified": false
+  },
+  {
+    "id": "wspolnota-mieszkaniowa",
+    "concept": "homeowners-association",
+    "text": "wspólnota mieszkaniowa",
+    "gender": "f",
+    "en": "Homeowners' association",
+    "ru": "Товарищество жильцов",
+    "ipa": "/fspulˈnɔta mjɛʂkaˈɲɔva/",
+    "soundEn": "fspool-NOH-tah myesh-kah-NYOH-vah",
+    "soundRu": "фспул-но́-та мьеш-ка-нё́-ва",
+    "context": "Похожее — {{spółdzielnia|спуу̯-дже́л-ня|кооператив}}. Объявления висят у входа в подъезд.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/wspolnota-mieszkaniowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "domofon",
+    "text": "domofon",
+    "gender": "m",
+    "en": "Door intercom",
+    "ru": "Домофон",
+    "ipa": "/dɔˈmɔfɔn/",
+    "soundEn": "doh-MOH-fohn",
+    "soundRu": "до-мо́-фон",
+    "context": "{{Proszę zadzwonić domofonem|про́-шэ задз-во́-ничь до-мо-фо́-нэм|позвоните в домофон}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/domofon.mp3",
+    "verified": false
+  },
+  {
+    "id": "zepsuty",
+    "concept": "broken",
+    "text": "zepsuty",
+    "en": "Broken",
+    "ru": "Сломанный",
+    "ipa": "/zɛpˈsutɨ/",
+    "soundEn": "zep-SOO-tih",
+    "soundRu": "зэп-су́-ты",
+    "context": "Формы: {{zepsuta|зэп-су́-та|ж. р.}}, {{zepsute|зэп-су́-тэ|ср. р.}}. {{Zepsuło się|зэп-су́-у̯о сье|сломалось}}.",
+    "categories": [
+      "home-bills",
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/zepsuty.mp3",
+    "verified": false
+  },
+  {
+    "id": "cieknie",
+    "concept": "its-leaking",
+    "text": "cieknie",
+    "en": "It's leaking",
+    "ru": "Протекает",
+    "ipa": "/ˈt͡ɕɛkɲɛ/",
+    "soundEn": "CHEK-nyeh",
+    "soundRu": "че́к-нье",
+    "context": "{{Kran cieknie|кран че́к-нье|кран течёт}}. Протечка — {{przeciek|пшэ́-чек|протечка}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/cieknie.mp3",
+    "verified": false
+  },
+  {
+    "id": "hydraulik",
+    "concept": "plumber",
+    "text": "hydraulik",
+    "gender": "m",
+    "en": "Plumber",
+    "ru": "Сантехник",
+    "ipa": "/xɨˈdrawlik/",
+    "soundEn": "khih-DRAHW-leek",
+    "soundRu": "хы-дра́у̯-лик",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/hydraulik.mp3",
+    "verified": false
+  },
+  {
+    "id": "elektryk",
+    "concept": "electrician",
+    "text": "elektryk",
+    "gender": "m",
+    "en": "Electrician",
+    "ru": "Электрик",
+    "ipa": "/ɛˈlɛktrɨk/",
+    "soundEn": "eh-LEK-trik",
+    "soundRu": "э-ле́к-трык",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/elektryk.mp3",
+    "verified": false
+  },
+  {
+    "id": "smieci",
+    "concept": "rubbish",
+    "text": "śmieci",
+    "en": "Rubbish, trash",
+    "ru": "Мусор",
+    "ipa": "/ˈɕmjɛt͡ɕi/",
+    "soundEn": "SHMYEH-chee",
+    "soundRu": "сьмье́-чи",
+    "context": "Только множественное число. Мусор сортируют по цветам: {{papier|па́-пьер|бумага}} — синий, {{szkło|шку̯о|стекло}} — зелёный, {{metale i tworzywa sztuczne|мэ-та́-ле и тфо-жы́-ва шту́ч-нэ|металл и пластик}} — жёлтый, {{bio|бьо|пищевые отходы}} — коричневый, {{zmieszane|змье-ша́-нэ|смешанные}} — чёрный.",
+    "categories": [
+      "home-bills",
+      "home"
+    ],
+    "audio": "audio/pl/words/smieci.mp3",
+    "verified": false
+  }
+]
