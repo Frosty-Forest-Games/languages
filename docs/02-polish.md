@@ -289,3 +289,33 @@ Built on the shared verb system (master plan §16). Decisions:
 - **Skipped on purpose:** stray dog and son-or-daughter (Georgian-specific), "in the morning" (rano
   covers it), midnight (the północ card), to-say (mówić covers it), and the Session B skips (§7). The remaining bank,
   culture and emergencies gaps are phrases, also for Session D.
+
+## 9. Fill-in Session D: phrases (Dec 2026)
+
+- **236 new phrase cards + 1 word, all `"verified": false`, with audio:** shopping 18, supermarket 17,
+  queues 8, restaurant 17, culture 12, transport 18, time and numbers 15, home and landlord 21,
+  bank 15 (+ the word "Wprowadź PIN"), offices 25, doctor and pharmacy 19, emergencies 10, phone 22,
+  everyday 19. 42 of them are 👂 heard phrases, and they carry 149 "Also said" versions.
+- **New phrase files:** `shopping.json`, `supermarket.json`, `queues.json`, `restaurant.json`,
+  `culture.json`, `transport.json`, `home.json`, `bank.json`, `documents.json`, `doctor.json`,
+  `emergencies.json`, `phone.json`, `everyday.json`; time and numbers went into `numbers-time.json`.
+- **New phrase decks** in the config, as in Georgian: 🏠 Home, landlord and repairs (the shared "hotel"
+  deck renamed), 🛒 Supermarket, 🏦 Bank and money, 🏛 Offices and documents, 🧍 Queues.
+- **Format:** the polite form is the card, usually "pan" (to a man), with "pani" (to a woman) and the
+  "ty" form under "Also said". Requests use "Proszę + infinitive", which needs no gender. Where the
+  speaker's gender changes the words, the card shows both forms ("Zgubiłem / Zgubiłam").
+- **Localized:** the cashier's questions ("Jak płacimy?", "Potrzebna torba?", "Paragon czy faktura?",
+  "Ma pan drobne?"), BLIK, deko at the counter, "Na miejscu czy na wynos?", kebab sauce (łagodny / ostry),
+  "Zapraszam", "Kto ostatni?", "Proszę przodem", numerek and the "stanowisko" display, the sworn translator
+  (tłumacz przysięgły) instead of a notary, e-recepta with code and PESEL, the emergency numbers
+  (112, 999, 998, 997, gas 992), the Sunday trading ban, "Co panu dolega?", "Częstujcie się!",
+  "Gość w dom, Bóg w dom", "Wesołego Alleluja!", "Do siego roku!", European floor numbering (parter).
+- **Linked, not duplicated:** smacznego = "enjoy your meal", "Do której jest otwarte?" = "what time does
+  it close?", "Jest wpół do drugiej" = "half past", "Spóźnię się" = "I'm running late", "Jaki jest pana
+  numer telefonu?" = "what's your number?". "To your health" is "Za pana zdrowie!" (Na zdrowie is the
+  existing "Cheers!" card).
+- **Readings:** the rules miss the "au" glide inside phrases (autobus, kaucja, hydraulika, restauracja)
+  and the stress of "chciałabym" (third syllable from the end, like "byliśmy"); both were fixed by hand.
+- **Skipped on purpose:** "He is risen indeed" (an Orthodox greeting; the Easter card mentions
+  "Chrystus zmartwychwstał"), "I want to get citizenship" and "How do I find out the decision?" (Offices
+  stays practical), and the word skips from Sessions B and C.

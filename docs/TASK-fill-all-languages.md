@@ -137,7 +137,7 @@ concept count per category.
 `npm run missing-concepts -- --lang <code>` (master plan §11 "Concept backbone").
 
 **Then per language, 4 sessions:**
-**Done:** 🇵🇱 Polish Session A, 🇵🇱 Polish Session B, 🇵🇱 Polish Session C (Dec 2026).
+**Done:** 🇵🇱 Polish Sessions A, B, C and D: Polish is complete (Dec 2026).
 
 Notes from 🇵🇱 Polish Session B, for the other languages:
 - **Link the old cards first.** Most cards built before Step 0 have no `concept`, so `missing-concepts`
@@ -154,6 +154,13 @@ Notes from 🇵🇱 Polish Session C:
   Culture), the phrase part waits for Session D.
 - **Places** fits well in Session C; **Offices** stays light (about 25 cards), as the plan says.
 - Add the missing pieces of Time, Food and Colors in the same session, as `missing-concepts` shows them.
+
+Notes from 🇵🇱 Polish Session D:
+- Add the phrase-only decks to the language's config first (Home / landlord as the renamed "hotel" deck,
+  Supermarket, Bank, Offices, Queues), as Georgian does.
+- Before writing a phrase, check that its id is free: a few phrases (Smacznego, Na zdrowie) were already
+  word cards and only needed their concept.
+- About 240 phrases fit in one session when written in 6 batches of 20–60.
 1. **Session A:** run `missing-concepts`, show the table (what the language has vs Georgian),
    then the **verb system** for this language (§3.2: config, tables) + ~20 verbs + the "How verbs work" deck
 2. **Session B:** categories, first half: Learn First check, Small talk, Shop / Supermarket, Restaurant

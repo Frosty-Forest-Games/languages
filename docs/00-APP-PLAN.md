@@ -535,7 +535,9 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   International words, Small talk phrases), localized to Poland, with audio. Details: `02-polish.md` §7. **🇵🇱 Polish
   Session C:** 429 more cards (27 verbs, Home and bills, Household, Bank, Offices (light), Places,
   Health, Emergencies, Body, People, Feelings, Culture, Clothes, Weather, Animals, Work, Tech, and the
-  gaps in Time and Food), localized to Poland, with audio. Details: `02-polish.md` §8.
+  gaps in Time and Food), localized to Poland, with audio. Details: `02-polish.md` §8. **🇵🇱 Polish Session D:** 236 phrases in every
+  phrase category (with 👂 heard phrases and "Also said" versions) and 5 new phrase decks, localized,
+  with audio. Polish is now filled to Georgian's level. Details: `02-polish.md` §9.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.
