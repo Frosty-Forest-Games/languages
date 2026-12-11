@@ -1,0 +1,434 @@
+[
+  {
+    "id": "bus",
+    "concept": "bus",
+    "text": "le bus",
+    "gender": "m",
+    "en": "Bus",
+    "ru": "Автобус",
+    "ipa": "/lə bys/",
+    "soundEn": "luh BÜS",
+    "soundRu": "лё бю́с",
+    "context": "Читается «бюс», {{s|эс}} на конце слышно. Междугородний автобус — {{le car|лё ка́р|междугородний автобус}} (не машина!).",
+    "categories": [
+      "transport",
+      "international"
+    ],
+    "audio": "audio/fr/words/bus.mp3",
+    "verified": false
+  },
+  {
+    "id": "train",
+    "concept": "train",
+    "text": "le train",
+    "gender": "m",
+    "en": "Train",
+    "ru": "Поезд",
+    "ipa": "/lə tʁɛ̃/",
+    "soundEn": "luh TRAⁿ",
+    "soundRu": "лё трэ́ⁿ",
+    "context": "Скоростной поезд — {{le TGV|лё тэ-жэ-вэ́|скоростной поезд}}; региональный — {{le TER|лё тэ-ё-э́р|региональный поезд}}. Железная дорога — {{la SNCF|ла эс-эн-сэ-э́ф|французские железные дороги}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/train.mp3",
+    "verified": false
+  },
+  {
+    "id": "rer",
+    "text": "le RER",
+    "gender": "m",
+    "en": "RER (Paris suburban express train)",
+    "ru": "Скоростная электричка (Париж)",
+    "ipa": "/lə ɛ.ʁø.ɛʁ/",
+    "soundEn": "luh eh-ruh-EHR",
+    "soundRu": "лё э-рё-э́р",
+    "context": "Читается по буквам. Линии {{A|а}}, {{B|бэ}}, {{C|сэ}}, {{D|дэ}}, {{E|ё}} идут через центр Парижа в пригороды; в аэропорт Шарль-де-Голль идёт линия {{B|бэ}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/rer.mp3",
+    "verified": false
+  },
+  {
+    "id": "tram",
+    "text": "le tram",
+    "gender": "m",
+    "en": "Tram",
+    "ru": "Трамвай",
+    "ipa": "/lə tʁam/",
+    "soundEn": "luh TRAHM",
+    "soundRu": "лё тра́м",
+    "context": "Полностью — {{le tramway|лё трам-уэ́|трамвай}}. Есть во многих городах Франции.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/tram.mp3",
+    "verified": false
+  },
+  {
+    "id": "gare-routiere",
+    "concept": "bus-station",
+    "text": "la gare routière",
+    "gender": "f",
+    "en": "Bus station",
+    "ru": "Автовокзал",
+    "ipa": "/la ɡaʁ ʁu.tjɛʁ/",
+    "soundEn": "lah gahr roo-TYEHR",
+    "soundRu": "ла гар ру-тьэ́р",
+    "context": "Отсюда уходят междугородние автобусы: {{le car|лё ка́р|автобус}}. Просто {{la gare|ла га́р|вокзал}} — железнодорожный вокзал.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/gare-routiere.mp3",
+    "verified": false
+  },
+  {
+    "id": "avion",
+    "concept": "plane",
+    "text": "l'avion",
+    "gender": "m",
+    "en": "Plane",
+    "ru": "Самолёт",
+    "ipa": "/la.vjɔ̃/",
+    "soundEn": "lah-VYOHⁿ",
+    "soundRu": "ла-вьо́ⁿ",
+    "context": "{{en avion|аⁿ-на-вьо́ⁿ|на самолёте}} — со связкой «н».",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/avion.mp3",
+    "verified": false
+  },
+  {
+    "id": "vol",
+    "concept": "flight",
+    "text": "le vol",
+    "gender": "m",
+    "en": "Flight",
+    "ru": "Рейс",
+    "ipa": "/lə vɔl/",
+    "soundEn": "luh VOL",
+    "soundRu": "лё во́ль",
+    "context": "{{le vol pour Nice|лё воль пур ни́с|рейс в Ниццу}}. Осторожно: {{le vol|лё во́ль|кража}} — ещё и «кража».",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/vol.mp3",
+    "verified": false
+  },
+  {
+    "id": "departs",
+    "concept": "departures",
+    "text": "départs",
+    "en": "Departures",
+    "ru": "Вылет, отправление",
+    "ipa": "/de.paʁ/",
+    "soundEn": "day-PAHR",
+    "soundRu": "дэ-па́р",
+    "context": "Табло в аэропорту и на вокзале. {{t|тэ}} и {{s|эс}} на конце не читаются. Одно отправление — {{le départ|лё дэ-па́р|отправление}}.",
+    "categories": [
+      "transport",
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/departs.mp3",
+    "verified": false
+  },
+  {
+    "id": "arrivees",
+    "concept": "arrivals",
+    "text": "arrivées",
+    "en": "Arrivals",
+    "ru": "Прилёт, прибытие",
+    "ipa": "/a.ʁi.ve/",
+    "soundEn": "ah-ree-VAY",
+    "soundRu": "а-ри-вэ́",
+    "context": "Табло в аэропорту и на вокзале. Одно прибытие — {{l'arrivée|ла-ри-вэ́|прибытие}}.",
+    "categories": [
+      "transport",
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/arrivees.mp3",
+    "verified": false
+  },
+  {
+    "id": "telepherique",
+    "concept": "cable-car",
+    "text": "le téléphérique",
+    "gender": "m",
+    "en": "Cable car",
+    "ru": "Канатная дорога",
+    "ipa": "/lə te.le.fe.ʁik/",
+    "soundEn": "luh tay-lay-fay-REEK",
+    "soundRu": "лё тэ-лэ-фэ-ри́к",
+    "context": "В горах и в некоторых городах (Гренобль, Брест). Кресельный подъёмник — {{le télésiège|лё тэ-лэ-сьэ́ж|кресельный подъёмник}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/telepherique.mp3",
+    "verified": false
+  },
+  {
+    "id": "voiture",
+    "concept": "car",
+    "text": "la voiture",
+    "gender": "f",
+    "en": "Car",
+    "ru": "Машина",
+    "ipa": "/la vwa.tyʁ/",
+    "soundEn": "lah vwah-TÜR",
+    "soundRu": "ла вуа-тю́р",
+    "context": "{{en voiture|аⁿ вуа-тю́р|на машине}}. В поезде {{voiture|вуа-тю́р|вагон}} значит «вагон»: {{voiture 12|вуа-тюр ду́з|вагон 12}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/voiture.mp3",
+    "verified": false
+  },
+  {
+    "id": "velo",
+    "concept": "bicycle",
+    "text": "le vélo",
+    "gender": "m",
+    "en": "Bicycle",
+    "ru": "Велосипед",
+    "ipa": "/lə ve.lo/",
+    "soundEn": "luh vay-LOH",
+    "soundRu": "лё вэ-ло́",
+    "context": "{{à vélo|а вэ-ло́|на велосипеде}}. В Париже городские велосипеды — {{Vélib'|вэ-ли́б}}. Велодорожка — {{la piste cyclable|ла пист си-кла́бль|велодорожка}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/velo.mp3",
+    "verified": false
+  },
+  {
+    "id": "chauffeur",
+    "concept": "driver",
+    "text": "le chauffeur",
+    "gender": "m",
+    "en": "Driver (bus, taxi)",
+    "ru": "Водитель",
+    "ipa": "/lə ʃo.fœʁ/",
+    "soundEn": "luh shoh-FUHR",
+    "soundRu": "лё шо-фё́р",
+    "context": "Водитель вообще — {{le conducteur|лё коⁿ-дюк-тё́р|водитель}}. В автобусе с водителем здороваются: {{Bonjour !|боⁿ-жу́р|здравствуйте}}",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/chauffeur.mp3",
+    "verified": false
+  },
+  {
+    "id": "passager",
+    "concept": "passenger",
+    "text": "le passager",
+    "gender": "m",
+    "en": "Passenger",
+    "ru": "Пассажир",
+    "ipa": "/lə pa.sa.ʒe/",
+    "soundEn": "luh pah-sah-ZHAY",
+    "soundRu": "лё па-са-жэ́",
+    "context": "Ж. р.: {{la passagère|ла па-са-жэ́р|пассажирка}}. В поездах и объявлениях — {{les voyageurs|лэ вуа-я-жё́р|пассажиры}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/passager.mp3",
+    "verified": false
+  },
+  {
+    "id": "s-bagages",
+    "concept": "luggage",
+    "text": "les bagages",
+    "gender": "m",
+    "en": "Luggage",
+    "ru": "Багаж",
+    "ipa": "/le ba.ɡaʒ/",
+    "soundEn": "lay bah-GAHZH",
+    "soundRu": "лэ ба-га́ж",
+    "context": "Обычно во мн. ч. Ручная кладь — {{le bagage à main|лё ба-га-жа мэ́ⁿ|ручная кладь}}. Камера хранения — {{la consigne|ла коⁿ-си́нь|камера хранения}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/s-bagages.mp3",
+    "verified": false
+  },
+  {
+    "id": "valise",
+    "concept": "suitcase",
+    "text": "la valise",
+    "gender": "f",
+    "en": "Suitcase",
+    "ru": "Чемодан",
+    "ipa": "/la va.liz/",
+    "soundEn": "lah vah-LEEZ",
+    "soundRu": "ла ва-ли́з",
+    "context": "{{faire sa valise|фэр са ва-ли́з|собирать чемодан}}. Рюкзак — {{le sac à dos|лё са-ка до́|рюкзак}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/valise.mp3",
+    "verified": false
+  },
+  {
+    "id": "route",
+    "concept": "road",
+    "text": "la route",
+    "gender": "f",
+    "en": "Road",
+    "ru": "Дорога",
+    "ipa": "/la ʁut/",
+    "soundEn": "lah ROOT",
+    "soundRu": "ла ру́т",
+    "context": "{{Bonne route !|бон ру́т|счастливого пути! (водителю)}} Шоссе — {{l'autoroute|ло-то-ру́т|автомагистраль}}, она часто платная: {{le péage|лё пэ-а́ж|пункт оплаты}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/route.mp3",
+    "verified": false
+  },
+  {
+    "id": "passe-navigo",
+    "concept": "travel-card",
+    "text": "le passe Navigo",
+    "gender": "m",
+    "en": "Navigo travel card (Paris)",
+    "ru": "Проездная карта (Париж)",
+    "ipa": "/lə pas na.vi.ɡo/",
+    "soundEn": "luh pahs nah-vee-GOH",
+    "soundRu": "лё пас на-ви-го́",
+    "context": "Официальное написание — {{passe|пас|пропуск}}; в разговоре и на сайтах часто {{pass|пас|пропуск}}. Карта для метро, {{RER|э-рё-э́р}}, автобусов и трамваев Парижа. Для разовых поездок — {{Navigo Easy|на-ви-го и-зи́}}. В других городах свои карты.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/passe-navigo.mp3",
+    "verified": false
+  },
+  {
+    "id": "recharger",
+    "concept": "top-up",
+    "text": "recharger",
+    "en": "Top up, recharge (a card)",
+    "ru": "Пополнить",
+    "ipa": "/ʁə.ʃaʁ.ʒe/",
+    "soundEn": "ruh-shahr-ZHAY",
+    "soundRu": "рё-шар-жэ́",
+    "context": "Так написано на автоматах: {{Recharger mon passe|рё-шар-жэ моⁿ па́с|пополнить мою карту}}. Пополнение — {{la recharge|ла рё-ша́рж|пополнение}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/recharger.mp3",
+    "verified": false
+  },
+  {
+    "id": "ticket",
+    "text": "le ticket",
+    "gender": "m",
+    "en": "Ticket (metro, bus)",
+    "ru": "Билет (на метро, автобус)",
+    "ipa": "/lə ti.kɛ/",
+    "soundEn": "luh tee-KEH",
+    "soundRu": "лё ти-кэ́",
+    "context": "Для метро и автобуса говорят {{ticket|ти-кэ́|билет}}, для поезда и самолёта — {{billet|би-йэ́|билет}}. Не выбрасывайте билет до выхода: бывают контролёры.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/ticket.mp3",
+    "verified": false
+  },
+  {
+    "id": "composter",
+    "text": "composter",
+    "en": "Validate (a ticket)",
+    "ru": "Прокомпостировать",
+    "ipa": "/kɔ̃.pɔs.te/",
+    "soundEn": "kohⁿ-pos-TAY",
+    "soundRu": "коⁿ-пос-тэ́",
+    "context": "Бумажный билет на поезд прокомпостируйте в автомате до посадки (электронный не нужно): {{Compostez votre billet|коⁿ-пос-тэ во-трё би-йэ́|прокомпостируйте билет}}. Карту в автобусе прикладывают — {{valider|ва-ли-дэ́|валидировать}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/composter.mp3",
+    "verified": false
+  },
+  {
+    "id": "quai",
+    "text": "le quai",
+    "gender": "m",
+    "en": "Platform",
+    "ru": "Платформа, перрон",
+    "ipa": "/lə ke/",
+    "soundEn": "luh KAY",
+    "soundRu": "лё кэ́",
+    "context": "Путь на табло — {{la voie|ла вуа́|путь}}: {{voie 5|вуа сэ́ⁿк|путь 5}}. {{Quai|кэ}} ещё значит «набережная»: {{les quais de Seine|лэ кэ дё сэ́н|набережные Сены}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/quai.mp3",
+    "verified": false
+  },
+  {
+    "id": "correspondance",
+    "text": "la correspondance",
+    "gender": "f",
+    "en": "Change, connection (metro, train)",
+    "ru": "Пересадка",
+    "ipa": "/la kɔ.ʁɛs.pɔ̃.dɑ̃s/",
+    "soundEn": "lah koh-res-pohⁿ-DAHⁿS",
+    "soundRu": "ла ко-рэс-поⁿ-да́ⁿс",
+    "context": "В метро — указатели {{Correspondance|ко-рэс-поⁿ-да́ⁿс|пересадка}} к другим линиям. Выход — {{Sortie|сор-ти́|выход}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/correspondance.mp3",
+    "verified": false
+  },
+  {
+    "id": "aller-retour",
+    "text": "l'aller-retour",
+    "gender": "m",
+    "en": "Return ticket",
+    "ru": "Билет туда и обратно",
+    "ipa": "/la.le.ʁə.tuʁ/",
+    "soundEn": "lah-lay-ruh-TOOR",
+    "soundRu": "ла-лэ-рё-ту́р",
+    "context": "В одну сторону — {{un aller simple|эⁿ-на-лэ сэ́ⁿпль|билет в одну сторону}}. {{Un aller-retour pour Lyon, s'il vous plaît|эⁿ-на-лэ-рё-тур пур льо́ⁿ, силь ву плэ́|билет туда и обратно до Лиона, пожалуйста}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/aller-retour.mp3",
+    "verified": false
+  },
+  {
+    "id": "greve",
+    "text": "la grève",
+    "gender": "f",
+    "en": "Strike",
+    "ru": "Забастовка",
+    "ipa": "/la ɡʁɛv/",
+    "soundEn": "lah GREV",
+    "soundRu": "ла грэ́в",
+    "context": "Во Франции транспорт бастует нередко. {{en grève|аⁿ грэ́в|бастует}}, {{trafic perturbé|тра-фик пэр-тюр-бэ́|движение нарушено}}: проверяйте расписание.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/greve.mp3",
+    "verified": false
+  },
+  {
+    "id": "amende",
+    "text": "l'amende",
+    "gender": "f",
+    "en": "Fine (penalty)",
+    "ru": "Штраф",
+    "ipa": "/la.mɑ̃d/",
+    "soundEn": "lah-MAHⁿD",
+    "soundRu": "ла-ма́ⁿд",
+    "context": "Без билета или без валидации выпишут штраф. Контролёры — {{les contrôleurs|лэ коⁿ-тро-лё́р|контролёры}}. Штраф за парковку — {{le PV|лё пэ-вэ́|штраф (квитанция)}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/words/amende.mp3",
+    "verified": false
+  }
+]

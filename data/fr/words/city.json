@@ -40,5 +40,191 @@
     },
     "audio": "audio/fr/words/centre-ville.mp3",
     "verified": false
+  },
+  {
+    "id": "ville",
+    "concept": "city",
+    "text": "la ville",
+    "gender": "f",
+    "en": "City, town",
+    "ru": "Город",
+    "ipa": "/la vil/",
+    "soundEn": "lah VEEL",
+    "soundRu": "ла ви́ль",
+    "context": "{{en ville|аⁿ ви́ль|в городе, в центр}}. Не путать с {{la villa|ла ви-ла́|вилла}}: в {{ville|виль|город}} звучит «ль», без «й».",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/ville.mp3",
+    "verified": false
+  },
+  {
+    "id": "village",
+    "concept": "village",
+    "text": "le village",
+    "gender": "m",
+    "en": "Village",
+    "ru": "Деревня, село",
+    "ipa": "/lə vi.laʒ/",
+    "soundEn": "luh vee-LAHZH",
+    "soundRu": "лё ви-ла́ж",
+    "context": "Здесь {{ill|иль}} читается «иль», как в {{ville|виль|город}}, а не «й».",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/village.mp3",
+    "verified": false
+  },
+  {
+    "id": "vieille-ville",
+    "concept": "old-town",
+    "text": "la vieille ville",
+    "gender": "f",
+    "en": "Old Town",
+    "ru": "Старый город",
+    "ipa": "/la vjɛj vil/",
+    "soundEn": "lah vyehy VEEL",
+    "soundRu": "ла вьэй ви́ль",
+    "context": "Ещё говорят {{le centre historique|лё саⁿ-трё-ис-то-ри́к|исторический центр}} или {{le vieux quartier|лё вьё кар-тьэ́|старый квартал}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/vieille-ville.mp3",
+    "verified": false
+  },
+  {
+    "id": "riviere",
+    "concept": "river",
+    "text": "la rivière",
+    "gender": "f",
+    "en": "River",
+    "ru": "Река",
+    "ipa": "/la ʁi.vjɛʁ/",
+    "soundEn": "lah ree-VYEHR",
+    "soundRu": "ла ри-вьэ́р",
+    "context": "Большая река, которая впадает в море, — {{le fleuve|лё флё́в|большая река}}: {{la Seine|ла сэ́н|Сена}}, {{la Loire|ла луа́р|Луара}}. На берегу — {{au bord de l'eau|о бор дё ло́|у воды}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/riviere.mp3",
+    "verified": false
+  },
+  {
+    "id": "feu",
+    "concept": "traffic-light",
+    "text": "le feu",
+    "gender": "m",
+    "en": "Traffic light",
+    "ru": "Светофор",
+    "ipa": "/lə fø/",
+    "soundEn": "luh FUH",
+    "soundRu": "лё фё́",
+    "context": "Буквально «огонь». {{le feu rouge|лё фё ру́ж|красный свет}}, {{au feu, tournez à droite|о фё́, тур-нэ а друа́т|на светофоре поверните направо}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/feu.mp3",
+    "verified": false
+  },
+  {
+    "id": "nord",
+    "concept": "north",
+    "text": "le nord",
+    "gender": "m",
+    "en": "North",
+    "ru": "Север",
+    "ipa": "/lə nɔʁ/",
+    "soundEn": "luh NOR",
+    "soundRu": "лё но́р",
+    "context": "{{d|дэ}} на конце не читается. {{au nord|о но́р|на севере}}; {{le Nord|лё но́р|Север (регион Франции)}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/nord.mp3",
+    "verified": false
+  },
+  {
+    "id": "sud",
+    "concept": "south",
+    "text": "le sud",
+    "gender": "m",
+    "en": "South",
+    "ru": "Юг",
+    "ipa": "/lə syd/",
+    "soundEn": "luh SÜD",
+    "soundRu": "лё сю́д",
+    "context": "Здесь {{d|дэ}} читается. Юг Франции часто называют {{le Midi|лё ми-ди́|Юг Франции}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/sud.mp3",
+    "verified": false
+  },
+  {
+    "id": "est",
+    "concept": "east",
+    "text": "l'est",
+    "gender": "m",
+    "en": "East",
+    "ru": "Восток",
+    "ipa": "/lɛst/",
+    "soundEn": "lest",
+    "soundRu": "лэст",
+    "context": "{{s|эс}} и {{t|тэ}} на конце читаются. {{à l'est de Paris|а лэст дё па-ри́|к востоку от Парижа}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/est.mp3",
+    "verified": false
+  },
+  {
+    "id": "ouest",
+    "concept": "west",
+    "text": "l'ouest",
+    "gender": "m",
+    "en": "West",
+    "ru": "Запад",
+    "ipa": "/lwɛst/",
+    "soundEn": "lwest",
+    "soundRu": "луэст",
+    "context": "{{au sud-ouest|о сю-дуэ́ст|на юго-западе}}. На указателях дорог встречается сокращение {{O|о}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/ouest.mp3",
+    "verified": false
+  },
+  {
+    "id": "entre",
+    "concept": "between",
+    "text": "entre",
+    "en": "Between",
+    "ru": "Между",
+    "ipa": "/ɑ̃tʁ/",
+    "soundEn": "ahⁿtr",
+    "soundRu": "аⁿтр",
+    "context": "{{entre la gare et la poste|аⁿтр ла гар э ла по́ст|между вокзалом и почтой}}. {{Entre nous|аⁿтр ну́|между нами}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/entre.mp3",
+    "verified": false
+  },
+  {
+    "id": "plan",
+    "concept": "map",
+    "text": "le plan",
+    "gender": "m",
+    "en": "Map (of a town)",
+    "ru": "Карта (города)",
+    "ipa": "/lə plɑ̃/",
+    "soundEn": "luh PLAHⁿ",
+    "soundRu": "лё пла́ⁿ",
+    "context": "{{le plan du métro|лё плаⁿ дю мэ-тро́|схема метро}}, {{un plan de la ville|эⁿ плаⁿ дё ла ви́ль|карта города}}. Карта страны или дорог — {{la carte|ла ка́рт|карта}}.",
+    "categories": [
+      "city"
+    ],
+    "audio": "audio/fr/words/plan.mp3",
+    "verified": false
   }
 ]

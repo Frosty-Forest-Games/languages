@@ -1,0 +1,455 @@
+[
+  {
+    "id": "prochaine-station",
+    "concept": "next-station",
+    "text": "prochaine station",
+    "en": "Next station",
+    "ru": "Следующая станция",
+    "ipa": "/pʁɔ.ʃɛn sta.sjɔ̃/",
+    "soundEn": "proh-shen stah-SYOHⁿ",
+    "soundRu": "про-шэн ста-сьо́ⁿ",
+    "context": "Так объявляют в метро и {{RER|э-рё-э́р}}; в автобусе и трамвае — {{prochain arrêt|про-шэⁿ-на-рэ́|следующая остановка}}.",
+    "categories": [
+      "in-the-wild",
+      "transport"
+    ],
+    "audio": "audio/fr/words/prochaine-station.mp3",
+    "verified": false
+  },
+  {
+    "id": "avenue",
+    "concept": "avenue",
+    "text": "l'avenue",
+    "gender": "f",
+    "en": "Avenue",
+    "ru": "Проспект, авеню",
+    "ipa": "/la.və.ny/",
+    "soundEn": "lah-vuh-NÜ",
+    "soundRu": "ла-вё-ню́",
+    "context": "На табличках — {{av.|а-вё-ню́}}. Широкая улица с деревьями — {{le boulevard|лё буль-ва́р|бульвар}} ({{bd|буль-ва́р}}).",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/fr/words/avenue.mp3",
+    "verified": false
+  },
+  {
+    "id": "ruelle",
+    "concept": "lane",
+    "text": "la ruelle",
+    "gender": "f",
+    "en": "Lane, side street",
+    "ru": "Переулок",
+    "ipa": "/la ʁɥɛl/",
+    "soundEn": "lah RWEL",
+    "soundRu": "ла рюэ́ль",
+    "context": "Уменьшительное от {{la rue|ла рю́|улица}}. Ещё бывает {{l'allée|ла-лэ́|аллея, проход}} и {{le passage|лё па-са́ж|крытый пассаж}}.",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/fr/words/ruelle.mp3",
+    "verified": false
+  },
+  {
+    "id": "impasse",
+    "concept": "dead-end",
+    "text": "l'impasse",
+    "gender": "f",
+    "en": "Dead end",
+    "ru": "Тупик",
+    "ipa": "/lɛ̃.pas/",
+    "soundEn": "laⁿ-PAHS",
+    "soundRu": "лэⁿ-па́с",
+    "context": "Так называются улицы-тупики: {{Impasse des Lilas|эⁿ-пас дэ ли-ла́|тупик Сирени}}. Дорожный знак: {{Voie sans issue|вуа саⁿ-зи-сю́|нет сквозного проезда}}.",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/fr/words/impasse.mp3",
+    "verified": false
+  },
+  {
+    "id": "place",
+    "concept": "seat",
+    "text": "la place",
+    "gender": "f",
+    "en": "Square (in a town); seat, place",
+    "ru": "Площадь; место",
+    "ipa": "/la plas/",
+    "soundEn": "lah PLAHS",
+    "soundRu": "ла пла́с",
+    "context": "Два значения: {{la place de la Concorde|ла плас дё ла коⁿ-ко́рд|площадь Согласия}} и место в транспорте: {{Cette place est libre ?|сэт плас э ли́бр|это место свободно?}} Купить место — {{réserver une place|рэ-зэр-вэ юн пла́с|забронировать место}}.",
+    "categories": [
+      "in-the-wild",
+      "city",
+      "transport"
+    ],
+    "audio": "audio/fr/words/place.mp3",
+    "verified": false
+  },
+  {
+    "id": "quartier",
+    "concept": "neighbourhood",
+    "text": "le quartier",
+    "gender": "m",
+    "en": "Neighbourhood, quarter",
+    "ru": "Район, квартал",
+    "ipa": "/lə kaʁ.tje/",
+    "soundEn": "luh kahr-TYAY",
+    "soundRu": "лё кар-тьэ́",
+    "context": "{{un quartier calme|эⁿ кар-тьэ ка́льм|тихий район}}, {{le Quartier latin|лё кар-тьэ ла-тэ́ⁿ|Латинский квартал}}. {{qu|к}} читается «к».",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/fr/words/quartier.mp3",
+    "verified": false
+  },
+  {
+    "id": "arrondissement",
+    "concept": "district",
+    "text": "l'arrondissement",
+    "gender": "m",
+    "en": "District (of Paris, Lyon, Marseille)",
+    "ru": "Округ (района города)",
+    "ipa": "/la.ʁɔ̃.dis.mɑ̃/",
+    "soundEn": "lah-rohⁿ-dees-MAHⁿ",
+    "soundRu": "ла-роⁿ-дис-ма́ⁿ",
+    "context": "В Париже 20 округов. Номер прячется в индексе: 75011 — {{le onzième|лё оⁿ-зьэ́м|одиннадцатый}}; говорят {{dans le 11e|даⁿ лё оⁿ-зьэ́м|в 11-м (округе)}}.",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/fr/words/arrondissement.mp3",
+    "verified": false
+  },
+  {
+    "id": "immeuble",
+    "concept": "building",
+    "text": "l'immeuble",
+    "gender": "m",
+    "en": "Building, block of flats",
+    "ru": "Здание, жилой дом",
+    "ipa": "/li.mœbl/",
+    "soundEn": "lee-MUHBL",
+    "soundRu": "ли-мё́бль",
+    "context": "Жилой многоквартирный дом. Здание вообще — {{le bâtiment|лё ба-ти-ма́ⁿ|здание; корпус}}. Код на двери подъезда — {{le digicode|лё ди-жи-ко́д|кодовый замок}}.",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/fr/words/immeuble.mp3",
+    "verified": false
+  },
+  {
+    "id": "batiment",
+    "concept": "block",
+    "text": "le bâtiment",
+    "gender": "m",
+    "en": "Building; block (Bât. A on addresses)",
+    "ru": "Здание; корпус",
+    "ipa": "/lə ba.ti.mɑ̃/",
+    "soundEn": "luh bah-tee-MAHⁿ",
+    "soundRu": "лё ба-ти-ма́ⁿ",
+    "context": "В адресах — {{Bât. B, escalier 2|ба-ти-маⁿ бэ́, эс-ка-льэ дё́|корпус Б, подъезд 2}}; этаж — {{étage|э-та́ж|этаж}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/batiment.mp3",
+    "verified": false
+  },
+  {
+    "id": "pont",
+    "concept": "bridge",
+    "text": "le pont",
+    "gender": "m",
+    "en": "Bridge",
+    "ru": "Мост",
+    "ipa": "/lə pɔ̃/",
+    "soundEn": "luh POHⁿ",
+    "soundRu": "лё по́ⁿ",
+    "context": "{{t|тэ}} не читается. {{le Pont Neuf|лё поⁿ нё́ф|Новый мост}} — самый старый мост Парижа.",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/fr/words/pont.mp3",
+    "verified": false
+  },
+  {
+    "id": "boulangerie",
+    "concept": "bakery",
+    "text": "la boulangerie",
+    "gender": "f",
+    "en": "Bakery",
+    "ru": "Булочная, пекарня",
+    "ipa": "/la bu.lɑ̃ʒ.ʁi/",
+    "soundEn": "lah boo-lahⁿzh-REE",
+    "soundRu": "ла бу-лаⁿж-ри́",
+    "context": "Здесь покупают хлеб каждый день: {{une baguette|юн ба-гэ́т|багет}}, {{un croissant|эⁿ круа-са́ⁿ|круассан}}. Пирожные — в {{la pâtisserie|ла па-тис-ри́|кондитерская}}. Входя, говорят {{Bonjour !|боⁿ-жу́р|здравствуйте}} — это обязательно.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/fr/words/boulangerie.mp3",
+    "verified": false
+  },
+  {
+    "id": "marche",
+    "concept": "market",
+    "text": "le marché",
+    "gender": "m",
+    "en": "Market",
+    "ru": "Рынок",
+    "ipa": "/lə maʁ.ʃe/",
+    "soundEn": "luh mahr-SHAY",
+    "soundRu": "лё мар-шэ́",
+    "context": "Уличный рынок бывает 1–3 раза в неделю, обычно утром. Крытый рынок — {{le marché couvert|лё мар-шэ ку-вэ́р|крытый рынок}}; блошиный — {{le marché aux puces|лё мар-шэ о пю́с|блошиный рынок}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/fr/words/marche.mp3",
+    "verified": false
+  },
+  {
+    "id": "coiffeur",
+    "concept": "hairdressers",
+    "text": "le coiffeur",
+    "gender": "m",
+    "en": "Hairdresser's",
+    "ru": "Парикмахерская",
+    "ipa": "/lə kwa.fœʁ/",
+    "soundEn": "luh kwah-FUHR",
+    "soundRu": "лё куа-фё́р",
+    "context": "Так называют и мастера, и салон: {{aller chez le coiffeur|а-лэ шэ лё куа-фё́р|сходить в парикмахерскую}}. Женщина-мастер — {{la coiffeuse|ла куа-фё́з|парикмахер}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/coiffeur.mp3",
+    "verified": false
+  },
+  {
+    "id": "institut-de-beaute",
+    "concept": "beauty-salon",
+    "text": "l'institut de beauté",
+    "gender": "m",
+    "en": "Beauty salon",
+    "ru": "Салон красоты",
+    "ipa": "/lɛ̃s.ti.ty də bo.te/",
+    "soundEn": "laⁿs-tee-tü duh boh-TAY",
+    "soundRu": "лэⁿс-ти-тю дё бо-тэ́",
+    "context": "Маникюр, уход за лицом. {{s|эс}} в {{institut|эⁿс-ти-тю́|институт}} читается, {{t|тэ}} на конце — нет.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/institut-de-beaute.mp3",
+    "verified": false
+  },
+  {
+    "id": "reparation",
+    "concept": "repair",
+    "text": "la réparation",
+    "gender": "f",
+    "en": "Repair",
+    "ru": "Ремонт",
+    "ipa": "/la ʁe.pa.ʁa.sjɔ̃/",
+    "soundEn": "lah ray-pah-rah-SYOHⁿ",
+    "soundRu": "ла рэ-па-ра-сьо́ⁿ",
+    "context": "На вывесках: {{Réparation téléphones|рэ-па-ра-сьоⁿ тэ-лэ-фо́н|ремонт телефонов}}. Обувь и ключи — {{la cordonnerie|ла кор-дон-ри́|ремонт обуви, изготовление ключей}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/reparation.mp3",
+    "verified": false
+  },
+  {
+    "id": "bricolage",
+    "concept": "building-materials",
+    "text": "le bricolage",
+    "gender": "m",
+    "en": "DIY, hardware (store)",
+    "ru": "Хозтовары, стройматериалы",
+    "ipa": "/lə bʁi.kɔ.laʒ/",
+    "soundEn": "luh bree-koh-LAHZH",
+    "soundRu": "лё бри-ко-ла́ж",
+    "context": "Буквально «мастерить своими руками». Большие магазины — {{Leroy Merlin|лё-руа мэр-лэ́ⁿ}}, {{Castorama|кас-то-ра-ма́}}. Магазин мелочей — {{la quincaillerie|ла кэⁿ-кай-ри́|скобяная лавка}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/fr/words/bricolage.mp3",
+    "verified": false
+  },
+  {
+    "id": "fleuriste",
+    "concept": "flowers",
+    "text": "le fleuriste",
+    "gender": "m",
+    "en": "Florist",
+    "ru": "Цветочный магазин",
+    "ipa": "/lə flœ.ʁist/",
+    "soundEn": "luh fluh-REEST",
+    "soundRu": "лё флё-ри́ст",
+    "context": "И мастер, и магазин. Цветы — {{les fleurs|лэ флё́р|цветы}}. Хризантемы во Франции дарят только на кладбище.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/fleuriste.mp3",
+    "verified": false
+  },
+  {
+    "id": "opticien",
+    "concept": "optician",
+    "text": "l'opticien",
+    "gender": "m",
+    "en": "Optician",
+    "ru": "Оптика",
+    "ipa": "/lɔp.ti.sjɛ̃/",
+    "soundEn": "lop-tee-SYAⁿ",
+    "soundRu": "лоп-ти-сьэ́ⁿ",
+    "context": "На вывеске часто {{Optique|оп-ти́к|оптика}}. Очки — {{les lunettes|лэ лю-нэ́т|очки}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/opticien.mp3",
+    "verified": false
+  },
+  {
+    "id": "dentiste",
+    "concept": "dentist-dental-clinic",
+    "text": "le dentiste",
+    "gender": "m",
+    "en": "Dentist",
+    "ru": "Стоматолог",
+    "ipa": "/lə dɑ̃.tist/",
+    "soundEn": "luh dahⁿ-TEEST",
+    "soundRu": "лё даⁿ-ти́ст",
+    "context": "Клиника — {{le cabinet dentaire|лё ка-би-нэ даⁿ-тэ́р|стоматологический кабинет}}. Зуб — {{la dent|ла да́ⁿ|зуб}}.",
+    "categories": [
+      "in-the-wild",
+      "health"
+    ],
+    "audio": "audio/fr/words/dentiste.mp3",
+    "verified": false
+  },
+  {
+    "id": "laverie",
+    "concept": "laundry",
+    "text": "la laverie",
+    "gender": "f",
+    "en": "Launderette",
+    "ru": "Прачечная",
+    "ipa": "/la la.vʁi/",
+    "soundEn": "lah lah-VREE",
+    "soundRu": "ла ла-ври́",
+    "context": "Самообслуживание — {{laverie automatique|ла-ври о-то-ма-ти́к|прачечная-автомат}}. Химчистка — {{le pressing|лё прэ-си́нг|химчистка}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/laverie.mp3",
+    "verified": false
+  },
+  {
+    "id": "parking",
+    "concept": "parking",
+    "text": "le parking",
+    "gender": "m",
+    "en": "Car park, parking",
+    "ru": "Парковка, стоянка",
+    "ipa": "/lə paʁ.kiŋ/",
+    "soundEn": "luh pahr-KEENG",
+    "soundRu": "лё пар-ки́нг",
+    "context": "«Паркинг» с ударением на конце. Парковка на улице — {{le stationnement|лё ста-сьон-ма́ⁿ|стоянка}}: {{Stationnement interdit|ста-сьон-маⁿ эⁿ-тэр-ди́|стоянка запрещена}}, {{payant|пэ-я́ⁿ|платная}}.",
+    "categories": [
+      "in-the-wild",
+      "transport",
+      "international"
+    ],
+    "audio": "audio/fr/words/parking.mp3",
+    "verified": false
+  },
+  {
+    "id": "reserve-au-personnel",
+    "concept": "staff-only",
+    "text": "réservé au personnel",
+    "en": "Staff only",
+    "ru": "Только для персонала",
+    "ipa": "/ʁe.zɛʁ.ve o pɛʁ.sɔ.nɛl/",
+    "soundEn": "ray-zehr-vay oh pehr-soh-NEL",
+    "soundRu": "рэ-зэр-вэ о пэр-со-нэ́ль",
+    "context": "Ещё пишут {{Privé|при-вэ́|частное, посторонним вход запрещён}} или {{Accès réservé|ак-сэ рэ-зэр-вэ́|вход только для…}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/reserve-au-personnel.mp3",
+    "verified": false
+  },
+  {
+    "id": "a-vendre",
+    "concept": "for-sale",
+    "text": "à vendre",
+    "en": "For sale",
+    "ru": "Продаётся",
+    "ipa": "/a vɑ̃dʁ/",
+    "soundEn": "ah VAHⁿDR",
+    "soundRu": "а ва́ⁿдр",
+    "context": "На окнах квартир и машин. Глагол — {{vendre|ваⁿдр|продавать}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/a-vendre.mp3",
+    "verified": false
+  },
+  {
+    "id": "a-louer",
+    "concept": "for-rent",
+    "text": "à louer",
+    "en": "For rent",
+    "ru": "Сдаётся",
+    "ipa": "/a lwe/",
+    "soundEn": "ah LWAY",
+    "soundRu": "а луэ́",
+    "context": "Объявления о квартирах — в агентствах: {{l'agence immobilière|ла-жаⁿс и-мо-би-льэ́р|агентство недвижимости}}. Глагол — {{louer|луэ|сдавать, снимать}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/fr/words/a-louer.mp3",
+    "verified": false
+  },
+  {
+    "id": "tabac",
+    "text": "le tabac",
+    "gender": "m",
+    "en": "Tobacconist's (also metro tickets, stamps)",
+    "ru": "Табачный киоск",
+    "ipa": "/lə ta.ba/",
+    "soundEn": "luh tah-BAH",
+    "soundRu": "лё та-ба́",
+    "context": "Узнаётся по красному ромбу {{Tabac|та-ба́}}. Кроме сигарет, тут продают марки, лотерею, иногда билеты на транспорт и пополняют телефон. Последняя {{c|сэ}} не читается.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/fr/words/tabac.mp3",
+    "verified": false
+  },
+  {
+    "id": "toutes-directions",
+    "text": "toutes directions",
+    "en": "All directions (road sign)",
+    "ru": "Все направления",
+    "ipa": "/tut di.ʁɛk.sjɔ̃/",
+    "soundEn": "toot dee-rek-SYOHⁿ",
+    "soundRu": "тут ди-рэк-сьо́ⁿ",
+    "context": "Дорожный указатель для водителей. Рядом бывает {{Autres directions|о-трё ди-рэк-сьо́ⁿ|другие направления}}: если вашего города нет на других знаках, следуйте ему.",
+    "categories": [
+      "in-the-wild",
+      "transport"
+    ],
+    "audio": "audio/fr/words/toutes-directions.mp3",
+    "verified": false
+  }
+]
