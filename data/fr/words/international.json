@@ -1,0 +1,522 @@
+[
+  {
+    "id": "restaurant",
+    "concept": "restaurant",
+    "text": "le restaurant",
+    "gender": "m",
+    "en": "Restaurant",
+    "ru": "Ресторан",
+    "ipa": "/lə ʁɛs.tɔ.ʁɑ̃/",
+    "soundEn": "luh res-toh-RAHⁿ",
+    "soundRu": "лё рэс-то-ра́ⁿ",
+    "context": "Ударение в конце, {{t|тэ}} не читается: «рэс-то-ра́ⁿ». В разговоре — {{le resto|лё рэс-то́|ресторан}}. Простой ресторан с пивом и едой весь день — {{la brasserie|ла брас-ри́|пивной ресторан}}.",
+    "categories": [
+      "international",
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/restaurant.mp3",
+    "verified": false
+  },
+  {
+    "id": "pizza",
+    "concept": "pizza",
+    "text": "la pizza",
+    "gender": "f",
+    "en": "Pizza",
+    "ru": "Пицца",
+    "ipa": "/la pid.za/",
+    "soundEn": "lah peed-ZAH",
+    "soundRu": "ла пид-за́",
+    "context": "Французы читают «пидза́». Пиццерия — {{la pizzeria|ла пид-зэ-рья́|пиццерия}}.",
+    "categories": [
+      "international",
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/pizza.mp3",
+    "verified": false
+  },
+  {
+    "id": "chocolat",
+    "concept": "chocolate",
+    "text": "le chocolat",
+    "gender": "m",
+    "en": "Chocolate",
+    "ru": "Шоколад",
+    "ipa": "/lə ʃɔ.kɔ.la/",
+    "soundEn": "luh shoh-koh-LAH",
+    "soundRu": "лё шо-ко-ла́",
+    "context": "{{t|тэ}} на конце не читается: «шо-ко-ла́». Горячий шоколад — {{un chocolat chaud|эⁿ шо-ко-ла шо́|горячий шоколад}}.",
+    "categories": [
+      "international",
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/chocolat.mp3",
+    "verified": false
+  },
+  {
+    "id": "telephone",
+    "concept": "telephone",
+    "text": "le téléphone",
+    "gender": "m",
+    "en": "Telephone",
+    "ru": "Телефон",
+    "ipa": "/lə te.le.fɔn/",
+    "soundEn": "luh tay-lay-FON",
+    "soundRu": "лё тэ-лэ-фо́н",
+    "context": "Мобильный — {{le portable|лё пор-та́бль|мобильный телефон}}. {{ph|пэ-а́ш}} читается «ф», как в русском.",
+    "categories": [
+      "international",
+      "tech"
+    ],
+    "audio": "audio/fr/words/telephone.mp3",
+    "verified": false
+  },
+  {
+    "id": "ordinateur",
+    "concept": "computer",
+    "text": "l'ordinateur",
+    "gender": "m",
+    "en": "Computer",
+    "ru": "Компьютер",
+    "ipa": "/lɔʁ.di.na.tœʁ/",
+    "soundEn": "lor-dee-nah-TUHR",
+    "soundRu": "лор-ди-на-тё́р",
+    "context": "Не «компьютер»! Ноутбук — {{un ordinateur portable|эⁿ-нор-ди-на-тёр пор-та́бль|ноутбук}}, в разговоре {{un ordi|эⁿ-нор-ди́|комп}}.",
+    "categories": [
+      "international",
+      "tech"
+    ],
+    "audio": "audio/fr/words/ordinateur.mp3",
+    "verified": false
+  },
+  {
+    "id": "photo",
+    "concept": "photo-international",
+    "text": "la photo",
+    "gender": "f",
+    "en": "Photo",
+    "ru": "Фото",
+    "ipa": "/la fɔ.to/",
+    "soundEn": "lah foh-TOH",
+    "soundRu": "ла фо-то́",
+    "context": "Ударение на конце: «фо-то́». {{prendre une photo|праⁿ-дрюн фо-то́|сфотографировать}}. {{Vous pouvez nous prendre en photo ?|ву пу-вэ ну праⁿ-драⁿ фо-то́|можете нас сфотографировать?}}",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/fr/words/photo.mp3",
+    "verified": false
+  },
+  {
+    "id": "aeroport",
+    "concept": "airport",
+    "text": "l'aéroport",
+    "gender": "m",
+    "en": "Airport",
+    "ru": "Аэропорт",
+    "ipa": "/la.e.ʁɔ.pɔʁ/",
+    "soundEn": "lah-ay-roh-POR",
+    "soundRu": "ла-э-ро-по́р",
+    "context": "{{t|тэ}} не читается. В Париже два больших аэропорта: {{Roissy-Charles-de-Gaulle|руа-си шарль дё го́ль|Руасси — Шарль-де-Голль}} и {{Orly|ор-ли́|Орли}}.",
+    "categories": [
+      "international",
+      "transport"
+    ],
+    "audio": "audio/fr/words/aeroport.mp3",
+    "verified": false
+  },
+  {
+    "id": "essence",
+    "concept": "petrol",
+    "text": "l'essence",
+    "gender": "f",
+    "en": "Petrol",
+    "ru": "Бензин",
+    "ipa": "/le.sɑ̃s/",
+    "soundEn": "lay-SAHⁿS",
+    "soundRu": "лэ-са́ⁿс",
+    "context": "Не «бензин»! Заправка — {{la station-service|ла ста-сьоⁿ-сэр-ви́с|заправка}}. Дизель — {{le gazole|лё га-зо́ль|дизельное топливо}}: не перепутайте пистолеты.",
+    "categories": [
+      "international",
+      "transport"
+    ],
+    "audio": "audio/fr/words/essence.mp3",
+    "verified": false
+  },
+  {
+    "id": "hotel",
+    "concept": "hotel",
+    "text": "l'hôtel",
+    "gender": "m",
+    "en": "Hotel",
+    "ru": "Отель, гостиница",
+    "ipa": "/lo.tɛl/",
+    "soundEn": "loh-TEL",
+    "soundRu": "ло-тэ́ль",
+    "context": "{{h|аш}} не читается, ударение в конце: «о-тэ́ль». Осторожно: {{l'hôtel de ville|ло-тэль дё ви́ль|мэрия}} — это мэрия, а не гостиница.",
+    "categories": [
+      "international",
+      "places"
+    ],
+    "audio": "audio/fr/words/hotel.mp3",
+    "verified": false
+  },
+  {
+    "id": "bureau",
+    "concept": "office",
+    "text": "le bureau",
+    "gender": "m",
+    "en": "Office; desk",
+    "ru": "Офис; письменный стол",
+    "ipa": "/lə by.ʁo/",
+    "soundEn": "luh bü-ROH",
+    "soundRu": "лё бю-ро́",
+    "context": "Не «офис»: {{aller au bureau|а-лэ о бю-ро́|идти на работу (в офис)}}. Ещё значит «письменный стол». {{l'office|ло-фи́с|бюро, ведомство}} во французском — учреждение: {{l'office de tourisme|ло-фис дё ту-ри́см|туристический офис}}.",
+    "categories": [
+      "international",
+      "work"
+    ],
+    "audio": "audio/fr/words/bureau.mp3",
+    "verified": false
+  },
+  {
+    "id": "affaires",
+    "concept": "business",
+    "text": "les affaires",
+    "gender": "f",
+    "en": "Business",
+    "ru": "Бизнес, дела",
+    "ipa": "/le.za.fɛʁ/",
+    "soundEn": "lay-zah-FEHR",
+    "soundRu": "лэ-за-фэ́р",
+    "context": "{{un homme d'affaires|эⁿ-ном да-фэ́р|бизнесмен}}, {{un voyage d'affaires|эⁿ вуа-яж да-фэ́р|командировка}}. Ещё значит «вещи»: {{mes affaires|мэ-за-фэ́р|мои вещи}}. В разговоре и {{le business|лё биз-нэ́с|бизнес}}.",
+    "categories": [
+      "international",
+      "work"
+    ],
+    "audio": "audio/fr/words/affaires.mp3",
+    "verified": false
+  },
+  {
+    "id": "etudiant",
+    "concept": "student",
+    "text": "l'étudiant",
+    "gender": "m",
+    "en": "Student",
+    "ru": "Студент",
+    "ipa": "/le.ty.djɑ̃/",
+    "soundEn": "lay-tü-DYAHⁿ",
+    "soundRu": "лэ-тю-дья́ⁿ",
+    "context": "Ж. р.: {{l'étudiante|лэ-тю-дья́ⁿт|студентка}}. Скидка по студенческому — {{le tarif étudiant|лё та-ри-фэ-тю-дья́ⁿ|студенческий тариф}}.",
+    "categories": [
+      "international",
+      "work"
+    ],
+    "audio": "audio/fr/words/etudiant.mp3",
+    "verified": false
+  },
+  {
+    "id": "touriste",
+    "concept": "tourist",
+    "text": "le touriste",
+    "gender": "m",
+    "en": "Tourist",
+    "ru": "Турист",
+    "ipa": "/lə tu.ʁist/",
+    "soundEn": "luh too-REEST",
+    "soundRu": "лё ту-ри́ст",
+    "context": "Одинаково для мужчины и женщины: {{une touriste|юн ту-ри́ст|туристка}}. Турофис — {{l'office de tourisme|ло-фис дё ту-ри́см|туристический офис}}: там дают бесплатные карты.",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/fr/words/touriste.mp3",
+    "verified": false
+  },
+  {
+    "id": "clinique",
+    "concept": "clinic",
+    "text": "la clinique",
+    "gender": "f",
+    "en": "Clinic (private hospital)",
+    "ru": "Клиника (частная больница)",
+    "ipa": "/la kli.nik/",
+    "soundEn": "lah klee-NEEK",
+    "soundRu": "ла кли-ни́к",
+    "context": "Во Франции {{clinique|кли-ни́к|клиника}} — обычно частная больница. Кабинет врача — {{le cabinet médical|лё ка-би-нэ мэ-ди-ка́ль|кабинет врача}}.",
+    "categories": [
+      "international",
+      "health"
+    ],
+    "audio": "audio/fr/words/clinique.mp3",
+    "verified": false
+  },
+  {
+    "id": "probleme",
+    "concept": "problem",
+    "text": "le problème",
+    "gender": "m",
+    "en": "Problem",
+    "ru": "Проблема",
+    "ipa": "/lə pʁɔ.blɛm/",
+    "soundEn": "luh proh-BLEM",
+    "soundRu": "лё про-блэ́м",
+    "context": "Мужской род, хотя кончается на {{e|ё}}. {{Pas de problème !|па дё про-блэ́м|без проблем!}} В разговоре чаще {{un souci|эⁿ су-си́|проблема, забота}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/fr/words/probleme.mp3",
+    "verified": false
+  },
+  {
+    "id": "idee",
+    "concept": "idea",
+    "text": "l'idée",
+    "gender": "f",
+    "en": "Idea",
+    "ru": "Идея",
+    "ipa": "/li.de/",
+    "soundEn": "lee-DAY",
+    "soundRu": "ли-дэ́",
+    "context": "{{Bonne idée !|бо-ни-дэ́|хорошая мысль!}} {{Aucune idée|о-кю-ни-дэ́|понятия не имею}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/fr/words/idee.mp3",
+    "verified": false
+  },
+  {
+    "id": "musique",
+    "concept": "music",
+    "text": "la musique",
+    "gender": "f",
+    "en": "Music",
+    "ru": "Музыка",
+    "ipa": "/la my.zik/",
+    "soundEn": "lah mü-ZEEK",
+    "soundRu": "ла мю-зи́к",
+    "context": "Ударение в конце: «мю-зи́к». 21 июня — {{la Fête de la musique|ла фэт дё ла мю-зи́к|Праздник музыки}}: концерты прямо на улицах.",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/fr/words/musique.mp3",
+    "verified": false
+  },
+  {
+    "id": "concert",
+    "concept": "concert",
+    "text": "le concert",
+    "gender": "m",
+    "en": "Concert",
+    "ru": "Концерт",
+    "ipa": "/lə kɔ̃.sɛʁ/",
+    "soundEn": "luh kohⁿ-SEHR",
+    "soundRu": "лё коⁿ-сэ́р",
+    "context": "{{t|тэ}} не читается: «коⁿ-сэ́р».",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/fr/words/concert.mp3",
+    "verified": false
+  },
+  {
+    "id": "festival",
+    "concept": "festival",
+    "text": "le festival",
+    "gender": "m",
+    "en": "Festival",
+    "ru": "Фестиваль",
+    "ipa": "/lə fɛs.ti.val/",
+    "soundEn": "luh fes-tee-VAHL",
+    "soundRu": "лё фэс-ти-ва́ль",
+    "context": "Мн. ч.: {{les festivals|лэ фэс-ти-ва́ль|фестивали}}. Известные — {{Cannes|кан|Канны}} (кино) и {{Avignon|а-ви-ньо́ⁿ|Авиньон}} (театр).",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/fr/words/festival.mp3",
+    "verified": false
+  },
+  {
+    "id": "theatre",
+    "concept": "theatre",
+    "text": "le théâtre",
+    "gender": "m",
+    "en": "Theatre",
+    "ru": "Театр",
+    "ipa": "/lə te.atʁ/",
+    "soundEn": "luh tay-AHTR",
+    "soundRu": "лё тэ-а́тр",
+    "context": "{{th|тэ-а́ш}} читается просто «т».",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/fr/words/theatre.mp3",
+    "verified": false
+  },
+  {
+    "id": "cinema",
+    "concept": "cinema",
+    "text": "le cinéma",
+    "gender": "m",
+    "en": "Cinema",
+    "ru": "Кино, кинотеатр",
+    "ipa": "/lə si.ne.ma/",
+    "soundEn": "luh see-nay-MAH",
+    "soundRu": "лё си-нэ-ма́",
+    "context": "В разговоре — {{le ciné|лё си-нэ́|кино}}. Фильм на языке оригинала с субтитрами — {{VO|вэ-о́|оригинальная версия}}, дублированный — {{VF|вэ-э́ф|французская версия}}.",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/fr/words/cinema.mp3",
+    "verified": false
+  },
+  {
+    "id": "film",
+    "concept": "film",
+    "text": "le film",
+    "gender": "m",
+    "en": "Film",
+    "ru": "Фильм",
+    "ipa": "/lə film/",
+    "soundEn": "luh FEELM",
+    "soundRu": "лё фи́льм",
+    "context": "Звучит почти как по-русски, но {{l|эль}} мягкое: «фильм».",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/fr/words/film.mp3",
+    "verified": false
+  },
+  {
+    "id": "musee",
+    "concept": "museum",
+    "text": "le musée",
+    "gender": "m",
+    "en": "Museum",
+    "ru": "Музей",
+    "ipa": "/lə my.ze/",
+    "soundEn": "luh mü-ZAY",
+    "soundRu": "лё мю-зэ́",
+    "context": "Мужской род, хотя кончается на {{ée|э}}. Во многих музеях вход бесплатный в первое воскресенье месяца (не везде и не круглый год) и для молодёжи до 26 лет из ЕС.",
+    "categories": [
+      "international",
+      "culture",
+      "places"
+    ],
+    "audio": "audio/fr/words/musee.mp3",
+    "verified": false
+  },
+  {
+    "id": "universite",
+    "concept": "university",
+    "text": "l'université",
+    "gender": "f",
+    "en": "University",
+    "ru": "Университет",
+    "ipa": "/ly.ni.vɛʁ.si.te/",
+    "soundEn": "lü-nee-vehr-see-TAY",
+    "soundRu": "лю-ни-вэр-си-тэ́",
+    "context": "Женский род. В разговоре — {{la fac|ла фа́к|универ}} (от {{faculté|фа-кюль-тэ́|факультет}}): {{Je suis à la fac|жё сюи-за ла фа́к|я учусь в универе}}.",
+    "categories": [
+      "international",
+      "work"
+    ],
+    "audio": "audio/fr/words/universite.mp3",
+    "verified": false
+  },
+  {
+    "id": "bibliotheque",
+    "concept": "library",
+    "text": "la bibliothèque",
+    "gender": "f",
+    "en": "Library",
+    "ru": "Библиотека",
+    "ipa": "/la bi.bli.jɔ.tɛk/",
+    "soundEn": "lah bee-blee-yoh-TEK",
+    "soundRu": "ла би-бли-йо-тэ́к",
+    "context": "Ловушка: {{la librairie|ла ли-брэ-ри́|книжный магазин}} — это книжный магазин, а не библиотека.",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/fr/words/bibliotheque.mp3",
+    "verified": false
+  },
+  {
+    "id": "visite-guidee",
+    "concept": "excursion",
+    "text": "la visite guidée",
+    "gender": "f",
+    "en": "Guided tour",
+    "ru": "Экскурсия",
+    "ipa": "/la vi.zit ɡi.de/",
+    "soundEn": "lah vee-zeet gee-DAY",
+    "soundRu": "ла ви-зит ги-дэ́",
+    "context": "Поездка на целый день — {{l'excursion|лэкс-кюр-сьо́ⁿ|экскурсия, поездка}}. Гид — {{le guide|лё ги́д|гид}}: {{gu|г}} читается «г».",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/fr/words/visite-guidee.mp3",
+    "verified": false
+  },
+  {
+    "id": "sport",
+    "concept": "sport",
+    "text": "le sport",
+    "gender": "m",
+    "en": "Sport",
+    "ru": "Спорт",
+    "ipa": "/lə spɔʁ/",
+    "soundEn": "luh SPOR",
+    "soundRu": "лё спо́р",
+    "context": "{{t|тэ}} не читается: «спор». {{faire du sport|фэр дю спо́р|заниматься спортом}}. Спортзал — {{la salle de sport|ла саль дё спо́р|спортзал}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/fr/words/sport.mp3",
+    "verified": false
+  },
+  {
+    "id": "foot",
+    "concept": "football",
+    "text": "le foot",
+    "gender": "m",
+    "en": "Football",
+    "ru": "Футбол",
+    "ipa": "/lə fut/",
+    "soundEn": "luh FOOT",
+    "soundRu": "лё фу́т",
+    "context": "Полностью — {{le football|лё фут-бо́ль|футбол}}, звучит «фут-бо́ль». Сборная Франции — {{les Bleus|лэ блё́|«Синие»}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/fr/words/foot.mp3",
+    "verified": false
+  },
+  {
+    "id": "temperature",
+    "concept": "temperature",
+    "text": "la température",
+    "gender": "f",
+    "en": "Temperature",
+    "ru": "Температура",
+    "ipa": "/la tɑ̃.pe.ʁa.tyʁ/",
+    "soundEn": "lah tahⁿ-pay-rah-TÜR",
+    "soundRu": "ла таⁿ-пэ-ра-тю́р",
+    "context": "Температура тела при болезни — {{la fièvre|ла фьэ́вр|жар}}: {{J'ai de la fièvre|жэ дё ла фьэ́вр|у меня температура}}.",
+    "categories": [
+      "international",
+      "weather",
+      "health"
+    ],
+    "audio": "audio/fr/words/temperature.mp3",
+    "verified": false
+  }
+]
