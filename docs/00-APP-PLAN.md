@@ -543,7 +543,10 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   `03-french.md` §6. **🇫🇷 French Session B:** 319 old cards linked to concepts and 274 new cards
   (Learn First check, describing and connecting words, City, Read it in the wild, Transport, Shopping,
   Supermarket, Restaurant and the French menu deck, International words, Small talk), localized to
-  France, with audio. Details: `03-french.md` §7.
+  France, with audio. Details: `03-french.md` §7. **🇫🇷 French Session C:** 426 new cards: 27 more verbs
+  (reflexive verbs included), Home and bills, Bank, Offices and documents, Places, Health, Emergencies,
+  Body, People, Feelings, Culture, Clothes, Weather, Animals, Work, Tech and the Time / Food gaps,
+  localized to France, with audio. Details: `03-french.md` §8.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.

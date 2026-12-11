@@ -279,3 +279,38 @@ Built on the shared verb system (master plan §16). Decisions:
   doubles (yes, please, thank you, hello in reply), which French doesn't have.
 - **Doubts to check with a native speaker:** "Je crée des casse-têtes" for "I'm a puzzle designer" (the
   card has a `doubt` note); the liaison in "pas encore" (both ways are said).
+
+## 8. Fill-in Session C (Dec 2026)
+
+- **426 new cards, all `"verified": false`, with audio (both voices):** verbs 27, Home and bills 40,
+  household words (Home deck) 34, Bank 21, Offices and documents 42, Places 11, Health 22,
+  Emergencies 9, Body 31, People 19, Feelings 15, Culture 13, Clothes 23, Weather and nature 26,
+  Animals 27, Work and study 24, Tech 20, Time 9, Food 9, Colors 1 (bleu clair), Ordinals 1 (millième),
+  menu 1 (les salades), International 1 (le café as a place).
+- **Verbs:** 27 more 📖 Forms tables, among them the reflexive verbs s'asseoir, se souvenir and se
+  promener (their forms carry both pronouns: je m'assieds, je me suis assis(e)), plus partir and devoir,
+  which have no Georgian concept. Mettre carries the concept *to wear*.
+- **New word files:** `home-bills.json`, `household.json`, `bank.json`, `documents.json`, `places.json`,
+  `health.json`, `emergencies.json`, `body.json`, `people.json`, `feelings.json`, `culture.json`,
+  `clothes.json`, `weather.json`, `animals.json`, `work.json`, `tech.json`.
+- **New decks in the config:** 🔑 Home and bills (after Home), 🏦 Bank, 🏛 Offices and documents
+  (after Places). The greyed-out decks Home, Body, Clothes, Weather, Animals, Work and Tech now have cards.
+- **Localized, not translated:** le bail, l'état des lieux, les charges, la CAF, le gardien,
+  l'interphone, le rez-de-chaussée (floor 0); le RIB, la carte bleue, le livret A, le chèque; la
+  préfecture, la mairie, le titre de séjour, la carte de séjour / de résident, le récépissé, le timbre
+  fiscal, les impôts; la carte Vitale, la mutuelle, le médecin traitant, la pharmacie de garde, les
+  urgences; Noël, Pâques, le 14 Juillet, la galette des rois, la Toussaint (no chrysanthemums as a
+  gift), les vacances (August closures); la météo with the vigilance colours; le CV and "le résumé"
+  as a false friend, le SMIC, la fiche de paie; phone numbers read in pairs.
+- **Offices** came out bigger than "light" (42 cards): residence papers matter for a Russian speaker
+  living in France, so they were kept.
+- **One card for two concepts:** la fille = *daughter* (the note says "girl"); le temps has two cards
+  (weather, time), because both concepts are common.
+- **Skipped on purpose:** to stand (French says "je suis debout", in the note of s'asseoir), son or
+  daughter, girl (in la fille), in the morning / in the evening / at night (le matin, le soir, la nuit
+  already mean both), the day of the month (the note of "la date" gives "On est le combien ?"), warm
+  and good morning (see §7). Salads and café as a place, skipped in Session B, were added after all.
+- **Doubts to check with a native speaker:** all 📖 Forms tables (as in Session A); "l'enseignant" for
+  *lecturer* (the card has a `doubt` note).
+- **Audio:** card texts with " / " (je suis content / contente) get a spoken `say` text, so the voice
+  doesn't read the slash; three older cards (ce / cette, quel, je suis perdu) were fixed the same way.
