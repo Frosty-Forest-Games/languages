@@ -1,0 +1,218 @@
+[
+  {
+    "id": "entrees-menu",
+    "concept": "cold-dishes",
+    "text": "les entrées",
+    "gender": "f",
+    "en": "Starters (menu section)",
+    "ru": "Закуски (раздел меню)",
+    "ipa": "/le.zɑ̃.tʁe/",
+    "soundEn": "lay-zahⁿ-TRAY",
+    "soundRu": "лэ-заⁿ-трэ́",
+    "context": "Ловушка для англоговорящих: {{entrée|аⁿ-трэ́|закуска}} во Франции — закуска, а не основное блюдо. Ещё {{entrée|аⁿ-трэ́|вход}} значит «вход».",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/entrees-menu.mp3",
+    "verified": false
+  },
+  {
+    "id": "plats",
+    "concept": "hot-dishes",
+    "text": "les plats",
+    "gender": "m",
+    "en": "Main courses (menu section)",
+    "ru": "Основные блюда",
+    "ipa": "/le pla/",
+    "soundEn": "lay PLAH",
+    "soundRu": "лэ пла́",
+    "context": "Полностью — {{les plats principaux|лэ пла прэⁿ-си-по́|основные блюда}}. Одно блюдо — {{le plat|лё пла́|блюдо}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/plats.mp3",
+    "verified": false
+  },
+  {
+    "id": "soupes",
+    "concept": "soups",
+    "text": "les soupes",
+    "gender": "f",
+    "en": "Soups (menu section)",
+    "ru": "Супы",
+    "ipa": "/le sup/",
+    "soundEn": "lay SOOP",
+    "soundRu": "лэ су́п",
+    "context": "В меню встречается {{le potage|лё по-та́ж|суп}} и {{le velouté|лё вё-лу-тэ́|крем-суп}}. Знаменитый — {{la soupe à l'oignon|ла су-па ло-ньо́ⁿ|луковый суп}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/soupes.mp3",
+    "verified": false
+  },
+  {
+    "id": "viennoiseries",
+    "concept": "baked-goods",
+    "text": "les viennoiseries",
+    "gender": "f",
+    "en": "Pastries (croissants etc.)",
+    "ru": "Выпечка (круассаны и т. п.)",
+    "ipa": "/le vjɛ.nwaz.ʁi/",
+    "soundEn": "lay vyeh-nwahz-REE",
+    "soundRu": "лэ вьэ-нуаз-ри́",
+    "context": "Круассаны, {{pain au chocolat|пэⁿ о шо-ко-ла́|булочка с шоколадом}}, {{pain aux raisins|пэⁿ о рэ-зэ́ⁿ|булочка с изюмом}}. На юго-западе булочку с шоколадом называют {{chocolatine|шо-ко-ла-ти́н|шоколатин}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/viennoiseries.mp3",
+    "verified": false
+  },
+  {
+    "id": "accompagnement",
+    "concept": "side-dish",
+    "text": "l'accompagnement",
+    "gender": "m",
+    "en": "Side dish",
+    "ru": "Гарнир",
+    "ipa": "/la.kɔ̃.paɲ.mɑ̃/",
+    "soundEn": "lah-kohⁿ-pahny-MAHⁿ",
+    "soundRu": "ла-коⁿ-пань-ма́ⁿ",
+    "context": "{{Accompagnement au choix : frites ou salade|а-коⁿ-пань-маⁿ о шуа́, фрит у са-ла́д|гарнир на выбор: картошка фри или салат}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/accompagnement.mp3",
+    "verified": false
+  },
+  {
+    "id": "boissons",
+    "concept": "drinks",
+    "text": "les boissons",
+    "gender": "f",
+    "en": "Drinks (menu section)",
+    "ru": "Напитки",
+    "ipa": "/le bwa.sɔ̃/",
+    "soundEn": "lay bwah-SOHⁿ",
+    "soundRu": "лэ буа-со́ⁿ",
+    "context": "Горячие напитки — {{boissons chaudes|буа-соⁿ шо́д|горячие напитки}}, прохладительные — {{boissons fraîches|буа-соⁿ фрэ́ш|холодные напитки}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/boissons.mp3",
+    "verified": false
+  },
+  {
+    "id": "desserts",
+    "concept": "desserts",
+    "text": "les desserts",
+    "gender": "m",
+    "en": "Desserts (menu section)",
+    "ru": "Десерты",
+    "ipa": "/le de.sɛʁ/",
+    "soundEn": "lay day-SEHR",
+    "soundRu": "лэ дэ-сэ́р",
+    "context": "Одно {{s|эс}} между гласными читалось бы «з»; здесь два — «с». Кофе с мини-десертами — {{le café gourmand|лё ка-фэ гур-ма́ⁿ|кофе с мини-десертами}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/desserts.mp3",
+    "verified": false
+  },
+  {
+    "id": "kebab",
+    "concept": "kebab",
+    "text": "le kebab",
+    "gender": "m",
+    "en": "Kebab",
+    "ru": "Кебаб, шаурма",
+    "ipa": "/lə ke.bab/",
+    "soundEn": "luh kay-BAHB",
+    "soundRu": "лё кэ-ба́б",
+    "context": "Кебаб в лаваше или в багете с картошкой фри — частая уличная еда. В Париже его ещё называют {{un grec|эⁿ грэ́к|«грек» (кебаб)}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/kebab.mp3",
+    "verified": false
+  },
+  {
+    "id": "plat-du-jour",
+    "text": "le plat du jour",
+    "gender": "m",
+    "en": "Dish of the day",
+    "ru": "Блюдо дня",
+    "ipa": "/lə pla dy ʒuʁ/",
+    "soundEn": "luh plah dü ZHOOR",
+    "soundRu": "лё пла дю жу́р",
+    "context": "Пишут мелом на доске — {{l'ardoise|лар-дуа́з|грифельная доска}}. Обычно самое выгодное блюдо в обед.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/plat-du-jour.mp3",
+    "verified": false
+  },
+  {
+    "id": "formule",
+    "text": "la formule",
+    "gender": "f",
+    "en": "Lunch deal (two courses, fixed price)",
+    "ru": "Комплексный обед (два блюда)",
+    "ipa": "/la fɔʁ.myl/",
+    "soundEn": "lah for-MÜL",
+    "soundRu": "ла фор-мю́ль",
+    "context": "{{entrée + plat|аⁿ-трэ э пла́|закуска + основное}} или {{plat + dessert|пла э дэ-сэ́р|основное + десерт}} за одну цену. Три блюда — {{le menu|лё мё-ню́|комплексное меню}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/formule.mp3",
+    "verified": false
+  },
+  {
+    "id": "cuisson",
+    "text": "la cuisson",
+    "gender": "f",
+    "en": "How it's cooked (steak)",
+    "ru": "Прожарка (мяса)",
+    "ipa": "/la kɥi.sɔ̃/",
+    "soundEn": "lah kwee-SOHⁿ",
+    "soundRu": "ла кюи-со́ⁿ",
+    "context": "Официант спросит: {{Quelle cuisson ?|кэль кюи-со́ⁿ|какую прожарку?}} {{saignant|сэ-ньа́ⁿ|с кровью}}, {{à point|а пуэ́ⁿ|средняя}}, {{bien cuit|бьэⁿ кюи́|хорошо прожаренный}}. Французское {{à point|а пуэ́ⁿ|средняя}} обычно розовее, чем ожидают.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/cuisson.mp3",
+    "verified": false
+  },
+  {
+    "id": "s-frites",
+    "text": "les frites",
+    "gender": "f",
+    "en": "Chips, French fries",
+    "ru": "Картошка фри",
+    "ipa": "/le fʁit/",
+    "soundEn": "lay FREET",
+    "soundRu": "лэ фри́т",
+    "context": "{{un steak-frites|эⁿ стэк-фри́т|стейк с картошкой фри}} — классика брассери. Последняя {{e|ё}} не читается, но благодаря ей слышно «т».",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/s-frites.mp3",
+    "verified": false
+  },
+  {
+    "id": "galette",
+    "text": "la galette",
+    "gender": "f",
+    "en": "Galette (buckwheat crêpe)",
+    "ru": "Галета (гречневый блин)",
+    "ipa": "/la ɡa.lɛt/",
+    "soundEn": "lah gah-LET",
+    "soundRu": "ла га-лэ́т",
+    "context": "Бретонский солёный блин из гречневой муки, с ветчиной, сыром и яйцом — {{une complète|юн коⁿ-плэ́т|«полная» (ветчина, сыр, яйцо)}}. Сладкий тонкий блин — {{une crêpe|юн крэ́п|блин}}. Пьют к ним сидр.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/galette.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,390 @@
+[
+  {
+    "id": "supermarche",
+    "concept": "supermarket",
+    "text": "le supermarché",
+    "gender": "m",
+    "en": "Supermarket",
+    "ru": "Супермаркет",
+    "ipa": "/lə sy.pɛʁ.maʁ.ʃe/",
+    "soundEn": "luh sü-pehr-mahr-SHAY",
+    "soundRu": "лё сю-пэр-мар-шэ́",
+    "context": "Сети: {{Carrefour|кар-фу́р|«Карфур»}}, {{Leclerc|лё-клэ́р|«Леклер»}}, {{Monoprix|мо-но-при́|«Монопри»}}. Маленький магазин у дома — {{la supérette|ла сю-пэ-рэ́т|магазинчик у дома}}, огромный — {{l'hypermarché|ли-пэр-мар-шэ́|гипермаркет}}.",
+    "categories": [
+      "supermarket",
+      "shopping"
+    ],
+    "audio": "audio/fr/words/supermarche.mp3",
+    "verified": false
+  },
+  {
+    "id": "rayon",
+    "text": "le rayon",
+    "gender": "m",
+    "en": "Aisle, section (in a shop)",
+    "ru": "Отдел (в магазине)",
+    "ipa": "/lə ʁɛ.jɔ̃/",
+    "soundEn": "luh reh-YOHⁿ",
+    "soundRu": "лё рэ-йо́ⁿ",
+    "context": "{{le rayon fromages|лё рэ-йоⁿ фро-ма́ж|сырный отдел}}, {{le rayon frais|лё рэ-йоⁿ фрэ́|отдел охлаждённых продуктов}}. {{Où est le rayon… ?|у э лё рэ-йо́ⁿ|где отдел…?}}",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/rayon.mp3",
+    "verified": false
+  },
+  {
+    "id": "creme-fraiche",
+    "concept": "sour-cream",
+    "text": "la crème fraîche",
+    "gender": "f",
+    "en": "Crème fraîche (≈ sour cream)",
+    "ru": "Сметана (крем-фреш)",
+    "ipa": "/la kʁɛm fʁɛʃ/",
+    "soundEn": "lah krem FRESH",
+    "soundRu": "ла крэм фрэ́ш",
+    "context": "Ближе всего к сметане, чуть менее кислая. Бывает {{épaisse|э-пэ́с|густая}} и {{liquide|ли-ки́д|жидкая}}.",
+    "categories": [
+      "supermarket",
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/creme-fraiche.mp3",
+    "verified": false
+  },
+  {
+    "id": "fromage-blanc",
+    "concept": "cottage-cheese",
+    "text": "le fromage blanc",
+    "gender": "m",
+    "en": "Fromage blanc (≈ soft cottage cheese)",
+    "ru": "Творог (мягкий)",
+    "ipa": "/lə fʁɔ.maʒ blɑ̃/",
+    "soundEn": "luh froh-mahzh BLAHⁿ",
+    "soundRu": "лё фро-маж бла́ⁿ",
+    "context": "Мягкий, как густой йогурт; едят с сахаром или мёдом. Зернистый творог встречается редко.",
+    "categories": [
+      "supermarket",
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/fromage-blanc.mp3",
+    "verified": false
+  },
+  {
+    "id": "sarrasin",
+    "concept": "buckwheat",
+    "text": "le sarrasin",
+    "gender": "m",
+    "en": "Buckwheat",
+    "ru": "Гречка",
+    "ipa": "/lə sa.ʁa.zɛ̃/",
+    "soundEn": "luh sah-rah-ZAⁿ",
+    "soundRu": "лё са-ра-зэ́ⁿ",
+    "context": "Во Франции из гречневой муки делают бретонские блины: {{la galette|ла га-лэ́т|гречневый блин}}. Крупу ищут в отделе {{bio|бьо|органические продукты}} или в русских магазинах.",
+    "categories": [
+      "supermarket",
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/sarrasin.mp3",
+    "verified": false
+  },
+  {
+    "id": "a-consommer-jusquau",
+    "concept": "best-before",
+    "text": "à consommer jusqu'au",
+    "en": "Use by (date)",
+    "ru": "Употребить до",
+    "ipa": "/a kɔ̃.sɔ.me ʒys.ko/",
+    "soundEn": "ah kohⁿ-soh-may zhüs-KOH",
+    "soundRu": "а коⁿ-со-мэ жюс-ко́",
+    "context": "Строгий срок для скоропортящихся продуктов. Мягкий срок — {{à consommer de préférence avant le|а коⁿ-со-мэ дё прэ-фэ-раⁿс а-ваⁿ лё́|лучше употребить до}}: после него есть можно.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/a-consommer-jusquau.mp3",
+    "verified": false
+  },
+  {
+    "id": "ingredients",
+    "concept": "ingredients",
+    "text": "ingrédients",
+    "en": "Ingredients",
+    "ru": "Состав",
+    "ipa": "/ɛ̃.ɡʁe.djɑ̃/",
+    "soundEn": "aⁿ-gray-DYAHⁿ",
+    "soundRu": "эⁿ-грэ-дья́ⁿ",
+    "context": "На этикетках пищевых продуктов. На одежде и косметике пишут {{composition|коⁿ-по-зи-сьо́ⁿ|состав}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/ingredients.mp3",
+    "verified": false
+  },
+  {
+    "id": "poids",
+    "concept": "weight",
+    "text": "le poids",
+    "gender": "m",
+    "en": "Weight",
+    "ru": "Вес",
+    "ipa": "/lə pwa/",
+    "soundEn": "luh PWAH",
+    "soundRu": "лё пуа́",
+    "context": "{{d|дэ}} и {{s|эс}} не читаются. На этикетке — {{poids net|пуа нэ́т|вес нетто}}. Фрукты и овощи часто взвешивают сами на весах в зале.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/poids.mp3",
+    "verified": false
+  },
+  {
+    "id": "kilo",
+    "concept": "kilogram",
+    "text": "le kilo",
+    "gender": "m",
+    "en": "Kilo (kg)",
+    "ru": "Килограмм",
+    "ipa": "/lə ki.lo/",
+    "soundEn": "luh kee-LOH",
+    "soundRu": "лё ки-ло́",
+    "context": "{{un kilo de pommes|эⁿ ки-ло дё по́м|килограмм яблок}}, {{un demi-kilo|эⁿ дё-ми-ки-ло́|полкило}}. Полностью — {{le kilogramme|лё ки-ло-гра́м|килограмм}}; на ценниках {{le prix au kilo|лё при о ки-ло́|цена за кило}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/kilo.mp3",
+    "verified": false
+  },
+  {
+    "id": "gramme",
+    "concept": "gram",
+    "text": "le gramme",
+    "gender": "m",
+    "en": "Gram (g)",
+    "ru": "Грамм",
+    "ipa": "/lə ɡʁam/",
+    "soundEn": "luh GRAHM",
+    "soundRu": "лё гра́м",
+    "context": "{{deux cents grammes de jambon|дё саⁿ грам дё жаⁿ-бо́ⁿ|двести граммов ветчины}}. Сыр и ветчину у прилавка часто покупают ломтиками: {{quatre tranches|катр тра́ⁿш|четыре ломтика}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/gramme.mp3",
+    "verified": false
+  },
+  {
+    "id": "litre",
+    "concept": "litre",
+    "text": "le litre",
+    "gender": "m",
+    "en": "Litre (l)",
+    "ru": "Литр",
+    "ipa": "/lə litʁ/",
+    "soundEn": "luh LEETR",
+    "soundRu": "лё ли́тр",
+    "context": "{{un litre de lait|эⁿ литр дё лэ́|литр молока}}, {{un demi-litre|эⁿ дё-ми-ли́тр|пол-литра}}. На этикетках часто {{cl|саⁿ-ти-ли́тр|сантилитры}}: 75 {{cl|саⁿ-ти-ли́тр|сантилитров}} = 0,75 л.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/litre.mp3",
+    "verified": false
+  },
+  {
+    "id": "matieres-grasses",
+    "concept": "fat-content",
+    "text": "matières grasses",
+    "en": "Fat content",
+    "ru": "Жирность",
+    "ipa": "/ma.tjɛʁ ɡʁas/",
+    "soundEn": "mah-tyehr GRAHS",
+    "soundRu": "ма-тьэр гра́с",
+    "context": "На упаковках {{MG|эм-жэ́}}. Молоко: {{entier|аⁿ-тьэ́|цельное}} (красная крышка), {{demi-écrémé|дё-ми-э-крэ-мэ́|полуобезжиренное}} (синяя), {{écrémé|э-крэ-мэ́|обезжиренное}} (зелёная).",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/matieres-grasses.mp3",
+    "verified": false
+  },
+  {
+    "id": "promo",
+    "concept": "special-offer",
+    "text": "la promo",
+    "gender": "f",
+    "en": "Special offer",
+    "ru": "Акция, скидка",
+    "ipa": "/la pʁɔ.mo/",
+    "soundEn": "lah proh-MOH",
+    "soundRu": "ла про-мо́",
+    "context": "Полностью — {{la promotion|ла про-мо-сьо́ⁿ|акция}}; {{en promo|аⁿ про-мо́|по акции}}. Распродажи одежды — {{les soldes|лэ со́льд|распродажа}}, два раза в год.",
+    "categories": [
+      "supermarket",
+      "shopping"
+    ],
+    "audio": "audio/fr/words/promo.mp3",
+    "verified": false
+  },
+  {
+    "id": "naturel",
+    "concept": "natural",
+    "text": "naturel",
+    "en": "Natural",
+    "ru": "Натуральный",
+    "ipa": "/na.ty.ʁɛl/",
+    "soundEn": "nah-tü-REL",
+    "soundRu": "на-тю-рэ́ль",
+    "context": "Ж. р.: {{naturelle|на-тю-рэ́ль|натуральная}} — звучит так же. {{eau minérale naturelle|о ми-нэ-раль на-тю-рэ́ль|природная минеральная вода}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/naturel.mp3",
+    "verified": false
+  },
+  {
+    "id": "bio",
+    "text": "bio",
+    "en": "Organic",
+    "ru": "Органический, «био»",
+    "ipa": "/bjo/",
+    "soundEn": "byoh",
+    "soundRu": "бьо",
+    "context": "Значок {{AB|а-бэ́|«Органическое сельское хозяйство»}} — продукт выращен без химии. Есть целые магазины {{bio|бьо|органические продукты}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/bio.mp3",
+    "verified": false
+  },
+  {
+    "id": "sans-gluten",
+    "concept": "gluten-free",
+    "text": "sans gluten",
+    "en": "Gluten-free",
+    "ru": "Без глютена",
+    "ipa": "/sɑ̃ ɡly.tɛn/",
+    "soundEn": "sahⁿ glü-TEN",
+    "soundRu": "саⁿ глю-тэ́н",
+    "context": "В конце слова {{en|эн}} читается «эн», а не носовое.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/sans-gluten.mp3",
+    "verified": false
+  },
+  {
+    "id": "sans-sucre",
+    "concept": "sugar-free",
+    "text": "sans sucre",
+    "en": "Sugar-free",
+    "ru": "Без сахара",
+    "ipa": "/sɑ̃ sykʁ/",
+    "soundEn": "sahⁿ SÜKR",
+    "soundRu": "саⁿ сю́кр",
+    "context": "Ещё пишут {{sans sucres ajoutés|саⁿ сю-крё-за-жу-тэ́|без добавленного сахара}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/sans-sucre.mp3",
+    "verified": false
+  },
+  {
+    "id": "sac",
+    "concept": "bag",
+    "text": "le sac",
+    "gender": "m",
+    "en": "Bag",
+    "ru": "Сумка, пакет",
+    "ipa": "/lə sak/",
+    "soundEn": "luh SAHK",
+    "soundRu": "лё са́к",
+    "context": "{{c|сэ}} на конце читается. Сумка через плечо — {{le sac à main|лё са-ка мэ́ⁿ|дамская сумка}}, рюкзак — {{le sac à dos|лё са-ка до́|рюкзак}}.",
+    "categories": [
+      "supermarket",
+      "clothes"
+    ],
+    "audio": "audio/fr/words/sac.mp3",
+    "verified": false
+  },
+  {
+    "id": "sac-plastique",
+    "concept": "bag-plastic-park",
+    "text": "le sac plastique",
+    "gender": "m",
+    "en": "Plastic bag",
+    "ru": "Пакет (пластиковый)",
+    "ipa": "/lə sak plas.tik/",
+    "soundEn": "luh sahk plahs-TEEK",
+    "soundRu": "лё сак плас-ти́к",
+    "context": "Одноразовые пакеты на кассе запрещены с 2016 года: берите свою сумку или купите многоразовую — {{un sac réutilisable|эⁿ сак рэ-ю-ти-ли-за́бль|многоразовая сумка}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/sac-plastique.mp3",
+    "verified": false
+  },
+  {
+    "id": "panier",
+    "concept": "basket",
+    "text": "le panier",
+    "gender": "m",
+    "en": "Basket",
+    "ru": "Корзина",
+    "ipa": "/lə pa.nje/",
+    "soundEn": "luh pah-NYAY",
+    "soundRu": "лё па-ньэ́",
+    "context": "{{r|эр}} на конце не читается. Корзинки стоят у входа в магазин.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/panier.mp3",
+    "verified": false
+  },
+  {
+    "id": "chariot",
+    "concept": "shopping-trolley",
+    "text": "le chariot",
+    "gender": "m",
+    "en": "Shopping trolley",
+    "ru": "Тележка",
+    "ipa": "/lə ʃa.ʁjo/",
+    "soundEn": "luh shah-RYOH",
+    "soundRu": "лё ша-рьо́",
+    "context": "Чтобы взять тележку, нужна монета 1 € или жетон — {{un jeton|эⁿ жё-то́ⁿ|жетон}}; монету вернёте, когда поставите тележку на место.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/chariot.mp3",
+    "verified": false
+  },
+  {
+    "id": "carte-de-fidelite",
+    "concept": "loyalty-card",
+    "text": "la carte de fidélité",
+    "gender": "f",
+    "en": "Loyalty card",
+    "ru": "Бонусная карта",
+    "ipa": "/la kaʁt də fi.de.li.te/",
+    "soundEn": "lah kahrt duh fee-day-lee-TAY",
+    "soundRu": "ла карт дё фи-дэ-ли-тэ́",
+    "context": "На кассе спросят: {{Vous avez la carte du magasin ?|ву-за-вэ ла карт дю ма-га-зэ́ⁿ|у вас есть карта магазина?}}",
+    "categories": [
+      "supermarket",
+      "shopping"
+    ],
+    "audio": "audio/fr/words/carte-de-fidelite.mp3",
+    "verified": false
+  },
+  {
+    "id": "caisse-automatique",
+    "text": "la caisse automatique",
+    "gender": "f",
+    "en": "Self-checkout",
+    "ru": "Касса самообслуживания",
+    "ipa": "/la kɛs o.tɔ.ma.tik/",
+    "soundEn": "lah kes oh-toh-mah-TEEK",
+    "soundRu": "ла кэс о-то-ма-ти́к",
+    "context": "Ещё пишут {{caisse libre-service|кэс ли-брё-сэр-ви́с|касса самообслуживания}}. Обычная касса — {{la caisse|ла кэ́с|касса}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/words/caisse-automatique.mp3",
+    "verified": false
+  }
+]

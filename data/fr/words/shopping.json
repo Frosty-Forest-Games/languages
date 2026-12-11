@@ -1,0 +1,140 @@
+[
+  {
+    "id": "magasin",
+    "concept": "shop",
+    "text": "le magasin",
+    "gender": "m",
+    "en": "Shop",
+    "ru": "Магазин",
+    "ipa": "/lə ma.ɡa.zɛ̃/",
+    "soundEn": "luh mah-gah-ZAⁿ",
+    "soundRu": "лё ма-га-зэ́ⁿ",
+    "context": "Небольшой магазин одежды или подарков — {{la boutique|ла бу-ти́к|магазинчик}}. Входя, всегда говорят {{Bonjour !|боⁿ-жу́р|здравствуйте}}, выходя — {{Au revoir, bonne journée !|о рё-вуа́р, бон жур-нэ́|до свидания, хорошего дня!}}",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/words/magasin.mp3",
+    "verified": false
+  },
+  {
+    "id": "centre-commercial",
+    "concept": "shopping-mall",
+    "text": "le centre commercial",
+    "gender": "m",
+    "en": "Shopping mall",
+    "ru": "Торговый центр",
+    "ipa": "/lə sɑ̃.tʁə kɔ.mɛʁ.sjal/",
+    "soundEn": "luh sahⁿ-truh koh-mehr-SYAHL",
+    "soundRu": "лё саⁿ-трё ко-мэр-сья́ль",
+    "context": "Обычно на окраине города, с большим супермаркетом внутри. Почти все магазины во Франции в воскресенье закрыты или работают до обеда.",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/words/centre-commercial.mp3",
+    "verified": false
+  },
+  {
+    "id": "taille",
+    "concept": "size",
+    "text": "la taille",
+    "gender": "f",
+    "en": "Size (clothes)",
+    "ru": "Размер (одежды)",
+    "ipa": "/la taj/",
+    "soundEn": "lah TAHY",
+    "soundRu": "ла та́й",
+    "context": "{{Quelle taille ?|кэль та́й|какой размер?}} Размер обуви — {{la pointure|ла пуэⁿ-тю́р|размер обуви}}. Французские размеры одежды отличаются от российских: французский женский 38 ≈ российский 44.",
+    "categories": [
+      "shopping",
+      "clothes"
+    ],
+    "audio": "audio/fr/words/taille.mp3",
+    "verified": false
+  },
+  {
+    "id": "essayer",
+    "concept": "trying-on",
+    "text": "essayer",
+    "en": "Try on; try",
+    "ru": "Примерить; попробовать",
+    "ipa": "/e.se.je/",
+    "soundEn": "ay-say-YAY",
+    "soundRu": "э-сэ-йэ́",
+    "context": "{{Je peux l'essayer ?|жё пё лэ-сэ-йэ́|можно примерить?}} Ещё значит «попробовать»: {{J'essaie !|жэ-сэ́|стараюсь, пробую!}}",
+    "categories": [
+      "shopping",
+      "clothes"
+    ],
+    "audio": "audio/fr/words/essayer.mp3",
+    "verified": false
+  },
+  {
+    "id": "cabine-dessayage",
+    "concept": "fitting-room",
+    "text": "la cabine d'essayage",
+    "gender": "f",
+    "en": "Fitting room",
+    "ru": "Примерочная",
+    "ipa": "/la ka.bin de.se.jaʒ/",
+    "soundEn": "lah kah-been day-say-YAHZH",
+    "soundRu": "ла ка-бин дэ-сэ-я́ж",
+    "context": "Часто просто {{les cabines|лэ ка-би́н|примерочные}}. Иногда дают номерок по числу вещей.",
+    "categories": [
+      "shopping",
+      "clothes"
+    ],
+    "audio": "audio/fr/words/cabine-dessayage.mp3",
+    "verified": false
+  },
+  {
+    "id": "remboursement",
+    "concept": "return",
+    "text": "le remboursement",
+    "gender": "m",
+    "en": "Refund",
+    "ru": "Возврат денег",
+    "ipa": "/lə ʁɑ̃.buʁ.sə.mɑ̃/",
+    "soundEn": "luh rahⁿ-boor-suh-MAHⁿ",
+    "soundRu": "лё раⁿ-бур-сё-ма́ⁿ",
+    "context": "{{Je voudrais un remboursement|жё ву-дрэ-зэⁿ раⁿ-бур-сё-ма́ⁿ|я хотел бы вернуть деньги}}. Нужен чек — {{le ticket de caisse|лё ти-кэ дё кэ́с|кассовый чек}}. Вместо денег часто дают {{un avoir|эⁿ-на-вуа́р|купон на ту же сумму}}.",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/words/remboursement.mp3",
+    "verified": false
+  },
+  {
+    "id": "echange",
+    "concept": "exchange",
+    "text": "l'échange",
+    "gender": "m",
+    "en": "Exchange (of goods)",
+    "ru": "Обмен (товара)",
+    "ipa": "/le.ʃɑ̃ʒ/",
+    "soundEn": "lay-SHAHⁿZH",
+    "soundRu": "лэ-ша́ⁿж",
+    "context": "{{Je peux l'échanger ?|жё пё лэ-шаⁿ-жэ́|можно обменять?}} Обычно меняют в течение 30 дней с чеком.",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/words/echange.mp3",
+    "verified": false
+  },
+  {
+    "id": "ticket-de-caisse",
+    "concept": "receipt",
+    "text": "le ticket de caisse",
+    "gender": "m",
+    "en": "Receipt (till receipt)",
+    "ru": "Кассовый чек",
+    "ipa": "/lə ti.kɛ də kɛs/",
+    "soundEn": "luh tee-keh duh KES",
+    "soundRu": "лё ти-кэ дё кэ́с",
+    "context": "С 2023 года чек печатают только по просьбе: {{Vous voulez le ticket ?|ву ву-лэ лё ти-кэ́|вам нужен чек?}} Счёт-фактура для фирмы — {{la facture|ла фак-тю́р|счёт, фактура}}.",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/words/ticket-de-caisse.mp3",
+    "verified": false
+  }
+]

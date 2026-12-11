@@ -1,0 +1,309 @@
+[
+  {
+    "id": "menu",
+    "concept": "menu",
+    "text": "le menu",
+    "gender": "m",
+    "en": "Set menu (fixed-price meal)",
+    "ru": "Комплексное меню",
+    "ipa": "/lə mə.ny/",
+    "soundEn": "luh muh-NÜ",
+    "soundRu": "лё мё-ню́",
+    "context": "Ловушка: {{le menu|лё мё-ню́|комплексный обед}} — это набор блюд за одну цену (закуска + основное + десерт). Список всех блюд — {{la carte|ла ка́рт|меню}}: {{La carte, s'il vous plaît|ла ка́рт, силь ву плэ́|меню, пожалуйста}}.",
+    "categories": [
+      "restaurant",
+      "restaurant-menu"
+    ],
+    "audio": "audio/fr/words/menu.mp3",
+    "verified": false
+  },
+  {
+    "id": "serveur",
+    "concept": "waiter",
+    "text": "le serveur",
+    "gender": "m",
+    "en": "Waiter",
+    "ru": "Официант",
+    "ipa": "/lə sɛʁ.vœʁ/",
+    "soundEn": "luh sehr-VUHR",
+    "soundRu": "лё сэр-вё́р",
+    "context": "Официантка — {{la serveuse|ла сэр-вё́з|официантка}}. Не зовите «Гарсон!» — это грубо. Говорят {{S'il vous plaît !|силь ву плэ́|будьте добры!}} или {{Monsieur ! / Madame !|мё-сьё́ / ма-да́м|месье / мадам}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/serveur.mp3",
+    "verified": false
+  },
+  {
+    "id": "table",
+    "concept": "table",
+    "text": "la table",
+    "gender": "f",
+    "en": "Table",
+    "ru": "Стол",
+    "ipa": "/la tabl/",
+    "soundEn": "lah TAHBL",
+    "soundRu": "ла та́бль",
+    "context": "{{une table pour deux|юн та-блё пур дё́|столик на двоих}}. {{À table !|а та́бль|к столу!}} — зовут на обед.",
+    "categories": [
+      "restaurant",
+      "home"
+    ],
+    "audio": "audio/fr/words/table.mp3",
+    "verified": false
+  },
+  {
+    "id": "commande",
+    "concept": "order",
+    "text": "la commande",
+    "gender": "f",
+    "en": "Order",
+    "ru": "Заказ",
+    "ipa": "/la kɔ.mɑ̃d/",
+    "soundEn": "lah koh-MAHⁿD",
+    "soundRu": "ла ко-ма́ⁿд",
+    "context": "Официант спросит: {{Vous avez choisi ?|ву-за-вэ шуа-зи́|вы выбрали?}} Глагол — {{commander|ко-маⁿ-дэ́|заказывать}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/commande.mp3",
+    "verified": false
+  },
+  {
+    "id": "pourboire",
+    "concept": "tip",
+    "text": "le pourboire",
+    "gender": "m",
+    "en": "Tip",
+    "ru": "Чаевые",
+    "ipa": "/lə puʁ.bwaʁ/",
+    "soundEn": "luh poor-BWAHR",
+    "soundRu": "лё пур-буа́р",
+    "context": "Буквально «на выпивку». Обслуживание уже включено в цену, поэтому чаевые не обязательны: оставляют мелочь или пару евро, если понравилось.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/pourboire.mp3",
+    "verified": false
+  },
+  {
+    "id": "service-compris",
+    "concept": "service",
+    "text": "service compris",
+    "en": "Service included",
+    "ru": "Обслуживание включено",
+    "ipa": "/sɛʁ.vis kɔ̃.pʁi/",
+    "soundEn": "sehr-vees kohⁿ-PREE",
+    "soundRu": "сэр-вис коⁿ-при́",
+    "context": "Во Франции это по закону: цена в меню уже включает обслуживание. Само слово — {{le service|лё сэр-ви́с|обслуживание}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/service-compris.mp3",
+    "verified": false
+  },
+  {
+    "id": "a-emporter",
+    "concept": "to-take-away",
+    "text": "à emporter",
+    "en": "To take away",
+    "ru": "С собой, на вынос",
+    "ipa": "/a ɑ̃.pɔʁ.te/",
+    "soundEn": "ah ahⁿ-por-TAY",
+    "soundRu": "а аⁿ-пор-тэ́",
+    "context": "В булочной и фастфуде спросят: {{Sur place ou à emporter ?|сюр плас у а аⁿ-пор-тэ́|здесь или с собой?}}",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/a-emporter.mp3",
+    "verified": false
+  },
+  {
+    "id": "vegetarien",
+    "concept": "vegetarian",
+    "text": "végétarien",
+    "en": "Vegetarian",
+    "ru": "Вегетарианский",
+    "ipa": "/ve.ʒe.ta.ʁjɛ̃/",
+    "soundEn": "vay-zhay-tah-RYAⁿ",
+    "soundRu": "вэ-жэ-та-рьэ́ⁿ",
+    "context": "Ж. р.: {{végétarienne|вэ-жэ-та-рьэ́н|вегетарианская}}. Веган — {{végan|вэ-га́ⁿ|веган}}. Осторожно: в «овощном» супе может быть мясной бульон.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/vegetarien.mp3",
+    "verified": false
+  },
+  {
+    "id": "eau-plate",
+    "concept": "still-water",
+    "text": "l'eau plate",
+    "gender": "f",
+    "en": "Still water",
+    "ru": "Вода без газа",
+    "ipa": "/lo plat/",
+    "soundEn": "loh PLAHT",
+    "soundRu": "ло пла́т",
+    "context": "Буквально «плоская вода». Газированная — {{l'eau gazeuse|ло га-зё́з|газированная вода}}. Бесплатная вода из-под крана — {{une carafe d'eau|юн ка-раф до́|графин воды}}.",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/eau-plate.mp3",
+    "verified": false
+  },
+  {
+    "id": "vin-rouge",
+    "concept": "red-wine",
+    "text": "le vin rouge",
+    "gender": "m",
+    "en": "Red wine",
+    "ru": "Красное вино",
+    "ipa": "/lə vɛ̃ ʁuʒ/",
+    "soundEn": "luh vaⁿ ROOZH",
+    "soundRu": "лё вэⁿ ру́ж",
+    "context": "{{un verre de rouge|эⁿ вэр дё ру́ж|бокал красного}}. Розовое — {{le rosé|лё ро-зэ́|розовое вино}}. Вино дома — {{le vin de la maison|лё вэⁿ дё ла мэ-зо́ⁿ|домашнее вино}}, обычно дешевле.",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/vin-rouge.mp3",
+    "verified": false
+  },
+  {
+    "id": "vin-blanc",
+    "concept": "white-wine",
+    "text": "le vin blanc",
+    "gender": "m",
+    "en": "White wine",
+    "ru": "Белое вино",
+    "ipa": "/lə vɛ̃ blɑ̃/",
+    "soundEn": "luh vaⁿ BLAHⁿ",
+    "soundRu": "лё вэⁿ бла́ⁿ",
+    "context": "{{un verre de blanc|эⁿ вэр дё бла́ⁿ|бокал белого}}. Кувшинчик вина — {{un pichet|эⁿ пи-шэ́|кувшинчик}}.",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/vin-blanc.mp3",
+    "verified": false
+  },
+  {
+    "id": "verre",
+    "concept": "glass",
+    "text": "le verre",
+    "gender": "m",
+    "en": "Glass",
+    "ru": "Стакан, бокал",
+    "ipa": "/lə vɛʁ/",
+    "soundEn": "luh VEHR",
+    "soundRu": "лё вэ́р",
+    "context": "{{un verre d'eau|эⁿ вэр до́|стакан воды}}. {{prendre un verre|праⁿ-дрэⁿ вэ́р|выпить (зайти куда-нибудь)}}. Чашка — {{la tasse|ла та́с|чашка}}.",
+    "categories": [
+      "restaurant",
+      "home"
+    ],
+    "audio": "audio/fr/words/verre.mp3",
+    "verified": false
+  },
+  {
+    "id": "bouteille",
+    "concept": "bottle",
+    "text": "la bouteille",
+    "gender": "f",
+    "en": "Bottle",
+    "ru": "Бутылка",
+    "ipa": "/la bu.tɛj/",
+    "soundEn": "lah boo-TEHY",
+    "soundRu": "ла бу-тэ́й",
+    "context": "{{une bouteille d'eau|юн бу-тэй до́|бутылка воды}}. Полбутылки — {{une demi-bouteille|юн дё-ми-бу-тэ́й|полбутылки}}.",
+    "categories": [
+      "restaurant",
+      "home"
+    ],
+    "audio": "audio/fr/words/bouteille.mp3",
+    "verified": false
+  },
+  {
+    "id": "serviette",
+    "concept": "napkin",
+    "text": "la serviette",
+    "gender": "f",
+    "en": "Napkin; towel",
+    "ru": "Салфетка; полотенце",
+    "ipa": "/la sɛʁ.vjɛt/",
+    "soundEn": "lah sehr-VYET",
+    "soundRu": "ла сэр-вьэ́т",
+    "context": "И салфетка на столе, и полотенце в ванной. Бумажная салфетка — {{une serviette en papier|юн сэр-вьэ-таⁿ па-пьэ́|бумажная салфетка}}.",
+    "categories": [
+      "restaurant",
+      "home"
+    ],
+    "audio": "audio/fr/words/serviette.mp3",
+    "verified": false
+  },
+  {
+    "id": "apero",
+    "text": "l'apéro",
+    "gender": "m",
+    "en": "Apéro (pre-dinner drinks)",
+    "ru": "Аперитив",
+    "ipa": "/la.pe.ʁo/",
+    "soundEn": "lah-pay-ROH",
+    "soundRu": "ла-пэ-ро́",
+    "context": "Святой ритуал: выпить и перекусить перед ужином, часто в гостях. {{On prend l'apéro ?|оⁿ праⁿ ла-пэ-ро́|выпьем аперитив?}} Полностью — {{l'apéritif|ла-пэ-ри-ти́ф|аперитив}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/apero.mp3",
+    "verified": false
+  },
+  {
+    "id": "terrasse",
+    "text": "la terrasse",
+    "gender": "f",
+    "en": "Terrace (outdoor seating)",
+    "ru": "Терраса (столики на улице)",
+    "ipa": "/la tɛ.ʁas/",
+    "soundEn": "lah teh-RAHS",
+    "soundRu": "ла тэ-ра́с",
+    "context": "{{en terrasse|аⁿ тэ-ра́с|на террасе}}. Кофе у стойки — {{au comptoir|о коⁿ-туа́р|у барной стойки}} — часто дешевле, чем за столиком.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/terrasse.mp3",
+    "verified": false
+  },
+  {
+    "id": "cafe-creme",
+    "text": "un café crème",
+    "en": "Coffee with milk",
+    "ru": "Кофе со сливками",
+    "ipa": "/ɛ̃ ka.fe kʁɛm/",
+    "soundEn": "aⁿ kah-fay KREM",
+    "soundRu": "эⁿ ка-фэ крэ́м",
+    "context": "Просто {{un café|эⁿ ка-фэ́|кофе}} — это эспрессо. Эспрессо с каплей молока — {{un noisette|эⁿ нуа-зэ́т|кофе с каплей молока}}. Большой кофе с молоком на завтрак — {{un café au lait|эⁿ ка-фэ о лэ́|кофе с молоком}}.",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/cafe-creme.mp3",
+    "verified": false
+  },
+  {
+    "id": "un-demi",
+    "text": "un demi",
+    "en": "A small beer (25 cl)",
+    "ru": "Пиво (кружка 0,25)",
+    "ipa": "/ɛ̃ də.mi/",
+    "soundEn": "aⁿ duh-MEE",
+    "soundRu": "эⁿ дё-ми́",
+    "context": "Так заказывают разливное пиво: {{Un demi, s'il vous plaît|эⁿ дё-ми́, силь ву плэ́|кружку пива, пожалуйста}}. Пол-литра — {{une pinte|юн пэ́ⁿт|пинта}}.",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/un-demi.mp3",
+    "verified": false
+  }
+]
