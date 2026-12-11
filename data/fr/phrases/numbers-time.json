@@ -687,5 +687,583 @@
     ],
     "audio": "audio/fr/phrases/gardez-la-monnaie.mp3",
     "verified": false
+  },
+  {
+    "id": "ca-ouvre-a-quelle-heure",
+    "concept": "what-time-does-it-open",
+    "text": "Ça ouvre à quelle heure ?",
+    "en": "What time does it open?",
+    "ru": "Во сколько открывается?",
+    "ipa": "/sa uvʁ a kɛ.lœʁ/",
+    "soundEn": "sah oovr ah keh-LUHR",
+    "soundRu": "са увр а кэ-лё́р",
+    "context": "В воскресенье многие магазины закрыты или работают до обеда.",
+    "breakdown": [
+      {
+        "text": "ça ouvre",
+        "soundRu": "са у́вр",
+        "en": "it opens",
+        "ru": "открывается"
+      },
+      {
+        "text": "à quelle heure",
+        "soundRu": "а кэ-лё́р",
+        "en": "at what time",
+        "ru": "во сколько"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Vous ouvrez à quelle heure ?",
+        "soundEn": "voo-zoo-vray ah keh-LUHR",
+        "soundRu": "ву-зу-врэ а кэ-лё́р",
+        "ipa": "/vu.zu.vʁe a kɛ.lœʁ/",
+        "note": "«во сколько вы открываетесь?»",
+        "audio": "audio/fr/phrases/ca-ouvre-a-quelle-heure.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/ca-ouvre-a-quelle-heure.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-est-trois-heures",
+    "concept": "its-three-oclock",
+    "text": "Il est trois heures",
+    "en": "It's three o'clock",
+    "ru": "Три часа",
+    "ipa": "/i.lɛ tʁwa.zœʁ/",
+    "soundEn": "ee-leh trwah-ZUHR",
+    "soundRu": "и-лэ труа-зё́р",
+    "context": "На вывесках и в расписаниях — 24-часовое время: {{15 h|кэⁿ-зё́р|15 часов}}. Буква {{h|аш}} ставится вместо двоеточия: {{15 h 30|кэⁿ-зёр тра́ⁿт|15:30}}.",
+    "breakdown": [
+      {
+        "text": "il est",
+        "soundRu": "и-лэ́",
+        "en": "it is",
+        "ru": "сейчас"
+      },
+      {
+        "text": "trois heures",
+        "soundRu": "труа-зё́р",
+        "en": "three o'clock",
+        "ru": "три часа"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Il est quinze heures",
+        "soundEn": "ee-leh kaⁿ-ZUHR",
+        "soundRu": "и-лэ кэⁿ-зё́р",
+        "ipa": "/i.lɛ kɛ̃.zœʁ/",
+        "note": "15:00 — так пишут и говорят официально",
+        "audio": "audio/fr/phrases/il-est-trois-heures.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/il-est-trois-heures.mp3",
+    "verified": false
+  },
+  {
+    "id": "a-trois-heures",
+    "concept": "at-three-oclock",
+    "text": "À trois heures",
+    "en": "At three o'clock",
+    "ru": "В три часа",
+    "ipa": "/a tʁwa.zœʁ/",
+    "soundEn": "ah trwah-ZUHR",
+    "soundRu": "а труа-зё́р",
+    "breakdown": [
+      {
+        "text": "à",
+        "soundRu": "а",
+        "en": "at",
+        "ru": "в"
+      },
+      {
+        "text": "trois heures",
+        "soundRu": "труа-зё́р",
+        "en": "three o'clock",
+        "ru": "три часа"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "À quinze heures",
+        "soundEn": "ah kaⁿ-ZUHR",
+        "soundRu": "а кэⁿ-зё́р",
+        "ipa": "/a kɛ̃.zœʁ/",
+        "note": "в 15:00, официально",
+        "audio": "audio/fr/phrases/a-trois-heures.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/a-trois-heures.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-est-quel-jour-aujourdhui",
+    "concept": "what-day-is-it-today",
+    "text": "On est quel jour aujourd'hui ?",
+    "en": "What day is it today?",
+    "ru": "Какой сегодня день?",
+    "ipa": "/ɔ̃.nɛ kɛl ʒuʁ o.ʒuʁ.dɥi/",
+    "soundEn": "ohⁿ-neh kel zhoor oh-zhoor-DWEE",
+    "soundRu": "оⁿ-нэ кэль жур о-жур-дюи́",
+    "breakdown": [
+      {
+        "text": "on est",
+        "soundRu": "оⁿ-нэ́",
+        "en": "we are",
+        "ru": "сегодня (букв. мы есть)"
+      },
+      {
+        "text": "quel jour",
+        "soundRu": "кэль жу́р",
+        "en": "what day",
+        "ru": "какой день"
+      },
+      {
+        "text": "aujourd'hui",
+        "soundRu": "о-жур-дюи́",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/on-est-quel-jour-aujourdhui.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-est-lundi",
+    "concept": "today-is-monday",
+    "text": "On est lundi",
+    "en": "It's Monday",
+    "ru": "Сегодня понедельник",
+    "ipa": "/ɔ̃.nɛ lɛ̃.di/",
+    "soundEn": "ohⁿ-neh laⁿ-DEE",
+    "soundRu": "оⁿ-нэ лэⁿ-ди́",
+    "context": "Дни недели пишут с маленькой буквы и без артикля.",
+    "breakdown": [
+      {
+        "text": "on est",
+        "soundRu": "оⁿ-нэ́",
+        "en": "we are",
+        "ru": "сегодня"
+      },
+      {
+        "text": "lundi",
+        "soundRu": "лэⁿ-ди́",
+        "en": "Monday",
+        "ru": "понедельник"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Aujourd'hui, c'est lundi",
+        "soundEn": "oh-zhoor-DWEE, seh laⁿ-DEE",
+        "soundRu": "о-жур-дюи́, сэ лэⁿ-ди́",
+        "ipa": "/o.ʒuʁ.dɥi sɛ lɛ̃.di/",
+        "note": "«сегодня — понедельник»",
+        "audio": "audio/fr/phrases/on-est-lundi.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/on-est-lundi.mp3",
+    "verified": false
+  },
+  {
+    "id": "e-minute",
+    "concept": "just-a-minute",
+    "text": "Une minute !",
+    "en": "Just a minute!",
+    "ru": "Минутку!",
+    "ipa": "/yn mi.nyt/",
+    "soundEn": "ün mee-NÜT",
+    "soundRu": "юн ми-ню́т",
+    "breakdown": [
+      {
+        "text": "une minute",
+        "soundRu": "юн ми-ню́т",
+        "en": "one minute",
+        "ru": "одну минуту"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Deux secondes !",
+        "soundEn": "duh suh-GOHⁿD",
+        "soundRu": "дё сё-го́ⁿд",
+        "ipa": "/dø sə.ɡɔ̃d/",
+        "note": "разг.: «секундочку!»",
+        "audio": "audio/fr/phrases/e-minute.also-1.mp3"
+      },
+      {
+        "text": "J'arrive !",
+        "soundEn": "zhah-REEV",
+        "soundRu": "жа-ри́в",
+        "ipa": "/ʒa.ʁiv/",
+        "note": "«иду!» — когда зовут",
+        "audio": "audio/fr/phrases/e-minute.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/e-minute.mp3",
+    "verified": false
+  },
+  {
+    "id": "tout-a-lheure",
+    "concept": "in-a-little-while",
+    "text": "Tout à l'heure",
+    "en": "In a little while",
+    "ru": "Скоро, чуть позже",
+    "ipa": "/tu.ta.lœʁ/",
+    "soundEn": "too-tah-LUHR",
+    "soundRu": "ту-та-лё́р",
+    "context": "Ловушка: значит и «скоро», и «недавно»: {{Je l'ai vu tout à l'heure|жё лэ вю ту-та-лё́р|я его недавно видел}}. Смысл по времени глагола.",
+    "breakdown": [
+      {
+        "text": "tout à l'heure",
+        "soundRu": "ту-та-лё́р",
+        "en": "in a while",
+        "ru": "скоро, недавно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "À tout à l'heure !",
+        "soundEn": "ah too-tah-LUHR",
+        "soundRu": "а ту-та-лё́р",
+        "ipa": "/a tu.ta.lœʁ/",
+        "note": "«до скорого!» — увидимся сегодня же",
+        "audio": "audio/fr/phrases/tout-a-lheure.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/tout-a-lheure.mp3",
+    "verified": false
+  },
+  {
+    "id": "demain-matin",
+    "concept": "tomorrow-morning",
+    "text": "Demain matin",
+    "en": "Tomorrow morning",
+    "ru": "Завтра утром",
+    "ipa": "/də.mɛ̃ ma.tɛ̃/",
+    "soundEn": "duh-maⁿ mah-TAⁿ",
+    "soundRu": "дё-мэⁿ ма-тэ́ⁿ",
+    "breakdown": [
+      {
+        "text": "demain",
+        "soundRu": "дё-мэ́ⁿ",
+        "en": "tomorrow",
+        "ru": "завтра"
+      },
+      {
+        "text": "matin",
+        "soundRu": "ма-тэ́ⁿ",
+        "en": "morning",
+        "ru": "утром"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Demain soir",
+        "soundEn": "duh-maⁿ SWAHR",
+        "soundRu": "дё-мэⁿ суа́р",
+        "ipa": "/də.mɛ̃ swaʁ/",
+        "note": "«завтра вечером»",
+        "audio": "audio/fr/phrases/demain-matin.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/demain-matin.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-est-deja-tard",
+    "concept": "its-already-late",
+    "text": "Il est déjà tard",
+    "en": "It's already late",
+    "ru": "Уже поздно",
+    "ipa": "/i.lɛ de.ʒa taʁ/",
+    "soundEn": "ee-leh day-zhah TAHR",
+    "soundRu": "и-лэ дэ-жа та́р",
+    "context": "Опаздывать — другое: {{Je suis en retard|жё сюи-заⁿ рё-та́р|я опаздываю}}.",
+    "breakdown": [
+      {
+        "text": "il est",
+        "soundRu": "и-лэ́",
+        "en": "it is",
+        "ru": "(сейчас)"
+      },
+      {
+        "text": "déjà",
+        "soundRu": "дэ-жа́",
+        "en": "already",
+        "ru": "уже"
+      },
+      {
+        "text": "tard",
+        "soundRu": "тар",
+        "en": "late",
+        "ru": "поздно"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/il-est-deja-tard.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-viendrai-lundi",
+    "concept": "ill-come-on-monday",
+    "text": "Je viendrai lundi",
+    "en": "I'll come on Monday",
+    "ru": "Я приду в понедельник",
+    "ipa": "/ʒə vjɛ̃.dʁe lɛ̃.di/",
+    "soundEn": "zhuh vyaⁿ-dray laⁿ-DEE",
+    "soundRu": "жё вьэⁿ-дрэ лэⁿ-ди́",
+    "context": "{{lundi|лэⁿ-ди́|в понедельник}} без артикля — ближайший понедельник, {{le lundi|лё лэⁿ-ди́|по понедельникам}} — каждый понедельник.",
+    "breakdown": [
+      {
+        "text": "je viendrai",
+        "soundRu": "жё вьэⁿ-дрэ́",
+        "en": "I will come",
+        "ru": "я приду"
+      },
+      {
+        "text": "lundi",
+        "soundRu": "лэⁿ-ди́",
+        "en": "(on) Monday",
+        "ru": "в понедельник"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je passe lundi",
+        "soundEn": "zhuh pahs laⁿ-DEE",
+        "soundRu": "жё пас лэⁿ-ди́",
+        "ipa": "/ʒə pas lɛ̃.di/",
+        "note": "разг.: «зайду в понедельник»",
+        "audio": "audio/fr/phrases/je-viendrai-lundi.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/je-viendrai-lundi.mp3",
+    "verified": false
+  },
+  {
+    "id": "jarrive-dans-dix-minutes",
+    "concept": "ill-be-there-in-ten-minutes",
+    "text": "J'arrive dans dix minutes",
+    "en": "I'll be there in ten minutes",
+    "ru": "Буду через десять минут",
+    "ipa": "/ʒa.ʁiv dɑ̃ di mi.nyt/",
+    "soundEn": "zhah-reev dahⁿ dee mee-NÜT",
+    "soundRu": "жа-рив даⁿ ди ми-ню́т",
+    "context": "{{dans|даⁿ|через}} о времени — «через». Перед согласной {{dix|дис|десять}} теряет «с»: «ди минют».",
+    "breakdown": [
+      {
+        "text": "j'arrive",
+        "soundRu": "жа-ри́в",
+        "en": "I arrive",
+        "ru": "я приду"
+      },
+      {
+        "text": "dans",
+        "soundRu": "даⁿ",
+        "en": "in",
+        "ru": "через"
+      },
+      {
+        "text": "dix minutes",
+        "soundRu": "ди ми-ню́т",
+        "en": "ten minutes",
+        "ru": "десять минут"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/jarrive-dans-dix-minutes.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-la-pause-dejeuner",
+    "concept": "were-closed-for-lunch",
+    "text": "C'est la pause déjeuner",
+    "en": "We're closed for lunch",
+    "ru": "Обеденный перерыв",
+    "ipa": "/sɛ la poz de.ʒø.ne/",
+    "soundEn": "seh lah pohz day-zhuh-NAY",
+    "soundRu": "сэ ла поз дэ-жё-нэ́",
+    "context": "Мелкие магазины, почта и мэрии в небольших городах закрываются на обед, часто с 12 до 14.",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "la pause déjeuner",
+        "soundRu": "ла поз дэ-жё-нэ́",
+        "en": "the lunch break",
+        "ru": "обеденный перерыв"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "On rouvre à quatorze heures",
+        "soundEn": "ohⁿ roo-vrah kah-tor-ZUHR",
+        "soundRu": "оⁿ ру-вра ка-тор-зё́р",
+        "ipa": "/ɔ̃ ʁu.vʁa ka.tɔʁ.zœʁ/",
+        "note": "«откроемся в 14:00»",
+        "audio": "audio/fr/phrases/cest-la-pause-dejeuner.also-1.mp3"
+      },
+      {
+        "text": "C'est fermé entre midi et deux",
+        "soundEn": "seh fehr-may ahⁿ-truh mee-dee ay DUH",
+        "soundRu": "сэ фэр-мэ аⁿ-трё ми-ди э дё́",
+        "ipa": "/sɛ fɛʁ.me ɑ̃.tʁə mi.di e dø/",
+        "note": "разг.: «закрыто с 12 до 14»",
+        "audio": "audio/fr/phrases/cest-la-pause-dejeuner.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/cest-la-pause-dejeuner.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-est-ouverts-de-9h-a-18h",
+    "concept": "were-open-from-nine-to-six",
+    "text": "On est ouverts de neuf heures à dix-huit heures",
+    "en": "We're open from nine to six",
+    "ru": "Мы работаем с девяти до шести",
+    "ipa": "/ɔ̃.nɛ.tu.vɛʁ də nœ.vœʁ a di.zɥi.tœʁ/",
+    "soundEn": "ohⁿ-neh-too-vehr duh nuh-vuhr ah dee-zwee-TUHR",
+    "soundRu": "оⁿ-нэ-ту-вэр дё нё-вёр а ди-зюи-тё́р",
+    "context": "{{neuf heures|нё-вё́р|девять часов}}: {{f|эф}} перед {{heures|ёр|часов}} звучит как «в». На двери: {{9 h – 18 h|нё-вёр ди-зюи-тё́р|9:00–18:00}}.",
+    "breakdown": [
+      {
+        "text": "on est ouverts",
+        "soundRu": "оⁿ-нэ-ту-вэ́р",
+        "en": "we are open",
+        "ru": "мы открыты"
+      },
+      {
+        "text": "de neuf heures",
+        "soundRu": "дё нё-вё́р",
+        "en": "from nine",
+        "ru": "с девяти"
+      },
+      {
+        "text": "à dix-huit heures",
+        "soundRu": "а ди-зюи-тё́р",
+        "en": "to eighteen",
+        "ru": "до восемнадцати"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/fr/phrases/on-est-ouverts-de-9h-a-18h.mp3",
+    "verified": false
+  },
+  {
+    "id": "deux-cafes-sil-vous-plait",
+    "concept": "two-coffees-please",
+    "text": "Deux cafés, s'il vous plaît",
+    "en": "Two coffees, please",
+    "ru": "Два кофе, пожалуйста",
+    "ipa": "/dø ka.fe sil vu plɛ/",
+    "soundEn": "duh kah-FAY, seel voo PLEH",
+    "soundRu": "дё ка-фэ́, силь ву плэ́",
+    "context": "{{un café|эⁿ ка-фэ́|кофе (эспрессо)}} — это эспрессо. С молоком — {{un crème|эⁿ крэ́м|кофе со сливками}} или {{un café au lait|эⁿ ка-фэ о лэ́|кофе с молоком}}.",
+    "breakdown": [
+      {
+        "text": "deux",
+        "soundRu": "дё",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "cafés",
+        "soundRu": "ка-фэ́",
+        "en": "coffees",
+        "ru": "кофе"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/deux-cafes-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "au-troisieme-etage",
+    "concept": "on-the-third-floor",
+    "text": "Au troisième étage",
+    "en": "On the third floor",
+    "ru": "На третьем этаже",
+    "ipa": "/o tʁwa.zjɛ.me.taʒ/",
+    "soundEn": "oh trwah-zyeh-may-TAHZH",
+    "soundRu": "о труа-зьэ-мэ-та́ж",
+    "context": "Ловушка: этажи считают от нуля — {{le rez-de-chaussée|лё рэ-дё-шо-сэ́|первый этаж}} — это первый, поэтому французский третий — наш четвёртый.",
+    "breakdown": [
+      {
+        "text": "au",
+        "soundRu": "о",
+        "en": "on the",
+        "ru": "на"
+      },
+      {
+        "text": "troisième",
+        "soundRu": "труа-зьэ́м",
+        "en": "third",
+        "ru": "третьем"
+      },
+      {
+        "text": "étage",
+        "soundRu": "э-та́ж",
+        "en": "floor",
+        "ru": "этаже"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/fr/phrases/au-troisieme-etage.mp3",
+    "verified": false
   }
 ]

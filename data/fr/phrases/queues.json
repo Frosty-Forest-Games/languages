@@ -1,0 +1,312 @@
+[
+  {
+    "id": "cest-la-fin-de-la-queue",
+    "concept": "whos-last",
+    "text": "C'est la fin de la queue ?",
+    "en": "Is this the end of the queue?",
+    "ru": "Это конец очереди?",
+    "ipa": "/sɛ la fɛ̃ də la kø/",
+    "soundEn": "seh lah faⁿ duh lah KUH",
+    "soundRu": "сэ ла фэⁿ дё ла кё́",
+    "context": "Спрашивать «кто последний?» не принято: во Франции просто встают в конец очереди. Очередь — {{la queue|ла кё́|очередь}} или {{la file d'attente|ла филь да-та́ⁿт|очередь (офиц.)}}.",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "la fin",
+        "soundRu": "ла фэ́ⁿ",
+        "en": "the end",
+        "ru": "конец"
+      },
+      {
+        "text": "de la queue",
+        "soundRu": "дё ла кё́",
+        "en": "of the queue",
+        "ru": "очереди"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/fr/phrases/cest-la-fin-de-la-queue.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-suis-derriere-vous",
+    "concept": "im-after-you",
+    "text": "Je suis derrière vous",
+    "en": "I'm after you",
+    "ru": "Я за вами",
+    "ipa": "/ʒə sɥi dɛ.ʁjɛʁ vu/",
+    "soundEn": "zhuh swee deh-ryehr VOO",
+    "soundRu": "жё сюи дэ-рьэр ву́",
+    "context": "Говорят, если нужно отойти: {{Je peux vous garder ma place ?|жё пё ву гар-дэ ма пла́с|можно, вы присмотрите за моим местом?}}",
+    "breakdown": [
+      {
+        "text": "je suis",
+        "soundRu": "жё сюи́",
+        "en": "I am",
+        "ru": "я (стою)"
+      },
+      {
+        "text": "derrière vous",
+        "soundRu": "дэ-рьэр ву́",
+        "en": "behind you",
+        "ru": "за вами"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/fr/phrases/je-suis-derriere-vous.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-faites-la-queue",
+    "concept": "are-you-in-the-queue",
+    "text": "Vous faites la queue ?",
+    "en": "Are you in the queue?",
+    "ru": "Вы стоите в очереди?",
+    "ipa": "/vu fɛt la kø/",
+    "soundEn": "voo fet lah KUH",
+    "soundRu": "ву фэт ла кё́",
+    "context": "Стоять в очереди — {{faire la queue|фэр ла кё́|стоять в очереди}}, букв. «делать хвост».",
+    "breakdown": [
+      {
+        "text": "vous faites",
+        "soundRu": "ву фэ́т",
+        "en": "you do",
+        "ru": "вы делаете"
+      },
+      {
+        "text": "la queue",
+        "soundRu": "ла кё́",
+        "en": "the queue",
+        "ru": "очередь"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Vous êtes dans la file ?",
+        "soundEn": "voo-zet dahⁿ lah FEEL",
+        "soundRu": "ву-зэт даⁿ ла фи́ль",
+        "ipa": "/vu.zɛt dɑ̃ la fil/",
+        "note": "«вы в очереди?»",
+        "audio": "audio/fr/phrases/vous-faites-la-queue.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/fr/phrases/vous-faites-la-queue.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-la-queue-pour-la-caisse",
+    "concept": "is-this-the-queue-for-the-checkout",
+    "text": "C'est la queue pour la caisse ?",
+    "en": "Is this the queue for the checkout?",
+    "ru": "Это очередь в кассу?",
+    "ipa": "/sɛ la kø puʁ la kɛs/",
+    "soundEn": "seh lah kuh poor lah KES",
+    "soundRu": "сэ ла кё пур ла кэ́с",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "la queue",
+        "soundRu": "ла кё́",
+        "en": "the queue",
+        "ru": "очередь"
+      },
+      {
+        "text": "pour la caisse",
+        "soundRu": "пур ла кэ́с",
+        "en": "for the checkout",
+        "ru": "в кассу"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/fr/phrases/cest-la-queue-pour-la-caisse.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-mon-tour",
+    "concept": "its-my-turn-now",
+    "text": "C'est mon tour",
+    "en": "It's my turn",
+    "ru": "Сейчас моя очередь",
+    "ipa": "/sɛ mɔ̃ tuʁ/",
+    "soundEn": "seh mohⁿ TOOR",
+    "soundRu": "сэ моⁿ ту́р",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "mon tour",
+        "soundRu": "моⁿ ту́р",
+        "en": "my turn",
+        "ru": "моя очередь"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Pardon, j'étais là avant",
+        "soundEn": "pahr-DOHⁿ, zhay-teh lah ah-VAHⁿ",
+        "soundRu": "пар-до́ⁿ, жэ-тэ ла а-ва́ⁿ",
+        "ipa": "/paʁ.dɔ̃ ʒe.tɛ la a.vɑ̃/",
+        "note": "вежливо, если кто-то влез: «извините, я был раньше»",
+        "audio": "audio/fr/phrases/cest-mon-tour.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/fr/phrases/cest-mon-tour.mp3",
+    "verified": false
+  },
+  {
+    "id": "apres-vous-je-vous-en-prie",
+    "concept": "after-you-go-ahead",
+    "text": "Après vous, je vous en prie",
+    "en": "After you, please",
+    "ru": "Сначала вы, проходите",
+    "ipa": "/a.pʁɛ vu ʒə vu.zɑ̃ pʁi/",
+    "soundEn": "ah-preh VOO, zhuh voo-zahⁿ PREE",
+    "soundRu": "а-прэ ву́, жё ву-заⁿ при́",
+    "breakdown": [
+      {
+        "text": "après vous",
+        "soundRu": "а-прэ ву́",
+        "en": "after you",
+        "ru": "после вас"
+      },
+      {
+        "text": "je vous en prie",
+        "soundRu": "жё ву-заⁿ при́",
+        "en": "please (go ahead)",
+        "ru": "прошу вас"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Allez-y",
+        "soundEn": "ah-lay-ZEE",
+        "soundRu": "а-лэ-зи́",
+        "ipa": "/a.le.zi/",
+        "note": "«проходите, давайте»",
+        "audio": "audio/fr/phrases/apres-vous-je-vous-en-prie.also-1.mp3"
+      },
+      {
+        "text": "Passez, je vous en prie",
+        "soundEn": "pah-SAY, zhuh voo-zahⁿ PREE",
+        "soundRu": "па-сэ́, жё ву-заⁿ при́",
+        "ipa": "/pa.se ʒə vu.zɑ̃ pʁi/",
+        "note": "«проходите, пожалуйста» — пропуская с одной покупкой",
+        "audio": "audio/fr/phrases/apres-vous-je-vous-en-prie.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/fr/phrases/apres-vous-je-vous-en-prie.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-etes-apres-moi",
+    "concept": "youre-after-me",
+    "text": "Vous êtes après moi",
+    "en": "You're after me",
+    "ru": "Вы за мной",
+    "ipa": "/vu.zɛ.ta.pʁɛ mwa/",
+    "soundEn": "voo-zeh-tah-preh MWAH",
+    "soundRu": "ву-зэ-та-прэ муа́",
+    "breakdown": [
+      {
+        "text": "vous êtes",
+        "soundRu": "ву-зэ́т",
+        "en": "you are",
+        "ru": "вы (стоите)"
+      },
+      {
+        "text": "après moi",
+        "soundRu": "а-прэ муа́",
+        "en": "after me",
+        "ru": "после меня"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Je crois que j'étais là avant vous",
+        "soundEn": "zhuh krwah kuh zhay-teh lah ah-vahⁿ VOO",
+        "soundRu": "жё круа кё жэ-тэ ла а-ваⁿ ву́",
+        "ipa": "/ʒə kʁwa kə ʒe.tɛ la a.vɑ̃ vu/",
+        "note": "вежливо: «кажется, я стоял перед вами»",
+        "audio": "audio/fr/phrases/vous-etes-apres-moi.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/fr/phrases/vous-etes-apres-moi.mp3",
+    "verified": false
+  },
+  {
+    "id": "au-suivant",
+    "concept": "next",
+    "text": "Au suivant !",
+    "en": "Next!",
+    "ru": "Следующий!",
+    "ipa": "/o sɥi.vɑ̃/",
+    "soundEn": "oh swee-VAHⁿ",
+    "soundRu": "о сюи-ва́ⁿ",
+    "context": "Касса свободна: {{Je peux vous prendre ici|жё пё ву праⁿ-дрё и-си́|подходите сюда}} — так зовут к соседней кассе.",
+    "breakdown": [
+      {
+        "text": "au suivant",
+        "soundRu": "о сюи-ва́ⁿ",
+        "en": "to the next (one)",
+        "ru": "следующий"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Personne suivante !",
+        "soundEn": "pehr-son swee-VAHⁿT",
+        "soundRu": "пэр-сон сюи-ва́ⁿт",
+        "ipa": "/pɛʁ.sɔn sɥi.vɑ̃t/",
+        "note": "«следующий человек!»",
+        "audio": "audio/fr/phrases/au-suivant.also-1.mp3"
+      },
+      {
+        "text": "À qui le tour ?",
+        "soundEn": "ah kee luh TOOR",
+        "soundRu": "а ки лё ту́р",
+        "ipa": "/a ki lə tuʁ/",
+        "note": "«чья очередь?»",
+        "audio": "audio/fr/phrases/au-suivant.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/fr/phrases/au-suivant.mp3",
+    "verified": false
+  }
+]

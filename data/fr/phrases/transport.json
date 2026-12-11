@@ -1,0 +1,681 @@
+[
+  {
+    "id": "a-laeroport-sil-vous-plait",
+    "concept": "take-me-to-the-airport-please",
+    "text": "À l'aéroport, s'il vous plaît",
+    "en": "To the airport, please",
+    "ru": "В аэропорт, пожалуйста",
+    "ipa": "/a la.e.ʁɔ.pɔʁ sil vu plɛ/",
+    "soundEn": "ah lah-ay-roh-POR, seel voo PLEH",
+    "soundRu": "а ла-э-ро-по́р, силь ву плэ́",
+    "context": "Из аэропортов Парижа в город у такси фиксированная цена — {{le forfait|лё фор-фэ́|фиксированная цена}}. Такси по приложению — {{un VTC|эⁿ вэ-тэ-сэ́|такси по вызову (через приложение)}}.",
+    "breakdown": [
+      {
+        "text": "à l'aéroport",
+        "soundRu": "а ла-э-ро-по́р",
+        "en": "to the airport",
+        "ru": "в аэропорт"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Vous pouvez m'emmener à l'aéroport ?",
+        "soundEn": "voo poo-vay mahⁿm-nay ah lah-ay-roh-POR",
+        "soundRu": "ву пу-вэ маⁿм-нэ а ла-э-ро-по́р",
+        "ipa": "/vu pu.ve mɑ̃m.ne a la.e.ʁɔ.pɔʁ/",
+        "note": "полнее: «вы можете отвезти меня в аэропорт?»",
+        "audio": "audio/fr/phrases/a-laeroport-sil-vous-plait.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/a-laeroport-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "quel-bus-va-a-montmartre",
+    "concept": "which-bus-goes-to",
+    "text": "Quel bus va à Montmartre ?",
+    "en": "Which bus goes to Montmartre?",
+    "ru": "Какой автобус идёт на Монмартр?",
+    "ipa": "/kɛl bys va a mɔ̃.maʁtʁ/",
+    "soundEn": "kel büs vah ah mohⁿ-MAHRTR",
+    "soundRu": "кэль бюс ва а моⁿ-ма́ртр",
+    "context": "Вместо {{Montmartre|моⁿ-ма́ртр|Монмартр}} подставьте нужное место. Номер маршрута — {{la ligne|ла ли́нь|линия, маршрут}}: {{la ligne 95|ла линь ка-трё-вэⁿ-кэ́ⁿз|маршрут 95}}.",
+    "breakdown": [
+      {
+        "text": "quel bus",
+        "soundRu": "кэль бю́с",
+        "en": "which bus",
+        "ru": "какой автобус"
+      },
+      {
+        "text": "va",
+        "soundRu": "ва",
+        "en": "goes",
+        "ru": "идёт"
+      },
+      {
+        "text": "à Montmartre",
+        "soundRu": "а моⁿ-ма́ртр",
+        "en": "to Montmartre",
+        "ru": "на Монмартр"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/quel-bus-va-a-montmartre.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-est-le-metro",
+    "concept": "where-is-the-metro",
+    "text": "Où est le métro ?",
+    "en": "Where is the metro?",
+    "ru": "Где метро?",
+    "ipa": "/u ɛ lə me.tʁo/",
+    "soundEn": "oo eh luh may-TROH",
+    "soundRu": "у э лё мэ-тро́",
+    "context": "Вход в метро отмечен буквой {{M|эм}} или старинной вывеской {{Métropolitain|мэ-тро-по-ли-тэ́ⁿ|метрополитен}}.",
+    "breakdown": [
+      {
+        "text": "où est",
+        "soundRu": "у э́",
+        "en": "where is",
+        "ru": "где"
+      },
+      {
+        "text": "le métro",
+        "soundRu": "лё мэ-тро́",
+        "en": "the metro",
+        "ru": "метро"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Il y a une station de métro près d'ici ?",
+        "soundEn": "ee-lee-yah ün stah-syohⁿ duh may-troh preh dee-SEE",
+        "soundRu": "и-ли-я юн ста-сьоⁿ дё мэ-тро прэ ди-си́",
+        "ipa": "/i.li.ja yn sta.sjɔ̃ də me.tʁo pʁɛ di.si/",
+        "note": "«здесь рядом есть станция метро?»",
+        "audio": "audio/fr/phrases/ou-est-le-metro.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/ou-est-le-metro.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-descends-ou",
+    "concept": "where-do-i-get-off",
+    "text": "Je descends où ?",
+    "en": "Where do I get off?",
+    "ru": "Где мне выходить?",
+    "ipa": "/ʒə de.sɑ̃ u/",
+    "soundEn": "zhuh day-sahⁿ OO",
+    "soundRu": "жё дэ-саⁿ у́",
+    "breakdown": [
+      {
+        "text": "je descends",
+        "soundRu": "жё дэ-са́ⁿ",
+        "en": "I get off",
+        "ru": "я выхожу"
+      },
+      {
+        "text": "où",
+        "soundRu": "у",
+        "en": "where",
+        "ru": "где"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Où est-ce que je dois descendre ?",
+        "soundEn": "oo es-kuh zhuh dwah day-SAHⁿDR",
+        "soundRu": "у эс-кё жё дуа дэ-са́ⁿдр",
+        "ipa": "/u ɛs.kə ʒə dwa de.sɑ̃dʁ/",
+        "note": "полнее: «где мне нужно выйти?»",
+        "audio": "audio/fr/phrases/je-descends-ou.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/je-descends-ou.mp3",
+    "verified": false
+  },
+  {
+    "id": "pardon-je-descends",
+    "concept": "im-getting-off",
+    "text": "Pardon, je descends",
+    "en": "Excuse me, I'm getting off",
+    "ru": "Извините, я выхожу",
+    "ipa": "/paʁ.dɔ̃ ʒə de.sɑ̃/",
+    "soundEn": "pahr-DOHⁿ, zhuh day-SAHⁿ",
+    "soundRu": "пар-до́ⁿ, жё дэ-са́ⁿ",
+    "context": "В старых вагонах метро дверь открывают сами: кнопкой или ручкой.",
+    "breakdown": [
+      {
+        "text": "pardon",
+        "soundRu": "пар-до́ⁿ",
+        "en": "excuse me",
+        "ru": "извините"
+      },
+      {
+        "text": "je descends",
+        "soundRu": "жё дэ-са́ⁿ",
+        "en": "I'm getting off",
+        "ru": "я выхожу"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Vous descendez ?",
+        "soundEn": "voo day-sahⁿ-DAY",
+        "soundRu": "ву дэ-саⁿ-дэ́",
+        "ipa": "/vu de.sɑ̃.de/",
+        "note": "«вы выходите?» — спросить того, кто стоит у двери",
+        "audio": "audio/fr/phrases/pardon-je-descends.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/pardon-je-descends.mp3",
+    "verified": false
+  },
+  {
+    "id": "attendez-moi-ici-sil-vous-plait",
+    "concept": "wait-here-please",
+    "text": "Attendez-moi ici, s'il vous plaît",
+    "en": "Wait for me here, please",
+    "ru": "Подождите меня здесь, пожалуйста",
+    "ipa": "/a.tɑ̃.de.mwa i.si sil vu plɛ/",
+    "soundEn": "ah-tahⁿ-day-mwah ee-SEE, seel voo PLEH",
+    "soundRu": "а-таⁿ-дэ-муа и-си́, силь ву плэ́",
+    "context": "В такси счётчик продолжает считать, пока вы ждёте.",
+    "breakdown": [
+      {
+        "text": "attendez-moi",
+        "soundRu": "а-таⁿ-дэ-муа́",
+        "en": "wait for me",
+        "ru": "подождите меня"
+      },
+      {
+        "text": "ici",
+        "soundRu": "и-си́",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/attendez-moi-ici-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-recharger-mon-passe-navigo",
+    "concept": "where-do-i-top-up-my-metro-card",
+    "text": "Où est-ce que je peux recharger mon passe Navigo ?",
+    "en": "Where can I top up my Navigo pass?",
+    "ru": "Где пополнить карту Навиго?",
+    "ipa": "/u ɛs.kə ʒə pø ʁə.ʃaʁ.ʒe mɔ̃ pas na.vi.ɡo/",
+    "soundEn": "oo es-kuh zhuh puh ruh-shahr-zhay mohⁿ pahs nah-vee-GOH",
+    "soundRu": "у эс-кё жё пё рё-шар-жэ моⁿ пас на-ви-го́",
+    "context": "В автоматах на станциях — {{les automates|лэ-зо-то-ма́т|автоматы}} — или в приложении на телефоне. В других городах карта называется иначе, но слово {{recharger|рё-шар-жэ́|пополнить}} то же.",
+    "breakdown": [
+      {
+        "text": "où est-ce que",
+        "soundRu": "у эс-кё́",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "je peux",
+        "soundRu": "жё пё́",
+        "en": "I can",
+        "ru": "я могу"
+      },
+      {
+        "text": "recharger",
+        "soundRu": "рё-шар-жэ́",
+        "en": "top up",
+        "ru": "пополнить"
+      },
+      {
+        "text": "mon passe Navigo",
+        "soundRu": "моⁿ пас на-ви-го́",
+        "en": "my Navigo pass",
+        "ru": "мою карту Навиго"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/ou-recharger-mon-passe-navigo.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-allez-ou",
+    "concept": "where-to",
+    "text": "Vous allez où ?",
+    "en": "Where to?",
+    "ru": "Куда едете?",
+    "ipa": "/vu.za.le u/",
+    "soundEn": "voo-zah-lay OO",
+    "soundRu": "ву-за-лэ у́",
+    "breakdown": [
+      {
+        "text": "vous allez",
+        "soundRu": "ву-за-лэ́",
+        "en": "you go",
+        "ru": "вы едете"
+      },
+      {
+        "text": "où",
+        "soundRu": "у",
+        "en": "where",
+        "ru": "куда"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Je vous emmène où ?",
+        "soundEn": "zhuh voo-zahⁿ-men OO",
+        "soundRu": "жё ву-заⁿ-мэн у́",
+        "ipa": "/ʒə vu.zɑ̃.mɛn u/",
+        "note": "таксист: «куда вас отвезти?»",
+        "audio": "audio/fr/phrases/vous-allez-ou.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/vous-allez-ou.mp3",
+    "verified": false
+  },
+  {
+    "id": "montez-je-vous-en-prie",
+    "concept": "get-in",
+    "text": "Montez, je vous en prie",
+    "en": "Get in, please",
+    "ru": "Садитесь, пожалуйста",
+    "ipa": "/mɔ̃.te ʒə vu.zɑ̃ pʁi/",
+    "soundEn": "mohⁿ-TAY, zhuh voo-zahⁿ PREE",
+    "soundRu": "моⁿ-тэ́, жё ву-заⁿ при́",
+    "context": "В такси садятся сзади; спереди — только если водитель предложит.",
+    "breakdown": [
+      {
+        "text": "montez",
+        "soundRu": "моⁿ-тэ́",
+        "en": "get in",
+        "ru": "садитесь"
+      },
+      {
+        "text": "je vous en prie",
+        "soundRu": "жё ву-заⁿ при́",
+        "en": "please (go ahead)",
+        "ru": "прошу вас"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Allez-y, montez",
+        "soundEn": "ah-lay-ZEE, mohⁿ-TAY",
+        "soundRu": "а-лэ-зи́, моⁿ-тэ́",
+        "ipa": "/a.le.zi mɔ̃.te/",
+        "note": "«давайте, садитесь»",
+        "audio": "audio/fr/phrases/montez-je-vous-en-prie.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/montez-je-vous-en-prie.mp3",
+    "verified": false
+  },
+  {
+    "id": "voila-on-est-arrives",
+    "concept": "weve-arrived",
+    "text": "Voilà, on est arrivés",
+    "en": "Here we are",
+    "ru": "Приехали",
+    "ipa": "/vwa.la ɔ̃.nɛ.ta.ʁi.ve/",
+    "soundEn": "vwah-LAH, ohⁿ-neh-tah-ree-VAY",
+    "soundRu": "вуа-ла́, оⁿ-нэ-та-ри-вэ́",
+    "context": "{{on|оⁿ|мы (разг.)}} в разговоре значит «мы».",
+    "breakdown": [
+      {
+        "text": "voilà",
+        "soundRu": "вуа-ла́",
+        "en": "there",
+        "ru": "вот"
+      },
+      {
+        "text": "on est arrivés",
+        "soundRu": "оⁿ-нэ-та-ри-вэ́",
+        "en": "we have arrived",
+        "ru": "мы приехали"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "On y est",
+        "soundEn": "ohⁿ-nee-YEH",
+        "soundRu": "оⁿ-ни-йэ́",
+        "ipa": "/ɔ̃.ni.jɛ/",
+        "note": "«на месте»",
+        "audio": "audio/fr/phrases/voila-on-est-arrives.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/voila-on-est-arrives.mp3",
+    "verified": false
+  },
+  {
+    "id": "ce-bus-va-au-centre-ville",
+    "concept": "does-this-bus-go-to-the-centre",
+    "text": "Ce bus va au centre-ville ?",
+    "en": "Does this bus go to the centre?",
+    "ru": "Этот автобус идёт в центр?",
+    "ipa": "/sə bys va o sɑ̃.tʁə.vil/",
+    "soundEn": "suh büs vah oh sahⁿ-truh-VEEL",
+    "soundRu": "сё бюс ва о саⁿ-трё-ви́ль",
+    "context": "Водителю автобуса говорят {{Bonjour|боⁿ-жу́р|здравствуйте}}, входя, — так принято.",
+    "breakdown": [
+      {
+        "text": "ce bus",
+        "soundRu": "сё бю́с",
+        "en": "this bus",
+        "ru": "этот автобус"
+      },
+      {
+        "text": "va",
+        "soundRu": "ва",
+        "en": "goes",
+        "ru": "идёт"
+      },
+      {
+        "text": "au centre-ville",
+        "soundRu": "о саⁿ-трё-ви́ль",
+        "en": "to the town centre",
+        "ru": "в центр"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/ce-bus-va-au-centre-ville.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-combien-pour-aller-a-laeroport",
+    "concept": "how-much-to-the-airport",
+    "text": "C'est combien pour aller à l'aéroport ?",
+    "en": "How much to the airport?",
+    "ru": "Сколько до аэропорта?",
+    "ipa": "/sɛ kɔ̃.bjɛ̃ puʁ a.le a la.e.ʁɔ.pɔʁ/",
+    "soundEn": "seh kohⁿ-byaⁿ poor ah-lay ah lah-ay-roh-POR",
+    "soundRu": "сэ коⁿ-бьэⁿ пур а-лэ а ла-э-ро-по́р",
+    "breakdown": [
+      {
+        "text": "c'est combien",
+        "soundRu": "сэ коⁿ-бьэ́ⁿ",
+        "en": "how much is it",
+        "ru": "сколько стоит"
+      },
+      {
+        "text": "pour aller",
+        "soundRu": "пур а-лэ́",
+        "en": "to go",
+        "ru": "чтобы доехать"
+      },
+      {
+        "text": "à l'aéroport",
+        "soundRu": "а ла-э-ро-по́р",
+        "en": "to the airport",
+        "ru": "до аэропорта"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/cest-combien-pour-aller-a-laeroport.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-arrive-dans-combien-de-temps",
+    "concept": "how-long-until-we-get-there",
+    "text": "On arrive dans combien de temps ?",
+    "en": "How long until we get there?",
+    "ru": "Через сколько доедем?",
+    "ipa": "/ɔ̃.na.ʁiv dɑ̃ kɔ̃.bjɛ̃ də tɑ̃/",
+    "soundEn": "ohⁿ-nah-reev dahⁿ kohⁿ-byaⁿ duh TAHⁿ",
+    "soundRu": "оⁿ-на-рив даⁿ коⁿ-бьэⁿ дё та́ⁿ",
+    "breakdown": [
+      {
+        "text": "on arrive",
+        "soundRu": "оⁿ-на-ри́в",
+        "en": "we arrive",
+        "ru": "мы приедем"
+      },
+      {
+        "text": "dans combien de temps",
+        "soundRu": "даⁿ коⁿ-бьэⁿ дё та́ⁿ",
+        "en": "in how much time",
+        "ru": "через сколько времени"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est encore loin ?",
+        "soundEn": "seh-tahⁿ-kor LWAⁿ",
+        "soundRu": "сэ-таⁿ-кор луэ́ⁿ",
+        "ipa": "/sɛ.tɑ̃.kɔʁ lwɛ̃/",
+        "note": "«ещё далеко?»",
+        "audio": "audio/fr/phrases/on-arrive-dans-combien-de-temps.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/on-arrive-dans-combien-de-temps.mp3",
+    "verified": false
+  },
+  {
+    "id": "tournez-a-droite",
+    "concept": "turn-right",
+    "text": "Tournez à droite",
+    "en": "Turn right",
+    "ru": "Поверните направо",
+    "ipa": "/tuʁ.ne a dʁwat/",
+    "soundEn": "toor-nay ah DRWAHT",
+    "soundRu": "тур-нэ а друа́т",
+    "context": "Ловушка: {{à droite|а друа́т|направо}} — направо, а {{tout droit|ту друа́|прямо}} — прямо. Разница — звук «т» на конце.",
+    "breakdown": [
+      {
+        "text": "tournez",
+        "soundRu": "тур-нэ́",
+        "en": "turn",
+        "ru": "поверните"
+      },
+      {
+        "text": "à droite",
+        "soundRu": "а друа́т",
+        "en": "to the right",
+        "ru": "направо"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/tournez-a-droite.mp3",
+    "verified": false
+  },
+  {
+    "id": "tournez-a-gauche",
+    "concept": "turn-left",
+    "text": "Tournez à gauche",
+    "en": "Turn left",
+    "ru": "Поверните налево",
+    "ipa": "/tuʁ.ne a ɡoʃ/",
+    "soundEn": "toor-nay ah GOHSH",
+    "soundRu": "тур-нэ а го́ш",
+    "breakdown": [
+      {
+        "text": "tournez",
+        "soundRu": "тур-нэ́",
+        "en": "turn",
+        "ru": "поверните"
+      },
+      {
+        "text": "à gauche",
+        "soundRu": "а го́ш",
+        "en": "to the left",
+        "ru": "налево"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/tournez-a-gauche.mp3",
+    "verified": false
+  },
+  {
+    "id": "allez-tout-droit",
+    "concept": "go-straight-on",
+    "text": "Allez tout droit",
+    "en": "Go straight on",
+    "ru": "Езжайте прямо",
+    "ipa": "/a.le tu dʁwa/",
+    "soundEn": "ah-lay too DRWAH",
+    "soundRu": "а-лэ ту друа́",
+    "breakdown": [
+      {
+        "text": "allez",
+        "soundRu": "а-лэ́",
+        "en": "go",
+        "ru": "идите, езжайте"
+      },
+      {
+        "text": "tout droit",
+        "soundRu": "ту друа́",
+        "en": "straight on",
+        "ru": "прямо"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Continuez tout droit",
+        "soundEn": "kohⁿ-tee-nway too DRWAH",
+        "soundRu": "коⁿ-ти-нюэ ту друа́",
+        "ipa": "/kɔ̃.ti.nɥe tu dʁwa/",
+        "note": "«продолжайте прямо»",
+        "audio": "audio/fr/phrases/allez-tout-droit.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/allez-tout-droit.mp3",
+    "verified": false
+  },
+  {
+    "id": "au-prochain-arret-sil-vous-plait",
+    "concept": "stop-at-the-next-stop-please",
+    "text": "Au prochain arrêt, s'il vous plaît",
+    "en": "At the next stop, please",
+    "ru": "На следующей остановке, пожалуйста",
+    "ipa": "/o pʁɔ.ʃɛ̃.na.ʁɛ sil vu plɛ/",
+    "soundEn": "oh proh-shaⁿ-nah-REH, seel voo PLEH",
+    "soundRu": "о про-шэⁿ-на-рэ́, силь ву плэ́",
+    "context": "В автобусе нажимают кнопку — загорается {{Arrêt demandé|а-рэ дё-маⁿ-дэ́|остановка по требованию}}. Водителю это говорят в такси или в междугороднем автобусе.",
+    "breakdown": [
+      {
+        "text": "au prochain arrêt",
+        "soundRu": "о про-шэⁿ-на-рэ́",
+        "en": "at the next stop",
+        "ru": "на следующей остановке"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/au-prochain-arret-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "un-aller-simple-pour-lyon",
+    "concept": "one-ticket-to-please",
+    "text": "Un aller simple pour Lyon, s'il vous plaît",
+    "en": "One single ticket to Lyon, please",
+    "ru": "Один билет в одну сторону до Лиона, пожалуйста",
+    "ipa": "/ɛ̃.na.le sɛ̃pl puʁ ljɔ̃ sil vu plɛ/",
+    "soundEn": "aⁿ-nah-lay saⁿpl poor LYOHⁿ, seel voo PLEH",
+    "soundRu": "эⁿ-на-лэ сэⁿпль пур льо́ⁿ, силь ву плэ́",
+    "context": "Билеты на поезд чаще покупают в приложении {{SNCF Connect|эс-эн-сэ-эф ко-нэ́кт|приложение французских железных дорог}}; электронный билет компостировать не нужно.",
+    "breakdown": [
+      {
+        "text": "un aller simple",
+        "soundRu": "эⁿ-на-лэ сэ́ⁿпль",
+        "en": "a one-way ticket",
+        "ru": "билет в одну сторону"
+      },
+      {
+        "text": "pour Lyon",
+        "soundRu": "пур льо́ⁿ",
+        "en": "to Lyon",
+        "ru": "до Лиона"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Un aller-retour pour Lyon",
+        "soundEn": "aⁿ-nah-lay-ruh-toor poor LYOHⁿ",
+        "soundRu": "эⁿ-на-лэ-рё-тур пур льо́ⁿ",
+        "ipa": "/ɛ̃.na.le.ʁə.tuʁ puʁ ljɔ̃/",
+        "note": "туда и обратно",
+        "audio": "audio/fr/phrases/un-aller-simple-pour-lyon.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/fr/phrases/un-aller-simple-pour-lyon.mp3",
+    "verified": false
+  }
+]
