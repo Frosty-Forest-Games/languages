@@ -1,6 +1,7 @@
 [
   {
     "id": "martskhniv",
+    "concept": "to-the-left",
     "text": "მარცხნივ",
     "en": "To the left",
     "ru": "Налево",
@@ -22,6 +23,7 @@
   },
   {
     "id": "marjvniv",
+    "concept": "to-the-right",
     "text": "მარჯვნივ",
     "en": "To the right",
     "ru": "Направо",
@@ -43,6 +45,7 @@
   },
   {
     "id": "pirdapir",
+    "concept": "straight-ahead",
     "text": "პირდაპირ",
     "en": "Straight ahead",
     "ru": "Прямо",
@@ -64,6 +67,7 @@
   },
   {
     "id": "ukan",
+    "concept": "back-behind",
     "text": "უკან",
     "en": "Back, behind",
     "ru": "Назад, сзади",
@@ -83,6 +87,7 @@
   },
   {
     "id": "ak",
+    "concept": "here",
     "text": "აქ",
     "en": "Here",
     "ru": "Здесь, сюда",
@@ -102,6 +107,7 @@
   },
   {
     "id": "ik",
+    "concept": "there",
     "text": "იქ",
     "en": "There",
     "ru": "Там, туда",
@@ -121,6 +127,7 @@
   },
   {
     "id": "akhlos",
+    "concept": "near-close-by",
     "text": "ახლოს",
     "en": "Near",
     "ru": "Близко",
@@ -142,6 +149,7 @@
   },
   {
     "id": "shors",
+    "concept": "far",
     "text": "შორს",
     "en": "Far",
     "ru": "Далеко",
@@ -162,6 +170,7 @@
   },
   {
     "id": "zemot",
+    "concept": "up",
     "text": "ზემოთ",
     "en": "Up, above",
     "ru": "Наверх, наверху",
@@ -182,6 +191,7 @@
   },
   {
     "id": "kvemot",
+    "concept": "down",
     "text": "ქვემოთ",
     "en": "Down, below",
     "ru": "Вниз, внизу",
@@ -202,6 +212,7 @@
   },
   {
     "id": "tsin",
+    "concept": "ahead",
     "text": "წინ",
     "en": "Ahead, in front",
     "ru": "Вперёд, впереди",
@@ -220,6 +231,7 @@
   },
   {
     "id": "gverdit",
+    "concept": "next-to",
     "text": "გვერდით",
     "en": "Next to",
     "ru": "Рядом",
@@ -239,6 +251,7 @@
   },
   {
     "id": "kutkhe",
+    "concept": "corner",
     "text": "კუთხე",
     "en": "Corner",
     "ru": "Угол",
@@ -258,6 +271,7 @@
   },
   {
     "id": "kucha",
+    "concept": "street",
     "text": "ქუჩა",
     "en": "Street",
     "ru": "Улица",
@@ -279,6 +293,7 @@
   },
   {
     "id": "gadasasvleli",
+    "concept": "pedestrian-crossing",
     "text": "გადასასვლელი",
     "en": "Pedestrian crossing",
     "ru": "Пешеходный переход",
@@ -298,6 +313,7 @@
   },
   {
     "id": "tsentri",
+    "concept": "town-centre",
     "text": "ცენტრი",
     "en": "Town centre",
     "ru": "Центр (города)",

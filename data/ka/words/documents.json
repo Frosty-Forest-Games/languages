@@ -1,6 +1,7 @@
 [
   {
     "id": "iustitsiis-sakhli",
+    "concept": "public-service-hall",
     "text": "იუსტიციის სახლი",
     "en": "Public Service Hall (House of Justice)",
     "ru": "Дом юстиции",
@@ -18,6 +19,7 @@
   },
   {
     "id": "tanamemamulis-statusi",
+    "concept": "compatriot-status",
     "text": "თანამემამულის სტატუსი",
     "en": "Compatriot status",
     "ru": "Статус соотечественника",
@@ -34,6 +36,7 @@
   },
   {
     "id": "binadrobis-nebartva",
+    "concept": "residence-permit",
     "text": "ბინადრობის ნებართვა",
     "en": "Residence permit",
     "ru": "Вид на жительство",
@@ -50,6 +53,7 @@
   },
   {
     "id": "droebiti-binadrobis-nebartva",
+    "concept": "temporary-residence-permit",
     "text": "დროებითი ბინადრობის ნებართვა",
     "en": "Temporary residence permit",
     "ru": "Временный вид на жительство",
@@ -66,6 +70,7 @@
   },
   {
     "id": "mudmivi-binadrobis-nebartva",
+    "concept": "permanent-residence-permit",
     "text": "მუდმივი ბინადრობის ნებართვა",
     "en": "Permanent residence permit",
     "ru": "Постоянный вид на жительство",
@@ -82,6 +87,7 @@
   },
   {
     "id": "mokalakeoba",
+    "concept": "citizenship",
     "text": "მოქალაქეობა",
     "en": "Citizenship; nationality (on forms)",
     "ru": "Гражданство",
@@ -98,6 +104,7 @@
   },
   {
     "id": "gantskhadeba",
+    "concept": "application",
     "text": "განცხადება",
     "en": "Application; announcement",
     "ru": "Заявление; объявление",
@@ -114,6 +121,7 @@
   },
   {
     "id": "anketa",
+    "concept": "form",
     "text": "ანკეტა",
     "en": "Form, questionnaire",
     "ru": "Анкета",
@@ -130,6 +138,7 @@
   },
   {
     "id": "dokumenti",
+    "concept": "document",
     "text": "დოკუმენტი",
     "en": "Document",
     "ru": "Документ",
@@ -146,6 +155,7 @@
   },
   {
     "id": "pasporti",
+    "concept": "passport",
     "text": "პასპორტი",
     "en": "Passport",
     "ru": "Паспорт",
@@ -162,6 +172,7 @@
   },
   {
     "id": "piradobis-motsmoba",
+    "concept": "id-card",
     "text": "პირადობის მოწმობა",
     "en": "ID card",
     "ru": "Удостоверение личности",
@@ -178,6 +189,7 @@
   },
   {
     "id": "dabadebis-motsmoba",
+    "concept": "birth-certificate",
     "text": "დაბადების მოწმობა",
     "en": "Birth certificate",
     "ru": "Свидетельство о рождении",
@@ -194,6 +206,7 @@
   },
   {
     "id": "potosurati",
+    "concept": "photo",
     "text": "ფოტოსურათი",
     "en": "Photo (for documents)",
     "ru": "Фотография",
@@ -210,6 +223,7 @@
   },
   {
     "id": "asli",
+    "concept": "copy",
     "text": "ასლი",
     "en": "Copy",
     "ru": "Копия",
@@ -226,6 +240,7 @@
   },
   {
     "id": "notariusi",
+    "concept": "notary",
     "text": "ნოტარიუსი",
     "en": "Notary",
     "ru": "Нотариус",
@@ -241,6 +256,7 @@
   },
   {
     "id": "notariulad-damotsmebuli",
+    "concept": "notarized",
     "text": "ნოტარიულად დამოწმებული",
     "en": "Notarized",
     "ru": "Нотариально заверенный",
@@ -257,6 +273,7 @@
   },
   {
     "id": "targmani",
+    "concept": "translation",
     "text": "თარგმანი",
     "en": "Translation",
     "ru": "Перевод",
@@ -273,6 +290,7 @@
   },
   {
     "id": "apostili",
+    "concept": "apostille",
     "text": "აპოსტილი",
     "en": "Apostille",
     "ru": "Апостиль",
@@ -288,6 +306,7 @@
   },
   {
     "id": "khelmotsera",
+    "concept": "signature",
     "text": "ხელმოწერა",
     "en": "Signature",
     "ru": "Подпись",
@@ -304,6 +323,7 @@
   },
   {
     "id": "sapasuri",
+    "concept": "fee",
     "text": "საფასური",
     "en": "Fee (for a service)",
     "ru": "Плата, сбор",
@@ -320,6 +340,7 @@
   },
   {
     "id": "sakhelmtsipo-bazhi",
+    "concept": "state-fee",
     "text": "სახელმწიფო ბაჟი",
     "en": "State fee, state duty",
     "ru": "Госпошлина",
@@ -336,6 +357,7 @@
   },
   {
     "id": "kvitari",
+    "concept": "receipt",
     "text": "ქვითარი",
     "en": "Receipt (payment slip)",
     "ru": "Квитанция, чек",
@@ -355,6 +377,7 @@
   },
   {
     "id": "vada",
+    "concept": "deadline",
     "text": "ვადა",
     "en": "Deadline; term; validity",
     "ru": "Срок",
@@ -371,6 +394,7 @@
   },
   {
     "id": "gadatsqvetileba",
+    "concept": "decision",
     "text": "გადაწყვეტილება",
     "en": "Decision",
     "ru": "Решение",
@@ -386,6 +410,7 @@
   },
   {
     "id": "dakmaqopilda",
+    "concept": "approved",
     "text": "დაკმაყოფილდა",
     "en": "Approved (the application was granted)",
     "ru": "Удовлетворено (одобрено)",
@@ -402,6 +427,7 @@
   },
   {
     "id": "uari",
+    "concept": "refusal",
     "text": "უარი",
     "en": "Refusal; no",
     "ru": "Отказ",
@@ -418,6 +444,7 @@
   },
   {
     "id": "gagrdzeleba",
+    "concept": "extension",
     "text": "გაგრძელება",
     "en": "Extension; continuation",
     "ru": "Продление; продолжение",
@@ -434,6 +461,7 @@
   },
   {
     "id": "javshani",
+    "concept": "booking",
     "text": "ჯავშანი",
     "en": "Booking, appointment",
     "ru": "Бронь, запись",
@@ -451,6 +479,7 @@
   },
   {
     "id": "rigi",
+    "concept": "queue",
     "text": "რიგი",
     "en": "Queue, line; turn",
     "ru": "Очередь",
@@ -468,6 +497,7 @@
   },
   {
     "id": "operatori",
+    "concept": "operator",
     "text": "ოპერატორი",
     "en": "Operator (at the desk)",
     "ru": "Оператор",
@@ -484,6 +514,7 @@
   },
   {
     "id": "registratsia",
+    "concept": "registration",
     "text": "რეგისტრაცია",
     "en": "Registration",
     "ru": "Регистрация",
@@ -500,6 +531,7 @@
   },
   {
     "id": "misamarti",
+    "concept": "address",
     "text": "მისამართი",
     "en": "Address",
     "ru": "Адрес",
@@ -517,6 +549,7 @@
   },
   {
     "id": "dabadebis-tarighi",
+    "concept": "date-of-birth",
     "text": "დაბადების თარიღი",
     "en": "Date of birth",
     "ru": "Дата рождения",
@@ -533,6 +566,7 @@
   },
   {
     "id": "dabadebis-adgili",
+    "concept": "place-of-birth",
     "text": "დაბადების ადგილი",
     "en": "Place of birth",
     "ru": "Место рождения",
@@ -549,6 +583,7 @@
   },
   {
     "id": "ojakhuri-mdgomareoba",
+    "concept": "marital-status",
     "text": "ოჯახური მდგომარეობა",
     "en": "Marital status",
     "ru": "Семейное положение",
@@ -565,6 +600,7 @@
   },
   {
     "id": "shemosavlebis-samsakhuri",
+    "concept": "revenue-service",
     "text": "შემოსავლების სამსახური",
     "en": "Revenue Service (tax office)",
     "ru": "Налоговая служба",
@@ -581,6 +617,7 @@
   },
   {
     "id": "sakheli",
+    "concept": "first-name",
     "text": "სახელი",
     "en": "First name",
     "ru": "Имя",
@@ -597,6 +634,7 @@
   },
   {
     "id": "gvari",
+    "concept": "surname",
     "text": "გვარი",
     "en": "Surname",
     "ru": "Фамилия",
@@ -612,6 +650,7 @@
   },
   {
     "id": "mamis-sakheli",
+    "concept": "fathers-name",
     "text": "მამის სახელი",
     "en": "Father's name",
     "ru": "Имя отца (отчество)",
@@ -628,6 +667,7 @@
   },
   {
     "id": "piradi-nomeri",
+    "concept": "personal-number",
     "text": "პირადი ნომერი",
     "en": "Personal number (ID number)",
     "ru": "Личный номер",
@@ -644,6 +684,7 @@
   },
   {
     "id": "skesi",
+    "concept": "sex",
     "text": "სქესი",
     "en": "Sex (on forms)",
     "ru": "Пол",
@@ -660,6 +701,7 @@
   },
   {
     "id": "mokmedi",
+    "concept": "valid",
     "text": "მოქმედი",
     "en": "Valid (document)",
     "ru": "Действующий",
@@ -676,6 +718,7 @@
   },
   {
     "id": "vadagasuli",
+    "concept": "expired",
     "text": "ვადაგასული",
     "en": "Expired",
     "ru": "Просроченный",
@@ -692,6 +735,7 @@
   },
   {
     "id": "bechedi",
+    "concept": "stamp",
     "text": "ბეჭედი",
     "en": "Stamp (seal); ring",
     "ru": "Печать; кольцо",
@@ -708,6 +752,7 @@
   },
   {
     "id": "tsnoba",
+    "concept": "certificate",
     "text": "ცნობა",
     "en": "Certificate (official note)",
     "ru": "Справка",

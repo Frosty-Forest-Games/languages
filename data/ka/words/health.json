@@ -1,6 +1,7 @@
 [
   {
     "id": "tkivili",
+    "concept": "pain",
     "text": "ტკივილი",
     "en": "Pain",
     "ru": "Боль",
@@ -17,6 +18,7 @@
   },
   {
     "id": "tavis-tkivili",
+    "concept": "headache",
     "text": "თავის ტკივილი",
     "en": "Headache",
     "ru": "Головная боль",
@@ -33,6 +35,7 @@
   },
   {
     "id": "mutslis-tkivili",
+    "concept": "stomach-ache",
     "text": "მუცლის ტკივილი",
     "en": "Stomach ache",
     "ru": "Боль в животе",
@@ -49,6 +52,7 @@
   },
   {
     "id": "qelis-tkivili",
+    "concept": "sore-throat",
     "text": "ყელის ტკივილი",
     "en": "Sore throat",
     "ru": "Боль в горле",
@@ -65,6 +69,7 @@
   },
   {
     "id": "sitskhe",
+    "concept": "fever",
     "text": "სიცხე",
     "en": "Fever; heat",
     "ru": "Жар, температура; жара",
@@ -81,6 +86,7 @@
   },
   {
     "id": "gatsieba",
+    "concept": "a-cold",
     "text": "გაციება",
     "en": "A cold",
     "ru": "Простуда",
@@ -97,6 +103,7 @@
   },
   {
     "id": "khvela",
+    "concept": "cough",
     "text": "ხველა",
     "en": "Cough",
     "ru": "Кашель",
@@ -112,6 +119,7 @@
   },
   {
     "id": "alergia",
+    "concept": "allergy",
     "text": "ალერგია",
     "en": "Allergy",
     "ru": "Аллергия",
@@ -128,6 +136,7 @@
   },
   {
     "id": "tsamali",
+    "concept": "medicine",
     "text": "წამალი",
     "en": "Medicine",
     "ru": "Лекарство",
@@ -143,6 +152,7 @@
   },
   {
     "id": "abi",
+    "concept": "tablet",
     "text": "აბი",
     "en": "Tablet, pill",
     "ru": "Таблетка",
@@ -158,6 +168,7 @@
   },
   {
     "id": "retsepti",
+    "concept": "prescription",
     "text": "რეცეპტი",
     "en": "Prescription; recipe",
     "ru": "Рецепт",
@@ -174,6 +185,7 @@
   },
   {
     "id": "tkivilgamaquchebeli",
+    "concept": "painkiller",
     "text": "ტკივილგამაყუჩებელი",
     "en": "Painkiller",
     "ru": "Обезболивающее",
@@ -190,6 +202,7 @@
   },
   {
     "id": "antibiotiki",
+    "concept": "antibiotic",
     "text": "ანტიბიოტიკი",
     "en": "Antibiotic",
     "ru": "Антибиотик",
@@ -206,6 +219,7 @@
   },
   {
     "id": "binti",
+    "concept": "bandage",
     "text": "ბინტი",
     "en": "Bandage",
     "ru": "Бинт",
@@ -221,6 +235,7 @@
   },
   {
     "id": "leikoplastiri",
+    "concept": "plaster",
     "text": "ლეიკოპლასტირი",
     "en": "Plaster (sticking plaster)",
     "ru": "Лейкопластырь",
@@ -236,6 +251,7 @@
   },
   {
     "id": "stomatologi",
+    "concept": "dentist",
     "text": "სტომატოლოგი",
     "en": "Dentist",
     "ru": "Стоматолог",
@@ -253,6 +269,7 @@
   },
   {
     "id": "dazghveva",
+    "concept": "insurance",
     "text": "დაზღვევა",
     "en": "Insurance",
     "ru": "Страховка",
@@ -269,6 +286,7 @@
   },
   {
     "id": "chatsera",
+    "concept": "appointment",
     "text": "ჩაწერა",
     "en": "Appointment (booking)",
     "ru": "Запись (к врачу)",

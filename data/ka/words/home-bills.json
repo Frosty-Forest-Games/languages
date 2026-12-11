@@ -1,6 +1,7 @@
 [
   {
     "id": "bina",
+    "concept": "apartment",
     "text": "ბინა",
     "en": "Apartment, flat",
     "ru": "Квартира",
@@ -18,6 +19,7 @@
   },
   {
     "id": "otakhi",
+    "concept": "room",
     "text": "ოთახი",
     "en": "Room",
     "ru": "Комната",
@@ -35,6 +37,7 @@
   },
   {
     "id": "sadzinebeli",
+    "concept": "bedroom",
     "text": "საძინებელი",
     "en": "Bedroom",
     "ru": "Спальня",
@@ -52,6 +55,7 @@
   },
   {
     "id": "misaghebi-otakhi",
+    "concept": "living-room",
     "text": "მისაღები ოთახი",
     "en": "Living room",
     "ru": "Гостиная",
@@ -69,6 +73,7 @@
   },
   {
     "id": "samzareulo",
+    "concept": "kitchen",
     "text": "სამზარეულო",
     "en": "Kitchen",
     "ru": "Кухня",
@@ -85,6 +90,7 @@
   },
   {
     "id": "abazana",
+    "concept": "bathroom",
     "text": "აბაზანა",
     "en": "Bathroom; bath",
     "ru": "Ванная",
@@ -101,6 +107,7 @@
   },
   {
     "id": "aivani",
+    "concept": "balcony",
     "text": "აივანი",
     "en": "Balcony",
     "ru": "Балкон",
@@ -116,6 +123,7 @@
   },
   {
     "id": "gasaghebi",
+    "concept": "key",
     "text": "გასაღები",
     "en": "Key",
     "ru": "Ключ",
@@ -132,6 +140,7 @@
   },
   {
     "id": "kari",
+    "concept": "door",
     "text": "კარი",
     "en": "Door",
     "ru": "Дверь",
@@ -149,6 +158,7 @@
   },
   {
     "id": "panjara",
+    "concept": "window",
     "text": "ფანჯარა",
     "en": "Window",
     "ru": "Окно",
@@ -165,6 +175,7 @@
   },
   {
     "id": "sartuli",
+    "concept": "floor",
     "text": "სართული",
     "en": "Floor, storey",
     "ru": "Этаж",
@@ -182,6 +193,7 @@
   },
   {
     "id": "lipti",
+    "concept": "lift",
     "text": "ლიფტი",
     "en": "Lift, elevator",
     "ru": "Лифт",
@@ -198,6 +210,7 @@
   },
   {
     "id": "sadarbazo",
+    "concept": "entrance",
     "text": "სადარბაზო",
     "en": "Entrance (of a building), stairwell",
     "ru": "Подъезд",
@@ -214,6 +227,7 @@
   },
   {
     "id": "kibe",
+    "concept": "stairs",
     "text": "კიბე",
     "en": "Stairs; ladder",
     "ru": "Лестница",
@@ -229,6 +243,7 @@
   },
   {
     "id": "mepatrone",
+    "concept": "landlord",
     "text": "მეპატრონე",
     "en": "Landlord, owner",
     "ru": "Хозяин, владелец",
@@ -245,6 +260,7 @@
   },
   {
     "id": "khelshekruleba",
+    "concept": "contract",
     "text": "ხელშეკრულება",
     "en": "Contract, agreement",
     "ru": "Договор",
@@ -263,6 +279,7 @@
   },
   {
     "id": "damkiravebeli",
+    "concept": "tenant",
     "text": "დამქირავებელი",
     "en": "Tenant",
     "ru": "Арендатор, съёмщик",
@@ -279,6 +296,7 @@
   },
   {
     "id": "kira",
+    "concept": "rent",
     "text": "ქირა",
     "en": "Rent",
     "ru": "Аренда, квартплата",
@@ -295,6 +313,7 @@
   },
   {
     "id": "depoziti",
+    "concept": "deposit",
     "text": "დეპოზიტი",
     "en": "Deposit (for renting)",
     "ru": "Залог, депозит",
@@ -310,6 +329,7 @@
   },
   {
     "id": "komunaluri-gadasakhadi",
+    "concept": "utility-bill",
     "text": "კომუნალური გადასახადი",
     "en": "Utility bill",
     "ru": "Коммунальный платёж",
@@ -326,6 +346,7 @@
   },
   {
     "id": "deni",
+    "concept": "electricity",
     "text": "დენი",
     "en": "Electricity",
     "ru": "Электричество, ток",
@@ -342,6 +363,7 @@
   },
   {
     "id": "shuki",
+    "concept": "light-power-electricity",
     "text": "შუქი",
     "en": "Light; power (electricity)",
     "ru": "Свет",
@@ -359,6 +381,7 @@
   },
   {
     "id": "gazi",
+    "concept": "gas",
     "text": "გაზი",
     "en": "Gas",
     "ru": "Газ",
@@ -374,6 +397,7 @@
   },
   {
     "id": "tskheli-tsqali",
+    "concept": "hot-water",
     "text": "ცხელი წყალი",
     "en": "Hot water",
     "ru": "Горячая вода",
@@ -390,6 +414,7 @@
   },
   {
     "id": "gatboba",
+    "concept": "heating",
     "text": "გათბობა",
     "en": "Heating",
     "ru": "Отопление",
@@ -406,6 +431,7 @@
   },
   {
     "id": "boileri",
+    "concept": "water-heater",
     "text": "ბოილერი",
     "en": "Water heater (boiler)",
     "ru": "Бойлер, водонагреватель",
@@ -422,6 +448,7 @@
   },
   {
     "id": "konditsioneri",
+    "concept": "air-conditioner",
     "text": "კონდიციონერი",
     "en": "Air conditioner",
     "ru": "Кондиционер",
@@ -437,6 +464,7 @@
   },
   {
     "id": "interneti",
+    "concept": "internet",
     "text": "ინტერნეტი",
     "en": "Internet",
     "ru": "Интернет",
@@ -454,6 +482,7 @@
   },
   {
     "id": "mritskhveli",
+    "concept": "meter",
     "text": "მრიცხველი",
     "en": "Meter (electricity, gas, water)",
     "ru": "Счётчик",
@@ -470,6 +499,7 @@
   },
   {
     "id": "terminali",
+    "concept": "payment-terminal",
     "text": "ტერმინალი",
     "en": "Payment terminal (\"pay box\")",
     "ru": "Платёжный терминал",
@@ -488,6 +518,7 @@
   },
   {
     "id": "mezobeli",
+    "concept": "neighbour",
     "text": "მეზობელი",
     "en": "Neighbour",
     "ru": "Сосед",
@@ -504,6 +535,7 @@
   },
   {
     "id": "amkhanagoba",
+    "concept": "homeowners-association",
     "text": "ამხანაგობა",
     "en": "Homeowners' association",
     "ru": "Товарищество жильцов (ТСЖ)",
@@ -520,6 +552,7 @@
   },
   {
     "id": "gapuchebuli",
+    "concept": "broken",
     "text": "გაფუჭებული",
     "en": "Broken",
     "ru": "Сломанный",
@@ -536,6 +569,7 @@
   },
   {
     "id": "zhonavs",
+    "concept": "its-leaking",
     "text": "ჟონავს",
     "en": "It's leaking",
     "ru": "Протекает",
@@ -552,6 +586,7 @@
   },
   {
     "id": "santeknikosi",
+    "concept": "plumber",
     "text": "სანტექნიკოსი",
     "en": "Plumber",
     "ru": "Сантехник",
@@ -567,6 +602,7 @@
   },
   {
     "id": "elektrikosi",
+    "concept": "electrician",
     "text": "ელექტრიკოსი",
     "en": "Electrician",
     "ru": "Электрик",
@@ -582,6 +618,7 @@
   },
   {
     "id": "remonti",
+    "concept": "repairs",
     "text": "რემონტი",
     "en": "Repairs, renovation",
     "ru": "Ремонт",
@@ -597,6 +634,7 @@
   },
   {
     "id": "nagavi",
+    "concept": "rubbish",
     "text": "ნაგავი",
     "en": "Rubbish, trash",
     "ru": "Мусор",

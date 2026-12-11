@@ -1,6 +1,7 @@
 [
   {
     "id": "mobiluri",
+    "concept": "mobile-phone",
     "text": "მობილური",
     "en": "Mobile phone",
     "ru": "Мобильный",
@@ -17,6 +18,7 @@
   },
   {
     "id": "smartponi",
+    "concept": "smartphone",
     "text": "სმარტფონი",
     "en": "Smartphone",
     "ru": "Смартфон",
@@ -33,6 +35,7 @@
   },
   {
     "id": "damteni",
+    "concept": "charger",
     "text": "დამტენი",
     "en": "Charger",
     "ru": "Зарядка",
@@ -49,6 +52,7 @@
   },
   {
     "id": "batarea",
+    "concept": "battery",
     "text": "ბატარეა",
     "en": "Battery",
     "ru": "Батарея, аккумулятор",
@@ -65,6 +69,7 @@
   },
   {
     "id": "vaipai",
+    "concept": "wi-fi",
     "text": "ვაიფაი",
     "en": "Wi-Fi",
     "ru": "Wi-Fi",
@@ -82,6 +87,7 @@
   },
   {
     "id": "paroli",
+    "concept": "password",
     "text": "პაროლი",
     "en": "Password",
     "ru": "Пароль",
@@ -98,6 +104,7 @@
   },
   {
     "id": "sim-barati",
+    "concept": "sim-card",
     "text": "სიმ-ბარათი",
     "en": "SIM card",
     "ru": "SIM-карта",
@@ -114,6 +121,7 @@
   },
   {
     "id": "nomeri",
+    "concept": "number",
     "text": "ნომერი",
     "en": "Number (phone, room)",
     "ru": "Номер",
@@ -131,6 +139,7 @@
   },
   {
     "id": "zari",
+    "concept": "call",
     "text": "ზარი",
     "en": "Call; bell",
     "ru": "Звонок",
@@ -147,6 +156,7 @@
   },
   {
     "id": "gamotovebuli-zari",
+    "concept": "missed-call",
     "text": "გამოტოვებული ზარი",
     "en": "Missed call",
     "ru": "Пропущенный звонок",
@@ -163,6 +173,7 @@
   },
   {
     "id": "shetqobineba",
+    "concept": "message",
     "text": "შეტყობინება",
     "en": "Message; notification",
     "ru": "Сообщение; уведомление",
@@ -179,6 +190,7 @@
   },
   {
     "id": "aplikatsia",
+    "concept": "app",
     "text": "აპლიკაცია",
     "en": "App",
     "ru": "Приложение",
@@ -195,6 +207,7 @@
   },
   {
     "id": "ekrani",
+    "concept": "screen",
     "text": "ეკრანი",
     "en": "Screen",
     "ru": "Экран",
@@ -211,6 +224,7 @@
   },
   {
     "id": "leptopi",
+    "concept": "laptop",
     "text": "ლეპტოპი",
     "en": "Laptop",
     "ru": "Ноутбук",
@@ -227,6 +241,7 @@
   },
   {
     "id": "kodi",
+    "concept": "code",
     "text": "კოდი",
     "en": "Code (SMS code)",
     "ru": "Код",
@@ -244,6 +259,7 @@
   },
   {
     "id": "video",
+    "concept": "video",
     "text": "ვიდეო",
     "en": "Video",
     "ru": "Видео",
@@ -260,6 +276,7 @@
   },
   {
     "id": "qursasmeni",
+    "concept": "headphones",
     "text": "ყურსასმენი",
     "en": "Headphones",
     "ru": "Наушники",
@@ -276,6 +293,7 @@
   },
   {
     "id": "chamotvirtva",
+    "concept": "download",
     "text": "ჩამოტვირთვა",
     "en": "Download",
     "ru": "Скачивание",
@@ -291,6 +309,7 @@
   },
   {
     "id": "chartva",
+    "concept": "switching-on",
     "text": "ჩართვა",
     "en": "Switching on",
     "ru": "Включение",
@@ -307,6 +326,7 @@
   },
   {
     "id": "gamortva",
+    "concept": "switching-off",
     "text": "გამორთვა",
     "en": "Switching off",
     "ru": "Выключение",

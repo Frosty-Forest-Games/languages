@@ -1,6 +1,7 @@
 [
   {
     "id": "supermarketi",
+    "concept": "supermarket",
     "text": "სუპერმარკეტი",
     "en": "Supermarket",
     "ru": "Супермаркет",
@@ -19,6 +20,7 @@
   },
   {
     "id": "kepiri",
+    "concept": "kefir",
     "text": "კეფირი",
     "en": "Kefir",
     "ru": "Кефир",
@@ -36,6 +38,7 @@
   },
   {
     "id": "arazhani",
+    "concept": "sour-cream",
     "text": "არაჟანი",
     "en": "Sour cream",
     "ru": "Сметана",
@@ -52,6 +55,7 @@
   },
   {
     "id": "khacho",
+    "concept": "cottage-cheese",
     "text": "ხაჭო",
     "en": "Cottage cheese (tvorog)",
     "ru": "Творог",
@@ -68,6 +72,7 @@
   },
   {
     "id": "pkvili",
+    "concept": "flour",
     "text": "ფქვილი",
     "en": "Flour",
     "ru": "Мука",
@@ -84,6 +89,7 @@
   },
   {
     "id": "tsitsibura",
+    "concept": "buckwheat",
     "text": "წიწიბურა",
     "en": "Buckwheat",
     "ru": "Гречка",
@@ -100,6 +106,7 @@
   },
   {
     "id": "makaroni",
+    "concept": "pasta",
     "text": "მაკარონი",
     "en": "Pasta",
     "ru": "Макароны",
@@ -117,6 +124,7 @@
   },
   {
     "id": "vargisianobis-vada",
+    "concept": "best-before",
     "text": "ვარგისიანობის ვადა",
     "en": "Best before (use-by date)",
     "ru": "Срок годности",
@@ -133,6 +141,7 @@
   },
   {
     "id": "damzadebis-tarighi",
+    "concept": "produced-on",
     "text": "დამზადების თარიღი",
     "en": "Produced on (date)",
     "ru": "Дата изготовления",
@@ -149,6 +158,7 @@
   },
   {
     "id": "shemadgenloba",
+    "concept": "ingredients",
     "text": "შემადგენლობა",
     "en": "Ingredients",
     "ru": "Состав",
@@ -164,6 +174,7 @@
   },
   {
     "id": "tsona",
+    "concept": "weight",
     "text": "წონა",
     "en": "Weight",
     "ru": "Вес",
@@ -179,6 +190,7 @@
   },
   {
     "id": "kilogrami",
+    "concept": "kilogram",
     "text": "კილოგრამი",
     "en": "Kilogram (kg)",
     "ru": "Килограмм",
@@ -196,6 +208,7 @@
   },
   {
     "id": "grami",
+    "concept": "gram",
     "text": "გრამი",
     "en": "Gram (g)",
     "ru": "Грамм",
@@ -213,6 +226,7 @@
   },
   {
     "id": "litri",
+    "concept": "litre",
     "text": "ლიტრი",
     "en": "Litre (l)",
     "ru": "Литр",
@@ -230,6 +244,7 @@
   },
   {
     "id": "tskhimianoba",
+    "concept": "fat-content",
     "text": "ცხიმიანობა",
     "en": "Fat content (%)",
     "ru": "Жирность",
@@ -246,6 +261,7 @@
   },
   {
     "id": "aktsia",
+    "concept": "special-offer",
     "text": "აქცია",
     "en": "Special offer",
     "ru": "Акция",
@@ -264,6 +280,7 @@
   },
   {
     "id": "naturaluri",
+    "concept": "natural",
     "text": "ნატურალური",
     "en": "Natural",
     "ru": "Натуральный",
@@ -280,6 +297,7 @@
   },
   {
     "id": "ugluteno",
+    "concept": "gluten-free",
     "text": "უგლუტენო",
     "en": "Gluten-free",
     "ru": "Без глютена",
@@ -296,6 +314,7 @@
   },
   {
     "id": "shakris-gareshe",
+    "concept": "sugar-free",
     "text": "შაქრის გარეშე",
     "en": "Sugar-free",
     "ru": "Без сахара",
@@ -312,6 +331,7 @@
   },
   {
     "id": "parki",
+    "concept": "bag-plastic-park",
     "text": "პარკი",
     "en": "Bag (plastic); park",
     "ru": "Пакет; парк",
@@ -330,6 +350,7 @@
   },
   {
     "id": "kalata",
+    "concept": "basket",
     "text": "კალათა",
     "en": "Basket",
     "ru": "Корзина",
@@ -345,6 +366,7 @@
   },
   {
     "id": "urika",
+    "concept": "shopping-trolley",
     "text": "ურიკა",
     "en": "Shopping trolley",
     "ru": "Тележка",
@@ -360,6 +382,7 @@
   },
   {
     "id": "bonus-barati",
+    "concept": "loyalty-card",
     "text": "ბონუს ბარათი",
     "en": "Loyalty card",
     "ru": "Бонусная карта",

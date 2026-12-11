@@ -1,6 +1,7 @@
 [
   {
     "id": "samsakhuri",
+    "concept": "work",
     "text": "სამსახური",
     "en": "Work, job",
     "ru": "Работа (место работы)",
@@ -17,6 +18,7 @@
   },
   {
     "id": "propesia",
+    "concept": "profession",
     "text": "პროფესია",
     "en": "Profession",
     "ru": "Профессия",
@@ -33,6 +35,7 @@
   },
   {
     "id": "uprosi",
+    "concept": "boss",
     "text": "უფროსი",
     "en": "Boss; older",
     "ru": "Начальник; старший",
@@ -49,6 +52,7 @@
   },
   {
     "id": "tanamshromeli",
+    "concept": "employee",
     "text": "თანამშრომელი",
     "en": "Employee, co-worker",
     "ru": "Сотрудник",
@@ -64,6 +68,7 @@
   },
   {
     "id": "kompania",
+    "concept": "company",
     "text": "კომპანია",
     "en": "Company",
     "ru": "Компания",
@@ -80,6 +85,7 @@
   },
   {
     "id": "shekhvedra",
+    "concept": "meeting",
     "text": "შეხვედრა",
     "en": "Meeting",
     "ru": "Встреча",
@@ -95,6 +101,7 @@
   },
   {
     "id": "khelpasi",
+    "concept": "salary",
     "text": "ხელფასი",
     "en": "Salary, wages",
     "ru": "Зарплата",
@@ -111,6 +118,7 @@
   },
   {
     "id": "shvebuleba",
+    "concept": "holiday-leave-from-work",
     "text": "შვებულება",
     "en": "Holiday, leave (from work)",
     "ru": "Отпуск",
@@ -126,6 +134,7 @@
   },
   {
     "id": "dasvenebis-dghe",
+    "concept": "day-off",
     "text": "დასვენების დღე",
     "en": "Day off",
     "ru": "Выходной",
@@ -142,6 +151,7 @@
   },
   {
     "id": "reziume",
+    "concept": "cv",
     "text": "რეზიუმე",
     "en": "CV, résumé",
     "ru": "Резюме",
@@ -158,6 +168,7 @@
   },
   {
     "id": "gasaubreba",
+    "concept": "job-interview",
     "text": "გასაუბრება",
     "en": "Job interview",
     "ru": "Собеседование",
@@ -173,6 +184,7 @@
   },
   {
     "id": "elposta",
+    "concept": "email",
     "text": "ელფოსტა",
     "en": "Email",
     "ru": "Электронная почта",
@@ -190,6 +202,7 @@
   },
   {
     "id": "mastsavlebeli",
+    "concept": "teacher",
     "text": "მასწავლებელი",
     "en": "Teacher",
     "ru": "Учитель",
@@ -206,6 +219,7 @@
   },
   {
     "id": "mostsavle",
+    "concept": "pupil",
     "text": "მოსწავლე",
     "en": "Pupil, schoolchild",
     "ru": "Ученик",
@@ -222,6 +236,7 @@
   },
   {
     "id": "lektori",
+    "concept": "lecturer",
     "text": "ლექტორი",
     "en": "Lecturer",
     "ru": "Преподаватель (в вузе)",
@@ -239,6 +254,7 @@
   },
   {
     "id": "gakvetili",
+    "concept": "lesson",
     "text": "გაკვეთილი",
     "en": "Lesson",
     "ru": "Урок",
@@ -254,6 +270,7 @@
   },
   {
     "id": "lektsia",
+    "concept": "lecture",
     "text": "ლექცია",
     "en": "Lecture",
     "ru": "Лекция",
@@ -270,6 +287,7 @@
   },
   {
     "id": "sashinao-davaleba",
+    "concept": "homework",
     "text": "საშინაო დავალება",
     "en": "Homework",
     "ru": "Домашнее задание",
@@ -286,6 +304,7 @@
   },
   {
     "id": "gamotsda",
+    "concept": "exam",
     "text": "გამოცდა",
     "en": "Exam",
     "ru": "Экзамен",
@@ -301,6 +320,7 @@
   },
   {
     "id": "stsavla",
+    "concept": "studying",
     "text": "სწავლა",
     "en": "Studying, learning",
     "ru": "Учёба",
@@ -317,6 +337,7 @@
   },
   {
     "id": "tsigni",
+    "concept": "book",
     "text": "წიგნი",
     "en": "Book",
     "ru": "Книга",
@@ -332,6 +353,7 @@
   },
   {
     "id": "sakhelmdzghvanelo",
+    "concept": "textbook",
     "text": "სახელმძღვანელო",
     "en": "Textbook",
     "ru": "Учебник",
@@ -347,6 +369,7 @@
   },
   {
     "id": "rveuli",
+    "concept": "exercise-book",
     "text": "რვეული",
     "en": "Exercise book",
     "ru": "Тетрадь",
@@ -362,6 +385,7 @@
   },
   {
     "id": "kalami",
+    "concept": "pen",
     "text": "კალამი",
     "en": "Pen",
     "ru": "Ручка",
@@ -377,6 +401,7 @@
   },
   {
     "id": "pankari",
+    "concept": "pencil",
     "text": "ფანქარი",
     "en": "Pencil",
     "ru": "Карандаш",

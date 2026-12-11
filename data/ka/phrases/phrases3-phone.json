@@ -1,6 +1,7 @@
 [
   {
     "id": "alo-gisment",
+    "concept": "hello-answering-the-phone",
     "text": "ალო, გისმენთ",
     "en": "Hello? (answering the phone)",
     "ru": "Алло, слушаю",
@@ -40,6 +41,7 @@
   },
   {
     "id": "gesmit",
+    "concept": "can-you-hear-me",
     "text": "გესმით?",
     "en": "Can you hear me?",
     "ru": "Вы меня слышите?",
@@ -74,6 +76,7 @@
   },
   {
     "id": "gadmogirekavt",
+    "concept": "ill-call-you-back",
     "text": "გადმოგირეკავთ",
     "en": "I’ll call you back",
     "ru": "Я вам перезвоню",
@@ -107,6 +110,7 @@
   },
   {
     "id": "akhla-ver-vlaparakob",
+    "concept": "i-cant-talk-now",
     "text": "ახლა ვერ ვლაპარაკობ",
     "en": "I can’t talk now",
     "ru": "Сейчас не могу говорить",
@@ -153,6 +157,7 @@
   },
   {
     "id": "misamarti-gamomigzavnet",
+    "concept": "send-me-the-address",
     "text": "მისამართი გამომიგზავნეთ",
     "en": "Send me the address",
     "ru": "Пришлите мне адрес",
@@ -192,6 +197,7 @@
   },
   {
     "id": "telegramshi-momtseret",
+    "concept": "write-to-me-on-telegram",
     "text": "ტელეგრამში მომწერეთ",
     "en": "Write to me on Telegram",
     "ru": "Напишите мне в Телеграм",
@@ -222,6 +228,7 @@
   },
   {
     "id": "vin-brdzandebit",
+    "concept": "whos-calling",
     "text": "ვინ ბრძანდებით?",
     "en": "Who’s calling?",
     "ru": "Кто это? (по телефону)",
@@ -263,6 +270,7 @@
   },
   {
     "id": "nomeri-shegeshalat",
+    "concept": "you-have-the-wrong-number",
     "text": "ნომერი შეგეშალათ",
     "en": "You have the wrong number",
     "ru": "Вы ошиблись номером",
@@ -303,6 +311,7 @@
   },
   {
     "id": "tkveni-kodia",
+    "concept": "your-code-is",
     "text": "თქვენი კოდია",
     "en": "Your code is…",
     "ru": "Ваш код…",

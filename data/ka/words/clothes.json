@@ -1,6 +1,7 @@
 [
   {
     "id": "tansatsmeli",
+    "concept": "clothes",
     "text": "ტანსაცმელი",
     "en": "Clothes",
     "ru": "Одежда",
@@ -17,6 +18,7 @@
   },
   {
     "id": "perangi",
+    "concept": "shirt",
     "text": "პერანგი",
     "en": "Shirt",
     "ru": "Рубашка",
@@ -32,6 +34,7 @@
   },
   {
     "id": "maisuri",
+    "concept": "t-shirt",
     "text": "მაისური",
     "en": "T-shirt",
     "ru": "Футболка",
@@ -48,6 +51,7 @@
   },
   {
     "id": "sharvali",
+    "concept": "trousers",
     "text": "შარვალი",
     "en": "Trousers",
     "ru": "Брюки",
@@ -64,6 +68,7 @@
   },
   {
     "id": "jinsi",
+    "concept": "jeans",
     "text": "ჯინსი",
     "en": "Jeans",
     "ru": "Джинсы",
@@ -80,6 +85,7 @@
   },
   {
     "id": "kaba",
+    "concept": "dress",
     "text": "კაბა",
     "en": "Dress",
     "ru": "Платье",
@@ -95,6 +101,7 @@
   },
   {
     "id": "kvedabolo",
+    "concept": "skirt",
     "text": "ქვედაბოლო",
     "en": "Skirt",
     "ru": "Юбка",
@@ -111,6 +118,7 @@
   },
   {
     "id": "kurtuki",
+    "concept": "jacket",
     "text": "ქურთუკი",
     "en": "Jacket",
     "ru": "Куртка",
@@ -126,6 +134,7 @@
   },
   {
     "id": "palto",
+    "concept": "coat",
     "text": "პალტო",
     "en": "Coat",
     "ru": "Пальто",
@@ -142,6 +151,7 @@
   },
   {
     "id": "sviteri",
+    "concept": "sweater",
     "text": "სვიტერი",
     "en": "Sweater, jumper",
     "ru": "Свитер",
@@ -158,6 +168,7 @@
   },
   {
     "id": "pekhsatsmeli",
+    "concept": "shoes",
     "text": "ფეხსაცმელი",
     "en": "Shoes",
     "ru": "Обувь, туфли",
@@ -174,6 +185,7 @@
   },
   {
     "id": "chekma",
+    "concept": "boot",
     "text": "ჩექმა",
     "en": "Boot",
     "ru": "Сапог",
@@ -190,6 +202,7 @@
   },
   {
     "id": "sportuli-pekhsatsmeli",
+    "concept": "trainers",
     "text": "სპორტული ფეხსაცმელი",
     "en": "Trainers, sneakers",
     "ru": "Кроссовки",
@@ -206,6 +219,7 @@
   },
   {
     "id": "tsinda",
+    "concept": "sock",
     "text": "წინდა",
     "en": "Sock",
     "ru": "Носок",
@@ -222,6 +236,7 @@
   },
   {
     "id": "satsvali",
+    "concept": "underwear",
     "text": "საცვალი",
     "en": "Underwear",
     "ru": "Нижнее бельё",
@@ -237,6 +252,7 @@
   },
   {
     "id": "kudi",
+    "concept": "hat",
     "text": "ქუდი",
     "en": "Hat",
     "ru": "Шапка, шляпа",
@@ -252,6 +268,7 @@
   },
   {
     "id": "sharpi",
+    "concept": "scarf",
     "text": "შარფი",
     "en": "Scarf",
     "ru": "Шарф",
@@ -268,6 +285,7 @@
   },
   {
     "id": "kheltatmani",
+    "concept": "glove",
     "text": "ხელთათმანი",
     "en": "Glove",
     "ru": "Перчатка",
@@ -284,6 +302,7 @@
   },
   {
     "id": "kamari",
+    "concept": "belt",
     "text": "ქამარი",
     "en": "Belt",
     "ru": "Ремень",
@@ -299,6 +318,7 @@
   },
   {
     "id": "chanta",
+    "concept": "bag",
     "text": "ჩანთა",
     "en": "Bag",
     "ru": "Сумка",
@@ -315,6 +335,7 @@
   },
   {
     "id": "satvale",
+    "concept": "glasses",
     "text": "სათვალე",
     "en": "Glasses",
     "ru": "Очки",
@@ -331,6 +352,7 @@
   },
   {
     "id": "kolga",
+    "concept": "umbrella",
     "text": "ქოლგა",
     "en": "Umbrella",
     "ru": "Зонт",
@@ -347,6 +369,7 @@
   },
   {
     "id": "jibe",
+    "concept": "pocket",
     "text": "ჯიბე",
     "en": "Pocket",
     "ru": "Карман",
@@ -362,6 +385,7 @@
   },
   {
     "id": "ghili",
+    "concept": "button",
     "text": "ღილი",
     "en": "Button",
     "ru": "Пуговица",

@@ -1,6 +1,7 @@
 [
   {
     "id": "deda",
+    "concept": "mother",
     "text": "დედა",
     "en": "Mother",
     "ru": "Мать, мама",
@@ -17,6 +18,7 @@
   },
   {
     "id": "mama",
+    "concept": "father",
     "text": "მამა",
     "en": "Father",
     "ru": "Отец, папа",
@@ -32,6 +34,7 @@
   },
   {
     "id": "mshoblebi",
+    "concept": "parents",
     "text": "მშობლები",
     "en": "Parents",
     "ru": "Родители",
@@ -47,6 +50,7 @@
   },
   {
     "id": "ojakhi",
+    "concept": "family",
     "text": "ოჯახი",
     "en": "Family",
     "ru": "Семья",
@@ -62,6 +66,7 @@
   },
   {
     "id": "bavshvi",
+    "concept": "child",
     "text": "ბავშვი",
     "en": "Child",
     "ru": "Ребёнок",
@@ -78,6 +83,7 @@
   },
   {
     "id": "shvili",
+    "concept": "son-or-daughter",
     "text": "შვილი",
     "en": "Son or daughter (someone’s child)",
     "ru": "Сын или дочь (чей-то ребёнок)",
@@ -94,6 +100,7 @@
   },
   {
     "id": "vazhishvili",
+    "concept": "son",
     "text": "ვაჟიშვილი",
     "en": "Son",
     "ru": "Сын",
@@ -109,6 +116,7 @@
   },
   {
     "id": "kalishvili",
+    "concept": "daughter",
     "text": "ქალიშვილი",
     "en": "Daughter",
     "ru": "Дочь",
@@ -124,6 +132,7 @@
   },
   {
     "id": "dzma",
+    "concept": "brother",
     "text": "ძმა",
     "en": "Brother",
     "ru": "Брат",
@@ -139,6 +148,7 @@
   },
   {
     "id": "bebia",
+    "concept": "grandmother",
     "text": "ბებია",
     "en": "Grandmother",
     "ru": "Бабушка",
@@ -154,6 +164,7 @@
   },
   {
     "id": "babua",
+    "concept": "grandfather",
     "text": "ბაბუა",
     "en": "Grandfather",
     "ru": "Дедушка",
@@ -169,6 +180,7 @@
   },
   {
     "id": "kmari",
+    "concept": "husband",
     "text": "ქმარი",
     "en": "Husband",
     "ru": "Муж",
@@ -184,6 +196,7 @@
   },
   {
     "id": "tsoli",
+    "concept": "wife",
     "text": "ცოლი",
     "en": "Wife",
     "ru": "Жена",
@@ -199,6 +212,7 @@
   },
   {
     "id": "megobari",
+    "concept": "friend",
     "text": "მეგობარი",
     "en": "Friend",
     "ru": "Друг, подруга",
@@ -214,6 +228,7 @@
   },
   {
     "id": "bichi",
+    "concept": "boy",
     "text": "ბიჭი",
     "en": "Boy; guy",
     "ru": "Мальчик; парень",
@@ -229,6 +244,7 @@
   },
   {
     "id": "gogo",
+    "concept": "girl",
     "text": "გოგო",
     "en": "Girl",
     "ru": "Девочка, девушка",
@@ -244,6 +260,7 @@
   },
   {
     "id": "kolega",
+    "concept": "colleague",
     "text": "კოლეგა",
     "en": "Colleague",
     "ru": "Коллега",
@@ -261,6 +278,7 @@
   },
   {
     "id": "stumari",
+    "concept": "guest",
     "text": "სტუმარი",
     "en": "Guest",
     "ru": "Гость",
@@ -277,6 +295,7 @@
   },
   {
     "id": "natesavi",
+    "concept": "relative",
     "text": "ნათესავი",
     "en": "Relative",
     "ru": "Родственник",
@@ -292,6 +311,7 @@
   },
   {
     "id": "da-sister",
+    "concept": "sister",
     "text": "და",
     "en": "Sister",
     "ru": "Сестра",

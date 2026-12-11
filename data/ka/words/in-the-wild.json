@@ -1,6 +1,7 @@
 [
   {
     "id": "metro-tavisuplebis-moedani",
+    "concept": "freedom-square",
     "text": "თავისუფლების მოედანი",
     "en": "Freedom Square (metro station)",
     "ru": "Площадь Свободы (станция метро)",
@@ -17,6 +18,7 @@
   },
   {
     "id": "metro-rustaveli",
+    "concept": "rustaveli",
     "text": "რუსთაველი",
     "en": "Rustaveli (metro station)",
     "ru": "Руставели (станция метро)",
@@ -33,6 +35,7 @@
   },
   {
     "id": "metro-marjanishvili",
+    "concept": "marjanishvili",
     "text": "მარჯანიშვილი",
     "en": "Marjanishvili (metro station)",
     "ru": "Марджанишвили (станция метро)",
@@ -49,6 +52,7 @@
   },
   {
     "id": "metro-sadguris-moedani",
+    "concept": "station-square",
     "text": "სადგურის მოედანი",
     "en": "Station Square (metro station)",
     "ru": "Вокзальная площадь (станция метро)",
@@ -65,6 +69,7 @@
   },
   {
     "id": "metro-didube",
+    "concept": "didube",
     "text": "დიდუბე",
     "en": "Didube (metro station)",
     "ru": "Дидубе (станция метро)",
@@ -81,6 +86,7 @@
   },
   {
     "id": "metro-isani",
+    "concept": "isani",
     "text": "ისანი",
     "en": "Isani (metro station)",
     "ru": "Исани (станция метро)",
@@ -97,6 +103,7 @@
   },
   {
     "id": "metro-varketili",
+    "concept": "varketili",
     "text": "ვარკეთილი",
     "en": "Varketili (metro station)",
     "ru": "Варкетили (станция метро)",
@@ -113,6 +120,7 @@
   },
   {
     "id": "metro-akhmetelis-teatri",
+    "concept": "akhmeteli-theatre",
     "text": "ახმეტელის თეატრი",
     "en": "Akhmeteli Theatre (metro station)",
     "ru": "Театр Ахметели (станция метро)",
@@ -129,6 +137,7 @@
   },
   {
     "id": "metro-sakhelmtsipo-universiteti",
+    "concept": "state-university",
     "text": "სახელმწიფო უნივერსიტეტი",
     "en": "State University (metro station)",
     "ru": "Государственный университет (станция метро)",
@@ -145,6 +154,7 @@
   },
   {
     "id": "shemdegi-sadguri",
+    "concept": "next-station",
     "text": "შემდეგი სადგური",
     "en": "Next station",
     "ru": "Следующая станция",
@@ -162,6 +172,7 @@
   },
   {
     "id": "gamziri",
+    "concept": "avenue",
     "text": "გამზირი",
     "en": "Avenue",
     "ru": "Проспект",
@@ -179,6 +190,7 @@
   },
   {
     "id": "moedani",
+    "concept": "square-in-the-wild",
     "text": "მოედანი",
     "en": "Square",
     "ru": "Площадь",
@@ -195,6 +207,7 @@
   },
   {
     "id": "shesakhvevi",
+    "concept": "lane",
     "text": "შესახვევი",
     "en": "Lane, side street",
     "ru": "Переулок",
@@ -212,6 +225,7 @@
   },
   {
     "id": "chikhi",
+    "concept": "dead-end",
     "text": "ჩიხი",
     "en": "Dead end, cul-de-sac",
     "ru": "Тупик",
@@ -229,6 +243,7 @@
   },
   {
     "id": "ubani",
+    "concept": "neighbourhood",
     "text": "უბანი",
     "en": "Neighbourhood, quarter",
     "ru": "Район, квартал",
@@ -246,6 +261,7 @@
   },
   {
     "id": "raioni",
+    "concept": "district",
     "text": "რაიონი",
     "en": "District (administrative)",
     "ru": "Район",
@@ -262,6 +278,7 @@
   },
   {
     "id": "shenoba",
+    "concept": "building",
     "text": "შენობა",
     "en": "Building",
     "ru": "Здание",
@@ -278,6 +295,7 @@
   },
   {
     "id": "korpusi",
+    "concept": "block",
     "text": "კორპუსი",
     "en": "Block (of a building)",
     "ru": "Корпус",
@@ -295,6 +313,7 @@
   },
   {
     "id": "khidi",
+    "concept": "bridge",
     "text": "ხიდი",
     "en": "Bridge",
     "ru": "Мост",
@@ -311,6 +330,7 @@
   },
   {
     "id": "satskhobi",
+    "concept": "bakery",
     "text": "საცხობი",
     "en": "Bakery",
     "ru": "Пекарня",
@@ -329,6 +349,7 @@
   },
   {
     "id": "tone",
+    "concept": "tone",
     "text": "თონე",
     "en": "Tone (bread oven; bakery)",
     "ru": "Тонэ (печь для хлеба)",
@@ -347,6 +368,7 @@
   },
   {
     "id": "bazari",
+    "concept": "market",
     "text": "ბაზარი",
     "en": "Market",
     "ru": "Рынок, базар",
@@ -364,6 +386,7 @@
   },
   {
     "id": "saparikmakhero",
+    "concept": "hairdressers",
     "text": "საპარიკმახერო",
     "en": "Hairdresser’s",
     "ru": "Парикмахерская",
@@ -382,6 +405,7 @@
   },
   {
     "id": "silamazis-saloni",
+    "concept": "beauty-salon",
     "text": "სილამაზის სალონი",
     "en": "Beauty salon",
     "ru": "Салон красоты",
@@ -399,6 +423,7 @@
   },
   {
     "id": "sheketeba",
+    "concept": "repair",
     "text": "შეკეთება",
     "en": "Repair",
     "ru": "Ремонт",
@@ -416,6 +441,7 @@
   },
   {
     "id": "samsheneblo-masalebi",
+    "concept": "building-materials",
     "text": "სამშენებლო მასალები",
     "en": "Building materials (hardware store)",
     "ru": "Стройматериалы",
@@ -433,6 +459,7 @@
   },
   {
     "id": "qvavilebi",
+    "concept": "flowers",
     "text": "ყვავილები",
     "en": "Flowers (florist)",
     "ru": "Цветы",
@@ -450,6 +477,7 @@
   },
   {
     "id": "optika",
+    "concept": "optician",
     "text": "ოპტიკა",
     "en": "Optician",
     "ru": "Оптика",
@@ -467,6 +495,7 @@
   },
   {
     "id": "stomatologia",
+    "concept": "dentist-dental-clinic",
     "text": "სტომატოლოგია",
     "en": "Dentist (dental clinic)",
     "ru": "Стоматология",
@@ -484,6 +513,7 @@
   },
   {
     "id": "samretskhao",
+    "concept": "laundry",
     "text": "სამრეცხაო",
     "en": "Laundry",
     "ru": "Прачечная",
@@ -501,6 +531,7 @@
   },
   {
     "id": "avtosadgomi",
+    "concept": "parking",
     "text": "ავტოსადგომი",
     "en": "Parking",
     "ru": "Парковка, стоянка",
@@ -518,6 +549,7 @@
   },
   {
     "id": "kerdzo-sakutreba",
+    "concept": "private-property",
     "text": "კერძო საკუთრება",
     "en": "Private property",
     "ru": "Частная собственность",
@@ -534,6 +566,7 @@
   },
   {
     "id": "mkholod-tanamshromlebistvis",
+    "concept": "staff-only",
     "text": "მხოლოდ თანამშრომლებისთვის",
     "en": "Staff only",
     "ru": "Только для персонала",
@@ -550,6 +583,7 @@
   },
   {
     "id": "iqideba",
+    "concept": "for-sale",
     "text": "იყიდება",
     "en": "For sale",
     "ru": "Продаётся",
@@ -567,6 +601,7 @@
   },
   {
     "id": "kiravdeba",
+    "concept": "for-rent",
     "text": "ქირავდება",
     "en": "For rent",
     "ru": "Сдаётся",

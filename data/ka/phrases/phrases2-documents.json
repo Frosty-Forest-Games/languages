@@ -1,6 +1,7 @@
 [
   {
     "id": "tanamemamulis-statusi-minda",
+    "concept": "i-want-compatriot-status",
     "text": "თანამემამულის სტატუსი მინდა",
     "en": "I want compatriot status",
     "ru": "Я хочу получить статус соотечественника",
@@ -37,6 +38,7 @@
   },
   {
     "id": "mokalakeobis-migheba-minda",
+    "concept": "i-want-to-get-citizenship",
     "text": "მოქალაქეობის მიღება მინდა",
     "en": "I want to get citizenship",
     "ru": "Я хочу получить гражданство",
@@ -72,6 +74,7 @@
   },
   {
     "id": "rigis-nomeri-sad-avigho",
+    "concept": "where-do-i-get-a-queue-number",
     "text": "რიგის ნომერი სად ავიღო?",
     "en": "Where do I get a queue number?",
     "ru": "Где взять номерок?",
@@ -114,6 +117,7 @@
   },
   {
     "id": "romel-sarkmeltan-mivide",
+    "concept": "which-window-do-i-go-to",
     "text": "რომელ სარკმელთან მივიდე?",
     "en": "Which window do I go to?",
     "ru": "К какому окошку подойти?",
@@ -149,6 +153,7 @@
   },
   {
     "id": "momsakhurebis-sapasuri-ramdenia",
+    "concept": "how-much-is-the-fee",
     "text": "მომსახურების საფასური რამდენია?",
     "en": "How much is the fee?",
     "ru": "Сколько стоит услуга?",
@@ -195,6 +200,7 @@
   },
   {
     "id": "sad-gadavikhado",
+    "concept": "where-do-i-pay",
     "text": "სად გადავიხადო?",
     "en": "Where do I pay?",
     "ru": "Где мне заплатить?",
@@ -225,6 +231,7 @@
   },
   {
     "id": "gadatsqvetilebas-rogor-gavigeb",
+    "concept": "how-do-i-find-out-the-decision",
     "text": "გადაწყვეტილებას როგორ გავიგებ?",
     "en": "How do I find out the decision?",
     "ru": "Как я узнаю о решении?",
@@ -261,6 +268,7 @@
   },
   {
     "id": "gagrdzeleba-sheidzleba",
+    "concept": "can-i-extend-it",
     "text": "გაგრძელება შეიძლება?",
     "en": "Can I extend it?",
     "ru": "Можно продлить?",
@@ -290,6 +298,7 @@
   },
   {
     "id": "ai-chemi-pasporti",
+    "concept": "here-is-my-passport",
     "text": "აი, ჩემი პასპორტი",
     "en": "Here is my passport",
     "ru": "Вот мой паспорт",
@@ -336,6 +345,7 @@
   },
   {
     "id": "ver-gavige-upro-martivad-amikhsnit",
+    "concept": "i-dont-understand-can-you-explain-more-simply",
     "text": "ვერ გავიგე, უფრო მარტივად ამიხსნით?",
     "en": "I don’t understand, can you explain more simply?",
     "ru": "Я не понял, объясните попроще?",
@@ -384,6 +394,7 @@
   },
   {
     "id": "rusulad-sheidzleba",
+    "concept": "can-i-speak-russian",
     "text": "რუსულად შეიძლება?",
     "en": "Can I speak Russian?",
     "ru": "Можно по-русски?",
@@ -424,6 +435,7 @@
   },
   {
     "id": "daelodet-tkvens-nomers",
+    "concept": "wait-for-your-number",
     "text": "დაელოდეთ თქვენს ნომერს",
     "en": "Wait for your number",
     "ru": "Ждите свой номер",
@@ -472,6 +484,7 @@
   },
   {
     "id": "es-porma-sheavset",
+    "concept": "fill-in-this-form",
     "text": "ეს ფორმა შეავსეთ",
     "en": "Fill in this form",
     "ru": "Заполните эту форму",
@@ -510,6 +523,7 @@
   },
   {
     "id": "asli-gchirdebat",
+    "concept": "you-need-a-copy",
     "text": "ასლი გჭირდებათ",
     "en": "You need a copy",
     "ru": "Вам нужна копия",
@@ -540,6 +554,7 @@
   },
   {
     "id": "targmani-gchirdebat",
+    "concept": "you-need-a-translation",
     "text": "თარგმანი გჭირდებათ",
     "en": "You need a translation",
     "ru": "Вам нужен перевод",
@@ -571,6 +586,7 @@
   },
   {
     "id": "khut-dgheshi-mobrdzandit",
+    "concept": "come-back-in-five-days",
     "text": "ხუთ დღეში მობრძანდით",
     "en": "Come back in five days",
     "ru": "Приходите через пять дней",
@@ -618,6 +634,7 @@
   },
   {
     "id": "jer-mzad-ar-aris",
+    "concept": "its-not-ready-yet",
     "text": "ჯერ მზად არ არის",
     "en": "It’s not ready yet",
     "ru": "Ещё не готово",
@@ -660,6 +677,7 @@
   },
   {
     "id": "mzad-aris-shegidzliat-tsaighot",
+    "concept": "its-ready-you-can-pick-it-up",
     "text": "მზად არის, შეგიძლიათ წაიღოთ",
     "en": "It’s ready, you can pick it up",
     "ru": "Готово, можете забрать",

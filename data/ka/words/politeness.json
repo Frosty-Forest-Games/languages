@@ -1,6 +1,7 @@
 [
   {
     "id": "gamarjoba",
+    "concept": "hello",
     "text": "გამარჯობა",
     "en": "Hello",
     "ru": "Здравствуйте",
@@ -21,6 +22,7 @@
   },
   {
     "id": "madloba",
+    "concept": "thank-you",
     "text": "მადლობა",
     "en": "Thank you",
     "ru": "Спасибо",
@@ -41,6 +43,7 @@
   },
   {
     "id": "ki",
+    "concept": "yes",
     "text": "კი",
     "en": "Yes (informal)",
     "ru": "Да (разговорное)",
@@ -62,6 +65,7 @@
   },
   {
     "id": "diakh",
+    "concept": "yes-polite",
     "text": "დიახ",
     "en": "Yes (polite)",
     "ru": "Да (вежливое)",
@@ -83,6 +87,7 @@
   },
   {
     "id": "ara",
+    "concept": "no",
     "text": "არა",
     "en": "No",
     "ru": "Нет",
@@ -104,6 +109,7 @@
   },
   {
     "id": "ukatsravad",
+    "concept": "excuse-me",
     "text": "უკაცრავად",
     "en": "Excuse me",
     "ru": "Извините",
@@ -124,6 +130,7 @@
   },
   {
     "id": "bodishi",
+    "concept": "sorry",
     "text": "ბოდიში",
     "en": "Sorry",
     "ru": "Простите, извините (извинение)",
@@ -144,6 +151,7 @@
   },
   {
     "id": "nakhvamdis",
+    "concept": "goodbye",
     "text": "ნახვამდის",
     "en": "Goodbye",
     "ru": "До свидания",
@@ -164,6 +172,7 @@
   },
   {
     "id": "tu-sheidzleba",
+    "concept": "please",
     "text": "თუ შეიძლება",
     "en": "Please (if possible)",
     "ru": "Пожалуйста (если можно)",
@@ -184,6 +193,7 @@
   },
   {
     "id": "gtkhovt",
+    "concept": "please-when-asking",
     "text": "გთხოვთ",
     "en": "Please (when asking)",
     "ru": "Пожалуйста (просьба)",
@@ -203,6 +213,7 @@
   },
   {
     "id": "kargi",
+    "concept": "ok",
     "text": "კარგი",
     "en": "OK, good",
     "ru": "Хорошо, ладно",
@@ -234,6 +245,7 @@
   },
   {
     "id": "gmadlobt",
+    "concept": "thank-you-polite",
     "text": "გმადლობთ",
     "en": "Thank you (polite)",
     "ru": "Благодарю вас",
@@ -254,6 +266,7 @@
   },
   {
     "id": "didi-madloba",
+    "concept": "thank-you-very-much",
     "text": "დიდი მადლობა",
     "en": "Thank you very much",
     "ru": "Большое спасибо",
@@ -273,6 +286,7 @@
   },
   {
     "id": "arapris",
+    "concept": "youre-welcome",
     "text": "არაფრის",
     "en": "You're welcome",
     "ru": "Не за что",
@@ -293,6 +307,7 @@
   },
   {
     "id": "ara-ushavs",
+    "concept": "no-problem",
     "text": "არა უშავს",
     "en": "No problem, it's OK",
     "ru": "Ничего страшного",
@@ -313,6 +328,7 @@
   },
   {
     "id": "gagimarjos",
+    "concept": "hello-in-reply",
     "text": "გაგიმარჯოს",
     "en": "Hello (in reply)",
     "ru": "Здравствуйте (в ответ)",
@@ -333,6 +349,7 @@
   },
   {
     "id": "batono",
+    "concept": "sir",
     "text": "ბატონო",
     "en": "Sir (polite address)",
     "ru": "Господин (обращение)",
@@ -353,6 +370,7 @@
   },
   {
     "id": "kalbatono",
+    "concept": "madam",
     "text": "ქალბატონო",
     "en": "Madam (polite address)",
     "ru": "Госпожа (обращение)",
@@ -373,6 +391,7 @@
   },
   {
     "id": "mapatiet",
+    "concept": "forgive-me",
     "text": "მაპატიეთ",
     "en": "Forgive me",
     "ru": "Простите меня",
@@ -393,6 +412,7 @@
   },
   {
     "id": "ho",
+    "concept": "yeah",
     "text": "ჰო",
     "en": "Yeah",
     "ru": "Ага, да",
@@ -412,6 +432,7 @@
   },
   {
     "id": "inebet",
+    "concept": "here-you-are",
     "text": "ინებეთ",
     "en": "Here you are",
     "ru": "Пожалуйста, возьмите",
@@ -432,6 +453,7 @@
   },
   {
     "id": "dila-mshvidobisa",
+    "concept": "good-morning",
     "text": "დილა მშვიდობისა",
     "en": "Good morning",
     "ru": "Доброе утро",
@@ -452,6 +474,7 @@
   },
   {
     "id": "saghamo-mshvidobisa",
+    "concept": "good-evening",
     "text": "საღამო მშვიდობისა",
     "en": "Good evening",
     "ru": "Добрый вечер",
@@ -472,6 +495,7 @@
   },
   {
     "id": "ghame-mshvidobisa",
+    "concept": "good-night",
     "text": "ღამე მშვიდობისა",
     "en": "Good night",
     "ru": "Спокойной ночи",
@@ -492,6 +516,7 @@
   },
   {
     "id": "kargad",
+    "concept": "fine",
     "text": "კარგად",
     "en": "Fine, well; bye",
     "ru": "Хорошо; пока",
@@ -512,6 +537,7 @@
   },
   {
     "id": "sasiamovnoa",
+    "concept": "nice-to-meet-you",
     "text": "სასიამოვნოა",
     "en": "Nice to meet you",
     "ru": "Приятно познакомиться",

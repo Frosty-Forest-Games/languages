@@ -1,6 +1,7 @@
 [
   {
     "id": "aveji",
+    "concept": "furniture",
     "text": "ავეჯი",
     "en": "Furniture",
     "ru": "Мебель",
@@ -16,6 +17,7 @@
   },
   {
     "id": "satsoli",
+    "concept": "bed",
     "text": "საწოლი",
     "en": "Bed",
     "ru": "Кровать",
@@ -32,6 +34,7 @@
   },
   {
     "id": "skami",
+    "concept": "chair",
     "text": "სკამი",
     "en": "Chair",
     "ru": "Стул",
@@ -47,6 +50,7 @@
   },
   {
     "id": "divani",
+    "concept": "sofa",
     "text": "დივანი",
     "en": "Sofa",
     "ru": "Диван",
@@ -63,6 +67,7 @@
   },
   {
     "id": "karada",
+    "concept": "wardrobe",
     "text": "კარადა",
     "en": "Wardrobe, cupboard",
     "ru": "Шкаф",
@@ -79,6 +84,7 @@
   },
   {
     "id": "matsivari",
+    "concept": "fridge",
     "text": "მაცივარი",
     "en": "Fridge",
     "ru": "Холодильник",
@@ -95,6 +101,7 @@
   },
   {
     "id": "kura",
+    "concept": "stove",
     "text": "ქურა",
     "en": "Stove, cooker",
     "ru": "Плита",
@@ -111,6 +118,7 @@
   },
   {
     "id": "ghumeli",
+    "concept": "oven",
     "text": "ღუმელი",
     "en": "Oven; stove (for heating)",
     "ru": "Духовка; печь",
@@ -127,6 +135,7 @@
   },
   {
     "id": "saretskhi-mankana",
+    "concept": "washing-machine",
     "text": "სარეცხი მანქანა",
     "en": "Washing machine",
     "ru": "Стиральная машина",
@@ -143,6 +152,7 @@
   },
   {
     "id": "churcheli",
+    "concept": "dishes",
     "text": "ჭურჭელი",
     "en": "Dishes",
     "ru": "Посуда",
@@ -159,6 +169,7 @@
   },
   {
     "id": "pinjani",
+    "concept": "cup",
     "text": "ფინჯანი",
     "en": "Cup (for tea, coffee)",
     "ru": "Чашка",
@@ -175,6 +186,7 @@
   },
   {
     "id": "tepshi",
+    "concept": "plate",
     "text": "თეფში",
     "en": "Plate",
     "ru": "Тарелка",
@@ -190,6 +202,7 @@
   },
   {
     "id": "kovzi",
+    "concept": "spoon",
     "text": "კოვზი",
     "en": "Spoon",
     "ru": "Ложка",
@@ -205,6 +218,7 @@
   },
   {
     "id": "changali",
+    "concept": "fork",
     "text": "ჩანგალი",
     "en": "Fork",
     "ru": "Вилка",
@@ -220,6 +234,7 @@
   },
   {
     "id": "dana",
+    "concept": "knife",
     "text": "დანა",
     "en": "Knife",
     "ru": "Нож",
@@ -235,6 +250,7 @@
   },
   {
     "id": "tapa",
+    "concept": "frying-pan",
     "text": "ტაფა",
     "en": "Frying pan",
     "ru": "Сковорода",
@@ -250,6 +266,7 @@
   },
   {
     "id": "kvabi",
+    "concept": "pot",
     "text": "ქვაბი",
     "en": "Pot, saucepan",
     "ru": "Кастрюля",
@@ -265,6 +282,7 @@
   },
   {
     "id": "pirsakhotsi",
+    "concept": "towel",
     "text": "პირსახოცი",
     "en": "Towel",
     "ru": "Полотенце",
@@ -281,6 +299,7 @@
   },
   {
     "id": "saponi",
+    "concept": "soap",
     "text": "საპონი",
     "en": "Soap",
     "ru": "Мыло",
@@ -296,6 +315,7 @@
   },
   {
     "id": "shampuni",
+    "concept": "shampoo",
     "text": "შამპუნი",
     "en": "Shampoo",
     "ru": "Шампунь",
@@ -312,6 +332,7 @@
   },
   {
     "id": "tualetis-kaghaldi",
+    "concept": "toilet-paper",
     "text": "ტუალეტის ქაღალდი",
     "en": "Toilet paper",
     "ru": "Туалетная бумага",
@@ -329,6 +350,7 @@
   },
   {
     "id": "natura",
+    "concept": "light-bulb",
     "text": "ნათურა",
     "en": "Light bulb",
     "ru": "Лампочка",
@@ -345,6 +367,7 @@
   },
   {
     "id": "lampa",
+    "concept": "lamp",
     "text": "ლამპა",
     "en": "Lamp",
     "ru": "Лампа",
@@ -361,6 +384,7 @@
   },
   {
     "id": "rozeti",
+    "concept": "socket",
     "text": "როზეტი",
     "en": "Socket (power point)",
     "ru": "Розетка",
@@ -376,6 +400,7 @@
   },
   {
     "id": "nagvis-quti",
+    "concept": "rubbish-bin",
     "text": "ნაგვის ყუთი",
     "en": "Rubbish bin",
     "ru": "Мусорное ведро",
@@ -392,6 +417,7 @@
   },
   {
     "id": "sarke",
+    "concept": "mirror",
     "text": "სარკე",
     "en": "Mirror",
     "ru": "Зеркало",
@@ -407,6 +433,7 @@
   },
   {
     "id": "balishi",
+    "concept": "pillow",
     "text": "ბალიში",
     "en": "Pillow",
     "ru": "Подушка",
@@ -422,6 +449,7 @@
   },
   {
     "id": "sabani",
+    "concept": "blanket",
     "text": "საბანი",
     "en": "Blanket, duvet",
     "ru": "Одеяло",
@@ -437,6 +465,7 @@
   },
   {
     "id": "khalicha",
+    "concept": "carpet",
     "text": "ხალიჩა",
     "en": "Carpet, rug",
     "ru": "Ковёр",
@@ -452,6 +481,7 @@
   },
   {
     "id": "parda",
+    "concept": "curtain",
     "text": "ფარდა",
     "en": "Curtain",
     "ru": "Штора",
@@ -467,6 +497,7 @@
   },
   {
     "id": "mtversasruti",
+    "concept": "vacuum-cleaner",
     "text": "მტვერსასრუტი",
     "en": "Vacuum cleaner",
     "ru": "Пылесос",
@@ -483,6 +514,7 @@
   },
   {
     "id": "uto",
+    "concept": "iron",
     "text": "უთო",
     "en": "Iron (for clothes)",
     "ru": "Утюг",
@@ -498,6 +530,7 @@
   },
   {
     "id": "shkhapi",
+    "concept": "shower",
     "text": "შხაპი",
     "en": "Shower",
     "ru": "Душ",
@@ -513,6 +546,7 @@
   },
   {
     "id": "onkani",
+    "concept": "tap",
     "text": "ონკანი",
     "en": "Tap, faucet",
     "ru": "Кран",

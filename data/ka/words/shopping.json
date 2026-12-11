@@ -1,6 +1,7 @@
 [
   {
     "id": "maghazia",
+    "concept": "shop",
     "text": "მაღაზია",
     "en": "Shop",
     "ru": "Магазин",
@@ -18,6 +19,7 @@
   },
   {
     "id": "savachro-tsentri",
+    "concept": "shopping-mall",
     "text": "სავაჭრო ცენტრი",
     "en": "Shopping mall",
     "ru": "Торговый центр",
@@ -35,6 +37,7 @@
   },
   {
     "id": "zoma",
+    "concept": "size",
     "text": "ზომა",
     "en": "Size",
     "ru": "Размер",
@@ -51,6 +54,7 @@
   },
   {
     "id": "mozomeba",
+    "concept": "trying-on",
     "text": "მოზომება",
     "en": "Trying on",
     "ru": "Примерка",
@@ -68,6 +72,7 @@
   },
   {
     "id": "gasakhdeli",
+    "concept": "fitting-room",
     "text": "გასახდელი",
     "en": "Fitting room",
     "ru": "Примерочная",
@@ -85,6 +90,7 @@
   },
   {
     "id": "dabruneba",
+    "concept": "return",
     "text": "დაბრუნება",
     "en": "Return (of goods)",
     "ru": "Возврат",
@@ -101,6 +107,7 @@
   },
   {
     "id": "gadatsvla",
+    "concept": "exchange",
     "text": "გადაცვლა",
     "en": "Exchange (of goods)",
     "ru": "Обмен",

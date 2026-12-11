@@ -1,6 +1,7 @@
 [
   {
     "id": "v-be",
+    "concept": "to-be",
     "type": "verb",
     "text": "ვარ",
     "noun": {
@@ -169,6 +170,7 @@
   },
   {
     "id": "v-have-person",
+    "concept": "to-have-person",
     "type": "verb",
     "text": "მყავს",
     "noun": {
@@ -340,6 +342,7 @@
   },
   {
     "id": "v-go",
+    "concept": "to-go",
     "type": "verb",
     "text": "მივდივარ",
     "noun": {
@@ -508,6 +511,7 @@
   },
   {
     "id": "v-come",
+    "concept": "to-come",
     "type": "verb",
     "text": "მოვდივარ",
     "noun": {
@@ -676,6 +680,7 @@
   },
   {
     "id": "v-do",
+    "concept": "to-do",
     "type": "verb",
     "text": "ვაკეთებ",
     "noun": {
@@ -845,6 +850,7 @@
   },
   {
     "id": "v-give",
+    "concept": "to-give",
     "type": "verb",
     "text": "ვაძლევ",
     "noun": {
@@ -1014,6 +1020,7 @@
   },
   {
     "id": "v-take",
+    "concept": "to-take",
     "type": "verb",
     "text": "ვიღებ",
     "noun": {
@@ -1183,6 +1190,7 @@
   },
   {
     "id": "v-eat",
+    "concept": "to-eat",
     "type": "verb",
     "text": "ვჭამ",
     "noun": {
@@ -1352,6 +1360,7 @@
   },
   {
     "id": "v-drink",
+    "concept": "to-drink",
     "type": "verb",
     "text": "ვსვამ",
     "noun": {
@@ -1521,6 +1530,7 @@
   },
   {
     "id": "v-see",
+    "concept": "to-see",
     "type": "verb",
     "text": "ვხედავ",
     "noun": {
@@ -1690,6 +1700,7 @@
   },
   {
     "id": "v-say",
+    "concept": "to-say",
     "type": "verb",
     "text": "ვამბობ",
     "noun": {
@@ -1859,6 +1870,7 @@
   },
   {
     "id": "v-buy",
+    "concept": "to-buy",
     "type": "verb",
     "text": "ვყიდულობ",
     "noun": {
@@ -2028,6 +2040,7 @@
   },
   {
     "id": "v-live",
+    "concept": "to-live",
     "type": "verb",
     "text": "ვცხოვრობ",
     "noun": {
@@ -2197,6 +2210,7 @@
   },
   {
     "id": "v-work",
+    "concept": "to-work",
     "type": "verb",
     "text": "ვმუშაობ",
     "noun": {
@@ -2367,6 +2381,7 @@
   },
   {
     "id": "v-love",
+    "concept": "to-love",
     "type": "verb",
     "text": "მიყვარს",
     "noun": {
@@ -2538,6 +2553,7 @@
   },
   {
     "id": "v-wait",
+    "concept": "to-wait",
     "type": "verb",
     "text": "ველოდები",
     "noun": {
@@ -2706,6 +2722,7 @@
   },
   {
     "id": "v-look-for",
+    "concept": "to-look-for",
     "type": "verb",
     "text": "ვეძებ",
     "noun": {
@@ -2875,6 +2892,7 @@
   },
   {
     "id": "v-find",
+    "concept": "to-find",
     "type": "verb",
     "text": "ვპოულობ",
     "noun": {
@@ -3044,6 +3062,7 @@
   },
   {
     "id": "v-read",
+    "concept": "to-read",
     "type": "verb",
     "text": "ვკითხულობ",
     "noun": {
@@ -3213,6 +3232,7 @@
   },
   {
     "id": "v-write",
+    "concept": "to-write",
     "type": "verb",
     "text": "ვწერ",
     "noun": {
@@ -3382,6 +3402,7 @@
   },
   {
     "id": "v-sleep",
+    "concept": "to-sleep",
     "type": "verb",
     "text": "მძინავს",
     "noun": {
@@ -3552,6 +3573,7 @@
   },
   {
     "id": "v-sit",
+    "concept": "to-sit",
     "type": "verb",
     "text": "ვზივარ",
     "noun": {
@@ -3720,6 +3742,7 @@
   },
   {
     "id": "v-stand",
+    "concept": "to-stand",
     "type": "verb",
     "text": "ვდგავარ",
     "noun": {
@@ -3888,6 +3911,7 @@
   },
   {
     "id": "v-open",
+    "concept": "to-open",
     "type": "verb",
     "text": "ვაღებ",
     "noun": {
@@ -4057,6 +4081,7 @@
   },
   {
     "id": "v-close",
+    "concept": "to-close",
     "type": "verb",
     "text": "ვხურავ",
     "noun": {
@@ -4226,6 +4251,7 @@
   },
   {
     "id": "v-call",
+    "concept": "to-call",
     "type": "verb",
     "text": "ვრეკავ",
     "noun": {
@@ -4395,6 +4421,7 @@
   },
   {
     "id": "v-ask",
+    "concept": "to-ask",
     "type": "verb",
     "text": "ვეკითხები",
     "noun": {
@@ -4564,6 +4591,7 @@
   },
   {
     "id": "v-answer",
+    "concept": "to-answer",
     "type": "verb",
     "text": "ვპასუხობ",
     "noun": {
@@ -4733,6 +4761,7 @@
   },
   {
     "id": "v-help",
+    "concept": "to-help",
     "type": "verb",
     "text": "ვეხმარები",
     "noun": {
@@ -4901,6 +4930,7 @@
   },
   {
     "id": "v-learn",
+    "concept": "to-learn",
     "type": "verb",
     "text": "ვსწავლობ",
     "noun": {
@@ -5071,6 +5101,7 @@
   },
   {
     "id": "v-sell",
+    "concept": "to-sell",
     "type": "verb",
     "text": "ვყიდი",
     "noun": {
@@ -5240,6 +5271,7 @@
   },
   {
     "id": "v-bring",
+    "concept": "to-bring",
     "type": "verb",
     "text": "მომაქვს",
     "noun": {
@@ -5410,6 +5442,7 @@
   },
   {
     "id": "v-begin",
+    "concept": "to-begin",
     "type": "verb",
     "text": "ვიწყებ",
     "noun": {
@@ -5579,6 +5612,7 @@
   },
   {
     "id": "v-finish",
+    "concept": "to-finish",
     "type": "verb",
     "text": "ვამთავრებ",
     "noun": {
@@ -5748,6 +5782,7 @@
   },
   {
     "id": "v-cook",
+    "concept": "to-cook",
     "type": "verb",
     "text": "ვამზადებ",
     "noun": {
@@ -5917,6 +5952,7 @@
   },
   {
     "id": "v-wash",
+    "concept": "to-wash",
     "type": "verb",
     "text": "ვრეცხავ",
     "noun": {
@@ -6086,6 +6122,7 @@
   },
   {
     "id": "v-wear",
+    "concept": "to-wear",
     "type": "verb",
     "text": "ვიცვამ",
     "noun": {
@@ -6255,6 +6292,7 @@
   },
   {
     "id": "v-forget",
+    "concept": "to-forget",
     "type": "verb",
     "text": "მავიწყდება",
     "noun": {
@@ -6426,6 +6464,7 @@
   },
   {
     "id": "v-remember",
+    "concept": "to-remember",
     "type": "verb",
     "text": "მახსოვს",
     "noun": {
@@ -6597,6 +6636,7 @@
   },
   {
     "id": "v-think",
+    "concept": "to-think",
     "type": "verb",
     "text": "ვფიქრობ",
     "noun": {
@@ -6766,6 +6806,7 @@
   },
   {
     "id": "v-listen",
+    "concept": "to-listen",
     "type": "verb",
     "text": "ვუსმენ",
     "noun": {
@@ -6935,6 +6976,7 @@
   },
   {
     "id": "v-watch",
+    "concept": "to-watch",
     "type": "verb",
     "text": "ვუყურებ",
     "noun": {
@@ -7104,6 +7146,7 @@
   },
   {
     "id": "v-play",
+    "concept": "to-play",
     "type": "verb",
     "text": "ვთამაშობ",
     "noun": {
@@ -7273,6 +7316,7 @@
   },
   {
     "id": "v-run",
+    "concept": "to-run",
     "type": "verb",
     "text": "ვრბივარ",
     "noun": {
@@ -7442,6 +7486,7 @@
   },
   {
     "id": "v-walk",
+    "concept": "to-walk",
     "type": "verb",
     "text": "ვსეირნობ",
     "noun": {
@@ -7611,6 +7656,7 @@
   },
   {
     "id": "v-arrive",
+    "concept": "to-arrive",
     "type": "verb",
     "text": "ჩამოვდივარ",
     "noun": {
@@ -7779,6 +7825,7 @@
   },
   {
     "id": "v-leave",
+    "concept": "to-leave",
     "type": "verb",
     "text": "ვტოვებ",
     "noun": {
@@ -7948,6 +7995,7 @@
   },
   {
     "id": "v-return",
+    "concept": "to-return",
     "type": "verb",
     "text": "ვბრუნდები",
     "noun": {
@@ -8116,6 +8164,7 @@
   },
   {
     "id": "v-send",
+    "concept": "to-send",
     "type": "verb",
     "text": "ვგზავნი",
     "noun": {
@@ -8285,6 +8334,7 @@
   },
   {
     "id": "v-sign",
+    "concept": "to-sign",
     "type": "verb",
     "text": "ხელს ვაწერ",
     "noun": {

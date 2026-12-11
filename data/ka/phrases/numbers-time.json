@@ -1,6 +1,7 @@
 [
   {
     "id": "romel-saatze-ikhsneba",
+    "concept": "what-time-does-it-open",
     "text": "რომელ საათზე იხსნება?",
     "en": "What time does it open?",
     "ru": "Во сколько открывается?",
@@ -36,6 +37,7 @@
   },
   {
     "id": "romel-saatze-iketeba",
+    "concept": "what-time-does-it-close",
     "text": "რომელ საათზე იკეტება?",
     "en": "What time does it close?",
     "ru": "Во сколько закрывается?",
@@ -72,6 +74,7 @@
   },
   {
     "id": "sami-saatia",
+    "concept": "its-three-oclock",
     "text": "სამი საათია",
     "en": "It's three o'clock",
     "ru": "Три часа",
@@ -101,6 +104,7 @@
   },
   {
     "id": "sam-saatze",
+    "concept": "at-three-oclock",
     "text": "სამ საათზე",
     "en": "At three o'clock",
     "ru": "В три часа",
@@ -131,6 +135,7 @@
   },
   {
     "id": "ra-dghea-dghes",
+    "concept": "what-day-is-it-today",
     "text": "რა დღეა დღეს?",
     "en": "What day is it today?",
     "ru": "Какой сегодня день?",
@@ -166,6 +171,7 @@
   },
   {
     "id": "dghes-orshabatia",
+    "concept": "today-is-monday",
     "text": "დღეს ორშაბათია",
     "en": "Today is Monday",
     "ru": "Сегодня понедельник",
@@ -195,6 +201,7 @@
   },
   {
     "id": "ra-ritskhvia-dghes",
+    "concept": "whats-the-date-today",
     "text": "რა რიცხვია დღეს?",
     "en": "What's the date today?",
     "ru": "Какое сегодня число?",
@@ -230,6 +237,7 @@
   },
   {
     "id": "erti-tsuti",
+    "concept": "just-a-minute",
     "text": "ერთი წუთი!",
     "en": "Just a minute!",
     "ru": "Минутку!",
@@ -259,6 +267,7 @@
   },
   {
     "id": "tsota-khanshi",
+    "concept": "in-a-little-while",
     "text": "ცოტა ხანში",
     "en": "In a little while",
     "ru": "Скоро, через некоторое время",
@@ -288,6 +297,7 @@
   },
   {
     "id": "khval-dilit",
+    "concept": "tomorrow-morning",
     "text": "ხვალ დილით",
     "en": "Tomorrow morning",
     "ru": "Завтра утром",
@@ -317,6 +327,7 @@
   },
   {
     "id": "khvalamde",
+    "concept": "see-you-tomorrow",
     "text": "ხვალამდე!",
     "en": "See you tomorrow!",
     "ru": "До завтра!",
@@ -344,6 +355,7 @@
   },
   {
     "id": "ukve-gviania",
+    "concept": "its-already-late",
     "text": "უკვე გვიანია",
     "en": "It's already late",
     "ru": "Уже поздно",
@@ -373,6 +385,7 @@
   },
   {
     "id": "ramdeni-tslis-khart",
+    "concept": "how-old-are-you",
     "text": "რამდენი წლის ხართ?",
     "en": "How old are you?",
     "ru": "Сколько вам лет?",
@@ -409,6 +422,7 @@
   },
   {
     "id": "otsdaati-tslis-var",
+    "concept": "im-thirty",
     "text": "ოცდაათი წლის ვარ",
     "en": "I'm thirty",
     "ru": "Мне тридцать лет",
@@ -445,6 +459,7 @@
   },
   {
     "id": "ori-qava-tu-sheidzleba",
+    "concept": "two-coffees-please",
     "text": "ორი ყავა, თუ შეიძლება",
     "en": "Two coffees, please",
     "ru": "Два кофе, пожалуйста",
@@ -481,6 +496,7 @@
   },
   {
     "id": "kidev-erti",
+    "concept": "one-more-please-phrase",
     "text": "კიდევ ერთი, თუ შეიძლება",
     "en": "One more, please",
     "ru": "Ещё один, пожалуйста",
@@ -516,6 +532,7 @@
   },
   {
     "id": "ori-bileti",
+    "concept": "two-tickets-please",
     "text": "ორი ბილეთი, თუ შეიძლება",
     "en": "Two tickets, please",
     "ru": "Два билета, пожалуйста",
@@ -551,6 +568,7 @@
   },
   {
     "id": "ra-aris-tkveni-nomeri",
+    "concept": "whats-your-number",
     "text": "რა არის თქვენი ნომერი?",
     "en": "What's your number?",
     "ru": "Какой у вас номер?",
@@ -593,6 +611,7 @@
   },
   {
     "id": "mesame-sartulze",
+    "concept": "on-the-third-floor",
     "text": "მესამე სართულზე",
     "en": "On the third floor",
     "ru": "На третьем этаже",

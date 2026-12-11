@@ -1,6 +1,7 @@
 [
   {
     "id": "tsqali",
+    "concept": "water",
     "text": "წყალი",
     "en": "Water",
     "ru": "Вода",
@@ -23,6 +24,7 @@
   },
   {
     "id": "ghvino",
+    "concept": "wine",
     "text": "ღვინო",
     "en": "Wine",
     "ru": "Вино",
@@ -41,6 +43,7 @@
   },
   {
     "id": "khili",
+    "concept": "fruit",
     "text": "ხილი",
     "en": "Fruit",
     "ru": "Фрукты",
@@ -57,6 +60,7 @@
   },
   {
     "id": "vashli",
+    "concept": "apple",
     "text": "ვაშლი",
     "en": "Apple",
     "ru": "Яблоко",
@@ -72,6 +76,7 @@
   },
   {
     "id": "mskhali",
+    "concept": "pear",
     "text": "მსხალი",
     "en": "Pear",
     "ru": "Груша",
@@ -88,6 +93,7 @@
   },
   {
     "id": "qurdzeni",
+    "concept": "grapes",
     "text": "ყურძენი",
     "en": "Grapes",
     "ru": "Виноград",
@@ -104,6 +110,7 @@
   },
   {
     "id": "atami",
+    "concept": "peach",
     "text": "ატამი",
     "en": "Peach",
     "ru": "Персик",
@@ -120,6 +127,7 @@
   },
   {
     "id": "bali",
+    "concept": "sweet-cherry",
     "text": "ბალი",
     "en": "Sweet cherry",
     "ru": "Черешня",
@@ -136,6 +144,7 @@
   },
   {
     "id": "portokhali",
+    "concept": "orange-food-fruit",
     "text": "ფორთოხალი",
     "en": "Orange",
     "ru": "Апельсин",
@@ -152,6 +161,7 @@
   },
   {
     "id": "limoni",
+    "concept": "lemon",
     "text": "ლიმონი",
     "en": "Lemon",
     "ru": "Лимон",
@@ -168,6 +178,7 @@
   },
   {
     "id": "sazamtro",
+    "concept": "watermelon",
     "text": "საზამთრო",
     "en": "Watermelon",
     "ru": "Арбуз",
@@ -183,6 +194,7 @@
   },
   {
     "id": "nesvi",
+    "concept": "melon",
     "text": "ნესვი",
     "en": "Melon",
     "ru": "Дыня",
@@ -198,6 +210,7 @@
   },
   {
     "id": "brotseuli",
+    "concept": "pomegranate",
     "text": "ბროწეული",
     "en": "Pomegranate",
     "ru": "Гранат",
@@ -214,6 +227,7 @@
   },
   {
     "id": "leghvi",
+    "concept": "fig",
     "text": "ლეღვი",
     "en": "Fig",
     "ru": "Инжир",
@@ -230,6 +244,7 @@
   },
   {
     "id": "martsqvi",
+    "concept": "strawberry",
     "text": "მარწყვი",
     "en": "Strawberry",
     "ru": "Клубника",
@@ -246,6 +261,7 @@
   },
   {
     "id": "bostneuli",
+    "concept": "vegetables",
     "text": "ბოსტნეული",
     "en": "Vegetables",
     "ru": "Овощи",
@@ -262,6 +278,7 @@
   },
   {
     "id": "pomidori",
+    "concept": "tomato",
     "text": "პომიდორი",
     "en": "Tomato",
     "ru": "Помидор",
@@ -279,6 +296,7 @@
   },
   {
     "id": "kitri",
+    "concept": "cucumber",
     "text": "კიტრი",
     "en": "Cucumber",
     "ru": "Огурец",
@@ -295,6 +313,7 @@
   },
   {
     "id": "kartopili",
+    "concept": "potato",
     "text": "კარტოფილი",
     "en": "Potato",
     "ru": "Картофель",
@@ -312,6 +331,7 @@
   },
   {
     "id": "khakhvi",
+    "concept": "onion",
     "text": "ხახვი",
     "en": "Onion",
     "ru": "Лук",
@@ -328,6 +348,7 @@
   },
   {
     "id": "niori",
+    "concept": "garlic",
     "text": "ნიორი",
     "en": "Garlic",
     "ru": "Чеснок",
@@ -343,6 +364,7 @@
   },
   {
     "id": "stapilo",
+    "concept": "carrot",
     "text": "სტაფილო",
     "en": "Carrot",
     "ru": "Морковь",
@@ -359,6 +381,7 @@
   },
   {
     "id": "kombosto",
+    "concept": "cabbage",
     "text": "კომბოსტო",
     "en": "Cabbage",
     "ru": "Капуста",
@@ -375,6 +398,7 @@
   },
   {
     "id": "badrijani",
+    "concept": "eggplant",
     "text": "ბადრიჯანი",
     "en": "Eggplant (aubergine)",
     "ru": "Баклажан",
@@ -391,6 +415,7 @@
   },
   {
     "id": "tsitsaka",
+    "concept": "pepper",
     "text": "წიწაკა",
     "en": "Pepper (bell or chili)",
     "ru": "Перец (сладкий или острый)",
@@ -407,6 +432,7 @@
   },
   {
     "id": "lobio",
+    "concept": "beans",
     "text": "ლობიო",
     "en": "Beans",
     "ru": "Фасоль",
@@ -425,6 +451,7 @@
   },
   {
     "id": "soko",
+    "concept": "mushroom",
     "text": "სოკო",
     "en": "Mushroom",
     "ru": "Гриб",
@@ -441,6 +468,7 @@
   },
   {
     "id": "kindzi",
+    "concept": "coriander",
     "text": "ქინძი",
     "en": "Coriander (cilantro)",
     "ru": "Кинза",
@@ -457,6 +485,7 @@
   },
   {
     "id": "puri",
+    "concept": "bread",
     "text": "პური",
     "en": "Bread",
     "ru": "Хлеб",
@@ -474,6 +503,7 @@
   },
   {
     "id": "qveli",
+    "concept": "cheese",
     "text": "ყველი",
     "en": "Cheese",
     "ru": "Сыр",
@@ -491,6 +521,7 @@
   },
   {
     "id": "kvertskhi",
+    "concept": "egg",
     "text": "კვერცხი",
     "en": "Egg",
     "ru": "Яйцо",
@@ -508,6 +539,7 @@
   },
   {
     "id": "rdze",
+    "concept": "milk",
     "text": "რძე",
     "en": "Milk",
     "ru": "Молоко",
@@ -524,6 +556,7 @@
   },
   {
     "id": "karaki",
+    "concept": "butter",
     "text": "კარაქი",
     "en": "Butter",
     "ru": "Сливочное масло",
@@ -541,6 +574,7 @@
   },
   {
     "id": "zeti",
+    "concept": "oil",
     "text": "ზეთი",
     "en": "Oil (cooking oil)",
     "ru": "Растительное масло",
@@ -558,6 +592,7 @@
   },
   {
     "id": "marili",
+    "concept": "salt",
     "text": "მარილი",
     "en": "Salt",
     "ru": "Соль",
@@ -575,6 +610,7 @@
   },
   {
     "id": "shakari",
+    "concept": "sugar",
     "text": "შაქარი",
     "en": "Sugar",
     "ru": "Сахар",
@@ -591,6 +627,7 @@
   },
   {
     "id": "pilpili",
+    "concept": "black-pepper",
     "text": "პილპილი",
     "en": "Black pepper",
     "ru": "Чёрный перец",
@@ -607,6 +644,7 @@
   },
   {
     "id": "tapli",
+    "concept": "honey",
     "text": "თაფლი",
     "en": "Honey",
     "ru": "Мёд",
@@ -622,6 +660,7 @@
   },
   {
     "id": "brinji",
+    "concept": "rice",
     "text": "ბრინჯი",
     "en": "Rice",
     "ru": "Рис",
@@ -638,6 +677,7 @@
   },
   {
     "id": "matsoni",
+    "concept": "matsoni",
     "text": "მაწონი",
     "en": "Matsoni (Georgian yogurt)",
     "ru": "Мацони (кисломолочный продукт)",
@@ -655,6 +695,7 @@
   },
   {
     "id": "kakali",
+    "concept": "walnut",
     "text": "კაკალი",
     "en": "Walnut",
     "ru": "Грецкий орех",
@@ -671,6 +712,7 @@
   },
   {
     "id": "khortsi",
+    "concept": "meat",
     "text": "ხორცი",
     "en": "Meat",
     "ru": "Мясо",
@@ -688,6 +730,7 @@
   },
   {
     "id": "katami",
+    "concept": "chicken",
     "text": "ქათამი",
     "en": "Chicken",
     "ru": "Курица",
@@ -706,6 +749,7 @@
   },
   {
     "id": "ghoris-khortsi",
+    "concept": "pork",
     "text": "ღორის ხორცი",
     "en": "Pork",
     "ru": "Свинина",
@@ -722,6 +766,7 @@
   },
   {
     "id": "dzrokhis-khortsi",
+    "concept": "beef",
     "text": "ძროხის ხორცი",
     "en": "Beef",
     "ru": "Говядина",
@@ -738,6 +783,7 @@
   },
   {
     "id": "tskhvris-khortsi",
+    "concept": "lamb",
     "text": "ცხვრის ხორცი",
     "en": "Lamb / mutton",
     "ru": "Баранина",
@@ -754,6 +800,7 @@
   },
   {
     "id": "tevzi",
+    "concept": "fish",
     "text": "თევზი",
     "en": "Fish",
     "ru": "Рыба",
@@ -771,6 +818,7 @@
   },
   {
     "id": "kalmakhi",
+    "concept": "trout",
     "text": "კალმახი",
     "en": "Trout",
     "ru": "Форель",
@@ -787,6 +835,7 @@
   },
   {
     "id": "dzekhvi",
+    "concept": "sausage",
     "text": "ძეხვი",
     "en": "Sausage",
     "ru": "Колбаса",
@@ -803,6 +852,7 @@
   },
   {
     "id": "qava",
+    "concept": "coffee",
     "text": "ყავა",
     "en": "Coffee",
     "ru": "Кофе",
@@ -820,6 +870,7 @@
   },
   {
     "id": "chai",
+    "concept": "tea",
     "text": "ჩაი",
     "en": "Tea",
     "ru": "Чай",
@@ -837,6 +888,7 @@
   },
   {
     "id": "ludi",
+    "concept": "beer",
     "text": "ლუდი",
     "en": "Beer",
     "ru": "Пиво",
@@ -853,6 +905,7 @@
   },
   {
     "id": "tsveni",
+    "concept": "juice",
     "text": "წვენი",
     "en": "Juice",
     "ru": "Сок",
@@ -870,6 +923,7 @@
   },
   {
     "id": "chacha",
+    "concept": "chacha",
     "text": "ჭაჭა",
     "en": "Chacha (grape brandy)",
     "ru": "Чача (виноградная водка)",
@@ -888,6 +942,7 @@
   },
   {
     "id": "mineraluri-tsqali",
+    "concept": "mineral-water",
     "text": "მინერალური წყალი",
     "en": "Mineral water",
     "ru": "Минеральная вода",
@@ -905,6 +960,7 @@
   },
   {
     "id": "limonati",
+    "concept": "lemonade",
     "text": "ლიმონათი",
     "en": "Lemonade (flavoured soda)",
     "ru": "Лимонад",
@@ -923,6 +979,7 @@
   },
   {
     "id": "khachapuri",
+    "concept": "khachapuri",
     "text": "ხაჭაპური",
     "en": "Khachapuri (cheese bread)",
     "ru": "Хачапури",
@@ -940,6 +997,7 @@
   },
   {
     "id": "khinkali",
+    "concept": "khinkali",
     "text": "ხინკალი",
     "en": "Khinkali (dumplings)",
     "ru": "Хинкали",
@@ -957,6 +1015,7 @@
   },
   {
     "id": "mtsvadi",
+    "concept": "mtsvadi",
     "text": "მწვადი",
     "en": "Mtsvadi (grilled meat)",
     "ru": "Мцвади (шашлык)",
@@ -974,6 +1033,7 @@
   },
   {
     "id": "churchkhela",
+    "concept": "churchkhela",
     "text": "ჩურჩხელა",
     "en": "Churchkhela (nut and grape sweet)",
     "ru": "Чурчхела",
@@ -992,6 +1052,7 @@
   },
   {
     "id": "lobiani",
+    "concept": "lobiani",
     "text": "ლობიანი",
     "en": "Lobiani (bean-filled bread)",
     "ru": "Лобиани (хлеб с фасолью)",
@@ -1009,6 +1070,7 @@
   },
   {
     "id": "pkhali",
+    "concept": "pkhali",
     "text": "ფხალი",
     "en": "Pkhali (vegetable and walnut balls)",
     "ru": "Пхали",
@@ -1026,6 +1088,7 @@
   },
   {
     "id": "satsivi",
+    "concept": "satsivi",
     "text": "საცივი",
     "en": "Satsivi (poultry in walnut sauce)",
     "ru": "Сациви",
@@ -1043,6 +1106,7 @@
   },
   {
     "id": "tqemali",
+    "concept": "tkemali",
     "text": "ტყემალი",
     "en": "Tkemali (sour plum sauce)",
     "ru": "Ткемали (соус из алычи)",
@@ -1060,6 +1124,7 @@
   },
   {
     "id": "chakapuli",
+    "concept": "chakapuli",
     "text": "ჩაქაფული",
     "en": "Chakapuli (lamb stew with tarragon)",
     "ru": "Чакапули",
@@ -1077,6 +1142,7 @@
   },
   {
     "id": "mchadi",
+    "concept": "mchadi",
     "text": "მჭადი",
     "en": "Mchadi (cornbread)",
     "ru": "Мчади (кукурузная лепёшка)",
@@ -1094,6 +1160,7 @@
   },
   {
     "id": "badrijani-nigvzit",
+    "concept": "eggplant-rolls-with-walnut-paste",
     "text": "ბადრიჯანი ნიგვზით",
     "en": "Eggplant rolls with walnut paste",
     "ru": "Баклажаны с ореховой пастой",

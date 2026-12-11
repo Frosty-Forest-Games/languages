@@ -1,6 +1,7 @@
 [
   {
     "id": "penitsilinze-alergia-makvs",
+    "concept": "im-allergic-to-penicillin",
     "text": "პენიცილინზე ალერგია მაქვს",
     "en": "I’m allergic to penicillin",
     "ru": "У меня аллергия на пенициллин",
@@ -37,6 +38,7 @@
   },
   {
     "id": "rame-gakvt-tavis-tkivilistvis",
+    "concept": "do-you-have-anything-for-a-headache",
     "text": "რამე გაქვთ თავის ტკივილისთვის?",
     "en": "Do you have anything for a headache?",
     "ru": "У вас есть что-нибудь от головной боли?",
@@ -79,6 +81,7 @@
   },
   {
     "id": "chamamde-tu-chamis-shemdeg",
+    "concept": "before-or-after-food",
     "text": "ჭამამდე თუ ჭამის შემდეგ?",
     "en": "Before or after food?",
     "ru": "До еды или после?",
@@ -120,6 +123,7 @@
   },
   {
     "id": "ekimtan-chatsera-minda",
+    "concept": "i-want-to-make-an-appointment-with-a-doctor",
     "text": "ექიმთან ჩაწერა მინდა",
     "en": "I want to make an appointment with a doctor",
     "ru": "Я хочу записаться к врачу",
@@ -155,6 +159,7 @@
   },
   {
     "id": "dazghveva-gakvt",
+    "concept": "do-you-have-insurance",
     "text": "დაზღვევა გაქვთ?",
     "en": "Do you have insurance?",
     "ru": "У вас есть страховка?",
@@ -186,6 +191,7 @@
   },
   {
     "id": "ra-gatsukhebt",
+    "concept": "whats-bothering-you",
     "text": "რა გაწუხებთ?",
     "en": "What’s bothering you?",
     "ru": "Что вас беспокоит?",
@@ -227,6 +233,7 @@
   },
   {
     "id": "daliet-tito-abi-dgheshi-samjer",
+    "concept": "take-one-tablet-three-times-a-day",
     "text": "დალიეთ თითო აბი დღეში სამჯერ",
     "en": "Take one tablet three times a day",
     "ru": "Принимайте по одной таблетке три раза в день",
@@ -276,6 +283,7 @@
   },
   {
     "id": "akhlos-sadgheghamiso-aptiaki-aris",
+    "concept": "is-there-a-24-hour-pharmacy-nearby",
     "text": "ახლოს სადღეღამისო აფთიაქი არის?",
     "en": "Is there a 24-hour pharmacy nearby?",
     "ru": "Рядом есть круглосуточная аптека?",

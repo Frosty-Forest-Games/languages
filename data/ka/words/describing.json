@@ -1,6 +1,7 @@
 [
   {
     "id": "didi",
+    "concept": "big",
     "text": "დიდი",
     "en": "Big",
     "ru": "Большой",
@@ -18,6 +19,7 @@
   },
   {
     "id": "patara",
+    "concept": "small",
     "text": "პატარა",
     "en": "Small",
     "ru": "Маленький",
@@ -35,6 +37,7 @@
   },
   {
     "id": "tsudi",
+    "concept": "bad",
     "text": "ცუდი",
     "en": "Bad",
     "ru": "Плохой",
@@ -51,6 +54,7 @@
   },
   {
     "id": "akhali",
+    "concept": "new",
     "text": "ახალი",
     "en": "New",
     "ru": "Новый",
@@ -68,6 +72,7 @@
   },
   {
     "id": "dzveli",
+    "concept": "old",
     "text": "ძველი",
     "en": "Old (thing)",
     "ru": "Старый (о вещах)",
@@ -84,6 +89,7 @@
   },
   {
     "id": "akhalgazrda",
+    "concept": "young",
     "text": "ახალგაზრდა",
     "en": "Young",
     "ru": "Молодой",
@@ -100,6 +106,7 @@
   },
   {
     "id": "mokhutsi",
+    "concept": "old-person-elderly",
     "text": "მოხუცი",
     "en": "Old (person), elderly",
     "ru": "Пожилой, старый (о людях)",
@@ -116,6 +123,7 @@
   },
   {
     "id": "tskheli",
+    "concept": "hot",
     "text": "ცხელი",
     "en": "Hot",
     "ru": "Горячий, жаркий",
@@ -133,6 +141,7 @@
   },
   {
     "id": "tsivi",
+    "concept": "cold",
     "text": "ცივი",
     "en": "Cold",
     "ru": "Холодный",
@@ -150,6 +159,7 @@
   },
   {
     "id": "tbili",
+    "concept": "warm",
     "text": "თბილი",
     "en": "Warm",
     "ru": "Тёплый",
@@ -167,6 +177,7 @@
   },
   {
     "id": "grili",
+    "concept": "cool",
     "text": "გრილი",
     "en": "Cool",
     "ru": "Прохладный",
@@ -183,6 +194,7 @@
   },
   {
     "id": "iapi",
+    "concept": "cheap",
     "text": "იაფი",
     "en": "Cheap",
     "ru": "Дешёвый",
@@ -200,6 +212,7 @@
   },
   {
     "id": "dzviri",
+    "concept": "expensive",
     "text": "ძვირი",
     "en": "Expensive",
     "ru": "Дорогой",
@@ -217,6 +230,7 @@
   },
   {
     "id": "stsrapi",
+    "concept": "fast",
     "text": "სწრაფი",
     "en": "Fast",
     "ru": "Быстрый",
@@ -233,6 +247,7 @@
   },
   {
     "id": "neli",
+    "concept": "slow",
     "text": "ნელი",
     "en": "Slow",
     "ru": "Медленный",
@@ -249,6 +264,7 @@
   },
   {
     "id": "advili",
+    "concept": "easy",
     "text": "ადვილი",
     "en": "Easy",
     "ru": "Лёгкий, простой",
@@ -265,6 +281,7 @@
   },
   {
     "id": "rtuli",
+    "concept": "difficult",
     "text": "რთული",
     "en": "Difficult",
     "ru": "Сложный, трудный",
@@ -281,6 +298,7 @@
   },
   {
     "id": "savse",
+    "concept": "full",
     "text": "სავსე",
     "en": "Full",
     "ru": "Полный",
@@ -297,6 +315,7 @@
   },
   {
     "id": "tsarieli",
+    "concept": "empty",
     "text": "ცარიელი",
     "en": "Empty",
     "ru": "Пустой",
@@ -313,6 +332,7 @@
   },
   {
     "id": "supta",
+    "concept": "clean",
     "text": "სუფთა",
     "en": "Clean",
     "ru": "Чистый",
@@ -329,6 +349,7 @@
   },
   {
     "id": "chuchqiani",
+    "concept": "dirty",
     "text": "ჭუჭყიანი",
     "en": "Dirty",
     "ru": "Грязный",
@@ -345,6 +366,7 @@
   },
   {
     "id": "grdzeli",
+    "concept": "long",
     "text": "გრძელი",
     "en": "Long",
     "ru": "Длинный",
@@ -361,6 +383,7 @@
   },
   {
     "id": "mokle",
+    "concept": "short",
     "text": "მოკლე",
     "en": "Short (length)",
     "ru": "Короткий",
@@ -377,6 +400,7 @@
   },
   {
     "id": "maghali",
+    "concept": "tall",
     "text": "მაღალი",
     "en": "Tall, high",
     "ru": "Высокий",
@@ -393,6 +417,7 @@
   },
   {
     "id": "dabali",
+    "concept": "short-height-low",
     "text": "დაბალი",
     "en": "Short (height), low",
     "ru": "Низкий",
@@ -409,6 +434,7 @@
   },
   {
     "id": "mdzime",
+    "concept": "heavy",
     "text": "მძიმე",
     "en": "Heavy",
     "ru": "Тяжёлый",
@@ -425,6 +451,7 @@
   },
   {
     "id": "msubuki",
+    "concept": "light-weight",
     "text": "მსუბუქი",
     "en": "Light (weight)",
     "ru": "Лёгкий (по весу)",
@@ -441,6 +468,7 @@
   },
   {
     "id": "stsori",
+    "concept": "right",
     "text": "სწორი",
     "en": "Right, correct",
     "ru": "Правильный, верный",
@@ -457,6 +485,7 @@
   },
   {
     "id": "arastsori",
+    "concept": "wrong",
     "text": "არასწორი",
     "en": "Wrong",
     "ru": "Неправильный",
@@ -473,6 +502,7 @@
   },
   {
     "id": "gemrieli",
+    "concept": "tasty",
     "text": "გემრიელი",
     "en": "Tasty, delicious",
     "ru": "Вкусный",
@@ -490,6 +520,7 @@
   },
   {
     "id": "lamazi",
+    "concept": "beautiful",
     "text": "ლამაზი",
     "en": "Beautiful, pretty",
     "ru": "Красивый",
@@ -506,6 +537,7 @@
   },
   {
     "id": "saintereso",
+    "concept": "interesting",
     "text": "საინტერესო",
     "en": "Interesting",
     "ru": "Интересный",
@@ -522,6 +554,7 @@
   },
   {
     "id": "mosatsqeni",
+    "concept": "boring",
     "text": "მოსაწყენი",
     "en": "Boring",
     "ru": "Скучный",
@@ -538,6 +571,7 @@
   },
   {
     "id": "daghlili",
+    "concept": "tired",
     "text": "დაღლილი",
     "en": "Tired",
     "ru": "Усталый",
@@ -555,6 +589,7 @@
   },
   {
     "id": "dakavebuli",
+    "concept": "busy",
     "text": "დაკავებული",
     "en": "Busy; taken (seat)",
     "ru": "Занятый",
@@ -571,6 +606,7 @@
   },
   {
     "id": "tavisupali",
+    "concept": "free",
     "text": "თავისუფალი",
     "en": "Free (not busy, not taken)",
     "ru": "Свободный",
@@ -587,6 +623,7 @@
   },
   {
     "id": "upaso",
+    "concept": "free-of-charge",
     "text": "უფასო",
     "en": "Free (of charge)",
     "ru": "Бесплатный",
@@ -604,6 +641,7 @@
   },
   {
     "id": "mzad",
+    "concept": "ready",
     "text": "მზად",
     "en": "Ready",
     "ru": "Готов",
@@ -620,6 +658,7 @@
   },
   {
     "id": "mnishvnelovani",
+    "concept": "important",
     "text": "მნიშვნელოვანი",
     "en": "Important",
     "ru": "Важный",
@@ -636,6 +675,7 @@
   },
   {
     "id": "shesadzlebeli",
+    "concept": "possible",
     "text": "შესაძლებელი",
     "en": "Possible",
     "ru": "Возможный",
@@ -652,6 +692,7 @@
   },
   {
     "id": "sheudzlebeli",
+    "concept": "impossible",
     "text": "შეუძლებელი",
     "en": "Impossible",
     "ru": "Невозможный",
@@ -668,6 +709,7 @@
   },
   {
     "id": "tskhare",
+    "concept": "spicy",
     "text": "ცხარე",
     "en": "Spicy (hot)",
     "ru": "Острый (о еде)",
@@ -685,6 +727,7 @@
   },
   {
     "id": "tkbili",
+    "concept": "sweet",
     "text": "ტკბილი",
     "en": "Sweet",
     "ru": "Сладкий",

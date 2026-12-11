@@ -1,6 +1,7 @@
 [
   {
     "id": "skola",
+    "concept": "school",
     "text": "სკოლა",
     "en": "School",
     "ru": "Школа",
@@ -17,6 +18,7 @@
   },
   {
     "id": "sabavshvo-baghi",
+    "concept": "kindergarten",
     "text": "საბავშვო ბაღი",
     "en": "Kindergarten",
     "ru": "Детский сад",
@@ -33,6 +35,7 @@
   },
   {
     "id": "eklesia",
+    "concept": "church",
     "text": "ეკლესია",
     "en": "Church",
     "ru": "Церковь",
@@ -49,6 +52,7 @@
   },
   {
     "id": "tadzari",
+    "concept": "cathedral",
     "text": "ტაძარი",
     "en": "Cathedral, temple",
     "ru": "Собор, храм",
@@ -66,6 +70,7 @@
   },
   {
     "id": "monasteri",
+    "concept": "monastery",
     "text": "მონასტერი",
     "en": "Monastery",
     "ru": "Монастырь",
@@ -82,6 +87,7 @@
   },
   {
     "id": "tsikhe",
+    "concept": "fortress",
     "text": "ციხე",
     "en": "Fortress; prison",
     "ru": "Крепость; тюрьма",
@@ -99,6 +105,7 @@
   },
   {
     "id": "saelcho",
+    "concept": "embassy",
     "text": "საელჩო",
     "en": "Embassy",
     "ru": "Посольство",
@@ -116,6 +123,7 @@
   },
   {
     "id": "politsiis-ganqopileba",
+    "concept": "police-station",
     "text": "პოლიციის განყოფილება",
     "en": "Police station",
     "ru": "Отделение полиции",
@@ -133,6 +141,7 @@
   },
   {
     "id": "posta",
+    "concept": "post-office",
     "text": "ფოსტა",
     "en": "Post office; mail",
     "ru": "Почта",
@@ -148,6 +157,7 @@
   },
   {
     "id": "sportdarbazi",
+    "concept": "gym",
     "text": "სპორტდარბაზი",
     "en": "Gym",
     "ru": "Спортзал",
@@ -164,6 +174,7 @@
   },
   {
     "id": "sastumro",
+    "concept": "hotel-places",
     "text": "სასტუმრო",
     "en": "Hotel",
     "ru": "Гостиница",
@@ -180,6 +191,7 @@
   },
   {
     "id": "zooparki",
+    "concept": "zoo",
     "text": "ზოოპარკი",
     "en": "Zoo",
     "ru": "Зоопарк",
@@ -196,6 +208,7 @@
   },
   {
     "id": "abanoebi",
+    "concept": "sulphur-baths",
     "text": "აბანოები",
     "en": "Sulphur baths",
     "ru": "Серные бани",

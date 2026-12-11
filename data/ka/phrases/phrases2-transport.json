@@ -1,6 +1,7 @@
 [
   {
     "id": "aeroportshi-tsamiqvanet-tu-sheidzleba",
+    "concept": "take-me-to-the-airport-please",
     "text": "აეროპორტში წამიყვანეთ, თუ შეიძლება",
     "en": "Take me to the airport, please",
     "ru": "Отвезите меня в аэропорт, пожалуйста",
@@ -47,6 +48,7 @@
   },
   {
     "id": "es-marshrutka-vakeshi-midis",
+    "concept": "does-this-marshrutka-go-to-vake",
     "text": "ეს მარშრუტკა ვაკეში მიდის?",
     "en": "Does this marshrutka go to Vake?",
     "ru": "Эта маршрутка идёт в Ваке?",
@@ -89,6 +91,7 @@
   },
   {
     "id": "romeli-avtobusi-midis-vakeshi",
+    "concept": "which-bus-goes-to",
     "text": "რომელი ავტობუსი მიდის ვაკეში?",
     "en": "Which bus goes to Vake?",
     "ru": "Какой автобус идёт в Ваке?",
@@ -130,6 +133,7 @@
   },
   {
     "id": "metro-sad-aris",
+    "concept": "where-is-the-metro",
     "text": "მეტრო სად არის?",
     "en": "Where is the metro?",
     "ru": "Где метро?",
@@ -166,6 +170,7 @@
   },
   {
     "id": "sad-unda-chamovide",
+    "concept": "where-do-i-get-off",
     "text": "სად უნდა ჩამოვიდე?",
     "en": "Where do I get off?",
     "ru": "Где мне выходить?",
@@ -202,6 +207,7 @@
   },
   {
     "id": "chamovdivar",
+    "concept": "im-getting-off",
     "text": "ჩამოვდივარ",
     "en": "I’m getting off",
     "ru": "Я выхожу",
@@ -236,6 +242,7 @@
   },
   {
     "id": "ak-damelodet-tu-sheidzleba",
+    "concept": "wait-here-please",
     "text": "აქ დამელოდეთ, თუ შეიძლება",
     "en": "Wait here, please",
     "ru": "Подождите здесь, пожалуйста",
@@ -272,6 +279,7 @@
   },
   {
     "id": "metros-barati-sad-shevavso",
+    "concept": "where-do-i-top-up-my-metro-card",
     "text": "მეტროს ბარათი სად შევავსო?",
     "en": "Where do I top up my metro card?",
     "ru": "Где пополнить карту метро?",
@@ -314,6 +322,7 @@
   },
   {
     "id": "sad-midikhart",
+    "concept": "where-to",
     "text": "სად მიდიხართ?",
     "en": "Where to?",
     "ru": "Куда едете?",
@@ -355,6 +364,7 @@
   },
   {
     "id": "chajekit",
+    "concept": "get-in",
     "text": "ჩაჯექით",
     "en": "Get in",
     "ru": "Садитесь",
@@ -390,6 +400,7 @@
   },
   {
     "id": "mivedit",
+    "concept": "weve-arrived",
     "text": "მივედით",
     "en": "We’ve arrived",
     "ru": "Приехали",

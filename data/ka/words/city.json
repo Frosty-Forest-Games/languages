@@ -1,6 +1,7 @@
 [
   {
     "id": "mdinare",
+    "concept": "river",
     "text": "მდინარე",
     "en": "River",
     "ru": "Река",
@@ -18,6 +19,7 @@
   },
   {
     "id": "shuknishani",
+    "concept": "traffic-light",
     "text": "შუქნიშანი",
     "en": "Traffic light",
     "ru": "Светофор",
@@ -35,6 +37,7 @@
   },
   {
     "id": "chrdiloeti",
+    "concept": "north",
     "text": "ჩრდილოეთი",
     "en": "North",
     "ru": "Север",
@@ -50,6 +53,7 @@
   },
   {
     "id": "samkhreti",
+    "concept": "south",
     "text": "სამხრეთი",
     "en": "South",
     "ru": "Юг",
@@ -65,6 +69,7 @@
   },
   {
     "id": "aghmosavleti",
+    "concept": "east",
     "text": "აღმოსავლეთი",
     "en": "East",
     "ru": "Восток",
@@ -81,6 +86,7 @@
   },
   {
     "id": "dasavleti",
+    "concept": "west",
     "text": "დასავლეთი",
     "en": "West",
     "ru": "Запад",
@@ -96,6 +102,7 @@
   },
   {
     "id": "mopirdapire",
+    "concept": "opposite",
     "text": "მოპირდაპირე",
     "en": "Opposite",
     "ru": "Напротив; противоположный",
@@ -112,6 +119,7 @@
   },
   {
     "id": "shoris",
+    "concept": "between",
     "text": "შორის",
     "en": "Between",
     "ru": "Между",
@@ -129,6 +137,7 @@
   },
   {
     "id": "ruka",
+    "concept": "map",
     "text": "რუკა",
     "en": "Map",
     "ru": "Карта (география)",
@@ -145,6 +154,7 @@
   },
   {
     "id": "dzveli-kalaki",
+    "concept": "old-town",
     "text": "ძველი ქალაქი",
     "en": "Old Town",
     "ru": "Старый город",
@@ -162,6 +172,7 @@
   },
   {
     "id": "kalaki",
+    "concept": "city",
     "text": "ქალაქი",
     "en": "City, town",
     "ru": "Город",
@@ -177,6 +188,7 @@
   },
   {
     "id": "sopeli",
+    "concept": "village",
     "text": "სოფელი",
     "en": "Village",
     "ru": "Деревня, село",

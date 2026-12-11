@@ -1,6 +1,7 @@
 [
   {
     "id": "imitom-rom",
+    "concept": "because",
     "text": "იმიტომ რომ",
     "en": "Because",
     "ru": "Потому что",
@@ -17,6 +18,7 @@
   },
   {
     "id": "amitom",
+    "concept": "so",
     "text": "ამიტომ",
     "en": "So, that is why",
     "ru": "Поэтому",
@@ -33,6 +35,7 @@
   },
   {
     "id": "tu",
+    "concept": "if",
     "text": "თუ",
     "en": "If; or (in questions)",
     "ru": "Если; или (в вопросе)",
@@ -49,6 +52,7 @@
   },
   {
     "id": "rotsa",
+    "concept": "when",
     "text": "როცა",
     "en": "When (not a question)",
     "ru": "Когда (не в вопросе)",
@@ -65,6 +69,7 @@
   },
   {
     "id": "aseve",
+    "concept": "also-too",
     "text": "ასევე",
     "en": "Also, as well",
     "ru": "Также",
@@ -81,6 +86,7 @@
   },
   {
     "id": "mets",
+    "concept": "me-too",
     "text": "მეც",
     "en": "Me too",
     "ru": "Я тоже",
@@ -97,6 +103,7 @@
   },
   {
     "id": "mkholod",
+    "concept": "only",
     "text": "მხოლოდ",
     "en": "Only",
     "ru": "Только",
@@ -113,6 +120,7 @@
   },
   {
     "id": "jer-kidev",
+    "concept": "still",
     "text": "ჯერ კიდევ",
     "en": "Still",
     "ru": "Всё ещё",
@@ -129,6 +137,7 @@
   },
   {
     "id": "jer-ara",
+    "concept": "not-yet",
     "text": "ჯერ არა",
     "en": "Not yet",
     "ru": "Ещё нет",
@@ -145,6 +154,7 @@
   },
   {
     "id": "ikneb",
+    "concept": "maybe",
     "text": "იქნებ",
     "en": "Maybe",
     "ru": "Может быть",
@@ -161,6 +171,7 @@
   },
   {
     "id": "albat",
+    "concept": "probably",
     "text": "ალბათ",
     "en": "Probably",
     "ru": "Наверное",
@@ -177,6 +188,7 @@
   },
   {
     "id": "ra-tkma-unda",
+    "concept": "of-course",
     "text": "რა თქმა უნდა",
     "en": "Of course",
     "ru": "Конечно",
@@ -203,6 +215,7 @@
   },
   {
     "id": "magalitad",
+    "concept": "for-example",
     "text": "მაგალითად",
     "en": "For example",
     "ru": "Например",
@@ -219,6 +232,7 @@
   },
   {
     "id": "shemdeg",
+    "concept": "after",
     "text": "შემდეგ",
     "en": "After, afterwards",
     "ru": "После, потом",
@@ -235,6 +249,7 @@
   },
   {
     "id": "sanam",
+    "concept": "while",
     "text": "სანამ",
     "en": "While; until; before",
     "ru": "Пока; до того как",
@@ -251,6 +266,7 @@
   },
   {
     "id": "tumtsa",
+    "concept": "although",
     "text": "თუმცა",
     "en": "Although; however",
     "ru": "Хотя; однако",
@@ -266,6 +282,7 @@
   },
   {
     "id": "rom",
+    "concept": "that",
     "text": "რომ",
     "en": "That (I know that…)",
     "ru": "Что (союз)",
@@ -282,6 +299,7 @@
   },
   {
     "id": "romelits",
+    "concept": "which",
     "text": "რომელიც",
     "en": "Which, who (that)",
     "ru": "Который",
@@ -298,6 +316,7 @@
   },
   {
     "id": "rogorts",
+    "concept": "like",
     "text": "როგორც",
     "en": "Like, as",
     "ru": "Как (в сравнении)",
@@ -314,6 +333,7 @@
   },
   {
     "id": "titkmis",
+    "concept": "almost",
     "text": "თითქმის",
     "en": "Almost",
     "ru": "Почти",
@@ -330,6 +350,7 @@
   },
   {
     "id": "zustad",
+    "concept": "exactly",
     "text": "ზუსტად",
     "en": "Exactly",
     "ru": "Точно, именно",

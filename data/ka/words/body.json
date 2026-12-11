@@ -1,6 +1,7 @@
 [
   {
     "id": "skheuli",
+    "concept": "body",
     "text": "სხეული",
     "en": "Body",
     "ru": "Тело",
@@ -16,6 +17,7 @@
   },
   {
     "id": "tavi",
+    "concept": "head",
     "text": "თავი",
     "en": "Head",
     "ru": "Голова",
@@ -32,6 +34,7 @@
   },
   {
     "id": "sakhe",
+    "concept": "face",
     "text": "სახე",
     "en": "Face",
     "ru": "Лицо",
@@ -47,6 +50,7 @@
   },
   {
     "id": "tvali",
+    "concept": "eye",
     "text": "თვალი",
     "en": "Eye",
     "ru": "Глаз",
@@ -62,6 +66,7 @@
   },
   {
     "id": "quri",
+    "concept": "ear",
     "text": "ყური",
     "en": "Ear",
     "ru": "Ухо",
@@ -77,6 +82,7 @@
   },
   {
     "id": "tskhviri",
+    "concept": "nose",
     "text": "ცხვირი",
     "en": "Nose",
     "ru": "Нос",
@@ -92,6 +98,7 @@
   },
   {
     "id": "piri",
+    "concept": "mouth",
     "text": "პირი",
     "en": "Mouth",
     "ru": "Рот",
@@ -108,6 +115,7 @@
   },
   {
     "id": "tuchi",
+    "concept": "lip",
     "text": "ტუჩი",
     "en": "Lip",
     "ru": "Губа",
@@ -123,6 +131,7 @@
   },
   {
     "id": "kbili",
+    "concept": "tooth",
     "text": "კბილი",
     "en": "Tooth",
     "ru": "Зуб",
@@ -140,6 +149,7 @@
   },
   {
     "id": "ena",
+    "concept": "tongue",
     "text": "ენა",
     "en": "Tongue; language",
     "ru": "Язык",
@@ -156,6 +166,7 @@
   },
   {
     "id": "tma",
+    "concept": "hair",
     "text": "თმა",
     "en": "Hair",
     "ru": "Волосы",
@@ -171,6 +182,7 @@
   },
   {
     "id": "tsarbi",
+    "concept": "eyebrow",
     "text": "წარბი",
     "en": "Eyebrow",
     "ru": "Бровь",
@@ -186,6 +198,7 @@
   },
   {
     "id": "loqa",
+    "concept": "cheek",
     "text": "ლოყა",
     "en": "Cheek",
     "ru": "Щека",
@@ -201,6 +214,7 @@
   },
   {
     "id": "kiseri",
+    "concept": "neck",
     "text": "კისერი",
     "en": "Neck",
     "ru": "Шея",
@@ -216,6 +230,7 @@
   },
   {
     "id": "qeli",
+    "concept": "throat",
     "text": "ყელი",
     "en": "Throat",
     "ru": "Горло",
@@ -233,6 +248,7 @@
   },
   {
     "id": "mkhari",
+    "concept": "shoulder",
     "text": "მხარი",
     "en": "Shoulder",
     "ru": "Плечо",
@@ -249,6 +265,7 @@
   },
   {
     "id": "kheli",
+    "concept": "hand",
     "text": "ხელი",
     "en": "Hand; arm",
     "ru": "Рука",
@@ -265,6 +282,7 @@
   },
   {
     "id": "titi",
+    "concept": "finger",
     "text": "თითი",
     "en": "Finger; toe",
     "ru": "Палец",
@@ -280,6 +298,7 @@
   },
   {
     "id": "prchkhili",
+    "concept": "nail",
     "text": "ფრჩხილი",
     "en": "Nail (finger, toe)",
     "ru": "Ноготь",
@@ -296,6 +315,7 @@
   },
   {
     "id": "idaqvi",
+    "concept": "elbow",
     "text": "იდაყვი",
     "en": "Elbow",
     "ru": "Локоть",
@@ -311,6 +331,7 @@
   },
   {
     "id": "zurgi",
+    "concept": "back",
     "text": "ზურგი",
     "en": "Back",
     "ru": "Спина",
@@ -327,6 +348,7 @@
   },
   {
     "id": "mkerdi",
+    "concept": "chest",
     "text": "მკერდი",
     "en": "Chest",
     "ru": "Грудь",
@@ -342,6 +364,7 @@
   },
   {
     "id": "mutseli",
+    "concept": "belly",
     "text": "მუცელი",
     "en": "Belly, stomach",
     "ru": "Живот",
@@ -357,6 +380,7 @@
   },
   {
     "id": "kuchi",
+    "concept": "stomach",
     "text": "კუჭი",
     "en": "Stomach (the organ)",
     "ru": "Желудок",
@@ -373,6 +397,7 @@
   },
   {
     "id": "pekhi",
+    "concept": "leg",
     "text": "ფეხი",
     "en": "Leg; foot",
     "ru": "Нога",
@@ -389,6 +414,7 @@
   },
   {
     "id": "mukhli",
+    "concept": "knee",
     "text": "მუხლი",
     "en": "Knee",
     "ru": "Колено",
@@ -404,6 +430,7 @@
   },
   {
     "id": "kani",
+    "concept": "skin",
     "text": "კანი",
     "en": "Skin",
     "ru": "Кожа",
@@ -419,6 +446,7 @@
   },
   {
     "id": "siskhli",
+    "concept": "blood",
     "text": "სისხლი",
     "en": "Blood",
     "ru": "Кровь",
@@ -436,6 +464,7 @@
   },
   {
     "id": "dzvali",
+    "concept": "bone",
     "text": "ძვალი",
     "en": "Bone",
     "ru": "Кость",

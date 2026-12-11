@@ -1,6 +1,7 @@
 [
   {
     "id": "amindi",
+    "concept": "weather",
     "text": "ამინდი",
     "en": "Weather",
     "ru": "Погода",
@@ -17,6 +18,7 @@
   },
   {
     "id": "amindis-prognozi",
+    "concept": "weather-forecast",
     "text": "ამინდის პროგნოზი",
     "en": "Weather forecast",
     "ru": "Прогноз погоды",
@@ -32,6 +34,7 @@
   },
   {
     "id": "mze",
+    "concept": "sun",
     "text": "მზე",
     "en": "Sun",
     "ru": "Солнце",
@@ -47,6 +50,7 @@
   },
   {
     "id": "mziani",
+    "concept": "sunny",
     "text": "მზიანი",
     "en": "Sunny",
     "ru": "Солнечный",
@@ -63,6 +67,7 @@
   },
   {
     "id": "tsvima",
+    "concept": "rain",
     "text": "წვიმა",
     "en": "Rain",
     "ru": "Дождь",
@@ -79,6 +84,7 @@
   },
   {
     "id": "tsvimiani",
+    "concept": "rainy",
     "text": "წვიმიანი",
     "en": "Rainy",
     "ru": "Дождливый",
@@ -94,6 +100,7 @@
   },
   {
     "id": "tovli",
+    "concept": "snow",
     "text": "თოვლი",
     "en": "Snow",
     "ru": "Снег",
@@ -110,6 +117,7 @@
   },
   {
     "id": "kari-wind",
+    "concept": "wind",
     "text": "ქარი",
     "en": "Wind",
     "ru": "Ветер",
@@ -125,6 +133,7 @@
   },
   {
     "id": "ghrubeli",
+    "concept": "cloud",
     "text": "ღრუბელი",
     "en": "Cloud",
     "ru": "Облако, туча",
@@ -140,6 +149,7 @@
   },
   {
     "id": "ghrubliani",
+    "concept": "cloudy",
     "text": "ღრუბლიანი",
     "en": "Cloudy",
     "ru": "Облачно",
@@ -155,6 +165,7 @@
   },
   {
     "id": "nisli",
+    "concept": "fog",
     "text": "ნისლი",
     "en": "Fog",
     "ru": "Туман",
@@ -170,6 +181,7 @@
   },
   {
     "id": "cheka-kukhili",
+    "concept": "thunderstorm",
     "text": "ჭექა-ქუხილი",
     "en": "Thunderstorm",
     "ru": "Гроза",
@@ -185,6 +197,7 @@
   },
   {
     "id": "qinva",
+    "concept": "frost",
     "text": "ყინვა",
     "en": "Frost",
     "ru": "Мороз",
@@ -200,6 +213,7 @@
   },
   {
     "id": "gradusi",
+    "concept": "degree",
     "text": "გრადუსი",
     "en": "Degree",
     "ru": "Градус",
@@ -217,6 +231,7 @@
   },
   {
     "id": "buneba",
+    "concept": "nature",
     "text": "ბუნება",
     "en": "Nature",
     "ru": "Природа",
@@ -232,6 +247,7 @@
   },
   {
     "id": "tsa",
+    "concept": "sky",
     "text": "ცა",
     "en": "Sky",
     "ru": "Небо",
@@ -247,6 +263,7 @@
   },
   {
     "id": "mtvare",
+    "concept": "moon",
     "text": "მთვარე",
     "en": "Moon",
     "ru": "Луна",
@@ -262,6 +279,7 @@
   },
   {
     "id": "mta",
+    "concept": "mountain",
     "text": "მთა",
     "en": "Mountain",
     "ru": "Гора",
@@ -278,6 +296,7 @@
   },
   {
     "id": "zghva",
+    "concept": "sea",
     "text": "ზღვა",
     "en": "Sea",
     "ru": "Море",
@@ -294,6 +313,7 @@
   },
   {
     "id": "tba",
+    "concept": "lake",
     "text": "ტბა",
     "en": "Lake",
     "ru": "Озеро",
@@ -309,6 +329,7 @@
   },
   {
     "id": "tqe",
+    "concept": "forest",
     "text": "ტყე",
     "en": "Forest",
     "ru": "Лес",
@@ -324,6 +345,7 @@
   },
   {
     "id": "khe",
+    "concept": "tree",
     "text": "ხე",
     "en": "Tree",
     "ru": "Дерево",
@@ -339,6 +361,7 @@
   },
   {
     "id": "qvavili",
+    "concept": "flower",
     "text": "ყვავილი",
     "en": "Flower",
     "ru": "Цветок",
@@ -354,6 +377,7 @@
   },
   {
     "id": "balakhi",
+    "concept": "grass",
     "text": "ბალახი",
     "en": "Grass",
     "ru": "Трава",
@@ -369,6 +393,7 @@
   },
   {
     "id": "kva",
+    "concept": "stone",
     "text": "ქვა",
     "en": "Stone",
     "ru": "Камень",
@@ -384,6 +409,7 @@
   },
   {
     "id": "mitsa",
+    "concept": "earth",
     "text": "მიწა",
     "en": "Earth, soil, ground",
     "ru": "Земля (почва)",

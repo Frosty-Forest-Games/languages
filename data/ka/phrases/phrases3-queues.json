@@ -1,6 +1,7 @@
 [
   {
     "id": "bolo-vin-aris",
+    "concept": "whos-last",
     "text": "ბოლო ვინ არის?",
     "en": "Who’s last (in the queue)?",
     "ru": "Кто последний?",
@@ -48,6 +49,7 @@
   },
   {
     "id": "tkvens-shemdeg-var",
+    "concept": "im-after-you",
     "text": "თქვენს შემდეგ ვარ",
     "en": "I’m after you",
     "ru": "Я за вами",
@@ -93,6 +95,7 @@
   },
   {
     "id": "rigshi-dgakhart",
+    "concept": "are-you-in-the-queue",
     "text": "რიგში დგახართ?",
     "en": "Are you in the queue?",
     "ru": "Вы стоите в очереди?",
@@ -122,6 +125,7 @@
   },
   {
     "id": "salaros-rigi-esaa",
+    "concept": "is-this-the-queue-for-the-checkout",
     "text": "სალაროს რიგი ესაა?",
     "en": "Is this the queue for the checkout?",
     "ru": "Это очередь в кассу?",
@@ -159,6 +163,7 @@
   },
   {
     "id": "akhla-chemi-rigia",
+    "concept": "its-my-turn-now",
     "text": "ახლა ჩემი რიგია",
     "en": "It’s my turn now",
     "ru": "Сейчас моя очередь",
@@ -204,6 +209,7 @@
   },
   {
     "id": "jer-tkven",
+    "concept": "after-you-go-ahead",
     "text": "ჯერ თქვენ",
     "en": "After you, go ahead",
     "ru": "Сначала вы, проходите",
@@ -245,6 +251,7 @@
   },
   {
     "id": "chems-shemdeg-khart",
+    "concept": "youre-after-me",
     "text": "ჩემს შემდეგ ხართ",
     "en": "You’re after me",
     "ru": "Вы за мной",
@@ -291,6 +298,7 @@
   },
   {
     "id": "shemdegi",
+    "concept": "next",
     "text": "შემდეგი!",
     "en": "Next!",
     "ru": "Следующий!",

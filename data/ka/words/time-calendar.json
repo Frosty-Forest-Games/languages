@@ -1,6 +1,7 @@
 [
   {
     "id": "orshabati",
+    "concept": "monday",
     "text": "ორშაბათი",
     "en": "Monday",
     "ru": "понедельник",
@@ -17,6 +18,7 @@
   },
   {
     "id": "samshabati",
+    "concept": "tuesday",
     "text": "სამშაბათი",
     "en": "Tuesday",
     "ru": "вторник",
@@ -33,6 +35,7 @@
   },
   {
     "id": "otkhshabati",
+    "concept": "wednesday",
     "text": "ოთხშაბათი",
     "en": "Wednesday",
     "ru": "среда",
@@ -49,6 +52,7 @@
   },
   {
     "id": "khutshabati",
+    "concept": "thursday",
     "text": "ხუთშაბათი",
     "en": "Thursday",
     "ru": "четверг",
@@ -65,6 +69,7 @@
   },
   {
     "id": "paraskevi",
+    "concept": "friday",
     "text": "პარასკევი",
     "en": "Friday",
     "ru": "пятница",
@@ -81,6 +86,7 @@
   },
   {
     "id": "shabati",
+    "concept": "saturday",
     "text": "შაბათი",
     "en": "Saturday",
     "ru": "суббота",
@@ -96,6 +102,7 @@
   },
   {
     "id": "kvira",
+    "concept": "sunday",
     "text": "კვირა",
     "en": "Sunday",
     "ru": "воскресенье",
@@ -112,6 +119,7 @@
   },
   {
     "id": "ianvari",
+    "concept": "january",
     "text": "იანვარი",
     "en": "January",
     "ru": "январь",
@@ -128,6 +136,7 @@
   },
   {
     "id": "tebervali",
+    "concept": "february",
     "text": "თებერვალი",
     "en": "February",
     "ru": "февраль",
@@ -143,6 +152,7 @@
   },
   {
     "id": "marti",
+    "concept": "march",
     "text": "მარტი",
     "en": "March",
     "ru": "март",
@@ -158,6 +168,7 @@
   },
   {
     "id": "aprili",
+    "concept": "april",
     "text": "აპრილი",
     "en": "April",
     "ru": "апрель",
@@ -173,6 +184,7 @@
   },
   {
     "id": "maisi",
+    "concept": "may",
     "text": "მაისი",
     "en": "May",
     "ru": "май",
@@ -188,6 +200,7 @@
   },
   {
     "id": "ivnisi",
+    "concept": "june",
     "text": "ივნისი",
     "en": "June",
     "ru": "июнь",
@@ -204,6 +217,7 @@
   },
   {
     "id": "ivlisi",
+    "concept": "july",
     "text": "ივლისი",
     "en": "July",
     "ru": "июль",
@@ -220,6 +234,7 @@
   },
   {
     "id": "agvisto",
+    "concept": "august",
     "text": "აგვისტო",
     "en": "August",
     "ru": "август",
@@ -235,6 +250,7 @@
   },
   {
     "id": "sektemberi",
+    "concept": "september",
     "text": "სექტემბერი",
     "en": "September",
     "ru": "сентябрь",
@@ -250,6 +266,7 @@
   },
   {
     "id": "oktomberi",
+    "concept": "october",
     "text": "ოქტომბერი",
     "en": "October",
     "ru": "октябрь",
@@ -265,6 +282,7 @@
   },
   {
     "id": "noemberi",
+    "concept": "november",
     "text": "ნოემბერი",
     "en": "November",
     "ru": "ноябрь",
@@ -280,6 +298,7 @@
   },
   {
     "id": "dekemberi",
+    "concept": "december",
     "text": "დეკემბერი",
     "en": "December",
     "ru": "декабрь",
@@ -295,6 +314,7 @@
   },
   {
     "id": "gazapkhuli",
+    "concept": "spring",
     "text": "გაზაფხული",
     "en": "Spring",
     "ru": "весна",
@@ -312,6 +332,7 @@
   },
   {
     "id": "zapkhuli",
+    "concept": "summer",
     "text": "ზაფხული",
     "en": "Summer",
     "ru": "лето",
@@ -329,6 +350,7 @@
   },
   {
     "id": "shemodgoma",
+    "concept": "autumn",
     "text": "შემოდგომა",
     "en": "Autumn",
     "ru": "осень",
@@ -345,6 +367,7 @@
   },
   {
     "id": "zamtari",
+    "concept": "winter",
     "text": "ზამთარი",
     "en": "Winter",
     "ru": "зима",

@@ -1,6 +1,7 @@
 [
   {
     "id": "ghiaa",
+    "concept": "open",
     "text": "ღიაა",
     "en": "Open (sign)",
     "ru": "Открыто",
@@ -23,6 +24,7 @@
   },
   {
     "id": "shesasvleli",
+    "concept": "entrance-in-the-wild",
     "text": "შესასვლელი",
     "en": "Entrance",
     "ru": "Вход",
@@ -43,6 +45,7 @@
   },
   {
     "id": "gasasvleli",
+    "concept": "exit",
     "text": "გასასვლელი",
     "en": "Exit",
     "ru": "Выход",
@@ -63,6 +66,7 @@
   },
   {
     "id": "daketilia",
+    "concept": "closed",
     "text": "დაკეტილია",
     "en": "Closed (sign)",
     "ru": "Закрыто",
@@ -85,6 +89,7 @@
   },
   {
     "id": "tualeti",
+    "concept": "toilet",
     "text": "ტუალეტი",
     "en": "Toilet",
     "ru": "Туалет",
@@ -108,6 +113,7 @@
   },
   {
     "id": "kali",
+    "concept": "woman",
     "text": "ქალი",
     "en": "Woman (toilet sign)",
     "ru": "Женщина (на туалете)",
@@ -128,6 +134,7 @@
   },
   {
     "id": "katsi",
+    "concept": "man",
     "text": "კაცი",
     "en": "Man (toilet sign)",
     "ru": "Мужчина (на туалете)",
@@ -148,6 +155,7 @@
   },
   {
     "id": "tkvenken",
+    "concept": "pull",
     "text": "თქვენკენ",
     "en": "Pull (door)",
     "ru": "К себе (на двери)",
@@ -168,6 +176,7 @@
   },
   {
     "id": "tkvengan",
+    "concept": "push",
     "text": "თქვენგან",
     "en": "Push (door)",
     "ru": "От себя (на двери)",
@@ -188,6 +197,7 @@
   },
   {
     "id": "shesvla-akrdzalulia",
+    "concept": "no-entry",
     "text": "შესვლა აკრძალულია",
     "en": "No entry",
     "ru": "Вход запрещён",
@@ -208,6 +218,7 @@
   },
   {
     "id": "salaro",
+    "concept": "cash-desk-checkout",
     "text": "სალარო",
     "en": "Cash desk",
     "ru": "Касса",
@@ -229,6 +240,7 @@
   },
   {
     "id": "aptiaki",
+    "concept": "pharmacy",
     "text": "აფთიაქი",
     "en": "Pharmacy",
     "ru": "Аптека",
@@ -251,6 +263,7 @@
   },
   {
     "id": "saavadmqopo",
+    "concept": "hospital",
     "text": "საავადმყოფო",
     "en": "Hospital",
     "ru": "Больница",
@@ -272,6 +285,7 @@
   },
   {
     "id": "metro",
+    "concept": "metro",
     "text": "მეტრო",
     "en": "Metro",
     "ru": "Метро",
@@ -292,6 +306,7 @@
   },
   {
     "id": "gachereba",
+    "concept": "stop",
     "text": "გაჩერება",
     "en": "Stop (bus, tram)",
     "ru": "Остановка",
@@ -312,6 +327,7 @@
   },
   {
     "id": "sadguri",
+    "concept": "station",
     "text": "სადგური",
     "en": "Station",
     "ru": "Станция, вокзал",
@@ -332,6 +348,7 @@
   },
   {
     "id": "satadarigo-gasasvleli",
+    "concept": "emergency-exit",
     "text": "სათადარიგო გასასვლელი",
     "en": "Emergency exit",
     "ru": "Запасной выход",
@@ -352,6 +369,7 @@
   },
   {
     "id": "pasdakleba",
+    "concept": "sale",
     "text": "ფასდაკლება",
     "en": "Sale, discount",
     "ru": "Скидка",
@@ -373,6 +391,7 @@
   },
   {
     "id": "shesveneba",
+    "concept": "break",
     "text": "შესვენება",
     "en": "Break (closed for a break)",
     "ru": "Перерыв",
@@ -394,6 +413,7 @@
   },
   {
     "id": "samushao-saatebi",
+    "concept": "opening-hours",
     "text": "სამუშაო საათები",
     "en": "Opening hours",
     "ru": "Часы работы",
@@ -414,6 +434,7 @@
   },
   {
     "id": "bankomati",
+    "concept": "atm",
     "text": "ბანკომატი",
     "en": "ATM",
     "ru": "Банкомат",
@@ -434,6 +455,7 @@
   },
   {
     "id": "valutis-gatsvla",
+    "concept": "currency-exchange",
     "text": "ვალუტის გაცვლა",
     "en": "Currency exchange",
     "ru": "Обмен валюты",
@@ -454,6 +476,7 @@
   },
   {
     "id": "politsia",
+    "concept": "police",
     "text": "პოლიცია",
     "en": "Police",
     "ru": "Полиция",
@@ -474,6 +497,7 @@
   },
   {
     "id": "motseva-akrdzalulia",
+    "concept": "no-smoking",
     "text": "მოწევა აკრძალულია",
     "en": "No smoking",
     "ru": "Курить запрещено",
@@ -494,6 +518,7 @@
   },
   {
     "id": "quradgheba",
+    "concept": "attention",
     "text": "ყურადღება",
     "en": "Attention!",
     "ru": "Внимание!",

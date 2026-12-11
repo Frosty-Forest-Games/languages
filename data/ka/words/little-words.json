@@ -1,6 +1,7 @@
 [
   {
     "id": "sad",
+    "concept": "where",
     "text": "სად",
     "en": "Where",
     "ru": "Где",
@@ -21,6 +22,7 @@
   },
   {
     "id": "ra",
+    "concept": "what",
     "text": "რა",
     "en": "What",
     "ru": "Что",
@@ -41,6 +43,7 @@
   },
   {
     "id": "ramdeni",
+    "concept": "how-much",
     "text": "რამდენი",
     "en": "How much, how many",
     "ru": "Сколько",
@@ -61,6 +64,7 @@
   },
   {
     "id": "rodis",
+    "concept": "when-little-words",
     "text": "როდის",
     "en": "When",
     "ru": "Когда",
@@ -80,6 +84,7 @@
   },
   {
     "id": "vin",
+    "concept": "who",
     "text": "ვინ",
     "en": "Who",
     "ru": "Кто",
@@ -98,6 +103,7 @@
   },
   {
     "id": "ratom",
+    "concept": "why",
     "text": "რატომ",
     "en": "Why",
     "ru": "Почему",
@@ -117,6 +123,7 @@
   },
   {
     "id": "rogor",
+    "concept": "how",
     "text": "როგორ",
     "en": "How",
     "ru": "Как",
@@ -137,6 +144,7 @@
   },
   {
     "id": "romeli",
+    "concept": "which-little-words",
     "text": "რომელი",
     "en": "Which",
     "ru": "Который",
@@ -156,6 +164,7 @@
   },
   {
     "id": "es",
+    "concept": "this",
     "text": "ეს",
     "en": "This",
     "ru": "Это, этот",
@@ -174,6 +183,7 @@
   },
   {
     "id": "is",
+    "concept": "that-he-she",
     "text": "ის",
     "en": "That; he, she",
     "ru": "То, тот; он, она",
@@ -193,6 +203,7 @@
   },
   {
     "id": "me",
+    "concept": "i",
     "text": "მე",
     "en": "I",
     "ru": "Я",
@@ -211,6 +222,7 @@
   },
   {
     "id": "shen",
+    "concept": "you",
     "text": "შენ",
     "en": "You (informal)",
     "ru": "Ты",
@@ -230,6 +242,7 @@
   },
   {
     "id": "tkven",
+    "concept": "you-polite-plural",
     "text": "თქვენ",
     "en": "You (polite, plural)",
     "ru": "Вы",
@@ -248,6 +261,7 @@
   },
   {
     "id": "chven",
+    "concept": "we",
     "text": "ჩვენ",
     "en": "We",
     "ru": "Мы",
@@ -266,6 +280,7 @@
   },
   {
     "id": "da",
+    "concept": "and",
     "text": "და",
     "en": "And",
     "ru": "И",
@@ -286,6 +301,7 @@
   },
   {
     "id": "magram",
+    "concept": "but",
     "text": "მაგრამ",
     "en": "But",
     "ru": "Но",
@@ -306,6 +322,7 @@
   },
   {
     "id": "ar",
+    "concept": "not",
     "text": "არ",
     "en": "Not",
     "ru": "Не",
@@ -325,6 +342,7 @@
   },
   {
     "id": "an",
+    "concept": "or",
     "text": "ან",
     "en": "Or",
     "ru": "Или",
@@ -344,6 +362,7 @@
   },
   {
     "id": "dzalian",
+    "concept": "much",
     "text": "ძალიან",
     "en": "Very",
     "ru": "Очень",
@@ -365,6 +384,7 @@
   },
   {
     "id": "tsota",
+    "concept": "a-little",
     "text": "ცოტა",
     "en": "A little",
     "ru": "Немного",
@@ -385,6 +405,7 @@
   },
   {
     "id": "bevri",
+    "concept": "a-lot",
     "text": "ბევრი",
     "en": "A lot, many",
     "ru": "Много",
@@ -404,6 +425,7 @@
   },
   {
     "id": "kidev",
+    "concept": "more",
     "text": "კიდევ",
     "en": "More, again",
     "ru": "Ещё",
@@ -425,6 +447,7 @@
   },
   {
     "id": "akhla",
+    "concept": "now",
     "text": "ახლა",
     "en": "Now",
     "ru": "Сейчас",
@@ -445,6 +468,7 @@
   },
   {
     "id": "mere",
+    "concept": "later",
     "text": "მერე",
     "en": "Later, then",
     "ru": "Потом",

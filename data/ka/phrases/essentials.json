@@ -1,6 +1,7 @@
 [
   {
     "id": "ra-ghirs",
+    "concept": "how-much-is-it",
     "text": "რა ღირს?",
     "en": "How much is it?",
     "ru": "Сколько стоит?",
@@ -53,6 +54,7 @@
   },
   {
     "id": "ar-mesmis",
+    "concept": "i-dont-understand-phrase",
     "text": "არ მესმის",
     "en": "I don't understand",
     "ru": "Я не понимаю",
@@ -87,6 +89,7 @@
   },
   {
     "id": "angarishi-tu-sheidzleba",
+    "concept": "the-bill-please",
     "text": "ანგარიში, თუ შეიძლება",
     "en": "The bill, please",
     "ru": "Счёт, пожалуйста",
@@ -127,6 +130,7 @@
   },
   {
     "id": "sad-aris",
+    "concept": "where-is",
     "text": "სად არის…?",
     "en": "Where is…?",
     "ru": "Где находится…?",
@@ -161,6 +165,7 @@
   },
   {
     "id": "inglisurad-laparakobt",
+    "concept": "do-you-speak-english",
     "text": "ინგლისურად ლაპარაკობთ?",
     "en": "Do you speak English?",
     "ru": "Вы говорите по-английски?",
@@ -204,6 +209,7 @@
   },
   {
     "id": "rusulad-laparakobt",
+    "concept": "do-you-speak-russian",
     "text": "რუსულად ლაპარაკობთ?",
     "en": "Do you speak Russian?",
     "ru": "Вы говорите по-русски?",
@@ -248,6 +254,7 @@
   },
   {
     "id": "nela-tu-sheidzleba",
+    "concept": "speak-slower",
     "text": "ნელა, თუ შეიძლება",
     "en": "Slower, please",
     "ru": "Помедленнее, пожалуйста",
@@ -292,6 +299,7 @@
   },
   {
     "id": "gaimeoret-tu-sheidzleba",
+    "concept": "please-repeat",
     "text": "გაიმეორეთ, თუ შეიძლება",
     "en": "Please repeat",
     "ru": "Повторите, пожалуйста",
@@ -326,6 +334,7 @@
   },
   {
     "id": "baratit-sheidzleba",
+    "concept": "can-i-pay-by-card",
     "text": "ბარათით შეიძლება?",
     "en": "Can I pay by card?",
     "ru": "Можно картой?",
@@ -369,6 +378,7 @@
   },
   {
     "id": "tualeti-sad-aris",
+    "concept": "where-is-the-toilet",
     "text": "ტუალეტი სად არის?",
     "en": "Where is the toilet?",
     "ru": "Где туалет?",
@@ -408,6 +418,7 @@
   },
   {
     "id": "es-minda",
+    "concept": "id-like-this",
     "text": "ეს მინდა",
     "en": "I'd like this",
     "ru": "Я хочу это",
@@ -442,6 +453,7 @@
   },
   {
     "id": "es-ra-aris",
+    "concept": "what-is-this",
     "text": "ეს რა არის?",
     "en": "What is this?",
     "ru": "Что это?",
@@ -481,6 +493,7 @@
   },
   {
     "id": "ar-vitsi",
+    "concept": "i-dont-know",
     "text": "არ ვიცი",
     "en": "I don't know",
     "ru": "Я не знаю",
@@ -514,6 +527,7 @@
   },
   {
     "id": "gasagebia",
+    "concept": "got-it-understood",
     "text": "გასაგებია",
     "en": "Got it, understood",
     "ru": "Понятно",
@@ -533,6 +547,7 @@
   },
   {
     "id": "ar-vlaparakob-kartulad",
+    "concept": "i-dont-speak-the-language",
     "text": "არ ვლაპარაკობ ქართულად",
     "en": "I don't speak Georgian",
     "ru": "Я не говорю по-грузински",
@@ -572,6 +587,7 @@
   },
   {
     "id": "tsota-vlaparakob-kartulad",
+    "concept": "i-speak-a-little-the-language",
     "text": "ცოტა ვლაპარაკობ ქართულად",
     "en": "I speak a little Georgian",
     "ru": "Я немного говорю по-грузински",
@@ -611,6 +627,7 @@
   },
   {
     "id": "rogor-khar",
+    "concept": "how-are-you",
     "text": "როგორ ხარ?",
     "en": "How are you? (informal)",
     "ru": "Как дела? (на «ты»)",
@@ -663,6 +680,7 @@
   },
   {
     "id": "rogor-khart",
+    "concept": "how-are-you-polite",
     "text": "როგორ ხართ?",
     "en": "How are you? (polite)",
     "ru": "Как поживаете? (на «вы»)",
@@ -696,6 +714,7 @@
   },
   {
     "id": "kargad-madloba",
+    "concept": "fine-thanks",
     "text": "კარგად, მადლობა",
     "en": "Fine, thanks",
     "ru": "Хорошо, спасибо",
@@ -739,6 +758,7 @@
   },
   {
     "id": "ra-gkviat",
+    "concept": "whats-your-name",
     "text": "რა გქვიათ?",
     "en": "What's your name?",
     "ru": "Как вас зовут?",
@@ -783,6 +803,7 @@
   },
   {
     "id": "me-mkvia",
+    "concept": "my-name-is",
     "text": "მე მქვია…",
     "en": "My name is…",
     "ru": "Меня зовут…",
@@ -817,6 +838,7 @@
   },
   {
     "id": "saidan-khart",
+    "concept": "where-are-you-from",
     "text": "საიდან ხართ?",
     "en": "Where are you from?",
     "ru": "Откуда вы?",
@@ -850,6 +872,7 @@
   },
   {
     "id": "meniu-tu-sheidzleba",
+    "concept": "the-menu-please",
     "text": "მენიუ, თუ შეიძლება",
     "en": "The menu, please",
     "ru": "Меню, пожалуйста",
@@ -893,6 +916,7 @@
   },
   {
     "id": "erti-qava-tu-sheidzleba",
+    "concept": "one-coffee-please",
     "text": "ერთი ყავა, თუ შეიძლება",
     "en": "One coffee, please",
     "ru": "Один кофе, пожалуйста",
@@ -933,6 +957,7 @@
   },
   {
     "id": "tsqali-tu-sheidzleba",
+    "concept": "water-please",
     "text": "წყალი, თუ შეიძლება",
     "en": "Water, please",
     "ru": "Воды, пожалуйста",
@@ -966,6 +991,7 @@
   },
   {
     "id": "kidev-erti-tu-sheidzleba",
+    "concept": "one-more-please",
     "text": "კიდევ ერთი, თუ შეიძლება",
     "en": "One more, please",
     "ru": "Ещё один, пожалуйста",
@@ -1005,6 +1031,7 @@
   },
   {
     "id": "dzalian-gemrielia",
+    "concept": "its-delicious",
     "text": "ძალიან გემრიელია",
     "en": "It's delicious",
     "ru": "Очень вкусно",
@@ -1039,6 +1066,7 @@
   },
   {
     "id": "es-ar-minda",
+    "concept": "i-dont-want-this",
     "text": "ეს არ მინდა",
     "en": "I don't want this",
     "ru": "Я не хочу это",
@@ -1078,6 +1106,7 @@
   },
   {
     "id": "ara-madloba",
+    "concept": "no-thank-you",
     "text": "არა, მადლობა",
     "en": "No, thank you",
     "ru": "Нет, спасибо",
@@ -1111,6 +1140,7 @@
   },
   {
     "id": "erti-tsutit",
+    "concept": "just-a-moment",
     "text": "ერთი წუთით",
     "en": "Just a moment",
     "ru": "Минутку",
@@ -1144,6 +1174,7 @@
   },
   {
     "id": "momtsons",
+    "concept": "i-like-it",
     "text": "მომწონს",
     "en": "I like it",
     "ru": "Мне нравится",
@@ -1164,6 +1195,7 @@
   },
   {
     "id": "khurda-ar-makvs",
+    "concept": "i-dont-have-change",
     "text": "ხურდა არ მაქვს",
     "en": "I don't have change",
     "ru": "У меня нет мелочи",
@@ -1204,6 +1236,7 @@
   },
   {
     "id": "rogor-mivide-tsentramde",
+    "concept": "how-do-i-get-to-the-centre",
     "text": "როგორ მივიდე ცენტრამდე?",
     "en": "How do I get to the centre?",
     "ru": "Как добраться до центра?",
@@ -1244,6 +1277,7 @@
   },
   {
     "id": "shors-aris",
+    "concept": "is-it-far",
     "text": "შორს არის?",
     "en": "Is it far?",
     "ru": "Это далеко?",
@@ -1277,6 +1311,7 @@
   },
   {
     "id": "ak-gacherdit",
+    "concept": "stop-here-please",
     "text": "აქ გაჩერდით, თუ შეიძლება",
     "en": "Stop here, please",
     "ru": "Остановите здесь, пожалуйста",
@@ -1335,6 +1370,7 @@
   },
   {
     "id": "bodishi-rom-shegatsukhet",
+    "concept": "sorry-to-bother-you",
     "text": "ბოდიში, რომ შეგაწუხეთ",
     "en": "Sorry to bother you",
     "ru": "Извините за беспокойство",
@@ -1374,6 +1410,7 @@
   },
   {
     "id": "shegidzliat-damekhmarot",
+    "concept": "can-you-help-me",
     "text": "შეგიძლიათ დამეხმაროთ?",
     "en": "Can you help me?",
     "ru": "Вы можете мне помочь?",
@@ -1407,6 +1444,7 @@
   },
   {
     "id": "dakhmareba-mchirdeba",
+    "concept": "i-need-help",
     "text": "დახმარება მჭირდება",
     "en": "I need help",
     "ru": "Мне нужна помощь",
@@ -1440,6 +1478,7 @@
   },
   {
     "id": "gamoidzakhet-ekimi",
+    "concept": "call-a-doctor",
     "text": "გამოიძახეთ ექიმი!",
     "en": "Call a doctor!",
     "ru": "Вызовите врача!",
@@ -1474,6 +1513,7 @@
   },
   {
     "id": "gamoidzakhet-politsia",
+    "concept": "call-the-police",
     "text": "გამოიძახეთ პოლიცია!",
     "en": "Call the police!",
     "ru": "Вызовите полицию!",
@@ -1507,6 +1547,7 @@
   },
   {
     "id": "davikarge",
+    "concept": "im-lost",
     "text": "დავიკარგე",
     "en": "I'm lost",
     "ru": "Я заблудился (заблудилась)",
@@ -1526,6 +1567,7 @@
   },
   {
     "id": "tsudad-var",
+    "concept": "i-dont-feel-well",
     "text": "ცუდად ვარ",
     "en": "I feel unwell",
     "ru": "Мне плохо",
@@ -1569,6 +1611,7 @@
   },
   {
     "id": "romeli-saatia",
+    "concept": "what-time-is-it",
     "text": "რომელი საათია?",
     "en": "What time is it?",
     "ru": "Который час?",

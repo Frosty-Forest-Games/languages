@@ -1,6 +1,7 @@
 [
   {
     "id": "tskhoveli",
+    "concept": "animal",
     "text": "ცხოველი",
     "en": "Animal",
     "ru": "Животное",
@@ -16,6 +17,7 @@
   },
   {
     "id": "dzaghli",
+    "concept": "dog",
     "text": "ძაღლი",
     "en": "Dog",
     "ru": "Собака",
@@ -31,6 +33,7 @@
   },
   {
     "id": "lekvi",
+    "concept": "puppy",
     "text": "ლეკვი",
     "en": "Puppy",
     "ru": "Щенок",
@@ -46,6 +49,7 @@
   },
   {
     "id": "kuchis-dzaghli",
+    "concept": "stray-dog",
     "text": "ქუჩის ძაღლი",
     "en": "Stray dog",
     "ru": "Бездомная собака",
@@ -62,6 +66,7 @@
   },
   {
     "id": "kata",
+    "concept": "cat",
     "text": "კატა",
     "en": "Cat",
     "ru": "Кошка",
@@ -77,6 +82,7 @@
   },
   {
     "id": "knuti",
+    "concept": "kitten",
     "text": "კნუტი",
     "en": "Kitten",
     "ru": "Котёнок",
@@ -92,6 +98,7 @@
   },
   {
     "id": "chiti",
+    "concept": "bird",
     "text": "ჩიტი",
     "en": "Bird",
     "ru": "Птица",
@@ -107,6 +114,7 @@
   },
   {
     "id": "tskheni",
+    "concept": "horse",
     "text": "ცხენი",
     "en": "Horse",
     "ru": "Лошадь",
@@ -122,6 +130,7 @@
   },
   {
     "id": "viri",
+    "concept": "donkey",
     "text": "ვირი",
     "en": "Donkey",
     "ru": "Осёл",
@@ -137,6 +146,7 @@
   },
   {
     "id": "dzrokha",
+    "concept": "cow",
     "text": "ძროხა",
     "en": "Cow",
     "ru": "Корова",
@@ -153,6 +163,7 @@
   },
   {
     "id": "tskhvari",
+    "concept": "sheep",
     "text": "ცხვარი",
     "en": "Sheep",
     "ru": "Овца",
@@ -169,6 +180,7 @@
   },
   {
     "id": "ghori",
+    "concept": "pig",
     "text": "ღორი",
     "en": "Pig",
     "ru": "Свинья",
@@ -185,6 +197,7 @@
   },
   {
     "id": "tkha",
+    "concept": "goat",
     "text": "თხა",
     "en": "Goat",
     "ru": "Коза",
@@ -200,6 +213,7 @@
   },
   {
     "id": "mamali",
+    "concept": "rooster",
     "text": "მამალი",
     "en": "Rooster",
     "ru": "Петух",
@@ -215,6 +229,7 @@
   },
   {
     "id": "tagvi",
+    "concept": "mouse",
     "text": "თაგვი",
     "en": "Mouse",
     "ru": "Мышь",
@@ -230,6 +245,7 @@
   },
   {
     "id": "kurdgheli",
+    "concept": "rabbit",
     "text": "კურდღელი",
     "en": "Rabbit, hare",
     "ru": "Заяц, кролик",
@@ -245,6 +261,7 @@
   },
   {
     "id": "datvi",
+    "concept": "bear",
     "text": "დათვი",
     "en": "Bear",
     "ru": "Медведь",
@@ -260,6 +277,7 @@
   },
   {
     "id": "mgeli",
+    "concept": "wolf",
     "text": "მგელი",
     "en": "Wolf",
     "ru": "Волк",
@@ -275,6 +293,7 @@
   },
   {
     "id": "mela",
+    "concept": "fox",
     "text": "მელა",
     "en": "Fox",
     "ru": "Лиса",
@@ -290,6 +309,7 @@
   },
   {
     "id": "vepkhvi",
+    "concept": "tiger",
     "text": "ვეფხვი",
     "en": "Tiger",
     "ru": "Тигр",
@@ -306,6 +326,7 @@
   },
   {
     "id": "lomi",
+    "concept": "lion",
     "text": "ლომი",
     "en": "Lion",
     "ru": "Лев",
@@ -321,6 +342,7 @@
   },
   {
     "id": "artsivi",
+    "concept": "eagle",
     "text": "არწივი",
     "en": "Eagle",
     "ru": "Орёл",
@@ -336,6 +358,7 @@
   },
   {
     "id": "gveli",
+    "concept": "snake",
     "text": "გველი",
     "en": "Snake",
     "ru": "Змея",
@@ -351,6 +374,7 @@
   },
   {
     "id": "putkari",
+    "concept": "bee",
     "text": "ფუტკარი",
     "en": "Bee",
     "ru": "Пчела",
@@ -367,6 +391,7 @@
   },
   {
     "id": "buzi",
+    "concept": "fly",
     "text": "ბუზი",
     "en": "Fly",
     "ru": "Муха",
@@ -382,6 +407,7 @@
   },
   {
     "id": "kogho",
+    "concept": "mosquito",
     "text": "კოღო",
     "en": "Mosquito",
     "ru": "Комар",
@@ -397,6 +423,7 @@
   },
   {
     "id": "chianchvela",
+    "concept": "ant",
     "text": "ჭიანჭველა",
     "en": "Ant",
     "ru": "Муравей",

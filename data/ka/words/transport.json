@@ -1,6 +1,7 @@
 [
   {
     "id": "matarebeli",
+    "concept": "train",
     "text": "მატარებელი",
     "en": "Train",
     "ru": "Поезд",
@@ -16,6 +17,7 @@
   },
   {
     "id": "rkinigzis-sadguri",
+    "concept": "railway-station",
     "text": "რკინიგზის სადგური",
     "en": "Railway station",
     "ru": "Железнодорожный вокзал",
@@ -33,6 +35,7 @@
   },
   {
     "id": "avtosadguri",
+    "concept": "bus-station",
     "text": "ავტოსადგური",
     "en": "Bus station",
     "ru": "Автостанция",
@@ -50,6 +53,7 @@
   },
   {
     "id": "tvitmprinavi",
+    "concept": "plane",
     "text": "თვითმფრინავი",
     "en": "Plane",
     "ru": "Самолёт",
@@ -66,6 +70,7 @@
   },
   {
     "id": "reisi",
+    "concept": "flight",
     "text": "რეისი",
     "en": "Flight",
     "ru": "Рейс",
@@ -82,6 +87,7 @@
   },
   {
     "id": "gaprena",
+    "concept": "departures",
     "text": "გაფრენა",
     "en": "Departures (airport)",
     "ru": "Вылет",
@@ -98,6 +104,7 @@
   },
   {
     "id": "chamoprena",
+    "concept": "arrivals",
     "text": "ჩამოფრენა",
     "en": "Arrivals (airport)",
     "ru": "Прилёт",
@@ -113,6 +120,7 @@
   },
   {
     "id": "sabagiro",
+    "concept": "cable-car",
     "text": "საბაგირო",
     "en": "Cable car",
     "ru": "Канатная дорога",
@@ -129,6 +137,7 @@
   },
   {
     "id": "mankana",
+    "concept": "car",
     "text": "მანქანა",
     "en": "Car",
     "ru": "Машина",
@@ -144,6 +153,7 @@
   },
   {
     "id": "velosipedi",
+    "concept": "bicycle",
     "text": "ველოსიპედი",
     "en": "Bicycle",
     "ru": "Велосипед",
@@ -160,6 +170,7 @@
   },
   {
     "id": "mdzgholi",
+    "concept": "driver",
     "text": "მძღოლი",
     "en": "Driver",
     "ru": "Водитель",
@@ -176,6 +187,7 @@
   },
   {
     "id": "mgzavri",
+    "concept": "passenger",
     "text": "მგზავრი",
     "en": "Passenger",
     "ru": "Пассажир",
@@ -192,6 +204,7 @@
   },
   {
     "id": "adgili",
+    "concept": "seat",
     "text": "ადგილი",
     "en": "Seat; place",
     "ru": "Место",
@@ -207,6 +220,7 @@
   },
   {
     "id": "bargi",
+    "concept": "luggage",
     "text": "ბარგი",
     "en": "Luggage",
     "ru": "Багаж",
@@ -222,6 +236,7 @@
   },
   {
     "id": "chemodani",
+    "concept": "suitcase",
     "text": "ჩემოდანი",
     "en": "Suitcase",
     "ru": "Чемодан",
@@ -238,6 +253,7 @@
   },
   {
     "id": "gza",
+    "concept": "road",
     "text": "გზა",
     "en": "Road; way",
     "ru": "Дорога; путь",
@@ -255,6 +271,7 @@
   },
   {
     "id": "mosakhvevi",
+    "concept": "turn",
     "text": "მოსახვევი",
     "en": "Turn, bend (in the road)",
     "ru": "Поворот",
@@ -272,6 +289,7 @@
   },
   {
     "id": "samgzavro-barati",
+    "concept": "travel-card",
     "text": "სამგზავრო ბარათი",
     "en": "Travel card",
     "ru": "Проездная карта",
@@ -288,6 +306,7 @@
   },
   {
     "id": "shevseba",
+    "concept": "top-up",
     "text": "შევსება",
     "en": "Top-up; filling in",
     "ru": "Пополнение; заполнение",
@@ -304,6 +323,7 @@
   },
   {
     "id": "taksis-gamodzakheba",
+    "concept": "calling-a-taxi",
     "text": "ტაქსის გამოძახება",
     "en": "Calling a taxi",
     "ru": "Вызов такси",

@@ -1,6 +1,7 @@
 [
   {
     "id": "pulis-gamotana-minda",
+    "concept": "i-want-to-withdraw-money",
     "text": "ფულის გამოტანა მინდა",
     "en": "I want to withdraw money",
     "ru": "Я хочу снять деньги",
@@ -36,6 +37,7 @@
   },
   {
     "id": "pulis-gadaritskhva-minda",
+    "concept": "i-want-to-transfer-money",
     "text": "ფულის გადარიცხვა მინდა",
     "en": "I want to transfer money",
     "ru": "Я хочу перевести деньги",
@@ -71,6 +73,7 @@
   },
   {
     "id": "chemi-barati-dablokilia",
+    "concept": "my-card-is-blocked",
     "text": "ჩემი ბარათი დაბლოკილია",
     "en": "My card is blocked",
     "ru": "Моя карта заблокирована",
@@ -106,6 +109,7 @@
   },
   {
     "id": "gadaritskhvit-sheidzleba",
+    "concept": "can-i-pay-by-transfer",
     "text": "გადარიცხვით შეიძლება?",
     "en": "Can I pay by transfer?",
     "ru": "Можно переводом?",
@@ -136,6 +140,7 @@
   },
   {
     "id": "nomeri-aighet",
+    "concept": "take-a-number",
     "text": "ნომერი აიღეთ",
     "en": "Take a number",
     "ru": "Возьмите номерок",
@@ -168,6 +173,7 @@
   },
   {
     "id": "pasporti-tu-sheidzleba",
+    "concept": "your-passport-please",
     "text": "პასპორტი, თუ შეიძლება",
     "en": "Your passport, please",
     "ru": "Паспорт, пожалуйста",
@@ -209,6 +215,7 @@
   },
   {
     "id": "ak-moatseret-kheli",
+    "concept": "sign-here",
     "text": "აქ მოაწერეთ ხელი",
     "en": "Sign here",
     "ru": "Подпишите здесь",

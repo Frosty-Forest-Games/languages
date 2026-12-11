@@ -1,6 +1,7 @@
 [
   {
     "id": "da-shen",
+    "concept": "and-you",
     "text": "და შენ?",
     "en": "And you? (informal)",
     "ru": "А ты?",
@@ -30,6 +31,7 @@
   },
   {
     "id": "da-tkven",
+    "concept": "and-you-polite",
     "text": "და თქვენ?",
     "en": "And you? (polite)",
     "ru": "А вы?",
@@ -59,6 +61,7 @@
   },
   {
     "id": "rusetidan-var",
+    "concept": "im-from-russia",
     "text": "რუსეთიდან ვარ",
     "en": "I’m from Russia",
     "ru": "Я из России",
@@ -89,6 +92,7 @@
   },
   {
     "id": "tbilisshi-vtskhovrob",
+    "concept": "i-live-in-tbilisi",
     "text": "თბილისში ვცხოვრობ",
     "en": "I live in Tbilisi",
     "ru": "Я живу в Тбилиси",
@@ -119,6 +123,7 @@
   },
   {
     "id": "ramdeni-khania-ak-khart",
+    "concept": "how-long-have-you-been-here",
     "text": "რამდენი ხანია აქ ხართ?",
     "en": "How long have you been here?",
     "ru": "Давно вы здесь?",
@@ -160,6 +165,7 @@
   },
   {
     "id": "erti-tselia-rats-ak-vtskhovrob",
+    "concept": "ive-lived-here-for-a-year",
     "text": "ერთი წელია, რაც აქ ვცხოვრობ",
     "en": "I’ve lived here for a year",
     "ru": "Я живу здесь уже год",
@@ -207,6 +213,7 @@
   },
   {
     "id": "kartuls-vstsavlob",
+    "concept": "im-learning-the-language",
     "text": "ქართულს ვსწავლობ",
     "en": "I’m learning Georgian",
     "ru": "Я учу грузинский",
@@ -236,6 +243,7 @@
   },
   {
     "id": "ver-gavige",
+    "concept": "i-didnt-catch-that",
     "text": "ვერ გავიგე",
     "en": "I didn’t catch that",
     "ru": "Я не понял(а)",
@@ -266,6 +274,7 @@
   },
   {
     "id": "chemtvisats-sasiamovnoa",
+    "concept": "nice-to-meet-you-too",
     "text": "ჩემთვისაც სასიამოვნოა",
     "en": "Nice to meet you too",
     "ru": "Мне тоже приятно",
@@ -296,6 +305,7 @@
   },
   {
     "id": "ra-amindia",
+    "concept": "whats-the-weather-like",
     "text": "რა ამინდია?",
     "en": "What’s the weather like?",
     "ru": "Какая погода?",
@@ -326,6 +336,7 @@
   },
   {
     "id": "kargi-amindia",
+    "concept": "the-weather-is-nice",
     "text": "კარგი ამინდია",
     "en": "The weather is nice",
     "ru": "Хорошая погода",
@@ -355,6 +366,7 @@
   },
   {
     "id": "tsvims",
+    "concept": "its-raining",
     "text": "წვიმს",
     "en": "It’s raining",
     "ru": "Идёт дождь",
@@ -379,6 +391,7 @@
   },
   {
     "id": "gilotsav",
+    "concept": "congratulations",
     "text": "გილოცავ!",
     "en": "Congratulations! (to a friend)",
     "ru": "Поздравляю!",
@@ -403,6 +416,7 @@
   },
   {
     "id": "gilotsavt",
+    "concept": "congratulations-polite",
     "text": "გილოცავთ!",
     "en": "Congratulations! (polite)",
     "ru": "Поздравляю вас!",
@@ -426,6 +440,7 @@
   },
   {
     "id": "gilotsav-dabadebis-dghes",
+    "concept": "happy-birthday",
     "text": "გილოცავ დაბადების დღეს!",
     "en": "Happy birthday!",
     "ru": "С днём рождения!",
@@ -472,6 +487,7 @@
   },
   {
     "id": "tsarmatebebi",
+    "concept": "good-luck",
     "text": "წარმატებები!",
     "en": "Good luck!",
     "ru": "Удачи!",
@@ -506,6 +522,7 @@
   },
   {
     "id": "male-gnakhav",
+    "concept": "see-you-soon",
     "text": "მალე გნახავ",
     "en": "See you soon",
     "ru": "Скоро увидимся",
@@ -535,6 +552,7 @@
   },
   {
     "id": "ojakhi-gqavt",
+    "concept": "do-you-have-a-family",
     "text": "ოჯახი გყავთ?",
     "en": "Do you have a family?",
     "ru": "У вас есть семья?",
@@ -565,6 +583,7 @@
   },
   {
     "id": "bavshvebi-gqavt",
+    "concept": "do-you-have-children",
     "text": "ბავშვები გყავთ?",
     "en": "Do you have children?",
     "ru": "У вас есть дети?",
@@ -594,6 +613,7 @@
   },
   {
     "id": "sad-mushaobt",
+    "concept": "where-do-you-work",
     "text": "სად მუშაობთ?",
     "en": "Where do you work?",
     "ru": "Где вы работаете?",
@@ -623,6 +643,7 @@
   },
   {
     "id": "sakartvelo-dzalian-momtsons",
+    "concept": "i-really-like-the-country",
     "text": "საქართველო ძალიან მომწონს",
     "en": "I really like Georgia",
     "ru": "Мне очень нравится Грузия",

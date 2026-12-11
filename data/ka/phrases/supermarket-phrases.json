@@ -1,6 +1,7 @@
 [
   {
     "id": "parki-gindat",
+    "concept": "do-you-want-a-bag",
     "text": "პარკი გინდათ?",
     "en": "Do you want a bag?",
     "ru": "Пакет нужен?",
@@ -49,6 +50,7 @@
   },
   {
     "id": "parki-ar-mchirdeba",
+    "concept": "i-dont-need-a-bag",
     "text": "პარკი არ მჭირდება",
     "en": "I don’t need a bag",
     "ru": "Пакет не нужен",
@@ -84,6 +86,7 @@
   },
   {
     "id": "baratit-tu-naghdit",
+    "concept": "card-or-cash",
     "text": "ბარათით თუ ნაღდით?",
     "en": "Card or cash?",
     "ru": "Картой или наличными?",
@@ -132,6 +135,7 @@
   },
   {
     "id": "baratit-tu-sheidzleba",
+    "concept": "by-card-please",
     "text": "ბარათით, თუ შეიძლება",
     "en": "By card, please",
     "ru": "Картой, пожалуйста",
@@ -161,6 +165,7 @@
   },
   {
     "id": "khurda-gakvt",
+    "concept": "do-you-have-small-change",
     "text": "ხურდა გაქვთ?",
     "en": "Do you have small change?",
     "ru": "Мелочь есть?",
@@ -203,6 +208,7 @@
   },
   {
     "id": "kvitari-ar-mchirdeba",
+    "concept": "i-dont-need-the-receipt",
     "text": "ქვითარი არ მჭირდება",
     "en": "I don’t need the receipt",
     "ru": "Чек не нужен",
@@ -238,6 +244,7 @@
   },
   {
     "id": "sad-aris-rdze",
+    "concept": "where-is-the-milk",
     "text": "სად არის რძე?",
     "en": "Where is the milk?",
     "ru": "Где молоко?",
@@ -273,6 +280,7 @@
   },
   {
     "id": "sad-aris-salaro",
+    "concept": "where-is-the-checkout",
     "text": "სად არის სალარო?",
     "en": "Where is the checkout?",
     "ru": "Где касса?",
@@ -309,6 +317,7 @@
   },
   {
     "id": "bonus-barati-gakvt",
+    "concept": "do-you-have-a-loyalty-card",
     "text": "ბონუს ბარათი გაქვთ?",
     "en": "Do you have a loyalty card?",
     "ru": "Есть бонусная карта?",
@@ -345,6 +354,7 @@
   },
   {
     "id": "erti-kilo-pomidori-tu-sheidzleba",
+    "concept": "a-kilo-of-tomatoes-please",
     "text": "ერთი კილო პომიდორი, თუ შეიძლება",
     "en": "A kilo of tomatoes, please",
     "ru": "Килограмм помидоров, пожалуйста",
@@ -387,6 +397,7 @@
   },
   {
     "id": "nakhevari-kilo-qveli-tu-sheidzleba",
+    "concept": "half-a-kilo-of-cheese-please",
     "text": "ნახევარი კილო ყველი, თუ შეიძლება",
     "en": "Half a kilo of cheese, please",
     "ru": "Полкило сыра, пожалуйста",
@@ -428,6 +439,7 @@
   },
   {
     "id": "atsonet-tu-sheidzleba",
+    "concept": "please-weigh-it",
     "text": "აწონეთ, თუ შეიძლება",
     "en": "Please weigh it",
     "ru": "Взвесьте, пожалуйста",
@@ -458,6 +470,7 @@
   },
   {
     "id": "es-akhalia",
+    "concept": "is-this-fresh",
     "text": "ეს ახალია?",
     "en": "Is this fresh?",
     "ru": "Это свежее?",

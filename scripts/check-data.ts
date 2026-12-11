@@ -127,6 +127,8 @@ let total = 0;
 let unverified = 0;
 /** 🔗 Sister languages: group → concept → language → where the card is. */
 const concepts = new Map<string, Map<string, Map<string, string>>>();
+/** language → concept → where the card is (one card per concept in a language). */
+const langConcepts = new Map<string, Map<string, string>>();
 
 for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSync(join(ROOT, d)).isDirectory())) {
   const config = JSON.parse(readFileSync(join(ROOT, lang, 'config.json'), 'utf8')) as {
@@ -227,15 +229,21 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
           if (c.concept !== undefined) {
             const concept = String(c.concept);
             if (!/^[a-z0-9][a-z0-9._-]*$/.test(concept)) warn(at, 'concept must be lowercase letters, digits, ".", "_" or "-"');
-            if (!config.sisters) warn(at, 'has a concept, but the config has no "sisters" group');
-            else if ('rule' in c || 'letter' in c) warn(at, 'only word and phrase cards can have a concept');
+            if ('rule' in c || 'letter' in c) warn(at, 'only word and phrase cards can have a concept');
             else {
-              const group = concepts.get(config.sisters) ?? new Map<string, Map<string, string>>();
-              concepts.set(config.sisters, group);
-              const langs = group.get(concept) ?? new Map<string, string>();
-              group.set(concept, langs);
-              if (langs.has(lang)) warn(at, `concept "${concept}" is already on ${langs.get(lang)} (one card per language)`);
-              else langs.set(lang, at);
+              // One card per concept in a language (concepts are shared ids: data/concepts.json, master plan §13).
+              const mine = langConcepts.get(lang) ?? new Map<string, string>();
+              langConcepts.set(lang, mine);
+              if (mine.has(concept)) warn(at, `concept "${concept}" is already on ${mine.get(concept)} (one card per language)`);
+              else mine.set(concept, at);
+              // Sister languages link their cards through it.
+              if (config.sisters) {
+                const group = concepts.get(config.sisters) ?? new Map<string, Map<string, string>>();
+                concepts.set(config.sisters, group);
+                const langs = group.get(concept) ?? new Map<string, string>();
+                group.set(concept, langs);
+                langs.set(lang, at);
+              }
             }
           }
           for (const e of ('letter' in c ? (c.examples as Record<string, unknown>[] | undefined) ?? [] : []))

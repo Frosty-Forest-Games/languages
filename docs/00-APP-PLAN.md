@@ -627,6 +627,17 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
   makes sure the drawing exists and has the part.
 - **`npm run check-data`** checks every data file (ids, categories, required fields, variants)
   and counts the unverified cards. Run it after adding content.
+- **Concept backbone** (decided in Dec 2026, `TASK-fill-all-languages.md` §2): every Georgian word,
+  verb and phrase card has a `concept` id. `npm run concepts` exports them to `data/concepts.json`
+  (id, type word / verb / phrase, English, Russian, categories, 👂 heard, and `local: "georgia"` for
+  the 61 Georgia-only items: supra, Georgian dishes, lari, TBC / BOG, marshrutka, Tbilisi metro
+  stations, Public Service Hall…). New ids follow the English meaning and reuse the Scandinavian id
+  when the meaning is the same (200 are shared); verbs are `to-…`, numbers `n21`. The Georgia-only
+  list is in `scripts/export-concepts.ts`. `npm run missing-concepts -- --lang de` lists what a
+  language lacks, by category; `-- --overview` compares every language. A concept counts as present
+  if a card has the id, or (until cards are linked) the same English meaning, which is a rough match.
+  New cards in every language get the matching `concept` id. check-data allows one card per concept
+  in a language; the sister-language check (§13) applies only to sister groups.
 
 ### Publishing and offline (decided in Phase 2)
 
@@ -681,8 +692,9 @@ These three languages are closely related, and a learner of one benefits from se
 - **Groups:** a language's config says `"sisters": "scandinavian"`; languages with the same group are
   sisters. A new group (e.g. `"iberian"` for Spanish and Portuguese) needs only this and the concepts.
 - **Concepts:** a word or phrase card has `"concept": "<id>"` (same id format as card ids). At most
-  one card per language has a concept, and every concept is on cards in at least two languages of
-  the group: check-data checks both. Reading cards have none (they are about each language's own
+  one card per language has a concept, and in a sister group every concept is on cards in at least
+  two languages of the group: check-data checks both. (Since Dec 2026 any language can have concepts:
+  they are the shared backbone, §11 "Concept backbone".) Reading cards have none (they are about each language's own
   sounds). Swedish, Norwegian and Danish share 252 concepts on 738 cards (234 are in all three):
   the cards were matched by meaning, and by hand where the English differs ("I don't speak
   Swedish / Norwegian / Danish" are one concept). Not linked: words with no counterpart

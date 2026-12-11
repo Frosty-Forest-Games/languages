@@ -1,6 +1,7 @@
 [
   {
     "id": "shuki-ar-aris",
+    "concept": "theres-no-electricity",
     "text": "შუქი არ არის",
     "en": "There's no electricity",
     "ru": "Света нет",
@@ -46,6 +47,7 @@
   },
   {
     "id": "tskheli-tsqali-ar-aris",
+    "concept": "theres-no-hot-water",
     "text": "ცხელი წყალი არ არის",
     "en": "There's no hot water",
     "ru": "Нет горячей воды",
@@ -81,6 +83,7 @@
   },
   {
     "id": "onkani-zhonavs",
+    "concept": "the-tap-is-leaking",
     "text": "ონკანი ჟონავს",
     "en": "The tap is leaking",
     "ru": "Кран течёт",
@@ -110,6 +113,7 @@
   },
   {
     "id": "gatboba-ar-mushaobs",
+    "concept": "the-heating-doesnt-work",
     "text": "გათბობა არ მუშაობს",
     "en": "The heating doesn't work",
     "ru": "Отопление не работает",
@@ -145,6 +149,7 @@
   },
   {
     "id": "matsivari-gapuchda",
+    "concept": "the-fridge-broke",
     "text": "მაცივარი გაფუჭდა",
     "en": "The fridge broke",
     "ru": "Холодильник сломался",
@@ -184,6 +189,7 @@
   },
   {
     "id": "santeknikosi-mchirdeba",
+    "concept": "i-need-a-plumber",
     "text": "სანტექნიკოსი მჭირდება",
     "en": "I need a plumber",
     "ru": "Мне нужен сантехник",
@@ -213,6 +219,7 @@
   },
   {
     "id": "gasaghebi-damekarga",
+    "concept": "ive-lost-my-key",
     "text": "გასაღები დამეკარგა",
     "en": "I've lost my key",
     "ru": "Я потерял(а) ключ",
@@ -243,6 +250,7 @@
   },
   {
     "id": "binas-vkiraob",
+    "concept": "im-renting-an-apartment",
     "text": "ბინას ვქირაობ",
     "en": "I'm renting an apartment",
     "ru": "Я снимаю квартиру",
@@ -272,6 +280,7 @@
   },
   {
     "id": "kira-ramdenia",
+    "concept": "how-much-is-the-rent",
     "text": "ქირა რამდენია?",
     "en": "How much is the rent?",
     "ru": "Сколько стоит аренда?",
@@ -301,6 +310,7 @@
   },
   {
     "id": "komunalurebi-shedis",
+    "concept": "are-utilities-included",
     "text": "კომუნალურები შედის?",
     "en": "Are utilities included?",
     "ru": "Коммуналка включена?",
@@ -330,6 +340,7 @@
   },
   {
     "id": "rodis-unda-gadavikhado",
+    "concept": "when-do-i-have-to-pay",
     "text": "როდის უნდა გადავიხადო?",
     "en": "When do I have to pay?",
     "ru": "Когда мне нужно заплатить?",
@@ -366,6 +377,7 @@
   },
   {
     "id": "sad-aris-bankomati",
+    "concept": "wheres-an-atm",
     "text": "სად არის ბანკომატი?",
     "en": "Where's an ATM?",
     "ru": "Где банкомат?",
@@ -401,6 +413,7 @@
   },
   {
     "id": "angarishis-gakhsna-minda",
+    "concept": "i-want-to-open-an-account",
     "text": "ანგარიშის გახსნა მინდა",
     "en": "I want to open an account",
     "ru": "Я хочу открыть счёт",
@@ -437,6 +450,7 @@
   },
   {
     "id": "dolaris-gadatsvla-minda",
+    "concept": "i-want-to-change-dollars",
     "text": "დოლარის გადაცვლა მინდა",
     "en": "I want to change dollars",
     "ru": "Я хочу поменять доллары",
@@ -472,6 +486,7 @@
   },
   {
     "id": "dghes-ra-kursia",
+    "concept": "whats-the-rate-today",
     "text": "დღეს რა კურსია?",
     "en": "What's the rate today?",
     "ru": "Какой сегодня курс?",
@@ -517,6 +532,7 @@
   },
   {
     "id": "sakomisio-ramdenia",
+    "concept": "how-much-is-the-commission",
     "text": "საკომისიო რამდენია?",
     "en": "How much is the commission?",
     "ru": "Сколько комиссия?",
@@ -546,6 +562,7 @@
   },
   {
     "id": "barati-davkarge",
+    "concept": "i-lost-my-card",
     "text": "ბარათი დავკარგე",
     "en": "I lost my card",
     "ru": "Я потерял(а) карту",
@@ -575,6 +592,7 @@
   },
   {
     "id": "bankomatma-barati-ar-damibruna",
+    "concept": "the-atm-didnt-give-my-card-back",
     "text": "ბანკომატმა ბარათი არ დამიბრუნა",
     "en": "The ATM didn't give my card back",
     "ru": "Банкомат не вернул карту",
@@ -617,6 +635,7 @@
   },
   {
     "id": "kvitari-tu-sheidzleba",
+    "concept": "a-receipt-please",
     "text": "ქვითარი, თუ შეიძლება",
     "en": "A receipt, please",
     "ru": "Чек, пожалуйста",
@@ -647,6 +666,7 @@
   },
   {
     "id": "ra-sabutebia-sachiro",
+    "concept": "what-documents-are-needed",
     "text": "რა საბუთებია საჭირო?",
     "en": "What documents are needed?",
     "ru": "Какие документы нужны?",
@@ -682,6 +702,7 @@
   },
   {
     "id": "binadrobis-nebartva-minda",
+    "concept": "i-want-a-residence-permit",
     "text": "ბინადრობის ნებართვა მინდა",
     "en": "I want a residence permit",
     "ru": "Мне нужен вид на жительство",
@@ -727,6 +748,7 @@
   },
   {
     "id": "javshani-makvs",
+    "concept": "i-have-an-appointment",
     "text": "ჯავშანი მაქვს",
     "en": "I have an appointment",
     "ru": "У меня запись",
@@ -756,6 +778,7 @@
   },
   {
     "id": "chemi-rigia",
+    "concept": "is-it-my-turn",
     "text": "ჩემი რიგია?",
     "en": "Is it my turn?",
     "ru": "Моя очередь?",
@@ -786,6 +809,7 @@
   },
   {
     "id": "sad-movatsero-kheli",
+    "concept": "where-do-i-sign",
     "text": "სად მოვაწერო ხელი?",
     "en": "Where do I sign?",
     "ru": "Где расписаться?",
@@ -823,6 +847,7 @@
   },
   {
     "id": "asli-mchirdeba",
+    "concept": "i-need-a-copy",
     "text": "ასლი მჭირდება",
     "en": "I need a copy",
     "ru": "Мне нужна копия",
@@ -852,6 +877,7 @@
   },
   {
     "id": "ramdeni-khani-schirdeba",
+    "concept": "how-long-does-it-take",
     "text": "რამდენი ხანი სჭირდება?",
     "en": "How long does it take?",
     "ru": "Сколько времени это займёт?",
@@ -887,6 +913,7 @@
   },
   {
     "id": "rodis-ikneba-mzad",
+    "concept": "when-will-it-be-ready",
     "text": "როდის იქნება მზად?",
     "en": "When will it be ready?",
     "ru": "Когда будет готово?",
@@ -922,6 +949,7 @@
   },
   {
     "id": "targmani-notariulad-unda-damotsmdes",
+    "concept": "does-the-translation-have-to-be-notarized",
     "text": "თარგმანი ნოტარიულად უნდა დამოწმდეს?",
     "en": "Does the translation have to be notarized?",
     "ru": "Перевод нужно заверить у нотариуса?",
@@ -963,6 +991,7 @@
   },
   {
     "id": "kartulad-tsera-ar-vitsi",
+    "concept": "i-cant-write-in-the-language",
     "text": "ქართულად წერა არ ვიცი",
     "en": "I can't write in Georgian",
     "ru": "Я не умею писать по-грузински",
@@ -999,6 +1028,7 @@
   },
   {
     "id": "anketis-shevsebashi-damekhmaret",
+    "concept": "please-help-me-fill-in-the-form",
     "text": "ანკეტის შევსებაში დამეხმარეთ",
     "en": "Please help me fill in the form",
     "ru": "Помогите заполнить анкету",

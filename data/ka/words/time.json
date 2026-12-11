@@ -1,6 +1,7 @@
 [
   {
     "id": "dghes",
+    "concept": "today",
     "text": "დღეს",
     "en": "Today",
     "ru": "Сегодня",
@@ -16,6 +17,7 @@
   },
   {
     "id": "khval",
+    "concept": "tomorrow",
     "text": "ხვალ",
     "en": "Tomorrow",
     "ru": "Завтра",
@@ -31,6 +33,7 @@
   },
   {
     "id": "gushin",
+    "concept": "yesterday",
     "text": "გუშინ",
     "en": "Yesterday",
     "ru": "вчера",
@@ -46,6 +49,7 @@
   },
   {
     "id": "zeg",
+    "concept": "the-day-after-tomorrow",
     "text": "ზეგ",
     "en": "The day after tomorrow",
     "ru": "послезавтра",
@@ -60,6 +64,7 @@
   },
   {
     "id": "gushintsin",
+    "concept": "the-day-before-yesterday",
     "text": "გუშინწინ",
     "en": "The day before yesterday",
     "ru": "позавчера",
@@ -76,6 +81,7 @@
   },
   {
     "id": "dghe",
+    "concept": "day",
     "text": "დღე",
     "en": "Day",
     "ru": "день",
@@ -91,6 +97,7 @@
   },
   {
     "id": "dila",
+    "concept": "morning",
     "text": "დილა",
     "en": "Morning",
     "ru": "утро",
@@ -106,6 +113,7 @@
   },
   {
     "id": "dilit",
+    "concept": "in-the-morning",
     "text": "დილით",
     "en": "In the morning",
     "ru": "утром",
@@ -121,6 +129,7 @@
   },
   {
     "id": "saghamo",
+    "concept": "evening",
     "text": "საღამო",
     "en": "Evening",
     "ru": "вечер",
@@ -137,6 +146,7 @@
   },
   {
     "id": "saghamos",
+    "concept": "in-the-evening",
     "text": "საღამოს",
     "en": "In the evening",
     "ru": "вечером",
@@ -152,6 +162,7 @@
   },
   {
     "id": "ghame",
+    "concept": "night",
     "text": "ღამე",
     "en": "Night",
     "ru": "ночь",
@@ -168,6 +179,7 @@
   },
   {
     "id": "ghamit",
+    "concept": "at-night",
     "text": "ღამით",
     "en": "At night",
     "ru": "ночью",
@@ -183,6 +195,7 @@
   },
   {
     "id": "shuadghe",
+    "concept": "noon",
     "text": "შუადღე",
     "en": "Noon, midday",
     "ru": "полдень",
@@ -200,6 +213,7 @@
   },
   {
     "id": "shuaghame",
+    "concept": "midnight",
     "text": "შუაღამე",
     "en": "Midnight",
     "ru": "полночь",
@@ -216,6 +230,7 @@
   },
   {
     "id": "kvira-week",
+    "concept": "week",
     "text": "კვირა",
     "en": "Week",
     "ru": "неделя",
@@ -232,6 +247,7 @@
   },
   {
     "id": "shabat-kvira",
+    "concept": "the-weekend",
     "text": "შაბათ-კვირა",
     "en": "The weekend",
     "ru": "выходные",
@@ -248,6 +264,7 @@
   },
   {
     "id": "tve",
+    "concept": "month",
     "text": "თვე",
     "en": "Month",
     "ru": "месяц",
@@ -262,6 +279,7 @@
   },
   {
     "id": "tseli",
+    "concept": "year",
     "text": "წელი",
     "en": "Year",
     "ru": "год",
@@ -279,6 +297,7 @@
   },
   {
     "id": "saati",
+    "concept": "hour",
     "text": "საათი",
     "en": "Hour; clock, watch",
     "ru": "час; часы",
@@ -296,6 +315,7 @@
   },
   {
     "id": "tsuti",
+    "concept": "minute",
     "text": "წუთი",
     "en": "Minute",
     "ru": "минута",
@@ -313,6 +333,7 @@
   },
   {
     "id": "tsami",
+    "concept": "second",
     "text": "წამი",
     "en": "Second",
     "ru": "секунда",
@@ -329,6 +350,7 @@
   },
   {
     "id": "dro",
+    "concept": "time",
     "text": "დრო",
     "en": "Time",
     "ru": "время",
@@ -344,6 +366,7 @@
   },
   {
     "id": "akhlave",
+    "concept": "right-now",
     "text": "ახლავე",
     "en": "Right now",
     "ru": "сейчас же, прямо сейчас",
@@ -360,6 +383,7 @@
   },
   {
     "id": "adre",
+    "concept": "early",
     "text": "ადრე",
     "en": "Early; before",
     "ru": "рано; раньше",
@@ -377,6 +401,7 @@
   },
   {
     "id": "gvian",
+    "concept": "late",
     "text": "გვიან",
     "en": "Late",
     "ru": "поздно",
@@ -394,6 +419,7 @@
   },
   {
     "id": "male",
+    "concept": "soon",
     "text": "მალე",
     "en": "Soon",
     "ru": "скоро",
@@ -409,6 +435,7 @@
   },
   {
     "id": "ukve",
+    "concept": "already",
     "text": "უკვე",
     "en": "Already",
     "ru": "уже",
@@ -425,6 +452,7 @@
   },
   {
     "id": "jer",
+    "concept": "yet",
     "text": "ჯერ",
     "en": "Yet; first",
     "ru": "ещё; сначала",
@@ -440,6 +468,7 @@
   },
   {
     "id": "qoveldghe",
+    "concept": "every-day",
     "text": "ყოველდღე",
     "en": "Every day",
     "ru": "каждый день",
@@ -456,6 +485,7 @@
   },
   {
     "id": "qoveltvis",
+    "concept": "always",
     "text": "ყოველთვის",
     "en": "Always",
     "ru": "всегда",
@@ -471,6 +501,7 @@
   },
   {
     "id": "khandakhan",
+    "concept": "sometimes",
     "text": "ხანდახან",
     "en": "Sometimes",
     "ru": "иногда",
@@ -486,6 +517,7 @@
   },
   {
     "id": "arasdros",
+    "concept": "never",
     "text": "არასდროს",
     "en": "Never",
     "ru": "никогда",
@@ -501,6 +533,7 @@
   },
   {
     "id": "nakhevari",
+    "concept": "half",
     "text": "ნახევარი",
     "en": "Half",
     "ru": "половина",
@@ -517,6 +550,7 @@
   },
   {
     "id": "ritskhvi",
+    "concept": "date",
     "text": "რიცხვი",
     "en": "Date (day of the month); number",
     "ru": "число",
@@ -533,6 +567,7 @@
   },
   {
     "id": "tarighi",
+    "concept": "date-full-date-e-g-on-a-form",
     "text": "თარიღი",
     "en": "Date (full date, e.g. on a form)",
     "ru": "дата",
@@ -548,6 +583,7 @@
   },
   {
     "id": "saukune",
+    "concept": "century",
     "text": "საუკუნე",
     "en": "Century",
     "ru": "век",
@@ -564,6 +600,7 @@
   },
   {
     "id": "dabadebis-dghe",
+    "concept": "birthday",
     "text": "დაბადების დღე",
     "en": "Birthday",
     "ru": "день рождения",
@@ -580,6 +617,7 @@
   },
   {
     "id": "dghesastsauli",
+    "concept": "holiday",
     "text": "დღესასწაული",
     "en": "Holiday, feast day",
     "ru": "праздник",

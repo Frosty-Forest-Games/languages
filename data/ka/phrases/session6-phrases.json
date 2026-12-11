@@ -1,6 +1,7 @@
 [
   {
     "id": "mkholod-vatvaliereb",
+    "concept": "im-just-looking",
     "text": "მხოლოდ ვათვალიერებ",
     "en": "I’m just looking",
     "ru": "Я просто смотрю",
@@ -30,6 +31,7 @@
   },
   {
     "id": "sheidzleba-movizomo",
+    "concept": "can-i-try-it-on",
     "text": "შეიძლება მოვიზომო?",
     "en": "Can I try it on?",
     "ru": "Можно примерить?",
@@ -59,6 +61,7 @@
   },
   {
     "id": "sad-aris-gasakhdeli",
+    "concept": "where-is-the-fitting-room",
     "text": "სად არის გასახდელი?",
     "en": "Where is the fitting room?",
     "ru": "Где примерочная?",
@@ -94,6 +97,7 @@
   },
   {
     "id": "es-ra-zomaa",
+    "concept": "what-size-is-this",
     "text": "ეს რა ზომაა?",
     "en": "What size is this?",
     "ru": "Какой это размер?",
@@ -129,6 +133,7 @@
   },
   {
     "id": "upro-didi-gakvt",
+    "concept": "do-you-have-a-bigger-one",
     "text": "უფრო დიდი გაქვთ?",
     "en": "Do you have a bigger one?",
     "ru": "Есть побольше?",
@@ -164,6 +169,7 @@
   },
   {
     "id": "upro-patara-gakvt",
+    "concept": "do-you-have-a-smaller-one",
     "text": "უფრო პატარა გაქვთ?",
     "en": "Do you have a smaller one?",
     "ru": "Есть поменьше?",
@@ -199,6 +205,7 @@
   },
   {
     "id": "es-mometsit-tu-sheidzleba",
+    "concept": "give-me-this-one-please",
     "text": "ეს მომეცით, თუ შეიძლება",
     "en": "Give me this one, please",
     "ru": "Дайте вот это, пожалуйста",
@@ -235,6 +242,7 @@
   },
   {
     "id": "dabruneba-sheidzleba",
+    "concept": "can-i-return-it",
     "text": "დაბრუნება შეიძლება?",
     "en": "Can I return it?",
     "ru": "Можно вернуть?",
@@ -264,6 +272,7 @@
   },
   {
     "id": "tsotas-damiklebt",
+    "concept": "can-you-knock-a-bit-off",
     "text": "ცოტას დამიკლებთ?",
     "en": "Can you knock a bit off?",
     "ru": "Немного уступите?",
@@ -305,6 +314,7 @@
   },
   {
     "id": "es-avtobusi-tsentrshi-midis",
+    "concept": "does-this-bus-go-to-the-centre",
     "text": "ეს ავტობუსი ცენტრში მიდის?",
     "en": "Does this bus go to the centre?",
     "ru": "Этот автобус идёт в центр?",
@@ -346,6 +356,7 @@
   },
   {
     "id": "ra-ghirs-aeroportamde",
+    "concept": "how-much-to-the-airport",
     "text": "რა ღირს აეროპორტამდე?",
     "en": "How much to the airport?",
     "ru": "Сколько до аэропорта?",
@@ -382,6 +393,7 @@
   },
   {
     "id": "ramden-khanshi-mivalt",
+    "concept": "how-long-until-we-get-there",
     "text": "რამდენ ხანში მივალთ?",
     "en": "How long until we get there?",
     "ru": "Через сколько доедем?",
@@ -417,6 +429,7 @@
   },
   {
     "id": "marjvniv-moukhviet",
+    "concept": "turn-right",
     "text": "მარჯვნივ მოუხვიეთ",
     "en": "Turn right",
     "ru": "Поверните направо",
@@ -446,6 +459,7 @@
   },
   {
     "id": "martskhniv-moukhviet",
+    "concept": "turn-left",
     "text": "მარცხნივ მოუხვიეთ",
     "en": "Turn left",
     "ru": "Поверните налево",
@@ -475,6 +489,7 @@
   },
   {
     "id": "pirdapir-iaret",
+    "concept": "go-straight-on",
     "text": "პირდაპირ იარეთ",
     "en": "Go straight on",
     "ru": "Езжайте прямо",
@@ -504,6 +519,7 @@
   },
   {
     "id": "shemdeg-gacherebaze-gamicheret",
+    "concept": "stop-at-the-next-stop-please",
     "text": "შემდეგ გაჩერებაზე გამიჩერეთ",
     "en": "Stop at the next stop, please",
     "ru": "На следующей остановке остановите",
@@ -550,6 +566,7 @@
   },
   {
     "id": "erti-bileti-batumamde-tu-sheidzleba",
+    "concept": "one-ticket-to-please",
     "text": "ერთი ბილეთი ბათუმამდე, თუ შეიძლება",
     "en": "One ticket to Batumi, please",
     "ru": "Один билет до Батуми, пожалуйста",
@@ -591,6 +608,7 @@
   },
   {
     "id": "ak-mtkiva",
+    "concept": "it-hurts-here",
     "text": "აქ მტკივა",
     "en": "It hurts here",
     "ru": "Здесь болит",
@@ -620,6 +638,7 @@
   },
   {
     "id": "tavi-mtkiva",
+    "concept": "i-have-a-headache",
     "text": "თავი მტკივა",
     "en": "I have a headache",
     "ru": "У меня болит голова",
@@ -649,6 +668,7 @@
   },
   {
     "id": "mutseli-mtkiva",
+    "concept": "i-have-a-stomach-ache",
     "text": "მუცელი მტკივა",
     "en": "I have a stomach ache",
     "ru": "У меня болит живот",
@@ -678,6 +698,7 @@
   },
   {
     "id": "qeli-mtkiva",
+    "concept": "i-have-a-sore-throat",
     "text": "ყელი მტკივა",
     "en": "I have a sore throat",
     "ru": "У меня болит горло",
@@ -707,6 +728,7 @@
   },
   {
     "id": "sitskhe-makvs",
+    "concept": "i-have-a-fever",
     "text": "სიცხე მაქვს",
     "en": "I have a fever",
     "ru": "У меня температура",
@@ -736,6 +758,7 @@
   },
   {
     "id": "alergia-makvs",
+    "concept": "i-have-an-allergy",
     "text": "ალერგია მაქვს",
     "en": "I have an allergy",
     "ru": "У меня аллергия",
@@ -765,6 +788,7 @@
   },
   {
     "id": "tkivilgamaquchebeli-gakvt",
+    "concept": "do-you-have-a-painkiller",
     "text": "ტკივილგამაყუჩებელი გაქვთ?",
     "en": "Do you have a painkiller?",
     "ru": "Есть обезболивающее?",
@@ -794,6 +818,7 @@
   },
   {
     "id": "retsepti-sachiroa",
+    "concept": "do-i-need-a-prescription",
     "text": "რეცეპტი საჭიროა?",
     "en": "Do I need a prescription?",
     "ru": "Нужен рецепт?",
@@ -823,6 +848,7 @@
   },
   {
     "id": "dgheshi-ramdenjer",
+    "concept": "how-many-times-a-day",
     "text": "დღეში რამდენჯერ?",
     "en": "How many times a day?",
     "ru": "Сколько раз в день?",
@@ -852,6 +878,7 @@
   },
   {
     "id": "uket-var",
+    "concept": "i-feel-better",
     "text": "უკეთ ვარ",
     "en": "I feel better",
     "ru": "Мне лучше",
@@ -881,6 +908,7 @@
   },
   {
     "id": "dazghveva-makvs",
+    "concept": "i-have-insurance",
     "text": "დაზღვევა მაქვს",
     "en": "I have insurance",
     "ru": "У меня есть страховка",
@@ -910,6 +938,7 @@
   },
   {
     "id": "ekimi-mchirdeba",
+    "concept": "i-need-a-doctor",
     "text": "ექიმი მჭირდება",
     "en": "I need a doctor",
     "ru": "Мне нужен врач",
@@ -940,6 +969,7 @@
   },
   {
     "id": "sad-aris-saavadmqopo",
+    "concept": "where-is-the-hospital",
     "text": "სად არის საავადმყოფო?",
     "en": "Where is the hospital?",
     "ru": "Где больница?",
@@ -976,6 +1006,7 @@
   },
   {
     "id": "gamoidzakhet-sastsrapo",
+    "concept": "call-an-ambulance",
     "text": "გამოიძახეთ სასწრაფო!",
     "en": "Call an ambulance!",
     "ru": "Вызовите скорую!",
@@ -1005,6 +1036,7 @@
   },
   {
     "id": "teleponi-mompares",
+    "concept": "my-phone-was-stolen",
     "text": "ტელეფონი მომპარეს",
     "en": "My phone was stolen",
     "ru": "У меня украли телефон",
@@ -1034,6 +1066,7 @@
   },
   {
     "id": "chanta-davkarge",
+    "concept": "i-lost-my-bag",
     "text": "ჩანთა დავკარგე",
     "en": "I lost my bag",
     "ru": "Я потерял(а) сумку",
@@ -1063,6 +1096,7 @@
   },
   {
     "id": "avaria-mokhda",
+    "concept": "theres-been-an-accident",
     "text": "ავარია მოხდა",
     "en": "There’s been an accident",
     "ru": "Произошла авария",
@@ -1092,6 +1126,7 @@
   },
   {
     "id": "stumari-ghvtisaa",
+    "concept": "a-guest-is-a-gift-from-god",
     "text": "სტუმარი ღვთისაა",
     "en": "A guest is a gift from God",
     "ru": "Гость — от Бога",
@@ -1122,6 +1157,7 @@
   },
   {
     "id": "kriste-aghsdga",
+    "concept": "christ-is-risen",
     "text": "ქრისტე აღსდგა!",
     "en": "Christ is risen!",
     "ru": "Христос воскресе!",
@@ -1152,6 +1188,7 @@
   },
   {
     "id": "cheshmaritad-aghsdga",
+    "concept": "he-is-risen-indeed",
     "text": "ჭეშმარიტად აღსდგა!",
     "en": "He is risen indeed!",
     "ru": "Воистину воскресе!",
@@ -1181,6 +1218,7 @@
   },
   {
     "id": "gilotsav-shobas",
+    "concept": "merry-christmas",
     "text": "გილოცავ შობას!",
     "en": "Merry Christmas!",
     "ru": "С Рождеством!",
@@ -1210,6 +1248,7 @@
   },
   {
     "id": "gilotsav-akhal-tsels",
+    "concept": "happy-new-year",
     "text": "გილოცავ ახალ წელს!",
     "en": "Happy New Year!",
     "ru": "С Новым годом!",

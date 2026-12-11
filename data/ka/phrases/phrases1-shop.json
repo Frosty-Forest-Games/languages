@@ -1,6 +1,7 @@
 [
   {
     "id": "puri-gakvt",
+    "concept": "do-you-have-bread",
     "text": "პური გაქვთ?",
     "en": "Do you have bread?",
     "ru": "У вас есть хлеб?",
@@ -32,6 +33,7 @@
   },
   {
     "id": "kilo-ra-ghirs",
+    "concept": "how-much-is-a-kilo",
     "text": "კილო რა ღირს?",
     "en": "How much is a kilo?",
     "ru": "Сколько стоит килограмм?",
@@ -78,6 +80,7 @@
   },
   {
     "id": "is-mometsit-tu-sheidzleba",
+    "concept": "that-one-please",
     "text": "ის მომეცით, თუ შეიძლება",
     "en": "That one, please",
     "ru": "Дайте вон то, пожалуйста",
@@ -115,6 +118,7 @@
   },
   {
     "id": "tsota-meti-tu-sheidzleba",
+    "concept": "a-bit-more-please",
     "text": "ცოტა მეტი, თუ შეიძლება",
     "en": "A bit more, please",
     "ru": "Чуть больше, пожалуйста",
@@ -151,6 +155,7 @@
   },
   {
     "id": "tsota-naklebi-tu-sheidzleba",
+    "concept": "a-bit-less-please",
     "text": "ცოტა ნაკლები, თუ შეიძლება",
     "en": "A bit less, please",
     "ru": "Чуть меньше, пожалуйста",
@@ -186,6 +191,7 @@
   },
   {
     "id": "sul-es-aris",
+    "concept": "thats-all",
     "text": "სულ ეს არის",
     "en": "That’s all",
     "ru": "Это всё",
@@ -232,6 +238,7 @@
   },
   {
     "id": "amas-avigheb",
+    "concept": "ill-take-this",
     "text": "ამას ავიღებ",
     "en": "I’ll take this",
     "ru": "Я возьму это",
@@ -273,6 +280,7 @@
   },
   {
     "id": "parki-gakvt",
+    "concept": "do-you-have-a-bag",
     "text": "პარკი გაქვთ?",
     "en": "Do you have a bag?",
     "ru": "У вас есть пакет?",
@@ -302,6 +310,7 @@
   },
   {
     "id": "kidev-rame-gnebavt",
+    "concept": "anything-else",
     "text": "კიდევ რამე გნებავთ?",
     "en": "Anything else?",
     "ru": "Что-нибудь ещё?",
@@ -350,6 +359,7 @@
   },
   {
     "id": "cheki-gindat",
+    "concept": "do-you-want-the-receipt",
     "text": "ჩეკი გინდათ?",
     "en": "Do you want the receipt?",
     "ru": "Чек нужен?",
@@ -382,6 +392,7 @@
   },
   {
     "id": "romeli-bankis-baratia",
+    "concept": "which-bank-is-your-card-from",
     "text": "რომელი ბანკის ბარათია?",
     "en": "Which bank is your card from?",
     "ru": "Карта какого банка?",
@@ -431,6 +442,7 @@
   },
   {
     "id": "sakartvelos-bankis",
+    "concept": "bank-of-georgia",
     "text": "საქართველოს ბანკის",
     "en": "Bank of Georgia (card)",
     "ru": "Банка Грузии",
@@ -473,6 +485,7 @@
   },
   {
     "id": "tibisis",
+    "concept": "tbc",
     "text": "თიბისის",
     "en": "TBC (card)",
     "ru": "TBC",
@@ -509,6 +522,7 @@
   },
   {
     "id": "utskhouri-baratia",
+    "concept": "its-a-foreign-card",
     "text": "უცხოური ბარათია",
     "en": "It’s a foreign card",
     "ru": "Это иностранная карта",

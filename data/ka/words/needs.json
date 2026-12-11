@@ -1,6 +1,7 @@
 [
   {
     "id": "minda",
+    "concept": "minda",
     "type": "verb",
     "text": "მინდა",
     "noun": {
@@ -176,6 +177,7 @@
   },
   {
     "id": "mchirdeba",
+    "concept": "mchirdeba",
     "type": "verb",
     "text": "მჭირდება",
     "noun": {
@@ -351,6 +353,7 @@
   },
   {
     "id": "makvs",
+    "concept": "makvs",
     "type": "verb",
     "text": "მაქვს",
     "noun": {
@@ -526,6 +529,7 @@
   },
   {
     "id": "mesmis",
+    "concept": "mesmis",
     "type": "verb",
     "text": "მესმის",
     "noun": {
@@ -700,6 +704,7 @@
   },
   {
     "id": "sheidzleba",
+    "concept": "may-i",
     "text": "შეიძლება",
     "en": "May I? (It is possible)",
     "ru": "Можно?",
@@ -720,6 +725,7 @@
   },
   {
     "id": "puli",
+    "concept": "money",
     "text": "ფული",
     "en": "Money",
     "ru": "Деньги",
@@ -741,6 +747,7 @@
   },
   {
     "id": "barati",
+    "concept": "card",
     "text": "ბარათი",
     "en": "Card (bank card)",
     "ru": "Карта (банковская)",
@@ -763,6 +770,7 @@
   },
   {
     "id": "naghdi-puli",
+    "concept": "cash",
     "text": "ნაღდი ფული",
     "en": "Cash",
     "ru": "Наличные",
@@ -784,6 +792,7 @@
   },
   {
     "id": "angarishi",
+    "concept": "the-bill",
     "text": "ანგარიში",
     "en": "The bill; bank account",
     "ru": "Счёт (в ресторане и в банке)",
@@ -805,6 +814,7 @@
   },
   {
     "id": "mishvelet",
+    "concept": "help",
     "text": "მიშველეთ!",
     "en": "Help!",
     "ru": "Помогите!",
@@ -825,6 +835,7 @@
   },
   {
     "id": "damekhmaret",
+    "concept": "help-me",
     "text": "დამეხმარეთ",
     "en": "Help me (polite)",
     "ru": "Помогите мне",
@@ -845,6 +856,7 @@
   },
   {
     "id": "ekimi",
+    "concept": "doctor-health",
     "text": "ექიმი",
     "en": "Doctor",
     "ru": "Врач",
@@ -864,6 +876,7 @@
   },
   {
     "id": "mometsit",
+    "concept": "give-me",
     "text": "მომეცით",
     "en": "Give me (polite)",
     "ru": "Дайте мне",
@@ -884,6 +897,7 @@
   },
   {
     "id": "vitsi",
+    "concept": "vitsi",
     "type": "verb",
     "text": "ვიცი",
     "noun": {
@@ -1059,6 +1073,7 @@
   },
   {
     "id": "vlaparakob",
+    "concept": "vlaparakob",
     "type": "verb",
     "text": "ვლაპარაკობ",
     "noun": {
@@ -1232,6 +1247,7 @@
   },
   {
     "id": "shemidzlia",
+    "concept": "shemidzlia",
     "type": "verb",
     "text": "შემიძლია",
     "noun": {
@@ -1405,6 +1421,7 @@
   },
   {
     "id": "gadavikhdi",
+    "concept": "gadavikhdi",
     "type": "verb",
     "text": "ვიხდი",
     "noun": {
@@ -1578,6 +1595,7 @@
   },
   {
     "id": "moitsadet",
+    "concept": "wait",
     "text": "მოიცადეთ",
     "en": "Wait (polite)",
     "ru": "Подождите",
@@ -1597,6 +1615,7 @@
   },
   {
     "id": "lari",
+    "concept": "lari",
     "text": "ლარი",
     "en": "Lari (Georgian money)",
     "ru": "Лари",
@@ -1618,6 +1637,7 @@
   },
   {
     "id": "pasi",
+    "concept": "price",
     "text": "ფასი",
     "en": "Price",
     "ru": "Цена",
@@ -1638,6 +1658,7 @@
   },
   {
     "id": "taksi",
+    "concept": "taxi",
     "text": "ტაქსი",
     "en": "Taxi",
     "ru": "Такси",
@@ -1658,6 +1679,7 @@
   },
   {
     "id": "bileti",
+    "concept": "ticket",
     "text": "ბილეთი",
     "en": "Ticket",
     "ru": "Билет",
@@ -1678,6 +1700,7 @@
   },
   {
     "id": "mshia",
+    "concept": "im-hungry",
     "text": "მშია",
     "en": "I'm hungry",
     "ru": "Я голоден",
@@ -1697,6 +1720,7 @@
   },
   {
     "id": "mtsquria",
+    "concept": "im-thirsty",
     "text": "მწყურია",
     "en": "I'm thirsty",
     "ru": "Я хочу пить",
@@ -1716,6 +1740,7 @@
   },
   {
     "id": "sachmeli",
+    "concept": "food",
     "text": "საჭმელი",
     "en": "Food",
     "ru": "Еда",

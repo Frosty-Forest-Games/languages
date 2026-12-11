@@ -1,6 +1,7 @@
 [
   {
     "id": "salatebi",
+    "concept": "salads",
     "text": "სალათები",
     "en": "Salads (menu section)",
     "ru": "Салаты (раздел меню)",
@@ -17,6 +18,7 @@
   },
   {
     "id": "tsivi-kerdzebi",
+    "concept": "cold-dishes",
     "text": "ცივი კერძები",
     "en": "Cold dishes (menu section)",
     "ru": "Холодные блюда",
@@ -33,6 +35,7 @@
   },
   {
     "id": "tskheli-kerdzebi",
+    "concept": "hot-dishes",
     "text": "ცხელი კერძები",
     "en": "Hot dishes (menu section)",
     "ru": "Горячие блюда",
@@ -49,6 +52,7 @@
   },
   {
     "id": "supebi",
+    "concept": "soups",
     "text": "სუპები",
     "en": "Soups (menu section)",
     "ru": "Супы",
@@ -65,6 +69,7 @@
   },
   {
     "id": "tsomeuli",
+    "concept": "baked-goods",
     "text": "ცომეული",
     "en": "Baked goods (menu section)",
     "ru": "Выпечка",
@@ -81,6 +86,7 @@
   },
   {
     "id": "garniri",
+    "concept": "side-dish",
     "text": "გარნირი",
     "en": "Side dish",
     "ru": "Гарнир",
@@ -97,6 +103,7 @@
   },
   {
     "id": "sasmelebi",
+    "concept": "drinks",
     "text": "სასმელები",
     "en": "Drinks (menu section)",
     "ru": "Напитки",
@@ -113,6 +120,7 @@
   },
   {
     "id": "desertebi",
+    "concept": "desserts",
     "text": "დესერტები",
     "en": "Desserts (menu section)",
     "ru": "Десерты",
@@ -129,6 +137,7 @@
   },
   {
     "id": "imeruli-khachapuri",
+    "concept": "imeruli-khachapuri",
     "text": "იმერული ხაჭაპური",
     "en": "Imeruli khachapuri (round, cheese inside)",
     "ru": "Имерули (круглый, сыр внутри)",
@@ -146,6 +155,7 @@
   },
   {
     "id": "megruli-khachapuri",
+    "concept": "megruli-khachapuri",
     "text": "მეგრული ხაჭაპური",
     "en": "Megruli khachapuri (cheese inside and on top)",
     "ru": "Мегрули (сыр и внутри, и сверху)",
@@ -163,6 +173,7 @@
   },
   {
     "id": "acharuli-khachapuri",
+    "concept": "adjaruli-khachapuri",
     "text": "აჭარული ხაჭაპური",
     "en": "Adjaruli khachapuri (boat with egg and butter)",
     "ru": "Аджарский хачапури (лодочка с яйцом)",
@@ -180,6 +191,7 @@
   },
   {
     "id": "penovani-khachapuri",
+    "concept": "penovani-khachapuri",
     "text": "ფენოვანი ხაჭაპური",
     "en": "Penovani khachapuri (flaky pastry)",
     "ru": "Пеновани (слоёный)",
@@ -197,6 +209,7 @@
   },
   {
     "id": "kubdari",
+    "concept": "kubdari",
     "text": "კუბდარი",
     "en": "Kubdari (Svan meat pie)",
     "ru": "Кубдари (сванский пирог с мясом)",
@@ -213,6 +226,7 @@
   },
   {
     "id": "kharcho",
+    "concept": "kharcho",
     "text": "ხარჩო",
     "en": "Kharcho (beef soup with walnuts)",
     "ru": "Харчо",
@@ -229,6 +243,7 @@
   },
   {
     "id": "chikhirtma",
+    "concept": "chikhirtma",
     "text": "ჩიხირთმა",
     "en": "Chikhirtma (chicken soup with egg)",
     "ru": "Чихиртма (куриный суп с яйцом)",
@@ -245,6 +260,7 @@
   },
   {
     "id": "ojakhuri",
+    "concept": "ojakhuri",
     "text": "ოჯახური",
     "en": "Ojakhuri (fried meat and potatoes)",
     "ru": "Оджахури (жареное мясо с картошкой)",
@@ -262,6 +278,7 @@
   },
   {
     "id": "chashushuli",
+    "concept": "chashushuli",
     "text": "ჩაშუშული",
     "en": "Chashushuli (beef stew with tomatoes)",
     "ru": "Чашушули (тушёная говядина с томатами)",
@@ -278,6 +295,7 @@
   },
   {
     "id": "shkmeruli",
+    "concept": "shkmeruli",
     "text": "შქმერული",
     "en": "Shkmeruli (chicken in garlic and milk sauce)",
     "ru": "Шкмерули (курица в чесночно-сливочном соусе)",
@@ -294,6 +312,7 @@
   },
   {
     "id": "ajapsandali",
+    "concept": "ajapsandali",
     "text": "აჯაფსანდალი",
     "en": "Ajapsandali (vegetable stew)",
     "ru": "Аджапсандали (овощное рагу)",
@@ -310,6 +329,7 @@
   },
   {
     "id": "kababi",
+    "concept": "kebab",
     "text": "ქაბაბი",
     "en": "Kebab",
     "ru": "Кебаб, люля",
@@ -326,6 +346,7 @@
   },
   {
     "id": "sulguni",
+    "concept": "sulguni",
     "text": "სულგუნი",
     "en": "Sulguni (cheese)",
     "ru": "Сулугуни",
@@ -343,6 +364,7 @@
   },
   {
     "id": "tqlapi",
+    "concept": "tklapi",
     "text": "ტყლაპი",
     "en": "Tklapi (fruit leather)",
     "ru": "Тклапи (фруктовая пастила)",
