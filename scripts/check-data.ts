@@ -195,6 +195,14 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         if (config.cardKind !== 'english') {
           for (const b of (c.breakdown as Record<string, unknown>[] | undefined) ?? [])
             if (!b.soundRu) warn(at, `breakdown word "${b.text}" needs "soundRu" (how to read it)`);
+          if (c.heard !== undefined && c.heard !== true) warn(at, 'heard must be true (or left out)');
+          if (c.alsoSaid !== undefined && !Array.isArray(c.alsoSaid)) warn(at, 'alsoSaid must be a list');
+          for (const [i, a] of ((Array.isArray(c.alsoSaid) ? c.alsoSaid : []) as Record<string, unknown>[]).entries()) {
+            for (const f of ['text', 'soundEn', 'soundRu']) if (!a[f]) warn(at, `also said "${a.text ?? i + 1}": missing "${f}"`);
+            if (a.audio !== undefined && (typeof a.audio !== 'string' || !a.audio.endsWith('.mp3'))) warn(at, `also said "${a.text}": audio must be an .mp3 path`);
+            if (a.text && a.text === c.text) warn(at, `also said "${a.text}" is the same as the card's own text`);
+            checkNote(`${at} also said "${a.text}"`, lang, a.note, 'note');
+          }
           for (const f of (c.forms as Record<string, unknown>[] | undefined) ?? [])
             if (!f.text || !f.soundRu || !f.en || !f.ru) warn(at, `form "${f.text}" needs "text", "soundRu", "en" and "ru"`);
           if (c.accent !== undefined && c.accent !== 1 && c.accent !== 2) warn(at, 'accent must be 1 or 2');

@@ -4,7 +4,8 @@
 // text-to-speech service for the files that are missing or whose text has changed. Each item gets
 // two files: <name>.mp3 (female voice, the default) and <name>.male.mp3 (male voice). English words
 // also get one pair per extra accent: <name>.us.mp3, <name>.us.male.mp3, and so on. Every form in a
-// verb's 📖 Forms table gets its own pair too: audio/ka/verbs/v-write/past-1sg.mp3.
+// verb's 📖 Forms table gets its own pair too: audio/ka/verbs/v-write/past-1sg.mp3, and so does each
+// "Also said" variant of a phrase: audio/ka/phrases/parki-gindat.also-1.mp3.
 //
 //   npm run audio                  make what's missing or changed
 //   npm run audio -- --dry         only list what would be made, and how many characters that is
@@ -168,6 +169,8 @@ function collectJobs(): { jobs: Job[]; warnings: string[] } {
               for (const [person, form] of Object.entries(data.forms))
                 add(verbFormAudio({ ...c, lang } as unknown as WordCard, tense, person), say(form), voices, `${where} ${tense} ${person}`);
           }
+          // "Also said" variants of a phrase: each has its own file.
+          for (const a of (c.alsoSaid as Raw[] | undefined) ?? []) add(a.audio, say(a), voices, `${where} also said "${a.text}"`);
           for (const e of (c.examples as Raw[] | undefined) ?? []) {
             if (typeof e.audio === 'string') add(e.audio, say(e), voices, `${where} example "${e.text}"`);
             else if (e.audio && typeof e.audio === 'object') {

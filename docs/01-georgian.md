@@ -473,6 +473,54 @@ with walnuts). Lobio is both a vegetable (beans) and a dish. Colors and shapes: 
 - ინგლისურად / რუსულად ლაპარაკობთ? / Do you speak English / Russian?
 - Help!, Can I pay by card?, Slower please, Repeat please
 
+### Phrases: counts and sessions (`TASK-georgian-phrases.md`)
+Phrase cards are polite (თქვენ) by default; the casual (შენ) form goes in `context` or in "Also said".
+👂 `heard: true` marks phrases you'll hear (cashier, waiter, driver). "Also said" (`alsoSaid`) lists the
+shorter or casual ways people really say it, each with its own audio (`<card id>.also-1.mp3`). The
+basics that are word cards in ⭐ Learn First (Hello, Thank you very much, Sorry, Excuse me, OK, No
+problem, Help!) are not repeated as phrases.
+
+| Category | Start (before Session 1) | Now | Session |
+|---|---|---|---|
+| ⭐ Learn First (phrases) | 43 | 47 | 1 |
+| 👋 Small talk | 34 | 44 | 1 |
+| 🛒 Shopping | 20 | 34 | 1 |
+| 🛒 Supermarket | 14 | 29 | 1 |
+| ☕ Restaurant | 18 | 27 | 1 |
+| 🏦 Bank and money | 11 | 15 | 2 |
+| 💬 Everyday expressions and reactions | 25 | 29 | 3 |
+| 🚕 Transport and taxi | 12 | 12 | 2 |
+| 🏨 Hotel and renting (🏠 Home, landlord) | 11 | 11 | 2 |
+| 🏛 Documents and offices | 11 | 11 | 2 |
+| 💊 Doctor and pharmacy | 14 | 14 | 3 |
+| 🚨 Emergencies | 10 | 10 | 3 |
+| 📱 Phone and messages | 13 | 13 | 3 |
+| 🕐 Time / 🔢 Numbers | 13 / 7 | 13 / 7 | 3 |
+| 🎭 Culture | 5 | 5 | 3 |
+
+**Session 1 (Dec 2026):** new phrases in `phrases/phrases1-learn-first.json`, `phrases1-small-talk.json`,
+`phrases1-shop.json`, `phrases1-restaurant.json`.
+- **⭐ Learn First (+4):** yes please, I don't speak Georgian well (ქართული კარგად არ ვიცი), how do you say
+  this in Georgian (doubt), write it down for me. "Also said" on how much (რამდენი ღირს? / რამდენია?),
+  pay by card, slower please, do you speak English / Russian (ინგლისური / რუსული იცით?), and on the word
+  card OK კარგი (კაი).
+- **👋 Small talk (+8):** Georgian is difficult but very beautiful, do you live nearby, what do you do
+  (doubt: maybe too formal), I'm a puzzle designer (doubt), what a beautiful day, take care (კარგად
+  იყავით), 👂 where did you learn Georgian, 👂 you speak Georgian well (also ყოჩაღ!). "Also said" on how
+  are you (როგორა ხარ?, რას შვრები?), fine (ნორმალურად), what's your name, nice to meet you, good luck,
+  happy birthday (polite), see you tomorrow.
+- **🛒 Shop and supermarket (+14):** do you have bread (a slot), how much is a kilo, that one, a bit more /
+  less, that's all, I'll take this, do you have a bag, 👂 anything else, 👂 do you want the receipt (doubt),
+  👂 which bank's card (TBC and Bank of Georgia have separate terminals; doubt on the wording), the answers
+  Bank of Georgia / TBC, it's a foreign card. 👂 on card or cash, do you want a bag (also პარკი?, პაკეტი
+  გინდათ?), loyalty card, small change (also წვრილი გაქვთ?).
+- **☕ Restaurant (+9):** I'll have khinkali (a slot), what's in this dish, still / sparkling water, can we
+  pay separately, 👂 what would you like (also გისმენთ, რა მოგიტანოთ?), 👂 anything to drink, 👂 enjoy
+  your meal (გემრიელად მიირთვით), 👂 is everything OK. "Also said" on a table for two (ორი ვართ), the
+  menu, nothing spicy, is service included.
+- Not done (optional in the task): a 👂 quiz question with a random variant (quizzes come last), and
+  tapping a breakdown word to open its card.
+
 ---
 
 ## 5. Example data

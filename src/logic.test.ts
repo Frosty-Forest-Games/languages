@@ -597,6 +597,19 @@ describe('📖 verb forms', () => {
     expect(getMenu(ka, 'words', 'cat.verbs', all)!.items.map((i) => i.key)).toEqual(['cat.verbs', 'cat.verbs-how']);
   });
 
+  it('loads 👂 heard phrases and their "Also said" variants, each with its own audio path', async () => {
+    const ka = await loadLanguage('ka');
+    const bag = ka.byId.get('parki-gindat') as WordCard;
+    expect(bag.heard).toBe(true);
+    expect(bag.alsoSaid!.map((a) => a.text)).toContain('პარკი?');
+    expect(bag.alsoSaid![0].audio).toBe('audio/ka/phrases/parki-gindat.also-1.mp3');
+    const phrases = ka.sections.phrases!.cards.filter((c) => c.kind === 'word') as WordCard[];
+    const variants = phrases.flatMap((c) => c.alsoSaid ?? []);
+    expect(variants.length).toBeGreaterThan(20);
+    expect(variants.every((a) => a.text && a.soundRu && a.soundEn && a.audio)).toBe(true);
+    expect(new Set(variants.map((a) => a.audio)).size).toBe(variants.length);
+  });
+
   it('quizzes verb cards like other words', async () => {
     const ka = await loadLanguage('ka');
     const deck = getDeck(ka, 'words', 'cat.verbs', all)!;

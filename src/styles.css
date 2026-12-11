@@ -592,6 +592,9 @@ mark {
 .tags.left { justify-content: flex-start; }
 .tag-pill { font-size: 0.75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
 .variant-tag { font-size: 0.8rem; font-weight: 650; padding: 4px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.heard-tag { font-size: 0.78rem; font-weight: 650; padding: 3px 11px; border-radius: 999px; background: var(--surface-2); color: var(--muted); align-self: center; }
+.also-sound-en { color: var(--faint); }
+.also-note { color: var(--muted); font-size: 0.88rem; }
 .card-foot { display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 0.78rem; color: var(--faint); }
 .unverified { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; color: var(--warn); }
 .unverified::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }

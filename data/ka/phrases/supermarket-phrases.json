@@ -21,6 +21,25 @@
         "ru": "хотите"
       }
     ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "პარკი?",
+        "soundEn": "P'AHR-k'ee",
+        "soundRu": "п'а́р-к'и",
+        "ipa": "/pʼɑrkʼi/",
+        "note": "коротко, на кассе",
+        "audio": "audio/ka/phrases/parki-gindat.also-1.mp3"
+      },
+      {
+        "text": "პაკეტი გინდათ?",
+        "soundEn": "P'AH-k'eh-t'ee GEEN-daht",
+        "soundRu": "п'а́-к'э-т'и ги́н-дат",
+        "ipa": "/pʼɑkʼɛtʼi ɡindɑtʰ/",
+        "note": "тоже говорят: «пакет»",
+        "audio": "audio/ka/phrases/parki-gindat.also-2.mp3"
+      }
+    ],
     "categories": [
       "supermarket"
     ],
@@ -92,8 +111,20 @@
       }
     ],
     "context": "Вопрос кассира. {{-ით|ит}} на конце — «чем»: {{ბარათი|ба́-ра-ти|карта}} → «картой».",
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "ბარათით?",
+        "soundEn": "BAH-rah-teet",
+        "soundRu": "ба́-ра-тит",
+        "ipa": "/bɑrɑtʰitʰ/",
+        "note": "коротко, на кассе",
+        "audio": "audio/ka/phrases/baratit-tu-naghdit.also-1.mp3"
+      }
+    ],
     "categories": [
-      "supermarket"
+      "supermarket",
+      "shopping"
     ],
     "audio": "audio/ka/phrases/baratit-tu-naghdit.mp3",
     "verified": false,
@@ -151,8 +182,20 @@
       }
     ],
     "context": "Кассиры часто просят мелочь, чтобы дать сдачу.",
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "წვრილი გაქვთ?",
+        "soundEn": "TS'VREE-lee gahkvt",
+        "soundRu": "ц'ври́-ли гаквт",
+        "ipa": "/t͡sʼvrili ɡɑkʰvtʰ/",
+        "note": "«мелочь есть?»",
+        "audio": "audio/ka/phrases/khurda-gakvt.also-1.mp3"
+      }
+    ],
     "categories": [
-      "supermarket"
+      "supermarket",
+      "shopping"
     ],
     "audio": "audio/ka/phrases/khurda-gakvt.mp3",
     "verified": false,
@@ -292,6 +335,7 @@
         "ru": "у вас есть"
       }
     ],
+    "heard": true,
     "categories": [
       "supermarket"
     ],
@@ -436,7 +480,8 @@
     ],
     "context": "{{ახალი|а́-ха-ли|новый}} — и «новый», и «свежий».",
     "categories": [
-      "supermarket"
+      "supermarket",
+      "shopping"
     ],
     "audio": "audio/ka/phrases/es-akhalia.mp3",
     "verified": false,

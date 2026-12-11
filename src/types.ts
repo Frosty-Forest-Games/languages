@@ -158,6 +158,18 @@ export interface VerbTense {
 
 // ---------- Cards (data/<lang>/<section>/*.json, each file is an array of cards) ----------
 
+/** One "Also said" variant of a phrase: "პარკი?" for "პარკი გინდათ?" (Do you need a bag?). */
+export interface AlsoSaid {
+  text: string;
+  soundEn: string;
+  soundRu: string;
+  ipa?: string;
+  /** In Russian, like `context` ("коротко, на кассе"). */
+  note?: string;
+  /** audio/<lang>/phrases/<card id>.also-1.mp3 */
+  audio?: string;
+}
+
 /** Audio is a path ("audio/ka/words/x.mp3") or, for Spanish, one path per variant. */
 export type AudioRef = string | Record<string, string>;
 
@@ -215,6 +227,10 @@ export interface RawWordCard extends CardCommon, Partial<WordFields> {
   tenses?: Record<string, VerbTense>;
   learnFirst?: { deck: string; order: number };
   audio?: AudioRef;
+  /** A phrase you'll mostly HEAR (what a cashier or driver says to you): the card shows a 👂 tag. */
+  heard?: boolean;
+  /** Other ways people say the same thing (shorter, casual), shown under "Also said" with their own audio. */
+  alsoSaid?: AlsoSaid[];
   /** Spanish: per-variant fields. Missing fields fall back to the shared ones above. */
   variants?: Record<string, Partial<WordFields>>;
   /** Spanish: the card exists only in these variants. */

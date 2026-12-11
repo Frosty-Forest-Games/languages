@@ -91,6 +91,7 @@ function audioItems(card: Card, ctx: CardCtx): AudioItem[] {
       const v = mainVariantFor(card, ctx.variants);
       add(resolveWord(card, v).text, wordAudioFor(card, v, ctx).path);
       for (const o of shownVariantsFor(card, ctx.variants)) add(resolveWord(card, o).text, resolveWord(card, o).audio);
+      for (const a of card.alsoSaid ?? []) add(a.text, a.audio);
       break;
     }
     case 'letter': add(card.letter, card.audio); break;
@@ -243,6 +244,21 @@ function sisterRow(card: WordCard): HTMLElement | null {
     })));
 }
 
+/** 👂 on a phrase you'll mostly hear (what the cashier or driver says), so you learn to recognise it. */
+function heardTag(card: WordCard): HTMLElement | null {
+  return card.heard ? h('span', { class: 'heard-tag', title: 'You’ll hear this: learn to recognise it' }, '👂 You’ll hear this') : null;
+}
+
+/** "Also said": shorter or casual ways to say the same thing, each with its reading, a note and audio. */
+function alsoSaidBlock(card: WordCard): HTMLElement | null {
+  if (!card.alsoSaid?.length) return null;
+  return detail('Also said', h('ul', { class: 'examples reading-examples also-said' }, card.alsoSaid.map((a) =>
+    h('li', null,
+      h('div', { class: 'example-head' }, target(card, a.text, 'target small'), audioButton(a.audio)),
+      h('div', { class: 'example-pron' }, h('span', { lang: 'ru' }, a.soundRu), h('span', { class: 'also-sound-en' }, a.soundEn)),
+      rich(a.note, card.lang, 'also-note')))));
+}
+
 function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
   const v = mainVariantFor(card, ctx.variants);
   const w = resolveWord(card, v);
@@ -252,6 +268,7 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
     { class: 'card word' },
     h('div', { class: 'card-hero' },
       vinfo && cardVariants(card, ctx).length > 1 && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`),
+      heardTag(card),
       h('div', { class: 'headword' }, target(card, w.text, 'target big'), genderBadge(w.gender)),
       pron(w.ipa, w.soundEn, w.soundRu),
       h('div', { class: 'meaning' }, h('div', { class: 'en' }, w.en), h('div', { class: 'ru', lang: 'ru' }, w.ru)),
@@ -260,6 +277,7 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
     sisterRow(card),
     rich(w.notes, card.lang, 'note center'),
     variantBlock(card, ctx, w),
+    alsoSaidBlock(card),
     card.forms?.length &&
       detail('Forms', h('ul', { class: 'breakdown' }, card.forms.map((b) =>
         h('li', null, target(card, b.text, 'target small'), b.soundRu && h('span', { class: 'reading-inline', lang: 'ru' }, b.soundRu), h('span', null, b.en), h('span', { class: 'ru', lang: 'ru' }, b.ru))))),
@@ -453,7 +471,7 @@ export function renderFront(card: Card, ctx: CardCtx, face: Face): HTMLElement {
     case 'word': {
       const v = mainVariantFor(card, ctx.variants);
       const vinfo = v && cardVariants(card, ctx).length > 1 ? variantInfo(ctx)[v] : undefined;
-      main = [vinfo && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`), target(card, resolveWord(card, v).text, 'target huge')];
+      main = [vinfo && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`), heardTag(card), target(card, resolveWord(card, v).text, 'target huge')];
       break;
     }
     case 'letter':

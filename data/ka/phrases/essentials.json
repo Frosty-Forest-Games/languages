@@ -8,6 +8,24 @@
     "soundEn": "rah GHEERS",
     "soundRu": "ра гхирс",
     "context": "Самый нужный вопрос в магазине и на рынке. Можно показать на товар.",
+    "alsoSaid": [
+      {
+        "text": "რამდენი ღირს?",
+        "soundEn": "RAHM-deh-nee gheers",
+        "soundRu": "ра́м-дэ-ни гхирс",
+        "ipa": "/rɑmdɛni ɣirs/",
+        "note": "тоже очень часто",
+        "audio": "audio/ka/phrases/ra-ghirs.also-1.mp3"
+      },
+      {
+        "text": "რამდენია?",
+        "soundEn": "RAHM-deh-nee-ah",
+        "soundRu": "ра́м-дэ-ни-а",
+        "ipa": "/rɑmdɛniɑ/",
+        "note": "коротко, разговорно",
+        "audio": "audio/ka/phrases/ra-ghirs.also-2.mp3"
+      }
+    ],
     "categories": [
       "shopping"
     ],
@@ -163,6 +181,16 @@
         "ru": "вы говорите"
       }
     ],
+    "alsoSaid": [
+      {
+        "text": "ინგლისური იცით?",
+        "soundEn": "EEN-glee-soo-ree EE-tseet",
+        "soundRu": "и́н-гли-су-ри и́-цит",
+        "ipa": "/inɡlisuri it͡sʰitʰ/",
+        "note": "так тоже часто спрашивают: «знаете английский?»",
+        "audio": "audio/ka/phrases/inglisurad-laparakobt.also-1.mp3"
+      }
+    ],
     "categories": [
       "everyday"
     ],
@@ -197,6 +225,16 @@
         "ru": "вы говорите"
       }
     ],
+    "alsoSaid": [
+      {
+        "text": "რუსული იცით?",
+        "soundEn": "ROO-soo-lee EE-tseet",
+        "soundRu": "ру́-су-ли и́-цит",
+        "ipa": "/rusuli it͡sʰitʰ/",
+        "note": "так тоже часто спрашивают: «знаете русский?»",
+        "audio": "audio/ka/phrases/rusulad-laparakobt.also-1.mp3"
+      }
+    ],
     "categories": [
       "everyday"
     ],
@@ -228,6 +266,16 @@
         "soundRu": "ту шэ́-идз-лэ-ба",
         "en": "please",
         "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "უფრო ნელა ილაპარაკეთ, თუ შეიძლება",
+        "soundEn": "OOP-roh NEH-lah EE-lah-p'ah-rah-k'eht too SHEH-eedz-leh-bah",
+        "soundRu": "у́п-ро нэ́-ла и́-ла-п'а-ра-к'эт ту шэ́-идз-лэ-ба",
+        "ipa": "/upʰrɔ nɛlɑ ilɑpʼɑrɑkʼɛtʰ tʰu ʃɛid͡zlɛbɑ/",
+        "note": "полностью: «говорите медленнее»",
+        "audio": "audio/ka/phrases/nela-tu-sheidzleba.also-1.mp3"
       }
     ],
     "categories": [
@@ -296,6 +344,16 @@
         "soundRu": "шэ́-идз-лэ-ба",
         "en": "is it possible",
         "ru": "можно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "ბარათით გადახდა შეიძლება?",
+        "soundEn": "BAH-rah-teet GAH-dahkh-dah SHEH-eedz-leh-bah",
+        "soundRu": "ба́-ра-тит га́-дах-да шэ́-идз-лэ-ба",
+        "ipa": "/bɑrɑtʰitʰ ɡɑdɑχdɑ ʃɛid͡zlɛbɑ/",
+        "note": "полностью: «можно оплатить картой?»",
+        "audio": "audio/ka/phrases/baratit-sheidzleba.also-1.mp3"
       }
     ],
     "categories": [
@@ -574,6 +632,24 @@
         "ru": "ты (есть)"
       }
     ],
+    "alsoSaid": [
+      {
+        "text": "როგორა ხარ?",
+        "soundEn": "ROH-goh-rah khahr",
+        "soundRu": "ро́-го-ра хар",
+        "ipa": "/rɔɡɔrɑ χɑr/",
+        "note": "разговорно",
+        "audio": "audio/ka/phrases/rogor-khar.also-1.mp3"
+      },
+      {
+        "text": "რას შვრები?",
+        "soundEn": "rahs SHVREH-bee",
+        "soundRu": "рас шврэ́-би",
+        "ipa": "/rɑs ʃvrɛbi/",
+        "note": "с друзьями: «как дела, что делаешь?»",
+        "audio": "audio/ka/phrases/rogor-khar.also-2.mp3"
+      }
+    ],
     "categories": [
       "small-talk"
     ],
@@ -640,6 +716,16 @@
         "ru": "спасибо"
       }
     ],
+    "alsoSaid": [
+      {
+        "text": "ნორმალურად",
+        "soundEn": "NOHR-mah-loo-rahd",
+        "soundRu": "но́р-ма-лу-рад",
+        "ipa": "/nɔrmɑlurɑd/",
+        "note": "разговорно: «нормально»",
+        "audio": "audio/ka/phrases/kargad-madloba.also-1.mp3"
+      }
+    ],
     "categories": [
       "small-talk"
     ],
@@ -672,6 +758,16 @@
         "soundRu": "гкви́-ат",
         "en": "you are called (polite)",
         "ru": "вас зовут"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "რა გქვია?",
+        "soundEn": "rah GKVEE-ah",
+        "soundRu": "ра гкви́-а",
+        "ipa": "/rɑ ɡkʰviɑ/",
+        "note": "на «ты»",
+        "audio": "audio/ka/phrases/ra-gkviat.also-1.mp3"
       }
     ],
     "categories": [
@@ -772,6 +868,16 @@
         "soundRu": "ту шэ́-идз-лэ-ба",
         "en": "please",
         "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "მენიუ მოგვიტანეთ, თუ შეიძლება",
+        "soundEn": "MEH-nee-oo MOHG-vee-t'ah-neht too SHEH-eedz-leh-bah",
+        "soundRu": "мэ́-ни-у мо́г-ви-т'а-нэт ту шэ́-идз-лэ-ба",
+        "ipa": "/mɛniu mɔɡvitʼɑnɛtʰ tʰu ʃɛid͡zlɛbɑ/",
+        "note": "полностью: «принесите нам меню»",
+        "audio": "audio/ka/phrases/meniu-tu-sheidzleba.also-1.mp3"
       }
     ],
     "categories": [

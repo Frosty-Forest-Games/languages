@@ -164,6 +164,8 @@ round length. A **Native-speaker check** group links to **Cards to check** (§9)
 | `context` | **In Russian.** When and how to use it, politeness level, grammar notes, common mistakes, cultural notes |
 | `example` | optional example sentence, with `en` and `ru` translations |
 | `breakdown` | phrases only: a word-by-word list, each word with its reading (`soundRu`) and its English and Russian meaning |
+| `heard` | optional, phrases: `true` for a phrase you'll mostly **hear** (what a cashier, driver or official says). The card shows a small "👂 You'll hear this" tag, in Learn and in Test. |
+| `alsoSaid` | optional: other real ways to say it (shorter, casual), shown under **"Also said"**: a list of `{ text, soundEn, soundRu, ipa, note, audio }`, `note` in Russian ("коротко, на кассе"), audio at `audio/<lang>/<section>/<card id>.also-1.mp3`. Test and Quiz show only the main text. Shared: works in every language. |
 | `categories` | the categories the card belongs to, for example `["politeness"]` |
 | `learnFirst` | optional, only for essential cards: `{ "deck": "signs", "order": 4 }` |
 | `audio` | path to the audio file (if it's missing, hide the button) |
@@ -490,6 +492,9 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   Phone and tech (26), 13 📱 Phone and messages phrases. No Georgian category is greyed out any more.
 - [x] **🇬🇪 Bigger Georgian, Session 8 (Dec 2026):** verb batch 3 (18 new verbs, 58 verb cards in all;
   "hear" is the existing მესმის card), and audio for every row of the 📖 Forms tables (§16).
+- [x] **🇬🇪 Georgian phrases, Session 1 (Dec 2026, `TASK-georgian-phrases.md`):** the 👂 `heard` tag and
+  the "Also said" block (`alsoSaid`, §4.1, shared code, with audio), 35 new phrases (Learn First, Small
+  talk, Shop and supermarket, Restaurant) and "Also said" variants on 24 existing cards.
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then

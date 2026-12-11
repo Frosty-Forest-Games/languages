@@ -1,0 +1,542 @@
+[
+  {
+    "id": "puri-gakvt",
+    "text": "პური გაქვთ?",
+    "en": "Do you have bread?",
+    "ru": "У вас есть хлеб?",
+    "ipa": "/pʼuri ɡɑkʰvtʰ/",
+    "soundEn": "P'OO-ree gahkvt",
+    "soundRu": "п'у́-ри гаквт",
+    "breakdown": [
+      {
+        "text": "პური",
+        "soundRu": "п'у́-ри",
+        "en": "bread",
+        "ru": "хлеб"
+      },
+      {
+        "text": "გაქვთ",
+        "soundRu": "гаквт",
+        "en": "you have (polite)",
+        "ru": "у вас есть"
+      }
+    ],
+    "context": "Подставьте любое слово: {{რძე გაქვთ?|рдзэ гаквт?|молоко есть?}}, {{წყალი გაქვთ?|ц'къа́-ли гаквт?|вода есть?}}",
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/puri-gakvt.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kilo-ra-ghirs",
+    "text": "კილო რა ღირს?",
+    "en": "How much is a kilo?",
+    "ru": "Сколько стоит килограмм?",
+    "ipa": "/kʼilɔ rɑ ɣirs/",
+    "soundEn": "K'EE-loh rah gheers",
+    "soundRu": "к'и́-ло ра гхирс",
+    "breakdown": [
+      {
+        "text": "კილო",
+        "soundRu": "к'и́-ло",
+        "en": "kilo",
+        "ru": "кило"
+      },
+      {
+        "text": "რა",
+        "soundRu": "ра",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "ღირს",
+        "soundRu": "гхирс",
+        "en": "costs",
+        "ru": "стоит"
+      }
+    ],
+    "context": "На рынке цену часто пишут за килограмм.",
+    "alsoSaid": [
+      {
+        "text": "კილო რამდენია?",
+        "soundEn": "K'EE-loh RAHM-deh-nee-ah",
+        "soundRu": "к'и́-ло ра́м-дэ-ни-а",
+        "ipa": "/kʼilɔ rɑmdɛniɑ/",
+        "note": "разговорно",
+        "audio": "audio/ka/phrases/kilo-ra-ghirs.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/kilo-ra-ghirs.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "is-mometsit-tu-sheidzleba",
+    "text": "ის მომეცით, თუ შეიძლება",
+    "en": "That one, please",
+    "ru": "Дайте вон то, пожалуйста",
+    "ipa": "/is mɔmɛt͡sʰitʰ tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "ees MOH-meh-tseet too SHEH-eedz-leh-bah",
+    "soundRu": "ис мо́-мэ-цит ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "ის",
+        "soundRu": "ис",
+        "en": "that",
+        "ru": "то"
+      },
+      {
+        "text": "მომეცით",
+        "soundRu": "мо́-мэ-цит",
+        "en": "give me (polite)",
+        "ru": "дайте мне"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "«Это» — {{ეს მომეცით|эс мо́-мэ-цит|дайте это}}. Показать пальцем: {{აი, ის|а́-и, ис|вот то}}.",
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/is-mometsit-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsota-meti-tu-sheidzleba",
+    "text": "ცოტა მეტი, თუ შეიძლება",
+    "en": "A bit more, please",
+    "ru": "Чуть больше, пожалуйста",
+    "ipa": "/t͡sʰɔtʼɑ mɛtʼi tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "TSOH-t'ah MEH-t'ee too SHEH-eedz-leh-bah",
+    "soundRu": "цо́-т'а мэ́-т'и ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "ცოტა",
+        "soundRu": "цо́-т'а",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "მეტი",
+        "soundRu": "мэ́-т'и",
+        "en": "more",
+        "ru": "больше"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "Когда взвешивают на рынке.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/tsota-meti-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsota-naklebi-tu-sheidzleba",
+    "text": "ცოტა ნაკლები, თუ შეიძლება",
+    "en": "A bit less, please",
+    "ru": "Чуть меньше, пожалуйста",
+    "ipa": "/t͡sʰɔtʼɑ nɑkʼlɛbi tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "TSOH-t'ah NAHK'-leh-bee too SHEH-eedz-leh-bah",
+    "soundRu": "цо́-т'а на́к'-лэ-би ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "ცოტა",
+        "soundRu": "цо́-т'а",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "ნაკლები",
+        "soundRu": "на́к'-лэ-би",
+        "en": "less",
+        "ru": "меньше"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/tsota-naklebi-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sul-es-aris",
+    "text": "სულ ეს არის",
+    "en": "That’s all",
+    "ru": "Это всё",
+    "ipa": "/sul ɛs ɑris/",
+    "soundEn": "sool ehs AH-rees",
+    "soundRu": "сул эс а́-рис",
+    "breakdown": [
+      {
+        "text": "სულ",
+        "soundRu": "сул",
+        "en": "in all",
+        "ru": "всего"
+      },
+      {
+        "text": "ეს",
+        "soundRu": "эс",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "მეტი არაფერი, მადლობა",
+        "soundEn": "MEH-t'ee AH-rah-peh-ree MAHD-loh-bah",
+        "soundRu": "мэ́-т'и а́-ра-пэ-ри ма́д-ло-ба",
+        "ipa": "/mɛtʼi ɑrɑpʰɛri mɑdlɔbɑ/",
+        "note": "в ответ на «что-нибудь ещё?»",
+        "audio": "audio/ka/phrases/sul-es-aris.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/sul-es-aris.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "amas-avigheb",
+    "text": "ამას ავიღებ",
+    "en": "I’ll take this",
+    "ru": "Я возьму это",
+    "ipa": "/ɑmɑs ɑviɣɛb/",
+    "soundEn": "AH-mahs AH-vee-ghehb",
+    "soundRu": "а́-мас а́-ви-гхэб",
+    "breakdown": [
+      {
+        "text": "ამას",
+        "soundRu": "а́-мас",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "ავიღებ",
+        "soundRu": "а́-ви-гхэб",
+        "en": "I will take",
+        "ru": "я возьму"
+      }
+    ],
+    "context": "{{ამას|а́-мас|это}} — форма от {{ეს|эс|это}}.",
+    "alsoSaid": [
+      {
+        "text": "ავიღებ",
+        "soundEn": "AH-vee-ghehb",
+        "soundRu": "а́-ви-гхэб",
+        "ipa": "/ɑviɣɛb/",
+        "note": "коротко: «беру»",
+        "audio": "audio/ka/phrases/amas-avigheb.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/amas-avigheb.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "parki-gakvt",
+    "text": "პარკი გაქვთ?",
+    "en": "Do you have a bag?",
+    "ru": "У вас есть пакет?",
+    "ipa": "/pʼɑrkʼi ɡɑkʰvtʰ/",
+    "soundEn": "P'AHR-k'ee gahkvt",
+    "soundRu": "п'а́р-к'и гаквт",
+    "breakdown": [
+      {
+        "text": "პარკი",
+        "soundRu": "п'а́р-к'и",
+        "en": "bag",
+        "ru": "пакет"
+      },
+      {
+        "text": "გაქვთ",
+        "soundRu": "гаквт",
+        "en": "you have (polite)",
+        "ru": "у вас есть"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/parki-gakvt.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kidev-rame-gnebavt",
+    "text": "კიდევ რამე გნებავთ?",
+    "en": "Anything else?",
+    "ru": "Что-нибудь ещё?",
+    "ipa": "/kʼidɛv rɑmɛ ɡnɛbɑvtʰ/",
+    "soundEn": "K'EE-dehv RAH-meh GNEH-bahvt",
+    "soundRu": "к'и́-дэв ра́-мэ гнэ́-бавт",
+    "breakdown": [
+      {
+        "text": "კიდევ",
+        "soundRu": "к'и́-дэв",
+        "en": "more, else",
+        "ru": "ещё"
+      },
+      {
+        "text": "რამე",
+        "soundRu": "ра́-мэ",
+        "en": "anything",
+        "ru": "что-нибудь"
+      },
+      {
+        "text": "გნებავთ",
+        "soundRu": "гнэ́-бавт",
+        "en": "you wish (polite)",
+        "ru": "желаете"
+      }
+    ],
+    "context": "Ответ: {{არა, მადლობა|а́-ра, ма́д-ло-ба|нет, спасибо}} или {{მეტი არაფერი|мэ́-т'и а́-ра-пэ-ри|больше ничего}}.",
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "კიდევ რამე?",
+        "soundEn": "K'EE-dehv RAH-meh",
+        "soundRu": "к'и́-дэв ра́-мэ",
+        "ipa": "/kʼidɛv rɑmɛ/",
+        "note": "коротко, на кассе",
+        "audio": "audio/ka/phrases/kidev-rame-gnebavt.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/kidev-rame-gnebavt.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "cheki-gindat",
+    "text": "ჩეკი გინდათ?",
+    "en": "Do you want the receipt?",
+    "ru": "Чек нужен?",
+    "ipa": "/t͡ʃʰɛkʼi ɡindɑtʰ/",
+    "soundEn": "CHEH-k'ee GEEN-daht",
+    "soundRu": "чэ́-к'и ги́н-дат",
+    "breakdown": [
+      {
+        "text": "ჩეკი",
+        "soundRu": "чэ́-к'и",
+        "en": "receipt",
+        "ru": "чек"
+      },
+      {
+        "text": "გინდათ",
+        "soundRu": "ги́н-дат",
+        "en": "you want (polite)",
+        "ru": "вы хотите"
+      }
+    ],
+    "context": "В разговоре чек — {{ჩეკი|чэ́-к'и|чек}}, официально — {{ქვითარი|кви́-та-ри|квитанция}}.",
+    "heard": true,
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/cheki-gindat.mp3",
+    "verified": false,
+    "doubt": "Проверить, что кассиры спрашивают именно так. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "romeli-bankis-baratia",
+    "text": "რომელი ბანკის ბარათია?",
+    "en": "Which bank is your card from?",
+    "ru": "Карта какого банка?",
+    "ipa": "/rɔmɛli bɑnkʼis bɑrɑtʰiɑ/",
+    "soundEn": "ROH-meh-lee BAHN-k'ees BAH-rah-tee-ah",
+    "soundRu": "ро́-мэ-ли ба́н-к'ис ба́-ра-ти-а",
+    "breakdown": [
+      {
+        "text": "რომელი",
+        "soundRu": "ро́-мэ-ли",
+        "en": "which",
+        "ru": "какой"
+      },
+      {
+        "text": "ბანკის",
+        "soundRu": "ба́н-к'ис",
+        "en": "bank’s",
+        "ru": "банка"
+      },
+      {
+        "text": "ბარათია",
+        "soundRu": "ба́-ра-ти-а",
+        "en": "card is it",
+        "ru": "карта"
+      }
+    ],
+    "context": "У двух главных банков, TBC ({{თიბისი|ти́-би-си|TBC}}) и Банка Грузии ({{საქართველოს ბანკი|са́-кар-твэ-лос ба́н-к'и|Банк Грузии}}), разные терминалы, поэтому кассир спрашивает, какой взять. Иностранная карта — любой.",
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "თიბისი თუ საქართველო?",
+        "soundEn": "TEE-bee-see too SAH-kahr-tveh-loh",
+        "soundRu": "ти́-би-си ту са́-кар-твэ-ло",
+        "ipa": "/tʰibisi tʰu sɑkʰɑrtʰvɛlɔ/",
+        "note": "так коротко спрашивают на кассе",
+        "audio": "audio/ka/phrases/romeli-bankis-baratia.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "supermarket",
+      "bank"
+    ],
+    "audio": "audio/ka/phrases/romeli-bankis-baratia.mp3",
+    "verified": false,
+    "doubt": "Проверить, как кассиры спрашивают на самом деле. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sakartvelos-bankis",
+    "text": "საქართველოს ბანკის",
+    "en": "Bank of Georgia (card)",
+    "ru": "Банка Грузии",
+    "ipa": "/sɑkʰɑrtʰvɛlɔs bɑnkʼis/",
+    "soundEn": "SAH-kahr-tveh-lohs BAHN-k'ees",
+    "soundRu": "са́-кар-твэ-лос ба́н-к'ис",
+    "breakdown": [
+      {
+        "text": "საქართველოს",
+        "soundRu": "са́-кар-твэ-лос",
+        "en": "of Georgia",
+        "ru": "Грузии"
+      },
+      {
+        "text": "ბანკის",
+        "soundRu": "ба́н-к'ис",
+        "en": "bank’s",
+        "ru": "банка"
+      }
+    ],
+    "context": "Ответ на {{რომელი ბანკის ბარათია?|ро́-мэ-ли ба́н-к'ис ба́-ра-ти-а?|карта какого банка?}}",
+    "alsoSaid": [
+      {
+        "text": "საქართველო",
+        "soundEn": "SAH-kahr-tveh-loh",
+        "soundRu": "са́-кар-твэ-ло",
+        "ipa": "/sɑkʰɑrtʰvɛlɔ/",
+        "note": "коротко",
+        "audio": "audio/ka/phrases/sakartvelos-bankis.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "supermarket",
+      "bank"
+    ],
+    "audio": "audio/ka/phrases/sakartvelos-bankis.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tibisis",
+    "text": "თიბისის",
+    "en": "TBC (card)",
+    "ru": "TBC",
+    "ipa": "/tʰibisis/",
+    "soundEn": "TEE-bee-sees",
+    "soundRu": "ти́-би-сис",
+    "breakdown": [
+      {
+        "text": "თიბისის",
+        "soundRu": "ти́-би-сис",
+        "en": "TBC’s",
+        "ru": "банка TBC"
+      }
+    ],
+    "context": "Ответ на {{რომელი ბანკის ბარათია?|ро́-мэ-ли ба́н-к'ис ба́-ра-ти-а?|карта какого банка?}}",
+    "alsoSaid": [
+      {
+        "text": "თიბისი",
+        "soundEn": "TEE-bee-see",
+        "soundRu": "ти́-би-си",
+        "ipa": "/tʰibisi/",
+        "note": "коротко",
+        "audio": "audio/ka/phrases/tibisis.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "supermarket",
+      "bank"
+    ],
+    "audio": "audio/ka/phrases/tibisis.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "utskhouri-baratia",
+    "text": "უცხოური ბარათია",
+    "en": "It’s a foreign card",
+    "ru": "Это иностранная карта",
+    "ipa": "/ut͡sʰχɔuri bɑrɑtʰiɑ/",
+    "soundEn": "OOTS-khoh-oo-ree BAH-rah-tee-ah",
+    "soundRu": "у́ц-хо-у-ри ба́-ра-ти-а",
+    "breakdown": [
+      {
+        "text": "უცხოური",
+        "soundRu": "у́ц-хо-у-ри",
+        "en": "foreign",
+        "ru": "иностранная"
+      },
+      {
+        "text": "ბარათია",
+        "soundRu": "ба́-ра-ти-а",
+        "en": "card it is",
+        "ru": "карта"
+      }
+    ],
+    "context": "Тогда подойдёт любой терминал.",
+    "categories": [
+      "shopping",
+      "supermarket",
+      "bank"
+    ],
+    "audio": "audio/ka/phrases/utskhouri-baratia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]
