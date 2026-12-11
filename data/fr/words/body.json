@@ -1,0 +1,519 @@
+[
+  {
+    "id": "corps",
+    "concept": "body",
+    "text": "le corps",
+    "gender": "m",
+    "en": "Body",
+    "ru": "Тело",
+    "ipa": "/lə kɔʁ/",
+    "soundEn": "luh KOR",
+    "soundRu": "лё ко́р",
+    "context": "{{p|пэ}} и {{s|эс}} не читаются: «кор».",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/corps.mp3",
+    "verified": false
+  },
+  {
+    "id": "tete",
+    "concept": "head",
+    "text": "la tête",
+    "gender": "f",
+    "en": "Head",
+    "ru": "Голова",
+    "ipa": "/la tɛt/",
+    "soundEn": "lah TET",
+    "soundRu": "ла тэ́т",
+    "context": "{{ê|э}} — след старой буквы {{s|эс}}, которую раньше писали в этом слове. {{J'ai mal à la tête|жэ ма-ла ла тэ́т|болит голова}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/tete.mp3",
+    "verified": false
+  },
+  {
+    "id": "visage",
+    "concept": "face",
+    "text": "le visage",
+    "gender": "m",
+    "en": "Face",
+    "ru": "Лицо",
+    "ipa": "/lə vi.zaʒ/",
+    "soundEn": "luh vee-ZAHZH",
+    "soundRu": "лё ви-за́ж",
+    "context": "В разговоре ещё {{la figure|ла фи-гю́р|лицо}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/visage.mp3",
+    "verified": false
+  },
+  {
+    "id": "oeil",
+    "concept": "eye",
+    "text": "l'œil",
+    "gender": "m",
+    "en": "Eye",
+    "ru": "Глаз",
+    "ipa": "/lœj/",
+    "soundEn": "luhy",
+    "soundRu": "лёй",
+    "context": "Мн. ч. совсем другое: {{les yeux|лэ-зьё́|глаза}} — «лэ-зьё».",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/oeil.mp3",
+    "verified": false
+  },
+  {
+    "id": "oreille",
+    "concept": "ear",
+    "text": "l'oreille",
+    "gender": "f",
+    "en": "Ear",
+    "ru": "Ухо",
+    "ipa": "/lɔ.ʁɛj/",
+    "soundEn": "loh-REHY",
+    "soundRu": "ло-рэ́й",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/oreille.mp3",
+    "verified": false
+  },
+  {
+    "id": "nez",
+    "concept": "nose",
+    "text": "le nez",
+    "gender": "m",
+    "en": "Nose",
+    "ru": "Нос",
+    "ipa": "/lə ne/",
+    "soundEn": "luh NAY",
+    "soundRu": "лё нэ́",
+    "context": "{{z|зэд}} не читается: «нэ».",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/nez.mp3",
+    "verified": false
+  },
+  {
+    "id": "bouche",
+    "concept": "mouth",
+    "text": "la bouche",
+    "gender": "f",
+    "en": "Mouth",
+    "ru": "Рот",
+    "ipa": "/la buʃ/",
+    "soundEn": "lah BOOSH",
+    "soundRu": "ла бу́ш",
+    "context": "{{bouche-à-bouche|бу-ша-бу́ш|искусственное дыхание}}. Ловушка: {{la bûche|ла бю́ш|полено; рождественский торт}} — полено (и рождественский торт).",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/bouche.mp3",
+    "verified": false
+  },
+  {
+    "id": "levre",
+    "concept": "lip",
+    "text": "la lèvre",
+    "gender": "f",
+    "en": "Lip",
+    "ru": "Губа",
+    "ipa": "/la lɛvʁ/",
+    "soundEn": "lah LEVR",
+    "soundRu": "ла лэ́вр",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/levre.mp3",
+    "verified": false
+  },
+  {
+    "id": "dent",
+    "concept": "tooth",
+    "text": "la dent",
+    "gender": "f",
+    "en": "Tooth",
+    "ru": "Зуб",
+    "ipa": "/la dɑ̃/",
+    "soundEn": "lah DAHⁿ",
+    "soundRu": "ла да́ⁿ",
+    "context": "{{t|тэ}} не читается. {{J'ai mal aux dents|жэ ма-ло да́ⁿ|болят зубы}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/dent.mp3",
+    "verified": false
+  },
+  {
+    "id": "langue",
+    "concept": "tongue",
+    "text": "la langue",
+    "gender": "f",
+    "en": "Tongue; language",
+    "ru": "Язык",
+    "ipa": "/la lɑ̃ɡ/",
+    "soundEn": "lah LAHⁿG",
+    "soundRu": "ла ла́ⁿг",
+    "context": "И орган, и язык: {{langue maternelle|лаⁿг ма-тэр-нэ́ль|родной язык}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/langue.mp3",
+    "verified": false
+  },
+  {
+    "id": "cheveux",
+    "concept": "hair",
+    "text": "les cheveux",
+    "gender": "m",
+    "en": "Hair",
+    "ru": "Волосы",
+    "ipa": "/le ʃə.vø/",
+    "soundEn": "lay shuh-VUH",
+    "soundRu": "лэ шё-вё́",
+    "context": "На голове — всегда мн. ч. Один волос — {{un cheveu|эⁿ шё-вё́|волос}}. Волосы на теле — {{les poils|лэ пуа́ль|волосы на теле, шерсть}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/cheveux.mp3",
+    "verified": false
+  },
+  {
+    "id": "sourcil",
+    "concept": "eyebrow",
+    "text": "le sourcil",
+    "gender": "m",
+    "en": "Eyebrow",
+    "ru": "Бровь",
+    "ipa": "/lə suʁ.si/",
+    "soundEn": "luh soor-SEE",
+    "soundRu": "лё сур-си́",
+    "context": "{{l|эль}} на конце не читается: «сур-си́».",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/sourcil.mp3",
+    "verified": false
+  },
+  {
+    "id": "joue",
+    "concept": "cheek",
+    "text": "la joue",
+    "gender": "f",
+    "en": "Cheek",
+    "ru": "Щека",
+    "ipa": "/la ʒu/",
+    "soundEn": "lah ZHOO",
+    "soundRu": "ла жу́",
+    "context": "При встрече «целуют» в щёки — {{la bise|ла би́з|поцелуй в щёку}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/joue.mp3",
+    "verified": false
+  },
+  {
+    "id": "cou",
+    "concept": "neck",
+    "text": "le cou",
+    "gender": "m",
+    "en": "Neck",
+    "ru": "Шея",
+    "ipa": "/lə ku/",
+    "soundEn": "luh KOO",
+    "soundRu": "лё ку́",
+    "context": "Не путать: {{le coup|лё ку́|удар}} — удар, {{le coût|лё ку́|стоимость}} — стоимость: звучат одинаково.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/cou.mp3",
+    "verified": false
+  },
+  {
+    "id": "gorge",
+    "concept": "throat",
+    "text": "la gorge",
+    "gender": "f",
+    "en": "Throat",
+    "ru": "Горло",
+    "ipa": "/la ɡɔʁʒ/",
+    "soundEn": "lah GORZH",
+    "soundRu": "ла го́рж",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/gorge.mp3",
+    "verified": false
+  },
+  {
+    "id": "epaule",
+    "concept": "shoulder",
+    "text": "l'épaule",
+    "gender": "f",
+    "en": "Shoulder",
+    "ru": "Плечо",
+    "ipa": "/le.pol/",
+    "soundEn": "lay-POHL",
+    "soundRu": "лэ-по́ль",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/epaule.mp3",
+    "verified": false
+  },
+  {
+    "id": "main",
+    "concept": "hand",
+    "text": "la main",
+    "gender": "f",
+    "en": "Hand",
+    "ru": "Рука (кисть)",
+    "ipa": "/la mɛ̃/",
+    "soundEn": "lah MAⁿ",
+    "soundRu": "ла мэ́ⁿ",
+    "context": "Вся рука — {{le bras|лё бра́|рука (от плеча)}}. {{à la main|а ла мэ́ⁿ|вручную}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/main.mp3",
+    "verified": false
+  },
+  {
+    "id": "bras",
+    "text": "le bras",
+    "gender": "m",
+    "en": "Arm",
+    "ru": "Рука (от плеча)",
+    "ipa": "/lə bʁa/",
+    "soundEn": "luh BRAH",
+    "soundRu": "лё бра́",
+    "context": "{{s|эс}} не читается. {{bras dessus, bras dessous|бра дё-сю́, бра дё-су́|под руку}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/bras.mp3",
+    "verified": false
+  },
+  {
+    "id": "doigt",
+    "concept": "finger",
+    "text": "le doigt",
+    "gender": "m",
+    "en": "Finger",
+    "ru": "Палец (на руке)",
+    "ipa": "/lə dwa/",
+    "soundEn": "luh DWAH",
+    "soundRu": "лё дуа́",
+    "context": "{{g|жэ}} и {{t|тэ}} не читаются: «дуа». Палец ноги — {{l'orteil|лор-тэ́й|палец ноги}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/doigt.mp3",
+    "verified": false
+  },
+  {
+    "id": "ongle",
+    "concept": "nail",
+    "text": "l'ongle",
+    "gender": "m",
+    "en": "Nail (finger, toe)",
+    "ru": "Ноготь",
+    "ipa": "/lɔ̃ɡl/",
+    "soundEn": "lohⁿgl",
+    "soundRu": "лоⁿгль",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/ongle.mp3",
+    "verified": false
+  },
+  {
+    "id": "coude",
+    "concept": "elbow",
+    "text": "le coude",
+    "gender": "m",
+    "en": "Elbow",
+    "ru": "Локоть",
+    "ipa": "/lə kud/",
+    "soundEn": "luh KOOD",
+    "soundRu": "лё ку́д",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/coude.mp3",
+    "verified": false
+  },
+  {
+    "id": "dos",
+    "concept": "back",
+    "text": "le dos",
+    "gender": "m",
+    "en": "Back",
+    "ru": "Спина",
+    "ipa": "/lə do/",
+    "soundEn": "luh DOH",
+    "soundRu": "лё до́",
+    "context": "{{s|эс}} не читается. {{J'ai mal au dos|жэ ма-ло до́|болит спина}}. Рюкзак — {{sac à dos|са-ка до́|рюкзак}}, «мешок на спину».",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/dos.mp3",
+    "verified": false
+  },
+  {
+    "id": "poitrine",
+    "concept": "chest",
+    "text": "la poitrine",
+    "gender": "f",
+    "en": "Chest",
+    "ru": "Грудь",
+    "ipa": "/la pwa.tʁin/",
+    "soundEn": "lah pwah-TREEN",
+    "soundRu": "ла пуа-три́н",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/poitrine.mp3",
+    "verified": false
+  },
+  {
+    "id": "ventre",
+    "concept": "belly",
+    "text": "le ventre",
+    "gender": "m",
+    "en": "Belly",
+    "ru": "Живот",
+    "ipa": "/lə vɑ̃tʁ/",
+    "soundEn": "luh VAHⁿTR",
+    "soundRu": "лё ва́ⁿтр",
+    "context": "{{J'ai mal au ventre|жэ ма-ло ва́ⁿтр|болит живот}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/ventre.mp3",
+    "verified": false
+  },
+  {
+    "id": "estomac",
+    "concept": "stomach",
+    "text": "l'estomac",
+    "gender": "m",
+    "en": "Stomach",
+    "ru": "Желудок",
+    "ipa": "/lɛs.tɔ.ma/",
+    "soundEn": "les-toh-MAH",
+    "soundRu": "лэс-то-ма́",
+    "context": "{{c|сэ}} на конце не читается: «лэс-то-ма́».",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/estomac.mp3",
+    "verified": false
+  },
+  {
+    "id": "jambe",
+    "concept": "leg",
+    "text": "la jambe",
+    "gender": "f",
+    "en": "Leg",
+    "ru": "Нога",
+    "ipa": "/la ʒɑ̃b/",
+    "soundEn": "lah ZHAHⁿB",
+    "soundRu": "ла жа́ⁿб",
+    "context": "Ступня — {{le pied|лё пьэ́|ступня, нога}}. Ловушка: {{le jambon|лё жаⁿ-бо́ⁿ|ветчина}} — ветчина.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/jambe.mp3",
+    "verified": false
+  },
+  {
+    "id": "pied",
+    "text": "le pied",
+    "gender": "m",
+    "en": "Foot",
+    "ru": "Ступня, нога",
+    "ipa": "/lə pje/",
+    "soundEn": "luh PYAY",
+    "soundRu": "лё пьэ́",
+    "context": "{{d|дэ}} не читается. {{à pied|а пьэ́|пешком}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/pied.mp3",
+    "verified": false
+  },
+  {
+    "id": "genou",
+    "concept": "knee",
+    "text": "le genou",
+    "gender": "m",
+    "en": "Knee",
+    "ru": "Колено",
+    "ipa": "/lə ʒə.nu/",
+    "soundEn": "luh zhuh-NOO",
+    "soundRu": "лё жё-ну́",
+    "context": "Мн. ч. — {{les genoux|лэ жё-ну́|колени}}, с {{x|икс}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/genou.mp3",
+    "verified": false
+  },
+  {
+    "id": "peau",
+    "concept": "skin",
+    "text": "la peau",
+    "gender": "f",
+    "en": "Skin",
+    "ru": "Кожа",
+    "ipa": "/la po/",
+    "soundEn": "lah POH",
+    "soundRu": "ла по́",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/peau.mp3",
+    "verified": false
+  },
+  {
+    "id": "sang",
+    "concept": "blood",
+    "text": "le sang",
+    "gender": "m",
+    "en": "Blood",
+    "ru": "Кровь",
+    "ipa": "/lə sɑ̃/",
+    "soundEn": "luh SAHⁿ",
+    "soundRu": "лё са́ⁿ",
+    "context": "{{g|жэ}} не читается. Анализ крови — {{une prise de sang|юн приз дё са́ⁿ|анализ крови}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/sang.mp3",
+    "verified": false
+  },
+  {
+    "id": "os",
+    "concept": "bone",
+    "text": "l'os",
+    "gender": "m",
+    "en": "Bone",
+    "ru": "Кость",
+    "ipa": "/lɔs/",
+    "soundEn": "los",
+    "soundRu": "лос",
+    "context": "В ед. ч. {{s|эс}} читается: «лос», во мн. ч. — нет: {{les os|лэ-зо́|кости}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/fr/words/os.mp3",
+    "verified": false
+  }
+]

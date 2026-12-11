@@ -1,0 +1,152 @@
+[
+  {
+    "id": "ambulance",
+    "concept": "ambulance",
+    "text": "l'ambulance",
+    "gender": "f",
+    "en": "Ambulance",
+    "ru": "Скорая помощь",
+    "ipa": "/lɑ̃.by.lɑ̃s/",
+    "soundEn": "lahⁿ-bü-LAHⁿS",
+    "soundRu": "лаⁿ-бю-ла́ⁿс",
+    "context": "Скорая — {{le SAMU|лё са-мю́|служба скорой помощи}}, телефон 15. Общий номер — 112, пожарные — 18 (они тоже приезжают к больным).",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/ambulance.mp3",
+    "verified": false
+  },
+  {
+    "id": "incendie",
+    "concept": "fire",
+    "text": "l'incendie",
+    "gender": "m",
+    "en": "Fire (a blaze)",
+    "ru": "Пожар",
+    "ipa": "/lɛ̃.sɑ̃.di/",
+    "soundEn": "laⁿ-sahⁿ-DEE",
+    "soundRu": "лэⁿ-саⁿ-ди́",
+    "context": "Кричат {{Au feu !|о фё́|пожар!}} Огонь вообще — {{le feu|лё фё́|огонь}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/incendie.mp3",
+    "verified": false
+  },
+  {
+    "id": "pompiers",
+    "concept": "fire-brigade",
+    "text": "les pompiers",
+    "gender": "m",
+    "en": "Fire brigade",
+    "ru": "Пожарные",
+    "ipa": "/le pɔ̃.pje/",
+    "soundEn": "lay pohⁿ-PYAY",
+    "soundRu": "лэ поⁿ-пьэ́",
+    "context": "Телефон — 18. Пожарные во Франции едут и на аварии, и к больным. Ловушка: не «помпа», а «пожарные».",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/pompiers.mp3",
+    "verified": false
+  },
+  {
+    "id": "accident",
+    "concept": "accident",
+    "text": "l'accident",
+    "gender": "m",
+    "en": "Accident",
+    "ru": "Авария, несчастный случай",
+    "ipa": "/lak.si.dɑ̃/",
+    "soundEn": "lahk-see-DAHⁿ",
+    "soundRu": "лак-си-да́ⁿ",
+    "context": "{{Il y a eu un accident|иль-я ю эⁿ-нак-си-да́ⁿ|произошла авария}}. Протокол о ДТП — {{le constat amiable|лё коⁿс-та а-мья́бль|европротокол}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/accident.mp3",
+    "verified": false
+  },
+  {
+    "id": "danger",
+    "concept": "danger",
+    "text": "le danger",
+    "gender": "m",
+    "en": "Danger",
+    "ru": "Опасность",
+    "ipa": "/lə dɑ̃.ʒe/",
+    "soundEn": "luh dahⁿ-ZHAY",
+    "soundRu": "лё даⁿ-жэ́",
+    "context": "{{r|эр}} не читается. {{Danger de mort|даⁿ-жэ дё мо́р|опасно для жизни}} — на трансформаторах. Опасный — {{dangereux|даⁿж-рё́|опасный}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/danger.mp3",
+    "verified": false
+  },
+  {
+    "id": "faites-attention",
+    "concept": "careful",
+    "text": "Faites attention !",
+    "en": "Careful! Watch out!",
+    "ru": "Осторожно!",
+    "ipa": "/fɛ.ta.tɑ̃.sjɔ̃/",
+    "soundEn": "feh-tah-tahⁿ-SYOHⁿ",
+    "soundRu": "фэ-та-таⁿ-сьо́ⁿ",
+    "context": "На «ты» — {{Fais attention !|фэ-за-таⁿ-сьо́ⁿ|осторожно!}}; коротко — {{Attention !|а-таⁿ-сьо́ⁿ|внимание!}}",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/faites-attention.mp3",
+    "verified": false
+  },
+  {
+    "id": "voleur",
+    "concept": "thief",
+    "text": "le voleur",
+    "gender": "m",
+    "en": "Thief",
+    "ru": "Вор",
+    "ipa": "/lə vɔ.lœʁ/",
+    "soundEn": "luh voh-LUHR",
+    "soundRu": "лё во-лё́р",
+    "context": "Кричат {{Au voleur !|о во-лё́р|держи вора!}} В метро объявляют: {{Attention aux pickpockets|а-таⁿ-сьоⁿ о пик-по-кэ́т|остерегайтесь карманников}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/voleur.mp3",
+    "verified": false
+  },
+  {
+    "id": "vole",
+    "concept": "stolen",
+    "text": "volé",
+    "en": "Stolen",
+    "ru": "Украденный",
+    "ipa": "/vɔ.le/",
+    "soundEn": "voh-LAY",
+    "soundRu": "во-лэ́",
+    "context": "{{On m'a volé mon téléphone|оⁿ ма во-лэ моⁿ тэ-лэ-фо́н|у меня украли телефон}}. Ещё {{voler|во-лэ́|летать; воровать}} — и «летать»!",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/vole.mp3",
+    "verified": false
+  },
+  {
+    "id": "perdu",
+    "concept": "lost",
+    "text": "perdu",
+    "en": "Lost",
+    "ru": "Потерянный",
+    "ipa": "/pɛʁ.dy/",
+    "soundEn": "pehr-DÜ",
+    "soundRu": "пэр-дю́",
+    "context": "Ж. р.: {{perdue|пэр-дю́|потерянная}}. {{J'ai perdu mon portefeuille|жэ пэр-дю моⁿ порт-фё́й|я потерял кошелёк}}. Бюро находок — {{les objets trouvés|лэ-зоб-жэ тру-вэ́|бюро находок}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/perdu.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,372 @@
+[
+  {
+    "id": "douleur",
+    "concept": "pain",
+    "text": "la douleur",
+    "gender": "f",
+    "en": "Pain",
+    "ru": "Боль",
+    "ipa": "/la du.lœʁ/",
+    "soundEn": "lah doo-LUHR",
+    "soundRu": "ла ду-лё́р",
+    "context": "Про боль обычно говорят {{J'ai mal|жэ ма́ль|мне больно}} + {{à|а|в}} + часть тела: {{J'ai mal au dos|жэ ма-ло до́|болит спина}}, {{J'ai mal aux dents|жэ ма-ло да́ⁿ|болят зубы}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/douleur.mp3",
+    "verified": false
+  },
+  {
+    "id": "mal-de-tete",
+    "concept": "headache",
+    "text": "le mal de tête",
+    "gender": "m",
+    "en": "Headache",
+    "ru": "Головная боль",
+    "ipa": "/lə mal də tɛt/",
+    "soundEn": "luh mahl duh TET",
+    "soundRu": "лё маль дё тэ́т",
+    "context": "Так и говорят: {{J'ai mal à la tête|жэ ма-ла ла тэ́т|у меня болит голова}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/mal-de-tete.mp3",
+    "verified": false
+  },
+  {
+    "id": "mal-de-ventre",
+    "concept": "stomach-ache",
+    "text": "le mal de ventre",
+    "gender": "m",
+    "en": "Stomach ache",
+    "ru": "Боль в животе",
+    "ipa": "/lə mal də vɑ̃tʁ/",
+    "soundEn": "luh mahl duh VAHⁿTR",
+    "soundRu": "лё маль дё ва́ⁿтр",
+    "context": "{{J'ai mal au ventre|жэ ма-ло ва́ⁿтр|у меня болит живот}}. Тошнит — {{J'ai la nausée|жэ ла но-зэ́|меня тошнит}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/mal-de-ventre.mp3",
+    "verified": false
+  },
+  {
+    "id": "mal-de-gorge",
+    "concept": "sore-throat",
+    "text": "le mal de gorge",
+    "gender": "m",
+    "en": "Sore throat",
+    "ru": "Боль в горле",
+    "ipa": "/lə mal də ɡɔʁʒ/",
+    "soundEn": "luh mahl duh GORZH",
+    "soundRu": "лё маль дё го́рж",
+    "context": "{{J'ai mal à la gorge|жэ ма-ла ла го́рж|у меня болит горло}}. Пастилки — {{des pastilles|дэ пас-ти́й|пастилки}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/mal-de-gorge.mp3",
+    "verified": false
+  },
+  {
+    "id": "fievre",
+    "concept": "fever",
+    "text": "la fièvre",
+    "gender": "f",
+    "en": "Fever",
+    "ru": "Жар, температура",
+    "ipa": "/la fjɛvʁ/",
+    "soundEn": "lah FYEVR",
+    "soundRu": "ла фьэ́вр",
+    "context": "{{J'ai de la fièvre|жэ дё ла фьэ́вр|у меня температура}}. Градусник — {{le thermomètre|лё тэр-мо-мэ́тр|градусник}}. Жара на улице — {{la chaleur|ла ша-лё́р|жара}}, {{la canicule|ла ка-ни-кю́ль|сильная жара}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/fievre.mp3",
+    "verified": false
+  },
+  {
+    "id": "rhume",
+    "concept": "a-cold",
+    "text": "le rhume",
+    "gender": "m",
+    "en": "A cold",
+    "ru": "Простуда, насморк",
+    "ipa": "/lə ʁym/",
+    "soundEn": "luh RÜM",
+    "soundRu": "лё рю́м",
+    "context": "{{h|аш}} не читается. {{J'ai un rhume|жэ эⁿ рю́м|я простужен}}, {{J'ai le nez qui coule|жэ лё нэ ки ку́ль|у меня насморк}}. Грипп — {{la grippe|ла гри́п|грипп}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/rhume.mp3",
+    "verified": false
+  },
+  {
+    "id": "toux",
+    "concept": "cough",
+    "text": "la toux",
+    "gender": "f",
+    "en": "Cough",
+    "ru": "Кашель",
+    "ipa": "/la tu/",
+    "soundEn": "lah TOO",
+    "soundRu": "ла ту́",
+    "context": "{{x|икс}} не читается. Кашлять — {{tousser|ту-сэ́|кашлять}}. Сироп от кашля — {{le sirop|лё си-ро́|сироп}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/toux.mp3",
+    "verified": false
+  },
+  {
+    "id": "allergie",
+    "concept": "allergy",
+    "text": "l'allergie",
+    "gender": "f",
+    "en": "Allergy",
+    "ru": "Аллергия",
+    "ipa": "/la.lɛʁ.ʒi/",
+    "soundEn": "lah-lehr-ZHEE",
+    "soundRu": "ла-лэр-жи́",
+    "context": "{{Je suis allergique aux arachides|жё сюи-за-лэр-жи-ко-за-ра-ши́д|у меня аллергия на арахис}}. {{g|жэ}} перед {{i|и}} читается «ж».",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/allergie.mp3",
+    "verified": false
+  },
+  {
+    "id": "medicament",
+    "concept": "medicine",
+    "text": "le médicament",
+    "gender": "m",
+    "en": "Medicine",
+    "ru": "Лекарство",
+    "ipa": "/lə me.di.ka.mɑ̃/",
+    "soundEn": "luh may-dee-kah-MAHⁿ",
+    "soundRu": "лё мэ-ди-ка-ма́ⁿ",
+    "context": "Ловушка: {{la médecine|ла мэд-си́н|медицина}} — это медицина, а не лекарство. Многие лекарства продаются только в аптеке, даже простые.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/medicament.mp3",
+    "verified": false
+  },
+  {
+    "id": "comprime",
+    "concept": "tablet",
+    "text": "le comprimé",
+    "gender": "m",
+    "en": "Tablet, pill",
+    "ru": "Таблетка",
+    "ipa": "/lə kɔ̃.pʁi.me/",
+    "soundEn": "luh kohⁿ-pree-MAY",
+    "soundRu": "лё коⁿ-при-мэ́",
+    "context": "{{un comprimé trois fois par jour|эⁿ коⁿ-при-мэ труа фуа пар жу́р|по таблетке три раза в день}}. Шипучая — {{effervescent|э-фэр-вэ-са́ⁿ|шипучий}}. Капсула — {{la gélule|ла жэ-лю́ль|капсула}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/comprime.mp3",
+    "verified": false
+  },
+  {
+    "id": "ordonnance",
+    "concept": "prescription",
+    "text": "l'ordonnance",
+    "gender": "f",
+    "en": "Prescription",
+    "ru": "Рецепт (врача)",
+    "ipa": "/lɔʁ.dɔ.nɑ̃s/",
+    "soundEn": "lor-doh-NAHⁿS",
+    "soundRu": "лор-до-на́ⁿс",
+    "context": "{{sur ordonnance|сюр ор-до-на́ⁿс|по рецепту}}. Ловушка: {{la recette|ла рё-сэ́т|рецепт блюда}} — рецепт блюда.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/ordonnance.mp3",
+    "verified": false
+  },
+  {
+    "id": "antidouleur",
+    "concept": "painkiller",
+    "text": "l'antidouleur",
+    "gender": "m",
+    "en": "Painkiller",
+    "ru": "Обезболивающее",
+    "ipa": "/lɑ̃.ti.du.lœʁ/",
+    "soundEn": "lahⁿ-tee-doo-LUHR",
+    "soundRu": "лаⁿ-ти-ду-лё́р",
+    "context": "Самый частый — парацетамол, его зовут по марке: {{le Doliprane|лё до-ли-пра́н|«Долипран»}}. Ибупрофен — {{l'ibuprofène|ли-бю-про-фэ́н|ибупрофен}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/antidouleur.mp3",
+    "verified": false
+  },
+  {
+    "id": "antibiotique",
+    "concept": "antibiotic",
+    "text": "l'antibiotique",
+    "gender": "m",
+    "en": "Antibiotic",
+    "ru": "Антибиотик",
+    "ipa": "/lɑ̃.ti.bjɔ.tik/",
+    "soundEn": "lahⁿ-tee-byoh-TEEK",
+    "soundRu": "лаⁿ-ти-бьо-ти́к",
+    "context": "Только по рецепту. Известный французский лозунг: {{Les antibiotiques, c'est pas automatique|лэ-заⁿ-ти-бьо-ти́к, сэ па-зо-то-ма-ти́к|антибиотики — не по привычке}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/antibiotique.mp3",
+    "verified": false
+  },
+  {
+    "id": "bande",
+    "concept": "bandage",
+    "text": "la bande",
+    "gender": "f",
+    "en": "Bandage",
+    "ru": "Бинт",
+    "ipa": "/la bɑ̃d/",
+    "soundEn": "lah BAHⁿD",
+    "soundRu": "ла ба́ⁿд",
+    "context": "Эластичный бинт — {{la bande élastique|ла баⁿ-дэ-лас-ти́к|эластичный бинт}}. Ещё {{bande|баⁿд|банда, компания}} — «компания, шайка».",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/bande.mp3",
+    "verified": false
+  },
+  {
+    "id": "pansement",
+    "concept": "plaster",
+    "text": "le pansement",
+    "gender": "m",
+    "en": "Plaster; dressing",
+    "ru": "Пластырь; повязка",
+    "ipa": "/lə pɑ̃s.mɑ̃/",
+    "soundEn": "luh pahⁿs-MAHⁿ",
+    "soundRu": "лё паⁿс-ма́ⁿ",
+    "context": "И пластырь, и перевязка. Пластырь в рулоне — {{le sparadrap|лё спа-ра-дра́|лейкопластырь}} (последнее {{p|пэ}} не читается).",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/pansement.mp3",
+    "verified": false
+  },
+  {
+    "id": "assurance-maladie",
+    "concept": "insurance",
+    "text": "l'assurance maladie",
+    "gender": "f",
+    "en": "Health insurance (state)",
+    "ru": "Медицинская страховка (государственная)",
+    "ipa": "/la.sy.ʁɑ̃s ma.la.di/",
+    "soundEn": "lah-sü-rahⁿs mah-lah-DEE",
+    "soundRu": "ла-сю-раⁿс ма-ла-ди́",
+    "context": "Государственная страховка возвращает часть денег за врача и лекарства. Остальное покрывает дополнительная — {{la mutuelle|ла мю-тюэ́ль|дополнительная страховка}}. Страховка вообще — {{l'assurance|ла-сю-ра́ⁿс|страхование}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/assurance-maladie.mp3",
+    "verified": false
+  },
+  {
+    "id": "mutuelle",
+    "text": "la mutuelle",
+    "gender": "f",
+    "en": "Top-up health insurance",
+    "ru": "Дополнительная медстраховка",
+    "ipa": "/la my.tɥɛl/",
+    "soundEn": "lah mü-TWEL",
+    "soundRu": "ла мю-тюэ́ль",
+    "context": "Доплачивает то, что не вернула государственная страховка. Часто её даёт работодатель. В аптеке спросят: {{Vous avez une mutuelle ?|ву-за-вэ юн мю-тюэ́ль|у вас есть доп. страховка?}}",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/mutuelle.mp3",
+    "verified": false
+  },
+  {
+    "id": "carte-vitale",
+    "text": "la carte Vitale",
+    "gender": "f",
+    "en": "Carte Vitale (health insurance card)",
+    "ru": "Карта медицинского страхования",
+    "ipa": "/la kaʁt vi.tal/",
+    "soundEn": "lah kahrt vee-TAHL",
+    "soundRu": "ла карт ви-та́ль",
+    "context": "Зелёная карта с чипом: показывают врачу и в аптеке, тогда деньги возвращаются сами. Без неё платят полностью и потом заполняют бланк.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/carte-vitale.mp3",
+    "verified": false
+  },
+  {
+    "id": "rendez-vous",
+    "concept": "appointment",
+    "text": "le rendez-vous",
+    "gender": "m",
+    "en": "Appointment",
+    "ru": "Запись (к врачу), встреча",
+    "ipa": "/lə ʁɑ̃.de.vu/",
+    "soundEn": "luh rahⁿ-day-VOO",
+    "soundRu": "лё раⁿ-дэ-ву́",
+    "context": "{{z|зэд}} не читается: «раⁿ-дэ-ву́». {{prendre rendez-vous|праⁿдр раⁿ-дэ-ву́|записаться}} к врачу обычно через сайт {{Doctolib|док-то-ли́б|«Доктолиб»}}. В разговоре — {{un rdv|эⁿ раⁿ-дэ-ву́|встреча (сокр.)}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/rendez-vous.mp3",
+    "verified": false
+  },
+  {
+    "id": "generaliste",
+    "text": "le généraliste",
+    "gender": "m",
+    "en": "GP, family doctor",
+    "ru": "Терапевт, семейный врач",
+    "ipa": "/lə ʒe.ne.ʁa.list/",
+    "soundEn": "luh zhay-nay-rah-LEEST",
+    "soundRu": "лё жэ-нэ-ра-ли́ст",
+    "context": "Ещё {{le médecin traitant|лё мэд-сэⁿ трэ-та́ⁿ|лечащий врач}} — свой постоянный врач: его выбирают официально, иначе страховка вернёт меньше. Специалист — {{le spécialiste|лё спэ-сья-ли́ст|специалист}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/generaliste.mp3",
+    "verified": false
+  },
+  {
+    "id": "pharmacie-de-garde",
+    "text": "la pharmacie de garde",
+    "gender": "f",
+    "en": "Duty pharmacy (open at night)",
+    "ru": "Дежурная аптека",
+    "ipa": "/la faʁ.ma.si də ɡaʁd/",
+    "soundEn": "lah fahr-mah-see duh GAHRD",
+    "soundRu": "ла фар-ма-си дё га́рд",
+    "context": "Ночью и в воскресенье открыта одна аптека в районе по очереди; адрес висит на дверях других аптек. Аптека узнаётся по зелёному кресту.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/fr/words/pharmacie-de-garde.mp3",
+    "verified": false
+  },
+  {
+    "id": "urgences",
+    "text": "les urgences",
+    "gender": "f",
+    "en": "A&E, emergency department",
+    "ru": "Приёмное отделение (скорая помощь в больнице)",
+    "ipa": "/le.zyʁ.ʒɑ̃s/",
+    "soundEn": "lay-zür-ZHAHⁿS",
+    "soundRu": "лэ-зюр-жа́ⁿс",
+    "context": "{{aller aux urgences|а-лэ о-зюр-жа́ⁿс|поехать в больницу (в приёмный покой)}}. Ждать можно долго: сначала принимают тяжёлых.",
+    "categories": [
+      "health",
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/urgences.mp3",
+    "verified": false
+  }
+]
