@@ -1,0 +1,323 @@
+[
+  {
+    "id": "mere",
+    "concept": "mother",
+    "text": "la mère",
+    "gender": "f",
+    "en": "Mother",
+    "ru": "Мать",
+    "ipa": "/la mɛʁ/",
+    "soundEn": "lah MEHR",
+    "soundRu": "ла мэ́р",
+    "context": "Мама — {{maman|ма-ма́ⁿ|мама}}. Не путать с {{la mer|ла мэ́р|море}} и {{le maire|лё мэ́р|мэр}} — звучат так же.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/mere.mp3",
+    "verified": false
+  },
+  {
+    "id": "pere",
+    "concept": "father",
+    "text": "le père",
+    "gender": "m",
+    "en": "Father",
+    "ru": "Отец",
+    "ipa": "/lə pɛʁ/",
+    "soundEn": "luh PEHR",
+    "soundRu": "лё пэ́р",
+    "context": "Папа — {{papa|па-па́|папа}}. Дед Мороз — {{le Père Noël|лё пэр но-э́ль|Дед Мороз}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/pere.mp3",
+    "verified": false
+  },
+  {
+    "id": "parents",
+    "concept": "parents",
+    "text": "les parents",
+    "gender": "m",
+    "en": "Parents; relatives",
+    "ru": "Родители; родственники",
+    "ipa": "/le pa.ʁɑ̃/",
+    "soundEn": "lay pah-RAHⁿ",
+    "soundRu": "лэ па-ра́ⁿ",
+    "context": "{{parents|па-ра́ⁿ|родители}} — и родители, и вообще родня. {{t|тэ}} не читается.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/parents.mp3",
+    "verified": false
+  },
+  {
+    "id": "famille",
+    "concept": "family",
+    "text": "la famille",
+    "gender": "f",
+    "en": "Family",
+    "ru": "Семья",
+    "ipa": "/la fa.mij/",
+    "soundEn": "lah fah-MEEY",
+    "soundRu": "ла фа-ми́й",
+    "context": "Читается «фа-ми́й»: конец слова звучит как «ий». {{en famille|аⁿ фа-ми́й|всей семьёй}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/famille.mp3",
+    "verified": false
+  },
+  {
+    "id": "enfant",
+    "concept": "child",
+    "text": "l'enfant",
+    "gender": "m",
+    "en": "Child",
+    "ru": "Ребёнок",
+    "ipa": "/lɑ̃.fɑ̃/",
+    "soundEn": "lahⁿ-FAHⁿ",
+    "soundRu": "лаⁿ-фа́ⁿ",
+    "context": "Мн. ч. со связкой: {{les enfants|лэ-заⁿ-фа́ⁿ|дети}}. Малыш — {{le bébé|лё бэ-бэ́|младенец}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/enfant.mp3",
+    "verified": false
+  },
+  {
+    "id": "fils",
+    "concept": "son",
+    "text": "le fils",
+    "gender": "m",
+    "en": "Son",
+    "ru": "Сын",
+    "ipa": "/lə fis/",
+    "soundEn": "luh FEES",
+    "soundRu": "лё фи́с",
+    "context": "Читается «фис»: {{l|эль}} не читается, а {{s|эс}} — читается. Не путать с {{le fil|лё фи́ль|нитка, провод}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/fils.mp3",
+    "verified": false
+  },
+  {
+    "id": "fille",
+    "concept": "daughter",
+    "text": "la fille",
+    "gender": "f",
+    "en": "Daughter; girl",
+    "ru": "Дочь; девочка, девушка",
+    "ipa": "/la fij/",
+    "soundEn": "lah FEEY",
+    "soundRu": "ла фи́й",
+    "context": "И «дочь», и «девочка»: {{ma fille|ма фи́й|моя дочь}}, {{une petite fille|юн пё-тит фи́й|маленькая девочка}}. Внучка — {{la petite-fille|ла пё-тит-фи́й|внучка}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/fille.mp3",
+    "verified": false
+  },
+  {
+    "id": "garcon",
+    "concept": "boy",
+    "text": "le garçon",
+    "gender": "m",
+    "en": "Boy",
+    "ru": "Мальчик, парень",
+    "ipa": "/lə ɡaʁ.sɔ̃/",
+    "soundEn": "luh gahr-SOHⁿ",
+    "soundRu": "лё гар-со́ⁿ",
+    "context": "Официанта так больше не зовут: это звучит грубо. Парень (бойфренд) — {{le copain|лё ко-пэ́ⁿ|друг, парень}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/garcon.mp3",
+    "verified": false
+  },
+  {
+    "id": "frere",
+    "concept": "brother",
+    "text": "le frère",
+    "gender": "m",
+    "en": "Brother",
+    "ru": "Брат",
+    "ipa": "/lə fʁɛʁ/",
+    "soundEn": "luh FREHR",
+    "soundRu": "лё фрэ́р",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/frere.mp3",
+    "verified": false
+  },
+  {
+    "id": "soeur",
+    "concept": "sister",
+    "text": "la sœur",
+    "gender": "f",
+    "en": "Sister",
+    "ru": "Сестра",
+    "ipa": "/la sœʁ/",
+    "soundEn": "lah SUHR",
+    "soundRu": "ла сё́р",
+    "context": "Ещё «монахиня»: {{ma sœur|ма сё́р|сестра (монахиня)}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/soeur.mp3",
+    "verified": false
+  },
+  {
+    "id": "grand-mere",
+    "concept": "grandmother",
+    "text": "la grand-mère",
+    "gender": "f",
+    "en": "Grandmother",
+    "ru": "Бабушка",
+    "ipa": "/la ɡʁɑ̃.mɛʁ/",
+    "soundEn": "lah grahⁿ-MEHR",
+    "soundRu": "ла граⁿ-мэ́р",
+    "context": "Ласково — {{mamie|ма-ми́|бабуля}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/grand-mere.mp3",
+    "verified": false
+  },
+  {
+    "id": "grand-pere",
+    "concept": "grandfather",
+    "text": "le grand-père",
+    "gender": "m",
+    "en": "Grandfather",
+    "ru": "Дедушка",
+    "ipa": "/lə ɡʁɑ̃.pɛʁ/",
+    "soundEn": "luh grahⁿ-PEHR",
+    "soundRu": "лё граⁿ-пэ́р",
+    "context": "Ласково — {{papi|па-пи́|дедуля}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/grand-pere.mp3",
+    "verified": false
+  },
+  {
+    "id": "mari",
+    "concept": "husband",
+    "text": "le mari",
+    "gender": "m",
+    "en": "Husband",
+    "ru": "Муж",
+    "ipa": "/lə ma.ʁi/",
+    "soundEn": "luh mah-REE",
+    "soundRu": "лё ма-ри́",
+    "context": "Ловушка: {{marié|ма-рьэ́|женат; жених}} — «женат», {{la mairie|ла мэ-ри́|мэрия}} — мэрия.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/mari.mp3",
+    "verified": false
+  },
+  {
+    "id": "femme",
+    "concept": "wife",
+    "text": "la femme",
+    "gender": "f",
+    "en": "Wife; woman",
+    "ru": "Жена; женщина",
+    "ipa": "/la fam/",
+    "soundEn": "lah FAHM",
+    "soundRu": "ла фа́м",
+    "context": "Читается «фам», с «а». И «жена», и «женщина»: {{ma femme|ма фа́м|моя жена}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/femme.mp3",
+    "verified": false
+  },
+  {
+    "id": "ami",
+    "concept": "friend",
+    "text": "l'ami",
+    "gender": "m",
+    "en": "Friend",
+    "ru": "Друг",
+    "ipa": "/la.mi/",
+    "soundEn": "lah-MEE",
+    "soundRu": "ла-ми́",
+    "context": "Подруга — {{l'amie|ла-ми́|подруга}} (звучит так же). В разговоре — {{le copain|лё ко-пэ́ⁿ|приятель}}, {{la copine|ла ко-пи́н|подружка}}. {{mon petit ami|моⁿ пё-ти-та-ми́|мой парень}} — бойфренд.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/ami.mp3",
+    "verified": false
+  },
+  {
+    "id": "copain",
+    "text": "le copain",
+    "gender": "m",
+    "en": "Mate, pal; boyfriend",
+    "ru": "Приятель; парень",
+    "ipa": "/lə kɔ.pɛ̃/",
+    "soundEn": "luh koh-PAⁿ",
+    "soundRu": "лё ко-пэ́ⁿ",
+    "context": "Ж. р.: {{la copine|ла ко-пи́н|подружка; девушка}}. {{ma copine|ма ко-пи́н|моя девушка; подруга}} — по смыслу понятно, о ком речь.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/copain.mp3",
+    "verified": false
+  },
+  {
+    "id": "collegue",
+    "concept": "colleague",
+    "text": "le collègue",
+    "gender": "m",
+    "en": "Colleague",
+    "ru": "Коллега",
+    "ipa": "/lə kɔ.lɛɡ/",
+    "soundEn": "luh koh-LEG",
+    "soundRu": "лё ко-лэ́г",
+    "context": "Одинаково для мужчины и женщины: {{ma collègue|ма ко-лэ́г|моя коллега}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/collegue.mp3",
+    "verified": false
+  },
+  {
+    "id": "invite",
+    "concept": "guest",
+    "text": "l'invité",
+    "gender": "m",
+    "en": "Guest",
+    "ru": "Гость",
+    "ipa": "/lɛ̃.vi.te/",
+    "soundEn": "laⁿ-vee-TAY",
+    "soundRu": "лэⁿ-ви-тэ́",
+    "context": "Ж. р.: {{l'invitée|лэⁿ-ви-тэ́|гостья}}. Пригласить — {{inviter|эⁿ-ви-тэ́|приглашать}}; во Франции {{Je t'invite|жё тэⁿ-ви́т|я тебя угощаю}} значит «я плачу».",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/invite.mp3",
+    "verified": false
+  },
+  {
+    "id": "proches",
+    "concept": "relative",
+    "text": "les proches",
+    "gender": "m",
+    "en": "Close relatives, loved ones",
+    "ru": "Близкие, родственники",
+    "ipa": "/le pʁɔʃ/",
+    "soundEn": "lay PROSH",
+    "soundRu": "лэ про́ш",
+    "context": "Ещё {{un membre de la famille|эⁿ маⁿ-брё дё ла фа-ми́й|член семьи}}. {{proche|прош|близкий}} — ещё и «близкий, рядом».",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/fr/words/proches.mp3",
+    "verified": false
+  }
+]

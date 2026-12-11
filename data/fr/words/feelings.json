@@ -1,0 +1,243 @@
+[
+  {
+    "id": "heureux",
+    "concept": "happy",
+    "text": "heureux",
+    "en": "Happy",
+    "ru": "Счастливый",
+    "ipa": "/œ.ʁø/",
+    "soundEn": "uh-RUH",
+    "soundRu": "ё-рё́",
+    "context": "Ж. р.: {{heureuse|ё-рё́з|счастливая}}. {{h|аш}} не читается. {{Je suis très heureux|жё сюи трэ-зё-рё́|я очень счастлив}}. Рад — {{content|коⁿ-та́ⁿ|довольный, рад}}.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/heureux.mp3",
+    "verified": false
+  },
+  {
+    "id": "triste",
+    "concept": "sad",
+    "text": "triste",
+    "en": "Sad",
+    "ru": "Грустный",
+    "ipa": "/tʁist/",
+    "soundEn": "treest",
+    "soundRu": "трист",
+    "context": "Одинаково в м. и ж. р. Скучать по кому-то — {{Tu me manques|тю мё ма́ⁿк|я скучаю по тебе}} (букв. «ты мне не хватаешь»). Скучно — {{Je m'ennuie|жё маⁿ-нюи́|мне скучно}}.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/triste.mp3",
+    "verified": false
+  },
+  {
+    "id": "fache",
+    "concept": "angry",
+    "text": "fâché",
+    "en": "Angry, cross",
+    "ru": "Сердитый",
+    "ipa": "/fa.ʃe/",
+    "soundEn": "fah-SHAY",
+    "soundRu": "фа-шэ́",
+    "context": "Ж. р.: {{fâchée|фа-шэ́|сердитая}}. Сильнее — {{en colère|аⁿ ко-лэ́р|в гневе}}: {{Il est en colère|и-лэ-таⁿ ко-лэ́р|он злится}}.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/fache.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-peur",
+    "concept": "im-afraid",
+    "text": "j'ai peur",
+    "en": "I'm afraid",
+    "ru": "Мне страшно, я боюсь",
+    "ipa": "/ʒe pœʁ/",
+    "soundEn": "zhay PUHR",
+    "soundRu": "жэ пё́р",
+    "context": "Буквально «у меня страх». {{J'ai peur des chiens|жэ пёр дэ шьэ́ⁿ|я боюсь собак}}. {{N'ayez pas peur|нэ-йэ па пё́р|не бойтесь}}.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/jai-peur.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-suis-content",
+    "concept": "im-glad",
+    "text": "je suis content / contente",
+    "en": "I'm glad (man / woman)",
+    "ru": "Я рад / рада",
+    "ipa": "/ʒə sɥi kɔ̃.tɑ̃ ‖ ʒə sɥi kɔ̃.tɑ̃t/",
+    "soundEn": "zhuh swee kohⁿ-TAHⁿ / zhuh swee kohⁿ-TAHⁿT",
+    "soundRu": "жё сюи коⁿ-та́ⁿ / жё сюи коⁿ-та́ⁿт",
+    "context": "Женщина говорит {{contente|коⁿ-та́ⁿт|рада}} — со «т» на конце. {{Je suis content de vous voir|жё сюи коⁿ-таⁿ дё ву вуа́р|рад вас видеть}}.",
+    "say": "je suis content, contente",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/je-suis-content.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-minquiete",
+    "concept": "im-worried",
+    "text": "je m'inquiète",
+    "en": "I'm worried",
+    "ru": "Я волнуюсь",
+    "ipa": "/ʒə mɛ̃.kjɛt/",
+    "soundEn": "zhuh maⁿ-KYET",
+    "soundRu": "жё мэⁿ-кьэ́т",
+    "context": "Успокоить: {{Ne vous inquiétez pas|нё ву-зэⁿ-кьэ-тэ па́|не волнуйтесь}}; между своими коротко — {{T'inquiète !|тэⁿ-кьэ́т|не парься!}}",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/je-minquiete.mp3",
+    "verified": false
+  },
+  {
+    "id": "surpris",
+    "concept": "surprised",
+    "text": "surpris",
+    "en": "Surprised",
+    "ru": "Удивлённый",
+    "ipa": "/syʁ.pʁi/",
+    "soundEn": "sür-PREE",
+    "soundRu": "сюр-при́",
+    "context": "Ж. р.: {{surprise|сюр-при́з|удивлённая; сюрприз}} — и «сюрприз». {{Quelle surprise !|кэль сюр-при́з|вот это сюрприз!}}",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/surpris.mp3",
+    "verified": false
+  },
+  {
+    "id": "calme",
+    "concept": "calm",
+    "text": "calme",
+    "en": "Calm",
+    "ru": "Спокойный",
+    "ipa": "/kalm/",
+    "soundEn": "kahlm",
+    "soundRu": "кальм",
+    "context": "Одинаково в м. и ж. р. {{Restez calme|рэс-тэ ка́льм|сохраняйте спокойствие}}. Тихий район — {{un quartier calme|эⁿ кар-тьэ ка́льм|тихий район}}.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/calme.mp3",
+    "verified": false
+  },
+  {
+    "id": "gentil",
+    "concept": "kind",
+    "text": "gentil",
+    "en": "Kind, nice",
+    "ru": "Добрый, милый",
+    "ipa": "/ʒɑ̃.ti/",
+    "soundEn": "zhahⁿ-TEE",
+    "soundRu": "жаⁿ-ти́",
+    "context": "Ж. р.: {{gentille|жаⁿ-ти́й|добрая, милая}}. {{C'est gentil !|сэ жаⁿ-ти́|как мило! спасибо!}} — частая форма благодарности.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/gentil.mp3",
+    "verified": false
+  },
+  {
+    "id": "joyeux",
+    "concept": "cheerful",
+    "text": "joyeux",
+    "en": "Cheerful, joyful",
+    "ru": "Весёлый, радостный",
+    "ipa": "/ʒwa.jø/",
+    "soundEn": "zhwah-YUH",
+    "soundRu": "жуа-йё́",
+    "context": "Ж. р.: {{joyeuse|жуа-йё́з|весёлая}}. {{Joyeux Noël !|жуа-йё но-э́ль|с Рождеством!}} Смешной — {{drôle|дроль|смешной, забавный}}.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/joyeux.mp3",
+    "verified": false
+  },
+  {
+    "id": "intelligent",
+    "concept": "clever",
+    "text": "intelligent",
+    "en": "Clever, intelligent",
+    "ru": "Умный",
+    "ipa": "/ɛ̃.te.li.ʒɑ̃/",
+    "soundEn": "aⁿ-tay-lee-ZHAHⁿ",
+    "soundRu": "эⁿ-тэ-ли-жа́ⁿ",
+    "context": "Ж. р.: {{intelligente|эⁿ-тэ-ли-жа́ⁿт|умная}}. В разговоре — {{malin|ма-лэ́ⁿ|хитрый, сообразительный}}.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/intelligent.mp3",
+    "verified": false
+  },
+  {
+    "id": "paresseux",
+    "concept": "lazy",
+    "text": "paresseux",
+    "en": "Lazy",
+    "ru": "Ленивый",
+    "ipa": "/pa.ʁɛ.sø/",
+    "soundEn": "pah-reh-SUH",
+    "soundRu": "па-рэ-сё́",
+    "context": "Ж. р.: {{paresseuse|па-рэ-сё́з|ленивая}}. Разг.: {{J'ai la flemme|жэ ла флэ́м|мне лень}}.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/paresseux.mp3",
+    "verified": false
+  },
+  {
+    "id": "sympa",
+    "concept": "friendly",
+    "text": "sympa",
+    "en": "Nice, friendly",
+    "ru": "Приятный, дружелюбный",
+    "ipa": "/sɛ̃.pa/",
+    "soundEn": "saⁿ-PAH",
+    "soundRu": "сэⁿ-па́",
+    "context": "Ловушка: полностью {{sympathique|сэⁿ-па-ти́к|приятный, славный}} — это «приятный в общении», а не «симпатичный внешне». Красивый — {{beau|бо|красивый}}, {{mignon|ми-ньо́ⁿ|милый, хорошенький}}.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/sympa.mp3",
+    "verified": false
+  },
+  {
+    "id": "timide",
+    "concept": "shy",
+    "text": "timide",
+    "en": "Shy",
+    "ru": "Стеснительный",
+    "ipa": "/ti.mid/",
+    "soundEn": "tee-MEED",
+    "soundRu": "ти-ми́д",
+    "context": "Одинаково в м. и ж. р.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/timide.mp3",
+    "verified": false
+  },
+  {
+    "id": "fier",
+    "concept": "proud",
+    "text": "fier",
+    "en": "Proud",
+    "ru": "Гордый",
+    "ipa": "/fjɛʁ/",
+    "soundEn": "fyehr",
+    "soundRu": "фьэр",
+    "context": "Здесь {{r|эр}} на конце читается. Ж. р.: {{fière|фьэр|гордая}} — звучит так же. {{Je suis fier de toi|жё сюи фьэр дё туа́|я тобой горжусь}}.",
+    "categories": [
+      "feelings"
+    ],
+    "audio": "audio/fr/words/fier.mp3",
+    "verified": false
+  }
+]
