@@ -1,0 +1,336 @@
+[
+  {
+    "id": "portable",
+    "concept": "mobile-phone",
+    "text": "le portable",
+    "gender": "m",
+    "en": "Mobile phone",
+    "ru": "Мобильный",
+    "ipa": "/lə pɔʁ.tabl/",
+    "soundEn": "luh por-TAHBL",
+    "soundRu": "лё пор-та́бль",
+    "context": "Сокращение от {{le téléphone portable|лё тэ-лэ-фон пор-та́бль|мобильный телефон}}. Ноутбук тоже иногда {{un portable|эⁿ пор-та́бль|ноутбук; мобильный}} — по смыслу понятно.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/portable.mp3",
+    "verified": false
+  },
+  {
+    "id": "smartphone",
+    "concept": "smartphone",
+    "text": "le smartphone",
+    "gender": "m",
+    "en": "Smartphone",
+    "ru": "Смартфон",
+    "ipa": "/lə smaʁt.fɔn/",
+    "soundEn": "luh smahrt-FON",
+    "soundRu": "лё смарт-фо́н",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/smartphone.mp3",
+    "verified": false
+  },
+  {
+    "id": "chargeur",
+    "concept": "charger",
+    "text": "le chargeur",
+    "gender": "m",
+    "en": "Charger",
+    "ru": "Зарядка",
+    "ipa": "/lə ʃaʁ.ʒœʁ/",
+    "soundEn": "luh shahr-ZHUHR",
+    "soundRu": "лё шар-жё́р",
+    "context": "{{Vous avez un chargeur ?|ву-за-вэ эⁿ шар-жё́р|у вас есть зарядка?}} Зарядить — {{recharger|рё-шар-жэ́|зарядить}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/chargeur.mp3",
+    "verified": false
+  },
+  {
+    "id": "batterie",
+    "concept": "battery",
+    "text": "la batterie",
+    "gender": "f",
+    "en": "Battery",
+    "ru": "Батарея, аккумулятор",
+    "ipa": "/la ba.tʁi/",
+    "soundEn": "lah bah-TREE",
+    "soundRu": "ла ба-три́",
+    "context": "Сел телефон: {{Je n'ai plus de batterie|жё нэ плю дё ба-три́|у меня сел телефон}}. Пальчиковая батарейка — {{la pile|ла пи́ль|батарейка}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/batterie.mp3",
+    "verified": false
+  },
+  {
+    "id": "wifi",
+    "concept": "wi-fi",
+    "text": "le wifi",
+    "gender": "m",
+    "en": "Wi-Fi",
+    "ru": "Вай-фай",
+    "ipa": "/lə wi.fi/",
+    "soundEn": "luh wee-FEE",
+    "soundRu": "лё уи-фи́",
+    "context": "Читается «уифи́». {{Quel est le code wifi ?|кэ-лэ лё код уи-фи́|какой пароль от вай-фая?}}",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/wifi.mp3",
+    "verified": false
+  },
+  {
+    "id": "mot-de-passe",
+    "concept": "password",
+    "text": "le mot de passe",
+    "gender": "m",
+    "en": "Password",
+    "ru": "Пароль",
+    "ipa": "/lə mo də pas/",
+    "soundEn": "luh moh duh PAHS",
+    "soundRu": "лё мо дё па́с",
+    "context": "Букв. «слово для прохода». {{Mot de passe oublié ?|мо дё па-су-бли-йэ́|забыли пароль?}} — ссылка на сайтах.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/mot-de-passe.mp3",
+    "verified": false
+  },
+  {
+    "id": "carte-sim",
+    "concept": "sim-card",
+    "text": "la carte SIM",
+    "gender": "f",
+    "en": "SIM card",
+    "ru": "SIM-карта",
+    "ipa": "/la kaʁt sim/",
+    "soundEn": "lah kahrt SEEM",
+    "soundRu": "ла карт си́м",
+    "context": "{{SIM|сим|сим}} читается «сим».",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/carte-sim.mp3",
+    "verified": false
+  },
+  {
+    "id": "numero",
+    "concept": "number",
+    "text": "le numéro",
+    "gender": "m",
+    "en": "Number (phone, room)",
+    "ru": "Номер",
+    "ipa": "/lə ny.me.ʁo/",
+    "soundEn": "luh nü-may-ROH",
+    "soundRu": "лё ню-мэ-ро́",
+    "context": "{{Vous avez quel numéro ?|ву-за-вэ кэль ню-мэ-ро́|какой у вас номер?}} Номера телефонов диктуют парами: «06 12 34…» — {{zéro six, douze, trente-quatre|зэ-ро си́с, дуз, траⁿт-ка́тр|ноль шесть, двенадцать, тридцать четыре}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/numero.mp3",
+    "verified": false
+  },
+  {
+    "id": "appel",
+    "concept": "call",
+    "text": "l'appel",
+    "gender": "m",
+    "en": "Call",
+    "ru": "Звонок",
+    "ipa": "/la.pɛl/",
+    "soundEn": "lah-PEL",
+    "soundRu": "ла-пэ́ль",
+    "context": "Позвонить — {{appeler|а-плэ́|звонить}}. Звонок в дверь — {{la sonnette|ла со-нэ́т|дверной звонок}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/appel.mp3",
+    "verified": false
+  },
+  {
+    "id": "appel-manque",
+    "concept": "missed-call",
+    "text": "l'appel manqué",
+    "gender": "m",
+    "en": "Missed call",
+    "ru": "Пропущенный звонок",
+    "ipa": "/la.pɛl mɑ̃.ke/",
+    "soundEn": "lah-pel mahⁿ-KAY",
+    "soundRu": "ла-пэль маⁿ-кэ́",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/appel-manque.mp3",
+    "verified": false
+  },
+  {
+    "id": "message",
+    "concept": "message",
+    "text": "le message",
+    "gender": "m",
+    "en": "Message",
+    "ru": "Сообщение",
+    "ipa": "/lə me.saʒ/",
+    "soundEn": "luh may-SAHZH",
+    "soundRu": "лё мэ-са́ж",
+    "context": "СМС — {{le texto|лё тэк-сто́|эсэмэска}} или {{le SMS|лё э-сэ-мэ́с|СМС}}. Уведомление — {{la notification|ла но-ти-фи-ка-сьо́ⁿ|уведомление}}. Голосовая почта — {{la messagerie|ла мэ-саж-ри́|автоответчик}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/message.mp3",
+    "verified": false
+  },
+  {
+    "id": "application",
+    "concept": "app",
+    "text": "l'application",
+    "gender": "f",
+    "en": "App",
+    "ru": "Приложение",
+    "ipa": "/la.pli.ka.sjɔ̃/",
+    "soundEn": "lah-plee-kah-SYOHⁿ",
+    "soundRu": "ла-пли-ка-сьо́ⁿ",
+    "context": "Коротко — {{l'appli|ла-пли́|приложение}}. {{Téléchargez l'appli|тэ-лэ-шар-жэ ла-пли́|скачайте приложение}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/application.mp3",
+    "verified": false
+  },
+  {
+    "id": "ecran",
+    "concept": "screen",
+    "text": "l'écran",
+    "gender": "m",
+    "en": "Screen",
+    "ru": "Экран",
+    "ipa": "/le.kʁɑ̃/",
+    "soundEn": "lay-KRAHⁿ",
+    "soundRu": "лэ-кра́ⁿ",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/ecran.mp3",
+    "verified": false
+  },
+  {
+    "id": "ordinateur-portable",
+    "concept": "laptop",
+    "text": "l'ordinateur portable",
+    "gender": "m",
+    "en": "Laptop",
+    "ru": "Ноутбук",
+    "ipa": "/lɔʁ.di.na.tœʁ pɔʁ.tabl/",
+    "soundEn": "lor-dee-nah-tuhr por-TAHBL",
+    "soundRu": "лор-ди-на-тёр пор-та́бль",
+    "context": "В разговоре просто {{le portable|лё пор-та́бль|ноутбук; мобильный}} или {{le PC portable|лё пэ-сэ пор-та́бль|ноутбук}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/ordinateur-portable.mp3",
+    "verified": false
+  },
+  {
+    "id": "code",
+    "concept": "code",
+    "text": "le code",
+    "gender": "m",
+    "en": "Code",
+    "ru": "Код",
+    "ipa": "/lə kɔd/",
+    "soundEn": "luh KOD",
+    "soundRu": "лё ко́д",
+    "context": "Код из СМС — {{le code de confirmation|лё код дё коⁿ-фир-ма-сьо́ⁿ|код подтверждения}}. Код подъезда — {{le digicode|лё ди-жи-ко́д|кодовый замок}}. ПИН-код — {{le code secret|лё код сё-крэ́|ПИН-код}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/code.mp3",
+    "verified": false
+  },
+  {
+    "id": "video",
+    "concept": "video",
+    "text": "la vidéo",
+    "gender": "f",
+    "en": "Video",
+    "ru": "Видео",
+    "ipa": "/la vi.de.o/",
+    "soundEn": "lah vee-day-OH",
+    "soundRu": "ла ви-дэ-о́",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/video.mp3",
+    "verified": false
+  },
+  {
+    "id": "ecouteurs",
+    "concept": "headphones",
+    "text": "les écouteurs",
+    "gender": "m",
+    "en": "Earphones, headphones",
+    "ru": "Наушники",
+    "ipa": "/le.ze.ku.tœʁ/",
+    "soundEn": "lay-zay-koo-TUHR",
+    "soundRu": "лэ-зэ-ку-тё́р",
+    "context": "Вкладыши. Большие наушники — {{le casque|лё ка́ск|наушники; шлем}}, это же слово — шлем.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/ecouteurs.mp3",
+    "verified": false
+  },
+  {
+    "id": "telechargement",
+    "concept": "download",
+    "text": "le téléchargement",
+    "gender": "m",
+    "en": "Download",
+    "ru": "Скачивание",
+    "ipa": "/lə te.le.ʃaʁ.ʒə.mɑ̃/",
+    "soundEn": "luh tay-lay-shahr-zhuh-MAHⁿ",
+    "soundRu": "лё тэ-лэ-шар-жё-ма́ⁿ",
+    "context": "Скачать — {{télécharger|тэ-лэ-шар-жэ́|скачать}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/telechargement.mp3",
+    "verified": false
+  },
+  {
+    "id": "allumer",
+    "concept": "switching-on",
+    "text": "allumer",
+    "en": "To switch on",
+    "ru": "Включить",
+    "ipa": "/a.ly.me/",
+    "soundEn": "ah-lü-MAY",
+    "soundRu": "а-лю-мэ́",
+    "context": "И «зажечь»: {{allumer la lumière|а-лю-мэ ла лю-мьэ́р|включить свет}}. На кнопках пишут {{Marche|марш|вкл.}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/allumer.mp3",
+    "verified": false
+  },
+  {
+    "id": "eteindre",
+    "concept": "switching-off",
+    "text": "éteindre",
+    "en": "To switch off",
+    "ru": "Выключить",
+    "ipa": "/e.tɛ̃dʁ/",
+    "soundEn": "ay-TAⁿDR",
+    "soundRu": "э-тэ́ⁿдр",
+    "context": "{{Éteignez vos téléphones|э-тэ-ньэ во тэ-лэ-фо́н|выключите телефоны}}. На кнопках пишут {{Arrêt|а-рэ́|выкл.}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/fr/words/eteindre.mp3",
+    "verified": false
+  }
+]

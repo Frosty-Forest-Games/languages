@@ -1215,5 +1215,156 @@
     ],
     "audio": "audio/fr/words/creme-brulee.mp3",
     "verified": false
+  },
+  {
+    "id": "noix",
+    "concept": "walnut",
+    "text": "la noix",
+    "gender": "f",
+    "en": "Walnut",
+    "ru": "Грецкий орех",
+    "ipa": "/la nwa/",
+    "soundEn": "lah NWAH",
+    "soundRu": "ла нуа́",
+    "context": "{{x|икс}} не читается. Орехи вообще — {{les fruits secs|лэ фрюи сэ́к|орехи, сухофрукты}}. Кокос — {{la noix de coco|ла нуа дё ко-ко́|кокос}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/noix.mp3",
+    "verified": false
+  },
+  {
+    "id": "eau-minerale",
+    "concept": "mineral-water",
+    "text": "l'eau minérale",
+    "gender": "f",
+    "en": "Mineral water",
+    "ru": "Минеральная вода",
+    "ipa": "/lo mi.ne.ʁal/",
+    "soundEn": "loh mee-nay-RAHL",
+    "soundRu": "ло ми-нэ-ра́ль",
+    "context": "С газом — {{l'eau gazeuse|ло га-зё́з|газированная вода}}, без газа — {{l'eau plate|ло пла́т|негазированная вода}}. Бесплатная вода из-под крана — {{une carafe d'eau|юн ка-раф до́|графин воды}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/eau-minerale.mp3",
+    "verified": false
+  },
+  {
+    "id": "limonade",
+    "concept": "lemonade",
+    "text": "la limonade",
+    "gender": "f",
+    "en": "Lemonade (clear fizzy drink)",
+    "ru": "Лимонад",
+    "ipa": "/la li.mɔ.nad/",
+    "soundEn": "lah lee-moh-NAHD",
+    "soundRu": "ла ли-мо-на́д",
+    "context": "Прозрачная сладкая газировка. Свежий лимонный сок с водой — {{le citron pressé|лё си-троⁿ прэ-сэ́|выжатый лимон}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/fr/words/limonade.mp3",
+    "verified": false
+  },
+  {
+    "id": "pasteque",
+    "concept": "watermelon",
+    "text": "la pastèque",
+    "gender": "f",
+    "en": "Watermelon",
+    "ru": "Арбуз",
+    "ipa": "/la pas.tɛk/",
+    "soundEn": "lah pahs-TEK",
+    "soundRu": "ла пас-тэ́к",
+    "context": "Дыня — {{le melon|лё мё-ло́ⁿ|дыня}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/pasteque.mp3",
+    "verified": false
+  },
+  {
+    "id": "grenade",
+    "concept": "pomegranate",
+    "text": "la grenade",
+    "gender": "f",
+    "en": "Pomegranate",
+    "ru": "Гранат",
+    "ipa": "/la ɡʁə.nad/",
+    "soundEn": "lah gruh-NAHD",
+    "soundRu": "ла грё-на́д",
+    "context": "И граната (оружие), и город Гранада.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/grenade.mp3",
+    "verified": false
+  },
+  {
+    "id": "figue",
+    "concept": "fig",
+    "text": "la figue",
+    "gender": "f",
+    "en": "Fig",
+    "ru": "Инжир",
+    "ipa": "/la fiɡ/",
+    "soundEn": "lah FEEG",
+    "soundRu": "ла фи́г",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/fr/words/figue.mp3",
+    "verified": false
+  },
+  {
+    "id": "truite",
+    "concept": "trout",
+    "text": "la truite",
+    "gender": "f",
+    "en": "Trout",
+    "ru": "Форель",
+    "ipa": "/la tʁɥit/",
+    "soundEn": "lah TRWEET",
+    "soundRu": "ла трюи́т",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/fr/words/truite.mp3",
+    "verified": false
+  },
+  {
+    "id": "haricots",
+    "concept": "beans",
+    "text": "les haricots",
+    "gender": "m",
+    "en": "Beans",
+    "ru": "Фасоль",
+    "ipa": "/le a.ʁi.ko/",
+    "soundEn": "lay ah-ree-KOH",
+    "soundRu": "лэ а-ри-ко́",
+    "context": "Здесь {{h|аш}} «придыхательное»: связки нет, читается «ле арико́». Белая фасоль — {{les haricots blancs|лэ а-ри-ко бла́ⁿ|белая фасоль}}, стручковая — {{les haricots verts|лэ а-ри-ко вэ́р|стручковая фасоль}}.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/haricots.mp3",
+    "verified": false
+  },
+  {
+    "id": "coriandre",
+    "concept": "coriander",
+    "text": "la coriandre",
+    "gender": "f",
+    "en": "Coriander (cilantro)",
+    "ru": "Кинза",
+    "ipa": "/la kɔ.ʁjɑ̃dʁ/",
+    "soundEn": "lah koh-RYAHⁿDR",
+    "soundRu": "ла ко-рья́ⁿдр",
+    "context": "В обычных супермаркетах бывает редко; ищите в азиатских и восточных лавках.",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/fr/words/coriandre.mp3",
+    "verified": false
   }
 ]

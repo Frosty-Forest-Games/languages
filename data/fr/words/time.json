@@ -821,5 +821,155 @@
       "time-dates"
     ],
     "verified": false
+  },
+  {
+    "id": "et-demie",
+    "concept": "half",
+    "text": "et demie",
+    "en": "Half past",
+    "ru": "Половина (о времени)",
+    "ipa": "/e də.mi/",
+    "soundEn": "ay duh-MEE",
+    "soundRu": "э дё-ми́",
+    "context": "{{Il est trois heures et demie|и-лэ труа-зёр э дё-ми́|половина четвёртого}} — букв. «три часа и половина». Четверть — {{et quart|э ка́р|с четвертью}}. Половина чего-то — {{la moitié|ла муа-тьэ́|половина}}.",
+    "categories": [
+      "time-clock"
+    ],
+    "audio": "audio/fr/words/et-demie.mp3",
+    "verified": false
+  },
+  {
+    "id": "date",
+    "concept": "date-full-date-e-g-on-a-form",
+    "text": "la date",
+    "gender": "f",
+    "en": "Date",
+    "ru": "Дата, число",
+    "ipa": "/la dat/",
+    "soundEn": "lah DAHT",
+    "soundRu": "ла да́т",
+    "context": "Какое сегодня число? — {{On est le combien ?|оⁿ-нэ лё коⁿ-бьэ́ⁿ|какое сегодня число?}} Дата рождения в анкете — {{la date de naissance|ла дат дё нэ-са́ⁿс|дата рождения}}.",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/fr/words/date.mp3",
+    "verified": false
+  },
+  {
+    "id": "siecle",
+    "concept": "century",
+    "text": "le siècle",
+    "gender": "m",
+    "en": "Century",
+    "ru": "Век",
+    "ipa": "/lə sjɛkl/",
+    "soundEn": "luh SYEKL",
+    "soundRu": "лё сьэ́кль",
+    "context": "Пишут римскими цифрами: {{le XXIe siècle|лё вэⁿ-тэ-ю-ньэм сьэ́кль|XXI век}}.",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/fr/words/siecle.mp3",
+    "verified": false
+  },
+  {
+    "id": "anniversaire",
+    "concept": "birthday",
+    "text": "l'anniversaire",
+    "gender": "m",
+    "en": "Birthday",
+    "ru": "День рождения",
+    "ipa": "/la.ni.vɛʁ.sɛʁ/",
+    "soundEn": "lah-nee-vehr-SEHR",
+    "soundRu": "ла-ни-вэр-сэ́р",
+    "context": "И день рождения, и годовщина. {{Joyeux anniversaire !|жуа-йё-за-ни-вэр-сэ́р|с днём рождения!}} или {{Bon anniversaire !|бо-на-ни-вэр-сэ́р|с днём рождения!}}",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/fr/words/anniversaire.mp3",
+    "verified": false
+  },
+  {
+    "id": "fete",
+    "concept": "holiday",
+    "text": "la fête",
+    "gender": "f",
+    "en": "Holiday, feast day; party",
+    "ru": "Праздник; вечеринка",
+    "ipa": "/la fɛt/",
+    "soundEn": "lah FET",
+    "soundRu": "ла фэ́т",
+    "context": "Ещё «вечеринка» и именины. Государственный выходной — {{le jour férié|лё жур фэ-рьэ́|праздничный выходной}}: магазины закрыты.",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/fr/words/fete.mp3",
+    "verified": false
+  },
+  {
+    "id": "seconde",
+    "concept": "second",
+    "text": "la seconde",
+    "gender": "f",
+    "en": "Second",
+    "ru": "Секунда",
+    "ipa": "/la sə.ɡɔ̃d/",
+    "soundEn": "lah suh-GOHⁿD",
+    "soundRu": "ла сё-го́ⁿд",
+    "context": "{{c|сэ}} читается как «г»: «сё-го́нд». {{Une seconde !|юн сё-го́ⁿд|секунду!}}",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/seconde.mp3",
+    "verified": false
+  },
+  {
+    "id": "temps-time",
+    "concept": "time",
+    "text": "le temps",
+    "gender": "m",
+    "en": "Time",
+    "ru": "Время",
+    "ipa": "/lə tɑ̃/",
+    "soundEn": "luh TAHⁿ",
+    "soundRu": "лё та́ⁿ",
+    "context": "То же слово, что «погода». {{Je n'ai pas le temps|жё нэ па лё та́ⁿ|у меня нет времени}}. Который час? — {{Quelle heure est-il ?|кэ-лё-рэ-ти́ль|который час?}}, про часы говорят {{l'heure|лёр|час, время по часам}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/temps-time.mp3",
+    "verified": false
+  },
+  {
+    "id": "dabord",
+    "concept": "yet",
+    "text": "d'abord",
+    "en": "First, at first",
+    "ru": "Сначала",
+    "ipa": "/da.bɔʁ/",
+    "soundEn": "dah-BOR",
+    "soundRu": "да-бо́р",
+    "context": "{{d'abord|да-бо́р|сначала}}… {{ensuite|аⁿ-сюи́т|потом}}… Ещё не — {{pas encore|па-заⁿ-ко́р|ещё не}}: {{Pas encore|па-заⁿ-ко́р|ещё нет}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/dabord.mp3",
+    "verified": false
+  },
+  {
+    "id": "tous-les-jours",
+    "concept": "every-day",
+    "text": "tous les jours",
+    "en": "Every day",
+    "ru": "Каждый день",
+    "ipa": "/tu le ʒuʁ/",
+    "soundEn": "too lay ZHOOR",
+    "soundRu": "ту лэ жу́р",
+    "context": "Здесь {{s|эс}} в {{tous|ту|все}} не читается. Ежедневный, обычный — {{quotidien|ко-ти-дьэ́ⁿ|ежедневный}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/fr/words/tous-les-jours.mp3",
+    "verified": false
   }
 ]

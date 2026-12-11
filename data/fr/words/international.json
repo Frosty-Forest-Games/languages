@@ -518,5 +518,23 @@
     ],
     "audio": "audio/fr/words/temperature.mp3",
     "verified": false
+  },
+  {
+    "id": "cafe-place",
+    "concept": "cafe",
+    "text": "le café",
+    "gender": "m",
+    "en": "Café (the place)",
+    "ru": "Кафе",
+    "ipa": "/lə ka.fe/",
+    "soundEn": "luh kah-FAY",
+    "soundRu": "лё ка-фэ́",
+    "context": "То же слово, что «кофе». Похожие места: {{le bistrot|лё бис-тро́|бистро}}, {{la brasserie|ла брас-ри́|ресторан-пивная}}, {{le bar-tabac|лё бар-та-ба́|бар с табачной лавкой}}.",
+    "categories": [
+      "international",
+      "city"
+    ],
+    "audio": "audio/fr/words/cafe-place.mp3",
+    "verified": false
   }
 ]

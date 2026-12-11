@@ -1,0 +1,410 @@
+[
+  {
+    "id": "travail",
+    "concept": "work",
+    "text": "le travail",
+    "gender": "m",
+    "en": "Work, job",
+    "ru": "Работа",
+    "ipa": "/lə tʁa.vaj/",
+    "soundEn": "luh trah-VAHY",
+    "soundRu": "лё тра-ва́й",
+    "context": "{{ail|ай}} читается «ай». {{Je vais au travail|жё вэ-зо тра-ва́й|я иду на работу}}. Разг. — {{le boulot|лё бу-ло́|работа}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/travail.mp3",
+    "verified": false
+  },
+  {
+    "id": "metier",
+    "concept": "profession",
+    "text": "le métier",
+    "gender": "m",
+    "en": "Profession, trade",
+    "ru": "Профессия",
+    "ipa": "/lə me.tje/",
+    "soundEn": "luh may-TYAY",
+    "soundRu": "лё мэ-тьэ́",
+    "context": "{{Qu'est-ce que vous faites dans la vie ?|кэс-кё ву фэт даⁿ ла ви́|чем вы занимаетесь?}} — так спрашивают о профессии. В анкетах — {{la profession|ла про-фэ-сьо́ⁿ|профессия}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/metier.mp3",
+    "verified": false
+  },
+  {
+    "id": "patron",
+    "concept": "boss",
+    "text": "le patron",
+    "gender": "m",
+    "en": "Boss",
+    "ru": "Начальник, хозяин",
+    "ipa": "/lə pa.tʁɔ̃/",
+    "soundEn": "luh pah-TROHⁿ",
+    "soundRu": "лё па-тро́ⁿ",
+    "context": "Ж. р.: {{la patronne|ла па-тро́н|начальница, хозяйка}}. Непосредственный руководитель — {{le chef|лё шэ́ф|начальник, шеф}} или {{le, la responsable|лё ла рэс-поⁿ-са́бль|ответственный, руководитель}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/patron.mp3",
+    "verified": false
+  },
+  {
+    "id": "employe",
+    "concept": "employee",
+    "text": "l'employé",
+    "gender": "m",
+    "en": "Employee",
+    "ru": "Сотрудник, служащий",
+    "ipa": "/lɑ̃.plwa.je/",
+    "soundEn": "lahⁿ-plwah-YAY",
+    "soundRu": "лаⁿ-плуа-йэ́",
+    "context": "Ж. р.: {{l'employée|лаⁿ-плуа-йэ́|сотрудница}}. Сослуживец — {{le collègue|лё ко-лэ́г|коллега}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/employe.mp3",
+    "verified": false
+  },
+  {
+    "id": "entreprise",
+    "concept": "company",
+    "text": "l'entreprise",
+    "gender": "f",
+    "en": "Company, business",
+    "ru": "Компания, предприятие",
+    "ipa": "/lɑ̃.tʁə.pʁiz/",
+    "soundEn": "lahⁿ-truh-PREEZ",
+    "soundRu": "лаⁿ-трё-при́з",
+    "context": "Ещё {{la société|ла со-сьэ-тэ́|компания, общество}}: в названиях — {{SARL|эс-а-эр-э́ль|ООО}}, {{SA|эс-а́|АО}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/entreprise.mp3",
+    "verified": false
+  },
+  {
+    "id": "reunion",
+    "concept": "meeting",
+    "text": "la réunion",
+    "gender": "f",
+    "en": "Meeting",
+    "ru": "Встреча, совещание",
+    "ipa": "/la ʁe.y.njɔ̃/",
+    "soundEn": "lah ray-ü-NYOHⁿ",
+    "soundRu": "ла рэ-ю-ньо́ⁿ",
+    "context": "Деловая встреча вдвоём — {{le rendez-vous|лё раⁿ-дэ-ву́|встреча}}. {{Il est en réunion|и-лэ-таⁿ рэ-ю-ньо́ⁿ|он на совещании}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/reunion.mp3",
+    "verified": false
+  },
+  {
+    "id": "salaire",
+    "concept": "salary",
+    "text": "le salaire",
+    "gender": "m",
+    "en": "Salary, wages",
+    "ru": "Зарплата",
+    "ipa": "/lə sa.lɛʁ/",
+    "soundEn": "luh sah-LEHR",
+    "soundRu": "лё са-лэ́р",
+    "context": "Расчётный лист — {{la fiche de paie|ла фиш дё пэ́|расчётный лист}}: его просят при съёме жилья. Минимальная зарплата — {{le SMIC|лё сми́к|МРОТ}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/salaire.mp3",
+    "verified": false
+  },
+  {
+    "id": "jour-de-conge",
+    "concept": "day-off",
+    "text": "le jour de congé",
+    "gender": "m",
+    "en": "Day off",
+    "ru": "Выходной",
+    "ipa": "/lə ʒuʁ də kɔ̃.ʒe/",
+    "soundEn": "luh zhoor duh kohⁿ-ZHAY",
+    "soundRu": "лё жур дё коⁿ-жэ́",
+    "context": "Отпуск — {{les congés|лэ коⁿ-жэ́|отпуск}}, оплачиваемый — {{les congés payés|лэ коⁿ-жэ пэ-йэ́|оплачиваемый отпуск}}. Больничный — {{l'arrêt maladie|ла-рэ ма-ла-ди́|больничный}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/jour-de-conge.mp3",
+    "verified": false
+  },
+  {
+    "id": "cv",
+    "concept": "cv",
+    "text": "le CV",
+    "gender": "m",
+    "en": "CV, résumé",
+    "ru": "Резюме",
+    "ipa": "/lə se.ve/",
+    "soundEn": "luh say-VAY",
+    "soundRu": "лё сэ-вэ́",
+    "context": "Читается по буквам: «сэ-вэ́». Ловушка: {{le résumé|лё рэ-зю-мэ́|краткое изложение}} — это «краткое изложение», не резюме для работы. Сопроводительное письмо — {{la lettre de motivation|ла лэ-трё дё мо-ти-ва-сьо́ⁿ|мотивационное письмо}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/cv.mp3",
+    "verified": false
+  },
+  {
+    "id": "entretien-dembauche",
+    "concept": "job-interview",
+    "text": "l'entretien d'embauche",
+    "gender": "m",
+    "en": "Job interview",
+    "ru": "Собеседование",
+    "ipa": "/lɑ̃.tʁə.tjɛ̃ dɑ̃.boʃ/",
+    "soundEn": "lahⁿ-truh-tyaⁿ dahⁿ-BOHSH",
+    "soundRu": "лаⁿ-трё-тьэⁿ даⁿ-бо́ш",
+    "context": "{{embaucher|аⁿ-бо-шэ́|нанимать}} — нанимать. Коротко — {{un entretien|эⁿ-наⁿ-трё-тьэ́ⁿ|собеседование, беседа}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/entretien-dembauche.mp3",
+    "verified": false
+  },
+  {
+    "id": "mail",
+    "concept": "email",
+    "text": "le mail",
+    "gender": "m",
+    "en": "Email",
+    "ru": "Электронная почта, письмо",
+    "ipa": "/lə mɛl/",
+    "soundEn": "luh MEL",
+    "soundRu": "лё мэ́ль",
+    "context": "Читается «мэль». Ещё {{l'e-mail|ли-мэ́ль|имейл}}; официально — {{le courriel|лё ку-рьэ́ль|электронное письмо}}. Адрес в анкете — {{l'adresse e-mail|ла-дрэс и-мэ́ль|адрес эл. почты}}. Знак @ — {{arobase|а-ро-ба́з|«собака»}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/mail.mp3",
+    "verified": false
+  },
+  {
+    "id": "professeur",
+    "concept": "teacher",
+    "text": "le professeur",
+    "gender": "m",
+    "en": "Teacher",
+    "ru": "Учитель",
+    "ipa": "/lə pʁɔ.fɛ.sœʁ/",
+    "soundEn": "luh proh-feh-SUHR",
+    "soundRu": "лё про-фэ-сё́р",
+    "context": "Разг. — {{le, la prof|лё ла про́ф|учитель, учительница}}. Учительница в начальной школе — для детей {{la maîtresse|ла мэ-трэ́с|учительница}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/professeur.mp3",
+    "verified": false
+  },
+  {
+    "id": "eleve",
+    "concept": "pupil",
+    "text": "l'élève",
+    "gender": "m",
+    "en": "Pupil",
+    "ru": "Ученик",
+    "ipa": "/le.lɛv/",
+    "soundEn": "lay-LEV",
+    "soundRu": "лэ-лэ́в",
+    "context": "Одинаково для мальчика и девочки: {{une élève|ю-нэ-лэ́в|ученица}}. Студент — {{l'étudiant|лэ-тю-дья́ⁿ|студент}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/eleve.mp3",
+    "verified": false
+  },
+  {
+    "id": "enseignant",
+    "concept": "lecturer",
+    "text": "l'enseignant",
+    "gender": "m",
+    "en": "Teacher, lecturer",
+    "ru": "Преподаватель",
+    "ipa": "/lɑ̃.sɛ.ɲɑ̃/",
+    "soundEn": "lahⁿ-seh-NYAHⁿ",
+    "soundRu": "лаⁿ-сэ-ньа́ⁿ",
+    "context": "Общее слово для любого преподавателя. Ж. р.: {{l'enseignante|лаⁿ-сэ-ньа́ⁿт|преподавательница}}. В вузе студенты тоже говорят {{le prof|лё про́ф|преподаватель}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/enseignant.mp3",
+    "verified": false,
+    "doubt": "Точного слова «преподаватель вуза» нет: официальные звания — {{maître de conférences|мэтр дё коⁿ-фэ-ра́ⁿс|доцент}}, {{professeur des universités|про-фэ-сёр дэ-зю-ни-вэр-си-тэ́|профессор}}. Взято общее слово {{enseignant|аⁿ-сэ-ньа́ⁿ|преподаватель}}."
+  },
+  {
+    "id": "lecon",
+    "concept": "lesson",
+    "text": "la leçon",
+    "gender": "f",
+    "en": "Lesson",
+    "ru": "Урок",
+    "ipa": "/la lə.sɔ̃/",
+    "soundEn": "lah luh-SOHⁿ",
+    "soundRu": "ла лё-со́ⁿ",
+    "context": "Урок в расписании чаще {{le cours|лё ку́р|урок, занятие}}. Урок вождения — {{la leçon de conduite|ла лё-соⁿ дё коⁿ-дюи́т|урок вождения}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/lecon.mp3",
+    "verified": false
+  },
+  {
+    "id": "cours-magistral",
+    "concept": "lecture",
+    "text": "le cours magistral",
+    "gender": "m",
+    "en": "Lecture",
+    "ru": "Лекция",
+    "ipa": "/lə kuʁ ma.ʒis.tʁal/",
+    "soundEn": "luh koor mah-zhees-TRAHL",
+    "soundRu": "лё кур ма-жис-тра́ль",
+    "context": "Лекция в вузе; в расписании — {{CM|сэ-э́м|лекция (сокр.)}}. Ловушка: {{la lecture|ла лэк-тю́р|чтение}} — это «чтение». Публичная лекция — {{la conférence|ла коⁿ-фэ-ра́ⁿс|лекция, доклад}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/cours-magistral.mp3",
+    "verified": false
+  },
+  {
+    "id": "devoirs",
+    "concept": "homework",
+    "text": "les devoirs",
+    "gender": "m",
+    "en": "Homework",
+    "ru": "Домашнее задание",
+    "ipa": "/le də.vwaʁ/",
+    "soundEn": "lay duh-VWAHR",
+    "soundRu": "лэ дё-вуа́р",
+    "context": "Всегда во мн. ч.: {{faire ses devoirs|фэр сэ дё-вуа́р|делать уроки}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/devoirs.mp3",
+    "verified": false
+  },
+  {
+    "id": "examen",
+    "concept": "exam",
+    "text": "l'examen",
+    "gender": "m",
+    "en": "Exam",
+    "ru": "Экзамен",
+    "ipa": "/lɛɡ.za.mɛ̃/",
+    "soundEn": "leg-zah-MAⁿ",
+    "soundRu": "лэг-за-мэ́ⁿ",
+    "context": "Конец читается «мэⁿ». Ещё и медицинское обследование. Выпускной экзамен школы — {{le bac|лё ба́к|аттестат, выпускной экзамен}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/examen.mp3",
+    "verified": false
+  },
+  {
+    "id": "etudes",
+    "concept": "studying",
+    "text": "les études",
+    "gender": "f",
+    "en": "Studies",
+    "ru": "Учёба",
+    "ipa": "/le.ze.tyd/",
+    "soundEn": "lay-zay-TÜD",
+    "soundRu": "лэ-зэ-тю́д",
+    "context": "Всегда во мн. ч.: {{faire des études|фэр дэ-зэ-тю́д|учиться (в вузе)}}. Учиться — {{étudier|э-тю-дьэ́|учиться, изучать}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/etudes.mp3",
+    "verified": false
+  },
+  {
+    "id": "livre",
+    "concept": "book",
+    "text": "le livre",
+    "gender": "m",
+    "en": "Book",
+    "ru": "Книга",
+    "ipa": "/lə livʁ/",
+    "soundEn": "luh LEEVR",
+    "soundRu": "лё ли́вр",
+    "context": "Ловушка: {{la livre|ла ли́вр|фунт; полкило}} — ж. р., «фунт». Книжный магазин — {{la librairie|ла ли-брэ-ри́|книжный магазин}}, библиотека — {{la bibliothèque|ла би-бли-йо-тэ́к|библиотека}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/livre.mp3",
+    "verified": false
+  },
+  {
+    "id": "manuel",
+    "concept": "textbook",
+    "text": "le manuel",
+    "gender": "m",
+    "en": "Textbook",
+    "ru": "Учебник",
+    "ipa": "/lə ma.nɥɛl/",
+    "soundEn": "luh mah-NWEL",
+    "soundRu": "лё ма-нюэ́ль",
+    "context": "И «инструкция»: {{le manuel d'utilisation|лё ма-нюэль дю-ти-ли-за-сьо́ⁿ|руководство пользователя}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/manuel.mp3",
+    "verified": false
+  },
+  {
+    "id": "cahier",
+    "concept": "exercise-book",
+    "text": "le cahier",
+    "gender": "m",
+    "en": "Exercise book",
+    "ru": "Тетрадь",
+    "ipa": "/lə ka.je/",
+    "soundEn": "luh kah-YAY",
+    "soundRu": "лё ка-йэ́",
+    "context": "{{h|аш}} и {{r|эр}} не читаются: «ка-йе́».",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/cahier.mp3",
+    "verified": false
+  },
+  {
+    "id": "stylo",
+    "concept": "pen",
+    "text": "le stylo",
+    "gender": "m",
+    "en": "Pen",
+    "ru": "Ручка",
+    "ipa": "/lə sti.lo/",
+    "soundEn": "luh stee-LOH",
+    "soundRu": "лё сти-ло́",
+    "context": "Шариковая ручка — {{un stylo bille|эⁿ сти-ло би́й|шариковая ручка}}. Ручка двери — {{la poignée|ла пуа-ньэ́|ручка двери}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/stylo.mp3",
+    "verified": false
+  },
+  {
+    "id": "crayon",
+    "concept": "pencil",
+    "text": "le crayon",
+    "gender": "m",
+    "en": "Pencil",
+    "ru": "Карандаш",
+    "ipa": "/lə kʁɛ.jɔ̃/",
+    "soundEn": "luh kreh-YOHⁿ",
+    "soundRu": "лё крэ-йо́ⁿ",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/fr/words/crayon.mp3",
+    "verified": false
+  }
+]
