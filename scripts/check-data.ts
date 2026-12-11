@@ -33,6 +33,7 @@ const FOREIGN: Record<string, RegExp> = {
   no: /[A-Za-zÀ-ÖØ-öø-ž]+/,
   da: /[A-Za-zÀ-ÖØ-öø-ž]+/,
   tr: /[A-Za-zÀ-ÖØ-öø-ž]+/, // ğ ı İ ş are inside À-ž
+  de: /[A-Za-zÀ-ÖØ-öø-ž]+/,
 };
 const NOTE_FIELDS = ['context', 'rule', 'notes', 'doubt'];
 
@@ -128,7 +129,7 @@ const concepts = new Map<string, Map<string, Map<string, string>>>();
 for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSync(join(ROOT, d)).isDirectory())) {
   const config = JSON.parse(readFileSync(join(ROOT, lang, 'config.json'), 'utf8')) as {
     code: string; cardKind: string; sections: Section[]; variants?: { code: string }[];
-    voices?: Record<string, unknown>; regionVoices?: Record<string, unknown>; sisters?: string;
+    voices?: Record<string, unknown>; regionVoices?: Record<string, unknown>; regions?: Record<string, unknown>; sisters?: string;
     conjugation?: Conjugation; readingSigns?: Record<string, string>;
   };
   checkConjugationConfig(lang, config.conjugation);
@@ -213,6 +214,7 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
             for (const f of ['text', 'soundEn', 'soundRu']) if (!a[f]) warn(at, `also said "${a.text ?? i + 1}": missing "${f}"`);
             if (a.audio !== undefined && (typeof a.audio !== 'string' || !a.audio.endsWith('.mp3'))) warn(at, `also said "${a.text}": audio must be an .mp3 path`);
             if (a.text && a.text === c.text) warn(at, `also said "${a.text}" is the same as the card's own text`);
+            if (a.region !== undefined && !config.regions?.[String(a.region)]) warn(at, `also said "${a.text}": region "${a.region}" is not in the config's "regions"`);
             checkNote(`${at} also said "${a.text}"`, lang, a.note, 'note');
           }
           for (const f of (c.forms as Record<string, unknown>[] | undefined) ?? [])
@@ -347,6 +349,13 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         ...[20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), p.tens[t]]),
         ['100', p.hundred], ['1000', p.thousand], ['og', p.and], ['1 (krone)', p.money.oneMajor], ['krone', p.money.major.one],
         ['kroner', p.money.major.many], ['øre', p.money.minor],
+      ];
+    } else if (parts.system === 'german') {
+      const p = parts;
+      pieces = [
+        ...units,
+        ...[20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), p.tens[t]]),
+        ['ein', p.one], ['und', p.and], ['100', p.hundred], ['1000', p.thousand], ['money major', p.money.major], ['money minor', p.money.minor],
       ];
     } else if (parts.system === 'turkish') {
       const p = parts;

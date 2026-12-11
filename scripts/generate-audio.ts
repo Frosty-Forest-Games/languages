@@ -170,7 +170,9 @@ function collectJobs(): { jobs: Job[]; warnings: string[] } {
                 add(verbFormAudio({ ...c, lang } as unknown as WordCard, tense, person), say(form), voices, `${where} ${tense} ${person}`);
           }
           // "Also said" variants of a phrase: each has its own file.
-          for (const a of (c.alsoSaid as Raw[] | undefined) ?? []) add(a.audio, say(a), voices, `${where} also said "${a.text}"`);
+          // A regional one (German 🇦🇹 / 🇨🇭) is said in that region's voice.
+          for (const a of (c.alsoSaid as Raw[] | undefined) ?? [])
+            add(a.audio, say(a), (a.region ? regionVoice(String(a.region)) : undefined) ?? voices, `${where} also said "${a.text}"`);
           for (const e of (c.examples as Raw[] | undefined) ?? []) {
             if (typeof e.audio === 'string') add(e.audio, say(e), voices, `${where} example "${e.text}"`);
             else if (e.audio && typeof e.audio === 'object') {

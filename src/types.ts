@@ -1,6 +1,6 @@
 // Shapes of the config and content files in data/. See docs/00-APP-PLAN.md §4 for the fields.
 
-export type LangCode = 'ka' | 'pl' | 'fr' | 'es' | 'hy' | 'sv' | 'no' | 'da' | 'tr' | 'en';
+export type LangCode = 'ka' | 'pl' | 'fr' | 'es' | 'hy' | 'sv' | 'no' | 'da' | 'tr' | 'de' | 'en';
 export type SectionId = 'letters' | 'reading' | 'words' | 'phrases';
 export type Mode = 'learn' | 'test' | 'quiz';
 export type Gender = 'm' | 'f' | 'n';
@@ -82,6 +82,8 @@ export interface LangConfig {
   voices: Record<string, Voices>;
   /** English regions that aren't accents in Settings (ca, nz, za, scot…): their own voices, or the accent they borrow. */
   regionVoices?: Record<string, Voices | string>;
+  /** Regions named on "Also said" variants (German: at, ch): a flag and a name for the small tag. */
+  regions?: Record<string, { name: string; flag: string }>;
   variants?: VariantDef[];
   defaultVariants?: { show: string[]; main: string };
   /**
@@ -168,6 +170,8 @@ export interface AlsoSaid {
   note?: string;
   /** audio/<lang>/phrases/<card id>.also-1.mp3 */
   audio?: string;
+  /** Said in one region only (German: "at" Austria, "ch" Switzerland): a key of the config's `regions`. Its audio uses that region's voice. */
+  region?: string;
 }
 
 /** Audio is a path ("audio/ka/words/x.mp3") or, for Spanish, one path per variant. */

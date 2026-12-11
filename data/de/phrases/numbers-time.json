@@ -1,0 +1,501 @@
+[
+  {
+    "id": "um-wie-viel-uhr",
+    "text": "Um wie viel Uhr?",
+    "en": "At what time?",
+    "ru": "Во сколько?",
+    "ipa": "/ʊm viː fiːl ˈuːɐ̯/",
+    "soundEn": "um vee feel oor",
+    "soundRu": "ум вии фииль уа",
+    "breakdown": [
+      {
+        "text": "um",
+        "soundRu": "ум",
+        "en": "at",
+        "ru": "в"
+      },
+      {
+        "text": "wie viel",
+        "soundRu": "вии фииль",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "Uhr",
+        "soundRu": "уа",
+        "en": "o’clock",
+        "ru": "час"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/de/phrases/um-wie-viel-uhr.mp3",
+    "verified": false
+  },
+  {
+    "id": "der-wievielte-ist-heute",
+    "text": "Der Wievielte ist heute?",
+    "en": "What’s the date today?",
+    "ru": "Какое сегодня число?",
+    "ipa": "/deːɐ̯ ˈviː.fiːl.tə ɪst ˈhɔʏ̯.tə/",
+    "soundEn": "dehr VEE-feel-te ist HOY-te",
+    "soundRu": "дэа вии́-фииль-тэ ист хо́й-тэ",
+    "breakdown": [
+      {
+        "text": "der Wievielte",
+        "soundRu": "дэа вии́-фииль-тэ",
+        "en": "the how-manyth",
+        "ru": "который по счёту"
+      },
+      {
+        "text": "ist",
+        "soundRu": "ист",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "heute",
+        "soundRu": "хо́й-тэ",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "context": "Ответ: {{Heute ist der erste Mai|хо́й-тэ ист дэа эа́с-тэ май|сегодня первое мая}}.",
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/de/phrases/der-wievielte-ist-heute.mp3",
+    "verified": false
+  },
+  {
+    "id": "bis-wann-haben-sie-geoeffnet",
+    "text": "Bis wann haben Sie geöffnet?",
+    "en": "Until when are you open?",
+    "ru": "До скольки вы работаете?",
+    "ipa": "/bɪs ˈvan ˈhaː.bən ziː ɡə.ˈœf.nət/",
+    "soundEn": "bis van HAA-ben zee ge-ÖF-net",
+    "soundRu": "бис ван хаа́-бэн зии гэ-ё́ф-нэт",
+    "breakdown": [
+      {
+        "text": "bis wann",
+        "soundRu": "бис ван",
+        "en": "until when",
+        "ru": "до какого времени"
+      },
+      {
+        "text": "haben",
+        "soundRu": "хаа́-бэн",
+        "en": "have",
+        "ru": "имеете"
+      },
+      {
+        "text": "Sie",
+        "soundRu": "зии",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "geöffnet",
+        "soundRu": "гэ-ё́ф-нэт",
+        "en": "open",
+        "ru": "открыто"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/de/phrases/bis-wann-haben-sie-geoeffnet.mp3",
+    "verified": false
+  },
+  {
+    "id": "in-fuenf-minuten",
+    "text": "In fünf Minuten.",
+    "en": "In five minutes.",
+    "ru": "Через пять минут.",
+    "ipa": "/ɪn ˈfʏnf mi.ˈnuː.tən/",
+    "soundEn": "in fünf mi-NOO-ten",
+    "soundRu": "ин фюнф ми-нуу́-тэн",
+    "breakdown": [
+      {
+        "text": "in",
+        "soundRu": "ин",
+        "en": "in",
+        "ru": "через"
+      },
+      {
+        "text": "fünf",
+        "soundRu": "фюнф",
+        "en": "five",
+        "ru": "пять"
+      },
+      {
+        "text": "Minuten",
+        "soundRu": "ми-нуу́-тэн",
+        "en": "minutes",
+        "ru": "минут"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/de/phrases/in-fuenf-minuten.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-komme-zu-spaet",
+    "text": "Ich komme zu spät.",
+    "en": "I’ll be late.",
+    "ru": "Я опоздаю.",
+    "ipa": "/ɪç ˈkɔ.mə t͡suː ˈʃpɛːt/",
+    "soundEn": "ikh KO-me tsoo shpeht",
+    "soundRu": "ихь ко́-мэ цуу шпээт",
+    "breakdown": [
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "komme",
+        "soundRu": "ко́-мэ",
+        "en": "come",
+        "ru": "приду"
+      },
+      {
+        "text": "zu spät",
+        "soundRu": "цуу шпээт",
+        "en": "too late",
+        "ru": "слишком поздно"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/de/phrases/ich-komme-zu-spaet.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-habe-keine-zeit",
+    "text": "Ich habe keine Zeit.",
+    "en": "I don’t have time.",
+    "ru": "У меня нет времени.",
+    "ipa": "/ɪç ˈhaː.bə ˈkaɪ̯.nə ˈt͡saɪ̯t/",
+    "soundEn": "ikh HAA-be KAI-ne tsait",
+    "soundRu": "ихь хаа́-бэ ка́й-нэ цайт",
+    "breakdown": [
+      {
+        "text": "ich habe",
+        "soundRu": "ихь хаа́-бэ",
+        "en": "I have",
+        "ru": "у меня есть"
+      },
+      {
+        "text": "keine",
+        "soundRu": "ка́й-нэ",
+        "en": "no",
+        "ru": "никакого"
+      },
+      {
+        "text": "die Zeit",
+        "soundRu": "дии цайт",
+        "en": "time",
+        "ru": "время"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/de/phrases/ich-habe-keine-zeit.mp3",
+    "verified": false
+  },
+  {
+    "id": "bis-morgen",
+    "text": "Bis morgen!",
+    "en": "See you tomorrow!",
+    "ru": "До завтра!",
+    "ipa": "/bɪs ˈmɔʁ.ɡən/",
+    "soundEn": "bis MOR-gen",
+    "soundRu": "бис мо́р-гэн",
+    "breakdown": [
+      {
+        "text": "bis",
+        "soundRu": "бис",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "morgen",
+        "soundRu": "мо́р-гэн",
+        "en": "tomorrow",
+        "ru": "завтра"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/de/phrases/bis-morgen.mp3",
+    "verified": false
+  },
+  {
+    "id": "es-ist-halb-drei",
+    "text": "Es ist halb drei.",
+    "en": "It’s half past two.",
+    "ru": "Половина третьего.",
+    "ipa": "/ɛs ɪst halp ˈdʁaɪ̯/",
+    "soundEn": "es ist halp drai",
+    "soundRu": "эс ист хальп драй",
+    "breakdown": [
+      {
+        "text": "es ist",
+        "soundRu": "эс ист",
+        "en": "it is",
+        "ru": "сейчас"
+      },
+      {
+        "text": "halb",
+        "soundRu": "хальп",
+        "en": "half",
+        "ru": "половина"
+      },
+      {
+        "text": "drei",
+        "soundRu": "драй",
+        "en": "three",
+        "ru": "три"
+      }
+    ],
+    "context": "Не 3:30, а 2:30: «половина на пути к трём».",
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/de/phrases/es-ist-halb-drei.mp3",
+    "verified": false
+  },
+  {
+    "id": "was-kostet-eine-fahrkarte",
+    "text": "Was kostet eine Fahrkarte?",
+    "en": "How much is a ticket?",
+    "ru": "Сколько стоит билет?",
+    "ipa": "/vas ˈkɔs.tət ˈaɪ̯.nə ˈfaːɐ̯.kaʁ.tə/",
+    "soundEn": "vas KOS-tet AI-ne FAA-kar-te",
+    "soundRu": "вас ко́с-тэт а́й-нэ фаа́-кар-тэ",
+    "breakdown": [
+      {
+        "text": "was",
+        "soundRu": "вас",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "kostet",
+        "soundRu": "ко́с-тэт",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "eine",
+        "soundRu": "а́й-нэ",
+        "en": "a",
+        "ru": "один"
+      },
+      {
+        "text": "die Fahrkarte",
+        "soundRu": "дии фаа́-кар-тэ",
+        "en": "ticket",
+        "ru": "билет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/de/phrases/was-kostet-eine-fahrkarte.mp3",
+    "verified": false
+  },
+  {
+    "id": "zwei-fahrkarten-bitte",
+    "text": "Zwei Fahrkarten, bitte.",
+    "en": "Two tickets, please.",
+    "ru": "Два билета, пожалуйста.",
+    "ipa": "/t͡svaɪ̯ ˈfaːɐ̯.kaʁ.tən ˈbɪ.tə/",
+    "soundEn": "tsvai FAA-kar-ten BI-te",
+    "soundRu": "цвай фаа́-кар-тэн би́-тэ",
+    "breakdown": [
+      {
+        "text": "zwei",
+        "soundRu": "цвай",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "Fahrkarten",
+        "soundRu": "фаа́-кар-тэн",
+        "en": "tickets",
+        "ru": "билеты"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/de/phrases/zwei-fahrkarten-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "einen-tisch-fuer-zwei-bitte",
+    "text": "Einen Tisch für zwei, bitte.",
+    "en": "A table for two, please.",
+    "ru": "Столик на двоих, пожалуйста.",
+    "ipa": "/ˈaɪ̯.nən ˈtɪʃ fyːɐ̯ ˈt͡svaɪ̯ ˈbɪ.tə/",
+    "soundEn": "AI-nen tish für tsvai BI-te",
+    "soundRu": "а́й-нэн тиш фюа цвай би́-тэ",
+    "breakdown": [
+      {
+        "text": "einen",
+        "soundRu": "а́й-нэн",
+        "en": "a",
+        "ru": "один"
+      },
+      {
+        "text": "der Tisch",
+        "soundRu": "дэа тиш",
+        "en": "table",
+        "ru": "стол"
+      },
+      {
+        "text": "für zwei",
+        "soundRu": "фюа цвай",
+        "en": "for two",
+        "ru": "на двоих"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "restaurant"
+    ],
+    "audio": "audio/de/phrases/einen-tisch-fuer-zwei-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "wie-alt-sind-sie",
+    "text": "Wie alt sind Sie?",
+    "en": "How old are you?",
+    "ru": "Сколько вам лет?",
+    "ipa": "/viː ˈalt zɪnt ziː/",
+    "soundEn": "vee alt zint zee",
+    "soundRu": "вии альт зинт зии",
+    "breakdown": [
+      {
+        "text": "wie alt",
+        "soundRu": "вии альт",
+        "en": "how old",
+        "ru": "насколько старый"
+      },
+      {
+        "text": "sind",
+        "soundRu": "зинт",
+        "en": "are",
+        "ru": "есть"
+      },
+      {
+        "text": "Sie",
+        "soundRu": "зии",
+        "en": "you (polite)",
+        "ru": "вы"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/de/phrases/wie-alt-sind-sie.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-bin-dreissig-jahre-alt",
+    "text": "Ich bin dreißig Jahre alt.",
+    "en": "I’m thirty years old.",
+    "ru": "Мне тридцать лет.",
+    "ipa": "/ɪç bɪn ˈdʁaɪ̯.sɪç ˈjaː.ʁə ˈalt/",
+    "soundEn": "ikh bin DRAI-sikh YAA-re alt",
+    "soundRu": "ихь бин дра́й-сихь яа́-рэ альт",
+    "breakdown": [
+      {
+        "text": "ich bin",
+        "soundRu": "ихь бин",
+        "en": "I am",
+        "ru": "я есть"
+      },
+      {
+        "text": "dreißig",
+        "soundRu": "дра́й-сихь",
+        "en": "thirty",
+        "ru": "тридцать"
+      },
+      {
+        "text": "Jahre",
+        "soundRu": "яа́-рэ",
+        "en": "years",
+        "ru": "лет"
+      },
+      {
+        "text": "alt",
+        "soundRu": "альт",
+        "en": "old",
+        "ru": "старый"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/de/phrases/ich-bin-dreissig-jahre-alt.mp3",
+    "verified": false
+  },
+  {
+    "id": "was-macht-das",
+    "text": "Was macht das?",
+    "en": "What does that come to?",
+    "ru": "Сколько с меня?",
+    "ipa": "/vas ˈmaxt das/",
+    "soundEn": "vas makht das",
+    "soundRu": "вас махт дас",
+    "breakdown": [
+      {
+        "text": "was",
+        "soundRu": "вас",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "macht",
+        "soundRu": "махт",
+        "en": "makes",
+        "ru": "делает"
+      },
+      {
+        "text": "das",
+        "soundRu": "дас",
+        "en": "that",
+        "ru": "это"
+      }
+    ],
+    "context": "Так спрашивают общую сумму на кассе. Дословно «что это делает?».",
+    "categories": [
+      "numbers",
+      "shopping"
+    ],
+    "audio": "audio/de/phrases/was-macht-das.mp3",
+    "verified": false
+  }
+]

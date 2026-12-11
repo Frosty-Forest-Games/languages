@@ -249,11 +249,24 @@ function heardTag(card: WordCard): HTMLElement | null {
   return card.heard ? h('span', { class: 'heard-tag', title: 'You’ll hear this: learn to recognise it' }, '👂 You’ll hear this') : null;
 }
 
-/** "Also said": shorter or casual ways to say the same thing, each with its reading, a note and audio. */
-function alsoSaidBlock(card: WordCard): HTMLElement | null {
+/** A small 🇦🇹 Austria tag for a region named on an "Also said" variant. */
+function regionTag(code: string, config: LangConfig): HTMLElement {
+  const r = config.regions?.[code];
+  return h('span', { class: 'region-tag' }, r ? `${r.flag} ${r.name}` : code.toUpperCase());
+}
+
+/** The regions a card's "Also said" variants come from, as tags at the top of the card. */
+function regionTags(card: WordCard, config: LangConfig): HTMLElement | null {
+  const codes = [...new Set((card.alsoSaid ?? []).map((a) => a.region).filter((r): r is string => !!r))];
+  return codes.length ? h('div', { class: 'region-tags' }, codes.map((c) => regionTag(c, config))) : null;
+}
+
+/** "Also said": shorter or casual ways to say the same thing (or a region's own word), each with its reading, a note and audio. */
+function alsoSaidBlock(card: WordCard, config: LangConfig): HTMLElement | null {
   if (!card.alsoSaid?.length) return null;
   return detail('Also said', h('ul', { class: 'examples reading-examples also-said' }, card.alsoSaid.map((a) =>
     h('li', null,
+      a.region && regionTag(a.region, config),
       h('div', { class: 'example-head' }, target(card, a.text, 'target small'), audioButton(a.audio)),
       h('div', { class: 'example-pron' }, h('span', { lang: 'ru' }, a.soundRu), h('span', { class: 'also-sound-en' }, a.soundEn)),
       rich(a.note, card.lang, 'also-note')))));
@@ -269,6 +282,7 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
     h('div', { class: 'card-hero' },
       vinfo && cardVariants(card, ctx).length > 1 && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`),
       heardTag(card),
+      regionTags(card, ctx.config),
       h('div', { class: 'headword' }, target(card, w.text, 'target big'), genderBadge(w.gender)),
       pron(w.ipa, w.soundEn, w.soundRu),
       h('div', { class: 'meaning' }, h('div', { class: 'en' }, w.en), h('div', { class: 'ru', lang: 'ru' }, w.ru)),
@@ -277,7 +291,7 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
     sisterRow(card),
     rich(w.notes, card.lang, 'note center'),
     variantBlock(card, ctx, w),
-    alsoSaidBlock(card),
+    alsoSaidBlock(card, ctx.config),
     card.forms?.length &&
       detail('Forms', h('ul', { class: 'breakdown' }, card.forms.map((b) =>
         h('li', null, target(card, b.text, 'target small'), b.soundRu && h('span', { class: 'reading-inline', lang: 'ru' }, b.soundRu), h('span', null, b.en), h('span', { class: 'ru', lang: 'ru' }, b.ru))))),

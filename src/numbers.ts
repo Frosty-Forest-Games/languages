@@ -239,7 +239,30 @@ export interface TurkishParts {
   money: { sign: string; decimal: string; major: NumberPiece; minor: NumberPiece };
 }
 
-export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts | SwedishParts | NordicParts | TurkishParts;
+/**
+ * German: a number under a million is one word; the unit comes before the ten, joined by "und"
+ * (einundzwanzig); eins becomes ein inside a number (einundzwanzig, einhundert) but stays eins at
+ * the end (hunderteins). Pieces carry their own stress marks.
+ */
+export interface GermanParts {
+  system: 'german';
+  /** 0 to 19. */
+  units: NumberPiece[];
+  /** ein: 1 inside a number. */
+  one: NumberPiece;
+  /** 20, 30 … 90. */
+  tens: Record<string, NumberPiece>;
+  /** und: between the unit and the ten. */
+  and: NumberPiece;
+  /** hundert: 100 alone, 200 = zweihundert. */
+  hundred: NumberPiece;
+  /** tausend: 1000 alone, 2000 = zweitausend. */
+  thousand: NumberPiece;
+  /** 2,50 € = zwei Euro fünfzig; under one euro: fünfzig Cent. Euro and Cent don't take a plural. */
+  money: { sign: string; decimal: string; major: NumberPiece; minor: NumberPiece };
+}
+
+export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts | SwedishParts | NordicParts | TurkishParts | GermanParts;
 
 /** One piece of a built number, as it is said, with what it stands for. */
 interface Part {
@@ -482,6 +505,41 @@ function turkish(n: number, p: TurkishParts): Part[] {
   const k = Math.floor(n / 1000);
   const head: Part[] = k === 1 ? [{ piece: p.thousand, label: '1000' }] : [...turkish(k, p), { piece: p.thousand, label: '× 1000' }];
   return [...head, ...rest(n % 1000)];
+}
+
+// ---------- German: units before tens, all in one word ----------
+
+/** `last`: the number ends here, so 1 is "eins"; inside a number (before und, hundert, tausend) it's "ein". */
+function germanPieces(n: number, p: GermanParts, last: boolean): Part[] {
+  const one = (): Part => ({ piece: last ? p.units[1] : p.one, label: '1' });
+  if (n === 1) return [one()];
+  if (n < 20) return [{ piece: p.units[n], label: String(n) }];
+  if (n < 100) {
+    const t = Math.floor(n / 10) * 10;
+    const r = n % 10;
+    const tens: Part = { piece: p.tens[t], label: String(t) };
+    if (!r) return [tens];
+    return [r === 1 ? { piece: p.one, label: '1' } : { piece: p.units[r], label: String(r) }, { piece: p.and, label: '+' }, tens];
+  }
+  if (n < 1000) {
+    const h = Math.floor(n / 100);
+    const r = n % 100;
+    const head: Part[] = [...(h === 1 ? [] : germanPieces(h, p, false)), { piece: p.hundred, label: h === 1 ? '100' : '× 100' }];
+    return r ? [...head, ...germanPieces(r, p, last)] : head;
+  }
+  const k = Math.floor(n / 1000);
+  const r = n % 1000;
+  const head: Part[] = [...(k === 1 ? [] : germanPieces(k, p, false)), { piece: p.thousand, label: k === 1 ? '1000' : '× 1000' }];
+  // 1100: tausendeinhundert ("ein" before hundert after a thousand).
+  const rest = r >= 100 && r < 200 ? [{ piece: p.one, label: '1' }, ...germanPieces(r, p, last).map((x, i) => (i === 0 ? { ...x, label: '× 100' } : x))] : r ? germanPieces(r, p, last) : [];
+  return [...head, ...rest];
+}
+
+/** One written word: every piece glued to the next (ein|und|zwanzig → einundzwanzig). */
+function german(n: number, p: GermanParts, last = true): Part[] {
+  if (!Number.isInteger(n) || n < 0 || n >= 1_000_000) throw new RangeError(`Can't build ${n}`);
+  const parts = germanPieces(n, p, last);
+  return parts.map((part, i) => ({ ...part, glued: i < parts.length - 1 }));
 }
 
 // ---------- French: 70 = 60 + 10, 80 = 4 × 20; sounds change with what follows ----------
@@ -740,6 +798,7 @@ export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
   if (parts.system === 'swedish') return assemble(swedish(n, parts), false);
   if (parts.system === 'nordic') return assemble(nordic(n, parts), false);
   if (parts.system === 'turkish') return assemble(turkish(n, parts), false);
+  if (parts.system === 'german') return assemble(german(n, parts), false);
   return assemble(georgian(n, parts), true);
 }
 
@@ -775,6 +834,13 @@ export function buildPrice(major: number, minor: number, parts: NumberParts): Bu
     }
     if (major && minor) list.push({ piece: parts.and, label: parts.and.en ?? '+' });
     if (minor) list.push(...nordic(minor, parts), { piece: m.minor, label: m.minor.en ?? '' });
+    return assemble(list, false);
+  }
+  if (parts.system === 'german') {
+    // zwei Euro fünfzig; 1 €: ein Euro; under one euro: fünfzig Cent
+    const m = parts.money;
+    if (major) list.push(...german(major, parts, false), { piece: m.major, label: m.major.en ?? m.sign });
+    if (minor) list.push(...german(minor, parts), ...(major ? [] : [{ piece: m.minor, label: m.minor.en ?? '' }]));
     return assemble(list, false);
   }
   if (parts.system === 'turkish') {

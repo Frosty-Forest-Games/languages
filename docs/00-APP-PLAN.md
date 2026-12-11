@@ -165,7 +165,7 @@ round length. A **Native-speaker check** group links to **Cards to check** (§9)
 | `example` | optional example sentence, with `en` and `ru` translations |
 | `breakdown` | phrases only: a word-by-word list, each word with its reading (`soundRu`) and its English and Russian meaning |
 | `heard` | optional, phrases: `true` for a phrase you'll mostly **hear** (what a cashier, driver or official says). The card shows a small "👂 You'll hear this" tag, in Learn and in Test. |
-| `alsoSaid` | optional: other real ways to say it (shorter, casual), shown under **"Also said"**: a list of `{ text, soundEn, soundRu, ipa, note, audio }`, `note` in Russian ("коротко, на кассе"), audio at `audio/<lang>/<section>/<card id>.also-1.mp3`. Test and Quiz show only the main text. Shared: works in every language. |
+| `alsoSaid` | optional: other real ways to say it (shorter, casual), shown under **"Also said"**: a list of `{ text, soundEn, soundRu, ipa, note, audio }`, `note` in Russian ("коротко, на кассе"), audio at `audio/<lang>/<section>/<card id>.also-1.mp3`. Test and Quiz show only the main text. An item can have a `region` (a key of the config's `regions`, e.g. `"at": { "name": "Austria", "flag": "🇦🇹" }`): it gets a small flag tag, the card shows the tag too, and its audio uses that region's voice from `regionVoices` (German 🇦🇹 / 🇨🇭). Shared: works in every language. |
 | `categories` | the categories the card belongs to, for example `["politeness"]` |
 | `learnFirst` | optional, only for essential cards: `{ "deck": "signs", "order": 4 }` |
 | `audio` | path to the audio file (if it's missing, hide the button) |
@@ -504,10 +504,14 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   decks with 116 words, 38 phrases), Numbers (the Turkish number builder, Number practice in lira),
   Time, 14 time and number phrases, audio (Emel and Ahmet, 732 files). Details: `12-turkish.md`
   (Decisions made while building).
+- [x] **Phase 16: 🇩🇪 German (Dec 2026).** Reading (4 letter cards, 6 letter-combination cards, 5 rule
+  cards), Learn First (5 word decks with 99 words, 36 phrases), Numbers (the German number builder,
+  Number practice in euros), Time, 14 time and number phrases, 🇦🇹 / 🇨🇭 "Also said" items with
+  regional voices, audio (Katja and Conrad). Details: `06-german.md` (Decisions made while building).
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
-  🇹🇷 Turkish (done), then 🇩🇪 German, 🇵🇹 Portuguese, 🇳🇱 Dutch.
+  🇹🇷 Turkish (done), 🇩🇪 German (done), then 🇵🇹 Portuguese, 🇳🇱 Dutch.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.
@@ -593,6 +597,9 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
   numbers in that range, without prices.
 - **Turkish numbers** (decided in Phase 15): `"system": "turkish"`: units 0–9 and tens 10–90, every
   part a separate word, no "bir" before yüz / bin; prices "X lira Y kuruş".
+- **German numbers** (decided in Phase 16): `"system": "german"`: units 0–19, tens 20–90, the whole
+  number one word, units before tens with "und", "eins" only at the end, no "ein" before a first
+  hundert / tausend; prices "zwei Euro fünfzig", "fünfzig Cent".
 - **Diagrams** (decided in Phase 10): each part a card can show has `data-part="…"` in the SVG
   (classes: `zone` = a highlight area with no outline, `line` = an outline only, `dot`, `dashed` = a
   hidden part such as the tang). A card's `"diagram": { "deck": "knife", "highlight": "tang" }` shows

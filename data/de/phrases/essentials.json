@@ -1,0 +1,1408 @@
+[
+  {
+    "id": "was-kostet-das",
+    "text": "Was kostet das?",
+    "en": "How much is it?",
+    "ru": "Сколько это стоит?",
+    "ipa": "/vas ˈkɔs.tət ˈdas/",
+    "soundEn": "vas KOS-tet das",
+    "soundRu": "вас ко́с-тэт дас",
+    "breakdown": [
+      {
+        "text": "was",
+        "soundRu": "вас",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "kostet",
+        "soundRu": "ко́с-тэт",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "das",
+        "soundRu": "дас",
+        "en": "that",
+        "ru": "это"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 1
+    },
+    "audio": "audio/de/phrases/was-kostet-das.mp3",
+    "verified": false
+  },
+  {
+    "id": "die-rechnung-bitte",
+    "text": "Die Rechnung, bitte.",
+    "en": "The bill, please.",
+    "ru": "Счёт, пожалуйста.",
+    "ipa": "/diː ˈʁɛç.nʊŋ ˈbɪ.tə/",
+    "soundEn": "dee REKH-nung BI-te",
+    "soundRu": "дии рэ́хь-нунг би́-тэ",
+    "breakdown": [
+      {
+        "text": "die Rechnung",
+        "soundRu": "дии рэ́хь-нунг",
+        "en": "the bill",
+        "ru": "счёт"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 2
+    },
+    "audio": "audio/de/phrases/die-rechnung-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "zahlen-bitte",
+    "text": "Zahlen, bitte!",
+    "en": "Can we pay, please!",
+    "ru": "Счёт, пожалуйста!",
+    "ipa": "/ˈt͡saː.lən ˈbɪ.tə/",
+    "soundEn": "TSAA-len BI-te",
+    "soundRu": "цаа́-лэн би́-тэ",
+    "breakdown": [
+      {
+        "text": "zahlen",
+        "soundRu": "цаа́-лэн",
+        "en": "to pay",
+        "ru": "платить"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "Так зовут официанта, когда хотят расплатиться. Он спросит {{Zusammen oder getrennt?|цу-за́-мэн оо́-да гэ-трэ́нт|вместе или раздельно?}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 3
+    },
+    "audio": "audio/de/phrases/zahlen-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "wo-ist",
+    "text": "Wo ist …?",
+    "en": "Where is …?",
+    "ru": "Где …?",
+    "ipa": "/voː ˈɪst/",
+    "soundEn": "voh ist",
+    "soundRu": "воо ист",
+    "say": "Wo ist",
+    "breakdown": [
+      {
+        "text": "wo",
+        "soundRu": "воо",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "ist",
+        "soundRu": "ист",
+        "en": "is",
+        "ru": "находится"
+      }
+    ],
+    "context": "Нужное слово ставят в конец: {{Wo ist der Bahnhof?|воо ист дэа баа́н-хооф|где вокзал?}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 4
+    },
+    "audio": "audio/de/phrases/wo-ist.mp3",
+    "verified": false
+  },
+  {
+    "id": "wo-ist-die-toilette",
+    "text": "Wo ist die Toilette?",
+    "en": "Where is the toilet?",
+    "ru": "Где туалет?",
+    "ipa": "/voː ɪst diː to.a.ˈlɛ.tə/",
+    "soundEn": "voh ist dee to-a-LE-te",
+    "soundRu": "воо ист дии то-а-лэ́-тэ",
+    "breakdown": [
+      {
+        "text": "wo",
+        "soundRu": "воо",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "ist",
+        "soundRu": "ист",
+        "en": "is",
+        "ru": "находится"
+      },
+      {
+        "text": "die Toilette",
+        "soundRu": "дии то-а-лэ́-тэ",
+        "en": "the toilet",
+        "ru": "туалет"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 5
+    },
+    "audio": "audio/de/phrases/wo-ist-die-toilette.mp3",
+    "verified": false
+  },
+  {
+    "id": "sprechen-sie-englisch",
+    "text": "Sprechen Sie Englisch?",
+    "en": "Do you speak English?",
+    "ru": "Вы говорите по-английски?",
+    "ipa": "/ˈʃpʁɛ.çən ziː ˈɛŋ.lɪʃ/",
+    "soundEn": "SHPRE-khen zee ENG-lish",
+    "soundRu": "шпрэ́-хьэн зии э́нг-лиш",
+    "breakdown": [
+      {
+        "text": "sprechen",
+        "soundRu": "шпрэ́-хьэн",
+        "en": "speak",
+        "ru": "говорите"
+      },
+      {
+        "text": "Sie",
+        "soundRu": "зии",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "Englisch",
+        "soundRu": "э́нг-лиш",
+        "en": "English",
+        "ru": "английский"
+      }
+    ],
+    "context": "В вопросе глагол стоит первым.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 6
+    },
+    "audio": "audio/de/phrases/sprechen-sie-englisch.mp3",
+    "verified": false
+  },
+  {
+    "id": "sprechen-sie-russisch",
+    "text": "Sprechen Sie Russisch?",
+    "en": "Do you speak Russian?",
+    "ru": "Вы говорите по-русски?",
+    "ipa": "/ˈʃpʁɛ.çən ziː ˈʁʊ.sɪʃ/",
+    "soundEn": "SHPRE-khen zee RU-sish",
+    "soundRu": "шпрэ́-хьэн зии ру́-сиш",
+    "breakdown": [
+      {
+        "text": "sprechen",
+        "soundRu": "шпрэ́-хьэн",
+        "en": "speak",
+        "ru": "говорите"
+      },
+      {
+        "text": "Sie",
+        "soundRu": "зии",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "Russisch",
+        "soundRu": "ру́-сиш",
+        "en": "Russian",
+        "ru": "русский"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 7
+    },
+    "audio": "audio/de/phrases/sprechen-sie-russisch.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-spreche-kein-deutsch",
+    "text": "Ich spreche kein Deutsch.",
+    "en": "I don’t speak German.",
+    "ru": "Я не говорю по-немецки.",
+    "ipa": "/ɪç ˈʃpʁɛ.çə kaɪ̯n ˈdɔʏ̯t͡ʃ/",
+    "soundEn": "ikh SHPRE-khe kain doych",
+    "soundRu": "ихь шпрэ́-хьэ кайн дойч",
+    "breakdown": [
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "spreche",
+        "soundRu": "шпрэ́-хьэ",
+        "en": "speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "kein",
+        "soundRu": "кайн",
+        "en": "no",
+        "ru": "никакой"
+      },
+      {
+        "text": "Deutsch",
+        "soundRu": "дойч",
+        "en": "German",
+        "ru": "немецкий"
+      }
+    ],
+    "context": "Дословно «я говорю никакой немецкий».",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 8
+    },
+    "audio": "audio/de/phrases/ich-spreche-kein-deutsch.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-spreche-ein-bisschen-deutsch",
+    "text": "Ich spreche ein bisschen Deutsch.",
+    "en": "I speak a little German.",
+    "ru": "Я немного говорю по-немецки.",
+    "ipa": "/ɪç ˈʃpʁɛ.çə aɪ̯n ˈbɪs.çən ˈdɔʏ̯t͡ʃ/",
+    "soundEn": "ikh SHPRE-khe ain BIS-khen doych",
+    "soundRu": "ихь шпрэ́-хьэ айн би́с-хьэн дойч",
+    "breakdown": [
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "spreche",
+        "soundRu": "шпрэ́-хьэ",
+        "en": "speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "ein bisschen",
+        "soundRu": "айн би́с-хьэн",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "Deutsch",
+        "soundRu": "дойч",
+        "en": "German",
+        "ru": "немецкий"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 9
+    },
+    "audio": "audio/de/phrases/ich-spreche-ein-bisschen-deutsch.mp3",
+    "verified": false
+  },
+  {
+    "id": "langsamer-bitte",
+    "text": "Langsamer, bitte.",
+    "en": "Slower, please.",
+    "ru": "Помедленнее, пожалуйста.",
+    "ipa": "/ˈlaŋ.zaː.mɐ ˈbɪ.tə/",
+    "soundEn": "LANG-zaa-muh BI-te",
+    "soundRu": "ла́нг-заа-ма би́-тэ",
+    "breakdown": [
+      {
+        "text": "langsamer",
+        "soundRu": "ла́нг-заа-ма",
+        "en": "slower",
+        "ru": "медленнее"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 10
+    },
+    "audio": "audio/de/phrases/langsamer-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "noch-einmal-bitte",
+    "text": "Noch einmal, bitte.",
+    "en": "Once more, please.",
+    "ru": "Ещё раз, пожалуйста.",
+    "ipa": "/nɔx ˈaɪ̯n.maːl ˈbɪ.tə/",
+    "soundEn": "nokh AIN-maal BI-te",
+    "soundRu": "нох а́йн-мааль би́-тэ",
+    "breakdown": [
+      {
+        "text": "noch",
+        "soundRu": "нох",
+        "en": "still, more",
+        "ru": "ещё"
+      },
+      {
+        "text": "einmal",
+        "soundRu": "а́йн-мааль",
+        "en": "once",
+        "ru": "раз"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 11
+    },
+    "audio": "audio/de/phrases/noch-einmal-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "kann-ich-mit-karte-zahlen",
+    "text": "Kann ich mit Karte zahlen?",
+    "en": "Can I pay by card?",
+    "ru": "Можно оплатить картой?",
+    "ipa": "/kan ɪç mɪt ˈkaʁ.tə ˈt͡saː.lən/",
+    "soundEn": "kan ikh mit KAR-te TSAA-len",
+    "soundRu": "кан ихь мит ка́р-тэ цаа́-лэн",
+    "breakdown": [
+      {
+        "text": "kann",
+        "soundRu": "кан",
+        "en": "can",
+        "ru": "могу"
+      },
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "mit Karte",
+        "soundRu": "мит ка́р-тэ",
+        "en": "with a card",
+        "ru": "картой"
+      },
+      {
+        "text": "zahlen",
+        "soundRu": "цаа́-лэн",
+        "en": "pay",
+        "ru": "платить"
+      }
+    ],
+    "context": "Второй глагол уходит в конец фразы.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 12
+    },
+    "audio": "audio/de/phrases/kann-ich-mit-karte-zahlen.mp3",
+    "verified": false
+  },
+  {
+    "id": "koennen-sie-mir-helfen",
+    "text": "Können Sie mir helfen?",
+    "en": "Can you help me?",
+    "ru": "Вы можете мне помочь?",
+    "ipa": "/ˈkœ.nən ziː miːɐ̯ ˈhɛl.fən/",
+    "soundEn": "KÖ-nen zee meer HEL-fen",
+    "soundRu": "кё́-нэн зии миа хэ́ль-фэн",
+    "breakdown": [
+      {
+        "text": "können",
+        "soundRu": "кё́-нэн",
+        "en": "can",
+        "ru": "можете"
+      },
+      {
+        "text": "Sie",
+        "soundRu": "зии",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "mir",
+        "soundRu": "миа",
+        "en": "me",
+        "ru": "мне"
+      },
+      {
+        "text": "helfen",
+        "soundRu": "хэ́ль-фэн",
+        "en": "help",
+        "ru": "помочь"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 13
+    },
+    "audio": "audio/de/phrases/koennen-sie-mir-helfen.mp3",
+    "verified": false
+  },
+  {
+    "id": "rufen-sie-einen-krankenwagen",
+    "text": "Rufen Sie einen Krankenwagen!",
+    "en": "Call an ambulance!",
+    "ru": "Вызовите скорую!",
+    "ipa": "/ˈʁuː.fən ziː ˈaɪ̯.nən ˈkʁaŋ.kən.vaː.ɡən/",
+    "soundEn": "ROO-fen zee AI-nen KRAN-ken-vaa-gen",
+    "soundRu": "руу́-фэн зии а́й-нэн кра́н-кэн-ваа-гэн",
+    "breakdown": [
+      {
+        "text": "rufen",
+        "soundRu": "руу́-фэн",
+        "en": "call",
+        "ru": "вызовите"
+      },
+      {
+        "text": "Sie",
+        "soundRu": "зии",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "einen",
+        "soundRu": "а́й-нэн",
+        "en": "a",
+        "ru": "одну"
+      },
+      {
+        "text": "der Krankenwagen",
+        "soundRu": "дэа кра́н-кэн-ваа-гэн",
+        "en": "ambulance",
+        "ru": "скорая (больничная машина)"
+      }
+    ],
+    "context": "Скорая и пожарные — 112.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 14
+    },
+    "audio": "audio/de/phrases/rufen-sie-einen-krankenwagen.mp3",
+    "verified": false
+  },
+  {
+    "id": "rufen-sie-die-polizei",
+    "text": "Rufen Sie die Polizei!",
+    "en": "Call the police!",
+    "ru": "Вызовите полицию!",
+    "ipa": "/ˈʁuː.fən ziː diː po.li.ˈt͡saɪ̯/",
+    "soundEn": "ROO-fen zee dee po-li-TSAI",
+    "soundRu": "руу́-фэн зии дии по-ли-ца́й",
+    "breakdown": [
+      {
+        "text": "rufen",
+        "soundRu": "руу́-фэн",
+        "en": "call",
+        "ru": "вызовите"
+      },
+      {
+        "text": "Sie",
+        "soundRu": "зии",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "die Polizei",
+        "soundRu": "дии по-ли-ца́й",
+        "en": "the police",
+        "ru": "полиция"
+      }
+    ],
+    "context": "Полиция в Германии — 110.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 15
+    },
+    "audio": "audio/de/phrases/rufen-sie-die-polizei.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-habe-mich-verlaufen",
+    "text": "Ich habe mich verlaufen.",
+    "en": "I’m lost.",
+    "ru": "Я заблудился.",
+    "ipa": "/ɪç ˈhaː.bə mɪç fɛɐ̯.ˈlaʊ̯.fən/",
+    "soundEn": "ikh HAA-be mikh fer-LOW-fen",
+    "soundRu": "ихь хаа́-бэ михь фэа-лау́-фэн",
+    "breakdown": [
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "habe",
+        "soundRu": "хаа́-бэ",
+        "en": "have",
+        "ru": "имею"
+      },
+      {
+        "text": "mich",
+        "soundRu": "михь",
+        "en": "myself",
+        "ru": "себя"
+      },
+      {
+        "text": "verlaufen",
+        "soundRu": "фэа-лау́-фэн",
+        "en": "lost (on foot)",
+        "ru": "заблудился"
+      }
+    ],
+    "context": "На машине — {{Ich habe mich verfahren|ихь хаа́-бэ михь фэа-фаа́-рэн|я заблудился (на машине)}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 16
+    },
+    "audio": "audio/de/phrases/ich-habe-mich-verlaufen.mp3",
+    "verified": false
+  },
+  {
+    "id": "mir-geht-es-nicht-gut",
+    "text": "Mir geht es nicht gut.",
+    "en": "I don’t feel well.",
+    "ru": "Мне нехорошо.",
+    "ipa": "/miːɐ̯ ˈɡeːt ɛs nɪçt ˈɡuːt/",
+    "soundEn": "meer geht es nikht goot",
+    "soundRu": "миа гээт эс нихьт гуут",
+    "breakdown": [
+      {
+        "text": "mir",
+        "soundRu": "миа",
+        "en": "to me",
+        "ru": "мне"
+      },
+      {
+        "text": "geht es",
+        "soundRu": "гээт эс",
+        "en": "it goes",
+        "ru": "идёт"
+      },
+      {
+        "text": "nicht gut",
+        "soundRu": "нихьт гуут",
+        "en": "not well",
+        "ru": "нехорошо"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 17
+    },
+    "audio": "audio/de/phrases/mir-geht-es-nicht-gut.mp3",
+    "verified": false
+  },
+  {
+    "id": "wie-geht-es-ihnen",
+    "text": "Wie geht es Ihnen?",
+    "en": "How are you?",
+    "ru": "Как у вас дела?",
+    "ipa": "/viː ˈɡeːt ɛs ˈiː.nən/",
+    "soundEn": "vee geht es EE-nen",
+    "soundRu": "вии гээт эс ии́-нэн",
+    "breakdown": [
+      {
+        "text": "wie",
+        "soundRu": "вии",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "geht es",
+        "soundRu": "гээт эс",
+        "en": "goes it",
+        "ru": "идёт"
+      },
+      {
+        "text": "Ihnen",
+        "soundRu": "ии́-нэн",
+        "en": "to you (polite)",
+        "ru": "вам"
+      }
+    ],
+    "context": "На «ты» — {{Wie geht’s?|вии гээц|как дела?}}.",
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 18
+    },
+    "audio": "audio/de/phrases/wie-geht-es-ihnen.mp3",
+    "verified": false
+  },
+  {
+    "id": "gut-danke",
+    "text": "Gut, danke.",
+    "en": "Fine, thanks.",
+    "ru": "Хорошо, спасибо.",
+    "ipa": "/ɡuːt ˈdaŋ.kə/",
+    "soundEn": "goot DAN-ke",
+    "soundRu": "гуут да́н-кэ",
+    "breakdown": [
+      {
+        "text": "gut",
+        "soundRu": "гуут",
+        "en": "good",
+        "ru": "хорошо"
+      },
+      {
+        "text": "danke",
+        "soundRu": "да́н-кэ",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "context": "Можно спросить в ответ: {{Und Ihnen?|унт ии́-нэн|а у вас?}}.",
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 19
+    },
+    "audio": "audio/de/phrases/gut-danke.mp3",
+    "verified": false
+  },
+  {
+    "id": "wie-heissen-sie",
+    "text": "Wie heißen Sie?",
+    "en": "What’s your name?",
+    "ru": "Как вас зовут?",
+    "ipa": "/viː ˈhaɪ̯.sən ziː/",
+    "soundEn": "vee HAI-sen zee",
+    "soundRu": "вии ха́й-сэн зии",
+    "breakdown": [
+      {
+        "text": "wie",
+        "soundRu": "вии",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "heißen",
+        "soundRu": "ха́й-сэн",
+        "en": "are called",
+        "ru": "зовётесь"
+      },
+      {
+        "text": "Sie",
+        "soundRu": "зии",
+        "en": "you (polite)",
+        "ru": "вы"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 20
+    },
+    "audio": "audio/de/phrases/wie-heissen-sie.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-heisse",
+    "text": "Ich heiße …",
+    "en": "My name is …",
+    "ru": "Меня зовут …",
+    "ipa": "/ɪç ˈhaɪ̯.sə/",
+    "soundEn": "ikh HAI-se",
+    "soundRu": "ихь ха́й-сэ",
+    "say": "Ich heiße",
+    "breakdown": [
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "heiße",
+        "soundRu": "ха́й-сэ",
+        "en": "am called",
+        "ru": "зовусь"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 21
+    },
+    "audio": "audio/de/phrases/ich-heisse.mp3",
+    "verified": false
+  },
+  {
+    "id": "woher-kommen-sie",
+    "text": "Woher kommen Sie?",
+    "en": "Where are you from?",
+    "ru": "Откуда вы?",
+    "ipa": "/vo.ˈheːɐ̯ ˈkɔ.mən ziː/",
+    "soundEn": "vo-HEHR KO-men zee",
+    "soundRu": "во-хэа́ ко́-мэн зии",
+    "breakdown": [
+      {
+        "text": "woher",
+        "soundRu": "во-хэа́",
+        "en": "where from",
+        "ru": "откуда"
+      },
+      {
+        "text": "kommen",
+        "soundRu": "ко́-мэн",
+        "en": "come",
+        "ru": "приходите"
+      },
+      {
+        "text": "Sie",
+        "soundRu": "зии",
+        "en": "you (polite)",
+        "ru": "вы"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 22
+    },
+    "audio": "audio/de/phrases/woher-kommen-sie.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-komme-aus-russland",
+    "text": "Ich komme aus Russland.",
+    "en": "I’m from Russia.",
+    "ru": "Я из России.",
+    "ipa": "/ɪç ˈkɔ.mə aʊ̯s ˈʁʊs.lant/",
+    "soundEn": "ikh KO-me ows RUS-lant",
+    "soundRu": "ихь ко́-мэ аус ру́с-лант",
+    "breakdown": [
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "komme",
+        "soundRu": "ко́-мэ",
+        "en": "come",
+        "ru": "прихожу"
+      },
+      {
+        "text": "aus",
+        "soundRu": "аус",
+        "en": "from",
+        "ru": "из"
+      },
+      {
+        "text": "Russland",
+        "soundRu": "ру́с-лант",
+        "en": "Russia",
+        "ru": "Россия"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 23
+    },
+    "audio": "audio/de/phrases/ich-komme-aus-russland.mp3",
+    "verified": false
+  },
+  {
+    "id": "die-speisekarte-bitte",
+    "text": "Die Speisekarte, bitte.",
+    "en": "The menu, please.",
+    "ru": "Меню, пожалуйста.",
+    "ipa": "/diː ˈʃpaɪ̯.zə.kaʁ.tə ˈbɪ.tə/",
+    "soundEn": "dee SHPAI-ze-kar-te BI-te",
+    "soundRu": "дии шпа́й-зэ-кар-тэ би́-тэ",
+    "breakdown": [
+      {
+        "text": "die Speisekarte",
+        "soundRu": "дии шпа́й-зэ-кар-тэ",
+        "en": "the menu",
+        "ru": "меню"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "Слово {{das Menü|дас мэ-нюю́|комплексный обед}} обычно значит комплексный обед.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 24
+    },
+    "audio": "audio/de/phrases/die-speisekarte-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "einen-kaffee-bitte",
+    "text": "Einen Kaffee, bitte.",
+    "en": "A coffee, please.",
+    "ru": "Кофе, пожалуйста.",
+    "ipa": "/ˈaɪ̯.nən ˈka.fe ˈbɪ.tə/",
+    "soundEn": "AI-nen KA-fe BI-te",
+    "soundRu": "а́й-нэн ка́-фэ би́-тэ",
+    "breakdown": [
+      {
+        "text": "einen",
+        "soundRu": "а́й-нэн",
+        "en": "a",
+        "ru": "один"
+      },
+      {
+        "text": "der Kaffee",
+        "soundRu": "дэа ка́-фэ",
+        "en": "coffee",
+        "ru": "кофе"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "После «хочу», «дайте» артикль мужского рода меняется: {{ein|айн|один}} → {{einen|а́й-нэн|один (винительный)}}. В Австрии ударение на конце: {{Kaffee|ка-фээ́|кофе}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 25
+    },
+    "audio": "audio/de/phrases/einen-kaffee-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "ein-glas-wasser-bitte",
+    "text": "Ein Glas Wasser, bitte.",
+    "en": "A glass of water, please.",
+    "ru": "Стакан воды, пожалуйста.",
+    "ipa": "/aɪ̯n ˈɡlaːs ˈva.sɐ ˈbɪ.tə/",
+    "soundEn": "ain glaas VA-suh BI-te",
+    "soundRu": "айн глаас ва́-са би́-тэ",
+    "breakdown": [
+      {
+        "text": "ein Glas",
+        "soundRu": "айн глаас",
+        "en": "a glass",
+        "ru": "стакан"
+      },
+      {
+        "text": "Wasser",
+        "soundRu": "ва́-са",
+        "en": "water",
+        "ru": "воды"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "Бесплатную воду из-под крана просят так: {{Ein Leitungswasser, bitte|айн ла́й-тунгс-ва-са би́-тэ|воды из-под крана, пожалуйста}}. Дают не везде.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 26
+    },
+    "audio": "audio/de/phrases/ein-glas-wasser-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "es-war-sehr-lecker",
+    "text": "Es war sehr lecker!",
+    "en": "It was delicious!",
+    "ru": "Было очень вкусно!",
+    "ipa": "/ɛs vaːɐ̯ zeːɐ̯ ˈlɛ.kɐ/",
+    "soundEn": "es vaa zehr LE-kuh",
+    "soundRu": "эс ваа зэа лэ́-ка",
+    "breakdown": [
+      {
+        "text": "es",
+        "soundRu": "эс",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "war",
+        "soundRu": "ваа",
+        "en": "was",
+        "ru": "было"
+      },
+      {
+        "text": "sehr",
+        "soundRu": "зэа",
+        "en": "very",
+        "ru": "очень"
+      },
+      {
+        "text": "lecker",
+        "soundRu": "лэ́-ка",
+        "en": "tasty",
+        "ru": "вкусно"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 27
+    },
+    "audio": "audio/de/phrases/es-war-sehr-lecker.mp3",
+    "verified": false
+  },
+  {
+    "id": "nein-danke",
+    "text": "Nein, danke.",
+    "en": "No, thank you.",
+    "ru": "Нет, спасибо.",
+    "ipa": "/naɪ̯n ˈdaŋ.kə/",
+    "soundEn": "nain DAN-ke",
+    "soundRu": "найн да́н-кэ",
+    "breakdown": [
+      {
+        "text": "nein",
+        "soundRu": "найн",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "text": "danke",
+        "soundRu": "да́н-кэ",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 28
+    },
+    "audio": "audio/de/phrases/nein-danke.mp3",
+    "verified": false
+  },
+  {
+    "id": "einen-moment-bitte",
+    "text": "Einen Moment, bitte.",
+    "en": "One moment, please.",
+    "ru": "Минутку, пожалуйста.",
+    "ipa": "/ˈaɪ̯.nən mo.ˈmɛnt ˈbɪ.tə/",
+    "soundEn": "AI-nen mo-MENT BI-te",
+    "soundRu": "а́й-нэн мо-мэ́нт би́-тэ",
+    "breakdown": [
+      {
+        "text": "einen",
+        "soundRu": "а́й-нэн",
+        "en": "one",
+        "ru": "один"
+      },
+      {
+        "text": "der Moment",
+        "soundRu": "дэа мо-мэ́нт",
+        "en": "moment",
+        "ru": "момент"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 29
+    },
+    "audio": "audio/de/phrases/einen-moment-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "das-hier-bitte",
+    "text": "Das hier, bitte.",
+    "en": "This one, please.",
+    "ru": "Вот это, пожалуйста.",
+    "ipa": "/das ˈhiːɐ̯ ˈbɪ.tə/",
+    "soundEn": "das heer BI-te",
+    "soundRu": "дас хиа би́-тэ",
+    "breakdown": [
+      {
+        "text": "das",
+        "soundRu": "дас",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "hier",
+        "soundRu": "хиа",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 30
+    },
+    "audio": "audio/de/phrases/das-hier-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "was-ist-das",
+    "text": "Was ist das?",
+    "en": "What is this?",
+    "ru": "Что это?",
+    "ipa": "/vas ɪst ˈdas/",
+    "soundEn": "vas ist das",
+    "soundRu": "вас ист дас",
+    "breakdown": [
+      {
+        "text": "was",
+        "soundRu": "вас",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "ist",
+        "soundRu": "ист",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "das",
+        "soundRu": "дас",
+        "en": "this",
+        "ru": "это"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 31
+    },
+    "audio": "audio/de/phrases/was-ist-das.mp3",
+    "verified": false
+  },
+  {
+    "id": "kein-problem",
+    "text": "Kein Problem.",
+    "en": "No problem.",
+    "ru": "Без проблем.",
+    "ipa": "/kaɪ̯n pʁo.ˈbleːm/",
+    "soundEn": "kain pro-BLEHM",
+    "soundRu": "кайн про-блээ́м",
+    "breakdown": [
+      {
+        "text": "kein",
+        "soundRu": "кайн",
+        "en": "no",
+        "ru": "никакой"
+      },
+      {
+        "text": "das Problem",
+        "soundRu": "дас про-блээ́м",
+        "en": "problem",
+        "ru": "проблема"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Kein Ding",
+        "soundEn": "kain ding",
+        "soundRu": "кайн динг",
+        "ipa": "/kaɪ̯n ˈdɪŋ/",
+        "note": "Совсем разговорно, у молодых.",
+        "audio": "audio/de/phrases/kein-problem.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 32
+    },
+    "audio": "audio/de/phrases/kein-problem.mp3",
+    "verified": false
+  },
+  {
+    "id": "wie-komme-ich-zum-bahnhof",
+    "text": "Wie komme ich zum Bahnhof?",
+    "en": "How do I get to the station?",
+    "ru": "Как пройти к вокзалу?",
+    "ipa": "/viː ˈkɔ.mə ɪç t͡sʊm ˈbaːn.hoːf/",
+    "soundEn": "vee KO-me ikh tsum BAAN-hohf",
+    "soundRu": "вии ко́-мэ ихь цум баа́н-хооф",
+    "breakdown": [
+      {
+        "text": "wie",
+        "soundRu": "вии",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "komme",
+        "soundRu": "ко́-мэ",
+        "en": "come",
+        "ru": "приду"
+      },
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "zum",
+        "soundRu": "цум",
+        "en": "to the",
+        "ru": "к"
+      },
+      {
+        "text": "der Bahnhof",
+        "soundRu": "дэа баа́н-хооф",
+        "en": "station",
+        "ru": "вокзал"
+      }
+    ],
+    "context": "{{zum|цум|к (м. и ср. род)}} = {{zu dem|цуу дээм|к}}",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 33
+    },
+    "audio": "audio/de/phrases/wie-komme-ich-zum-bahnhof.mp3",
+    "verified": false
+  },
+  {
+    "id": "ist-es-weit",
+    "text": "Ist es weit?",
+    "en": "Is it far?",
+    "ru": "Это далеко?",
+    "ipa": "/ɪst ɛs ˈvaɪ̯t/",
+    "soundEn": "ist es vait",
+    "soundRu": "ист эс вайт",
+    "breakdown": [
+      {
+        "text": "ist",
+        "soundRu": "ист",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "es",
+        "soundRu": "эс",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "weit",
+        "soundRu": "вайт",
+        "en": "far",
+        "ru": "далеко"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 34
+    },
+    "audio": "audio/de/phrases/ist-es-weit.mp3",
+    "verified": false
+  },
+  {
+    "id": "koennen-sie-hier-halten",
+    "text": "Können Sie hier halten?",
+    "en": "Can you stop here?",
+    "ru": "Остановите здесь, пожалуйста.",
+    "ipa": "/ˈkœ.nən ziː ˈhiːɐ̯ ˈhal.tən/",
+    "soundEn": "KÖ-nen zee heer HAL-ten",
+    "soundRu": "кё́-нэн зии хиа ха́ль-тэн",
+    "breakdown": [
+      {
+        "text": "können",
+        "soundRu": "кё́-нэн",
+        "en": "can",
+        "ru": "можете"
+      },
+      {
+        "text": "Sie",
+        "soundRu": "зии",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "hier",
+        "soundRu": "хиа",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "halten",
+        "soundRu": "ха́ль-тэн",
+        "en": "stop",
+        "ru": "остановиться"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 35
+    },
+    "audio": "audio/de/phrases/koennen-sie-hier-halten.mp3",
+    "verified": false
+  },
+  {
+    "id": "wie-spaet-ist-es",
+    "text": "Wie spät ist es?",
+    "en": "What time is it?",
+    "ru": "Который час?",
+    "ipa": "/viː ˈʃpɛːt ɪst ɛs/",
+    "soundEn": "vee shpeht ist es",
+    "soundRu": "вии шпээт ист эс",
+    "breakdown": [
+      {
+        "text": "wie",
+        "soundRu": "вии",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "spät",
+        "soundRu": "шпээт",
+        "en": "late",
+        "ru": "поздно"
+      },
+      {
+        "text": "ist es",
+        "soundRu": "ист эс",
+        "en": "is it",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 36
+    },
+    "audio": "audio/de/phrases/wie-spaet-ist-es.mp3",
+    "verified": false
+  }
+]

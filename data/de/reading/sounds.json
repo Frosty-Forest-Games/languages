@@ -1,0 +1,316 @@
+[
+  {
+    "id": "ei-ie",
+    "pattern": "ei · ie",
+    "title": "ei = “ai”, ie = “ee”",
+    "ipa": "/aɪ̯/ · /iː/",
+    "soundEn": "ai · ee",
+    "soundRu": "ай · ии",
+    "rule": "Классическая ловушка: {{ei|ай}} читается «ай», а {{ie|ии}} — долгое «ии». Читайте по второй букве: {{Wein|вайн|вино}} и {{Wien|виин|Вена}}, {{mein|майн|мой}} и {{Miete|мии́-тэ|квартплата}}. {{ai|ай}} тоже «ай»: {{Mai|май|май}}.",
+    "examples": [
+      {
+        "text": "Wein",
+        "ipa": "/vaɪ̯n/",
+        "soundRu": "вайн",
+        "en": "wine",
+        "ru": "вино",
+        "audio": "audio/de/reading/wein.mp3"
+      },
+      {
+        "text": "Wien",
+        "ipa": "/viːn/",
+        "soundRu": "виин",
+        "en": "Vienna",
+        "ru": "Вена",
+        "audio": "audio/de/reading/wien.mp3"
+      },
+      {
+        "text": "Bier",
+        "ipa": "/biːɐ̯/",
+        "soundRu": "биа",
+        "en": "beer",
+        "ru": "пиво",
+        "audio": "audio/de/reading/bier.mp3"
+      },
+      {
+        "text": "drei",
+        "ipa": "/dʁaɪ̯/",
+        "soundRu": "драй",
+        "en": "three",
+        "ru": "три",
+        "audio": "audio/de/reading/drei.mp3"
+      },
+      {
+        "text": "Brief",
+        "ipa": "/bʁiːf/",
+        "soundRu": "брииф",
+        "en": "letter",
+        "ru": "письмо",
+        "audio": "audio/de/reading/brief.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "eu-au",
+    "pattern": "eu · äu · au",
+    "title": "eu and äu = “oy”, au = “ow”",
+    "ipa": "/ɔʏ̯/ · /aʊ̯/",
+    "soundEn": "oy · ow",
+    "soundRu": "ой · ау",
+    "rule": "{{eu|ой}} и {{äu|ой}} читаются «ой»: {{heute|хо́й-тэ|сегодня}}, {{Häuser|хо́й-за|дома}}. {{au|ау}} — «ау»: {{Haus|хаус|дом}}. Отсюда {{Deutsch|дойч|немецкий}} — «дойч».",
+    "examples": [
+      {
+        "text": "heute",
+        "ipa": "/ˈhɔʏ̯.tə/",
+        "soundRu": "хо́й-тэ",
+        "en": "today",
+        "ru": "сегодня",
+        "audio": "audio/de/reading/heute.mp3"
+      },
+      {
+        "text": "neun",
+        "ipa": "/nɔʏ̯n/",
+        "soundRu": "нойн",
+        "en": "nine",
+        "ru": "девять",
+        "audio": "audio/de/reading/neun.mp3"
+      },
+      {
+        "text": "Häuser",
+        "ipa": "/ˈhɔʏ̯.zɐ/",
+        "soundRu": "хо́й-за",
+        "en": "houses",
+        "ru": "дома",
+        "audio": "audio/de/reading/haeuser.mp3"
+      },
+      {
+        "text": "Haus",
+        "ipa": "/haʊ̯s/",
+        "soundRu": "хаус",
+        "en": "house",
+        "ru": "дом",
+        "audio": "audio/de/reading/haus.mp3"
+      },
+      {
+        "text": "Frau",
+        "ipa": "/fʁaʊ̯/",
+        "soundRu": "фрау",
+        "en": "woman",
+        "ru": "женщина",
+        "audio": "audio/de/reading/frau.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "sch-sp-st",
+    "pattern": "sch · sp- · st-",
+    "title": "sch = “sh”; sp, st at the start = “shp”, “sht”",
+    "ipa": "/ʃ/ · /ʃp/ · /ʃt/",
+    "soundEn": "sh · shp · sht",
+    "soundRu": "ш · шп · шт",
+    "rule": "{{sch|ш}} — это «ш»: {{Schule|шуу́-лэ|школа}}. В начале слова (и части слова) {{sp|шп}} и {{st|шт}} читаются «шп» и «шт»: {{Sprache|шпраа́-хэ|язык}}, {{Stadt|штат|город}}. В середине — обычные «сп», «ст»: {{Fenster|фэ́нс-та|окно}}.",
+    "examples": [
+      {
+        "text": "Schule",
+        "ipa": "/ˈʃuː.lə/",
+        "soundRu": "шуу́-лэ",
+        "en": "school",
+        "ru": "школа",
+        "audio": "audio/de/reading/schule.mp3"
+      },
+      {
+        "text": "Sprache",
+        "ipa": "/ˈʃpʁaː.xə/",
+        "soundRu": "шпраа́-хэ",
+        "en": "language",
+        "ru": "язык",
+        "audio": "audio/de/reading/sprache.mp3"
+      },
+      {
+        "text": "Stadt",
+        "ipa": "/ʃtat/",
+        "soundRu": "штат",
+        "en": "town, city",
+        "ru": "город",
+        "audio": "audio/de/reading/stadt.mp3"
+      },
+      {
+        "text": "Fenster",
+        "ipa": "/ˈfɛns.tɐ/",
+        "soundRu": "фэ́нс-та",
+        "en": "window",
+        "ru": "окно",
+        "audio": "audio/de/reading/fenster.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "ch",
+    "pattern": "ch",
+    "title": "ch: “ich” and “ach”",
+    "ipa": "/ç/ · /x/",
+    "soundEn": "kh (soft) · kh",
+    "soundRu": "хь · х",
+    "rule": "{{ch|х}} звучит по-разному. После {{a|а}}, {{o|о}}, {{u|у}}, {{au|ау}} — твёрдое «х»: {{Nacht|нахт|ночь}}, {{Buch|буух|книга}}. После остальных гласных и согласных — мягкое шипящее «хь», как в «Хьюстон»: {{ich|ихь|я}}, {{Milch|мильхь|молоко}}. {{chs|кс}} читается «кс»: {{sechs|зэкс|шесть}}.",
+    "examples": [
+      {
+        "text": "ich",
+        "ipa": "/ɪç/",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я",
+        "audio": "audio/de/reading/ich.mp3"
+      },
+      {
+        "text": "Milch",
+        "ipa": "/mɪlç/",
+        "soundRu": "мильхь",
+        "en": "milk",
+        "ru": "молоко",
+        "audio": "audio/de/reading/milch.mp3"
+      },
+      {
+        "text": "Nacht",
+        "ipa": "/naxt/",
+        "soundRu": "нахт",
+        "en": "night",
+        "ru": "ночь",
+        "audio": "audio/de/reading/nacht.mp3"
+      },
+      {
+        "text": "Buch",
+        "ipa": "/buːx/",
+        "soundRu": "буух",
+        "en": "book",
+        "ru": "книга",
+        "audio": "audio/de/reading/buch.mp3"
+      },
+      {
+        "text": "sechs",
+        "ipa": "/zɛks/",
+        "soundRu": "зэкс",
+        "en": "six",
+        "ru": "шесть",
+        "audio": "audio/de/reading/sechs.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "w-v-z-s-j",
+    "pattern": "w · v · z · s · j",
+    "title": "w = v, v = f, z = ts, s = z, j = y",
+    "ipa": "/v/ · /f/ · /t͡s/ · /z/ · /j/",
+    "soundEn": "v · f · ts · z · y",
+    "soundRu": "в · ф · ц · з · й",
+    "rule": "Пять букв читаются не так, как кажется: {{w|в}} = «в» ({{Wasser|ва́-са|вода}}), {{v|ф}} = «ф» ({{Vater|фаа́-та|отец}}), {{z|ц}} = «ц» ({{Zug|цуук|поезд}}), {{s|з}} перед гласной = «з» ({{Sonne|зо́-нэ|солнце}}), {{j|й}} = «й» ({{ja|яа|да}}). В некоторых заимствованиях {{v|в}} читается «в»: {{die Vase|дии ваа́-зэ|ваза}}.",
+    "examples": [
+      {
+        "text": "Wasser",
+        "ipa": "/ˈva.sɐ/",
+        "soundRu": "ва́-са",
+        "en": "water",
+        "ru": "вода",
+        "audio": "audio/de/reading/wasser.mp3"
+      },
+      {
+        "text": "Vater",
+        "ipa": "/ˈfaː.tɐ/",
+        "soundRu": "фаа́-та",
+        "en": "father",
+        "ru": "отец",
+        "audio": "audio/de/reading/vater.mp3"
+      },
+      {
+        "text": "Zug",
+        "ipa": "/t͡suːk/",
+        "soundRu": "цуук",
+        "en": "train",
+        "ru": "поезд",
+        "audio": "audio/de/reading/zug.mp3"
+      },
+      {
+        "text": "Sonne",
+        "ipa": "/ˈzɔ.nə/",
+        "soundRu": "зо́-нэ",
+        "en": "sun",
+        "ru": "солнце",
+        "audio": "audio/de/reading/sonne.mp3"
+      },
+      {
+        "text": "ja",
+        "ipa": "/jaː/",
+        "soundRu": "яа",
+        "en": "yes",
+        "ru": "да",
+        "audio": "audio/de/reading/ja.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "pf-qu-tsch-th",
+    "pattern": "pf · qu · tsch · th",
+    "title": "pf, qu = “kv”, tsch = “ch”, th = “t”",
+    "ipa": "/p͡f/ · /kv/ · /t͡ʃ/ · /t/",
+    "soundEn": "pf · kv · ch · t",
+    "soundRu": "пф · кв · ч · т",
+    "rule": "{{pf|пф}} произносят слитно, оба звука: {{Apfel|а́п-фэль|яблоко}}. {{qu|кв}} — «кв»: {{Quittung|кви́-тунг|квитанция, чек}}. {{tsch|ч|сочетание букв}} — «ч»: {{Deutsch|дойч|немецкий}}. {{th|т}} — просто «т»: {{Theater|тэ-аа́-та|театр}}.",
+    "examples": [
+      {
+        "text": "Apfel",
+        "ipa": "/ˈap.fəl/",
+        "soundRu": "а́п-фэль",
+        "en": "apple",
+        "ru": "яблоко",
+        "audio": "audio/de/reading/apfel.mp3"
+      },
+      {
+        "text": "Quittung",
+        "ipa": "/ˈkvɪ.tʊŋ/",
+        "soundRu": "кви́-тунг",
+        "en": "receipt",
+        "ru": "чек",
+        "audio": "audio/de/reading/quittung.mp3"
+      },
+      {
+        "text": "Deutsch",
+        "ipa": "/dɔʏ̯t͡ʃ/",
+        "soundRu": "дойч",
+        "en": "German",
+        "ru": "немецкий",
+        "audio": "audio/de/reading/deutsch.mp3"
+      },
+      {
+        "text": "Theater",
+        "ipa": "/te.ˈaː.tɐ/",
+        "soundRu": "тэ-аа́-та",
+        "en": "theatre",
+        "ru": "театр",
+        "audio": "audio/de/reading/theater.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  }
+]

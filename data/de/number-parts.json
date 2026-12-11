@@ -1,0 +1,251 @@
+{
+  "system": "german",
+  "units": [
+    {
+      "text": "null",
+      "ipa": "nʊl",
+      "soundEn": "nul",
+      "soundRu": "нуль",
+      "ru": "ноль"
+    },
+    {
+      "text": "eins",
+      "ipa": "aɪ̯ns",
+      "soundEn": "ains",
+      "soundRu": "айнс",
+      "ru": "один"
+    },
+    {
+      "text": "zwei",
+      "ipa": "t͡svaɪ̯",
+      "soundEn": "tsvai",
+      "soundRu": "цвай",
+      "ru": "два"
+    },
+    {
+      "text": "drei",
+      "ipa": "dʁaɪ̯",
+      "soundEn": "drai",
+      "soundRu": "драй",
+      "ru": "три"
+    },
+    {
+      "text": "vier",
+      "ipa": "fiːɐ̯",
+      "soundEn": "feer",
+      "soundRu": "фиа",
+      "ru": "четыре"
+    },
+    {
+      "text": "fünf",
+      "ipa": "fʏnf",
+      "soundEn": "fünf",
+      "soundRu": "фюнф",
+      "ru": "пять"
+    },
+    {
+      "text": "sechs",
+      "ipa": "zɛks",
+      "soundEn": "zeks",
+      "soundRu": "зэкс",
+      "ru": "шесть"
+    },
+    {
+      "text": "sieben",
+      "ipa": "ˈziː.bən",
+      "soundEn": "ZEE-ben",
+      "soundRu": "зии́-бэн",
+      "ru": "семь"
+    },
+    {
+      "text": "acht",
+      "ipa": "axt",
+      "soundEn": "akht",
+      "soundRu": "ахт",
+      "ru": "восемь"
+    },
+    {
+      "text": "neun",
+      "ipa": "nɔʏ̯n",
+      "soundEn": "noyn",
+      "soundRu": "нойн",
+      "ru": "девять"
+    },
+    {
+      "text": "zehn",
+      "ipa": "t͡seːn",
+      "soundEn": "tsehn",
+      "soundRu": "цээн",
+      "ru": "десять"
+    },
+    {
+      "text": "elf",
+      "ipa": "ɛlf",
+      "soundEn": "elf",
+      "soundRu": "эльф",
+      "ru": "одиннадцать"
+    },
+    {
+      "text": "zwölf",
+      "ipa": "t͡svœlf",
+      "soundEn": "tsvölf",
+      "soundRu": "цвёльф",
+      "ru": "двенадцать"
+    },
+    {
+      "text": "dreizehn",
+      "ipa": "ˈdʁaɪ̯.t͡seːn",
+      "soundEn": "DRAI-tsehn",
+      "soundRu": "дра́й-цээн",
+      "ru": "тринадцать"
+    },
+    {
+      "text": "vierzehn",
+      "ipa": "ˈfɪʁ.t͡seːn",
+      "soundEn": "FIR-tsehn",
+      "soundRu": "фи́р-цээн",
+      "ru": "четырнадцать"
+    },
+    {
+      "text": "fünfzehn",
+      "ipa": "ˈfʏnf.t͡seːn",
+      "soundEn": "FÜNF-tsehn",
+      "soundRu": "фю́нф-цээн",
+      "ru": "пятнадцать"
+    },
+    {
+      "text": "sechzehn",
+      "ipa": "ˈzɛç.t͡seːn",
+      "soundEn": "ZEKH-tsehn",
+      "soundRu": "зэ́хь-цээн",
+      "ru": "шестнадцать"
+    },
+    {
+      "text": "siebzehn",
+      "ipa": "ˈziːp.t͡seːn",
+      "soundEn": "ZEEP-tsehn",
+      "soundRu": "зии́п-цээн",
+      "ru": "семнадцать"
+    },
+    {
+      "text": "achtzehn",
+      "ipa": "ˈax.t͡seːn",
+      "soundEn": "AKH-tsehn",
+      "soundRu": "а́х-цээн",
+      "ru": "восемнадцать"
+    },
+    {
+      "text": "neunzehn",
+      "ipa": "ˈnɔʏ̯n.t͡seːn",
+      "soundEn": "NOYN-tsehn",
+      "soundRu": "но́йн-цээн",
+      "ru": "девятнадцать"
+    }
+  ],
+  "one": {
+    "text": "ein",
+    "ipa": "aɪ̯n",
+    "soundEn": "ain",
+    "soundRu": "айн",
+    "ru": "один (внутри числа)"
+  },
+  "tens": {
+    "20": {
+      "text": "zwanzig",
+      "ipa": "ˈt͡svan.t͡sɪç",
+      "soundEn": "TSVAN-tsikh",
+      "soundRu": "цва́н-цихь",
+      "ru": "двадцать"
+    },
+    "30": {
+      "text": "dreißig",
+      "ipa": "ˈdʁaɪ̯.sɪç",
+      "soundEn": "DRAI-sikh",
+      "soundRu": "дра́й-сихь",
+      "ru": "тридцать"
+    },
+    "40": {
+      "text": "vierzig",
+      "ipa": "ˈfɪʁ.t͡sɪç",
+      "soundEn": "FIR-tsikh",
+      "soundRu": "фи́р-цихь",
+      "ru": "сорок"
+    },
+    "50": {
+      "text": "fünfzig",
+      "ipa": "ˈfʏnf.t͡sɪç",
+      "soundEn": "FÜNF-tsikh",
+      "soundRu": "фю́нф-цихь",
+      "ru": "пятьдесят"
+    },
+    "60": {
+      "text": "sechzig",
+      "ipa": "ˈzɛç.t͡sɪç",
+      "soundEn": "ZEKH-tsikh",
+      "soundRu": "зэ́хь-цихь",
+      "ru": "шестьдесят"
+    },
+    "70": {
+      "text": "siebzig",
+      "ipa": "ˈziːp.t͡sɪç",
+      "soundEn": "ZEEP-tsikh",
+      "soundRu": "зии́п-цихь",
+      "ru": "семьдесят"
+    },
+    "80": {
+      "text": "achtzig",
+      "ipa": "ˈax.t͡sɪç",
+      "soundEn": "AKH-tsikh",
+      "soundRu": "а́х-цихь",
+      "ru": "восемьдесят"
+    },
+    "90": {
+      "text": "neunzig",
+      "ipa": "ˈnɔʏ̯n.t͡sɪç",
+      "soundEn": "NOYN-tsikh",
+      "soundRu": "но́йн-цихь",
+      "ru": "девяносто"
+    }
+  },
+  "and": {
+    "text": "und",
+    "ipa": "ʊnt",
+    "soundEn": "unt",
+    "soundRu": "унт",
+    "ru": "и"
+  },
+  "hundred": {
+    "text": "hundert",
+    "ipa": "ˈhʊn.dɐt",
+    "soundEn": "HUN-duht",
+    "soundRu": "ху́н-дат",
+    "ru": "сто"
+  },
+  "thousand": {
+    "text": "tausend",
+    "ipa": "ˈtaʊ̯.zənt",
+    "soundEn": "TOW-zent",
+    "soundRu": "тау́-зэнт",
+    "ru": "тысяча"
+  },
+  "money": {
+    "sign": "€",
+    "decimal": ",",
+    "major": {
+      "text": "Euro",
+      "ipa": "ˈɔʏ̯.ʁo",
+      "soundEn": "OY-ro",
+      "soundRu": "о́й-ро",
+      "ru": "евро",
+      "en": "euro"
+    },
+    "minor": {
+      "text": "Cent",
+      "ipa": "sɛnt",
+      "soundEn": "sent",
+      "soundRu": "сэнт",
+      "ru": "цент",
+      "en": "cent"
+    }
+  }
+}

@@ -1,0 +1,257 @@
+[
+  {
+    "id": "long-short",
+    "pattern": "Tee · Bett",
+    "title": "Long and short vowels",
+    "rule": "Гласная долгая, если она удвоена ({{Tee|тээ|чай}}), если после неё стоит {{h|х}} ({{fahren|фаа́-рэн|ехать}}, {{Kuh|куу|корова}}; {{h|х}} здесь не читается), и в {{ie|ии}}. Перед двойной согласной гласная краткая: {{Bett|бэт|кровать}}, {{Mann|ман|мужчина}}. Иногда это меняет смысл: {{Staat|штаат|государство}} и {{Stadt|штат|город}}. Долгий звук в чтении записан двумя буквами.",
+    "examples": [
+      {
+        "text": "Tee",
+        "ipa": "/teː/",
+        "soundRu": "тээ",
+        "en": "tea",
+        "ru": "чай",
+        "audio": "audio/de/reading/tee.mp3"
+      },
+      {
+        "text": "fahren",
+        "ipa": "/ˈfaː.ʁən/",
+        "soundRu": "фаа́-рэн",
+        "en": "to drive, to go",
+        "ru": "ехать",
+        "audio": "audio/de/reading/fahren.mp3"
+      },
+      {
+        "text": "Kuh",
+        "ipa": "/kuː/",
+        "soundRu": "куу",
+        "en": "cow",
+        "ru": "корова",
+        "audio": "audio/de/reading/kuh.mp3"
+      },
+      {
+        "text": "Bett",
+        "ipa": "/bɛt/",
+        "soundRu": "бэт",
+        "en": "bed",
+        "ru": "кровать",
+        "audio": "audio/de/reading/bett.mp3"
+      },
+      {
+        "text": "Staat",
+        "ipa": "/ʃtaːt/",
+        "soundRu": "штаат",
+        "en": "state",
+        "ru": "государство",
+        "audio": "audio/de/reading/staat.mp3"
+      },
+      {
+        "text": "Stadt",
+        "ipa": "/ʃtat/",
+        "soundRu": "штат",
+        "en": "town",
+        "ru": "город",
+        "audio": "audio/de/reading/stadt-short.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "devoicing",
+    "pattern": "Hund → «хунт»",
+    "title": "Final b, d, g sound like p, t, k",
+    "rule": "Как в русском («дуб» звучит «дуп»), звонкие {{b|б}}, {{d|д}}, {{g|г}} на конце слова или его части звучат глухо: {{Hund|хунт|собака}} — «хунт», {{Tag|таак|день}} — «таак», {{gelb|гэльп|жёлтый}}. Во множественном числе звук возвращается: {{Hunde|ху́н-дэ|собаки}}.",
+    "examples": [
+      {
+        "text": "Hund",
+        "ipa": "/hʊnt/",
+        "soundRu": "хунт",
+        "en": "dog",
+        "ru": "собака",
+        "audio": "audio/de/reading/hund.mp3"
+      },
+      {
+        "text": "Hunde",
+        "ipa": "/ˈhʊn.də/",
+        "soundRu": "ху́н-дэ",
+        "en": "dogs",
+        "ru": "собаки",
+        "audio": "audio/de/reading/hunde.mp3"
+      },
+      {
+        "text": "Tag",
+        "ipa": "/taːk/",
+        "soundRu": "таак",
+        "en": "day",
+        "ru": "день",
+        "audio": "audio/de/reading/tag.mp3"
+      },
+      {
+        "text": "gelb",
+        "ipa": "/ɡɛlp/",
+        "soundRu": "гэльп",
+        "en": "yellow",
+        "ru": "жёлтый",
+        "audio": "audio/de/reading/gelb.mp3"
+      },
+      {
+        "text": "Bad",
+        "ipa": "/baːt/",
+        "soundRu": "баат",
+        "en": "bath",
+        "ru": "ванная",
+        "audio": "audio/de/reading/bad.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "r-sounds",
+    "pattern": "rot · Wasser",
+    "title": "R: in the throat, or almost an “a”",
+    "ipa": "/ʁ/ · /ɐ/",
+    "soundEn": "r · uh",
+    "soundRu": "р · а",
+    "rule": "В начале слова и после согласной {{r|р}} горловое, похоже на картавое «р»: {{rot|роот|красный}}, {{Brot|броот|хлеб}}. На конце и в окончании {{-er|а}} оно почти исчезает и звучит как лёгкое «а»: {{Wasser|ва́-са|вода}} — «васа», {{der|дэа|артикль}} — «дэа». В Австрии, Швейцарии и на юге Германии многие говорят переднее, раскатистое «р».",
+    "examples": [
+      {
+        "text": "rot",
+        "ipa": "/ʁoːt/",
+        "soundRu": "роот",
+        "en": "red",
+        "ru": "красный",
+        "audio": "audio/de/reading/rot.mp3"
+      },
+      {
+        "text": "Brot",
+        "ipa": "/bʁoːt/",
+        "soundRu": "броот",
+        "en": "bread",
+        "ru": "хлеб",
+        "audio": "audio/de/reading/brot.mp3"
+      },
+      {
+        "text": "Wasser",
+        "ipa": "/ˈva.sɐ/",
+        "soundRu": "ва́-са",
+        "en": "water",
+        "ru": "вода",
+        "audio": "audio/de/reading/wasser-r.mp3"
+      },
+      {
+        "text": "Mutter",
+        "ipa": "/ˈmʊ.tɐ/",
+        "soundRu": "му́-та",
+        "en": "mother",
+        "ru": "мать",
+        "audio": "audio/de/reading/mutter-r.mp3"
+      },
+      {
+        "text": "Uhr",
+        "ipa": "/uːɐ̯/",
+        "soundRu": "уа",
+        "en": "clock",
+        "ru": "часы",
+        "audio": "audio/de/reading/uhr.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "endings",
+    "pattern": "-ig · -ung · -chen · -lich",
+    "title": "Common endings",
+    "rule": "{{-ig|ихь|окончание}} на конце слова звучит «ихь»: {{zwanzig|цва́н-цихь|двадцать}} (на юге — «ик»). {{-ung|унг|окончание}} — «унг», такие слова женского рода: {{die Wohnung|дии воо́-нунг|квартира}}. {{-chen|хьэн|уменьшительное}} делает слово маленьким и среднего рода: {{das Brötchen|дас брёё́т-хьэн|булочка}}. {{-lich|лихь|окончание}} делает прилагательное: {{freundlich|фро́йнт-лихь|дружелюбный}}.",
+    "examples": [
+      {
+        "text": "zwanzig",
+        "ipa": "/ˈt͡svan.t͡sɪç/",
+        "soundRu": "цва́н-цихь",
+        "en": "twenty",
+        "ru": "двадцать",
+        "audio": "audio/de/reading/zwanzig.mp3"
+      },
+      {
+        "text": "die Wohnung",
+        "ipa": "/diː ˈvoː.nʊŋ/",
+        "soundRu": "дии воо́-нунг",
+        "en": "flat",
+        "ru": "квартира",
+        "audio": "audio/de/reading/wohnung.mp3"
+      },
+      {
+        "text": "das Brötchen",
+        "ipa": "/das ˈbʁøːt.çən/",
+        "soundRu": "дас брёё́т-хьэн",
+        "en": "bread roll",
+        "ru": "булочка",
+        "audio": "audio/de/reading/das-broetchen.mp3"
+      },
+      {
+        "text": "freundlich",
+        "ipa": "/ˈfʁɔʏ̯nt.lɪç/",
+        "soundRu": "фро́йнт-лихь",
+        "en": "friendly",
+        "ru": "дружелюбный",
+        "audio": "audio/de/reading/freundlich.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "stress",
+    "pattern": "BAHNhof",
+    "title": "Stress: on the first part",
+    "rule": "Ударение обычно на первом слоге корня. В сложных словах — на первой части: {{der Bahnhof|дэа баа́н-хооф|вокзал}}, {{das Krankenhaus|дас кра́н-кэн-хаус|больница}}. Приставки {{be-|бэ|приставка}}, {{ge-|гэ|приставка}}, {{ver-|фэа|приставка}} ударения не берут: {{bezahlen|бэ-цаа́-лэн|оплатить}}, {{verstehen|фэа-штээ́-эн|понимать}}. Ударный слог в чтении отмечен знаком ´.",
+    "examples": [
+      {
+        "text": "der Bahnhof",
+        "ipa": "/deːɐ̯ ˈbaːn.hoːf/",
+        "soundRu": "дэа баа́н-хооф",
+        "en": "railway station",
+        "ru": "вокзал",
+        "audio": "audio/de/reading/bahnhof.mp3"
+      },
+      {
+        "text": "das Krankenhaus",
+        "ipa": "/das ˈkʁaŋ.kən.haʊ̯s/",
+        "soundRu": "дас кра́н-кэн-хаус",
+        "en": "hospital",
+        "ru": "больница",
+        "audio": "audio/de/reading/krankenhaus.mp3"
+      },
+      {
+        "text": "bezahlen",
+        "ipa": "/bə.ˈt͡saː.lən/",
+        "soundRu": "бэ-цаа́-лэн",
+        "en": "to pay",
+        "ru": "оплатить",
+        "audio": "audio/de/reading/bezahlen.mp3"
+      },
+      {
+        "text": "verstehen",
+        "ipa": "/fɛɐ̯.ˈʃteː.ən/",
+        "soundRu": "фэа-штээ́-эн",
+        "en": "to understand",
+        "ru": "понимать",
+        "audio": "audio/de/reading/verstehen.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  }
+]

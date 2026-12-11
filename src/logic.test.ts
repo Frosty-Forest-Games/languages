@@ -15,6 +15,7 @@ import svNumberParts from '../data/sv/number-parts.json';
 import noNumberParts from '../data/no/number-parts.json';
 import daNumberParts from '../data/da/number-parts.json';
 import trNumberParts from '../data/tr/number-parts.json';
+import deNumberParts from '../data/de/number-parts.json';
 import { makeQuestion, makeRound, quizOn, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -472,6 +473,33 @@ describe('Turkish numbers', () => {
     expect(buildPrice(0, 50, parts).text).toBe('elli kuruş');
     const prices = practiceCards(parts, 'tr', 3).filter((c) => c.id.startsWith('practice-price'));
     for (const c of prices) expect(c.en).toMatch(/^\d+,\d\d ₺$/);
+  });
+});
+
+describe('German numbers', () => {
+  const parts = deNumberParts as unknown as NumberParts;
+  const n = (x: number) => buildNumber(x, parts);
+
+  it('says units before tens, and glues the whole number into one word', () => {
+    expect(n(1).text).toBe('eins');
+    expect(n(16).text).toBe('sechzehn');
+    expect(n(21).text).toBe('einundzwanzig');
+    expect(n(99).text).toBe('neunundneunzig');
+    expect(n(100).text).toBe('hundert');
+    expect(n(101).text).toBe('hunderteins');
+    expect(n(354).text).toBe('dreihundertvierundfünfzig');
+    expect(n(1000).text).toBe('tausend');
+    expect(n(1100).text).toBe('tausendeinhundert');
+    expect(n(2021).text).toBe('zweitausendeinundzwanzig');
+    expect(n(21).breakdown.map((b) => b.text)).toEqual(['ein', 'und', 'zwanzig']);
+  });
+
+  it('says prices in euros, leaving out "Cent" after the euros', () => {
+    expect(buildPrice(1, 0, parts).text).toBe('ein Euro');
+    expect(buildPrice(2, 50, parts).text).toBe('zwei Euro fünfzig');
+    expect(buildPrice(0, 50, parts).text).toBe('fünfzig Cent');
+    const prices = practiceCards(parts, 'de', 3).filter((c) => c.id.startsWith('practice-price'));
+    for (const c of prices) expect(c.en).toMatch(/^\d+,\d\d €$/);
   });
 });
 

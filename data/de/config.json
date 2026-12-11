@@ -1,0 +1,115 @@
+{
+  "code": "de",
+  "name": "German",
+  "nativeName": "Deutsch",
+  "flag": "🇩🇪",
+  "motif": "ß",
+  "accent": {
+    "light": "#9a6b00",
+    "dark": "#ffd54f"
+  },
+  "textScale": 1,
+  "cardKind": "standard",
+  "quiz": false,
+  "sections": [
+    {
+      "id": "reading",
+      "name": "Reading",
+      "icon": "🗣",
+      "layout": "reading",
+      "categories": [
+        {
+          "id": "letters",
+          "name": "Special letters",
+          "icon": "🔤"
+        },
+        {
+          "id": "sounds",
+          "name": "Letter combinations",
+          "icon": "🔡"
+        },
+        {
+          "id": "rules",
+          "name": "Reading rules",
+          "icon": "📏"
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "name": "Words",
+      "icon": "📖",
+      "layout": "standard",
+      "sharedCategories": "words",
+      "learnFirst": {
+        "title": "Learn first",
+        "subtitle": "Essential survival words",
+        "decks": [
+          {
+            "id": "politeness",
+            "name": "Politeness and basics",
+            "icon": "👋"
+          },
+          {
+            "id": "signs",
+            "name": "Signs",
+            "icon": "🪧"
+          },
+          {
+            "id": "directions",
+            "name": "Directions",
+            "icon": "🧭"
+          },
+          {
+            "id": "little-words",
+            "name": "Question words and little words",
+            "icon": "❓"
+          },
+          {
+            "id": "needs",
+            "name": "Essential verbs and needs",
+            "icon": "🙋"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrases",
+      "name": "Phrases",
+      "icon": "💬",
+      "layout": "standard",
+      "sharedCategories": "phrases",
+      "learnFirst": {
+        "title": "Learn first",
+        "subtitle": "Essential survival phrases",
+        "decks": []
+      }
+    }
+  ],
+  "voices": {
+    "default": {
+      "female": "de-DE-KatjaNeural",
+      "male": "de-DE-ConradNeural"
+    }
+  },
+  "regionVoices": {
+    "at": {
+      "female": "de-AT-IngridNeural",
+      "male": "de-AT-JonasNeural"
+    },
+    "ch": {
+      "female": "de-CH-LeniNeural",
+      "male": "de-CH-JanNeural"
+    }
+  },
+  "regions": {
+    "at": {
+      "name": "Austria",
+      "flag": "🇦🇹"
+    },
+    "ch": {
+      "name": "Switzerland",
+      "flag": "🇨🇭"
+    }
+  }
+}

@@ -1,0 +1,733 @@
+[
+  {
+    "id": "heute",
+    "text": "heute",
+    "en": "Today",
+    "ru": "Сегодня",
+    "ipa": "/ˈhɔʏ̯.tə/",
+    "soundEn": "HOY-te",
+    "soundRu": "хо́й-тэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/heute.mp3",
+    "verified": false
+  },
+  {
+    "id": "morgen",
+    "text": "morgen",
+    "en": "Tomorrow",
+    "ru": "Завтра",
+    "ipa": "/ˈmɔʁ.ɡən/",
+    "soundEn": "MOR-gen",
+    "soundRu": "мо́р-гэн",
+    "context": "С маленькой буквы — «завтра», с большой — {{der Morgen|дэа мо́р-гэн|утро}}. «Завтра утром» — {{morgen früh|мо́р-гэн фрюю|завтра утром}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/morgen.mp3",
+    "verified": false
+  },
+  {
+    "id": "gestern",
+    "text": "gestern",
+    "en": "Yesterday",
+    "ru": "Вчера",
+    "ipa": "/ˈɡɛs.tɐn/",
+    "soundEn": "GES-tuhn",
+    "soundRu": "гэ́с-тан",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/gestern.mp3",
+    "verified": false
+  },
+  {
+    "id": "jetzt",
+    "text": "jetzt",
+    "en": "Now",
+    "ru": "Сейчас",
+    "ipa": "/jɛt͡st/",
+    "soundEn": "yetst",
+    "soundRu": "ецт",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/jetzt.mp3",
+    "verified": false
+  },
+  {
+    "id": "spaeter",
+    "text": "später",
+    "en": "Later",
+    "ru": "Позже",
+    "ipa": "/ˈʃpɛː.tɐ/",
+    "soundEn": "SHPEH-tuh",
+    "soundRu": "шпээ́-та",
+    "context": "{{Bis später!|бис шпээ́-та|до скорого!}}",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/spaeter.mp3",
+    "verified": false
+  },
+  {
+    "id": "bald",
+    "text": "bald",
+    "en": "Soon",
+    "ru": "Скоро",
+    "ipa": "/balt/",
+    "soundEn": "balt",
+    "soundRu": "бальт",
+    "context": "{{Bis bald!|бис бальт|до скорого!}}",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/bald.mp3",
+    "verified": false
+  },
+  {
+    "id": "frueh",
+    "text": "früh",
+    "en": "Early",
+    "ru": "Рано",
+    "ipa": "/fʁyː/",
+    "soundEn": "frü",
+    "soundRu": "фрюю",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/frueh.mp3",
+    "verified": false
+  },
+  {
+    "id": "spaet",
+    "text": "spät",
+    "en": "Late",
+    "ru": "Поздно",
+    "ipa": "/ʃpɛːt/",
+    "soundEn": "shpeht",
+    "soundRu": "шпээт",
+    "context": "{{Wie spät ist es?|вии шпээт ист эс|который час?}} — дословно «как поздно?».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/spaet.mp3",
+    "verified": false
+  },
+  {
+    "id": "schon",
+    "text": "schon",
+    "en": "Already",
+    "ru": "Уже",
+    "ipa": "/ʃoːn/",
+    "soundEn": "shohn",
+    "soundRu": "шоон",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/schon.mp3",
+    "verified": false
+  },
+  {
+    "id": "noch",
+    "text": "noch",
+    "en": "Still; yet",
+    "ru": "Ещё",
+    "ipa": "/nɔx/",
+    "soundEn": "nokh",
+    "soundRu": "нох",
+    "context": "{{noch nicht|нох нихьт|ещё нет}}, {{noch einmal|нох а́йн-мааль|ещё раз}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/noch.mp3",
+    "verified": false
+  },
+  {
+    "id": "immer",
+    "text": "immer",
+    "en": "Always",
+    "ru": "Всегда",
+    "ipa": "/ˈɪ.mɐ/",
+    "soundEn": "I-muh",
+    "soundRu": "и́-ма",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/immer.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie",
+    "text": "nie",
+    "en": "Never",
+    "ru": "Никогда",
+    "ipa": "/niː/",
+    "soundEn": "nee",
+    "soundRu": "нии",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/nie.mp3",
+    "verified": false
+  },
+  {
+    "id": "oft",
+    "text": "oft",
+    "en": "Often",
+    "ru": "Часто",
+    "ipa": "/ɔft/",
+    "soundEn": "oft",
+    "soundRu": "офт",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/oft.mp3",
+    "verified": false
+  },
+  {
+    "id": "manchmal",
+    "text": "manchmal",
+    "en": "Sometimes",
+    "ru": "Иногда",
+    "ipa": "/ˈmanç.maːl/",
+    "soundEn": "MANKH-maal",
+    "soundRu": "ма́нхь-мааль",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/manchmal.mp3",
+    "verified": false
+  },
+  {
+    "id": "der-morgen",
+    "text": "der Morgen",
+    "en": "Morning",
+    "ru": "Утро",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈmɔʁ.ɡən/",
+    "soundEn": "dehr MOR-gen",
+    "soundRu": "дэа мо́р-гэн",
+    "forms": [
+      {
+        "text": "die Morgen",
+        "soundRu": "дии мо́р-гэн",
+        "en": "mornings",
+        "ru": "утра"
+      }
+    ],
+    "context": "Не путать с {{morgen|мо́р-гэн|завтра}}. «Утром» — {{morgens|мо́р-гэнс|утром}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/der-morgen.mp3",
+    "verified": false
+  },
+  {
+    "id": "vormittag",
+    "text": "der Vormittag",
+    "en": "Late morning (until noon)",
+    "ru": "Первая половина дня",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈfoːɐ̯.mɪ.taːk/",
+    "soundEn": "dehr FOHR-mi-taak",
+    "soundRu": "дэа фоа́-ми-таак",
+    "forms": [
+      {
+        "text": "die Vormittage",
+        "soundRu": "дии фоа́-ми-таа-гэ",
+        "en": "mornings",
+        "ru": "первые половины дня"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/vormittag.mp3",
+    "verified": false
+  },
+  {
+    "id": "mittag",
+    "text": "der Mittag",
+    "en": "Noon, midday",
+    "ru": "Полдень",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈmɪ.taːk/",
+    "soundEn": "dehr MI-taak",
+    "soundRu": "дэа ми́-таак",
+    "forms": [
+      {
+        "text": "die Mittage",
+        "soundRu": "дии ми́-таа-гэ",
+        "en": "middays",
+        "ru": "полудни"
+      }
+    ],
+    "context": "Ещё значит «обед»: {{das Mittagessen|дас ми́-таак-э-сэн|обед}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/mittag.mp3",
+    "verified": false
+  },
+  {
+    "id": "nachmittag",
+    "text": "der Nachmittag",
+    "en": "Afternoon",
+    "ru": "Вторая половина дня",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈnaːx.mɪ.taːk/",
+    "soundEn": "dehr NAAKH-mi-taak",
+    "soundRu": "дэа наа́х-ми-таак",
+    "forms": [
+      {
+        "text": "die Nachmittage",
+        "soundRu": "дии наа́х-ми-таа-гэ",
+        "en": "afternoons",
+        "ru": "послеобеденные часы"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/nachmittag.mp3",
+    "verified": false
+  },
+  {
+    "id": "abend",
+    "text": "der Abend",
+    "en": "Evening",
+    "ru": "Вечер",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈaː.bənt/",
+    "soundEn": "dehr AA-bent",
+    "soundRu": "дэа аа́-бэнт",
+    "forms": [
+      {
+        "text": "die Abende",
+        "soundRu": "дии аа́-бэн-дэ",
+        "en": "evenings",
+        "ru": "вечера"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/abend.mp3",
+    "verified": false
+  },
+  {
+    "id": "nacht",
+    "text": "die Nacht",
+    "en": "Night",
+    "ru": "Ночь",
+    "gender": "f",
+    "ipa": "/diː ˈnaxt/",
+    "soundEn": "dee nakht",
+    "soundRu": "дии нахт",
+    "forms": [
+      {
+        "text": "die Nächte",
+        "soundRu": "дии нэ́хь-тэ",
+        "en": "nights",
+        "ru": "ночи"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/nacht.mp3",
+    "verified": false
+  },
+  {
+    "id": "tag",
+    "text": "der Tag",
+    "en": "Day",
+    "ru": "День",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈtaːk/",
+    "soundEn": "dehr taak",
+    "soundRu": "дэа таак",
+    "forms": [
+      {
+        "text": "die Tage",
+        "soundRu": "дии таа́-гэ",
+        "en": "days",
+        "ru": "дни"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/tag.mp3",
+    "verified": false
+  },
+  {
+    "id": "woche",
+    "text": "die Woche",
+    "en": "Week",
+    "ru": "Неделя",
+    "gender": "f",
+    "ipa": "/diː ˈvɔ.xə/",
+    "soundEn": "dee VO-khe",
+    "soundRu": "дии во́-хэ",
+    "forms": [
+      {
+        "text": "die Wochen",
+        "soundRu": "дии во́-хэн",
+        "en": "weeks",
+        "ru": "недели"
+      }
+    ],
+    "context": "Выходные — {{das Wochenende|дас во́-хэн-эн-дэ|выходные}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/woche.mp3",
+    "verified": false
+  },
+  {
+    "id": "monat",
+    "text": "der Monat",
+    "en": "Month",
+    "ru": "Месяц",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈmoː.nat/",
+    "soundEn": "dehr MOH-nat",
+    "soundRu": "дэа моо́-нат",
+    "forms": [
+      {
+        "text": "die Monate",
+        "soundRu": "дии моо́-на-тэ",
+        "en": "months",
+        "ru": "месяцы"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/monat.mp3",
+    "verified": false
+  },
+  {
+    "id": "jahr",
+    "text": "das Jahr",
+    "en": "Year",
+    "ru": "Год",
+    "gender": "n",
+    "ipa": "/das ˈjaːɐ̯/",
+    "soundEn": "das yaa",
+    "soundRu": "дас яа",
+    "forms": [
+      {
+        "text": "die Jahre",
+        "soundRu": "дии яа́-рэ",
+        "en": "years",
+        "ru": "годы"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/jahr.mp3",
+    "verified": false
+  },
+  {
+    "id": "stunde",
+    "text": "die Stunde",
+    "en": "Hour",
+    "ru": "Час",
+    "gender": "f",
+    "ipa": "/diː ˈʃtʊn.də/",
+    "soundEn": "dee SHTUN-de",
+    "soundRu": "дии шту́н-дэ",
+    "forms": [
+      {
+        "text": "die Stunden",
+        "soundRu": "дии шту́н-дэн",
+        "en": "hours",
+        "ru": "часы"
+      }
+    ],
+    "context": "Час как отрезок времени: {{eine Stunde|а́й-нэ шту́н-дэ|один час}}. «Три часа» на часах — {{drei Uhr|драй уа|три часа}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/stunde.mp3",
+    "verified": false
+  },
+  {
+    "id": "minute",
+    "text": "die Minute",
+    "en": "Minute",
+    "ru": "Минута",
+    "gender": "f",
+    "ipa": "/diː mi.ˈnuː.tə/",
+    "soundEn": "dee mi-NOO-te",
+    "soundRu": "дии ми-нуу́-тэ",
+    "forms": [
+      {
+        "text": "die Minuten",
+        "soundRu": "дии ми-нуу́-тэн",
+        "en": "minutes",
+        "ru": "минуты"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/minute.mp3",
+    "verified": false
+  },
+  {
+    "id": "uhr",
+    "text": "die Uhr",
+    "en": "Clock, watch; o’clock",
+    "ru": "Часы; час (время)",
+    "gender": "f",
+    "ipa": "/diː ˈuːɐ̯/",
+    "soundEn": "dee oor",
+    "soundRu": "дии уа",
+    "forms": [
+      {
+        "text": "die Uhren",
+        "soundRu": "дии уу́-рэн",
+        "en": "clocks",
+        "ru": "часы"
+      }
+    ],
+    "context": "{{drei Uhr|драй уа|три часа}} — «три часа» на часах.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/uhr.mp3",
+    "verified": false
+  },
+  {
+    "id": "viertel",
+    "text": "das Viertel",
+    "en": "Quarter",
+    "ru": "Четверть",
+    "gender": "n",
+    "ipa": "/das ˈfɪʁ.təl/",
+    "soundEn": "das FIR-tel",
+    "soundRu": "дас фи́р-тэль",
+    "forms": [
+      {
+        "text": "die Viertel",
+        "soundRu": "дии фи́р-тэль",
+        "en": "quarters",
+        "ru": "четверти"
+      }
+    ],
+    "context": "Ещё значит «район города».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/viertel.mp3",
+    "verified": false
+  },
+  {
+    "id": "halb",
+    "text": "halb",
+    "en": "Half",
+    "ru": "Половина, пол-",
+    "ipa": "/halp/",
+    "soundEn": "halp",
+    "soundRu": "хальп",
+    "context": "{{eine halbe Stunde|а́й-нэ ха́ль-бэ шту́н-дэ|полчаса}}. О времени: {{halb drei|хальп драй|половина третьего}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/de/words/halb.mp3",
+    "verified": false
+  },
+  {
+    "id": "rule-wie-spaet",
+    "title": "What time is it? It’s three",
+    "rule": "{{Wie spät ist es?|вии шпээт ист эс|который час?}} или {{Wie viel Uhr ist es?|вии фииль уа ист эс|который час?}}. Ответ: {{Es ist drei Uhr|эс ист драй уа|три часа}}. В разговоре считают до двенадцати, слово {{Uhr|уа|час}} часто опускают: {{Es ist drei|эс ист драй|три (часа)}}.",
+    "examples": [
+      {
+        "text": "Wie spät ist es?",
+        "ipa": "/viː ˈʃpɛːt ɪst ɛs/",
+        "soundRu": "вии шпээт ист эс",
+        "en": "What time is it?",
+        "ru": "Который час?",
+        "audio": "audio/de/words/wie-spaet-ist-es.mp3"
+      },
+      {
+        "text": "Es ist drei Uhr.",
+        "ipa": "/ɛs ɪst dʁaɪ̯ ˈuːɐ̯/",
+        "soundRu": "эс ист драй уа",
+        "en": "It’s three o’clock.",
+        "ru": "Три часа.",
+        "audio": "audio/de/words/es-ist-drei-uhr.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-halb",
+    "pattern": "halb 3 = 2:30",
+    "title": "Half past two = halb drei",
+    "rule": "Классическая ошибка: {{halb drei|хальп драй|половина третьего}} — это 2:30, а не 3:30. Считают, как в русском: «половина третьего», «пол-трёх». Так что слышите {{halb|хальп|половина}} — отнимайте час.",
+    "examples": [
+      {
+        "text": "Es ist halb drei.",
+        "ipa": "/ɛs ɪst halp ˈdʁaɪ̯/",
+        "soundRu": "эс ист хальп драй",
+        "en": "2:30",
+        "ru": "Половина третьего.",
+        "audio": "audio/de/words/es-ist-halb-drei.mp3"
+      },
+      {
+        "text": "Es ist halb neun.",
+        "ipa": "/ɛs ɪst halp ˈnɔʏ̯n/",
+        "soundRu": "эс ист хальп нойн",
+        "en": "8:30",
+        "ru": "Половина девятого.",
+        "audio": "audio/de/words/es-ist-halb-neun.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-viertel",
+    "title": "Quarter past and quarter to",
+    "rule": "{{Viertel nach drei|фи́р-тэль наах драй|четверть четвёртого}} — 3:15, {{Viertel vor vier|фи́р-тэль фоа фиа|без четверти четыре}} — 3:45. Так же с минутами: {{zehn nach drei|цээн наах драй|десять минут четвёртого}}, {{fünf vor vier|фюнф фоа фиа|без пяти четыре}}. На востоке и юге Германии и в Австрии говорят и по-другому: {{viertel vier|фи́р-тэль фиа|четверть четвёртого}} — 3:15, {{dreiviertel vier|дра́й-фир-тэль фиа|без четверти четыре}} — 3:45, как в русском.",
+    "examples": [
+      {
+        "text": "Viertel nach drei",
+        "ipa": "/ˈfɪʁ.təl naːx ˈdʁaɪ̯/",
+        "soundRu": "фи́р-тэль наах драй",
+        "en": "3:15",
+        "ru": "Четверть четвёртого",
+        "audio": "audio/de/words/viertel-nach-drei.mp3"
+      },
+      {
+        "text": "Viertel vor vier",
+        "ipa": "/ˈfɪʁ.təl foːɐ̯ ˈfiːɐ̯/",
+        "soundRu": "фи́р-тэль фоа фиа",
+        "en": "3:45",
+        "ru": "Без четверти четыре",
+        "audio": "audio/de/words/viertel-vor-vier.mp3"
+      },
+      {
+        "text": "zehn nach drei",
+        "ipa": "/t͡seːn naːx ˈdʁaɪ̯/",
+        "soundRu": "цээн наах драй",
+        "en": "3:10",
+        "ru": "Десять минут четвёртого",
+        "audio": "audio/de/words/zehn-nach-drei.mp3"
+      },
+      {
+        "text": "dreiviertel vier",
+        "ipa": "/ˈdʁaɪ̯.fɪʁ.təl ˈfiːɐ̯/",
+        "soundRu": "дра́й-фир-тэль фиа",
+        "en": "3:45 (regional)",
+        "ru": "Без четверти четыре (регионально)",
+        "audio": "audio/de/words/dreiviertel-vier.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-24h",
+    "title": "Official times: the 24-hour clock",
+    "rule": "На вокзале, в расписаниях и объявлениях время называют по 24 часам: {{vierzehn Uhr dreißig|фи́р-цээн уа дра́й-сихь|14:30}}. Слово {{Uhr|уа|час}} стоит между часами и минутами.",
+    "examples": [
+      {
+        "text": "vierzehn Uhr dreißig",
+        "ipa": "/ˈfɪʁ.t͡seːn uːɐ̯ ˈdʁaɪ̯.sɪç/",
+        "soundRu": "фи́р-цээн уа дра́й-сихь",
+        "en": "14:30",
+        "ru": "четырнадцать тридцать",
+        "audio": "audio/de/words/vierzehn-uhr-dreissig.mp3"
+      },
+      {
+        "text": "neun Uhr fünfzehn",
+        "ipa": "/nɔʏ̯n uːɐ̯ ˈfʏnf.t͡seːn/",
+        "soundRu": "нойн уа фю́нф-цээн",
+        "en": "9:15",
+        "ru": "девять пятнадцать",
+        "audio": "audio/de/words/neun-uhr-fuenfzehn.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-um",
+    "title": "At what time? Um…",
+    "rule": "«Во сколько?» — {{Um wie viel Uhr?|ум вии фииль уа|во сколько?}} Ответ с {{um|ум|в}}: {{um drei Uhr|ум драй уа|в три часа}}, {{um halb acht|ум хальп ахт|в половине восьмого}}.",
+    "examples": [
+      {
+        "text": "Um wie viel Uhr?",
+        "ipa": "/ʊm viː fiːl ˈuːɐ̯/",
+        "soundRu": "ум вии фииль уа",
+        "en": "At what time?",
+        "ru": "Во сколько?",
+        "audio": "audio/de/words/um-wie-viel-uhr.mp3"
+      },
+      {
+        "text": "Um drei Uhr.",
+        "ipa": "/ʊm dʁaɪ̯ ˈuːɐ̯/",
+        "soundRu": "ум драй уа",
+        "en": "At three o’clock.",
+        "ru": "В три часа.",
+        "audio": "audio/de/words/um-drei-uhr.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-dates",
+    "title": "Dates: der erste Mai",
+    "rule": "Даты называют порядковыми числами, как в русском: {{der erste Mai|дэа эа́с-тэ май|первое мая}}. Пишут с точкой: {{1. Mai|эа́с-та май|первое мая}}. «Первого мая» — {{am ersten Mai|ам эа́с-тэн май|первого мая}}. «Какое сегодня число?» — {{Der Wievielte ist heute?|дэа вии́-фииль-тэ ист хо́й-тэ|какое сегодня число?}}.",
+    "examples": [
+      {
+        "text": "der erste Mai",
+        "ipa": "/deːɐ̯ ˈeːɐ̯s.tə ˈmaɪ̯/",
+        "soundRu": "дэа эа́с-тэ май",
+        "en": "1 May",
+        "ru": "первое мая",
+        "audio": "audio/de/words/erste-mai.mp3"
+      },
+      {
+        "text": "am dritten Oktober",
+        "ipa": "/am ˈdʁɪ.tən ɔk.ˈtoː.bɐ/",
+        "soundRu": "ам дри́-тэн ок-тоо́-ба",
+        "en": "on 3 October",
+        "ru": "третьего октября",
+        "audio": "audio/de/words/am-dritten-oktober.mp3"
+      },
+      {
+        "text": "Der Wievielte ist heute?",
+        "ipa": "/deːɐ̯ ˈviː.fiːl.tə ɪst ˈhɔʏ̯.tə/",
+        "soundRu": "дэа вии́-фииль-тэ ист хо́й-тэ",
+        "en": "What’s the date today?",
+        "ru": "Какое сегодня число?",
+        "audio": "audio/de/words/der-wievielte-ist-heute.mp3"
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
+  }
+]

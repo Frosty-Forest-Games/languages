@@ -121,4 +121,35 @@ Apfelstrudel…
 - Hilfe!, Kann ich mit Karte zahlen?, Langsamer, bitte, Noch einmal, bitte
 
 ## 5. Audio
-Azure voices: de-DE (default); de-AT and de-CH can be used for the regional-note cards later.
+Azure voices: de-DE (default: Katja, Conrad); de-AT (Ingrid, Jonas) and de-CH (Leni, Jan) for the regional "Also said" items.
+
+---
+
+## Decisions made while building (Phase 16)
+
+- **Readings come from IPA.** Each card is written with its IPA, and one script turns the IPA into
+  syllables, stress, `soundRu` and `soundEn`, so §1 is applied the same way everywhere. Long vowels
+  are written twice («шпээт», "shpeht"). The vocalized r (ɐ, ɐ̯) is «а» / "uh" in RU, and "r" after a
+  vowel in EN ("meer", "fer-LOW-fen"); a long vowel before it is written once («хиа», «дэа»). ŋ is
+  «нг» / "ng", and «н» / "n" before k (danke «да́н-кэ»). Syllable-final l is «ль».
+- **The ich-sound ç is "kh" in `soundEn`** (ich "ikh", sprechen "SHPRE-khen"), not "hy" as in §1:
+  "hy" read badly inside words. In RU it is «хь» as §1 says; ach-sound x is «х» / "kh".
+- **No special reading signs**, so the config has no `readingSigns`.
+- **Nouns** have their article in `text` ("der Bahnhof") and their plural in `forms`; the card's
+  `gender` comes from the article.
+- **🇦🇹 / 🇨🇭 differences** are "Also said" items with a `region` (Grüß Gott, Servus, Grüezi, Merci,
+  Jänner, Feber, Billett, Fahrschein). The card shows a small 🇦🇹 Austria / 🇨🇭 Switzerland tag, and
+  their audio uses the Austrian (Ingrid, Jonas) or Swiss (Leni, Jan) voice. This is a shared feature
+  (master plan §4.1); the full variant system is not switched on.
+- **Reading** has three decks: 🔤 Special letters (ä, ö, ü, ß), 🔡 Letter combinations (ei / ie,
+  eu / au, sch / sp / st, ch, w / v / z / s / j, pf / qu / tsch / th) and 📏 Reading rules (long and
+  short vowels, final devoicing, r sounds, endings, stress). They cover all of §2.
+- **Numbers:** a new `"system": "german"` builder: the whole number is one word, units before tens
+  with "und" (einundzwanzig), "eins" only at the end (hunderteins), hundert and tausend without
+  "ein" at the start (tausendeinhundert keeps it in the middle). Prices are "zwei Euro fünfzig"
+  (no "Cent" after euros), "fünfzig Cent" under one euro, shown as "2,50 €".
+- **Scope** is the same as Turkish: Reading, Learn First (5 word decks, 36 phrases), Numbers, Time
+  and 14 time and number phrases. False friends, compound words and Culture (§3) come later.
+- **Voice test** (Katja and Conrad): Eichhörnchen, Wein, Wien, schön and "Ich möchte 22 Brötchen,
+  bitte." were heard correctly by speech-to-text. Grüß Gott (de-AT) and Grüezi (de-CH) were correct
+  too.

@@ -1,0 +1,629 @@
+[
+  {
+    "id": "n0",
+    "text": "null",
+    "en": "0",
+    "ru": "Ноль",
+    "ipa": "/nʊl/",
+    "soundEn": "nul",
+    "soundRu": "нуль",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n0.mp3",
+    "verified": false
+  },
+  {
+    "id": "n1",
+    "text": "eins",
+    "en": "1",
+    "ru": "Один",
+    "ipa": "/aɪ̯ns/",
+    "soundEn": "ains",
+    "soundRu": "айнс",
+    "context": "При счёте и в конце числа — {{eins|айнс|один}}, внутри числа — {{ein|айн|один}}: {{einundzwanzig|айн-унт-цва́н-цихь|двадцать один}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n1.mp3",
+    "verified": false
+  },
+  {
+    "id": "n2",
+    "text": "zwei",
+    "en": "2",
+    "ru": "Два",
+    "ipa": "/t͡svaɪ̯/",
+    "soundEn": "tsvai",
+    "soundRu": "цвай",
+    "context": "По телефону и на вокзале часто говорят {{zwo|цвоо|два}}, чтобы не спутать с {{drei|драй|три}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n2.mp3",
+    "verified": false
+  },
+  {
+    "id": "n3",
+    "text": "drei",
+    "en": "3",
+    "ru": "Три",
+    "ipa": "/dʁaɪ̯/",
+    "soundEn": "drai",
+    "soundRu": "драй",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n3.mp3",
+    "verified": false
+  },
+  {
+    "id": "n4",
+    "text": "vier",
+    "en": "4",
+    "ru": "Четыре",
+    "ipa": "/fiːɐ̯/",
+    "soundEn": "feer",
+    "soundRu": "фиа",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n4.mp3",
+    "verified": false
+  },
+  {
+    "id": "n5",
+    "text": "fünf",
+    "en": "5",
+    "ru": "Пять",
+    "ipa": "/fʏnf/",
+    "soundEn": "fünf",
+    "soundRu": "фюнф",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n5.mp3",
+    "verified": false
+  },
+  {
+    "id": "n6",
+    "text": "sechs",
+    "en": "6",
+    "ru": "Шесть",
+    "ipa": "/zɛks/",
+    "soundEn": "zeks",
+    "soundRu": "зэкс",
+    "context": "{{s|з}} перед гласной и в начале — «з»: «зэкс».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n6.mp3",
+    "verified": false
+  },
+  {
+    "id": "n7",
+    "text": "sieben",
+    "en": "7",
+    "ru": "Семь",
+    "ipa": "/ˈziː.bən/",
+    "soundEn": "ZEE-ben",
+    "soundRu": "зии́-бэн",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n7.mp3",
+    "verified": false
+  },
+  {
+    "id": "n8",
+    "text": "acht",
+    "en": "8",
+    "ru": "Восемь",
+    "ipa": "/axt/",
+    "soundEn": "akht",
+    "soundRu": "ахт",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n8.mp3",
+    "verified": false
+  },
+  {
+    "id": "n9",
+    "text": "neun",
+    "en": "9",
+    "ru": "Девять",
+    "ipa": "/nɔʏ̯n/",
+    "soundEn": "noyn",
+    "soundRu": "нойн",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n9.mp3",
+    "verified": false
+  },
+  {
+    "id": "n10",
+    "text": "zehn",
+    "en": "10",
+    "ru": "Десять",
+    "ipa": "/t͡seːn/",
+    "soundEn": "tsehn",
+    "soundRu": "цээн",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n10.mp3",
+    "verified": false
+  },
+  {
+    "id": "n11",
+    "text": "elf",
+    "en": "11",
+    "ru": "Одиннадцать",
+    "ipa": "/ɛlf/",
+    "soundEn": "elf",
+    "soundRu": "эльф",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n11.mp3",
+    "verified": false
+  },
+  {
+    "id": "n12",
+    "text": "zwölf",
+    "en": "12",
+    "ru": "Двенадцать",
+    "ipa": "/t͡svœlf/",
+    "soundEn": "tsvölf",
+    "soundRu": "цвёльф",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n12.mp3",
+    "verified": false
+  },
+  {
+    "id": "n13",
+    "text": "dreizehn",
+    "en": "13",
+    "ru": "Тринадцать",
+    "ipa": "/ˈdʁaɪ̯.t͡seːn/",
+    "soundEn": "DRAI-tsehn",
+    "soundRu": "дра́й-цээн",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n13.mp3",
+    "verified": false
+  },
+  {
+    "id": "n14",
+    "text": "vierzehn",
+    "en": "14",
+    "ru": "Четырнадцать",
+    "ipa": "/ˈfɪʁ.t͡seːn/",
+    "soundEn": "FIR-tsehn",
+    "soundRu": "фи́р-цээн",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n14.mp3",
+    "verified": false
+  },
+  {
+    "id": "n15",
+    "text": "fünfzehn",
+    "en": "15",
+    "ru": "Пятнадцать",
+    "ipa": "/ˈfʏnf.t͡seːn/",
+    "soundEn": "FÜNF-tsehn",
+    "soundRu": "фю́нф-цээн",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n15.mp3",
+    "verified": false
+  },
+  {
+    "id": "n16",
+    "text": "sechzehn",
+    "en": "16",
+    "ru": "Шестнадцать",
+    "ipa": "/ˈzɛç.t͡seːn/",
+    "soundEn": "ZEKH-tsehn",
+    "soundRu": "зэ́хь-цээн",
+    "context": "Без {{s|с}}: {{sechzehn|зэ́хь-цээн|шестнадцать}}, не {{sechszehn|зэ́кс-цээн|так неправильно}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n16.mp3",
+    "verified": false
+  },
+  {
+    "id": "n17",
+    "text": "siebzehn",
+    "en": "17",
+    "ru": "Семнадцать",
+    "ipa": "/ˈziːp.t͡seːn/",
+    "soundEn": "ZEEP-tsehn",
+    "soundRu": "зии́п-цээн",
+    "context": "Короче, чем «семь»: {{siebzehn|зии́п-цээн|семнадцать}}, без {{-en|эн}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n17.mp3",
+    "verified": false
+  },
+  {
+    "id": "n18",
+    "text": "achtzehn",
+    "en": "18",
+    "ru": "Восемнадцать",
+    "ipa": "/ˈax.t͡seːn/",
+    "soundEn": "AKH-tsehn",
+    "soundRu": "а́х-цээн",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n18.mp3",
+    "verified": false
+  },
+  {
+    "id": "n19",
+    "text": "neunzehn",
+    "en": "19",
+    "ru": "Девятнадцать",
+    "ipa": "/ˈnɔʏ̯n.t͡seːn/",
+    "soundEn": "NOYN-tsehn",
+    "soundRu": "но́йн-цээн",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n19.mp3",
+    "verified": false
+  },
+  {
+    "id": "n20",
+    "text": "zwanzig",
+    "en": "20",
+    "ru": "Двадцать",
+    "ipa": "/ˈt͡svan.t͡sɪç/",
+    "soundEn": "TSVAN-tsikh",
+    "soundRu": "цва́н-цихь",
+    "categories": [
+      "numbers-tens",
+      "numbers-0-20"
+    ],
+    "audio": "audio/de/words/n20.mp3",
+    "verified": false
+  },
+  {
+    "id": "n30",
+    "text": "dreißig",
+    "en": "30",
+    "ru": "Тридцать",
+    "ipa": "/ˈdʁaɪ̯.sɪç/",
+    "soundEn": "DRAI-sikh",
+    "soundRu": "дра́й-сихь",
+    "context": "Единственный десяток на {{-ßig|сихь|окончание}}, остальные на {{-zig|цихь|окончание}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/de/words/n30.mp3",
+    "verified": false
+  },
+  {
+    "id": "n40",
+    "text": "vierzig",
+    "en": "40",
+    "ru": "Сорок",
+    "ipa": "/ˈfɪʁ.t͡sɪç/",
+    "soundEn": "FIR-tsikh",
+    "soundRu": "фи́р-цихь",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/de/words/n40.mp3",
+    "verified": false
+  },
+  {
+    "id": "n50",
+    "text": "fünfzig",
+    "en": "50",
+    "ru": "Пятьдесят",
+    "ipa": "/ˈfʏnf.t͡sɪç/",
+    "soundEn": "FÜNF-tsikh",
+    "soundRu": "фю́нф-цихь",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/de/words/n50.mp3",
+    "verified": false
+  },
+  {
+    "id": "n60",
+    "text": "sechzig",
+    "en": "60",
+    "ru": "Шестьдесят",
+    "ipa": "/ˈzɛç.t͡sɪç/",
+    "soundEn": "ZEKH-tsikh",
+    "soundRu": "зэ́хь-цихь",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/de/words/n60.mp3",
+    "verified": false
+  },
+  {
+    "id": "n70",
+    "text": "siebzig",
+    "en": "70",
+    "ru": "Семьдесят",
+    "ipa": "/ˈziːp.t͡sɪç/",
+    "soundEn": "ZEEP-tsikh",
+    "soundRu": "зии́п-цихь",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/de/words/n70.mp3",
+    "verified": false
+  },
+  {
+    "id": "n80",
+    "text": "achtzig",
+    "en": "80",
+    "ru": "Восемьдесят",
+    "ipa": "/ˈax.t͡sɪç/",
+    "soundEn": "AKH-tsikh",
+    "soundRu": "а́х-цихь",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/de/words/n80.mp3",
+    "verified": false
+  },
+  {
+    "id": "n90",
+    "text": "neunzig",
+    "en": "90",
+    "ru": "Девяносто",
+    "ipa": "/ˈnɔʏ̯n.t͡sɪç/",
+    "soundEn": "NOYN-tsikh",
+    "soundRu": "но́йн-цихь",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/de/words/n90.mp3",
+    "verified": false
+  },
+  {
+    "id": "n100",
+    "text": "hundert",
+    "en": "100",
+    "ru": "Сто",
+    "ipa": "/ˈhʊn.dɐt/",
+    "soundEn": "HUN-duht",
+    "soundRu": "ху́н-дат",
+    "context": "Можно и {{einhundert|айн-ху́н-дат|сто}}, особенно когда диктуют цифры.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/de/words/n100.mp3",
+    "verified": false
+  },
+  {
+    "id": "n200",
+    "text": "zweihundert",
+    "en": "200",
+    "ru": "Двести",
+    "ipa": "/t͡svaɪ̯ˈhʊn.dɐt/",
+    "soundEn": "tsvai-HUN-duht",
+    "soundRu": "цвай-ху́н-дат",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/de/words/n200.mp3",
+    "verified": false
+  },
+  {
+    "id": "n300",
+    "text": "dreihundert",
+    "en": "300",
+    "ru": "Триста",
+    "ipa": "/dʁaɪ̯ˈhʊn.dɐt/",
+    "soundEn": "drai-HUN-duht",
+    "soundRu": "драй-ху́н-дат",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/de/words/n300.mp3",
+    "verified": false
+  },
+  {
+    "id": "n400",
+    "text": "vierhundert",
+    "en": "400",
+    "ru": "Четыреста",
+    "ipa": "/fiːɐ̯ˈhʊn.dɐt/",
+    "soundEn": "feer-HUN-duht",
+    "soundRu": "фиа-ху́н-дат",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/de/words/n400.mp3",
+    "verified": false
+  },
+  {
+    "id": "n500",
+    "text": "fünfhundert",
+    "en": "500",
+    "ru": "Пятьсот",
+    "ipa": "/fʏnfˈhʊn.dɐt/",
+    "soundEn": "fünf-HUN-duht",
+    "soundRu": "фюнф-ху́н-дат",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/de/words/n500.mp3",
+    "verified": false
+  },
+  {
+    "id": "n600",
+    "text": "sechshundert",
+    "en": "600",
+    "ru": "Шестьсот",
+    "ipa": "/zɛksˈhʊn.dɐt/",
+    "soundEn": "zeks-HUN-duht",
+    "soundRu": "зэкс-ху́н-дат",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/de/words/n600.mp3",
+    "verified": false
+  },
+  {
+    "id": "n700",
+    "text": "siebenhundert",
+    "en": "700",
+    "ru": "Семьсот",
+    "ipa": "/ˈziː.bənˈhʊn.dɐt/",
+    "soundEn": "ZEE-ben-HUN-duht",
+    "soundRu": "зии́-бэн-ху́н-дат",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/de/words/n700.mp3",
+    "verified": false
+  },
+  {
+    "id": "n800",
+    "text": "achthundert",
+    "en": "800",
+    "ru": "Восемьсот",
+    "ipa": "/axtˈhʊn.dɐt/",
+    "soundEn": "akht-HUN-duht",
+    "soundRu": "ахт-ху́н-дат",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/de/words/n800.mp3",
+    "verified": false
+  },
+  {
+    "id": "n900",
+    "text": "neunhundert",
+    "en": "900",
+    "ru": "Девятьсот",
+    "ipa": "/nɔʏ̯nˈhʊn.dɐt/",
+    "soundEn": "noyn-HUN-duht",
+    "soundRu": "нойн-ху́н-дат",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/de/words/n900.mp3",
+    "verified": false
+  },
+  {
+    "id": "n1000",
+    "text": "tausend",
+    "en": "1000",
+    "ru": "Тысяча",
+    "ipa": "/ˈtaʊ̯.zənt/",
+    "soundEn": "TOW-zent",
+    "soundRu": "тау́-зэнт",
+    "context": "Можно и {{eintausend|айн-тау́-зэнт|тысяча}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/de/words/n1000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n2000",
+    "text": "zweitausend",
+    "en": "2000",
+    "ru": "Две тысячи",
+    "ipa": "/t͡svaɪ̯ˈtaʊ̯.zənt/",
+    "soundEn": "tsvai-TOW-zent",
+    "soundRu": "цвай-тау́-зэнт",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/de/words/n2000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n5000",
+    "text": "fünftausend",
+    "en": "5000",
+    "ru": "Пять тысяч",
+    "ipa": "/fʏnfˈtaʊ̯.zənt/",
+    "soundEn": "fünf-TOW-zent",
+    "soundRu": "фюнф-тау́-зэнт",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/de/words/n5000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n10000",
+    "text": "zehntausend",
+    "en": "10000",
+    "ru": "Десять тысяч",
+    "ipa": "/t͡seːnˈtaʊ̯.zənt/",
+    "soundEn": "tsehn-TOW-zent",
+    "soundRu": "цээн-тау́-зэнт",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/de/words/n10000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n100000",
+    "text": "hunderttausend",
+    "en": "100000",
+    "ru": "Сто тысяч",
+    "ipa": "/ˈhʊn.dɐtˈtaʊ̯.zənt/",
+    "soundEn": "HUN-duht-TOW-zent",
+    "soundRu": "ху́н-дат-тау́-зэнт",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/de/words/n100000.mp3",
+    "verified": false
+  },
+  {
+    "id": "eine-million",
+    "text": "eine Million",
+    "en": "1000000",
+    "ru": "Миллион",
+    "ipa": "/ˈaɪ̯.nə mɪ.ˈli̯oːn/",
+    "soundEn": "AI-ne mi-LYOHN",
+    "soundRu": "а́й-нэ ми-льоо́н",
+    "context": "Это существительное женского рода, поэтому {{eine|а́й-нэ|одна}} и отдельным словом. Две — {{zwei Millionen|цвай ми-льоо́-нэн|два миллиона}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/de/words/eine-million.mp3",
+    "verified": false
+  },
+  {
+    "id": "eine-milliarde",
+    "text": "eine Milliarde",
+    "en": "1000000000",
+    "ru": "Миллиард",
+    "ipa": "/ˈaɪ̯.nə mɪ.ˈli̯aʁ.də/",
+    "soundEn": "AI-ne mi-LYAR-de",
+    "soundRu": "а́й-нэ ми-льа́р-дэ",
+    "context": "Осторожно: {{die Billion|дии би-льоо́н|триллион}} — это триллион, а не миллиард.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/de/words/eine-milliarde.mp3",
+    "verified": false
+  }
+]

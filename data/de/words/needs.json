@@ -1,0 +1,511 @@
+[
+  {
+    "id": "ich-moechte",
+    "text": "ich möchte",
+    "en": "I would like",
+    "ru": "Я бы хотел",
+    "ipa": "/ɪç ˈmœç.tə/",
+    "soundEn": "ikh MÖKH-te",
+    "soundRu": "ихь мё́хь-тэ",
+    "breakdown": [
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "möchte",
+        "soundRu": "мё́хь-тэ",
+        "en": "would like",
+        "ru": "хотел бы"
+      }
+    ],
+    "context": "Вежливое «я хочу» в магазине и кафе: {{Ich möchte einen Kaffee|ихь мё́хь-тэ а́й-нэн ка́-фэ|я бы хотел кофе}}. Прямое {{ich will|ихь виль|я хочу}} звучит резко.",
+    "categories": [
+      "verbs",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 1
+    },
+    "audio": "audio/de/words/ich-moechte.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-habe",
+    "text": "ich habe",
+    "en": "I have",
+    "ru": "У меня есть",
+    "ipa": "/ɪç ˈhaː.bə/",
+    "soundEn": "ikh HAA-be",
+    "soundRu": "ихь хаа́-бэ",
+    "breakdown": [
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "habe",
+        "soundRu": "хаа́-бэ",
+        "en": "have",
+        "ru": "имею"
+      }
+    ],
+    "context": "Из глагола {{haben|хаа́-бэн|иметь}}. В разговоре часто {{ich hab'|ихь хаап|у меня есть}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 2
+    },
+    "audio": "audio/de/words/ich-habe.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-brauche",
+    "text": "ich brauche",
+    "en": "I need",
+    "ru": "Мне нужно",
+    "ipa": "/ɪç ˈbʁaʊ̯.xə/",
+    "soundEn": "ikh BROW-khe",
+    "soundRu": "ихь брау́-хэ",
+    "breakdown": [
+      {
+        "text": "ich",
+        "soundRu": "ихь",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "brauche",
+        "soundRu": "брау́-хэ",
+        "en": "need",
+        "ru": "нуждаюсь"
+      }
+    ],
+    "context": "{{Ich brauche einen Arzt|ихь брау́-хэ а́й-нэн аацт|мне нужен врач}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 3
+    },
+    "audio": "audio/de/words/ich-brauche.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-verstehe",
+    "text": "ich verstehe",
+    "en": "I understand",
+    "ru": "Я понимаю",
+    "ipa": "/ɪç fɛɐ̯.ˈʃteː.ə/",
+    "soundEn": "ikh fer-SHTEH-e",
+    "soundRu": "ихь фэа-штээ́-э",
+    "context": "Из глагола {{verstehen|фэа-штээ́-эн|понимать}}. Приставка {{ver-|фэа|пере-, раз-}} без ударения.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 4
+    },
+    "audio": "audio/de/words/ich-verstehe.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-verstehe-nicht",
+    "text": "ich verstehe nicht",
+    "en": "I don’t understand",
+    "ru": "Я не понимаю",
+    "ipa": "/ɪç fɛɐ̯.ˈʃteː.ə ˈnɪçt/",
+    "soundEn": "ikh fer-SHTEH-e nikht",
+    "soundRu": "ихь фэа-штээ́-э нихьт",
+    "context": "«Не» стоит в конце: {{nicht|нихьт|не}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 5
+    },
+    "audio": "audio/de/words/ich-verstehe-nicht.mp3",
+    "verified": false
+  },
+  {
+    "id": "ich-weiss-nicht",
+    "text": "ich weiß nicht",
+    "en": "I don’t know",
+    "ru": "Я не знаю",
+    "ipa": "/ɪç ˈvaɪ̯s ˈnɪçt/",
+    "soundEn": "ikh vais nikht",
+    "soundRu": "ихь вайс нихьт",
+    "context": "Из глагола {{wissen|ви́-сэн|знать}}. Разговорно — {{keine Ahnung|ка́й-нэ аа́-нунг|без понятия}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 6
+    },
+    "audio": "audio/de/words/ich-weiss-nicht.mp3",
+    "verified": false
+  },
+  {
+    "id": "sprechen",
+    "text": "sprechen",
+    "en": "To speak",
+    "ru": "Говорить",
+    "ipa": "/ˈʃpʁɛ.çən/",
+    "soundEn": "SHPRE-khen",
+    "soundRu": "шпрэ́-хьэн",
+    "context": "{{Ich spreche Russisch|ихь шпрэ́-хьэ ру́-сиш|я говорю по-русски}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 7
+    },
+    "audio": "audio/de/words/sprechen.mp3",
+    "verified": false
+  },
+  {
+    "id": "zahlen",
+    "text": "zahlen",
+    "en": "To pay",
+    "ru": "Платить",
+    "ipa": "/ˈt͡saː.lən/",
+    "soundEn": "TSAA-len",
+    "soundRu": "цаа́-лэн",
+    "context": "В кафе зовут официанта: {{Zahlen, bitte!|цаа́-лэн би́-тэ|счёт, пожалуйста!}} Синоним — {{bezahlen|бэ-цаа́-лэн|оплатить}}.",
+    "categories": [
+      "verbs",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 8
+    },
+    "audio": "audio/de/words/zahlen.mp3",
+    "verified": false
+  },
+  {
+    "id": "koennen",
+    "text": "können",
+    "en": "Can, to be able",
+    "ru": "Мочь",
+    "ipa": "/ˈkœ.nən/",
+    "soundEn": "KÖ-nen",
+    "soundRu": "кё́-нэн",
+    "context": "{{Kann ich…?|кан ихь|можно мне…?}} — самый простой вежливый вопрос.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 9
+    },
+    "audio": "audio/de/words/koennen.mp3",
+    "verified": false
+  },
+  {
+    "id": "hilfe",
+    "text": "Hilfe!",
+    "en": "Help!",
+    "ru": "Помогите!",
+    "ipa": "/ˈhɪl.fə/",
+    "soundEn": "HIL-fe",
+    "soundRu": "хи́ль-фэ",
+    "context": "Экстренный номер в Европе — 112, полиция в Германии — 110.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 10
+    },
+    "audio": "audio/de/words/hilfe.mp3",
+    "verified": false
+  },
+  {
+    "id": "wasser",
+    "text": "das Wasser",
+    "en": "Water",
+    "ru": "Вода",
+    "gender": "n",
+    "ipa": "/das ˈva.sɐ/",
+    "soundEn": "das VA-suh",
+    "soundRu": "дас ва́-са",
+    "context": "В кафе за воду платят. Из-под крана — {{das Leitungswasser|дас ла́й-тунгс-ва-са|водопроводная вода}}, её можно пить. Газированная — {{mit Kohlensäure|мит коо́-лэн-зой-рэ|с газом}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 11
+    },
+    "audio": "audio/de/words/wasser.mp3",
+    "verified": false
+  },
+  {
+    "id": "geld",
+    "text": "das Geld",
+    "en": "Money",
+    "ru": "Деньги",
+    "gender": "n",
+    "ipa": "/das ˈɡɛlt/",
+    "soundEn": "das gelt",
+    "soundRu": "дас гэльт",
+    "context": "Слово в единственном числе: «деньги» — оно одно.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 12
+    },
+    "audio": "audio/de/words/geld.mp3",
+    "verified": false
+  },
+  {
+    "id": "karte",
+    "text": "die Karte",
+    "en": "Card; ticket; map; menu",
+    "ru": "Карта; билет; меню",
+    "gender": "f",
+    "ipa": "/diː ˈkaʁ.tə/",
+    "soundEn": "dee KAR-te",
+    "soundRu": "дии ка́р-тэ",
+    "forms": [
+      {
+        "text": "die Karten",
+        "soundRu": "дии ка́р-тэн",
+        "en": "cards",
+        "ru": "карты"
+      }
+    ],
+    "context": "Много значений: банковская карта, билет ({{die Fahrkarte|дии фаа́-кар-тэ|проездной билет}}), карта, меню ({{die Speisekarte|дии шпа́й-зэ-кар-тэ|меню}}).",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 13
+    },
+    "audio": "audio/de/words/karte.mp3",
+    "verified": false
+  },
+  {
+    "id": "bar",
+    "text": "bar",
+    "en": "In cash",
+    "ru": "Наличными",
+    "ipa": "/baːɐ̯/",
+    "soundEn": "baa",
+    "soundRu": "баа",
+    "context": "{{Bar oder mit Karte?|баа оо́-да мит ка́р-тэ|наличными или картой?}} — частый вопрос на кассе. В Германии наличными платят ещё часто.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 14
+    },
+    "audio": "audio/de/words/bar.mp3",
+    "verified": false
+  },
+  {
+    "id": "rechnung",
+    "text": "die Rechnung",
+    "en": "The bill",
+    "ru": "Счёт",
+    "gender": "f",
+    "ipa": "/diː ˈʁɛç.nʊŋ/",
+    "soundEn": "dee REKH-nung",
+    "soundRu": "дии рэ́хь-нунг",
+    "forms": [
+      {
+        "text": "die Rechnungen",
+        "soundRu": "дии рэ́хь-нунг-эн",
+        "en": "bills",
+        "ru": "счета"
+      }
+    ],
+    "context": "{{Die Rechnung, bitte|дии рэ́хь-нунг би́-тэ|счёт, пожалуйста}}. Чаевые около 10 %: называют сумму с ними, когда платите.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 15
+    },
+    "audio": "audio/de/words/rechnung.mp3",
+    "verified": false
+  },
+  {
+    "id": "fahrkarte",
+    "text": "die Fahrkarte",
+    "en": "Ticket (bus, train)",
+    "ru": "Билет (на транспорт)",
+    "gender": "f",
+    "ipa": "/diː ˈfaːɐ̯.kaʁ.tə/",
+    "soundEn": "dee FAA-kar-te",
+    "soundRu": "дии фаа́-кар-тэ",
+    "forms": [
+      {
+        "text": "die Fahrkarten",
+        "soundRu": "дии фаа́-кар-тэн",
+        "en": "tickets",
+        "ru": "билеты"
+      }
+    ],
+    "context": "Билет нужно иногда пробить в автомате: {{entwerten|энт-вэа́-тэн|прокомпостировать}}.",
+    "alsoSaid": [
+      {
+        "text": "das Ticket",
+        "soundEn": "das TI-ket",
+        "soundRu": "дас ти́-кэт",
+        "ipa": "/das ˈtɪ.kət/",
+        "note": "Очень часто, особенно в разговоре.",
+        "audio": "audio/de/words/fahrkarte.also-1.mp3"
+      },
+      {
+        "text": "das Billett",
+        "soundEn": "das bil-YET",
+        "soundRu": "дас биль-е́т",
+        "ipa": "/das bɪl.ˈjɛt/",
+        "note": "В Швейцарии.",
+        "audio": "audio/de/words/fahrkarte.also-2.mp3",
+        "region": "ch"
+      },
+      {
+        "text": "der Fahrschein",
+        "soundEn": "dehr FAA-shain",
+        "soundRu": "дэа фаа́-шайн",
+        "ipa": "/deːɐ̯ ˈfaːɐ̯.ʃaɪ̯n/",
+        "note": "Официально, и часто в Австрии.",
+        "audio": "audio/de/words/fahrkarte.also-3.mp3",
+        "region": "at"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 16
+    },
+    "audio": "audio/de/words/fahrkarte.mp3",
+    "verified": false
+  },
+  {
+    "id": "toilette",
+    "text": "die Toilette",
+    "en": "Toilet",
+    "ru": "Туалет",
+    "gender": "f",
+    "ipa": "/diː to.a.ˈlɛ.tə/",
+    "soundEn": "dee to-a-LE-te",
+    "soundRu": "дии то-а-лэ́-тэ",
+    "forms": [
+      {
+        "text": "die Toiletten",
+        "soundRu": "дии то-а-лэ́-тэн",
+        "en": "toilets",
+        "ru": "туалеты"
+      }
+    ],
+    "context": "{{Wo ist die Toilette?|воо ист дии то-а-лэ́-тэ|где туалет?}}",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 17
+    },
+    "audio": "audio/de/words/toilette.mp3",
+    "verified": false
+  },
+  {
+    "id": "arzt",
+    "text": "der Arzt",
+    "en": "Doctor",
+    "ru": "Врач",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈaːɐ̯t͡st/",
+    "soundEn": "dehr aatst",
+    "soundRu": "дэа аацт",
+    "forms": [
+      {
+        "text": "die Ärzte",
+        "soundRu": "дии эа́ц-тэ",
+        "en": "doctors",
+        "ru": "врачи"
+      }
+    ],
+    "context": "Женщина-врач — {{die Ärztin|дии эа́ц-тин|врач (женщина)}}.",
+    "categories": [
+      "health",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 18
+    },
+    "audio": "audio/de/words/arzt.mp3",
+    "verified": false
+  },
+  {
+    "id": "polizei",
+    "text": "die Polizei",
+    "en": "Police",
+    "ru": "Полиция",
+    "gender": "f",
+    "ipa": "/diː po.li.ˈt͡saɪ̯/",
+    "soundEn": "dee po-li-TSAI",
+    "soundRu": "дии по-ли-ца́й",
+    "context": "Номер полиции в Германии — 110.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 19
+    },
+    "audio": "audio/de/words/polizei.mp3",
+    "verified": false
+  },
+  {
+    "id": "schluessel",
+    "text": "der Schlüssel",
+    "en": "Key",
+    "ru": "Ключ",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈʃlʏ.səl/",
+    "soundEn": "dehr SHLÜ-sel",
+    "soundRu": "дэа шлю́-сэль",
+    "forms": [
+      {
+        "text": "die Schlüssel",
+        "soundRu": "дии шлю́-сэль",
+        "en": "keys",
+        "ru": "ключи"
+      }
+    ],
+    "categories": [
+      "home"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 20
+    },
+    "audio": "audio/de/words/schluessel.mp3",
+    "verified": false
+  }
+]

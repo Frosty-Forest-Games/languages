@@ -1,0 +1,190 @@
+[
+  {
+    "id": "a-umlaut",
+    "pattern": "ä",
+    "title": "Ä: an “e” sound",
+    "ipa": "/ɛ/ /ɛː/",
+    "soundEn": "e / eh",
+    "soundRu": "э / ээ",
+    "rule": "{{ä|э}} читается как «э»: {{Männer|мэ́-на|мужчины}}, {{Käse|кээ́-зэ|сыр}}. Часто появляется во множественном числе и родственных словах: {{der Mann|дэа ман|мужчина}} → {{die Männer|дии мэ́-на|мужчины}}. Если на клавиатуре нет точек, пишут {{ae|э}}.",
+    "examples": [
+      {
+        "text": "Käse",
+        "ipa": "/ˈkɛː.zə/",
+        "soundRu": "кээ́-зэ",
+        "en": "cheese",
+        "ru": "сыр",
+        "audio": "audio/de/reading/kaese.mp3"
+      },
+      {
+        "text": "Männer",
+        "ipa": "/ˈmɛ.nɐ/",
+        "soundRu": "мэ́-на",
+        "en": "men",
+        "ru": "мужчины",
+        "audio": "audio/de/reading/maenner.mp3"
+      },
+      {
+        "text": "spät",
+        "ipa": "/ʃpɛːt/",
+        "soundRu": "шпээт",
+        "en": "late",
+        "ru": "поздно",
+        "audio": "audio/de/reading/spaet.mp3"
+      },
+      {
+        "text": "Bäcker",
+        "ipa": "/ˈbɛ.kɐ/",
+        "soundRu": "бэ́-ка",
+        "en": "baker",
+        "ru": "пекарь",
+        "audio": "audio/de/reading/baecker.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "o-umlaut",
+    "pattern": "ö",
+    "title": "Ö: like “ё”, without the “y”",
+    "ipa": "/ø/ /œ/",
+    "soundEn": "ö (an “e” with rounded lips)",
+    "soundRu": "ё / ёё",
+    "rule": "{{ö|ё}}: губы округлены, как для «о», а язык — как для «э». Похоже на «ё» в слове «мёд», но в начале слова без «й». Точки меняют смысл: {{schon|шоон|уже}} и {{schön|шёён|красивый}}. Без точек пишут {{oe|ё}}.",
+    "examples": [
+      {
+        "text": "schon",
+        "ipa": "/ʃoːn/",
+        "soundRu": "шоон",
+        "en": "already",
+        "ru": "уже",
+        "audio": "audio/de/reading/schon.mp3"
+      },
+      {
+        "text": "schön",
+        "ipa": "/ʃøːn/",
+        "soundRu": "шёён",
+        "en": "beautiful",
+        "ru": "красивый",
+        "audio": "audio/de/reading/schoen.mp3"
+      },
+      {
+        "text": "Brötchen",
+        "ipa": "/ˈbʁøːt.çən/",
+        "soundRu": "брёё́т-хьэн",
+        "en": "bread roll",
+        "ru": "булочка",
+        "audio": "audio/de/reading/broetchen.mp3"
+      },
+      {
+        "text": "zwölf",
+        "ipa": "/t͡svœlf/",
+        "soundRu": "цвёльф",
+        "en": "twelve",
+        "ru": "двенадцать",
+        "audio": "audio/de/reading/zwoelf.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "u-umlaut",
+    "pattern": "ü",
+    "title": "Ü: like “ю”, without the “y”",
+    "ipa": "/y/ /ʏ/",
+    "soundEn": "ü (an “ee” with rounded lips)",
+    "soundRu": "ю / юю",
+    "rule": "{{ü|ю}}: губы как для «у», язык как для «и», как «ю» в слове «тюль». Точки меняют смысл: {{Mutter|му́-та|мать}} и {{Mütter|мю́-та|матери}}. Без точек пишут {{ue|ю}}: {{Muenchen|мю́н-хьэн|Мюнхен}}.",
+    "examples": [
+      {
+        "text": "Mutter",
+        "ipa": "/ˈmʊ.tɐ/",
+        "soundRu": "му́-та",
+        "en": "mother",
+        "ru": "мать",
+        "audio": "audio/de/reading/mutter.mp3"
+      },
+      {
+        "text": "Mütter",
+        "ipa": "/ˈmʏ.tɐ/",
+        "soundRu": "мю́-та",
+        "en": "mothers",
+        "ru": "матери",
+        "audio": "audio/de/reading/muetter.mp3"
+      },
+      {
+        "text": "fünf",
+        "ipa": "/fʏnf/",
+        "soundRu": "фюнф",
+        "en": "five",
+        "ru": "пять",
+        "audio": "audio/de/reading/fuenf.mp3"
+      },
+      {
+        "text": "müde",
+        "ipa": "/ˈmyː.də/",
+        "soundRu": "мюю́-дэ",
+        "en": "tired",
+        "ru": "усталый",
+        "audio": "audio/de/reading/muede.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "eszett",
+    "pattern": "ß",
+    "title": "ß: a sharp “s”",
+    "ipa": "/s/",
+    "soundEn": "s",
+    "soundRu": "с",
+    "rule": "{{ß|с}} («эсцет») — это просто «с». Пишется после долгой гласной и после {{ei|ай}} / {{au|ау}}: {{Straße|штраа́-сэ|улица}}, {{weiß|вайс|белый}}. После краткой гласной — {{ss|с}}: {{muss|мус|должен}}. В Швейцарии {{ß|с}} не пишут совсем: {{Strasse|штраа́-сэ|улица}}.",
+    "examples": [
+      {
+        "text": "Straße",
+        "ipa": "/ˈʃtʁaː.sə/",
+        "soundRu": "штраа́-сэ",
+        "en": "street",
+        "ru": "улица",
+        "audio": "audio/de/reading/strasse.mp3"
+      },
+      {
+        "text": "groß",
+        "ipa": "/ɡʁoːs/",
+        "soundRu": "гроос",
+        "en": "big",
+        "ru": "большой",
+        "audio": "audio/de/reading/gross.mp3"
+      },
+      {
+        "text": "weiß",
+        "ipa": "/vaɪ̯s/",
+        "soundRu": "вайс",
+        "en": "white",
+        "ru": "белый",
+        "audio": "audio/de/reading/weiss.mp3"
+      },
+      {
+        "text": "Fuß",
+        "ipa": "/fuːs/",
+        "soundRu": "фуус",
+        "en": "foot",
+        "ru": "нога, ступня",
+        "audio": "audio/de/reading/fuss.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  }
+]

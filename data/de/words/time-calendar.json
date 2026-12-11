@@ -1,0 +1,398 @@
+[
+  {
+    "id": "montag",
+    "text": "der Montag",
+    "en": "Monday",
+    "ru": "Понедельник",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈmoːn.taːk/",
+    "soundEn": "dehr MOHN-taak",
+    "soundRu": "дэа моо́н-таак",
+    "context": "Все дни недели мужского рода. «В понедельник» — {{am Montag|ам моо́н-таак|в понедельник}}, «по понедельникам» — {{montags|моо́н-таакс|по понедельникам}}.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/de/words/montag.mp3",
+    "verified": false
+  },
+  {
+    "id": "dienstag",
+    "text": "der Dienstag",
+    "en": "Tuesday",
+    "ru": "Вторник",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈdiːns.taːk/",
+    "soundEn": "dehr DEENS-taak",
+    "soundRu": "дэа дии́нс-таак",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/de/words/dienstag.mp3",
+    "verified": false
+  },
+  {
+    "id": "mittwoch",
+    "text": "der Mittwoch",
+    "en": "Wednesday",
+    "ru": "Среда",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈmɪt.vɔx/",
+    "soundEn": "dehr MIT-vokh",
+    "soundRu": "дэа ми́т-вох",
+    "context": "Дословно «середина недели».",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/de/words/mittwoch.mp3",
+    "verified": false
+  },
+  {
+    "id": "donnerstag",
+    "text": "der Donnerstag",
+    "en": "Thursday",
+    "ru": "Четверг",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈdɔ.nɐs.taːk/",
+    "soundEn": "dehr DO-nuhs-taak",
+    "soundRu": "дэа до́-нас-таак",
+    "context": "Дословно «день грома» (бога Тора).",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/de/words/donnerstag.mp3",
+    "verified": false
+  },
+  {
+    "id": "freitag",
+    "text": "der Freitag",
+    "en": "Friday",
+    "ru": "Пятница",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈfʁaɪ̯.taːk/",
+    "soundEn": "dehr FRAI-taak",
+    "soundRu": "дэа фра́й-таак",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/de/words/freitag.mp3",
+    "verified": false
+  },
+  {
+    "id": "samstag",
+    "text": "der Samstag",
+    "en": "Saturday",
+    "ru": "Суббота",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈzams.taːk/",
+    "soundEn": "dehr ZAMS-taak",
+    "soundRu": "дэа за́мс-таак",
+    "alsoSaid": [
+      {
+        "text": "der Sonnabend",
+        "soundEn": "dehr ZON-aa-bent",
+        "soundRu": "дэа зо́н-аа-бэнт",
+        "ipa": "/deːɐ̯ ˈzɔn.ʔaː.bənt/",
+        "note": "На севере и востоке Германии.",
+        "audio": "audio/de/words/samstag.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/de/words/samstag.mp3",
+    "verified": false
+  },
+  {
+    "id": "sonntag",
+    "text": "der Sonntag",
+    "en": "Sunday",
+    "ru": "Воскресенье",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈzɔn.taːk/",
+    "soundEn": "dehr ZON-taak",
+    "soundRu": "дэа зо́н-таак",
+    "context": "Дословно «день солнца». В воскресенье магазины закрыты.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/de/words/sonntag.mp3",
+    "verified": false
+  },
+  {
+    "id": "januar",
+    "text": "der Januar",
+    "en": "January",
+    "ru": "Январь",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈja.nu.aːɐ̯/",
+    "soundEn": "dehr YA-nu-aa",
+    "soundRu": "дэа я́-ну-аа",
+    "context": "Все месяцы мужского рода. «В январе» — {{im Januar|им я́-ну-аа|в январе}}.",
+    "alsoSaid": [
+      {
+        "text": "der Jänner",
+        "soundEn": "dehr YE-nuh",
+        "soundRu": "дэа е́-на",
+        "ipa": "/deːɐ̯ ˈjɛ.nɐ/",
+        "note": "В Австрии.",
+        "audio": "audio/de/words/januar.also-1.mp3",
+        "region": "at"
+      }
+    ],
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/januar.mp3",
+    "verified": false
+  },
+  {
+    "id": "februar",
+    "text": "der Februar",
+    "en": "February",
+    "ru": "Февраль",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈfeː.bʁu.aːɐ̯/",
+    "soundEn": "dehr FEH-bru-aa",
+    "soundRu": "дэа фээ́-бру-аа",
+    "alsoSaid": [
+      {
+        "text": "der Feber",
+        "soundEn": "dehr FEH-buh",
+        "soundRu": "дэа фээ́-ба",
+        "ipa": "/deːɐ̯ ˈfeː.bɐ/",
+        "note": "В Австрии, в разговоре.",
+        "audio": "audio/de/words/februar.also-1.mp3",
+        "region": "at"
+      }
+    ],
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/februar.mp3",
+    "verified": false
+  },
+  {
+    "id": "maerz",
+    "text": "der März",
+    "en": "March",
+    "ru": "Март",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈmɛʁt͡s/",
+    "soundEn": "dehr merts",
+    "soundRu": "дэа мэрц",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/maerz.mp3",
+    "verified": false
+  },
+  {
+    "id": "april",
+    "text": "der April",
+    "en": "April",
+    "ru": "Апрель",
+    "gender": "m",
+    "ipa": "/deːɐ̯ a.ˈpʁɪl/",
+    "soundEn": "dehr a-PRIL",
+    "soundRu": "дэа а-при́ль",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/april.mp3",
+    "verified": false
+  },
+  {
+    "id": "mai",
+    "text": "der Mai",
+    "en": "May",
+    "ru": "Май",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈmaɪ̯/",
+    "soundEn": "dehr mai",
+    "soundRu": "дэа май",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/mai.mp3",
+    "verified": false
+  },
+  {
+    "id": "juni",
+    "text": "der Juni",
+    "en": "June",
+    "ru": "Июнь",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈjuː.ni/",
+    "soundEn": "dehr YOO-ni",
+    "soundRu": "дэа юю́-ни",
+    "context": "Чтобы не спутать с {{Juli|юю́-ли|июль}}, в разговоре и по телефону говорят {{Juno|юю́-но|июнь}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/juni.mp3",
+    "verified": false
+  },
+  {
+    "id": "juli",
+    "text": "der Juli",
+    "en": "July",
+    "ru": "Июль",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈjuː.li/",
+    "soundEn": "dehr YOO-li",
+    "soundRu": "дэа юю́-ли",
+    "context": "По той же причине иногда говорят {{Julei|ю-ла́й|июль}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/juli.mp3",
+    "verified": false
+  },
+  {
+    "id": "august",
+    "text": "der August",
+    "en": "August",
+    "ru": "Август",
+    "gender": "m",
+    "ipa": "/deːɐ̯ aʊ̯.ˈɡʊst/",
+    "soundEn": "dehr ow-GUST",
+    "soundRu": "дэа ау-гу́ст",
+    "context": "Ударение на втором слоге. С ударением на первом {{August|ау́-густ|Август}} — мужское имя.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/august.mp3",
+    "verified": false
+  },
+  {
+    "id": "september",
+    "text": "der September",
+    "en": "September",
+    "ru": "Сентябрь",
+    "gender": "m",
+    "ipa": "/deːɐ̯ zɛp.ˈtɛm.bɐ/",
+    "soundEn": "dehr zep-TEM-buh",
+    "soundRu": "дэа зэп-тэ́м-ба",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/september.mp3",
+    "verified": false
+  },
+  {
+    "id": "oktober",
+    "text": "der Oktober",
+    "en": "October",
+    "ru": "Октябрь",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ɔk.ˈtoː.bɐ/",
+    "soundEn": "dehr ok-TOH-buh",
+    "soundRu": "дэа ок-тоо́-ба",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/oktober.mp3",
+    "verified": false
+  },
+  {
+    "id": "november",
+    "text": "der November",
+    "en": "November",
+    "ru": "Ноябрь",
+    "gender": "m",
+    "ipa": "/deːɐ̯ no.ˈvɛm.bɐ/",
+    "soundEn": "dehr no-VEM-buh",
+    "soundRu": "дэа но-вэ́м-ба",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/november.mp3",
+    "verified": false
+  },
+  {
+    "id": "dezember",
+    "text": "der Dezember",
+    "en": "December",
+    "ru": "Декабрь",
+    "gender": "m",
+    "ipa": "/deːɐ̯ de.ˈt͡sɛm.bɐ/",
+    "soundEn": "dehr de-TSEM-buh",
+    "soundRu": "дэа дэ-цэ́м-ба",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/de/words/dezember.mp3",
+    "verified": false
+  },
+  {
+    "id": "fruehling",
+    "text": "der Frühling",
+    "en": "Spring",
+    "ru": "Весна",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈfʁyː.lɪŋ/",
+    "soundEn": "dehr FRÜ-ling",
+    "soundRu": "дэа фрюю́-линг",
+    "context": "Времена года мужского рода. «Весной» — {{im Frühling|им фрюю́-линг|весной}}.",
+    "alsoSaid": [
+      {
+        "text": "das Frühjahr",
+        "soundEn": "das FRÜ-yaa",
+        "soundRu": "дас фрюю́-яа",
+        "ipa": "/das ˈfʁyː.jaːɐ̯/",
+        "note": "Тоже «весна», чуть официальнее.",
+        "audio": "audio/de/words/fruehling.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/de/words/fruehling.mp3",
+    "verified": false
+  },
+  {
+    "id": "sommer",
+    "text": "der Sommer",
+    "en": "Summer",
+    "ru": "Лето",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈzɔ.mɐ/",
+    "soundEn": "dehr ZO-muh",
+    "soundRu": "дэа зо́-ма",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/de/words/sommer.mp3",
+    "verified": false
+  },
+  {
+    "id": "herbst",
+    "text": "der Herbst",
+    "en": "Autumn",
+    "ru": "Осень",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈhɛʁpst/",
+    "soundEn": "dehr herpst",
+    "soundRu": "дэа хэрпст",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/de/words/herbst.mp3",
+    "verified": false
+  },
+  {
+    "id": "winter",
+    "text": "der Winter",
+    "en": "Winter",
+    "ru": "Зима",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈvɪn.tɐ/",
+    "soundEn": "dehr VIN-tuh",
+    "soundRu": "дэа ви́н-та",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/de/words/winter.mp3",
+    "verified": false
+  }
+]

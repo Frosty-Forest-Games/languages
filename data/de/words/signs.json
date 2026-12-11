@@ -1,0 +1,573 @@
+[
+  {
+    "id": "eingang",
+    "text": "der Eingang",
+    "en": "Entrance",
+    "ru": "Вход",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈaɪ̯n.ɡaŋ/",
+    "soundEn": "dehr AIN-gang",
+    "soundRu": "дэа а́йн-ганг",
+    "forms": [
+      {
+        "text": "die Eingänge",
+        "soundRu": "дии а́йн-гэнг-э",
+        "en": "entrances",
+        "ru": "входы"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 1
+    },
+    "audio": "audio/de/words/eingang.mp3",
+    "verified": false
+  },
+  {
+    "id": "ausgang",
+    "text": "der Ausgang",
+    "en": "Exit",
+    "ru": "Выход",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈaʊ̯s.ɡaŋ/",
+    "soundEn": "dehr OWS-gang",
+    "soundRu": "дэа ау́с-ганг",
+    "forms": [
+      {
+        "text": "die Ausgänge",
+        "soundRu": "дии ау́с-гэнг-э",
+        "en": "exits",
+        "ru": "выходы"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 2
+    },
+    "audio": "audio/de/words/ausgang.mp3",
+    "verified": false
+  },
+  {
+    "id": "notausgang",
+    "text": "der Notausgang",
+    "en": "Emergency exit",
+    "ru": "Запасный выход",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈnoːt.aʊ̯s.ɡaŋ/",
+    "soundEn": "dehr NOHT-ows-gang",
+    "soundRu": "дэа ноо́т-аус-ганг",
+    "forms": [
+      {
+        "text": "die Notausgänge",
+        "soundRu": "дии ноо́т-аус-гэ-нгэ",
+        "en": "emergency exits",
+        "ru": "запасные выходы"
+      }
+    ],
+    "breakdown": [
+      {
+        "text": "die Not",
+        "soundRu": "дии ноот",
+        "en": "need, emergency",
+        "ru": "беда"
+      },
+      {
+        "text": "der Ausgang",
+        "soundRu": "дэа ау́с-ганг",
+        "en": "exit",
+        "ru": "выход"
+      }
+    ],
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 3
+    },
+    "audio": "audio/de/words/notausgang.mp3",
+    "verified": false
+  },
+  {
+    "id": "geoeffnet",
+    "text": "geöffnet",
+    "en": "Open",
+    "ru": "Открыто",
+    "ipa": "/ɡə.ˈœf.nət/",
+    "soundEn": "ge-ÖF-net",
+    "soundRu": "гэ-ё́ф-нэт",
+    "context": "Проще — {{offen|о́-фэн|открыто}}.",
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 4
+    },
+    "audio": "audio/de/words/geoeffnet.mp3",
+    "verified": false
+  },
+  {
+    "id": "geschlossen",
+    "text": "geschlossen",
+    "en": "Closed",
+    "ru": "Закрыто",
+    "ipa": "/ɡə.ˈʃlɔ.sən/",
+    "soundEn": "ge-SHLO-sen",
+    "soundRu": "гэ-шло́-сэн",
+    "context": "В воскресенье почти все магазины закрыты.",
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 5
+    },
+    "audio": "audio/de/words/geschlossen.mp3",
+    "verified": false
+  },
+  {
+    "id": "druecken",
+    "text": "drücken",
+    "en": "Push",
+    "ru": "От себя",
+    "ipa": "/ˈdʁʏ.kən/",
+    "soundEn": "DRÜ-ken",
+    "soundRu": "дрю́-кэн",
+    "context": "На двери. Не путать с {{ziehen|ции́-эн|на себя}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 6
+    },
+    "audio": "audio/de/words/druecken.mp3",
+    "verified": false
+  },
+  {
+    "id": "ziehen",
+    "text": "ziehen",
+    "en": "Pull",
+    "ru": "На себя",
+    "ipa": "/ˈt͡siː.ən/",
+    "soundEn": "TSEE-en",
+    "soundRu": "ции́-эн",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 7
+    },
+    "audio": "audio/de/words/ziehen.mp3",
+    "verified": false
+  },
+  {
+    "id": "damen",
+    "text": "Damen",
+    "en": "Ladies",
+    "ru": "Женский (туалет)",
+    "ipa": "/ˈdaː.mən/",
+    "soundEn": "DAA-men",
+    "soundRu": "даа́-мэн",
+    "context": "На двери туалета. Одна дама — {{die Dame|дии даа́-мэ|дама}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 8
+    },
+    "audio": "audio/de/words/damen.mp3",
+    "verified": false
+  },
+  {
+    "id": "herren",
+    "text": "Herren",
+    "en": "Gentlemen",
+    "ru": "Мужской (туалет)",
+    "ipa": "/ˈhɛ.ʁən/",
+    "soundEn": "HE-ren",
+    "soundRu": "хэ́-рэн",
+    "context": "На двери туалета. Один господин — {{der Herr|дэа хэр|господин}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 9
+    },
+    "audio": "audio/de/words/herren.mp3",
+    "verified": false
+  },
+  {
+    "id": "wc",
+    "text": "WC",
+    "en": "Toilet",
+    "ru": "Туалет",
+    "ipa": "/veː.ˈt͡seː/",
+    "soundEn": "veh-TSEH",
+    "soundRu": "вээ-цээ́",
+    "context": "Спрашивают: {{Wo ist die Toilette?|воо ист дии то-а-лэ́-тэ|где туалет?}}. На вокзалах туалет часто платный.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 10
+    },
+    "audio": "audio/de/words/wc.mp3",
+    "verified": false
+  },
+  {
+    "id": "apotheke",
+    "text": "die Apotheke",
+    "en": "Pharmacy",
+    "ru": "Аптека",
+    "gender": "f",
+    "ipa": "/diː a.po.ˈteː.kə/",
+    "soundEn": "dee a-po-TEH-ke",
+    "soundRu": "дии а-по-тээ́-кэ",
+    "forms": [
+      {
+        "text": "die Apotheken",
+        "soundRu": "дии а-по-тээ́-кэн",
+        "en": "pharmacies",
+        "ru": "аптеки"
+      }
+    ],
+    "context": "Красная буква «А» на вывеске. Ночью и в выходные работает дежурная аптека: {{Notdienst|ноо́т-диинст|дежурство}}.",
+    "categories": [
+      "health",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 11
+    },
+    "audio": "audio/de/words/apotheke.mp3",
+    "verified": false
+  },
+  {
+    "id": "kasse",
+    "text": "die Kasse",
+    "en": "Checkout, till",
+    "ru": "Касса",
+    "gender": "f",
+    "ipa": "/diː ˈka.sə/",
+    "soundEn": "dee KA-se",
+    "soundRu": "дии ка́-сэ",
+    "forms": [
+      {
+        "text": "die Kassen",
+        "soundRu": "дии ка́-сэн",
+        "en": "tills",
+        "ru": "кассы"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 12
+    },
+    "audio": "audio/de/words/kasse.mp3",
+    "verified": false
+  },
+  {
+    "id": "bahnhof",
+    "text": "der Bahnhof",
+    "en": "Railway station",
+    "ru": "Вокзал",
+    "gender": "m",
+    "ipa": "/deːɐ̯ ˈbaːn.hoːf/",
+    "soundEn": "dehr BAAN-hohf",
+    "soundRu": "дэа баа́н-хооф",
+    "forms": [
+      {
+        "text": "die Bahnhöfe",
+        "soundRu": "дии баа́н-хёё-фэ",
+        "en": "stations",
+        "ru": "вокзалы"
+      }
+    ],
+    "breakdown": [
+      {
+        "text": "die Bahn",
+        "soundRu": "дии баан",
+        "en": "railway",
+        "ru": "железная дорога"
+      },
+      {
+        "text": "der Hof",
+        "soundRu": "дэа хооф",
+        "en": "yard",
+        "ru": "двор"
+      }
+    ],
+    "context": "Главный вокзал — {{der Hauptbahnhof|дэа хау́пт-баан-хооф|главный вокзал}}, на табличках сокращают {{Hbf|хаа-бээ-э́ф|главный вокзал}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 13
+    },
+    "audio": "audio/de/words/bahnhof.mp3",
+    "verified": false
+  },
+  {
+    "id": "haltestelle",
+    "text": "die Haltestelle",
+    "en": "Stop (bus, tram)",
+    "ru": "Остановка",
+    "gender": "f",
+    "ipa": "/diː ˈhal.tə.ʃtɛ.lə/",
+    "soundEn": "dee HAL-te-shte-le",
+    "soundRu": "дии ха́ль-тэ-штэ-лэ",
+    "forms": [
+      {
+        "text": "die Haltestellen",
+        "soundRu": "дии ха́ль-тэ-штэ-лэн",
+        "en": "stops",
+        "ru": "остановки"
+      }
+    ],
+    "breakdown": [
+      {
+        "text": "halten",
+        "soundRu": "ха́ль-тэн",
+        "en": "to stop",
+        "ru": "останавливаться"
+      },
+      {
+        "text": "die Stelle",
+        "soundRu": "дии штэ́-лэ",
+        "en": "place",
+        "ru": "место"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 14
+    },
+    "audio": "audio/de/words/haltestelle.mp3",
+    "verified": false
+  },
+  {
+    "id": "gleis",
+    "text": "das Gleis",
+    "en": "Platform, track",
+    "ru": "Путь (платформа)",
+    "gender": "n",
+    "ipa": "/das ˈɡlaɪ̯s/",
+    "soundEn": "das glais",
+    "soundRu": "дас глайс",
+    "forms": [
+      {
+        "text": "die Gleise",
+        "soundRu": "дии гла́й-зэ",
+        "en": "tracks",
+        "ru": "пути"
+      }
+    ],
+    "context": "Поезда отправляются с «путей»: {{Gleis 5|глайс фюнф|путь 5}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 15
+    },
+    "audio": "audio/de/words/gleis.mp3",
+    "verified": false
+  },
+  {
+    "id": "achtung",
+    "text": "Achtung",
+    "en": "Attention",
+    "ru": "Внимание",
+    "ipa": "/ˈax.tʊŋ/",
+    "soundEn": "AKH-tung",
+    "soundRu": "а́х-тунг",
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 16
+    },
+    "audio": "audio/de/words/achtung.mp3",
+    "verified": false
+  },
+  {
+    "id": "vorsicht",
+    "text": "Vorsicht",
+    "en": "Caution",
+    "ru": "Осторожно",
+    "ipa": "/ˈfoːɐ̯.zɪçt/",
+    "soundEn": "FOHR-zikht",
+    "soundRu": "фоа́-зихьт",
+    "context": "Например, {{Vorsicht, Stufe!|фоа́-зихьт штуу́-фэ|осторожно, ступенька!}}.",
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 17
+    },
+    "audio": "audio/de/words/vorsicht.mp3",
+    "verified": false
+  },
+  {
+    "id": "verboten",
+    "text": "verboten",
+    "en": "Forbidden",
+    "ru": "Запрещено",
+    "ipa": "/fɛɐ̯.ˈboː.tən/",
+    "soundEn": "fer-BOH-ten",
+    "soundRu": "фэа-боо́-тэн",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 18
+    },
+    "audio": "audio/de/words/verboten.mp3",
+    "verified": false
+  },
+  {
+    "id": "rauchen-verboten",
+    "text": "Rauchen verboten",
+    "en": "No smoking",
+    "ru": "Курить запрещено",
+    "ipa": "/ˈʁaʊ̯.xən fɛɐ̯.ˈboː.tən/",
+    "soundEn": "ROW-khen fer-BOH-ten",
+    "soundRu": "рау́-хэн фэа-боо́-тэн",
+    "breakdown": [
+      {
+        "text": "rauchen",
+        "soundRu": "рау́-хэн",
+        "en": "to smoke",
+        "ru": "курить"
+      },
+      {
+        "text": "verboten",
+        "soundRu": "фэа-боо́-тэн",
+        "en": "forbidden",
+        "ru": "запрещено"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 19
+    },
+    "audio": "audio/de/words/rauchen-verboten.mp3",
+    "verified": false
+  },
+  {
+    "id": "ausfahrt",
+    "text": "die Ausfahrt",
+    "en": "Exit (for cars), driveway",
+    "ru": "Выезд",
+    "gender": "f",
+    "ipa": "/diː ˈaʊ̯s.faːɐ̯t/",
+    "soundEn": "dee OWS-faat",
+    "soundRu": "дии ау́с-фаат",
+    "forms": [
+      {
+        "text": "die Ausfahrten",
+        "soundRu": "дии ау́с-фаа-тэн",
+        "en": "exits",
+        "ru": "выезды"
+      }
+    ],
+    "context": "Выезд для машин: перед ним нельзя парковаться. Табличка {{Ausfahrt freihalten|ау́с-фаат фра́й-халь-тэн|не загораживать выезд}}.",
+    "categories": [
+      "city",
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 20
+    },
+    "audio": "audio/de/words/ausfahrt.mp3",
+    "verified": false
+  },
+  {
+    "id": "angebot",
+    "text": "das Angebot",
+    "en": "Special offer",
+    "ru": "Предложение, скидка",
+    "gender": "n",
+    "ipa": "/das ˈan.ɡə.boːt/",
+    "soundEn": "das AN-ge-boht",
+    "soundRu": "дас а́н-гэ-боот",
+    "forms": [
+      {
+        "text": "die Angebote",
+        "soundRu": "дии а́н-гэ-боо-тэ",
+        "en": "offers",
+        "ru": "предложения"
+      }
+    ],
+    "context": "В магазине — товар по сниженной цене. Распродажа — {{der Ausverkauf|дэа ау́с-фэа-кауф|распродажа}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 21
+    },
+    "audio": "audio/de/words/angebot.mp3",
+    "verified": false
+  },
+  {
+    "id": "pfand",
+    "text": "das Pfand",
+    "en": "Deposit (on bottles)",
+    "ru": "Залог (за бутылку)",
+    "gender": "n",
+    "ipa": "/das ˈp͡fant/",
+    "soundEn": "das pfant",
+    "soundRu": "дас пфант",
+    "forms": [
+      {
+        "text": "die Pfänder",
+        "soundRu": "дии пфэ́н-да",
+        "en": "deposits",
+        "ru": "залоги"
+      }
+    ],
+    "context": "За бутылки и банки при покупке платят залог и получают его обратно в автомате у магазина.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 22
+    },
+    "audio": "audio/de/words/pfand.mp3",
+    "verified": false
+  }
+]

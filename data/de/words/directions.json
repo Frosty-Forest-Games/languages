@@ -1,0 +1,262 @@
+[
+  {
+    "id": "links",
+    "text": "links",
+    "en": "Left",
+    "ru": "Налево, слева",
+    "ipa": "/lɪŋks/",
+    "soundEn": "links",
+    "soundRu": "линкс",
+    "context": "{{Gehen Sie nach links|гээ́-эн зии наах линкс|идите налево}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 1
+    },
+    "audio": "audio/de/words/links.mp3",
+    "verified": false
+  },
+  {
+    "id": "rechts",
+    "text": "rechts",
+    "en": "Right",
+    "ru": "Направо, справа",
+    "ipa": "/ʁɛçt͡s/",
+    "soundEn": "rekhts",
+    "soundRu": "рэхьц",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "audio": "audio/de/words/rechts.mp3",
+    "verified": false
+  },
+  {
+    "id": "geradeaus",
+    "text": "geradeaus",
+    "en": "Straight ahead",
+    "ru": "Прямо",
+    "ipa": "/ɡə.ʁaː.də.ˈaʊ̯s/",
+    "soundEn": "ge-raa-de-OWS",
+    "soundRu": "гэ-раа-дэ-ау́с",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 3
+    },
+    "audio": "audio/de/words/geradeaus.mp3",
+    "verified": false
+  },
+  {
+    "id": "zurueck",
+    "text": "zurück",
+    "en": "Back",
+    "ru": "Назад",
+    "ipa": "/t͡su.ˈʁʏk/",
+    "soundEn": "tsu-RÜK",
+    "soundRu": "цу-рю́к",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "audio": "audio/de/words/zurueck.mp3",
+    "verified": false
+  },
+  {
+    "id": "hier",
+    "text": "hier",
+    "en": "Here",
+    "ru": "Здесь",
+    "ipa": "/hiːɐ̯/",
+    "soundEn": "heer",
+    "soundRu": "хиа",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "audio": "audio/de/words/hier.mp3",
+    "verified": false
+  },
+  {
+    "id": "da",
+    "text": "da",
+    "en": "There",
+    "ru": "Там, тут",
+    "ipa": "/daː/",
+    "soundEn": "daa",
+    "soundRu": "даа",
+    "context": "Самое частое «там», показывая. Чуть дальше и книжнее — {{dort|дорт|там}}.",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": "audio/de/words/da.mp3",
+    "verified": false
+  },
+  {
+    "id": "dort",
+    "text": "dort",
+    "en": "There (over there)",
+    "ru": "Там",
+    "ipa": "/dɔʁt/",
+    "soundEn": "dort",
+    "soundRu": "дорт",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "audio": "audio/de/words/dort.mp3",
+    "verified": false
+  },
+  {
+    "id": "oben",
+    "text": "oben",
+    "en": "Up, upstairs",
+    "ru": "Наверху",
+    "ipa": "/ˈoː.bən/",
+    "soundEn": "OH-ben",
+    "soundRu": "оо́-бэн",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": "audio/de/words/oben.mp3",
+    "verified": false
+  },
+  {
+    "id": "unten",
+    "text": "unten",
+    "en": "Down, downstairs",
+    "ru": "Внизу",
+    "ipa": "/ˈʊn.tən/",
+    "soundEn": "UN-ten",
+    "soundRu": "у́н-тэн",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "audio": "audio/de/words/unten.mp3",
+    "verified": false
+  },
+  {
+    "id": "nah",
+    "text": "nah",
+    "en": "Near",
+    "ru": "Близко",
+    "ipa": "/naː/",
+    "soundEn": "naa",
+    "soundRu": "наа",
+    "context": "Чаще с окончанием: {{in der Nähe|ин дэа нээ́-э|поблизости}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "audio": "audio/de/words/nah.mp3",
+    "verified": false
+  },
+  {
+    "id": "weit",
+    "text": "weit",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/vaɪ̯t/",
+    "soundEn": "vait",
+    "soundRu": "вайт",
+    "context": "{{Ist es weit?|ист эс вайт|это далеко?}}",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "audio": "audio/de/words/weit.mp3",
+    "verified": false
+  },
+  {
+    "id": "strasse",
+    "text": "die Straße",
+    "en": "Street",
+    "ru": "Улица",
+    "gender": "f",
+    "ipa": "/diː ˈʃtʁaː.sə/",
+    "soundEn": "dee SHTRAA-se",
+    "soundRu": "дии штраа́-сэ",
+    "forms": [
+      {
+        "text": "die Straßen",
+        "soundRu": "дии штраа́-сэн",
+        "en": "streets",
+        "ru": "улицы"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": "audio/de/words/strasse.mp3",
+    "verified": false
+  },
+  {
+    "id": "ecke",
+    "text": "die Ecke",
+    "en": "Corner",
+    "ru": "Угол",
+    "gender": "f",
+    "ipa": "/diː ˈɛ.kə/",
+    "soundEn": "dee E-ke",
+    "soundRu": "дии э́-кэ",
+    "forms": [
+      {
+        "text": "die Ecken",
+        "soundRu": "дии э́-кэн",
+        "en": "corners",
+        "ru": "углы"
+      }
+    ],
+    "context": "{{um die Ecke|ум дии э́-кэ|за углом}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 13
+    },
+    "audio": "audio/de/words/ecke.mp3",
+    "verified": false
+  }
+]

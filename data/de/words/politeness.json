@@ -1,0 +1,672 @@
+[
+  {
+    "id": "hallo",
+    "text": "Hallo",
+    "en": "Hello / Hi",
+    "ru": "Привет / Здравствуйте",
+    "ipa": "/ˈha.lo/",
+    "soundEn": "HA-lo",
+    "soundRu": "ха́-ло",
+    "context": "Годится почти везде: друзьям, в магазине, по телефону.",
+    "alsoSaid": [
+      {
+        "text": "Servus",
+        "soundEn": "ZER-vus",
+        "soundRu": "зэ́р-вус",
+        "ipa": "/ˈzɛʁ.vʊs/",
+        "note": "В Австрии и Баварии: «привет» и «пока» между знакомыми.",
+        "audio": "audio/de/words/hallo.also-1.mp3",
+        "region": "at"
+      },
+      {
+        "text": "Moin",
+        "soundEn": "moyn",
+        "soundRu": "мойн",
+        "ipa": "/mɔʏ̯n/",
+        "note": "На севере Германии, в любое время дня.",
+        "audio": "audio/de/words/hallo.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 1
+    },
+    "audio": "audio/de/words/hallo.mp3",
+    "verified": false
+  },
+  {
+    "id": "guten-morgen",
+    "text": "Guten Morgen",
+    "en": "Good morning",
+    "ru": "Доброе утро",
+    "ipa": "/ˈɡuː.tən ˈmɔʁ.ɡən/",
+    "soundEn": "GOO-ten MOR-gen",
+    "soundRu": "гуу́-тэн мо́р-гэн",
+    "breakdown": [
+      {
+        "text": "guten",
+        "soundRu": "гуу́-тэн",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "Morgen",
+        "soundRu": "мо́р-гэн",
+        "en": "morning",
+        "ru": "утро"
+      }
+    ],
+    "context": "Примерно до 10–11 часов. Коротко: {{Morgen!|мо́р-гэн|утро!}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 2
+    },
+    "audio": "audio/de/words/guten-morgen.mp3",
+    "verified": false
+  },
+  {
+    "id": "guten-tag",
+    "text": "Guten Tag",
+    "en": "Good day / Hello",
+    "ru": "Добрый день / Здравствуйте",
+    "ipa": "/ˈɡuː.tən ˈtaːk/",
+    "soundEn": "GOO-ten taak",
+    "soundRu": "гуу́-тэн таак",
+    "breakdown": [
+      {
+        "text": "guten",
+        "soundRu": "гуу́-тэн",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "Tag",
+        "soundRu": "таак",
+        "en": "day",
+        "ru": "день"
+      }
+    ],
+    "context": "Вежливое приветствие днём: в магазине, в офисе, с незнакомыми. Коротко: {{Tag!|таак|день!}}.",
+    "alsoSaid": [
+      {
+        "text": "Grüß Gott",
+        "soundEn": "grüs got",
+        "soundRu": "грююс гот",
+        "ipa": "/ɡʁyːs ˈɡɔt/",
+        "note": "В Австрии и Баварии — обычное вежливое «здравствуйте». Дословно «приветствуй Бога».",
+        "audio": "audio/de/words/guten-tag.also-1.mp3",
+        "region": "at"
+      },
+      {
+        "text": "Grüezi",
+        "soundEn": "GRÜ-e-tsi",
+        "soundRu": "грю́-э-ци",
+        "ipa": "/ˈɡʁy.ə.t͡si/",
+        "note": "В Швейцарии: вежливое «здравствуйте» на «вы».",
+        "audio": "audio/de/words/guten-tag.also-2.mp3",
+        "region": "ch"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "audio": "audio/de/words/guten-tag.mp3",
+    "verified": false
+  },
+  {
+    "id": "guten-abend",
+    "text": "Guten Abend",
+    "en": "Good evening",
+    "ru": "Добрый вечер",
+    "ipa": "/ˈɡuː.tən ˈaː.bənt/",
+    "soundEn": "GOO-ten AA-bent",
+    "soundRu": "гуу́-тэн аа́-бэнт",
+    "breakdown": [
+      {
+        "text": "guten",
+        "soundRu": "гуу́-тэн",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "Abend",
+        "soundRu": "аа́-бэнт",
+        "en": "evening",
+        "ru": "вечер"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "audio": "audio/de/words/guten-abend.mp3",
+    "verified": false
+  },
+  {
+    "id": "gute-nacht",
+    "text": "Gute Nacht",
+    "en": "Good night",
+    "ru": "Спокойной ночи",
+    "ipa": "/ˈɡuː.tə ˈnaxt/",
+    "soundEn": "GOO-te nakht",
+    "soundRu": "гуу́-тэ нахт",
+    "breakdown": [
+      {
+        "text": "gute",
+        "soundRu": "гуу́-тэ",
+        "en": "good",
+        "ru": "добрая"
+      },
+      {
+        "text": "Nacht",
+        "soundRu": "нахт",
+        "en": "night",
+        "ru": "ночь"
+      }
+    ],
+    "context": "Только перед сном, не как приветствие.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "audio": "audio/de/words/gute-nacht.mp3",
+    "verified": false
+  },
+  {
+    "id": "tschuess",
+    "text": "Tschüss",
+    "en": "Bye",
+    "ru": "Пока",
+    "ipa": "/t͡ʃʏs/",
+    "soundEn": "chüs",
+    "soundRu": "чюс",
+    "context": "Неформальное «пока», но его говорят и продавцу, и в кафе.",
+    "alsoSaid": [
+      {
+        "text": "Ciao",
+        "soundEn": "chow",
+        "soundRu": "чау",
+        "ipa": "/t͡ʃaʊ̯/",
+        "note": "Тоже очень частое «пока», из итальянского.",
+        "audio": "audio/de/words/tschuess.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "audio": "audio/de/words/tschuess.mp3",
+    "verified": false
+  },
+  {
+    "id": "auf-wiedersehen",
+    "text": "Auf Wiedersehen",
+    "en": "Goodbye",
+    "ru": "До свидания",
+    "ipa": "/aʊ̯f ˈviː.dɐ.zeː.ən/",
+    "soundEn": "owf VEE-duh-zeh-en",
+    "soundRu": "ауф вии́-да-зээ-эн",
+    "breakdown": [
+      {
+        "text": "auf",
+        "soundRu": "ауф",
+        "en": "on, to",
+        "ru": "на"
+      },
+      {
+        "text": "Wiedersehen",
+        "soundRu": "вии́-да-зээ-эн",
+        "en": "seeing again",
+        "ru": "новая встреча"
+      }
+    ],
+    "context": "Вежливое прощание. По телефону — {{Auf Wiederhören|ауф вии́-да-хёё-рэн|до свидания (дословно «до нового слышания»)}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 7
+    },
+    "audio": "audio/de/words/auf-wiedersehen.mp3",
+    "verified": false
+  },
+  {
+    "id": "danke",
+    "text": "Danke",
+    "en": "Thank you",
+    "ru": "Спасибо",
+    "ipa": "/ˈdaŋ.kə/",
+    "soundEn": "DAN-ke",
+    "soundRu": "да́н-кэ",
+    "alsoSaid": [
+      {
+        "text": "Merci",
+        "soundEn": "MER-si",
+        "soundRu": "мэ́р-си",
+        "ipa": "/ˈmɛʁ.si/",
+        "note": "В Швейцарии так говорят «спасибо» чаще, чем {{Danke|да́н-кэ|спасибо}}.",
+        "audio": "audio/de/words/danke.also-1.mp3",
+        "region": "ch"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 8
+    },
+    "audio": "audio/de/words/danke.mp3",
+    "verified": false
+  },
+  {
+    "id": "danke-schoen",
+    "text": "Danke schön",
+    "en": "Thank you very much",
+    "ru": "Большое спасибо",
+    "ipa": "/ˈdaŋ.kə ˈʃøːn/",
+    "soundEn": "DAN-ke shön",
+    "soundRu": "да́н-кэ шёён",
+    "breakdown": [
+      {
+        "text": "danke",
+        "soundRu": "да́н-кэ",
+        "en": "thanks",
+        "ru": "спасибо"
+      },
+      {
+        "text": "schön",
+        "soundRu": "шёён",
+        "en": "nicely",
+        "ru": "красиво"
+      }
+    ],
+    "context": "Ещё теплее — {{Vielen Dank|фии́-лэн данк|большое спасибо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 9
+    },
+    "audio": "audio/de/words/danke-schoen.mp3",
+    "verified": false
+  },
+  {
+    "id": "bitte",
+    "text": "Bitte",
+    "en": "Please / You’re welcome / Here you are",
+    "ru": "Пожалуйста",
+    "ipa": "/ˈbɪ.tə/",
+    "soundEn": "BI-te",
+    "soundRu": "би́-тэ",
+    "context": "Одно слово на много случаев. В просьбе: «пожалуйста» ({{Ein Kaffee, bitte|айн ка́-фэ би́-тэ|кофе, пожалуйста}}). В ответ на «спасибо»: «не за что». Протягивая вещь: «вот, пожалуйста». С вопросом {{Bitte?|би́-тэ|простите?}} — «что вы сказали?». Продавец так же спрашивает «что для вас?».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "audio": "audio/de/words/bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "bitte-schoen",
+    "text": "Bitte schön",
+    "en": "You’re welcome / Here you go",
+    "ru": "Пожалуйста (в ответ, протягивая)",
+    "ipa": "/ˈbɪ.tə ˈʃøːn/",
+    "soundEn": "BI-te shön",
+    "soundRu": "би́-тэ шёён",
+    "breakdown": [
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "schön",
+        "soundRu": "шёён",
+        "en": "nicely",
+        "ru": "красиво"
+      }
+    ],
+    "context": "Ответ на «спасибо» или «вот, держите». Так же {{Bitte sehr|би́-тэ зэа|пожалуйста}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "audio": "audio/de/words/bitte-schoen.mp3",
+    "verified": false
+  },
+  {
+    "id": "ja",
+    "text": "Ja",
+    "en": "Yes",
+    "ru": "Да",
+    "ipa": "/jaː/",
+    "soundEn": "yaa",
+    "soundRu": "яа",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "audio": "audio/de/words/ja.mp3",
+    "verified": false
+  },
+  {
+    "id": "nein",
+    "text": "Nein",
+    "en": "No",
+    "ru": "Нет",
+    "ipa": "/naɪ̯n/",
+    "soundEn": "nain",
+    "soundRu": "найн",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 13
+    },
+    "audio": "audio/de/words/nein.mp3",
+    "verified": false
+  },
+  {
+    "id": "doch",
+    "text": "Doch",
+    "en": "Yes (contradicting a “no”)",
+    "ru": "Да нет же, да (наоборот)",
+    "ipa": "/dɔx/",
+    "soundEn": "dokh",
+    "soundRu": "дох",
+    "context": "«Да» в ответ на вопрос с отрицанием: {{Kommst du nicht?|комст дуу нихьт|ты не идёшь?}} — {{Doch!|дох|да, иду!}}. Простое {{ja|яа|да}} здесь звучит неправильно.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 14
+    },
+    "audio": "audio/de/words/doch.mp3",
+    "verified": false
+  },
+  {
+    "id": "alles-klar",
+    "text": "Alles klar",
+    "en": "All right / Got it",
+    "ru": "Всё ясно, ладно",
+    "ipa": "/ˈa.ləs ˈklaːɐ̯/",
+    "soundEn": "A-les klaa",
+    "soundRu": "а́-лэс клаа",
+    "breakdown": [
+      {
+        "text": "alles",
+        "soundRu": "а́-лэс",
+        "en": "everything",
+        "ru": "всё"
+      },
+      {
+        "text": "klar",
+        "soundRu": "клаа",
+        "en": "clear",
+        "ru": "ясно"
+      }
+    ],
+    "context": "Очень частое «понял», «договорились», «всё в порядке». Ещё говорят {{Okay|окээ|хорошо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 15
+    },
+    "audio": "audio/de/words/alles-klar.mp3",
+    "verified": false
+  },
+  {
+    "id": "entschuldigung",
+    "text": "Entschuldigung",
+    "en": "Excuse me / Sorry",
+    "ru": "Извините",
+    "ipa": "/ɛnt.ˈʃʊl.dɪ.ɡʊŋ/",
+    "soundEn": "ent-SHUL-di-gung",
+    "soundRu": "энт-шу́ль-ди-гунг",
+    "context": "Чтобы обратиться к незнакомому, пройти мимо или извиниться за мелочь. Вежливее — {{Entschuldigen Sie|энт-шу́ль-ди-гэн зии|извините (вы)}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
+    },
+    "audio": "audio/de/words/entschuldigung.mp3",
+    "verified": false
+  },
+  {
+    "id": "tut-mir-leid",
+    "text": "Tut mir leid",
+    "en": "I’m sorry",
+    "ru": "Мне жаль, простите",
+    "ipa": "/ˈtuːt miːɐ̯ ˈlaɪ̯t/",
+    "soundEn": "toot meer lait",
+    "soundRu": "туут миа лайт",
+    "breakdown": [
+      {
+        "text": "tut",
+        "soundRu": "туут",
+        "en": "does",
+        "ru": "делает"
+      },
+      {
+        "text": "mir",
+        "soundRu": "миа",
+        "en": "to me",
+        "ru": "мне"
+      },
+      {
+        "text": "leid",
+        "soundRu": "лайт",
+        "en": "sorrow",
+        "ru": "жаль"
+      }
+    ],
+    "context": "Настоящее извинение или сочувствие. Коротко и неформально: {{Sorry|зо́-ри|прости}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "audio": "audio/de/words/tut-mir-leid.mp3",
+    "verified": false
+  },
+  {
+    "id": "wie-bitte",
+    "text": "Wie bitte?",
+    "en": "Pardon? (didn’t hear)",
+    "ru": "Простите, что? (не расслышал)",
+    "ipa": "/viː ˈbɪ.tə/",
+    "soundEn": "vee BI-te",
+    "soundRu": "вии би́-тэ",
+    "breakdown": [
+      {
+        "text": "wie",
+        "soundRu": "вии",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "bitte",
+        "soundRu": "би́-тэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "Вежливо переспросить. Простое {{Was?|вас|что?}} звучит грубовато.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "audio": "audio/de/words/wie-bitte.mp3",
+    "verified": false
+  },
+  {
+    "id": "sie-polite",
+    "text": "Sie",
+    "en": "You (polite)",
+    "ru": "Вы (вежливо)",
+    "ipa": "/ziː/",
+    "soundEn": "zee",
+    "soundRu": "зии",
+    "context": "Вежливое «вы», всегда с большой буквы. С незнакомыми, продавцами, на работе — по умолчанию {{Sie|зии|вы}}. Глагол — как для «они»: {{Sprechen Sie…?|шпрэ́-хьэн зии|вы говорите…?}}.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "audio": "audio/de/words/sie-polite.mp3",
+    "verified": false
+  },
+  {
+    "id": "du",
+    "text": "du",
+    "en": "You (informal)",
+    "ru": "Ты",
+    "ipa": "/duː/",
+    "soundEn": "doo",
+    "soundRu": "дуу",
+    "context": "С друзьями, детьми, родственниками, часто между молодыми. Если немец предлагает {{Wir können uns duzen|виа кё́-нэн унс дуу́-цэн|давай на «ты»}}, переходите на «ты».",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 20
+    },
+    "audio": "audio/de/words/du.mp3",
+    "verified": false
+  },
+  {
+    "id": "willkommen",
+    "text": "Willkommen",
+    "en": "Welcome",
+    "ru": "Добро пожаловать",
+    "ipa": "/vɪl.ˈkɔ.mən/",
+    "soundEn": "vil-KO-men",
+    "soundRu": "виль-ко́-мэн",
+    "context": "Сердечнее — {{Herzlich willkommen|хэ́рц-лихь виль-ко́-мэн|добро пожаловать}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 21
+    },
+    "audio": "audio/de/words/willkommen.mp3",
+    "verified": false
+  },
+  {
+    "id": "guten-appetit",
+    "text": "Guten Appetit",
+    "en": "Enjoy your meal",
+    "ru": "Приятного аппетита",
+    "ipa": "/ˈɡuː.tən a.pe.ˈtiːt/",
+    "soundEn": "GOO-ten a-pe-TEET",
+    "soundRu": "гуу́-тэн а-пэ-тии́т",
+    "breakdown": [
+      {
+        "text": "guten",
+        "soundRu": "гуу́-тэн",
+        "en": "good",
+        "ru": "хорошего"
+      },
+      {
+        "text": "Appetit",
+        "soundRu": "а-пэ-тии́т",
+        "en": "appetite",
+        "ru": "аппетита"
+      }
+    ],
+    "context": "Говорят перед едой. Коротко — {{Mahlzeit!|маа́ль-цайт|приятного аппетита (на работе в обед)}}.",
+    "categories": [
+      "politeness",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 22
+    },
+    "audio": "audio/de/words/guten-appetit.mp3",
+    "verified": false
+  },
+  {
+    "id": "prost",
+    "text": "Prost",
+    "en": "Cheers",
+    "ru": "Будем здоровы",
+    "ipa": "/pʁoːst/",
+    "soundEn": "prohst",
+    "soundRu": "проост",
+    "context": "Чокаясь, смотрят в глаза.",
+    "alsoSaid": [
+      {
+        "text": "Zum Wohl",
+        "soundEn": "tsum vohl",
+        "soundRu": "цум вооль",
+        "ipa": "/t͡sʊm ˈvoːl/",
+        "note": "Вежливее, чаще с вином.",
+        "audio": "audio/de/words/prost.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "politeness",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 23
+    },
+    "audio": "audio/de/words/prost.mp3",
+    "verified": false
+  }
+]
