@@ -1,0 +1,413 @@
+[
+  {
+    "id": "tskhoveli",
+    "text": "ცხოველი",
+    "en": "Animal",
+    "ru": "Животное",
+    "ipa": "/t͡sʰχɔvɛli/",
+    "soundEn": "TSKHOH-veh-lee",
+    "soundRu": "цхо́-вэ-ли",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/tskhoveli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dzaghli",
+    "text": "ძაღლი",
+    "en": "Dog",
+    "ru": "Собака",
+    "ipa": "/d͡zɑɣli/",
+    "soundEn": "DZAHGH-lee",
+    "soundRu": "дза́гх-ли",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/dzaghli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "lekvi",
+    "text": "ლეკვი",
+    "en": "Puppy",
+    "ru": "Щенок",
+    "ipa": "/lɛkʼvi/",
+    "soundEn": "LEHK'-vee",
+    "soundRu": "лэ́к'-ви",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/lekvi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kuchis-dzaghli",
+    "text": "ქუჩის ძაღლი",
+    "en": "Stray dog",
+    "ru": "Бездомная собака",
+    "ipa": "/kʰut͡ʃʰis d͡zɑɣli/",
+    "soundEn": "KOO-chees DZAHGH-lee",
+    "soundRu": "ку́-чис дза́гх-ли",
+    "context": "Дословно «уличная собака»: {{ქუჩა|ку́-ча|улица}}. В Тбилиси их много; бирка на ухе значит, что собака привита.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/kuchis-dzaghli.mp3",
+    "verified": false,
+    "doubt": "Проверить, что бирка на ухе по-прежнему значит «привита и стерилизована». Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kata",
+    "text": "კატა",
+    "en": "Cat",
+    "ru": "Кошка",
+    "ipa": "/kʼɑtʼɑ/",
+    "soundEn": "K'AH-t'ah",
+    "soundRu": "к'а́-т'а",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/kata.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "knuti",
+    "text": "კნუტი",
+    "en": "Kitten",
+    "ru": "Котёнок",
+    "ipa": "/kʼnutʼi/",
+    "soundEn": "K'NOO-t'ee",
+    "soundRu": "к'ну́-т'и",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/knuti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chiti",
+    "text": "ჩიტი",
+    "en": "Bird",
+    "ru": "Птица",
+    "ipa": "/t͡ʃʰitʼi/",
+    "soundEn": "CHEE-t'ee",
+    "soundRu": "чи́-т'и",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/chiti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tskheni",
+    "text": "ცხენი",
+    "en": "Horse",
+    "ru": "Лошадь",
+    "ipa": "/t͡sʰχɛni/",
+    "soundEn": "TSKHEH-nee",
+    "soundRu": "цхэ́-ни",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/tskheni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "viri",
+    "text": "ვირი",
+    "en": "Donkey",
+    "ru": "Осёл",
+    "ipa": "/viri/",
+    "soundEn": "VEE-ree",
+    "soundRu": "ви́-ри",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/viri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dzrokha",
+    "text": "ძროხა",
+    "en": "Cow",
+    "ru": "Корова",
+    "ipa": "/d͡zrɔχɑ/",
+    "soundEn": "DZROH-khah",
+    "soundRu": "дзро́-ха",
+    "context": "Говядина — {{ძროხის ხორცი|дзро́-хис хо́р-ци|говядина}}, «мясо коровы».",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/dzrokha.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tskhvari",
+    "text": "ცხვარი",
+    "en": "Sheep",
+    "ru": "Овца",
+    "ipa": "/t͡sʰχvɑri/",
+    "soundEn": "TSKHVAH-ree",
+    "soundRu": "цхва́-ри",
+    "context": "Баранина — {{ცხვრის ხორცი|цхврис хо́р-ци|баранина}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/tskhvari.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ghori",
+    "text": "ღორი",
+    "en": "Pig",
+    "ru": "Свинья",
+    "ipa": "/ɣɔri/",
+    "soundEn": "GHOH-ree",
+    "soundRu": "гхо́-ри",
+    "context": "Свинина — {{ღორის ხორცი|гхо́-рис хо́р-ци|свинина}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/ghori.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tkha",
+    "text": "თხა",
+    "en": "Goat",
+    "ru": "Коза",
+    "ipa": "/tʰχɑ/",
+    "soundEn": "tkhah",
+    "soundRu": "тха",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/tkha.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mamali",
+    "text": "მამალი",
+    "en": "Rooster",
+    "ru": "Петух",
+    "ipa": "/mɑmɑli/",
+    "soundEn": "MAH-mah-lee",
+    "soundRu": "ма́-ма-ли",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/mamali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tagvi",
+    "text": "თაგვი",
+    "en": "Mouse",
+    "ru": "Мышь",
+    "ipa": "/tʰɑɡvi/",
+    "soundEn": "TAHG-vee",
+    "soundRu": "та́г-ви",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/tagvi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kurdgheli",
+    "text": "კურდღელი",
+    "en": "Rabbit, hare",
+    "ru": "Заяц, кролик",
+    "ipa": "/kʼurdɣɛli/",
+    "soundEn": "K'OOR-dgheh-lee",
+    "soundRu": "к'у́р-дгхэ-ли",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/kurdgheli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "datvi",
+    "text": "დათვი",
+    "en": "Bear",
+    "ru": "Медведь",
+    "ipa": "/dɑtʰvi/",
+    "soundEn": "DAHT-vee",
+    "soundRu": "да́т-ви",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/datvi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mgeli",
+    "text": "მგელი",
+    "en": "Wolf",
+    "ru": "Волк",
+    "ipa": "/mɡɛli/",
+    "soundEn": "MGEH-lee",
+    "soundRu": "мгэ́-ли",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/mgeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mela",
+    "text": "მელა",
+    "en": "Fox",
+    "ru": "Лиса",
+    "ipa": "/mɛlɑ/",
+    "soundEn": "MEH-lah",
+    "soundRu": "мэ́-ла",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/mela.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "vepkhvi",
+    "text": "ვეფხვი",
+    "en": "Tiger",
+    "ru": "Тигр",
+    "ipa": "/vɛpʰχvi/",
+    "soundEn": "VEHP-khvee",
+    "soundRu": "вэ́п-хви",
+    "context": "Отсюда название поэмы {{ვეფხისტყაოსანი|вэ́п-хис-т'къа-о-са-ни|Витязь в тигровой шкуре}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/vepkhvi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "lomi",
+    "text": "ლომი",
+    "en": "Lion",
+    "ru": "Лев",
+    "ipa": "/lɔmi/",
+    "soundEn": "LOH-mee",
+    "soundRu": "ло́-ми",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/lomi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "artsivi",
+    "text": "არწივი",
+    "en": "Eagle",
+    "ru": "Орёл",
+    "ipa": "/ɑrt͡sʼivi/",
+    "soundEn": "AHR-ts'ee-vee",
+    "soundRu": "а́р-ц'и-ви",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/artsivi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gveli",
+    "text": "გველი",
+    "en": "Snake",
+    "ru": "Змея",
+    "ipa": "/ɡvɛli/",
+    "soundEn": "GVEH-lee",
+    "soundRu": "гвэ́-ли",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/gveli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "putkari",
+    "text": "ფუტკარი",
+    "en": "Bee",
+    "ru": "Пчела",
+    "ipa": "/pʰutʼkʼɑri/",
+    "soundEn": "POOT'-k'ah-ree",
+    "soundRu": "пу́т'-к'а-ри",
+    "context": "Мёд — {{თაფლი|та́п-ли|мёд}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/putkari.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "buzi",
+    "text": "ბუზი",
+    "en": "Fly",
+    "ru": "Муха",
+    "ipa": "/buzi/",
+    "soundEn": "BOO-zee",
+    "soundRu": "бу́-зи",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/buzi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kogho",
+    "text": "კოღო",
+    "en": "Mosquito",
+    "ru": "Комар",
+    "ipa": "/kʼɔɣɔ/",
+    "soundEn": "K'OH-ghoh",
+    "soundRu": "к'о́-гхо",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/kogho.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chianchvela",
+    "text": "ჭიანჭველა",
+    "en": "Ant",
+    "ru": "Муравей",
+    "ipa": "/t͡ʃʼiɑnt͡ʃʼvɛlɑ/",
+    "soundEn": "CH'EE-ahn-ch'veh-lah",
+    "soundRu": "ч'и́-ан-ч'вэ-ла",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/ka/words/chianchvela.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

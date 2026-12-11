@@ -225,43 +225,43 @@ is whole sentences, so it went into the 👋 Small talk phrases (Session 5), not
 | Words | 🔤 Little words | 27 | 27 | — | — |
 | Words | 🍽 Food and drink | 68 | 94 | — | — |
 | Words | ☕ Restaurant and café | 1 | 68 | 40 (+ menu sub-deck) | 5 |
-| Words | 🛒 Shopping and money | 13 | 34 | 30 | 6 |
+| Words | 🛒 Shopping and money | 13 | 35 | 30 | 6 |
 | Words | 🚕 Transport | 5 | 36 | 35 | 6 |
 | Words | 🏙 City and directions | 22 | 39 | 30 | 6 |
 | Words | 🏛 Places | 1 | 36 | 30 | 6 |
-| Words | 🏠 Home and household | 0 | 4 | 35 | 7 |
-| Words | 🫀 Body | 0 | 0 | 30 | 7 |
-| Words | 💊 Health and pharmacy | 3 | 26 | 30 | 6 |
-| Words | 👪 People and family | 2 | 28 | 30 | 6 |
+| Words | 🏠 Home and household | 0 | 47 | 35 | 7 |
+| Words | 🫀 Body | 0 | 30 | 30 | 7 |
+| Words | 💊 Health and pharmacy | 3 | 30 | 30 | 6 |
+| Words | 👪 People and family | 2 | 31 | 30 | 6 |
 | Words | 😊 Feelings and personality | 2 | 18 | 25 | 6 |
-| Words | 👕 Clothes | 0 | 3 | 25 | 7 |
+| Words | 👕 Clothes | 0 | 29 | 25 | 7 |
 | Words | 🌈 Colors and shapes | 23 | 23 | — | — |
-| Words | 🌦 Weather and nature | 0 | 1 | 30 | 7 |
-| Words | 🐾 Animals | 0 | 0 | 25 | 7 |
-| Words | 💼 Work and study | 0 | 4 | 25 | 7 |
-| Words | 📱 Phone and tech | 0 | 2 | 25 | 7 |
+| Words | 🌦 Weather and nature | 0 | 37 | 30 | 7 |
+| Words | 🐾 Animals | 0 | 29 | 25 | 7 |
+| Words | 💼 Work and study | 0 | 35 | 25 | 7 |
+| Words | 📱 Phone and tech | 0 | 26 | 25 | 7 |
 | Words | 🚨 Emergencies and safety | 4 | 14 | 20 | 6 |
 | Words | 🎭 Culture | 1 | 39 | 30 | 6 |
 | Words | 🔗 Connecting words | 0 | 32 | 30 | 2 |
-| Words | 🏦 Bank and money | 0 | 31 | 30 | 3 |
+| Words | 🏦 Bank and money | 0 | 32 | 30 | 3 |
 | Words | 🏛 Documents and Public Service Hall | 0 | 51 | 40 | 3 |
 | Words | 🔑 Home and bills | 0 | 43 | 40 | 3 |
-| Words | 🔤 International words | 0 | 74 | 40 | 4 |
-| Words | 🛒 Supermarket and labels | 0 | 44 | 35 | 4 |
+| Words | 🔤 International words | 0 | 98 | 40 | 4 |
+| Words | 🛒 Supermarket and labels | 0 | 45 | 35 | 4 |
 | Words | 🪧 Read it in the wild | 0 | 56 | 40 | 4 |
 | Phrases | 🔢 Numbers | 7 | 7 | — | — |
 | Phrases | 🕐 Time | 13 | 13 | — | — |
 | Phrases | 👋 Small talk | 7 | 34 | 10–15 phrases | 5 |
 | Phrases | ☕ Restaurant | 6 | 18 | 10–15 phrases | 5 |
-| Phrases | 🛒 Shopping | 5 | 19 | — | — |
+| Phrases | 🛒 Shopping | 5 | 20 | — | — |
 | Phrases | 🚕 Transport and taxi | 4 | 12 | — | — |
 | Phrases | 🏨 Hotel and renting | 0 | 11 | 10–15 phrases | 3 |
 | Phrases | 💊 Doctor and pharmacy | 1 | 14 | — | — |
 | Phrases | 🚨 Emergencies | 4 | 10 | — | — |
-| Phrases | 📱 Phone and messages | 0 | 0 | — | — |
+| Phrases | 📱 Phone and messages | 0 | 13 | 10–15 phrases | 7 |
 | Phrases | 🎭 Culture | 0 | 5 | — | — |
 | Phrases | 💬 Everyday expressions and reactions | 15 | 25 | — | — |
-| Phrases | 🏦 Bank and money | 0 | 10 | 10–15 phrases | 3 |
+| Phrases | 🏦 Bank and money | 0 | 11 | 10–15 phrases | 3 |
 | Phrases | 🏛 Documents and offices | 0 | 11 | 10–15 phrases | 3 |
 | Phrases | 🛒 Supermarket | 0 | 14 | 10–15 phrases | 4 |
 
@@ -407,6 +407,42 @@ New word cards are in one file per category (`words/shopping.json`, `transport.j
 - **Fixed:** Session 4 had added a second "Emergency exit" card (საგანგებო გასასვლელი) next to the
   existing სათადარიგო გასასვლელი. The new one is removed (with its audio); the existing one is now
   also in 🪧 Read it in the wild.
+
+### Session 7 (Dec 2026): the greyed-out categories filled
+New word cards are in one file per category (`words/household.json`, `body.json`, `clothes.json`,
+`weather.json`, `work.json`, `animals.json`, `tech.json`), the 13 phone phrases in
+`phrases/phone-phrases.json`. Existing cards got the extra categories where they fit. No category is
+greyed out any more.
+- **🏠 Home and household (47):** furniture, bed, chair, sofa, wardrobe, fridge, stove ქურა, oven ღუმელი,
+  washing machine, dishes, cup ფინჯანი, plate, spoon, fork, knife, frying pan, pot, towel პირსახოცი,
+  soap, shampoo, toilet paper, light bulb, lamp, socket როზეტი (doubt: colloquial), rubbish bin,
+  mirror, pillow, blanket, carpet, curtain, vacuum cleaner, iron, shower, tap; room, bedroom, living
+  room, kitchen, bathroom, door, window, light and rubbish added from 🔑 Home and bills.
+- **🫀 Body (30):** body, head, face, eye, ear, nose, mouth, lip, tooth, tongue / language ენა, hair,
+  eyebrow, cheek, neck, throat, shoulder, hand / arm ხელი, finger, nail, elbow, back, chest, belly,
+  stomach (organ), leg / foot ფეხი, knee, skin, blood, bone; heart added (it was a shape card).
+- **👕 Clothes (29):** clothes, shirt, T-shirt, trousers, jeans, dress, skirt, jacket, coat, sweater,
+  shoes, boot, trainers, sock, underwear, hat, scarf, glove, belt, bag, glasses, umbrella, pocket,
+  button; small and big added.
+- **🌦 Weather and nature (37):** weather, forecast, sun, sunny, rain, rainy, snow, wind (id
+  `kari-wind`: კარი "door" has the id `kari`), cloud, cloudy, fog, thunderstorm, frost, degree, nature,
+  sky, moon, mountain, sea, lake, forest, tree, flower, grass, stone, earth; the four seasons, hot /
+  cold / warm, temperature, star and river added.
+- **💼 Work and study (35):** job სამსახური, profession, boss, co-worker, company, meeting, salary,
+  leave, day off, CV, job interview, email, teacher, pupil, lecturer, lesson, lecture, homework, exam,
+  studying, book, textbook, exercise book, pen, pencil; student, university, contract, computer and
+  the verbs "I work" / "I learn" added.
+- **🐾 Animals (29):** animal, dog, puppy, stray dog (with the Tbilisi ear-tag note, doubt), cat, kitten,
+  bird, horse, donkey, cow, sheep, pig, goat, rooster, mouse, rabbit, bear, wolf, fox, tiger, lion,
+  eagle, snake, bee, fly, mosquito, ant; chicken and fish added.
+- **📱 Phone and tech (26):** mobile, smartphone, charger, battery, Wi-Fi ვაიფაი (doubt: spelling),
+  password, SIM card, number, call, missed call, message, app, screen, laptop, code, video,
+  headphones, download, switching on / off; phone, computer, internet, photo and balance added.
+  Phrases (📱 Phone and messages, 13): the internet isn't working, the Wi-Fi password, do you have a
+  charger, can I charge my phone, my phone died (doubt: colloquial), what's your number, call me, text
+  me, I'll call you later, I can't hear you well, where to buy a SIM card, the code hasn't come, could
+  you take a photo of me.
+- Temperature ტემპერატურა is now also in Weather; its English name says both meanings.
 
 ### 🎭 Culture category
 Supra, tamada, toasts (გაუმარჯოს!), holidays (Giorgoba, Easter, New Year), saints, churches,

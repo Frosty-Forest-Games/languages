@@ -1,0 +1,529 @@
+[
+  {
+    "id": "aveji",
+    "text": "ავეჯი",
+    "en": "Furniture",
+    "ru": "Мебель",
+    "ipa": "/ɑvɛd͡ʒi/",
+    "soundEn": "AH-veh-jee",
+    "soundRu": "а́-вэ-джи",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/aveji.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "satsoli",
+    "text": "საწოლი",
+    "en": "Bed",
+    "ru": "Кровать",
+    "ipa": "/sɑt͡sʼɔli/",
+    "soundEn": "SAH-ts'oh-lee",
+    "soundRu": "са́-ц'о-ли",
+    "context": "От {{ძილი|дзи́-ли|сон}} — «сон»; ср. {{საძინებელი|са́-дзи-нэ-бэ-ли|спальня}} «спальня».",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/satsoli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "skami",
+    "text": "სკამი",
+    "en": "Chair",
+    "ru": "Стул",
+    "ipa": "/skʼɑmi/",
+    "soundEn": "SK'AH-mee",
+    "soundRu": "ск'а́-ми",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/skami.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "divani",
+    "text": "დივანი",
+    "en": "Sofa",
+    "ru": "Диван",
+    "ipa": "/divɑni/",
+    "soundEn": "DEE-vah-nee",
+    "soundRu": "ди́-ва-ни",
+    "categories": [
+      "home",
+      "international"
+    ],
+    "audio": "audio/ka/words/divani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "karada",
+    "text": "კარადა",
+    "en": "Wardrobe, cupboard",
+    "ru": "Шкаф",
+    "ipa": "/kʼɑrɑdɑ/",
+    "soundEn": "K'AH-rah-dah",
+    "soundRu": "к'а́-ра-да",
+    "context": "Шкаф для одежды — {{ტანსაცმლის კარადა|т'а́н-сац-млис к'а́-ра-да|платяной шкаф}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/karada.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "matsivari",
+    "text": "მაცივარი",
+    "en": "Fridge",
+    "ru": "Холодильник",
+    "ipa": "/mɑt͡sʰivɑri/",
+    "soundEn": "MAH-tsee-vah-ree",
+    "soundRu": "ма́-ци-ва-ри",
+    "context": "От {{ცივი|ци́-ви|холодный}} — «холодный».",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/matsivari.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kura",
+    "text": "ქურა",
+    "en": "Stove, cooker",
+    "ru": "Плита",
+    "ipa": "/kʰurɑ/",
+    "soundEn": "KOO-rah",
+    "soundRu": "ку́-ра",
+    "context": "Газовая плита — {{გაზქურა|га́з-ку-ра|газовая плита}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/kura.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ghumeli",
+    "text": "ღუმელი",
+    "en": "Oven; stove (for heating)",
+    "ru": "Духовка; печь",
+    "ipa": "/ɣumɛli/",
+    "soundEn": "GHOO-meh-lee",
+    "soundRu": "гху́-мэ-ли",
+    "context": "Микроволновка — {{მიკროტალღური ღუმელი|ми́к'-ро-т'ал-гху-ри гху́-мэ-ли|микроволновая печь}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/ghumeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saretskhi-mankana",
+    "text": "სარეცხი მანქანა",
+    "en": "Washing machine",
+    "ru": "Стиральная машина",
+    "ipa": "/sɑrɛt͡sʰχi mɑnkʰɑnɑ/",
+    "soundEn": "SAH-rehts-khee MAHN-kah-nah",
+    "soundRu": "са́-рэц-хи ма́н-ка-на",
+    "context": "{{რეცხვა|рэ́ц-хва|стирка, мытьё}} — «стирка» + {{მანქანა|ма́н-ка-на|машина}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/saretskhi-mankana.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "churcheli",
+    "text": "ჭურჭელი",
+    "en": "Dishes",
+    "ru": "Посуда",
+    "ipa": "/t͡ʃʼurt͡ʃʼɛli/",
+    "soundEn": "CH'OOR-ch'eh-lee",
+    "soundRu": "ч'у́р-ч'э-ли",
+    "context": "«Мыть посуду» — {{ჭურჭლის რეცხვა|ч'у́р-ч'лис рэ́ц-хва|мытьё посуды}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/churcheli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pinjani",
+    "text": "ფინჯანი",
+    "en": "Cup (for tea, coffee)",
+    "ru": "Чашка",
+    "ipa": "/pʰind͡ʒɑni/",
+    "soundEn": "PEEN-jah-nee",
+    "soundRu": "пи́н-джа-ни",
+    "context": "Стакан — {{ჭიქა|ч'и́-ка|стакан}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/pinjani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tepshi",
+    "text": "თეფში",
+    "en": "Plate",
+    "ru": "Тарелка",
+    "ipa": "/tʰɛpʰʃi/",
+    "soundEn": "TEHP-shee",
+    "soundRu": "тэ́п-ши",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/tepshi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kovzi",
+    "text": "კოვზი",
+    "en": "Spoon",
+    "ru": "Ложка",
+    "ipa": "/kʼɔvzi/",
+    "soundEn": "K'OHV-zee",
+    "soundRu": "к'о́в-зи",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/kovzi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "changali",
+    "text": "ჩანგალი",
+    "en": "Fork",
+    "ru": "Вилка",
+    "ipa": "/t͡ʃʰɑnɡɑli/",
+    "soundEn": "CHAHN-gah-lee",
+    "soundRu": "ча́н-га-ли",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/changali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dana",
+    "text": "დანა",
+    "en": "Knife",
+    "ru": "Нож",
+    "ipa": "/dɑnɑ/",
+    "soundEn": "DAH-nah",
+    "soundRu": "да́-на",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/dana.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tapa",
+    "text": "ტაფა",
+    "en": "Frying pan",
+    "ru": "Сковорода",
+    "ipa": "/tʼɑpʰɑ/",
+    "soundEn": "T'AH-pah",
+    "soundRu": "т'а́-па",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/tapa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kvabi",
+    "text": "ქვაბი",
+    "en": "Pot, saucepan",
+    "ru": "Кастрюля",
+    "ipa": "/kʰvɑbi/",
+    "soundEn": "KVAH-bee",
+    "soundRu": "ква́-би",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/kvabi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pirsakhotsi",
+    "text": "პირსახოცი",
+    "en": "Towel",
+    "ru": "Полотенце",
+    "ipa": "/pʼirsɑχɔt͡sʰi/",
+    "soundEn": "P'EER-sah-khoh-tsee",
+    "soundRu": "п'и́р-са-хо-ци",
+    "context": "Дословно «для лица»: {{პირი|п'и́-ри|лицо, рот}}. Салфетка — {{ხელსახოცი|хэ́л-са-хо-ци|салфетка}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/pirsakhotsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saponi",
+    "text": "საპონი",
+    "en": "Soap",
+    "ru": "Мыло",
+    "ipa": "/sɑpʼɔni/",
+    "soundEn": "SAH-p'oh-nee",
+    "soundRu": "са́-п'о-ни",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/saponi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shampuni",
+    "text": "შამპუნი",
+    "en": "Shampoo",
+    "ru": "Шампунь",
+    "ipa": "/ʃɑmpʼuni/",
+    "soundEn": "SHAHM-p'oo-nee",
+    "soundRu": "ша́м-п'у-ни",
+    "categories": [
+      "home",
+      "international"
+    ],
+    "audio": "audio/ka/words/shampuni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tualetis-kaghaldi",
+    "text": "ტუალეტის ქაღალდი",
+    "en": "Toilet paper",
+    "ru": "Туалетная бумага",
+    "ipa": "/tʼuɑlɛtʼis kʰɑɣɑldi/",
+    "soundEn": "T'OO-ah-leh-t'ees KAH-ghahl-dee",
+    "soundRu": "т'у́-а-лэ-т'ис ка́-гхал-ди",
+    "context": "{{ქაღალდი|ка́-гхал-ди|бумага}} — «бумага».",
+    "categories": [
+      "home",
+      "supermarket"
+    ],
+    "audio": "audio/ka/words/tualetis-kaghaldi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "natura",
+    "text": "ნათურა",
+    "en": "Light bulb",
+    "ru": "Лампочка",
+    "ipa": "/nɑtʰurɑ/",
+    "soundEn": "NAH-too-rah",
+    "soundRu": "на́-ту-ра",
+    "context": "От {{ნათება|на́-тэ-ба|сияние}} — «светить».",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/natura.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "lampa",
+    "text": "ლამპა",
+    "en": "Lamp",
+    "ru": "Лампа",
+    "ipa": "/lɑmpʼɑ/",
+    "soundEn": "LAHM-p'ah",
+    "soundRu": "ла́м-п'а",
+    "categories": [
+      "home",
+      "international"
+    ],
+    "audio": "audio/ka/words/lampa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rozeti",
+    "text": "როზეტი",
+    "en": "Socket (power point)",
+    "ru": "Розетка",
+    "ipa": "/rɔzɛtʼi/",
+    "soundEn": "ROH-zeh-t'ee",
+    "soundRu": "ро́-зэ-т'и",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/rozeti.mp3",
+    "verified": false,
+    "doubt": "Разговорное слово; проверить, нет ли более принятого в быту. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "nagvis-quti",
+    "text": "ნაგვის ყუთი",
+    "en": "Rubbish bin",
+    "ru": "Мусорное ведро",
+    "ipa": "/nɑɡvis qʼutʰi/",
+    "soundEn": "NAHG-vees Q'OO-tee",
+    "soundRu": "на́г-вис къу́-ти",
+    "context": "{{ნაგავი|на́-га-ви|мусор}} + {{ყუთი|къу́-ти|ящик, коробка}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/nagvis-quti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sarke",
+    "text": "სარკე",
+    "en": "Mirror",
+    "ru": "Зеркало",
+    "ipa": "/sɑrkʼɛ/",
+    "soundEn": "SAHR-k'eh",
+    "soundRu": "са́р-к'э",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/sarke.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "balishi",
+    "text": "ბალიში",
+    "en": "Pillow",
+    "ru": "Подушка",
+    "ipa": "/bɑliʃi/",
+    "soundEn": "BAH-lee-shee",
+    "soundRu": "ба́-ли-ши",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/balishi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sabani",
+    "text": "საბანი",
+    "en": "Blanket, duvet",
+    "ru": "Одеяло",
+    "ipa": "/sɑbɑni/",
+    "soundEn": "SAH-bah-nee",
+    "soundRu": "са́-ба-ни",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/sabani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khalicha",
+    "text": "ხალიჩა",
+    "en": "Carpet, rug",
+    "ru": "Ковёр",
+    "ipa": "/χɑlit͡ʃʰɑ/",
+    "soundEn": "KHAH-lee-chah",
+    "soundRu": "ха́-ли-ча",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/khalicha.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "parda",
+    "text": "ფარდა",
+    "en": "Curtain",
+    "ru": "Штора",
+    "ipa": "/pʰɑrdɑ/",
+    "soundEn": "PAHR-dah",
+    "soundRu": "па́р-да",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/parda.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mtversasruti",
+    "text": "მტვერსასრუტი",
+    "en": "Vacuum cleaner",
+    "ru": "Пылесос",
+    "ipa": "/mtʼvɛrsɑsrutʼi/",
+    "soundEn": "MT'VEHR-sahs-roo-t'ee",
+    "soundRu": "мт'вэ́р-сас-ру-т'и",
+    "context": "{{მტვერი|мт'вэ́-ри|пыль}} — «пыль».",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/mtversasruti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "uto",
+    "text": "უთო",
+    "en": "Iron (for clothes)",
+    "ru": "Утюг",
+    "ipa": "/utʰɔ/",
+    "soundEn": "OO-toh",
+    "soundRu": "у́-то",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/uto.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shkhapi",
+    "text": "შხაპი",
+    "en": "Shower",
+    "ru": "Душ",
+    "ipa": "/ʃχɑpʼi/",
+    "soundEn": "SHKHAH-p'ee",
+    "soundRu": "шха́-п'и",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/shkhapi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "onkani",
+    "text": "ონკანი",
+    "en": "Tap, faucet",
+    "ru": "Кран",
+    "ipa": "/ɔnkʼɑni/",
+    "soundEn": "OHN-k'ah-nee",
+    "soundRu": "о́н-к'а-ни",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/ka/words/onkani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

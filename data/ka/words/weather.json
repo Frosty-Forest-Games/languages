@@ -1,0 +1,401 @@
+[
+  {
+    "id": "amindi",
+    "text": "ამინდი",
+    "en": "Weather",
+    "ru": "Погода",
+    "ipa": "/ɑmindi/",
+    "soundEn": "AH-meen-dee",
+    "soundRu": "а́-мин-ди",
+    "context": "{{რა ამინდია?|ра а́-мин-ди-а?|какая погода?}} — «какая погода?»",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/amindi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "amindis-prognozi",
+    "text": "ამინდის პროგნოზი",
+    "en": "Weather forecast",
+    "ru": "Прогноз погоды",
+    "ipa": "/ɑmindis pʼrɔɡnɔzi/",
+    "soundEn": "AH-meen-dees P'ROHG-noh-zee",
+    "soundRu": "а́-мин-дис п'ро́г-но-зи",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/amindis-prognozi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mze",
+    "text": "მზე",
+    "en": "Sun",
+    "ru": "Солнце",
+    "ipa": "/mzɛ/",
+    "soundEn": "mzeh",
+    "soundRu": "мзэ",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/mze.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mziani",
+    "text": "მზიანი",
+    "en": "Sunny",
+    "ru": "Солнечный",
+    "ipa": "/mziɑni/",
+    "soundEn": "MZEE-ah-nee",
+    "soundRu": "мзи́-а-ни",
+    "context": "Окончание {{-იანი|-и-а-ни|с чем-то}} значит «с чем-то»: «с солнцем».",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/mziani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsvima",
+    "text": "წვიმა",
+    "en": "Rain",
+    "ru": "Дождь",
+    "ipa": "/t͡sʼvimɑ/",
+    "soundEn": "TS'VEE-mah",
+    "soundRu": "ц'ви́-ма",
+    "context": "«Идёт дождь» — одно слово {{წვიმს|ц'вимс|идёт дождь}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/tsvima.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsvimiani",
+    "text": "წვიმიანი",
+    "en": "Rainy",
+    "ru": "Дождливый",
+    "ipa": "/t͡sʼvimiɑni/",
+    "soundEn": "TS'VEE-mee-ah-nee",
+    "soundRu": "ц'ви́-ми-а-ни",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/tsvimiani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tovli",
+    "text": "თოვლი",
+    "en": "Snow",
+    "ru": "Снег",
+    "ipa": "/tʰɔvli/",
+    "soundEn": "TOHV-lee",
+    "soundRu": "то́в-ли",
+    "context": "«Идёт снег» — {{თოვს|товс|идёт снег}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/tovli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kari-wind",
+    "text": "ქარი",
+    "en": "Wind",
+    "ru": "Ветер",
+    "ipa": "/kʰɑri/",
+    "soundEn": "KAH-ree",
+    "soundRu": "ка́-ри",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/kari-wind.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ghrubeli",
+    "text": "ღრუბელი",
+    "en": "Cloud",
+    "ru": "Облако, туча",
+    "ipa": "/ɣrubɛli/",
+    "soundEn": "GHROO-beh-lee",
+    "soundRu": "гхру́-бэ-ли",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/ghrubeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ghrubliani",
+    "text": "ღრუბლიანი",
+    "en": "Cloudy",
+    "ru": "Облачно",
+    "ipa": "/ɣrubliɑni/",
+    "soundEn": "GHROOB-lee-ah-nee",
+    "soundRu": "гхру́б-ли-а-ни",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/ghrubliani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "nisli",
+    "text": "ნისლი",
+    "en": "Fog",
+    "ru": "Туман",
+    "ipa": "/nisli/",
+    "soundEn": "NEES-lee",
+    "soundRu": "ни́с-ли",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/nisli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "cheka-kukhili",
+    "text": "ჭექა-ქუხილი",
+    "en": "Thunderstorm",
+    "ru": "Гроза",
+    "ipa": "/t͡ʃʼɛkʰɑ-kʰuχili/",
+    "soundEn": "CH'EH-kah-KOO-khee-lee",
+    "soundRu": "ч'э́-ка-ку́-хи-ли",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/cheka-kukhili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "qinva",
+    "text": "ყინვა",
+    "en": "Frost",
+    "ru": "Мороз",
+    "ipa": "/qʼinvɑ/",
+    "soundEn": "Q'EEN-vah",
+    "soundRu": "къи́н-ва",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/qinva.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gradusi",
+    "text": "გრადუსი",
+    "en": "Degree",
+    "ru": "Градус",
+    "ipa": "/ɡrɑdusi/",
+    "soundEn": "GRAH-doo-see",
+    "soundRu": "гра́-ду-си",
+    "context": "«Двадцать градусов» — {{ოცი გრადუსი|о́-ци гра́-ду-си|двадцать градусов}}.",
+    "categories": [
+      "weather",
+      "international"
+    ],
+    "audio": "audio/ka/words/gradusi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "buneba",
+    "text": "ბუნება",
+    "en": "Nature",
+    "ru": "Природа",
+    "ipa": "/bunɛbɑ/",
+    "soundEn": "BOO-neh-bah",
+    "soundRu": "бу́-нэ-ба",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/buneba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsa",
+    "text": "ცა",
+    "en": "Sky",
+    "ru": "Небо",
+    "ipa": "/t͡sʰɑ/",
+    "soundEn": "tsah",
+    "soundRu": "ца",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/tsa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mtvare",
+    "text": "მთვარე",
+    "en": "Moon",
+    "ru": "Луна",
+    "ipa": "/mtʰvɑrɛ/",
+    "soundEn": "MTVAH-reh",
+    "soundRu": "мтва́-рэ",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/mtvare.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mta",
+    "text": "მთა",
+    "en": "Mountain",
+    "ru": "Гора",
+    "ipa": "/mtʰɑ/",
+    "soundEn": "mtah",
+    "soundRu": "мта",
+    "context": "Горы — {{მთები|мтэ́-би|горы}}. Кавказ — {{კავკასიონი|к'а́в-к'а-си-о-ни|Кавказский хребет}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/mta.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "zghva",
+    "text": "ზღვა",
+    "en": "Sea",
+    "ru": "Море",
+    "ipa": "/zɣvɑ/",
+    "soundEn": "zghvah",
+    "soundRu": "згхва",
+    "context": "Чёрное море — {{შავი ზღვა|ша́-ви згхва|Чёрное море}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/zghva.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tba",
+    "text": "ტბა",
+    "en": "Lake",
+    "ru": "Озеро",
+    "ipa": "/tʼbɑ/",
+    "soundEn": "t'bah",
+    "soundRu": "т'ба",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/tba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tqe",
+    "text": "ტყე",
+    "en": "Forest",
+    "ru": "Лес",
+    "ipa": "/tʼqʼɛ/",
+    "soundEn": "t'q'eh",
+    "soundRu": "т'къэ",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/tqe.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khe",
+    "text": "ხე",
+    "en": "Tree",
+    "ru": "Дерево",
+    "ipa": "/χɛ/",
+    "soundEn": "kheh",
+    "soundRu": "хэ",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/khe.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "qvavili",
+    "text": "ყვავილი",
+    "en": "Flower",
+    "ru": "Цветок",
+    "ipa": "/qʼvɑvili/",
+    "soundEn": "Q'VAH-vee-lee",
+    "soundRu": "къва́-ви-ли",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/qvavili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "balakhi",
+    "text": "ბალახი",
+    "en": "Grass",
+    "ru": "Трава",
+    "ipa": "/bɑlɑχi/",
+    "soundEn": "BAH-lah-khee",
+    "soundRu": "ба́-ла-хи",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/balakhi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kva",
+    "text": "ქვა",
+    "en": "Stone",
+    "ru": "Камень",
+    "ipa": "/kʰvɑ/",
+    "soundEn": "kvah",
+    "soundRu": "ква",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/kva.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mitsa",
+    "text": "მიწა",
+    "en": "Earth, soil, ground",
+    "ru": "Земля (почва)",
+    "ipa": "/mit͡sʼɑ/",
+    "soundEn": "MEE-ts'ah",
+    "soundRu": "ми́-ц'а",
+    "context": "Планета Земля — {{დედამიწა|дэ́-да-ми-ц'а|Земля}}, дословно «мать-земля».",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/ka/words/mitsa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

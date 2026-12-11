@@ -124,7 +124,8 @@
     "soundRu": "к'о́м-п'и-у-т'э-ри",
     "categories": [
       "international",
-      "tech"
+      "tech",
+      "work"
     ],
     "audio": "audio/ka/words/kompiuteri.mp3",
     "verified": false,
@@ -140,7 +141,8 @@
     "soundRu": "по́-т'о",
     "context": "Полное слово — {{ფოტოსურათი|по́-т'о-су-ра-ти|фотография}}.",
     "categories": [
-      "international"
+      "international",
+      "tech"
     ],
     "audio": "audio/ka/words/poto.mp3",
     "verified": false,
@@ -270,7 +272,8 @@
     "soundRu": "ст'у́-дэн-т'и",
     "categories": [
       "international",
-      "people"
+      "people",
+      "work"
     ],
     "audio": "audio/ka/words/studenti.mp3",
     "verified": false,
@@ -499,7 +502,8 @@
     "soundRu": "у́-ни-вэр-си-т'э-т'и",
     "categories": [
       "international",
-      "places"
+      "places",
+      "work"
     ],
     "audio": "audio/ka/words/universiteti.mp3",
     "verified": false,
@@ -571,7 +575,7 @@
   {
     "id": "temperatura",
     "text": "ტემპერატურა",
-    "en": "Temperature (fever)",
+    "en": "Temperature (weather; fever)",
     "ru": "Температура",
     "ipa": "/tʼɛmpʼɛrɑtʼurɑ/",
     "soundEn": "T'EHM-p'eh-rah-t'oo-rah",
@@ -579,7 +583,8 @@
     "context": "Как и по-русски: и погода, и «у меня температура».",
     "categories": [
       "international",
-      "health"
+      "health",
+      "weather"
     ],
     "audio": "audio/ka/words/temperatura.mp3",
     "verified": false,

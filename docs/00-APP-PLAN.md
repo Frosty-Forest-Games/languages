@@ -485,6 +485,9 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **🇬🇪 Bigger Georgian, Session 6 (Dec 2026):** the existing categories filled: Shopping (34),
   Transport (36), City (39), Places (36), Health (26), People (28), Feelings (18), Emergencies (14),
   Culture (39), 39 phrases; a category deck now starts with its own cards (§14).
+- [x] **🇬🇪 Bigger Georgian, Session 7 (Dec 2026):** the greyed-out categories filled: Home and
+  household (47), Body (30), Clothes (29), Weather and nature (37), Work and study (35), Animals (29),
+  Phone and tech (26), 13 📱 Phone and messages phrases. No Georgian category is greyed out any more.
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
