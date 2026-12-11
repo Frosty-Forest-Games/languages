@@ -1,0 +1,473 @@
+[
+  {
+    "id": "supermarket",
+    "concept": "supermarket",
+    "text": "supermarket",
+    "gender": "m",
+    "en": "Supermarket",
+    "ru": "Супермаркет",
+    "ipa": "/supɛrˈmarkɛt/",
+    "soundEn": "soo-per-MAHR-ket",
+    "soundRu": "су-пэр-ма́р-кэт",
+    "context": "Большие сети: {{Biedronka|бье-дро́н-ка|«Божья коровка»}}, {{Lidl|лидл|Лидл}}. Маленький магазин у дома — {{Żabka|жа́п-ка|«Лягушка»}}, открыт допоздна.",
+    "categories": [
+      "supermarket",
+      "international"
+    ],
+    "audio": "audio/pl/words/supermarket.mp3",
+    "verified": false
+  },
+  {
+    "id": "kasa-samoobslugowa",
+    "text": "kasa samoobsługowa",
+    "gender": "f",
+    "en": "Self-checkout",
+    "ru": "Касса самообслуживания",
+    "ipa": "/ˈkasa samɔɔpswuˈɡɔva/",
+    "soundEn": "KAH-sah sah-moh-ohp-swoo-GOH-vah",
+    "soundRu": "ка́-са са-мо-оп-су̯у-го́-ва",
+    "context": "{{samoobsługowa|са-мо-оп-су̯у-го́-ва|самообслуживания}}: {{sam|сам|сам}} + {{obsługa|оп-су̯у́-га|обслуживание}}. Почти в каждом магазине, меню можно переключить на английский.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/kasa-samoobslugowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "kefir",
+    "concept": "kefir",
+    "text": "kefir",
+    "gender": "m",
+    "en": "Kefir",
+    "ru": "Кефир",
+    "ipa": "/ˈkɛfir/",
+    "soundEn": "KEH-feer",
+    "soundRu": "кэ́-фир",
+    "context": "Обычный продукт в Польше, как и {{maślanka|ма-сьла́н-ка|пахта}}.",
+    "categories": [
+      "supermarket",
+      "food-drinks",
+      "international"
+    ],
+    "audio": "audio/pl/words/kefir.mp3",
+    "verified": false
+  },
+  {
+    "id": "maslanka",
+    "text": "maślanka",
+    "gender": "f",
+    "en": "Buttermilk",
+    "ru": "Пахта",
+    "ipa": "/maˈɕlanka/",
+    "soundEn": "mah-SHLAHN-kah",
+    "soundRu": "ма-сьла́н-ка",
+    "context": "Кисломолочный напиток, бывает с фруктами. От {{masło|ма́-су̯о|сливочное масло}}.",
+    "categories": [
+      "supermarket",
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/maslanka.mp3",
+    "verified": false
+  },
+  {
+    "id": "jogurt",
+    "text": "jogurt",
+    "gender": "m",
+    "en": "Yoghurt",
+    "ru": "Йогурт",
+    "ipa": "/ˈjɔɡurt/",
+    "soundEn": "YOH-goort",
+    "soundRu": "йо́-гурт",
+    "context": "{{jogurt naturalny|йо́-гурт на-ту-ра́л-ны|натуральный йогурт (без добавок)}}.",
+    "categories": [
+      "supermarket",
+      "food-basics",
+      "international"
+    ],
+    "audio": "audio/pl/words/jogurt.mp3",
+    "verified": false
+  },
+  {
+    "id": "kasza-gryczana",
+    "concept": "buckwheat",
+    "text": "kasza gryczana",
+    "gender": "f",
+    "en": "Buckwheat",
+    "ru": "Гречка",
+    "ipa": "/ˈkaʂa ɡrɨˈt͡ʂana/",
+    "soundEn": "KAH-shah grih-CHAH-nah",
+    "soundRu": "ка́-ша гры-ча́-на",
+    "context": "{{kasza|ка́-ша|крупа, каша}} — любая крупа: {{kasza jaglana|ка́-ша я-гла́-на|пшено}}, {{kasza manna|ка́-ша ма́н-на|манка}}. Гречка бывает обжаренная и светлая — {{niepalona|нье-па-ло́-на|необжаренная}}.",
+    "categories": [
+      "supermarket",
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/kasza-gryczana.mp3",
+    "verified": false
+  },
+  {
+    "id": "pieczywo",
+    "text": "pieczywo",
+    "gender": "n",
+    "en": "Bread and rolls (shop section)",
+    "ru": "Хлеб, выпечка (отдел)",
+    "ipa": "/pjɛˈt͡ʂɨvɔ/",
+    "soundEn": "pyeh-CHIH-voh",
+    "soundRu": "пье-чы́-во",
+    "context": "Табличка над хлебным отделом. Один хлеб — {{chleb|хлеп|хлеб}}, булочка — {{bułka|бу́у̯-ка|булка}}.",
+    "categories": [
+      "supermarket",
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/pieczywo.mp3",
+    "verified": false
+  },
+  {
+    "id": "nabial",
+    "text": "nabiał",
+    "gender": "m",
+    "en": "Dairy (shop section)",
+    "ru": "Молочные продукты (отдел)",
+    "ipa": "/ˈnabjaw/",
+    "soundEn": "NAH-byahw",
+    "soundRu": "на́-бьяу̯",
+    "context": "Табличка над отделом: молоко, сыр, йогурты, яйца.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/nabial.mp3",
+    "verified": false
+  },
+  {
+    "id": "wedliny",
+    "text": "wędliny",
+    "en": "Cold meats (shop section)",
+    "ru": "Колбасы и мясная нарезка",
+    "ipa": "/vɛnˈdlinɨ/",
+    "soundEn": "ven-DLEE-nih",
+    "soundRu": "вэн-дли́-ны",
+    "context": "Слово во множественном числе. На развес: {{dwadzieścia deko szynki|два-дже́сь-ча дэ́-ко шы́н-ки|двести грамм ветчины}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/wedliny.mp3",
+    "verified": false
+  },
+  {
+    "id": "mrozonki",
+    "text": "mrożonki",
+    "en": "Frozen food",
+    "ru": "Замороженные продукты",
+    "ipa": "/mrɔˈʐɔnki/",
+    "soundEn": "mroh-ZHOHN-kee",
+    "soundRu": "мро-жо́н-ки",
+    "context": "Слово во множественном числе. От {{mróz|мрус|мороз}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/mrozonki.mp3",
+    "verified": false
+  },
+  {
+    "id": "najlepiej-spozyc-przed",
+    "concept": "best-before",
+    "text": "najlepiej spożyć przed",
+    "en": "Best before",
+    "ru": "Лучше всего употребить до",
+    "ipa": "/najˈlɛpjɛj ˈspɔʐɨt͡ɕ pʂɛt/",
+    "soundEn": "nai-LEH-pyey SPOH-zhich pshet",
+    "soundRu": "най-ле́-пьей спо́-жычь пшэт",
+    "context": "Мягкий срок: после этой даты продукт ещё можно есть. Строгий срок — {{należy spożyć do|на-ле́-жы спо́-жычь до|употребить до}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/najlepiej-spozyc-przed.mp3",
+    "verified": false
+  },
+  {
+    "id": "nalezy-spozyc-do",
+    "text": "należy spożyć do",
+    "en": "Use by",
+    "ru": "Употребить до (строгий срок)",
+    "ipa": "/naˈlɛʐɨ ˈspɔʐɨt͡ɕ dɔ/",
+    "soundEn": "nah-LEH-zhih SPOH-zhich doh",
+    "soundRu": "на-ле́-жы спо́-жычь до",
+    "context": "На мясе, молоке и других скоропортящихся продуктах. После этой даты есть нельзя.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/nalezy-spozyc-do.mp3",
+    "verified": false
+  },
+  {
+    "id": "data-produkcji",
+    "concept": "produced-on",
+    "text": "data produkcji",
+    "gender": "f",
+    "en": "Production date",
+    "ru": "Дата изготовления",
+    "ipa": "/ˈdata prɔˈdukt͡sji/",
+    "soundEn": "DAH-tah proh-DOOK-tsyee",
+    "soundRu": "да́-та про-ду́к-цьи",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/data-produkcji.mp3",
+    "verified": false
+  },
+  {
+    "id": "sklad",
+    "concept": "ingredients",
+    "text": "skład",
+    "gender": "m",
+    "en": "Ingredients",
+    "ru": "Состав",
+    "ipa": "/skwat/",
+    "soundEn": "skwaht",
+    "soundRu": "ску̯ат",
+    "context": "На этикетке: {{Skład:|ску̯ат|состав:}} … Аллергены выделены жирным шрифтом.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/sklad.mp3",
+    "verified": false
+  },
+  {
+    "id": "waga",
+    "concept": "weight",
+    "text": "waga",
+    "gender": "f",
+    "en": "Weight; scales",
+    "ru": "Вес; весы",
+    "ipa": "/ˈvaɡa/",
+    "soundEn": "VAH-gah",
+    "soundRu": "ва́-га",
+    "context": "На упаковке — {{masa netto|ма́-са нэ́т-то|масса нетто}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/waga.mp3",
+    "verified": false
+  },
+  {
+    "id": "kilogram",
+    "concept": "kilogram",
+    "text": "kilogram",
+    "gender": "m",
+    "en": "Kilogram (kg)",
+    "ru": "Килограмм",
+    "ipa": "/kiˈlɔɡram/",
+    "soundEn": "kee-LOH-grahm",
+    "soundRu": "ки-ло́-грам",
+    "context": "В разговоре — {{kilo|ки́-ло|кило}}: {{kilo jabłek|ки́-ло я́-бу̯эк|кило яблок}}.",
+    "categories": [
+      "supermarket",
+      "international"
+    ],
+    "audio": "audio/pl/words/kilogram.mp3",
+    "verified": false
+  },
+  {
+    "id": "gram",
+    "concept": "gram",
+    "text": "gram",
+    "gender": "m",
+    "en": "Gram (g)",
+    "ru": "Грамм",
+    "ipa": "/ɡram/",
+    "soundEn": "grahm",
+    "soundRu": "грам",
+    "context": "У прилавка вес часто называют в {{deko|дэ́-ко|декаграммы, по десять грамм}}: {{dwadzieścia deko|два-дже́сь-ча дэ́-ко|двести грамм}}.",
+    "categories": [
+      "supermarket",
+      "international"
+    ],
+    "audio": "audio/pl/words/gram.mp3",
+    "verified": false
+  },
+  {
+    "id": "litr",
+    "concept": "litre",
+    "text": "litr",
+    "gender": "m",
+    "en": "Litre (l)",
+    "ru": "Литр",
+    "ipa": "/litr/",
+    "soundEn": "leetr",
+    "soundRu": "литр",
+    "context": "{{pół litra|пуу̯ ли́-тра|пол-литра}}.",
+    "categories": [
+      "supermarket",
+      "international"
+    ],
+    "audio": "audio/pl/words/litr.mp3",
+    "verified": false
+  },
+  {
+    "id": "tluszcz",
+    "concept": "fat-content",
+    "text": "tłuszcz",
+    "gender": "m",
+    "en": "Fat",
+    "ru": "Жир",
+    "ipa": "/twuʂt͡ʂ/",
+    "soundEn": "twooshch",
+    "soundRu": "ту̯ушч",
+    "context": "На молоке и сметане жирность пишут в процентах. Нежирный — {{odtłuszczony|от-ту̯уш-чо́-ны|обезжиренный}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/tluszcz.mp3",
+    "verified": false
+  },
+  {
+    "id": "naturalny",
+    "concept": "natural",
+    "text": "naturalny",
+    "en": "Natural",
+    "ru": "Натуральный",
+    "ipa": "/natuˈralnɨ/",
+    "soundEn": "nah-too-RAHL-nih",
+    "soundRu": "на-ту-ра́л-ны",
+    "context": "{{jogurt naturalny|йо́-гурт на-ту-ра́л-ны|натуральный йогурт (без добавок)}}.",
+    "categories": [
+      "supermarket",
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/naturalny.mp3",
+    "verified": false
+  },
+  {
+    "id": "bez-glutenu",
+    "concept": "gluten-free",
+    "text": "bez glutenu",
+    "en": "Gluten-free",
+    "ru": "Без глютена",
+    "ipa": "/bɛz ɡluˈtɛnu/",
+    "soundEn": "bez gloo-TEH-noo",
+    "soundRu": "бэз глу-тэ́-ну",
+    "context": "{{bez|бэс|без}} + родительный падеж. Также {{bezglutenowy|бэз-глу-тэ-но́-вы|безглютеновый}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/bez-glutenu.mp3",
+    "verified": false
+  },
+  {
+    "id": "bez-cukru",
+    "concept": "sugar-free",
+    "text": "bez cukru",
+    "en": "Sugar-free",
+    "ru": "Без сахара",
+    "ipa": "/bɛs ˈt͡sukru/",
+    "soundEn": "bes TSOO-kroo",
+    "soundRu": "бэс цу́-кру",
+    "context": "Также {{bez dodatku cukru|бэс до-да́т-ку цу́-кру|без добавления сахара}}.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/bez-cukru.mp3",
+    "verified": false
+  },
+  {
+    "id": "reklamowka",
+    "concept": "bag-plastic-park",
+    "text": "reklamówka",
+    "gender": "f",
+    "en": "Plastic bag",
+    "ru": "Пластиковый пакет",
+    "ipa": "/rɛklaˈmufka/",
+    "soundEn": "reh-klah-MOOF-kah",
+    "soundRu": "рэ-кла-му́ф-ка",
+    "context": "Пакеты на кассе платные. Кассир может спросить: {{Reklamówkę?|рэ-кла-му́ф-кэ|пакет?}}",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/reklamowka.mp3",
+    "verified": false
+  },
+  {
+    "id": "koszyk",
+    "concept": "basket",
+    "text": "koszyk",
+    "gender": "m",
+    "en": "Basket",
+    "ru": "Корзина",
+    "ipa": "/ˈkɔʂɨk/",
+    "soundEn": "KOH-shik",
+    "soundRu": "ко́-шык",
+    "context": "Также корзина в интернет-магазине.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/koszyk.mp3",
+    "verified": false
+  },
+  {
+    "id": "wozek",
+    "concept": "shopping-trolley",
+    "text": "wózek",
+    "gender": "m",
+    "en": "Shopping trolley",
+    "ru": "Тележка",
+    "ipa": "/ˈvuzɛk/",
+    "soundEn": "VOO-zek",
+    "soundRu": "ву́-зэк",
+    "context": "Тележку обычно берут за монету или жетон. Ещё значит «детская коляска».",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/wozek.mp3",
+    "verified": false
+  },
+  {
+    "id": "karta-lojalnosciowa",
+    "concept": "loyalty-card",
+    "text": "karta lojalnościowa",
+    "gender": "f",
+    "en": "Loyalty card",
+    "ru": "Бонусная карта",
+    "ipa": "/ˈkarta lɔjalnɔɕˈt͡ɕɔva/",
+    "soundEn": "KAHR-tah loh-yahl-nohsh-CHOH-vah",
+    "soundRu": "ка́р-та ло-ял-нось-чо́-ва",
+    "context": "Сейчас это чаще приложение магазина в телефоне.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/karta-lojalnosciowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "sztuka",
+    "text": "sztuka",
+    "gender": "f",
+    "en": "Piece (pcs)",
+    "ru": "Штука",
+    "ipa": "/ˈʂtuka/",
+    "soundEn": "SHTOO-kah",
+    "soundRu": "шту́-ка",
+    "context": "На ценниках сокращённо {{szt.|шту́-ка|штука}}: {{cena za sztukę|цэ́-на за шту́-кэ|цена за штуку}}. Ещё значит «искусство».",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/sztuka.mp3",
+    "verified": false
+  },
+  {
+    "id": "kaucja",
+    "text": "kaucja",
+    "gender": "f",
+    "en": "Deposit (on bottles and cans)",
+    "ru": "Залог (за бутылку, банку)",
+    "ipa": "/ˈkawt͡sja/",
+    "soundEn": "KAHW-tsyah",
+    "soundRu": "ка́у̯-цья",
+    "context": "С октября 2025 года на многие бутылки и банки берут залог; его возвращают, когда сдаёте тару в автомат в магазине.",
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/kaucja.mp3",
+    "verified": false,
+    "doubt": "Система залога введена 1 октября 2025 года; проверить, как она выглядит в магазинах сейчас."
+  }
+]

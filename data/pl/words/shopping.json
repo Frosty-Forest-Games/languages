@@ -1,0 +1,174 @@
+[
+  {
+    "id": "galeria-handlowa",
+    "concept": "shopping-mall",
+    "text": "galeria handlowa",
+    "gender": "f",
+    "en": "Shopping mall",
+    "ru": "Торговый центр",
+    "ipa": "/ɡaˈlɛrja xanˈdlɔva/",
+    "soundEn": "gah-LEH-ryah khahn-DLOH-vah",
+    "soundRu": "га-ле́-рья хан-дло́-ва",
+    "context": "Торговые центры в Польше часто называются просто {{galeria|га-ле́-рья|галерея}}. Также {{centrum handlowe|цэ́н-трум хан-дло́-вэ|торговый центр}}.",
+    "categories": [
+      "shopping",
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/galeria-handlowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "rozmiar",
+    "concept": "size",
+    "text": "rozmiar",
+    "gender": "m",
+    "en": "Size",
+    "ru": "Размер",
+    "ipa": "/ˈrɔzmjar/",
+    "soundEn": "ROHZ-myahr",
+    "soundRu": "ро́з-мьяр",
+    "context": "{{Jaki rozmiar?|я́-ки ро́з-мьяр|какой размер?}} {{Czy jest większy rozmiar?|чы ест вье́н-кшы ро́з-мьяр|есть размер побольше?}}",
+    "categories": [
+      "shopping",
+      "clothes"
+    ],
+    "audio": "audio/pl/words/rozmiar.mp3",
+    "verified": false
+  },
+  {
+    "id": "przymierzalnia",
+    "concept": "fitting-room",
+    "text": "przymierzalnia",
+    "gender": "f",
+    "en": "Fitting room",
+    "ru": "Примерочная",
+    "ipa": "/pʂɨmjɛˈʐalɲa/",
+    "soundEn": "pshih-myeh-ZHAHL-nyah",
+    "soundRu": "пшы-мье-жа́л-ня",
+    "context": "Примерить — {{przymierzyć|пшы-мье́-жычь|примерить}}.",
+    "categories": [
+      "shopping",
+      "clothes"
+    ],
+    "audio": "audio/pl/words/przymierzalnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "zwrot",
+    "concept": "return",
+    "text": "zwrot",
+    "gender": "m",
+    "en": "Return (of goods)",
+    "ru": "Возврат",
+    "ipa": "/zvrɔt/",
+    "soundEn": "zvroht",
+    "soundRu": "зврот",
+    "context": "{{zwrot pieniędzy|зврот пье-нье́н-дзы|возврат денег}}. Для возврата обычно нужен чек — {{paragon|па-ра́-гон|чек}}.",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/words/zwrot.mp3",
+    "verified": false
+  },
+  {
+    "id": "wymiana",
+    "concept": "exchange",
+    "text": "wymiana",
+    "gender": "f",
+    "en": "Exchange (of goods)",
+    "ru": "Обмен",
+    "ipa": "/vɨˈmjana/",
+    "soundEn": "vih-MYAH-nah",
+    "soundRu": "вы-мья́-на",
+    "context": "Также обмен валюты: {{wymiana walut|вы-мья́-на ва́-лут|обмен валют}} (в {{kantor|ка́н-тор|обменный пункт}}).",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/words/wymiana.mp3",
+    "verified": false
+  },
+  {
+    "id": "paragon",
+    "concept": "receipt",
+    "text": "paragon",
+    "gender": "m",
+    "en": "Receipt",
+    "ru": "Чек",
+    "ipa": "/paˈraɡɔn/",
+    "soundEn": "pah-RAH-gohn",
+    "soundRu": "па-ра́-гон",
+    "context": "Кассир часто спрашивает: {{Paragon czy faktura?|па-ра́-гон чы фак-ту́-ра|чек или счёт-фактура?}} Обычному покупателю нужен {{paragon|па-ра́-гон|чек}}. Ловушка: счёт в ресторане — {{rachunek|ра-ху́-нэк|счёт}}.",
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/paragon.mp3",
+    "verified": false
+  },
+  {
+    "id": "faktura",
+    "text": "faktura",
+    "gender": "f",
+    "en": "Invoice (for a company)",
+    "ru": "Счёт-фактура",
+    "ipa": "/fakˈtura/",
+    "soundEn": "fahk-TOO-rah",
+    "soundRu": "фак-ту́-ра",
+    "context": "Документ для фирм, с налоговым номером фирмы. Если она не нужна, отвечайте: {{Paragon, proszę|па-ра́-гон про́-шэ|чек, пожалуйста}}.",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/words/faktura.mp3",
+    "verified": false
+  },
+  {
+    "id": "torba",
+    "concept": "bag",
+    "text": "torba",
+    "gender": "f",
+    "en": "Bag",
+    "ru": "Сумка; пакет",
+    "ipa": "/ˈtɔrba/",
+    "soundEn": "TOHR-bah",
+    "soundRu": "то́р-ба",
+    "context": "Бумажный пакет — {{torba papierowa|то́р-ба па-пье-ро́-ва|бумажный пакет}}, пластиковый — {{reklamówka|рэ-кла-му́ф-ка|пластиковый пакет}}. В магазинах пакеты платные.",
+    "categories": [
+      "shopping",
+      "clothes"
+    ],
+    "audio": "audio/pl/words/torba.mp3",
+    "verified": false
+  },
+  {
+    "id": "reszta",
+    "text": "reszta",
+    "gender": "f",
+    "en": "Change (money back)",
+    "ru": "Сдача",
+    "ipa": "/ˈrɛʂta/",
+    "soundEn": "RESH-tah",
+    "soundRu": "рэ́ш-та",
+    "context": "Также «остаток». {{Reszty nie trzeba|рэ́ш-ты нье тшэ́-ба|сдачи не надо}}. Мелочь — {{drobne|дро́б-нэ|мелочь}}.",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/words/reszta.mp3",
+    "verified": false
+  },
+  {
+    "id": "znizka",
+    "text": "zniżka",
+    "gender": "f",
+    "en": "Discount",
+    "ru": "Скидка",
+    "ipa": "/ˈzɲiʂka/",
+    "soundEn": "ZNYEESH-kah",
+    "soundRu": "зни́ш-ка",
+    "context": "{{zniżka studencka|зни́ш-ка сту-дэ́н-цка|студенческая скидка}}. Ещё бывает {{rabat|ра́-бат|скидка (в магазине)}}. Распродажа — {{wyprzedaż|вы-пшэ́-даш|распродажа}}.",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/words/znizka.mp3",
+    "verified": false
+  }
+]

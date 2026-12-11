@@ -1,0 +1,411 @@
+[
+  {
+    "id": "przystawki",
+    "concept": "cold-dishes",
+    "text": "przystawki",
+    "en": "Starters (menu section)",
+    "ru": "Закуски (раздел меню)",
+    "ipa": "/pʂɨsˈtafki/",
+    "soundEn": "pshis-TAHF-kee",
+    "soundRu": "пшыс-та́ф-ки",
+    "context": "Одна закуска — {{przystawka|пшыс-та́ф-ка|закуска}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/pl/words/przystawki.mp3",
+    "verified": false
+  },
+  {
+    "id": "zupy",
+    "concept": "soups",
+    "text": "zupy",
+    "en": "Soups (menu section)",
+    "ru": "Супы (раздел меню)",
+    "ipa": "/ˈzupɨ/",
+    "soundEn": "ZOO-pih",
+    "soundRu": "зу́-пы",
+    "context": "Суп — {{zupa|зу́-па|суп}}. Часто к обеду: {{zupa dnia|зу́-па дня|суп дня}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/pl/words/zupy.mp3",
+    "verified": false
+  },
+  {
+    "id": "dania-glowne",
+    "concept": "hot-dishes",
+    "text": "dania główne",
+    "en": "Main courses (menu section)",
+    "ru": "Основные блюда (раздел меню)",
+    "ipa": "/ˈdaɲa ˈɡwuvnɛ/",
+    "soundEn": "DAH-nyah GWOOV-neh",
+    "soundRu": "да́-ня гу̯у́в-нэ",
+    "context": "Одно блюдо — {{danie|да́-нье|блюдо}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/pl/words/dania-glowne.mp3",
+    "verified": false
+  },
+  {
+    "id": "dodatki",
+    "concept": "side-dish",
+    "text": "dodatki",
+    "en": "Sides (menu section)",
+    "ru": "Гарниры (раздел меню)",
+    "ipa": "/dɔˈdatki/",
+    "soundEn": "doh-DAHT-kee",
+    "soundRu": "до-да́т-ки",
+    "context": "Гарнир часто заказывают отдельно: {{ziemniaki|зьем-ня́-ки|картошка}}, {{frytki|фры́т-ки|картофель фри}}, {{surówka|су-ру́ф-ка|салат из сырых овощей}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/pl/words/dodatki.mp3",
+    "verified": false
+  },
+  {
+    "id": "salatki",
+    "concept": "salads",
+    "text": "sałatki",
+    "en": "Salads (menu section)",
+    "ru": "Салаты (раздел меню)",
+    "ipa": "/saˈwatki/",
+    "soundEn": "sah-WAHT-kee",
+    "soundRu": "са-у̯а́т-ки",
+    "context": "Один салат — {{sałatka|са-у̯а́т-ка|салат (блюдо)}}. А {{sałata|са-у̯а́-та|салат-латук}} — это зелень.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/pl/words/salatki.mp3",
+    "verified": false
+  },
+  {
+    "id": "desery",
+    "concept": "desserts",
+    "text": "desery",
+    "en": "Desserts (menu section)",
+    "ru": "Десерты (раздел меню)",
+    "ipa": "/dɛˈsɛrɨ/",
+    "soundEn": "deh-SEH-rih",
+    "soundRu": "дэ-сэ́-ры",
+    "context": "Один десерт — {{deser|дэ́-сэр|десерт}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/pl/words/desery.mp3",
+    "verified": false
+  },
+  {
+    "id": "napoje",
+    "concept": "drinks",
+    "text": "napoje",
+    "en": "Drinks (menu section)",
+    "ru": "Напитки (раздел меню)",
+    "ipa": "/naˈpɔjɛ/",
+    "soundEn": "nah-POH-yeh",
+    "soundRu": "на-по́-е",
+    "context": "{{napoje gorące|на-по́-е го-ро́н-цэ|горячие напитки}}, {{napoje zimne|на-по́-е зи́м-нэ|холодные напитки}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/pl/words/napoje.mp3",
+    "verified": false
+  },
+  {
+    "id": "ciasta",
+    "concept": "baked-goods",
+    "text": "ciasta",
+    "en": "Cakes (menu section)",
+    "ru": "Пироги и торты (раздел меню)",
+    "ipa": "/ˈt͡ɕasta/",
+    "soundEn": "CHAHS-tah",
+    "soundRu": "ча́с-та",
+    "context": "В кафе: {{ciasto|ча́с-то|пирог, торт; тесто}}. Самые популярные — {{sernik|сэ́р-ник|творожный торт}} и {{szarlotka|шар-ло́т-ка|яблочный пирог}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/pl/words/ciasta.mp3",
+    "verified": false
+  },
+  {
+    "id": "danie-dnia",
+    "text": "danie dnia",
+    "gender": "n",
+    "en": "Dish of the day",
+    "ru": "Блюдо дня",
+    "ipa": "/ˈdaɲɛ dɲa/",
+    "soundEn": "DAH-nyeh dnyah",
+    "soundRu": "да́-нье дня",
+    "context": "Днём во многих кафе есть дешёвый обед: {{zestaw obiadowy|зэ́с-таф о-бья-до́-вы|комплексный обед}} — суп и второе.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/pl/words/danie-dnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "kebab",
+    "concept": "kebab",
+    "text": "kebab",
+    "gender": "m",
+    "en": "Kebab",
+    "ru": "Кебаб, шаурма",
+    "ipa": "/ˈkɛbap/",
+    "soundEn": "KEH-bahp",
+    "soundRu": "кэ́-бап",
+    "context": "Самая популярная уличная еда. Спросят соус: {{łagodny|у̯а-го́д-ны|мягкий}}, {{ostry|о́с-тры|острый}} или {{mieszany|мье-ша́-ны|смешанный}}.",
+    "categories": [
+      "restaurant-menu",
+      "international"
+    ],
+    "audio": "audio/pl/words/kebab.mp3",
+    "verified": false
+  },
+  {
+    "id": "zapiekanka",
+    "text": "zapiekanka",
+    "gender": "f",
+    "en": "Zapiekanka (open baguette)",
+    "ru": "Запеканка (запечённый багет)",
+    "ipa": "/zapjɛˈkanka/",
+    "soundEn": "zah-pyeh-KAHN-kah",
+    "soundRu": "за-пье-ка́н-ка",
+    "context": "Уличная еда: половина багета с грибами и сыром, запечённая, с кетчупом. Не путать с русской творожной запеканкой.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/zapiekanka.mp3",
+    "verified": false
+  },
+  {
+    "id": "pierogi-ruskie",
+    "text": "pierogi ruskie",
+    "en": "Pierogi ruskie (potato and cheese)",
+    "ru": "Вареники «руские» (картошка с творогом)",
+    "ipa": "/pjɛˈrɔɡi ˈruskjɛ/",
+    "soundEn": "pyeh-ROH-gee ROOS-kyeh",
+    "soundRu": "пье-ро́-ги ру́с-ке",
+    "context": "«Руские» значит «с Руси» (из Галиции), а не «русские». Начинка: картошка, творог и лук, без мяса. Русские — {{rosyjskie|ро-сы́й-ске|русские}}.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/pierogi-ruskie.mp3",
+    "verified": false
+  },
+  {
+    "id": "nalesniki",
+    "text": "naleśniki",
+    "en": "Pancakes (crêpes)",
+    "ru": "Блинчики",
+    "ipa": "/nalɛɕˈɲiki/",
+    "soundEn": "nah-lesh-NYEE-kee",
+    "soundRu": "на-лесь-ни́-ки",
+    "context": "{{naleśniki z serem|на-лесь-ни́-ки ссэ́-рэм|блинчики с творогом}}. Ловушка: {{ser|сэр|сыр; творог}} здесь — творог.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/nalesniki.mp3",
+    "verified": false
+  },
+  {
+    "id": "surowka",
+    "text": "surówka",
+    "gender": "f",
+    "en": "Raw vegetable salad (side)",
+    "ru": "Салат из сырых овощей (гарнир)",
+    "ipa": "/suˈrufka/",
+    "soundEn": "soo-ROOF-kah",
+    "soundRu": "су-ру́ф-ка",
+    "context": "Подают ко второму блюду: {{surówka z marchewki|су-ру́ф-ка змар-хэ́ф-ки|салат из моркови}}, {{surówka z kapusty|су-ру́ф-ка ска-пу́с-ты|салат из капусты}}.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/surowka.mp3",
+    "verified": false
+  },
+  {
+    "id": "mizeria",
+    "text": "mizeria",
+    "gender": "f",
+    "en": "Cucumber salad with sour cream",
+    "ru": "Огурцы со сметаной",
+    "ipa": "/miˈzɛrja/",
+    "soundEn": "mee-ZEH-ryah",
+    "soundRu": "ми-зэ́-рья",
+    "context": "Классический гарнир к {{schabowy|сха-бо́-вы|свиная отбивная}} летом.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/mizeria.mp3",
+    "verified": false
+  },
+  {
+    "id": "kotlet-mielony",
+    "text": "kotlet mielony",
+    "gender": "m",
+    "en": "Minced meat patty",
+    "ru": "Котлета",
+    "ipa": "/ˈkɔtlɛt mjɛˈlɔnɨ/",
+    "soundEn": "KOH-tlet myeh-LOH-nih",
+    "soundRu": "ко́-тлет мье-ло́-ны",
+    "context": "{{mielony|мье-ло́-ны|рубленый}}. Отбивная — {{kotlet schabowy|ко́-тлет сха-бо́-вы|свиная отбивная}}.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/kotlet-mielony.mp3",
+    "verified": false
+  },
+  {
+    "id": "pomidorowa",
+    "text": "pomidorowa",
+    "gender": "f",
+    "en": "Tomato soup",
+    "ru": "Томатный суп",
+    "ipa": "/pɔmidɔˈrɔva/",
+    "soundEn": "poh-mee-doh-ROH-vah",
+    "soundRu": "по-ми-до-ро́-ва",
+    "context": "Полностью {{zupa pomidorowa|зу́-па по-ми-до-ро́-ва|томатный суп}}; обычно с рисом или макаронами.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/pomidorowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "ogorkowa",
+    "text": "ogórkowa",
+    "gender": "f",
+    "en": "Pickled cucumber soup",
+    "ru": "Суп из солёных огурцов",
+    "ipa": "/ɔɡurˈkɔva/",
+    "soundEn": "oh-goor-KOH-vah",
+    "soundRu": "о-гур-ко́-ва",
+    "context": "Полностью {{zupa ogórkowa|зу́-па о-гур-ко́-ва|огуречный суп}}. Похож на рассольник.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/ogorkowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "flaki",
+    "text": "flaki",
+    "en": "Tripe soup",
+    "ru": "Фляки (суп из рубца)",
+    "ipa": "/ˈflaki/",
+    "soundEn": "FLAH-kee",
+    "soundRu": "фла́-ки",
+    "context": "Густой суп из говяжьего рубца с майораном. Слово во множественном числе.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/flaki.mp3",
+    "verified": false
+  },
+  {
+    "id": "golonka",
+    "text": "golonka",
+    "gender": "f",
+    "en": "Pork knuckle",
+    "ru": "Свиная рулька",
+    "ipa": "/ɡɔˈlɔnka/",
+    "soundEn": "goh-LOHN-kah",
+    "soundRu": "го-ло́н-ка",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/golonka.mp3",
+    "verified": false
+  },
+  {
+    "id": "kopytka",
+    "text": "kopytka",
+    "en": "Potato dumplings",
+    "ru": "Картофельные клёцки",
+    "ipa": "/kɔˈpɨtka/",
+    "soundEn": "koh-PIT-kah",
+    "soundRu": "ко-пы́т-ка",
+    "context": "Дословно «копытца» — по форме.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/kopytka.mp3",
+    "verified": false
+  },
+  {
+    "id": "frytki",
+    "text": "frytki",
+    "en": "Chips (French fries)",
+    "ru": "Картофель фри",
+    "ipa": "/ˈfrɨtki/",
+    "soundEn": "FRIT-kee",
+    "soundRu": "фры́т-ки",
+    "context": "Слово во множественном числе.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/frytki.mp3",
+    "verified": false
+  },
+  {
+    "id": "szarlotka",
+    "text": "szarlotka",
+    "gender": "f",
+    "en": "Apple pie",
+    "ru": "Яблочный пирог, шарлотка",
+    "ipa": "/ʂarˈlɔtka/",
+    "soundEn": "shahr-LOHT-kah",
+    "soundRu": "шар-ло́т-ка",
+    "context": "Польская шарлотка — песочное тесто с яблоками, часто с мороженым.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/szarlotka.mp3",
+    "verified": false
+  },
+  {
+    "id": "lody",
+    "text": "lody",
+    "en": "Ice cream",
+    "ru": "Мороженое",
+    "ipa": "/ˈlɔdɨ/",
+    "soundEn": "LOH-dih",
+    "soundRu": "ло́-ды",
+    "context": "Слово во множественном числе: {{lody waniliowe|ло́-ды ва-ни-льо́-вэ|ванильное мороженое}}. От {{lód|лут|лёд}}.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/lody.mp3",
+    "verified": false
+  },
+  {
+    "id": "gofry",
+    "text": "gofry",
+    "en": "Waffles",
+    "ru": "Вафли",
+    "ipa": "/ˈɡɔfrɨ/",
+    "soundEn": "GOH-frih",
+    "soundRu": "го́-фры",
+    "context": "Горячие вафли со сливками и фруктами, особенно на море.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/pl/words/gofry.mp3",
+    "verified": false
+  }
+]

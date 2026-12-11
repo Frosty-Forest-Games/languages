@@ -1,0 +1,384 @@
+[
+  {
+    "id": "restauracja",
+    "concept": "restaurant",
+    "text": "restauracja",
+    "gender": "f",
+    "en": "Restaurant",
+    "ru": "Ресторан",
+    "ipa": "/rɛstawˈrat͡sja/",
+    "soundEn": "res-tahw-RAH-tsyah",
+    "soundRu": "рэс-тау̯-ра́-цья",
+    "context": "{{w restauracji|врэс-та-у-ра́-цьи|в ресторане}}.",
+    "categories": [
+      "restaurant",
+      "international",
+      "places"
+    ],
+    "audio": "audio/pl/words/restauracja.mp3",
+    "verified": false
+  },
+  {
+    "id": "kawiarnia",
+    "concept": "cafe",
+    "text": "kawiarnia",
+    "gender": "f",
+    "en": "Café",
+    "ru": "Кафе",
+    "ipa": "/kaˈvjarɲa/",
+    "soundEn": "kah-VYAHR-nyah",
+    "soundRu": "ка-вья́р-ня",
+    "context": "От {{kawa|ка́-ва|кофе}}. Похоже на русское «кофейня».",
+    "categories": [
+      "restaurant",
+      "places",
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/kawiarnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "bar-mleczny",
+    "text": "bar mleczny",
+    "gender": "m",
+    "en": "Milk bar (cheap canteen)",
+    "ru": "Молочный бар (дешёвая столовая)",
+    "ipa": "/bar ˈmlɛt͡ʂnɨ/",
+    "soundEn": "bahr MLECH-nih",
+    "soundRu": "бар мле́ч-ны",
+    "context": "Дешёвая столовая с домашней польской едой: {{pierogi|пье-ро́-ги|пироги, вареники}}, супы, блины. Заказ и оплата у окошка, еду забирают сами.",
+    "categories": [
+      "restaurant",
+      "culture"
+    ],
+    "audio": "audio/pl/words/bar-mleczny.mp3",
+    "verified": false
+  },
+  {
+    "id": "menu",
+    "concept": "menu",
+    "text": "menu",
+    "gender": "n",
+    "en": "Menu",
+    "ru": "Меню",
+    "ipa": "/ˈmɛnu/",
+    "soundEn": "MEH-noo",
+    "soundRu": "мэ́-ну",
+    "context": "Не склоняется. Также {{karta|ка́р-та|меню, карта}}: {{Poproszę kartę|по-про́-шэ ка́р-тэ|меню, пожалуйста}}.",
+    "categories": [
+      "restaurant",
+      "international"
+    ],
+    "audio": "audio/pl/words/menu.mp3",
+    "verified": false
+  },
+  {
+    "id": "kelner",
+    "concept": "waiter",
+    "text": "kelner",
+    "gender": "m",
+    "en": "Waiter",
+    "ru": "Официант",
+    "ipa": "/ˈkɛlnɛr/",
+    "soundEn": "KEL-ner",
+    "soundRu": "кэ́л-нэр",
+    "context": "Официантка — {{kelnerka|кэл-нэ́р-ка|официантка}}. Подозвать: {{Przepraszam!|пшэ-пра́-шам|извините!}}",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/kelner.mp3",
+    "verified": false
+  },
+  {
+    "id": "stolik",
+    "concept": "table",
+    "text": "stolik",
+    "gender": "m",
+    "en": "Table (in a café)",
+    "ru": "Столик",
+    "ipa": "/ˈstɔlik/",
+    "soundEn": "STOH-leek",
+    "soundRu": "сто́-лик",
+    "context": "Стол дома — {{stół|стуу̯|стол}}. {{Stolik dla dwóch osób|сто́-лик дла двух о́-суп|столик на двоих}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/stolik.mp3",
+    "verified": false
+  },
+  {
+    "id": "rezerwacja",
+    "concept": "booking",
+    "text": "rezerwacja",
+    "gender": "f",
+    "en": "Booking",
+    "ru": "Бронь, бронирование",
+    "ipa": "/rɛzɛrˈvat͡sja/",
+    "soundEn": "reh-zer-VAH-tsyah",
+    "soundRu": "рэ-зэр-ва́-цья",
+    "context": "{{Mam rezerwację|мам рэ-зэр-ва́-цье|у меня бронь}}. Табличка на столе: {{rezerwacja|рэ-зэр-ва́-цья|занято (бронь)}}.",
+    "categories": [
+      "restaurant",
+      "international"
+    ],
+    "audio": "audio/pl/words/rezerwacja.mp3",
+    "verified": false
+  },
+  {
+    "id": "zamowienie",
+    "concept": "order",
+    "text": "zamówienie",
+    "gender": "n",
+    "en": "Order",
+    "ru": "Заказ",
+    "ipa": "/zamuˈvjɛɲɛ/",
+    "soundEn": "zah-moo-VYEH-nyeh",
+    "soundRu": "за-му-вье́-нье",
+    "context": "Заказать — {{zamówić|за-му́-вичь|заказать}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/zamowienie.mp3",
+    "verified": false
+  },
+  {
+    "id": "napiwek",
+    "concept": "tip",
+    "text": "napiwek",
+    "gender": "m",
+    "en": "Tip",
+    "ru": "Чаевые",
+    "ipa": "/naˈpivɛk/",
+    "soundEn": "nah-PEE-vek",
+    "soundRu": "на-пи́-вэк",
+    "context": "Обычно около 10 %, если всё понравилось. Можно сказать: {{Reszty nie trzeba|рэ́ш-ты нье тшэ́-ба|сдачи не надо}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/napiwek.mp3",
+    "verified": false
+  },
+  {
+    "id": "obsluga",
+    "concept": "service",
+    "text": "obsługa",
+    "gender": "f",
+    "en": "Service",
+    "ru": "Обслуживание",
+    "ipa": "/ɔpˈswuɡa/",
+    "soundEn": "ohp-SWOO-gah",
+    "soundRu": "оп-су̯у́-га",
+    "context": "Если в счёте есть {{opłata serwisowa|о-пу̯а́-та сэр-ви-со́-ва|плата за обслуживание}}, чаевые уже включены.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/obsluga.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-wynos",
+    "concept": "to-take-away",
+    "text": "na wynos",
+    "en": "To take away",
+    "ru": "С собой, на вынос",
+    "ipa": "/na ˈvɨnɔs/",
+    "soundEn": "nah VIH-nohs",
+    "soundRu": "на вы́-нос",
+    "context": "Кассир спрашивает: {{Na miejscu czy na wynos?|на мье́й-сцу чы на вы́-нос|здесь или с собой?}}",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/na-wynos.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-miejscu",
+    "text": "na miejscu",
+    "en": "To eat in",
+    "ru": "Здесь (поесть на месте)",
+    "ipa": "/na ˈmjɛjst͡su/",
+    "soundEn": "nah MYEY-stsoo",
+    "soundRu": "на мье́й-сцу",
+    "context": "Дословно «на месте». Ответ на {{Na miejscu czy na wynos?|на мье́й-сцу чы на вы́-нос|здесь или с собой?}}",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/na-miejscu.mp3",
+    "verified": false
+  },
+  {
+    "id": "wegetarianski",
+    "concept": "vegetarian",
+    "text": "wegetariański",
+    "en": "Vegetarian",
+    "ru": "Вегетарианский",
+    "ipa": "/vɛɡɛtaˈrjaɲski/",
+    "soundEn": "veh-geh-tah-RYAHN-skee",
+    "soundRu": "вэ-гэ-та-рья́нь-ски",
+    "context": "{{danie wegetariańskie|да́-нье вэ-гэ-та-рья́нь-ске|вегетарианское блюдо}}; {{wegański|вэ-га́нь-ски|веганский}}. «Я вегетарианец» — {{Jestem wegetarianinem|е́с-тэм вэ-гэ-та-рья-ни́-нэм|я вегетарианец}}.",
+    "categories": [
+      "restaurant",
+      "adjectives"
+    ],
+    "audio": "audio/pl/words/wegetarianski.mp3",
+    "verified": false
+  },
+  {
+    "id": "bez",
+    "concept": "without",
+    "text": "bez",
+    "en": "Without",
+    "ru": "Без",
+    "ipa": "/bɛs/",
+    "soundEn": "bes",
+    "soundRu": "бэс",
+    "context": "+ родительный падеж: {{bez mięsa|бэс мье́н-са|без мяса}}, {{bez lodu|бэс ло́-ду|без льда}}.",
+    "categories": [
+      "restaurant",
+      "connecting",
+      "little-words"
+    ],
+    "audio": "audio/pl/words/bez.mp3",
+    "verified": false
+  },
+  {
+    "id": "woda-gazowana",
+    "concept": "sparkling-water",
+    "text": "woda gazowana",
+    "gender": "f",
+    "en": "Sparkling water",
+    "ru": "Газированная вода",
+    "ipa": "/ˈvɔda ɡazɔˈvana/",
+    "soundEn": "VOH-dah gah-zoh-VAH-nah",
+    "soundRu": "во́-да га-зо-ва́-на",
+    "context": "Официант спросит: {{gazowana czy niegazowana?|га-зо-ва́-на чы нье-га-зо-ва́-на|с газом или без?}}",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/woda-gazowana.mp3",
+    "verified": false
+  },
+  {
+    "id": "woda-niegazowana",
+    "concept": "still-water",
+    "text": "woda niegazowana",
+    "gender": "f",
+    "en": "Still water",
+    "ru": "Вода без газа",
+    "ipa": "/ˈvɔda ɲɛɡazɔˈvana/",
+    "soundEn": "VOH-dah nyeh-gah-zoh-VAH-nah",
+    "soundRu": "во́-да нье-га-зо-ва́-на",
+    "context": "Также {{woda mineralna|во́-да ми-нэ-ра́л-на|минеральная вода}} — любая бутилированная вода.",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/woda-niegazowana.mp3",
+    "verified": false
+  },
+  {
+    "id": "czerwone-wino",
+    "concept": "red-wine",
+    "text": "czerwone wino",
+    "gender": "n",
+    "en": "Red wine",
+    "ru": "Красное вино",
+    "ipa": "/t͡ʂɛrˈvɔnɛ ˈvinɔ/",
+    "soundEn": "cher-VOH-neh VEE-noh",
+    "soundRu": "чэр-во́-нэ ви́-но",
+    "context": "{{wytrawne|вы-тра́в-нэ|сухое}}, {{półsłodkie|пуу̯-су̯о́т-ке|полусладкое}}.",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/czerwone-wino.mp3",
+    "verified": false
+  },
+  {
+    "id": "biale-wino",
+    "concept": "white-wine",
+    "text": "białe wino",
+    "gender": "n",
+    "en": "White wine",
+    "ru": "Белое вино",
+    "ipa": "/ˈbjawɛ ˈvinɔ/",
+    "soundEn": "BYAH-weh VEE-noh",
+    "soundRu": "бья́-у̯э ви́-но",
+    "context": "{{kieliszek białego wina|ке-ли́-шэк бья-у̯э́-го ви́-на|бокал белого вина}}.",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/biale-wino.mp3",
+    "verified": false
+  },
+  {
+    "id": "szklanka",
+    "concept": "glass",
+    "text": "szklanka",
+    "gender": "f",
+    "en": "Glass (tumbler)",
+    "ru": "Стакан",
+    "ipa": "/ˈʂklanka/",
+    "soundEn": "SHKLAHN-kah",
+    "soundRu": "шкла́н-ка",
+    "context": "Для воды и чая. Бокал для вина и рюмка — {{kieliszek|ке-ли́-шэк|бокал, рюмка}}.",
+    "categories": [
+      "restaurant",
+      "home"
+    ],
+    "audio": "audio/pl/words/szklanka.mp3",
+    "verified": false
+  },
+  {
+    "id": "kieliszek",
+    "text": "kieliszek",
+    "gender": "m",
+    "en": "Wine glass; shot glass",
+    "ru": "Бокал; рюмка",
+    "ipa": "/kjɛˈliʂɛk/",
+    "soundEn": "kyeh-LEE-shek",
+    "soundRu": "ке-ли́-шэк",
+    "context": "{{kieliszek wina|ке-ли́-шэк ви́-на|бокал вина}}, {{kieliszek wódki|ке-ли́-шэк ву́т-ки|рюмка водки}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/kieliszek.mp3",
+    "verified": false
+  },
+  {
+    "id": "butelka",
+    "concept": "bottle",
+    "text": "butelka",
+    "gender": "f",
+    "en": "Bottle",
+    "ru": "Бутылка",
+    "ipa": "/buˈtɛlka/",
+    "soundEn": "boo-TEL-kah",
+    "soundRu": "бу-тэ́л-ка",
+    "context": "{{butelka wody|бу-тэ́л-ка во́-ды|бутылка воды}}.",
+    "categories": [
+      "restaurant",
+      "supermarket"
+    ],
+    "audio": "audio/pl/words/butelka.mp3",
+    "verified": false
+  },
+  {
+    "id": "serwetka",
+    "concept": "napkin",
+    "text": "serwetka",
+    "gender": "f",
+    "en": "Napkin",
+    "ru": "Салфетка",
+    "ipa": "/sɛrˈvɛtka/",
+    "soundEn": "ser-VET-kah",
+    "soundRu": "сэр-вэ́т-ка",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/serwetka.mp3",
+    "verified": false
+  }
+]
