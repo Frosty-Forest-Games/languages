@@ -472,6 +472,8 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   panel), 22 verb cards (8 converted, 14 new) and the 📘 "How Georgian verbs work" deck (7 rule cards).
   The plan for the next sessions is `TASK-georgian-expansion.md`. New languages are paused until the
   owner says so.
+- [x] **🇬🇪 Bigger Georgian, Session 2 (Dec 2026):** placements fixed, the card-count table
+  (`01-georgian.md`), 🎨 Describing words (50) and 🔗 Connecting words (30), 13 phrases.
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
@@ -502,7 +504,8 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
 - Each card file is a list `[ … ]` of cards. A file can hold any cards of that section; which decks
   a card appears in comes only from its `categories` and `learnFirst`.
 - A language's own category with the same id as a shared one replaces it (Spanish Culture has
-  sub-decks per variant); a new id is added at the end of the list.
+  sub-decks per variant); a new id is added at the end of the list, or right after the category
+  named in its `"after"` (Georgian 🔗 Connecting words comes after Little words).
 - The card type is worked out from its fields: `letter` → letter card, `rule` → reading card,
   English config → English card, otherwise word / phrase card.
 - Reading tip cards (Georgian) can leave out `pattern`, `ipa` and the sound-alikes.

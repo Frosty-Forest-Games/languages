@@ -204,6 +204,76 @@ The shared verb system is described in the plan, §16. Georgian specifics:
   first syllable, so every verb card's `doubt` asks to check the stress and the forms.
 - **Batches 2 and 3** (Sessions 5 and 8): the lists are in `TASK-georgian-expansion.md` §1.
 
+### Categories: card counts (`TASK-georgian-expansion.md` §4)
+Counted the way the app counts (a card in two sub-decks counts once). "Start" is the state before
+Session 2; "Session" is the session of the task file that fills the category. New categories still
+to come: 🔤 International words, 🪧 Read it in the wild, 🛒 Supermarket and labels (Session 4),
+🏛 Documents and Public Service Hall, 🏦 Bank and money, 🏠 Home and bills (Session 3), 💬 Small talk
+words (Session 5).
+
+| Section | Category | Start (before Session 2) | Now | Target | Session |
+|---|---|---|---|---|---|
+| Words | 🔢 Numbers | 67 | 67 | — | — |
+| Words | 🕐 Time | 70 | 70 | — | — |
+| Words | 👋 Greetings and politeness | 26 | 26 | — | — |
+| Words | 🏃 Verbs | 33 | 33 | 60 (3 batches) | 1, 5, 8 |
+| Words | 🎨 Describing words | 0 | 50 | 50 | 2 |
+| Words | 🔤 Little words | 27 | 27 | — | — |
+| Words | 🍽 Food and drink | 68 | 68 | — | — |
+| Words | ☕ Restaurant and café | 1 | 5 | 40 (+ menu sub-deck) | 5 |
+| Words | 🛒 Shopping and money | 13 | 14 | 30 | 6 |
+| Words | 🚕 Transport | 5 | 5 | 35 | 6 |
+| Words | 🏙 City and directions | 22 | 22 | 30 | 6 |
+| Words | 🏛 Places | 1 | 0 | 30 | 6 |
+| Words | 🏠 Home and household | 0 | 1 | 35 | 7 |
+| Words | 🫀 Body | 0 | 0 | 30 | 7 |
+| Words | 💊 Health and pharmacy | 3 | 3 | 30 | 6 |
+| Words | 👪 People and family | 2 | 2 | 30 | 6 |
+| Words | 😊 Feelings and personality | 2 | 3 | 25 | 6 |
+| Words | 👕 Clothes | 0 | 0 | 25 | 7 |
+| Words | 🌈 Colors and shapes | 23 | 23 | — | — |
+| Words | 🌦 Weather and nature | 0 | 0 | 30 | 7 |
+| Words | 🐾 Animals | 0 | 0 | 25 | 7 |
+| Words | 💼 Work and study | 0 | 0 | 25 | 7 |
+| Words | 📱 Phone and tech | 0 | 0 | 25 | 7 |
+| Words | 🚨 Emergencies and safety | 4 | 4 | 20 | 6 |
+| Words | 🎭 Culture | 1 | 1 | 30 | 6 |
+| Words | 🔗 Connecting words | 0 | 30 | 30 | 2 |
+| Phrases | 🔢 Numbers | 7 | 7 | — | — |
+| Phrases | 🕐 Time | 13 | 13 | — | — |
+| Phrases | 👋 Small talk | 7 | 10 | 10–15+ | 5 |
+| Phrases | ☕ Restaurant | 6 | 8 | — | — |
+| Phrases | 🛒 Shopping | 5 | 8 | — | — |
+| Phrases | 🚕 Transport and taxi | 4 | 4 | — | — |
+| Phrases | 🏨 Hotel and renting | 0 | 0 | — | — |
+| Phrases | 💊 Doctor and pharmacy | 1 | 1 | — | — |
+| Phrases | 🚨 Emergencies | 4 | 4 | — | — |
+| Phrases | 📱 Phone and messages | 0 | 0 | — | — |
+| Phrases | 🎭 Culture | 0 | 0 | — | — |
+| Phrases | 💬 Everyday expressions and reactions | 15 | 25 | — | — |
+
+### Session 2 (Dec 2026): placements, 🎨 Describing words, 🔗 Connecting words
+- **Placements fixed:** Toilet ტუალეტი moved from Places to 🏠 Home (it stays in Learn First → Signs),
+  so Places is empty until Session 6. Wine ღვინო is also in ☕ Restaurant (it was already in Food
+  and drink and Culture). The phrase "Where is…?" სად არის…? moved from Transport to Everyday.
+- **Left as they are (report):** the door and building signs (Entrance, Exit, Push, Pull, No entry,
+  No smoking) sit in 🏙 City and directions; ATM and Currency exchange sit in 🛒 Shopping. They fit
+  better in 🪧 Read it in the wild and 🏦 Bank and money, which come in Sessions 3–4: move them then.
+- **🎨 Describing words (50):** 43 new cards (`words/describing.json`), mostly opposite pairs, each
+  with its opposite in the context, plus 7 existing cards added to the category: good კარგი, open
+  ღიაა / closed დაკეტილია (the sign forms), near ახლოს / far შორს, early ადრე, late გვიან. "Old"
+  is two cards: ძველი (things) and მოხუცი (people); "free" is two: თავისუფალი (not busy) and უფასო
+  (no charge). Spicy ცხარე and sweet ტკბილი are also in Restaurant, tasty გემრიელი too.
+- **🔗 Connecting words (30):** a Georgian category placed after Little words (config `"after"`).
+  21 new cards (`words/connecting.json`) plus 9 existing ones added: and და, or ან, but მაგრამ,
+  then მერე, again კიდევ, very ძალიან, a bit ცოტა, already უკვე, before ადრე. "Too" is taught
+  as მეც "me too" with the ending -ც; "still / yet" as ჯერ კიდევ and ჯერ არა; "maybe" as იქნებ,
+  plus ალბათ "probably". "When" here is როცა (not the question როდის); "which" is რომელიც.
+- **Phrases (13, `phrases/everyday.json`):** using these words: It's very expensive, Do you have a
+  cheaper one?, Is it spicy?, It's hot / cold today, It's very beautiful, I'm tired, I'm busy, Is
+  this seat free?, Is it free (of charge)?, Is this right?, I don't know yet, Maybe tomorrow
+  ("It's delicious" already existed).
+
 ### 🎭 Culture category
 Supra, tamada, toasts (გაუმარჯოს!), holidays (Giorgoba, Easter, New Year), saints, churches,
 wine words (qvevri), polyphonic singing, and similar.

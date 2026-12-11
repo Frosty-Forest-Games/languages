@@ -33,6 +33,14 @@ describe('data loading', () => {
     }
   });
 
+  it('places a language\'s own category after the one it names', () => {
+    const cats = mergeCategories(
+      { id: 'words', name: 'W', icon: 'x', layout: 'standard', sharedCategories: 'words', categories: [{ id: 'mine', name: 'Mine', icon: 'm', after: 'little-words' }, { id: 'last', name: 'Last', icon: 'l' }] },
+    ).map((c) => c.id);
+    expect(cats[cats.indexOf('little-words') + 1]).toBe('mine');
+    expect(cats.at(-1)).toBe('last');
+  });
+
   it('merges shared and language categories (same id replaces, new id appends)', () => {
     const es = configs.es.sections.find((s) => s.id === 'words')!;
     const cats = mergeCategories(es);

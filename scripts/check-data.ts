@@ -15,7 +15,7 @@ interface Section {
   id: string;
   layout: string;
   sharedCategories?: string;
-  categories?: { id: string; subdecks?: { id: string }[] }[];
+  categories?: { id: string; subdecks?: { id: string }[]; after?: string }[];
   learnFirst?: { decks: { id: string }[] };
   groups?: { headings: { categories: string[] }[] }[];
 }
@@ -144,6 +144,8 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
     const cats = [...(section.sharedCategories ? shared[section.sharedCategories] ?? [] : []), ...(section.categories ?? [])];
     const catIds = new Set(cats.flatMap((c) => [c.id, ...(c.subdecks ?? []).map((s) => s.id)]));
     const lfDecks = new Set((section.learnFirst?.decks ?? []).map((d) => d.id));
+    for (const c of section.categories ?? [])
+      if (c.after && !cats.some((x) => x.id === c.after)) warn(`${lang}/config.json`, `category "${c.id}" comes after "${c.after}", which doesn't exist`);
     for (const g of section.groups ?? []) for (const hd of g.headings) for (const id of hd.categories)
       if (!catIds.has(id)) warn(`${lang}/config.json`, `group lists unknown category "${id}"`);
 

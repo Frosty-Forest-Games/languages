@@ -1,0 +1,695 @@
+[
+  {
+    "id": "didi",
+    "text": "დიდი",
+    "en": "Big",
+    "ru": "Большой",
+    "ipa": "/didi/",
+    "soundEn": "DEE-dee",
+    "soundRu": "ди́-ди",
+    "context": "Противоположное — {{პატარა|п'а́-т'а-ра|маленький}}. {{დიდი მადლობა|ди́-ди ма́д-ло-ба|большое спасибо}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/didi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "patara",
+    "text": "პატარა",
+    "en": "Small",
+    "ru": "Маленький",
+    "ipa": "/pʼɑtʼɑrɑ/",
+    "soundEn": "P'AH-t'ah-rah",
+    "soundRu": "п'а́-т'а-ра",
+    "context": "Противоположное — {{დიდი|ди́-ди|большой}}. {{პატარა ბავშვი|п'а́-т'а-ра ба́в-шви|маленький ребёнок}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/patara.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsudi",
+    "text": "ცუდი",
+    "en": "Bad",
+    "ru": "Плохой",
+    "ipa": "/t͡sʰudi/",
+    "soundEn": "TSOO-dee",
+    "soundRu": "цу́-ди",
+    "context": "Противоположное — {{კარგი|к'а́р-ги|хороший}}. {{ცუდი ამინდი|цу́-ди а́-мин-ди|плохая погода}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/tsudi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "akhali",
+    "text": "ახალი",
+    "en": "New",
+    "ru": "Новый",
+    "ipa": "/ɑχɑli/",
+    "soundEn": "AH-khah-lee",
+    "soundRu": "а́-ха-ли",
+    "context": "Противоположное — {{ძველი|дзвэ́-ли|старый}}. {{ახალი წელი|а́-ха-ли ц'э́-ли|Новый год}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/akhali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dzveli",
+    "text": "ძველი",
+    "en": "Old (thing)",
+    "ru": "Старый (о вещах)",
+    "ipa": "/d͡zvɛli/",
+    "soundEn": "DZVEH-lee",
+    "soundRu": "дзвэ́-ли",
+    "context": "Противоположное — {{ახალი|а́-ха-ли|новый}}. {{ძველი თბილისი|дзвэ́-ли тби́-ли-си|Старый Тбилиси}}. О пожилом человеке — {{მოხუცი|мо́-ху-ци|пожилой}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/dzveli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "akhalgazrda",
+    "text": "ახალგაზრდა",
+    "en": "Young",
+    "ru": "Молодой",
+    "ipa": "/ɑχɑlɡɑzrdɑ/",
+    "soundEn": "AH-khahl-gahz-rdah",
+    "soundRu": "а́-хал-газ-рда",
+    "context": "Противоположное — {{მოხუცი|мо́-ху-ци|пожилой}}. Буквально «новый ростом»: {{ახალი|а́-ха-ли|новый}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/akhalgazrda.mp3",
+    "verified": false,
+    "doubt": "Разбор «новый ростом» ({{ახალი|а́-ха-ли|новый}} + {{გაზრდა|га́з-рда|рост, вырастание}}) — проверить. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mokhutsi",
+    "text": "მოხუცი",
+    "en": "Old (person), elderly",
+    "ru": "Пожилой, старый (о людях)",
+    "ipa": "/mɔχut͡sʰi/",
+    "soundEn": "MOH-khoo-tsee",
+    "soundRu": "мо́-ху-ци",
+    "context": "Противоположное — {{ახალგაზრდა|а́-хал-газ-рда|молодой}}. О вещах «старый» — {{ძველი|дзвэ́-ли|старый}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/mokhutsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tskheli",
+    "text": "ცხელი",
+    "en": "Hot",
+    "ru": "Горячий, жаркий",
+    "ipa": "/t͡sʰχɛli/",
+    "soundEn": "TSKHEH-lee",
+    "soundRu": "цхэ́-ли",
+    "context": "Противоположное — {{ცივი|ци́-ви|холодный}}. {{ცხელი ჩაი|цхэ́-ли ча́-и|горячий чай}}. «Жарко» — {{ცხელა|цхэ́-ла|жарко}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/tskheli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsivi",
+    "text": "ცივი",
+    "en": "Cold",
+    "ru": "Холодный",
+    "ipa": "/t͡sʰivi/",
+    "soundEn": "TSEE-vee",
+    "soundRu": "ци́-ви",
+    "context": "Противоположное — {{ცხელი|цхэ́-ли|горячий}}. {{ცივი წყალი|ци́-ви ц'къа́-ли|холодная вода}}. «Холодно» — {{ცივა|ци́-ва|холодно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/tsivi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tbili",
+    "text": "თბილი",
+    "en": "Warm",
+    "ru": "Тёплый",
+    "ipa": "/tʰbili/",
+    "soundEn": "TBEE-lee",
+    "soundRu": "тби́-ли",
+    "context": "Противоположное — {{გრილი|гри́-ли|прохладный}}. Отсюда {{თბილისი|тби́-ли-си|Тбилиси}}: «тёплое место», город тёплых серных источников.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/tbili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "grili",
+    "text": "გრილი",
+    "en": "Cool",
+    "ru": "Прохладный",
+    "ipa": "/ɡrili/",
+    "soundEn": "GREE-lee",
+    "soundRu": "гри́-ли",
+    "context": "Противоположное — {{თბილი|тби́-ли|тёплый}}. «Прохладно» — {{გრილა|гри́-ла|прохладно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/grili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "iapi",
+    "text": "იაფი",
+    "en": "Cheap",
+    "ru": "Дешёвый",
+    "ipa": "/iɑpʰi/",
+    "soundEn": "EE-ah-pee",
+    "soundRu": "и́-а-пи",
+    "context": "Противоположное — {{ძვირი|дзви́-ри|дорогой}}. «Дёшево» — {{იაფია|и́-а-пи-а|дёшево, это дёшево}}: {{-ა|-а}} в конце значит «есть».",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/iapi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dzviri",
+    "text": "ძვირი",
+    "en": "Expensive",
+    "ru": "Дорогой",
+    "ipa": "/d͡zviri/",
+    "soundEn": "DZVEE-ree",
+    "soundRu": "дзви́-ри",
+    "context": "Противоположное — {{იაფი|и́-а-пи|дешёвый}}. {{ძალიან ძვირია|дза́-ли-ан дзви́-ри-а|очень дорого}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/dzviri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "stsrapi",
+    "text": "სწრაფი",
+    "en": "Fast",
+    "ru": "Быстрый",
+    "ipa": "/st͡sʼrɑpʰi/",
+    "soundEn": "STS'RAH-pee",
+    "soundRu": "сц'ра́-пи",
+    "context": "Противоположное — {{ნელი|нэ́-ли|медленный}}. «Быстро» — {{სწრაფად|сц'ра́-пад|быстро}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/stsrapi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "neli",
+    "text": "ნელი",
+    "en": "Slow",
+    "ru": "Медленный",
+    "ipa": "/nɛli/",
+    "soundEn": "NEH-lee",
+    "soundRu": "нэ́-ли",
+    "context": "Противоположное — {{სწრაფი|сц'ра́-пи|быстрый}}. «Медленно» — {{ნელა|нэ́-ла|медленно}}: {{ნელა, თუ შეიძლება|нэ́-ла, ту шэ́-идз-лэ-ба|помедленнее, пожалуйста}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/neli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "advili",
+    "text": "ადვილი",
+    "en": "Easy",
+    "ru": "Лёгкий, простой",
+    "ipa": "/ɑdvili/",
+    "soundEn": "AHD-vee-lee",
+    "soundRu": "а́д-ви-ли",
+    "context": "Противоположное — {{რთული|рту́-ли|сложный}}. {{ადვილია|а́д-ви-ли-а|это легко}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/advili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rtuli",
+    "text": "რთული",
+    "en": "Difficult",
+    "ru": "Сложный, трудный",
+    "ipa": "/rtʰuli/",
+    "soundEn": "RTOO-lee",
+    "soundRu": "рту́-ли",
+    "context": "Противоположное — {{ადვილი|а́д-ви-ли|лёгкий}}. {{ქართული რთულია|ка́р-ту-ли рту́-ли-а|грузинский сложный}}. Тоже «трудный» — {{ძნელი|дзнэ́-ли|трудный}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/rtuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "savse",
+    "text": "სავსე",
+    "en": "Full",
+    "ru": "Полный",
+    "ipa": "/sɑvsɛ/",
+    "soundEn": "SAHV-seh",
+    "soundRu": "са́в-сэ",
+    "context": "Противоположное — {{ცარიელი|ца́-ри-э-ли|пустой}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/savse.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsarieli",
+    "text": "ცარიელი",
+    "en": "Empty",
+    "ru": "Пустой",
+    "ipa": "/t͡sʰɑriɛli/",
+    "soundEn": "TSAH-ree-eh-lee",
+    "soundRu": "ца́-ри-э-ли",
+    "context": "Противоположное — {{სავსე|са́в-сэ|полный}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/tsarieli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "supta",
+    "text": "სუფთა",
+    "en": "Clean",
+    "ru": "Чистый",
+    "ipa": "/supʰtʰɑ/",
+    "soundEn": "SOOP-tah",
+    "soundRu": "су́п-та",
+    "context": "Противоположное — {{ჭუჭყიანი|ч'у́ч'-къи-а-ни|грязный}}. {{სუფთა წყალი|су́п-та ц'къа́-ли|чистая вода}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/supta.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chuchqiani",
+    "text": "ჭუჭყიანი",
+    "en": "Dirty",
+    "ru": "Грязный",
+    "ipa": "/t͡ʃʼut͡ʃʼqʼiɑni/",
+    "soundEn": "CH'OOCH'-q'ee-ah-nee",
+    "soundRu": "ч'у́ч'-къи-а-ни",
+    "context": "Противоположное — {{სუფთა|су́п-та|чистый}}. {{ჭ|ч'}} — щелчковый «ч'», {{ყ|къ}} — гортанный «къ».",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/chuchqiani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "grdzeli",
+    "text": "გრძელი",
+    "en": "Long",
+    "ru": "Длинный",
+    "ipa": "/ɡrd͡zɛli/",
+    "soundEn": "GRDZEH-lee",
+    "soundRu": "грдзэ́-ли",
+    "context": "Противоположное — {{მოკლე|мо́к'-лэ|короткий}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/grdzeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mokle",
+    "text": "მოკლე",
+    "en": "Short (length)",
+    "ru": "Короткий",
+    "ipa": "/mɔkʼlɛ/",
+    "soundEn": "MOHK'-leh",
+    "soundRu": "мо́к'-лэ",
+    "context": "Противоположное — {{გრძელი|грдзэ́-ли|длинный}}. О росте «низкий» — {{დაბალი|да́-ба-ли|низкий}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/mokle.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "maghali",
+    "text": "მაღალი",
+    "en": "Tall, high",
+    "ru": "Высокий",
+    "ipa": "/mɑɣɑli/",
+    "soundEn": "MAH-ghah-lee",
+    "soundRu": "ма́-гха-ли",
+    "context": "Противоположное — {{დაბალი|да́-ба-ли|низкий}}. {{მაღალი კაცი|ма́-гха-ли к'а́-ци|высокий мужчина}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/maghali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dabali",
+    "text": "დაბალი",
+    "en": "Short (height), low",
+    "ru": "Низкий",
+    "ipa": "/dɑbɑli/",
+    "soundEn": "DAH-bah-lee",
+    "soundRu": "да́-ба-ли",
+    "context": "Противоположное — {{მაღალი|ма́-гха-ли|высокий}}. {{დაბალი ფასი|да́-ба-ли па́-си|низкая цена}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/dabali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mdzime",
+    "text": "მძიმე",
+    "en": "Heavy",
+    "ru": "Тяжёлый",
+    "ipa": "/md͡zimɛ/",
+    "soundEn": "MDZEE-meh",
+    "soundRu": "мдзи́-мэ",
+    "context": "Противоположное — {{მსუბუქი|мсу́-бу-ки|лёгкий}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/mdzime.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "msubuki",
+    "text": "მსუბუქი",
+    "en": "Light (weight)",
+    "ru": "Лёгкий (по весу)",
+    "ipa": "/msubukʰi/",
+    "soundEn": "MSOO-boo-kee",
+    "soundRu": "мсу́-бу-ки",
+    "context": "Противоположное — {{მძიმე|мдзи́-мэ|тяжёлый}}. «Светлый» (о цвете) — другое слово: {{ღია|гхи́-а|светлый; открытый}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/msubuki.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "stsori",
+    "text": "სწორი",
+    "en": "Right, correct",
+    "ru": "Правильный, верный",
+    "ipa": "/st͡sʼɔri/",
+    "soundEn": "STS'OH-ree",
+    "soundRu": "сц'о́-ри",
+    "context": "Противоположное — {{არასწორი|а́-рас-ц'о-ри|неправильный}}. {{სწორია|сц'о́-ри-а|правильно, верно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/stsori.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "arastsori",
+    "text": "არასწორი",
+    "en": "Wrong",
+    "ru": "Неправильный",
+    "ipa": "/ɑrɑst͡sʼɔri/",
+    "soundEn": "AH-rahs-ts'oh-ree",
+    "soundRu": "а́-рас-ц'о-ри",
+    "context": "Противоположное — {{სწორი|сц'о́-ри|правильный}}. {{არა-|а-ра-}} в начале — «не-».",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/arastsori.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gemrieli",
+    "text": "გემრიელი",
+    "en": "Tasty, delicious",
+    "ru": "Вкусный",
+    "ipa": "/ɡɛmriɛli/",
+    "soundEn": "GEHM-ree-eh-lee",
+    "soundRu": "гэ́м-ри-э-ли",
+    "context": "{{ძალიან გემრიელია|дза́-ли-ан гэ́м-ри-э-ли-а|очень вкусно}}! Хозяевам за столом это говорят обязательно.",
+    "categories": [
+      "adjectives",
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/gemrieli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "lamazi",
+    "text": "ლამაზი",
+    "en": "Beautiful, pretty",
+    "ru": "Красивый",
+    "ipa": "/lɑmɑzi/",
+    "soundEn": "LAH-mah-zee",
+    "soundRu": "ла́-ма-зи",
+    "context": "{{ლამაზი ქალაქია|ла́-ма-зи ка́-ла-ки-а|красивый город}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/lamazi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saintereso",
+    "text": "საინტერესო",
+    "en": "Interesting",
+    "ru": "Интересный",
+    "ipa": "/sɑintʼɛrɛsɔ/",
+    "soundEn": "SAH-een-t'eh-reh-soh",
+    "soundRu": "са́-ин-т'э-рэ-со",
+    "context": "Противоположное — {{მოსაწყენი|мо́-сац'-къэ-ни|скучный}}. {{საინტერესოა|са́-ин-т'э-рэ-со-а|интересно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/saintereso.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mosatsqeni",
+    "text": "მოსაწყენი",
+    "en": "Boring",
+    "ru": "Скучный",
+    "ipa": "/mɔsɑt͡sʼqʼɛni/",
+    "soundEn": "MOH-sahts'-q'eh-nee",
+    "soundRu": "мо́-сац'-къэ-ни",
+    "context": "Противоположное — {{საინტერესო|са́-ин-т'э-рэ-со|интересный}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/mosatsqeni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "daghlili",
+    "text": "დაღლილი",
+    "en": "Tired",
+    "ru": "Усталый",
+    "ipa": "/dɑɣlili/",
+    "soundEn": "DAHGH-lee-lee",
+    "soundRu": "да́гх-ли-ли",
+    "context": "{{დაღლილი ვარ|да́гх-ли-ли вар|я устал(а)}}.",
+    "categories": [
+      "adjectives",
+      "feelings"
+    ],
+    "audio": "audio/ka/words/daghlili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dakavebuli",
+    "text": "დაკავებული",
+    "en": "Busy; taken (seat)",
+    "ru": "Занятый",
+    "ipa": "/dɑkʼɑvɛbuli/",
+    "soundEn": "DAH-k'ah-veh-boo-lee",
+    "soundRu": "да́-к'а-вэ-бу-ли",
+    "context": "{{დაკავებული ვარ|да́-к'а-вэ-бу-ли вар|я занят(а)}}. О месте или туалете — «занято»: {{დაკავებულია|да́-к'а-вэ-бу-ли-а|занято}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/dakavebuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tavisupali",
+    "text": "თავისუფალი",
+    "en": "Free (not busy, not taken)",
+    "ru": "Свободный",
+    "ipa": "/tʰɑvisupʰɑli/",
+    "soundEn": "TAH-vee-soo-pah-lee",
+    "soundRu": "та́-ви-су-па-ли",
+    "context": "{{თავისუფალია?|та́-ви-су-па-ли-а?|свободно?}} — про место или столик. «Бесплатный» — другое слово: {{უფასო|у́-па-со|бесплатный}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/tavisupali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "upaso",
+    "text": "უფასო",
+    "en": "Free (of charge)",
+    "ru": "Бесплатный",
+    "ipa": "/upʰɑsɔ/",
+    "soundEn": "OO-pah-soh",
+    "soundRu": "у́-па-со",
+    "context": "{{უ-|у-}} — «без», {{ფასი|па́-си|цена}}: «без цены». {{უფასოა|у́-па-со-а|это бесплатно}}.",
+    "categories": [
+      "adjectives",
+      "shopping"
+    ],
+    "audio": "audio/ka/words/upaso.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mzad",
+    "text": "მზად",
+    "en": "Ready",
+    "ru": "Готов",
+    "ipa": "/mzɑd/",
+    "soundEn": "mzahd",
+    "soundRu": "мзад",
+    "context": "{{მზად ვარ|мзад вар|я готов(а)}}. {{მზად ხარ?|мзад хар?|ты готов?}}",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/mzad.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mnishvnelovani",
+    "text": "მნიშვნელოვანი",
+    "en": "Important",
+    "ru": "Важный",
+    "ipa": "/mniʃvnɛlɔvɑni/",
+    "soundEn": "MNEESH-vneh-loh-vah-nee",
+    "soundRu": "мни́ш-внэ-ло-ва-ни",
+    "context": "{{მნიშვნელობა|мни́ш-внэ-ло-ба|значение}} — «значение»; {{არა უშავს|а́-ра у́-шавс|ничего страшного}} говорят, когда что-то неважно.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/mnishvnelovani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shesadzlebeli",
+    "text": "შესაძლებელი",
+    "en": "Possible",
+    "ru": "Возможный",
+    "ipa": "/ʃɛsɑd͡zlɛbɛli/",
+    "soundEn": "SHEH-sahdz-leh-beh-lee",
+    "soundRu": "шэ́-садз-лэ-бэ-ли",
+    "context": "Противоположное — {{შეუძლებელი|шэ́-удз-лэ-бэ-ли|невозможный}}. Тот же корень, что в {{შეიძლება|шэ́-идз-лэ-ба|можно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/shesadzlebeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sheudzlebeli",
+    "text": "შეუძლებელი",
+    "en": "Impossible",
+    "ru": "Невозможный",
+    "ipa": "/ʃɛud͡zlɛbɛli/",
+    "soundEn": "SHEH-oodz-leh-beh-lee",
+    "soundRu": "шэ́-удз-лэ-бэ-ли",
+    "context": "Противоположное — {{შესაძლებელი|шэ́-садз-лэ-бэ-ли|возможный}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/ka/words/sheudzlebeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tskhare",
+    "text": "ცხარე",
+    "en": "Spicy (hot)",
+    "ru": "Острый (о еде)",
+    "ipa": "/t͡sʰχɑrɛ/",
+    "soundEn": "TSKHAH-reh",
+    "soundRu": "цха́-рэ",
+    "context": "{{ძალიან ცხარეა?|дза́-ли-ан цха́-рэ-а?|очень остро?}} «Горячий» — другое слово: {{ცხელი|цхэ́-ли|горячий}}.",
+    "categories": [
+      "adjectives",
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/tskhare.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tkbili",
+    "text": "ტკბილი",
+    "en": "Sweet",
+    "ru": "Сладкий",
+    "ipa": "/tʼkʼbili/",
+    "soundEn": "T'K'BEE-lee",
+    "soundRu": "т'к'би́-ли",
+    "context": "{{ტკბილი ღვინო|т'к'би́-ли гхви́-но|сладкое вино}}. {{ტ|т'}} — щелчковый «т'».",
+    "categories": [
+      "adjectives",
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/tkbili.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

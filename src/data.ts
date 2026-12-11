@@ -36,12 +36,20 @@ export interface LangData {
   sections: Partial<Record<SectionId, SectionData>>;
 }
 
-/** Shared categories first; a language category with the same id replaces it, a new id is added at the end. */
+/**
+ * Shared categories first; a language category with the same id replaces it, a new id is added at
+ * the end (or right after the category named in its "after").
+ */
 export function mergeCategories(section: SectionConfig, shared: Record<string, CategoryDef[]> = sharedCategories): CategoryDef[] {
   const base = section.sharedCategories ? (shared[section.sharedCategories] ?? []) : [];
   const own = section.categories ?? [];
   const merged = base.map((c) => own.find((o) => o.id === c.id) ?? c);
-  for (const c of own) if (!merged.some((m) => m.id === c.id)) merged.push(c);
+  for (const c of own) {
+    if (merged.some((m) => m.id === c.id)) continue;
+    const at = c.after ? merged.findIndex((m) => m.id === c.after) : -1;
+    if (at === -1) merged.push(c);
+    else merged.splice(at + 1, 0, c);
+  }
   return merged;
 }
 

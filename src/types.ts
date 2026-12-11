@@ -19,6 +19,8 @@ export interface CategoryDef {
   icon: string;
   pinned?: boolean;
   subdecks?: SubdeckDef[];
+  /** A language's own new category: placed right after this category (otherwise at the end). */
+  after?: string;
 }
 
 /** English "General" / "Specialist" tiles: each opens a grid of decks, optionally under sub-headings. */
