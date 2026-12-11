@@ -1,0 +1,264 @@
+[
+  {
+    "id": "meniu",
+    "text": "მენიუ",
+    "en": "Menu",
+    "ru": "Меню",
+    "ipa": "/mɛniu/",
+    "soundEn": "MEH-nee-oo",
+    "soundRu": "мэ́-ни-у",
+    "categories": [
+      "restaurant",
+      "international"
+    ],
+    "audio": "audio/ka/words/meniu.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mimtani",
+    "text": "მიმტანი",
+    "en": "Waiter, waitress",
+    "ru": "Официант",
+    "ipa": "/mimtʼɑni/",
+    "soundEn": "MEEM-t'ah-nee",
+    "soundRu": "ми́м-т'а-ни",
+    "context": "От {{მიტანა|ми́-т'а-на|поднести}} «подносить». Позвать: {{უკაცრავად!|у́-к'ац-ра-вад!|извините!}}",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/mimtani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "magida",
+    "text": "მაგიდა",
+    "en": "Table",
+    "ru": "Стол",
+    "ipa": "/mɑɡidɑ/",
+    "soundEn": "MAH-gee-dah",
+    "soundRu": "ма́-ги-да",
+    "categories": [
+      "restaurant",
+      "home"
+    ],
+    "audio": "audio/ka/words/magida.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shekveta",
+    "text": "შეკვეთა",
+    "en": "Order",
+    "ru": "Заказ",
+    "ipa": "/ʃɛkʼvɛtʰɑ/",
+    "soundEn": "SHEHK'-veh-tah",
+    "soundRu": "шэ́к'-вэ-та",
+    "context": "И «заказ», и «заказать».",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/shekveta.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chais-puli",
+    "text": "ჩაის ფული",
+    "en": "Tip",
+    "ru": "Чаевые",
+    "ipa": "/t͡ʃʰɑis pʰuli/",
+    "soundEn": "CHAH-ees POO-lee",
+    "soundRu": "ча́-ис пу́-ли",
+    "context": "Дословно «деньги на чай»: {{ჩაი|ча́-и|чай}} + {{ფული|пу́-ли|деньги}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/chais-puli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "momsakhureba",
+    "text": "მომსახურება",
+    "en": "Service (charge)",
+    "ru": "Обслуживание",
+    "ipa": "/mɔmsɑχurɛbɑ/",
+    "soundEn": "MOHM-sah-khoo-reh-bah",
+    "soundRu": "мо́м-са-ху-рэ-ба",
+    "context": "В ресторанах к счёту часто добавляют 10–18 % за обслуживание — посмотрите внизу счёта.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/momsakhureba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsasaghebad",
+    "text": "წასაღებად",
+    "en": "To take away",
+    "ru": "С собой, на вынос",
+    "ipa": "/t͡sʼɑsɑɣɛbɑd/",
+    "soundEn": "TS'AH-sah-gheh-bahd",
+    "soundRu": "ц'а́-са-гхэ-бад",
+    "context": "От {{წაღება|ц'а́-гхэ-ба|унести}} «унести».",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/tsasaghebad.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "vegetarianuli",
+    "text": "ვეგეტარიანული",
+    "en": "Vegetarian (dish)",
+    "ru": "Вегетарианский",
+    "ipa": "/vɛɡɛtʼɑriɑnuli/",
+    "soundEn": "VEH-geh-t'ah-ree-ah-noo-lee",
+    "soundRu": "вэ́-гэ-т'а-ри-а-ну-ли",
+    "context": "О человеке — {{ვეგეტარიანელი|вэ́-гэ-т'а-ри-а-нэ-ли|вегетарианец}}.",
+    "categories": [
+      "restaurant",
+      "international"
+    ],
+    "audio": "audio/ka/words/vegetarianuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gareshe",
+    "text": "გარეშე",
+    "en": "Without",
+    "ru": "Без",
+    "ipa": "/ɡɑrɛʃɛ/",
+    "soundEn": "GAH-reh-sheh",
+    "soundRu": "га́-рэ-шэ",
+    "context": "Ставится после слова: {{ხორცის გარეშე|хо́р-цис га́-рэ-шэ|без мяса}}, {{შაქრის გარეშე|ша́к-рис га́-рэ-шэ|без сахара}}. «С» — окончание {{-ით|ит|с, чем}}: {{ყველით|къвэ́-лит|с сыром}}.",
+    "categories": [
+      "restaurant",
+      "connecting"
+    ],
+    "audio": "audio/ka/words/gareshe.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gaziani-tsqali",
+    "text": "გაზიანი წყალი",
+    "en": "Sparkling water",
+    "ru": "Газированная вода",
+    "ipa": "/ɡɑziɑni t͡sʼqʼɑli/",
+    "soundEn": "GAH-zee-ah-nee TS'Q'AH-lee",
+    "soundRu": "га́-зи-а-ни ц'къа́-ли",
+    "context": "{{გაზიანი|га́-зи-а-ни|газированный}}. Минеральная — {{ბორჯომი|бо́р-джо-ми|Боржоми}} и др.",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/gaziani-tsqali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ugazo-tsqali",
+    "text": "უგაზო წყალი",
+    "en": "Still water",
+    "ru": "Вода без газа",
+    "ipa": "/uɡɑzɔ t͡sʼqʼɑli/",
+    "soundEn": "OO-gah-zoh TS'Q'AH-lee",
+    "soundRu": "у́-га-зо ц'къа́-ли",
+    "context": "{{უ-|у|без}} — «без»: {{უგაზო|у́-га-зо|без газа}}.",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/ugazo-tsqali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsiteli-ghvino",
+    "text": "წითელი ღვინო",
+    "en": "Red wine",
+    "ru": "Красное вино",
+    "ipa": "/t͡sʼitʰɛli ɣvinɔ/",
+    "soundEn": "TS'EE-teh-lee GHVEE-noh",
+    "soundRu": "ц'и́-тэ-ли гхви́-но",
+    "context": "{{წითელი|ц'и́-тэ-ли|красный}} — «красный».",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/tsiteli-ghvino.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tetri-ghvino",
+    "text": "თეთრი ღვინო",
+    "en": "White wine",
+    "ru": "Белое вино",
+    "ipa": "/tʰɛtʰri ɣvinɔ/",
+    "soundEn": "TEHT-ree GHVEE-noh",
+    "soundRu": "тэ́т-ри гхви́-но",
+    "context": "{{თეთრი|тэ́т-ри|белый}} — «белый».",
+    "categories": [
+      "restaurant",
+      "food-drinks"
+    ],
+    "audio": "audio/ka/words/tetri-ghvino.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chika",
+    "text": "ჭიქა",
+    "en": "Glass, cup",
+    "ru": "Стакан, бокал",
+    "ipa": "/t͡ʃʼikʰɑ/",
+    "soundEn": "CH'EE-kah",
+    "soundRu": "ч'и́-ка",
+    "categories": [
+      "restaurant",
+      "home"
+    ],
+    "audio": "audio/ka/words/chika.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "botli",
+    "text": "ბოთლი",
+    "en": "Bottle",
+    "ru": "Бутылка",
+    "ipa": "/bɔtʰli/",
+    "soundEn": "BOHT-lee",
+    "soundRu": "бо́т-ли",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/botli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khelsakhotsi",
+    "text": "ხელსახოცი",
+    "en": "Napkin; towel",
+    "ru": "Салфетка; полотенце",
+    "ipa": "/χɛlsɑχɔt͡sʰi/",
+    "soundEn": "KHEHL-sah-khoh-tsee",
+    "soundRu": "хэ́л-са-хо-ци",
+    "context": "{{ხელი|хэ́-ли|рука}} + «вытирать».",
+    "categories": [
+      "restaurant",
+      "home"
+    ],
+    "audio": "audio/ka/words/khelsakhotsi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

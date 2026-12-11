@@ -1,0 +1,361 @@
+[
+  {
+    "id": "salatebi",
+    "text": "სალათები",
+    "en": "Salads (menu section)",
+    "ru": "Салаты (раздел меню)",
+    "ipa": "/sɑlɑtʰɛbi/",
+    "soundEn": "SAH-lah-teh-bee",
+    "soundRu": "са́-ла-тэ-би",
+    "context": "Один салат — {{სალათი|са́-ла-ти|салат}}. {{-ები|э-би|окончание множественного числа}} — много.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/ka/words/salatebi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsivi-kerdzebi",
+    "text": "ცივი კერძები",
+    "en": "Cold dishes (menu section)",
+    "ru": "Холодные блюда",
+    "ipa": "/t͡sʰivi kʼɛrd͡zɛbi/",
+    "soundEn": "TSEE-vee K'EHR-dzeh-bee",
+    "soundRu": "ци́-ви к'э́р-дзэ-би",
+    "context": "{{ცივი|ци́-ви|холодный}} + {{კერძი|к'э́р-дзи|блюдо}}. Здесь {{ფხალი|пха́-ли|пхали}}, {{ბადრიჯანი|ба́д-ри-джа-ни|баклажан}}, {{საცივი|са́-ци-ви|сациви}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/ka/words/tsivi-kerdzebi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tskheli-kerdzebi",
+    "text": "ცხელი კერძები",
+    "en": "Hot dishes (menu section)",
+    "ru": "Горячие блюда",
+    "ipa": "/t͡sʰχɛli kʼɛrd͡zɛbi/",
+    "soundEn": "TSKHEH-lee K'EHR-dzeh-bee",
+    "soundRu": "цхэ́-ли к'э́р-дзэ-би",
+    "context": "{{ცხელი|цхэ́-ли|горячий}} — «горячий».",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/ka/words/tskheli-kerdzebi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "supebi",
+    "text": "სუპები",
+    "en": "Soups (menu section)",
+    "ru": "Супы",
+    "ipa": "/supʼɛbi/",
+    "soundEn": "SOO-p'eh-bee",
+    "soundRu": "су́-п'э-би",
+    "context": "Ещё пишут {{წვნიანები|ц'вни́-а-нэ-би|супы}}.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/ka/words/supebi.mp3",
+    "verified": false,
+    "doubt": "Проверить, что чаще в меню: {{სუპები|су́-п'э-би|супы}} или {{წვნიანები|ц'вни́-а-нэ-би|супы}}. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsomeuli",
+    "text": "ცომეული",
+    "en": "Baked goods (menu section)",
+    "ru": "Выпечка",
+    "ipa": "/t͡sʰɔmɛuli/",
+    "soundEn": "TSOH-meh-oo-lee",
+    "soundRu": "цо́-мэ-у-ли",
+    "context": "От {{ცომი|цо́-ми|тесто}} «тесто»: хачапури, лобиани, кубдари.",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/ka/words/tsomeuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "garniri",
+    "text": "გარნირი",
+    "en": "Side dish",
+    "ru": "Гарнир",
+    "ipa": "/ɡɑrniri/",
+    "soundEn": "GAHR-nee-ree",
+    "soundRu": "га́р-ни-ри",
+    "categories": [
+      "restaurant-menu",
+      "international"
+    ],
+    "audio": "audio/ka/words/garniri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sasmelebi",
+    "text": "სასმელები",
+    "en": "Drinks (menu section)",
+    "ru": "Напитки",
+    "ipa": "/sɑsmɛlɛbi/",
+    "soundEn": "SAHS-meh-leh-bee",
+    "soundRu": "са́с-мэ-лэ-би",
+    "context": "От {{სმა|сма|питьё}} — «пить».",
+    "categories": [
+      "restaurant-menu"
+    ],
+    "audio": "audio/ka/words/sasmelebi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "desertebi",
+    "text": "დესერტები",
+    "en": "Desserts (menu section)",
+    "ru": "Десерты",
+    "ipa": "/dɛsɛrtʼɛbi/",
+    "soundEn": "DEH-sehr-t'eh-bee",
+    "soundRu": "дэ́-сэр-т'э-би",
+    "categories": [
+      "restaurant-menu",
+      "international"
+    ],
+    "audio": "audio/ka/words/desertebi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "imeruli-khachapuri",
+    "text": "იმერული ხაჭაპური",
+    "en": "Imeruli khachapuri (round, cheese inside)",
+    "ru": "Имерули (круглый, сыр внутри)",
+    "ipa": "/imɛruli χɑt͡ʃʼɑpʼuri/",
+    "soundEn": "EE-meh-roo-lee KHAH-ch'ah-p'oo-ree",
+    "soundRu": "и́-мэ-ру-ли ха́-ч'а-п'у-ри",
+    "context": "Самый простой хачапури, из Имерети. {{იმერული|и́-мэ-ру-ли|имеретинский}}.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/imeruli-khachapuri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "megruli-khachapuri",
+    "text": "მეგრული ხაჭაპური",
+    "en": "Megruli khachapuri (cheese inside and on top)",
+    "ru": "Мегрули (сыр и внутри, и сверху)",
+    "ipa": "/mɛɡruli χɑt͡ʃʼɑpʼuri/",
+    "soundEn": "MEHG-roo-lee KHAH-ch'ah-p'oo-ree",
+    "soundRu": "мэ́г-ру-ли ха́-ч'а-п'у-ри",
+    "context": "Из Мегрелии. {{მეგრული|мэ́г-ру-ли|мегрельский}}.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/megruli-khachapuri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "acharuli-khachapuri",
+    "text": "აჭარული ხაჭაპური",
+    "en": "Adjaruli khachapuri (boat with egg and butter)",
+    "ru": "Аджарский хачапури (лодочка с яйцом)",
+    "ipa": "/ɑt͡ʃʼɑruli χɑt͡ʃʼɑpʼuri/",
+    "soundEn": "AH-ch'ah-roo-lee KHAH-ch'ah-p'oo-ree",
+    "soundRu": "а́-ч'а-ру-ли ха́-ч'а-п'у-ри",
+    "context": "Лодочка с сыром, яйцом и маслом. {{აჭარული|а́-ч'а-ру-ли|аджарский}}.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/acharuli-khachapuri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "penovani-khachapuri",
+    "text": "ფენოვანი ხაჭაპური",
+    "en": "Penovani khachapuri (flaky pastry)",
+    "ru": "Пеновани (слоёный)",
+    "ipa": "/pʰɛnɔvɑni χɑt͡ʃʼɑpʼuri/",
+    "soundEn": "PEH-noh-vah-nee KHAH-ch'ah-p'oo-ree",
+    "soundRu": "пэ́-но-ва-ни ха́-ч'а-п'у-ри",
+    "context": "{{ფენა|пэ́-на|слой}} — «слой»: слоёное тесто.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/penovani-khachapuri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kubdari",
+    "text": "კუბდარი",
+    "en": "Kubdari (Svan meat pie)",
+    "ru": "Кубдари (сванский пирог с мясом)",
+    "ipa": "/kʼubdɑri/",
+    "soundEn": "K'OOB-dah-ree",
+    "soundRu": "к'у́б-да-ри",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/kubdari.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kharcho",
+    "text": "ხარჩო",
+    "en": "Kharcho (beef soup with walnuts)",
+    "ru": "Харчо",
+    "ipa": "/χɑrt͡ʃʰɔ/",
+    "soundEn": "KHAHR-choh",
+    "soundRu": "ха́р-чо",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/kharcho.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chikhirtma",
+    "text": "ჩიხირთმა",
+    "en": "Chikhirtma (chicken soup with egg)",
+    "ru": "Чихиртма (куриный суп с яйцом)",
+    "ipa": "/t͡ʃʰiχirtʰmɑ/",
+    "soundEn": "CHEE-kheer-tmah",
+    "soundRu": "чи́-хир-тма",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/chikhirtma.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ojakhuri",
+    "text": "ოჯახური",
+    "en": "Ojakhuri (fried meat and potatoes)",
+    "ru": "Оджахури (жареное мясо с картошкой)",
+    "ipa": "/ɔd͡ʒɑχuri/",
+    "soundEn": "OH-jah-khoo-ree",
+    "soundRu": "о́-джа-ху-ри",
+    "context": "Дословно «семейное»: от {{ოჯახი|о́-джа-хи|семья}}.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/ojakhuri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chashushuli",
+    "text": "ჩაშუშული",
+    "en": "Chashushuli (beef stew with tomatoes)",
+    "ru": "Чашушули (тушёная говядина с томатами)",
+    "ipa": "/t͡ʃʰɑʃuʃuli/",
+    "soundEn": "CHAH-shoo-shoo-lee",
+    "soundRu": "ча́-шу-шу-ли",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/chashushuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shkmeruli",
+    "text": "შქმერული",
+    "en": "Shkmeruli (chicken in garlic and milk sauce)",
+    "ru": "Шкмерули (курица в чесночно-сливочном соусе)",
+    "ipa": "/ʃkʰmɛruli/",
+    "soundEn": "SHKMEH-roo-lee",
+    "soundRu": "шкмэ́-ру-ли",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/shkmeruli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ajapsandali",
+    "text": "აჯაფსანდალი",
+    "en": "Ajapsandali (vegetable stew)",
+    "ru": "Аджапсандали (овощное рагу)",
+    "ipa": "/ɑd͡ʒɑpʰsɑndɑli/",
+    "soundEn": "AH-jahp-sahn-dah-lee",
+    "soundRu": "а́-джап-сан-да-ли",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/ajapsandali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kababi",
+    "text": "ქაბაბი",
+    "en": "Kebab",
+    "ru": "Кебаб, люля",
+    "ipa": "/kʰɑbɑbi/",
+    "soundEn": "KAH-bah-bee",
+    "soundRu": "ка́-ба-би",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/kababi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sulguni",
+    "text": "სულგუნი",
+    "en": "Sulguni (cheese)",
+    "ru": "Сулугуни",
+    "ipa": "/sulɡuni/",
+    "soundEn": "SOOL-goo-nee",
+    "soundRu": "су́л-гу-ни",
+    "context": "В меню бывает {{შემწვარი სულგუნი|шэ́м-ц'ва-ри су́л-гу-ни|жареный сулугуни}}.",
+    "categories": [
+      "restaurant-menu",
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/sulguni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tqlapi",
+    "text": "ტყლაპი",
+    "en": "Tklapi (fruit leather)",
+    "ru": "Тклапи (фруктовая пастила)",
+    "ipa": "/tʼqʼlɑpʼi/",
+    "soundEn": "T'Q'LAH-p'ee",
+    "soundRu": "т'къла́-п'и",
+    "context": "Тонкие листы из сушёного пюре, часто из кислой сливы.",
+    "categories": [
+      "restaurant-menu",
+      "food-dishes"
+    ],
+    "audio": "audio/ka/words/tqlapi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

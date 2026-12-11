@@ -10,7 +10,8 @@
     "context": "Два трудных звука подряд: {{წ|ц'}} (абруптивное «ц») и {{ყ|къ}} (глубокое гортанное «къ»).",
     "categories": [
       "food-drinks",
-      "home-bills"
+      "home-bills",
+      "restaurant"
     ],
     "learnFirst": {
       "deck": "needs",
@@ -415,7 +416,8 @@
     "context": "И сама фасоль, и знаменитое блюдо из неё — тушёная фасоль со специями, часто в глиняном горшочке.",
     "categories": [
       "food-vegetables",
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/lobio.mp3",
     "verified": false,
@@ -807,7 +809,8 @@
     "soundRu": "къа́-ва",
     "context": "{{ყ|къ}} — глубокий гортанный абруптив. Кофе по-турецки, сваренный в джезве, — {{თურქული ყავა|ту́р-ку-ли къа́-ва|кофе по-турецки}}.",
     "categories": [
-      "food-drinks"
+      "food-drinks",
+      "restaurant"
     ],
     "audio": "audio/ka/words/qava.mp3",
     "verified": false,
@@ -823,7 +826,8 @@
     "soundRu": "ча́-и",
     "context": "Два слога: {{ჩა|ча}}-{{ი|и}}.",
     "categories": [
-      "food-drinks"
+      "food-drinks",
+      "restaurant"
     ],
     "audio": "audio/ka/words/chai.mp3",
     "verified": false,
@@ -838,7 +842,8 @@
     "soundEn": "LOO-dee",
     "soundRu": "лу́-ди",
     "categories": [
-      "food-drinks"
+      "food-drinks",
+      "restaurant"
     ],
     "audio": "audio/ka/words/ludi.mp3",
     "verified": false,
@@ -854,7 +859,8 @@
     "soundRu": "ц'вэ́-ни",
     "context": "{{წ|ц'}} — абруптивное «ц».",
     "categories": [
-      "food-drinks"
+      "food-drinks",
+      "restaurant"
     ],
     "audio": "audio/ka/words/tsveni.mp3",
     "verified": false,
@@ -870,7 +876,8 @@
     "soundRu": "ч'а́-ч'а",
     "context": "Крепкий напиток из виноградных выжимок. {{ჭ|ч'}} — абруптивное «ч».",
     "categories": [
-      "food-drinks"
+      "food-drinks",
+      "restaurant"
     ],
     "audio": "audio/ka/words/chacha.mp3",
     "verified": false,
@@ -886,7 +893,8 @@
     "soundRu": "ми́-нэ-ра-лу-ри ц'къа́-ли",
     "context": "Самые известные грузинские минеральные воды — {{ბორჯომი|бо́р-джо-ми|Боржоми}} и {{ნაბეღლავი|на́-бэгх-ла-ви|Набеглави}}.",
     "categories": [
-      "food-drinks"
+      "food-drinks",
+      "restaurant"
     ],
     "audio": "audio/ka/words/mineraluri-tsqali.mp3",
     "verified": false,
@@ -903,7 +911,8 @@
     "context": "Грузинские лимонады бывают с тархуном ({{ტარხუნა|т'а́р-ху-на|тархун}}), грушей, сливочным вкусом. Самые известные — «Воды Лагидзе».",
     "categories": [
       "food-drinks",
-      "international"
+      "international",
+      "restaurant"
     ],
     "audio": "audio/ka/words/limonati.mp3",
     "verified": false,
@@ -919,7 +928,8 @@
     "soundRu": "ха́-ч'а-п'у-ри",
     "context": "Хлеб с сыром. Круглый — {{იმერული|и́-мэ-ру-ли|имеретинский}}; лодочкой с яйцом и маслом — {{აჭარული|а́-ч'а-ру-ли|аджарский}}. Название — от {{ხაჭო|ха́-ч'о|творог}} и {{პური|п'у́-ри|хлеб}}.",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/khachapuri.mp3",
     "verified": false,
@@ -935,7 +945,8 @@
     "soundRu": "хи́н-к'а-ли",
     "context": "Большие пельмени с бульоном внутри. Едят руками: держат за хвостик, надкусывают и выпивают бульон; хвостик обычно не едят.",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/khinkali.mp3",
     "verified": false,
@@ -951,7 +962,8 @@
     "soundRu": "мц'ва́-ди",
     "context": "Мясо на шампурах, традиционно на углях от виноградной лозы. {{წ|ц'}} — абруптив.",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/mtsvadi.mp3",
     "verified": false,
@@ -967,7 +979,8 @@
     "soundRu": "чу́р-чхэ-ла",
     "context": "Орехи на нитке, много раз обмакнутые в загущённый виноградный сок и высушенные.",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/churchkhela.mp3",
     "verified": false,
@@ -983,7 +996,8 @@
     "soundRu": "ло́-би-а-ни",
     "context": "Как хачапури, но с начинкой из фасоли ({{ლობიო|ло́-би-о|фасоль}}). Особенно известен рачинский.",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/lobiani.mp3",
     "verified": false,
@@ -999,7 +1013,8 @@
     "soundRu": "пха́-ли",
     "context": "Мелко рубленые овощи (шпинат, свёкла, лук-порей) с орехами и специями, скатанные в шарики.",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/pkhali.mp3",
     "verified": false,
@@ -1015,7 +1030,8 @@
     "soundRu": "са́-ци-ви",
     "context": "Индейка или курица в холодном ореховом соусе; обязательное блюдо на Новый год. От {{ცივი|ци́-ви|холодный}}.",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/satsivi.mp3",
     "verified": false,
@@ -1031,7 +1047,8 @@
     "soundRu": "т'къэ́-ма-ли",
     "context": "И сама кислая слива, и соус из неё — к мясу и картошке. Два абруптива подряд: {{ტ|т'}} и {{ყ|къ}}.",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/tqemali.mp3",
     "verified": false,
@@ -1047,7 +1064,8 @@
     "soundRu": "ча́-ка-пу-ли",
     "context": "Весеннее блюдо: молодая баранина или телятина, тушённая с тархуном и белым вином.",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/chakapuli.mp3",
     "verified": false,
@@ -1063,7 +1081,8 @@
     "soundRu": "мч'а́-ди",
     "context": "Лепёшка из кукурузной муки, особенно в Западной Грузии. Хорошо с сыром и лобио. {{ჭ|ч'}} — абруптив.",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/mchadi.mp3",
     "verified": false,
@@ -1079,7 +1098,8 @@
     "soundRu": "ба́д-ри-джа-ни ни́гв-зит",
     "context": "Обжаренные ломтики баклажана, свёрнутые с ореховой пастой и посыпанные гранатом. {{ნიგვზით|ни́гв-зит|с орехами}} — «с орехом»: окончание {{-ით|ит}} значит «с, при помощи».",
     "categories": [
-      "food-dishes"
+      "food-dishes",
+      "restaurant-menu"
     ],
     "audio": "audio/ka/words/badrijani-nigvzit.mp3",
     "verified": false,
