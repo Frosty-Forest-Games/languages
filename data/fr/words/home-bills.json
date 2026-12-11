@@ -1,0 +1,672 @@
+[
+  {
+    "id": "appartement",
+    "concept": "apartment",
+    "text": "l'appartement",
+    "gender": "m",
+    "en": "Apartment, flat",
+    "ru": "Квартира",
+    "ipa": "/la.paʁ.tə.mɑ̃/",
+    "soundEn": "lah-pahr-tuh-MAHⁿ",
+    "soundRu": "ла-пар-тё-ма́ⁿ",
+    "context": "Размер квартиры считают по комнатам: {{un T2|эⁿ тэ дё́|двухкомнатная (спальня + гостиная)}} = гостиная и одна спальня. Студия — {{un studio|эⁿ стю-дьо́|студия}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/appartement.mp3",
+    "verified": false
+  },
+  {
+    "id": "piece",
+    "concept": "room",
+    "text": "la pièce",
+    "gender": "f",
+    "en": "Room",
+    "ru": "Комната",
+    "ipa": "/la pjɛs/",
+    "soundEn": "lah PYES",
+    "soundRu": "ла пьэ́с",
+    "context": "Любая комната. {{un trois-pièces|эⁿ труа-пьэ́с|трёхкомнатная квартира}}. Ещё «монета» и «документ»: {{une pièce d'identité|юн пьэс ди-даⁿ-ти-тэ́|удостоверение личности}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/piece.mp3",
+    "verified": false
+  },
+  {
+    "id": "chambre",
+    "concept": "bedroom",
+    "text": "la chambre",
+    "gender": "f",
+    "en": "Bedroom",
+    "ru": "Спальня",
+    "ipa": "/la ʃɑ̃bʁ/",
+    "soundEn": "lah SHAHⁿBR",
+    "soundRu": "ла ша́ⁿбр",
+    "context": "Ловушка: {{chambre|шаⁿбр|спальня}} — именно спальня (и номер в гостинице), а не «камера». Комната вообще — {{la pièce|ла пьэ́с|комната}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/chambre.mp3",
+    "verified": false
+  },
+  {
+    "id": "salon",
+    "concept": "living-room",
+    "text": "le salon",
+    "gender": "m",
+    "en": "Living room",
+    "ru": "Гостиная",
+    "ipa": "/lə sa.lɔ̃/",
+    "soundEn": "luh sah-LOHⁿ",
+    "soundRu": "лё са-ло́ⁿ",
+    "context": "Ещё говорят {{le séjour|лё сэ-жу́р|гостиная}}. {{salon de thé|са-лоⁿ дё тэ́|чайная, кафе}} — кафе со сладостями.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/salon.mp3",
+    "verified": false
+  },
+  {
+    "id": "cuisine",
+    "concept": "kitchen",
+    "text": "la cuisine",
+    "gender": "f",
+    "en": "Kitchen; cooking",
+    "ru": "Кухня",
+    "ipa": "/la kɥi.zin/",
+    "soundEn": "lah kwee-ZEEN",
+    "soundRu": "ла кюи-зи́н",
+    "context": "И комната, и кухня страны: {{la cuisine française|ла кюи-зин фраⁿ-сэ́з|французская кухня}}. {{faire la cuisine|фэр ла кюи-зи́н|готовить}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/cuisine.mp3",
+    "verified": false
+  },
+  {
+    "id": "salle-de-bains",
+    "concept": "bathroom",
+    "text": "la salle de bains",
+    "gender": "f",
+    "en": "Bathroom",
+    "ru": "Ванная",
+    "ipa": "/la sal də bɛ̃/",
+    "soundEn": "lah sahl duh BAⁿ",
+    "soundRu": "ла саль дё бэ́ⁿ",
+    "context": "Туалет во Франции часто отдельно: {{les toilettes|лэ туа-лэ́т|туалет}} или {{les WC|лэ вэ-сэ́|туалет}}. Ванна — {{la baignoire|ла бэ-ньуа́р|ванна}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/salle-de-bains.mp3",
+    "verified": false
+  },
+  {
+    "id": "balcon",
+    "concept": "balcony",
+    "text": "le balcon",
+    "gender": "m",
+    "en": "Balcony",
+    "ru": "Балкон",
+    "ipa": "/lə bal.kɔ̃/",
+    "soundEn": "luh bahl-KOHⁿ",
+    "soundRu": "лё баль-ко́ⁿ",
+    "context": "Ударение на конце: «баль-ко́ⁿ». Большой балкон-веранда — {{la terrasse|ла тэ-ра́с|терраса}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/balcon.mp3",
+    "verified": false
+  },
+  {
+    "id": "porte",
+    "concept": "door",
+    "text": "la porte",
+    "gender": "f",
+    "en": "Door",
+    "ru": "Дверь",
+    "ipa": "/la pɔʁt/",
+    "soundEn": "lah PORT",
+    "soundRu": "ла по́рт",
+    "context": "Ловушка: не «порт» (порт — {{le port|лё по́р|порт}}). {{Fermez la porte|фэр-мэ ла по́рт|закройте дверь}}. В Париже ворота города — тоже {{porte|порт|дверь, ворота}}: {{Porte de Clichy|порт дё кли-ши́|Порт-де-Клиши}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/porte.mp3",
+    "verified": false
+  },
+  {
+    "id": "fenetre",
+    "concept": "window",
+    "text": "la fenêtre",
+    "gender": "f",
+    "en": "Window",
+    "ru": "Окно",
+    "ipa": "/la fə.nɛtʁ/",
+    "soundEn": "lah fuh-NETR",
+    "soundRu": "ла фё-нэ́тр",
+    "context": "Ставни — {{les volets|лэ во-лэ́|ставни}}: есть почти на каждом французском окне.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/fenetre.mp3",
+    "verified": false
+  },
+  {
+    "id": "etage",
+    "concept": "floor",
+    "text": "l'étage",
+    "gender": "m",
+    "en": "Floor, storey",
+    "ru": "Этаж",
+    "ipa": "/le.taʒ/",
+    "soundEn": "lay-TAHZH",
+    "soundRu": "лэ-та́ж",
+    "context": "Первый этаж — {{le rez-de-chaussée|лё рэ-дё-шо-сэ́|первый (наземный) этаж}}, поэтому {{premier étage|прё-мьэ-рэ-та́ж|«первый этаж»}} = наш второй. В лифте: {{RDC|эр-дэ-сэ́|первый этаж}} или 0.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/etage.mp3",
+    "verified": false
+  },
+  {
+    "id": "rez-de-chaussee",
+    "text": "le rez-de-chaussée",
+    "gender": "m",
+    "en": "Ground floor",
+    "ru": "Первый (наземный) этаж",
+    "ipa": "/lə ʁe.də.ʃo.se/",
+    "soundEn": "luh ray-duh-shoh-SAY",
+    "soundRu": "лё рэ-дё-шо-сэ́",
+    "context": "Сокращённо {{RDC|эр-дэ-сэ́|первый этаж}}. Подвал — {{le sous-sol|лё су-со́ль|подвал, цокольный этаж}} (−1).",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/rez-de-chaussee.mp3",
+    "verified": false
+  },
+  {
+    "id": "ascenseur",
+    "concept": "lift",
+    "text": "l'ascenseur",
+    "gender": "m",
+    "en": "Lift, elevator",
+    "ru": "Лифт",
+    "ipa": "/la.sɑ̃.sœʁ/",
+    "soundEn": "lah-sahⁿ-SUHR",
+    "soundRu": "ла-саⁿ-сё́р",
+    "context": "В старых парижских домах лифт крошечный или его нет вовсе.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/ascenseur.mp3",
+    "verified": false
+  },
+  {
+    "id": "escalier",
+    "concept": "stairs",
+    "text": "l'escalier",
+    "gender": "m",
+    "en": "Stairs",
+    "ru": "Лестница",
+    "ipa": "/lɛs.ka.lje/",
+    "soundEn": "les-kah-LYAY",
+    "soundRu": "лэс-ка-льэ́",
+    "context": "{{r|эр}} на конце не читается. В адресе {{escalier B|эс-ка-льэ бэ́|подъезд Б}} — «подъезд». Приставная лестница — {{l'échelle|лэ-шэ́ль|стремянка, лестница}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/escalier.mp3",
+    "verified": false
+  },
+  {
+    "id": "proprietaire",
+    "concept": "landlord",
+    "text": "le propriétaire",
+    "gender": "m",
+    "en": "Landlord, owner",
+    "ru": "Хозяин, владелец",
+    "ipa": "/lə pʁɔ.pʁi.je.tɛʁ/",
+    "soundEn": "luh proh-pree-yay-TEHR",
+    "soundRu": "лё про-при-йэ-тэ́р",
+    "context": "Хозяйка — {{la propriétaire|ла про-при-йэ-тэ́р|хозяйка}}; в разговоре {{le proprio|лё про-при-йо́|хозяин (разг.)}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/proprietaire.mp3",
+    "verified": false
+  },
+  {
+    "id": "locataire",
+    "concept": "tenant",
+    "text": "le locataire",
+    "gender": "m",
+    "en": "Tenant",
+    "ru": "Арендатор, съёмщик",
+    "ipa": "/lə lɔ.ka.tɛʁ/",
+    "soundEn": "luh loh-kah-TEHR",
+    "soundRu": "лё ло-ка-тэ́р",
+    "context": "Одинаково для мужчины и женщины: {{la locataire|ла ло-ка-тэ́р|съёмщица}}. Снимать — {{louer|луэ|снимать; сдавать}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/locataire.mp3",
+    "verified": false
+  },
+  {
+    "id": "loyer",
+    "concept": "rent",
+    "text": "le loyer",
+    "gender": "m",
+    "en": "Rent",
+    "ru": "Квартплата, аренда",
+    "ipa": "/lə lwa.je/",
+    "soundEn": "luh lwah-YAY",
+    "soundRu": "лё луа-йэ́",
+    "context": "{{loyer charges comprises|луа-йэ шарж коⁿ-при́з|с учётом коммунальных}} или {{hors charges|ор ша́рж|без коммунальных}} — смотрите в объявлении.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/loyer.mp3",
+    "verified": false
+  },
+  {
+    "id": "charges",
+    "text": "les charges",
+    "gender": "f",
+    "en": "Service charges (building)",
+    "ru": "Коммунальные платежи (дома)",
+    "ipa": "/le ʃaʁʒ/",
+    "soundEn": "lay SHAHRZH",
+    "soundRu": "лэ ша́рж",
+    "context": "Платежи за уборку подъезда, лифт, вывоз мусора, иногда отопление и воду. Платятся вместе с квартплатой.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/charges.mp3",
+    "verified": false
+  },
+  {
+    "id": "caution",
+    "concept": "deposit",
+    "text": "la caution",
+    "gender": "f",
+    "en": "Deposit (for renting)",
+    "ru": "Залог",
+    "ipa": "/la ko.sjɔ̃/",
+    "soundEn": "lah koh-SYOHⁿ",
+    "soundRu": "ла ко-сьо́ⁿ",
+    "context": "Официально — {{le dépôt de garantie|лё дэ-по дё га-раⁿ-ти́|залог}}: обычно месячная плата без коммунальных (за меблированную — две). Ещё {{caution|ко-сьо́ⁿ|поручитель}} — человек, который ручается за вас.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/caution.mp3",
+    "verified": false
+  },
+  {
+    "id": "bail",
+    "text": "le bail",
+    "gender": "m",
+    "en": "Lease (rental contract)",
+    "ru": "Договор аренды",
+    "ipa": "/lə baj/",
+    "soundEn": "luh BAHY",
+    "soundRu": "лё ба́й",
+    "context": "Читается «бай». Мн. ч. — {{les baux|лэ бо́|договоры аренды}}. При въезде и выезде составляют {{l'état des lieux|лэ-та дэ льё́|акт осмотра квартиры}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/bail.mp3",
+    "verified": false
+  },
+  {
+    "id": "etat-des-lieux",
+    "text": "l'état des lieux",
+    "gender": "m",
+    "en": "Move-in / move-out inspection",
+    "ru": "Акт осмотра квартиры",
+    "ipa": "/le.ta de ljø/",
+    "soundEn": "lay-tah day LYUH",
+    "soundRu": "лэ-та дэ льё́",
+    "context": "Опись состояния квартиры при въезде и выезде. Записывайте каждую царапину: от этого зависит, вернут ли залог.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/etat-des-lieux.mp3",
+    "verified": false
+  },
+  {
+    "id": "assurance-habitation",
+    "text": "l'assurance habitation",
+    "gender": "f",
+    "en": "Home insurance",
+    "ru": "Страховка жилья",
+    "ipa": "/la.sy.ʁɑ̃.sa.bi.ta.sjɔ̃/",
+    "soundEn": "lah-sü-rahⁿ-sah-bee-tah-SYOHⁿ",
+    "soundRu": "ла-сю-раⁿ-са-би-та-сьо́ⁿ",
+    "context": "Для съёмщика обязательна: хозяин попросит справку — {{une attestation|юн а-тэс-та-сьо́ⁿ|справка}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/assurance-habitation.mp3",
+    "verified": false
+  },
+  {
+    "id": "caf",
+    "text": "la CAF",
+    "gender": "f",
+    "en": "CAF (benefits office: housing aid)",
+    "ru": "Касса семейных пособий (помощь с жильём)",
+    "ipa": "/la kaf/",
+    "soundEn": "lah KAHF",
+    "soundRu": "ла ка́ф",
+    "context": "{{Caisse d'allocations familiales|кэс да-ло-ка-сьоⁿ фа-ми-лья́ль|касса семейных пособий}}. Через неё многие съёмщики, в том числе студенты, получают помощь на квартплату — {{l'APL|ла-пэ-э́ль|жилищное пособие}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/caf.mp3",
+    "verified": false
+  },
+  {
+    "id": "facture",
+    "concept": "utility-bill",
+    "text": "la facture",
+    "gender": "f",
+    "en": "Bill, invoice",
+    "ru": "Счёт (за услуги)",
+    "ipa": "/la fak.tyʁ/",
+    "soundEn": "lah fahk-TÜR",
+    "soundRu": "ла фак-тю́р",
+    "context": "{{la facture d'électricité|ла фак-тюр дэ-лэк-три-си-тэ́|счёт за электричество}}. Счёт в ресторане — {{l'addition|ла-ди-сьо́ⁿ|счёт}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/facture.mp3",
+    "verified": false
+  },
+  {
+    "id": "electricite",
+    "concept": "electricity",
+    "text": "l'électricité",
+    "gender": "f",
+    "en": "Electricity",
+    "ru": "Электричество",
+    "ipa": "/le.lɛk.tʁi.si.te/",
+    "soundEn": "lay-lek-tree-see-TAY",
+    "soundRu": "лэ-лэк-три-си-тэ́",
+    "context": "Главный поставщик — {{EDF|ё-дэ-э́ф|«Электричество Франции»}}. Отключили свет — {{Il y a une coupure de courant|иль-я юн ку-пю-рё дё ку-ра́ⁿ|отключили электричество}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/electricite.mp3",
+    "verified": false
+  },
+  {
+    "id": "gaz",
+    "concept": "gas",
+    "text": "le gaz",
+    "gender": "m",
+    "en": "Gas",
+    "ru": "Газ",
+    "ipa": "/lə ɡaz/",
+    "soundEn": "luh GAHZ",
+    "soundRu": "лё га́з",
+    "context": "{{z|зэд}} на конце читается: «газ». Запах газа — звоните {{GRDF|жэ-эр-дэ-э́ф|газовая аварийная служба}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/gaz.mp3",
+    "verified": false
+  },
+  {
+    "id": "eau-chaude",
+    "concept": "hot-water",
+    "text": "l'eau chaude",
+    "gender": "f",
+    "en": "Hot water",
+    "ru": "Горячая вода",
+    "ipa": "/lo ʃod/",
+    "soundEn": "loh SHOHD",
+    "soundRu": "ло шо́д",
+    "context": "На кранах: {{C|сэ}} — {{chaud|шо|горячая}}, а не «холодная»! Холодная — {{F|эф}} — {{froid|фруа|холодная}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/eau-chaude.mp3",
+    "verified": false
+  },
+  {
+    "id": "chauffage",
+    "concept": "heating",
+    "text": "le chauffage",
+    "gender": "m",
+    "en": "Heating",
+    "ru": "Отопление",
+    "ipa": "/lə ʃo.faʒ/",
+    "soundEn": "luh shoh-FAHZH",
+    "soundRu": "лё шо-фа́ж",
+    "context": "Часто своё в каждой квартире: {{chauffage individuel|шо-фа-жэⁿ-ди-ви-дюэ́ль|индивидуальное отопление}} (электрическое или газовое), или общее — {{collectif|ко-лэк-ти́ф|общее}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/chauffage.mp3",
+    "verified": false
+  },
+  {
+    "id": "chauffe-eau",
+    "concept": "water-heater",
+    "text": "le chauffe-eau",
+    "gender": "m",
+    "en": "Water heater (boiler)",
+    "ru": "Бойлер, водонагреватель",
+    "ipa": "/lə ʃo.fo/",
+    "soundEn": "luh shoh-FOH",
+    "soundRu": "лё шо-фо́",
+    "context": "Ещё говорят {{le ballon d'eau chaude|лё ба-лоⁿ до шо́д|бак горячей воды}}. Часто греет ночью, по дешёвому тарифу; кончилась горячая вода — ждите до утра.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/chauffe-eau.mp3",
+    "verified": false
+  },
+  {
+    "id": "clim",
+    "concept": "air-conditioner",
+    "text": "la clim",
+    "gender": "f",
+    "en": "Air conditioning",
+    "ru": "Кондиционер",
+    "ipa": "/la klim/",
+    "soundEn": "lah KLEEM",
+    "soundRu": "ла кли́м",
+    "context": "Полностью — {{la climatisation|ла кли-ма-ти-за-сьо́ⁿ|кондиционирование}}. В старых квартирах её обычно нет.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/clim.mp3",
+    "verified": false
+  },
+  {
+    "id": "internet",
+    "concept": "internet",
+    "text": "Internet",
+    "en": "Internet",
+    "ru": "Интернет",
+    "ipa": "/ɛ̃.tɛʁ.nɛt/",
+    "soundEn": "aⁿ-tehr-NET",
+    "soundRu": "эⁿ-тэр-нэ́т",
+    "context": "Обычно без артикля: {{sur Internet|сюр эⁿ-тэр-нэ́т|в интернете}}. Домашний роутер — {{la box|ла бо́кс|роутер (от провайдера)}}.",
+    "categories": [
+      "home-bills",
+      "tech"
+    ],
+    "audio": "audio/fr/words/internet.mp3",
+    "verified": false
+  },
+  {
+    "id": "compteur",
+    "concept": "meter",
+    "text": "le compteur",
+    "gender": "m",
+    "en": "Meter (electricity, gas, water)",
+    "ru": "Счётчик",
+    "ipa": "/lə kɔ̃.tœʁ/",
+    "soundEn": "luh kohⁿ-TUHR",
+    "soundRu": "лё коⁿ-тё́р",
+    "context": "{{p|пэ}} не читается. Электросчётчик — часто зелёный {{Linky|лин-ки́|«Линки»}}: показания передаются сами.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/compteur.mp3",
+    "verified": false
+  },
+  {
+    "id": "voisin",
+    "concept": "neighbour",
+    "text": "le voisin",
+    "gender": "m",
+    "en": "Neighbour",
+    "ru": "Сосед",
+    "ipa": "/lə vwa.zɛ̃/",
+    "soundEn": "luh vwah-ZAⁿ",
+    "soundRu": "лё вуа-зэ́ⁿ",
+    "context": "Соседка — {{la voisine|ла вуа-зи́н|соседка}}. В конце мая во многих домах праздник соседей — {{la Fête des voisins|ла фэт дэ вуа-зэ́ⁿ|день соседей}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/voisin.mp3",
+    "verified": false
+  },
+  {
+    "id": "syndic",
+    "concept": "homeowners-association",
+    "text": "le syndic",
+    "gender": "m",
+    "en": "Building management company",
+    "ru": "Управляющая компания дома",
+    "ipa": "/lə sɛ̃.dik/",
+    "soundEn": "luh saⁿ-DEEK",
+    "soundRu": "лё сэⁿ-ди́к",
+    "context": "Управляет общим имуществом дома — {{la copropriété|ла ко-про-при-йэ-тэ́|совместная собственность}}: лифт, подъезд, крыша.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/syndic.mp3",
+    "verified": false
+  },
+  {
+    "id": "gardien",
+    "text": "le gardien",
+    "gender": "m",
+    "en": "Caretaker, concierge",
+    "ru": "Консьерж",
+    "ipa": "/lə ɡaʁ.djɛ̃/",
+    "soundEn": "luh gahr-DYAⁿ",
+    "soundRu": "лё гар-дьэ́ⁿ",
+    "context": "Ж. р. — {{la gardienne|ла гар-дьэ́н|консьержка}}. Принимает посылки, следит за домом. Старое слово — {{la concierge|ла коⁿ-сьэ́рж|консьержка}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/gardien.mp3",
+    "verified": false
+  },
+  {
+    "id": "interphone",
+    "text": "l'interphone",
+    "gender": "m",
+    "en": "Intercom",
+    "ru": "Домофон",
+    "ipa": "/lɛ̃.tɛʁ.fɔn/",
+    "soundEn": "laⁿ-tehr-FON",
+    "soundRu": "лэⁿ-тэр-фо́н",
+    "context": "Кодовый замок на двери — {{le digicode|лё ди-жи-ко́д|кодовый замок}}: код спросите у хозяина.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/interphone.mp3",
+    "verified": false
+  },
+  {
+    "id": "ca-fuit",
+    "concept": "its-leaking",
+    "text": "ça fuit",
+    "en": "It's leaking",
+    "ru": "Протекает",
+    "ipa": "/sa fɥi/",
+    "soundEn": "sah FWEE",
+    "soundRu": "са фюи́",
+    "context": "Протечка — {{une fuite d'eau|юн фюит до́|протечка воды}}. Затопили соседей — {{un dégât des eaux|эⁿ дэ-га дэ-зо́|залив, ущерб от воды}}: сообщите в страховую.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/ca-fuit.mp3",
+    "verified": false
+  },
+  {
+    "id": "plombier",
+    "concept": "plumber",
+    "text": "le plombier",
+    "gender": "m",
+    "en": "Plumber",
+    "ru": "Сантехник",
+    "ipa": "/lə plɔ̃.bje/",
+    "soundEn": "luh plohⁿ-BYAY",
+    "soundRu": "лё плоⁿ-бьэ́",
+    "context": "{{b|бэ}} читается, {{r|эр}} на конце — нет. Срочный вызов дорогой: договаривайтесь о цене заранее — {{un devis|эⁿ дё-ви́|смета}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/plombier.mp3",
+    "verified": false
+  },
+  {
+    "id": "electricien",
+    "concept": "electrician",
+    "text": "l'électricien",
+    "gender": "m",
+    "en": "Electrician",
+    "ru": "Электрик",
+    "ipa": "/le.lɛk.tʁi.sjɛ̃/",
+    "soundEn": "lay-lek-tree-SYAⁿ",
+    "soundRu": "лэ-лэк-три-сьэ́ⁿ",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/electricien.mp3",
+    "verified": false
+  },
+  {
+    "id": "travaux",
+    "concept": "repairs",
+    "text": "les travaux",
+    "gender": "m",
+    "en": "Works, renovation",
+    "ru": "Ремонт (строительные работы)",
+    "ipa": "/le tʁa.vo/",
+    "soundEn": "lay trah-VOH",
+    "soundRu": "лэ тра-во́",
+    "context": "Ед. ч. — {{le travail|лё тра-ва́й|работа}}. На улицах: {{Travaux|тра-во́|дорожные работы}}, {{déviation|дэ-вья-сьо́ⁿ|объезд}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/travaux.mp3",
+    "verified": false
+  },
+  {
+    "id": "ordures",
+    "concept": "rubbish",
+    "text": "les ordures",
+    "gender": "f",
+    "en": "Rubbish, trash",
+    "ru": "Мусор",
+    "ipa": "/le.zɔʁ.dyʁ/",
+    "soundEn": "lay-zor-DÜR",
+    "soundRu": "лэ-зор-дю́р",
+    "context": "В разговоре — {{sortir les poubelles|сор-тир лэ пу-бэ́ль|вынести мусор}}. Сортировка — {{le tri|лё три́|сортировка мусора}}: упаковку обычно в бак с жёлтой крышкой, стекло — в уличный контейнер.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/fr/words/ordures.mp3",
+    "verified": false
+  }
+]

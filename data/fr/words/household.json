@@ -1,0 +1,580 @@
+[
+  {
+    "id": "meubles",
+    "concept": "furniture",
+    "text": "les meubles",
+    "gender": "m",
+    "en": "Furniture",
+    "ru": "Мебель",
+    "ipa": "/le mœbl/",
+    "soundEn": "lay MUHBL",
+    "soundRu": "лэ мё́бль",
+    "context": "Одна вещь — {{un meuble|эⁿ мё́бль|предмет мебели}}. Меблированная квартира — {{un meublé|эⁿ мё-блэ́|меблированная квартира}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/meubles.mp3",
+    "verified": false
+  },
+  {
+    "id": "lit",
+    "concept": "bed",
+    "text": "le lit",
+    "gender": "m",
+    "en": "Bed",
+    "ru": "Кровать",
+    "ipa": "/lə li/",
+    "soundEn": "luh LEE",
+    "soundRu": "лё ли́",
+    "context": "{{t|тэ}} не читается. {{aller au lit|а-лэ о ли́|идти спать}}; двуспальная — {{un grand lit|эⁿ граⁿ ли́|двуспальная кровать}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/lit.mp3",
+    "verified": false
+  },
+  {
+    "id": "chaise",
+    "concept": "chair",
+    "text": "la chaise",
+    "gender": "f",
+    "en": "Chair",
+    "ru": "Стул",
+    "ipa": "/la ʃɛz/",
+    "soundEn": "lah SHEZ",
+    "soundRu": "ла шэ́з",
+    "context": "Кресло — {{le fauteuil|лё фо-тё́й|кресло}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/chaise.mp3",
+    "verified": false
+  },
+  {
+    "id": "canape",
+    "concept": "sofa",
+    "text": "le canapé",
+    "gender": "m",
+    "en": "Sofa",
+    "ru": "Диван",
+    "ipa": "/lə ka.na.pe/",
+    "soundEn": "luh kah-nah-PAY",
+    "soundRu": "лё ка-на-пэ́",
+    "context": "Ещё так называют маленький бутерброд к аперитиву: {{les canapés|лэ ка-на-пэ́|канапе}}. Диван-кровать — {{un canapé-lit|эⁿ ка-на-пэ-ли́|диван-кровать}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/canape.mp3",
+    "verified": false
+  },
+  {
+    "id": "armoire",
+    "concept": "wardrobe",
+    "text": "l'armoire",
+    "gender": "f",
+    "en": "Wardrobe",
+    "ru": "Шкаф (платяной)",
+    "ipa": "/laʁ.mwaʁ/",
+    "soundEn": "lahr-MWAHR",
+    "soundRu": "лар-муа́р",
+    "context": "Встроенный шкаф — {{le placard|лё пла-ка́р|стенной шкаф}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/armoire.mp3",
+    "verified": false
+  },
+  {
+    "id": "frigo",
+    "concept": "fridge",
+    "text": "le frigo",
+    "gender": "m",
+    "en": "Fridge",
+    "ru": "Холодильник",
+    "ipa": "/lə fʁi.ɡo/",
+    "soundEn": "luh free-GOH",
+    "soundRu": "лё фри-го́",
+    "context": "Полностью — {{le réfrigérateur|лё рэ-фри-жэ-ра-тё́р|холодильник}}. Морозилка — {{le congélateur|лё коⁿ-жэ-ла-тё́р|морозилка}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/frigo.mp3",
+    "verified": false
+  },
+  {
+    "id": "cuisiniere",
+    "concept": "stove",
+    "text": "la cuisinière",
+    "gender": "f",
+    "en": "Cooker, stove",
+    "ru": "Плита",
+    "ipa": "/la kɥi.zi.njɛʁ/",
+    "soundEn": "lah kwee-zee-NYEHR",
+    "soundRu": "ла кюи-зи-ньэ́р",
+    "context": "Варочная поверхность — {{les plaques|лэ пла́к|конфорки}}: часто электрические или индукционные — {{à induction|а эⁿ-дюк-сьо́ⁿ|индукционные}}. Ещё {{cuisinière|кюи-зи-ньэ́р|повариха}} — повариха.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/cuisiniere.mp3",
+    "verified": false
+  },
+  {
+    "id": "four",
+    "concept": "oven",
+    "text": "le four",
+    "gender": "m",
+    "en": "Oven",
+    "ru": "Духовка",
+    "ipa": "/lə fuʁ/",
+    "soundEn": "luh FOOR",
+    "soundRu": "лё фу́р",
+    "context": "Микроволновка — {{le micro-ondes|лё ми-кро-о́ⁿд|микроволновка}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/four.mp3",
+    "verified": false
+  },
+  {
+    "id": "machine-a-laver",
+    "concept": "washing-machine",
+    "text": "la machine à laver",
+    "gender": "f",
+    "en": "Washing machine",
+    "ru": "Стиральная машина",
+    "ipa": "/la ma.ʃi.na la.ve/",
+    "soundEn": "lah mah-shee-nah lah-VAY",
+    "soundRu": "ла ма-ши-на ла-вэ́",
+    "context": "Ещё {{le lave-linge|лё лав-лэ́ⁿж|стиральная машина}}; посудомойка — {{le lave-vaisselle|лё лав-вэ-сэ́ль|посудомоечная машина}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/machine-a-laver.mp3",
+    "verified": false
+  },
+  {
+    "id": "vaisselle",
+    "concept": "dishes",
+    "text": "la vaisselle",
+    "gender": "f",
+    "en": "Dishes",
+    "ru": "Посуда",
+    "ipa": "/la vɛ.sɛl/",
+    "soundEn": "lah veh-SEL",
+    "soundRu": "ла вэ-сэ́ль",
+    "context": "{{faire la vaisselle|фэр ла вэ-сэ́ль|мыть посуду}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/vaisselle.mp3",
+    "verified": false
+  },
+  {
+    "id": "tasse",
+    "concept": "cup",
+    "text": "la tasse",
+    "gender": "f",
+    "en": "Cup",
+    "ru": "Чашка",
+    "ipa": "/la tas/",
+    "soundEn": "lah TAHS",
+    "soundRu": "ла та́с",
+    "context": "{{une tasse de thé|юн тас дё тэ́|чашка чая}}. Стакан — {{le verre|лё вэ́р|стакан}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/tasse.mp3",
+    "verified": false
+  },
+  {
+    "id": "assiette",
+    "concept": "plate",
+    "text": "l'assiette",
+    "gender": "f",
+    "en": "Plate",
+    "ru": "Тарелка",
+    "ipa": "/la.sjɛt/",
+    "soundEn": "lah-SYET",
+    "soundRu": "ла-сьэ́т",
+    "context": "В меню {{assiette|а-сьэ́т|тарелка, ассорти}} — «ассорти»: {{assiette de fromages|а-сьэт дё фро-ма́ж|сырная тарелка}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/assiette.mp3",
+    "verified": false
+  },
+  {
+    "id": "cuillere",
+    "concept": "spoon",
+    "text": "la cuillère",
+    "gender": "f",
+    "en": "Spoon",
+    "ru": "Ложка",
+    "ipa": "/la kɥi.jɛʁ/",
+    "soundEn": "lah kwee-YEHR",
+    "soundRu": "ла кюи-йэ́р",
+    "context": "Чайная ложка — {{la petite cuillère|ла пё-тит кюи-йэ́р|чайная ложка}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/cuillere.mp3",
+    "verified": false
+  },
+  {
+    "id": "fourchette",
+    "concept": "fork",
+    "text": "la fourchette",
+    "gender": "f",
+    "en": "Fork",
+    "ru": "Вилка",
+    "ipa": "/la fuʁ.ʃɛt/",
+    "soundEn": "lah foor-SHET",
+    "soundRu": "ла фур-шэ́т",
+    "context": "Ещё «диапазон»: {{une fourchette de prix|юн фур-шэт дё при́|разброс цен}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/fourchette.mp3",
+    "verified": false
+  },
+  {
+    "id": "couteau",
+    "concept": "knife",
+    "text": "le couteau",
+    "gender": "m",
+    "en": "Knife",
+    "ru": "Нож",
+    "ipa": "/lə ku.to/",
+    "soundEn": "luh koo-TOH",
+    "soundRu": "лё ку-то́",
+    "context": "Мн. ч. — {{les couteaux|лэ ку-то́|ножи}} (с {{x|икс}}, но читается так же).",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/couteau.mp3",
+    "verified": false
+  },
+  {
+    "id": "poele",
+    "concept": "frying-pan",
+    "text": "la poêle",
+    "gender": "f",
+    "en": "Frying pan",
+    "ru": "Сковорода",
+    "ipa": "/la pwal/",
+    "soundEn": "lah PWAHL",
+    "soundRu": "ла пуа́ль",
+    "context": "Читается «пуа́ль», не «поэль». Не путать с {{le poêle|лё пуа́ль|печка}} — печкой (м. р., звучит так же).",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/poele.mp3",
+    "verified": false
+  },
+  {
+    "id": "casserole",
+    "concept": "pot",
+    "text": "la casserole",
+    "gender": "f",
+    "en": "Saucepan, pot",
+    "ru": "Кастрюля",
+    "ipa": "/la kas.ʁɔl/",
+    "soundEn": "lah kahs-ROL",
+    "soundRu": "ла кас-ро́ль",
+    "context": "Ловушка: не «кассероль», а обычная кастрюля с ручкой.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/casserole.mp3",
+    "verified": false
+  },
+  {
+    "id": "serviette-de-bain",
+    "concept": "towel",
+    "text": "la serviette de bain",
+    "gender": "f",
+    "en": "Bath towel",
+    "ru": "Банное полотенце",
+    "ipa": "/la sɛʁ.vjɛt də bɛ̃/",
+    "soundEn": "lah sehr-vyet duh BAⁿ",
+    "soundRu": "ла сэр-вьэт дё бэ́ⁿ",
+    "context": "Просто {{la serviette|ла сэр-вьэ́т|салфетка; полотенце}} — и полотенце, и салфетка.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/serviette-de-bain.mp3",
+    "verified": false
+  },
+  {
+    "id": "savon",
+    "concept": "soap",
+    "text": "le savon",
+    "gender": "m",
+    "en": "Soap",
+    "ru": "Мыло",
+    "ipa": "/lə sa.vɔ̃/",
+    "soundEn": "luh sah-VOHⁿ",
+    "soundRu": "лё са-во́ⁿ",
+    "context": "Знаменитое — {{le savon de Marseille|лё са-воⁿ дё мар-сэ́й|марсельское мыло}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/savon.mp3",
+    "verified": false
+  },
+  {
+    "id": "shampooing",
+    "concept": "shampoo",
+    "text": "le shampooing",
+    "gender": "m",
+    "en": "Shampoo",
+    "ru": "Шампунь",
+    "ipa": "/lə ʃɑ̃.pwɛ̃/",
+    "soundEn": "luh shahⁿ-PWAⁿ",
+    "soundRu": "лё шаⁿ-пуэ́ⁿ",
+    "context": "Читается «шаⁿ-пуэⁿ» — по-французски, хотя слово английское.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/shampooing.mp3",
+    "verified": false
+  },
+  {
+    "id": "papier-toilette",
+    "concept": "toilet-paper",
+    "text": "le papier toilette",
+    "gender": "m",
+    "en": "Toilet paper",
+    "ru": "Туалетная бумага",
+    "ipa": "/lə pa.pje twa.lɛt/",
+    "soundEn": "luh pah-pyay twah-LET",
+    "soundRu": "лё па-пьэ туа-лэ́т",
+    "context": "Ещё {{le PQ|лё пэ-кю́|туалетная бумага (разг.)}} — разговорное.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/papier-toilette.mp3",
+    "verified": false
+  },
+  {
+    "id": "ampoule",
+    "concept": "light-bulb",
+    "text": "l'ampoule",
+    "gender": "f",
+    "en": "Light bulb",
+    "ru": "Лампочка",
+    "ipa": "/lɑ̃.pul/",
+    "soundEn": "lahⁿ-POOL",
+    "soundRu": "лаⁿ-пу́ль",
+    "context": "Ещё «мозоль»: {{J'ai une ampoule au pied|жэ юн аⁿ-пу-ло пьэ́|у меня мозоль на ноге}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/ampoule.mp3",
+    "verified": false
+  },
+  {
+    "id": "lampe",
+    "concept": "lamp",
+    "text": "la lampe",
+    "gender": "f",
+    "en": "Lamp",
+    "ru": "Лампа",
+    "ipa": "/la lɑ̃p/",
+    "soundEn": "lah LAHⁿP",
+    "soundRu": "ла ла́ⁿп",
+    "context": "Свет — {{la lumière|ла лю-мьэ́р|свет}}: {{Allume la lumière|а-люм ла лю-мьэ́р|включи свет}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/lampe.mp3",
+    "verified": false
+  },
+  {
+    "id": "prise",
+    "concept": "socket",
+    "text": "la prise",
+    "gender": "f",
+    "en": "Socket (power point)",
+    "ru": "Розетка",
+    "ipa": "/la pʁiz/",
+    "soundEn": "lah PREEZ",
+    "soundRu": "ла при́з",
+    "context": "Французские розетки — со штырьком, 230 В; российская вилка обычно подходит. Удлинитель — {{la rallonge|ла ра-ло́ⁿж|удлинитель}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/prise.mp3",
+    "verified": false
+  },
+  {
+    "id": "poubelle",
+    "concept": "rubbish-bin",
+    "text": "la poubelle",
+    "gender": "f",
+    "en": "Rubbish bin",
+    "ru": "Мусорное ведро",
+    "ipa": "/la pu.bɛl/",
+    "soundEn": "lah poo-BEL",
+    "soundRu": "ла пу-бэ́ль",
+    "context": "Названа в честь префекта Пубеля, который в 1880-х годах ввёл мусорные баки в Париже.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/poubelle.mp3",
+    "verified": false
+  },
+  {
+    "id": "miroir",
+    "concept": "mirror",
+    "text": "le miroir",
+    "gender": "m",
+    "en": "Mirror",
+    "ru": "Зеркало",
+    "ipa": "/lə mi.ʁwaʁ/",
+    "soundEn": "luh mee-RWAHR",
+    "soundRu": "лё ми-руа́р",
+    "context": "Ещё {{la glace|ла гла́с|зеркало; лёд; мороженое}} — и «зеркало», и «лёд», и «мороженое».",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/miroir.mp3",
+    "verified": false
+  },
+  {
+    "id": "oreiller",
+    "concept": "pillow",
+    "text": "l'oreiller",
+    "gender": "m",
+    "en": "Pillow",
+    "ru": "Подушка",
+    "ipa": "/lɔ.ʁɛ.je/",
+    "soundEn": "loh-reh-YAY",
+    "soundRu": "ло-рэ-йэ́",
+    "context": "Связано с {{l'oreille|ло-рэ́й|ухо}} — «ухо»: подушка под ухо.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/oreiller.mp3",
+    "verified": false
+  },
+  {
+    "id": "couette",
+    "concept": "blanket",
+    "text": "la couette",
+    "gender": "f",
+    "en": "Duvet",
+    "ru": "Одеяло",
+    "ipa": "/la kwɛt/",
+    "soundEn": "lah KWET",
+    "soundRu": "ла куэ́т",
+    "context": "Пододеяльник — {{la housse de couette|ла ус дё куэ́т|пододеяльник}}. Плед, тонкое одеяло — {{la couverture|ла ку-вэр-тю́р|плед, покрывало}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/couette.mp3",
+    "verified": false
+  },
+  {
+    "id": "tapis",
+    "concept": "carpet",
+    "text": "le tapis",
+    "gender": "m",
+    "en": "Carpet, rug",
+    "ru": "Ковёр",
+    "ipa": "/lə ta.pi/",
+    "soundEn": "luh tah-PEE",
+    "soundRu": "лё та-пи́",
+    "context": "{{s|эс}} не читается. Лента в аэропорту — {{le tapis à bagages|лё та-пи а ба-га́ж|багажная лента}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/tapis.mp3",
+    "verified": false
+  },
+  {
+    "id": "rideau",
+    "concept": "curtain",
+    "text": "le rideau",
+    "gender": "m",
+    "en": "Curtain",
+    "ru": "Штора",
+    "ipa": "/lə ʁi.do/",
+    "soundEn": "luh ree-DOH",
+    "soundRu": "лё ри-до́",
+    "context": "Мн. ч. — {{les rideaux|лэ ри-до́|шторы}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/rideau.mp3",
+    "verified": false
+  },
+  {
+    "id": "aspirateur",
+    "concept": "vacuum-cleaner",
+    "text": "l'aspirateur",
+    "gender": "m",
+    "en": "Vacuum cleaner",
+    "ru": "Пылесос",
+    "ipa": "/las.pi.ʁa.tœʁ/",
+    "soundEn": "lahs-pee-rah-TUHR",
+    "soundRu": "лас-пи-ра-тё́р",
+    "context": "{{passer l'aspirateur|па-сэ лас-пи-ра-тё́р|пылесосить}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/aspirateur.mp3",
+    "verified": false
+  },
+  {
+    "id": "fer-a-repasser",
+    "concept": "iron",
+    "text": "le fer à repasser",
+    "gender": "m",
+    "en": "Iron (for clothes)",
+    "ru": "Утюг",
+    "ipa": "/lə fɛ.ʁa ʁə.pa.se/",
+    "soundEn": "luh feh-rah ruh-pah-SAY",
+    "soundRu": "лё фэ-ра рё-па-сэ́",
+    "context": "Буквально «железо для глажки». Гладить — {{repasser|рё-па-сэ́|гладить}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/fer-a-repasser.mp3",
+    "verified": false
+  },
+  {
+    "id": "douche",
+    "concept": "shower",
+    "text": "la douche",
+    "gender": "f",
+    "en": "Shower",
+    "ru": "Душ",
+    "ipa": "/la duʃ/",
+    "soundEn": "lah DOOSH",
+    "soundRu": "ла ду́ш",
+    "context": "{{prendre une douche|праⁿ-дрюн ду́ш|принять душ}}.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/douche.mp3",
+    "verified": false
+  },
+  {
+    "id": "robinet",
+    "concept": "tap",
+    "text": "le robinet",
+    "gender": "m",
+    "en": "Tap, faucet",
+    "ru": "Кран",
+    "ipa": "/lə ʁɔ.bi.nɛ/",
+    "soundEn": "luh roh-bee-NEH",
+    "soundRu": "лё ро-би-нэ́",
+    "context": "Вода из-под крана — {{l'eau du robinet|ло дю ро-би-нэ́|вода из-под крана}}: её пьют, она безопасна.",
+    "categories": [
+      "home"
+    ],
+    "audio": "audio/fr/words/robinet.mp3",
+    "verified": false
+  }
+]
