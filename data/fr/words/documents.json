@@ -1,0 +1,708 @@
+[
+  {
+    "id": "prefecture",
+    "text": "la préfecture",
+    "gender": "f",
+    "en": "Préfecture (residence permits office)",
+    "ru": "Префектура (миграционный отдел)",
+    "ipa": "/la pʁe.fɛk.tyʁ/",
+    "soundEn": "lah pray-fek-TÜR",
+    "soundRu": "ла прэ-фэк-тю́р",
+    "context": "Здесь (сейчас чаще онлайн, через сайт {{ANEF|а-нэ́ф|портал для иностранцев}}) оформляют вид на жительство. Нужна запись: {{prendre rendez-vous|праⁿдр раⁿ-дэ-ву́|записаться}}.",
+    "categories": [
+      "documents",
+      "places"
+    ],
+    "audio": "audio/fr/words/prefecture.mp3",
+    "verified": false
+  },
+  {
+    "id": "mairie",
+    "text": "la mairie",
+    "gender": "f",
+    "en": "Town hall",
+    "ru": "Мэрия",
+    "ipa": "/la mɛ.ʁi/",
+    "soundEn": "lah meh-REE",
+    "soundRu": "ла мэ-ри́",
+    "context": "Здесь регистрируют браки и рождения, записывают детей в школу. В Париже свои мэрии в каждом округе. Ещё говорят {{l'hôtel de ville|ло-тэль дё ви́ль|мэрия}}.",
+    "categories": [
+      "documents",
+      "places"
+    ],
+    "audio": "audio/fr/words/mairie.mp3",
+    "verified": false
+  },
+  {
+    "id": "titre-de-sejour",
+    "concept": "residence-permit",
+    "text": "le titre de séjour",
+    "gender": "m",
+    "en": "Residence permit",
+    "ru": "Вид на жительство",
+    "ipa": "/lə titʁ də se.ʒuʁ/",
+    "soundEn": "luh teetr duh say-ZHOOR",
+    "soundRu": "лё титр дё сэ-жу́р",
+    "context": "Общее название любого разрешения на пребывание. Пока его делают, выдают временную справку — {{le récépissé|лё рэ-сэ-пи-сэ́|временное свидетельство}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/titre-de-sejour.mp3",
+    "verified": false
+  },
+  {
+    "id": "carte-de-sejour",
+    "concept": "temporary-residence-permit",
+    "text": "la carte de séjour",
+    "gender": "f",
+    "en": "Residence card (temporary, 1–4 years)",
+    "ru": "Временный вид на жительство",
+    "ipa": "/la kaʁt də se.ʒuʁ/",
+    "soundEn": "lah kahrt duh say-ZHOOR",
+    "soundRu": "ла карт дё сэ-жу́р",
+    "context": "На год или на несколько лет ({{pluriannuelle|плю-ри-а-нюэ́ль|многолетняя}}). Продление — {{le renouvellement|лё рё-ну-вэль-ма́ⁿ|продление}}: подавайте заранее.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/carte-de-sejour.mp3",
+    "verified": false
+  },
+  {
+    "id": "carte-de-resident",
+    "concept": "permanent-residence-permit",
+    "text": "la carte de résident",
+    "gender": "f",
+    "en": "Resident card (10 years)",
+    "ru": "Постоянный вид на жительство (10 лет)",
+    "ipa": "/la kaʁt də ʁe.zi.dɑ̃/",
+    "soundEn": "lah kahrt duh ray-zee-DAHⁿ",
+    "soundRu": "ла карт дё рэ-зи-да́ⁿ",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/carte-de-resident.mp3",
+    "verified": false
+  },
+  {
+    "id": "recepisse",
+    "text": "le récépissé",
+    "gender": "m",
+    "en": "Receipt (temporary permit slip)",
+    "ru": "Временное свидетельство",
+    "ipa": "/lə ʁe.se.pi.se/",
+    "soundEn": "luh ray-say-pee-SAY",
+    "soundRu": "лё рэ-сэ-пи-сэ́",
+    "context": "Справка, что документы поданы: с ней можно жить и работать, пока ждёте карту. Не теряйте.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/recepisse.mp3",
+    "verified": false
+  },
+  {
+    "id": "nationalite",
+    "concept": "citizenship",
+    "text": "la nationalité",
+    "gender": "f",
+    "en": "Nationality, citizenship",
+    "ru": "Гражданство",
+    "ipa": "/la na.sjɔ.na.li.te/",
+    "soundEn": "lah nah-syoh-nah-lee-TAY",
+    "soundRu": "ла на-сьо-на-ли-тэ́",
+    "context": "В анкетах: {{Nationalité : russe|на-сьо-на-ли-тэ́, рюс|гражданство: русское}}. {{ti|си}} перед гласной здесь читается «си».",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/nationalite.mp3",
+    "verified": false
+  },
+  {
+    "id": "demande",
+    "concept": "application",
+    "text": "la demande",
+    "gender": "f",
+    "en": "Application, request",
+    "ru": "Заявление, запрос",
+    "ipa": "/la də.mɑ̃d/",
+    "soundEn": "lah duh-MAHⁿD",
+    "soundRu": "ла дё-ма́ⁿд",
+    "context": "{{faire une demande|фэр юн дё-ма́ⁿд|подать заявление}}. Ловушка: {{demande|дё-ма́ⁿд|просьба}} — просьба, а не «требование».",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/demande.mp3",
+    "verified": false
+  },
+  {
+    "id": "formulaire",
+    "concept": "form",
+    "text": "le formulaire",
+    "gender": "m",
+    "en": "Form",
+    "ru": "Анкета, бланк",
+    "ipa": "/lə fɔʁ.my.lɛʁ/",
+    "soundEn": "luh for-mü-LEHR",
+    "soundRu": "лё фор-мю-лэ́р",
+    "context": "{{remplir un formulaire|раⁿ-пли-рэⁿ фор-мю-лэ́р|заполнить анкету}}. Официальные бланки называются {{Cerfa|сэр-фа́|«Серфа» (номер бланка)}} — у каждого свой номер.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/formulaire.mp3",
+    "verified": false
+  },
+  {
+    "id": "papiers",
+    "concept": "document",
+    "text": "les papiers",
+    "gender": "m",
+    "en": "Papers, documents",
+    "ru": "Документы",
+    "ipa": "/le pa.pje/",
+    "soundEn": "lay pah-PYAY",
+    "soundRu": "лэ па-пьэ́",
+    "context": "{{Vos papiers, s'il vous plaît|во па-пьэ́, силь ву плэ́|ваши документы, пожалуйста}} — так спросит полиция. Официально — {{le document|лё до-кю-ма́ⁿ|документ}}. Нелегал — {{sans-papiers|саⁿ-па-пьэ́|без документов}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/papiers.mp3",
+    "verified": false
+  },
+  {
+    "id": "passeport",
+    "concept": "passport",
+    "text": "le passeport",
+    "gender": "m",
+    "en": "Passport",
+    "ru": "Паспорт",
+    "ipa": "/lə pas.pɔʁ/",
+    "soundEn": "luh pahs-POR",
+    "soundRu": "лё пас-по́р",
+    "context": "{{t|тэ}} не читается. Французы внутри страны чаще показывают {{la carte d'identité|ла карт ди-даⁿ-ти-тэ́|удостоверение личности}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/passeport.mp3",
+    "verified": false
+  },
+  {
+    "id": "carte-didentite",
+    "concept": "id-card",
+    "text": "la carte d'identité",
+    "gender": "f",
+    "en": "ID card",
+    "ru": "Удостоверение личности",
+    "ipa": "/la kaʁt di.dɑ̃.ti.te/",
+    "soundEn": "lah kahrt dee-dahⁿ-tee-TAY",
+    "soundRu": "ла карт ди-даⁿ-ти-тэ́",
+    "context": "Любой документ с фото — {{une pièce d'identité|юн пьэс ди-даⁿ-ти-тэ́|документ, удостоверяющий личность}}: так пишут в списках нужных бумаг.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/carte-didentite.mp3",
+    "verified": false
+  },
+  {
+    "id": "acte-de-naissance",
+    "concept": "birth-certificate",
+    "text": "l'acte de naissance",
+    "gender": "m",
+    "en": "Birth certificate",
+    "ru": "Свидетельство о рождении",
+    "ipa": "/lakt də nɛ.sɑ̃s/",
+    "soundEn": "lahkt duh neh-SAHⁿS",
+    "soundRu": "лакт дё нэ-са́ⁿс",
+    "context": "Иностранный документ нужен с переводом присяжного переводчика — {{traducteur assermenté|тра-дюк-тёр а-сэр-маⁿ-тэ́|присяжный переводчик}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/acte-de-naissance.mp3",
+    "verified": false
+  },
+  {
+    "id": "copie",
+    "concept": "copy",
+    "text": "la copie",
+    "gender": "f",
+    "en": "Copy",
+    "ru": "Копия",
+    "ipa": "/la kɔ.pi/",
+    "soundEn": "lah koh-PEE",
+    "soundRu": "ла ко-пи́",
+    "context": "Ксерокопия — {{la photocopie|ла фо-то-ко-пи́|ксерокопия}}. Заверенная копия — {{copie certifiée conforme|ко-пи сэр-ти-фьэ коⁿ-фо́рм|заверенная копия}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/copie.mp3",
+    "verified": false
+  },
+  {
+    "id": "traduction",
+    "concept": "translation",
+    "text": "la traduction",
+    "gender": "f",
+    "en": "Translation",
+    "ru": "Перевод",
+    "ipa": "/la tʁa.dyk.sjɔ̃/",
+    "soundEn": "lah trah-dük-SYOHⁿ",
+    "soundRu": "ла тра-дюк-сьо́ⁿ",
+    "context": "Для официальных бумаг нужен перевод {{traducteur assermenté|тра-дюк-тёр а-сэр-маⁿ-тэ́|присяжный переводчик}}; нотариус во Франции переводы не заверяет. Переводчик — {{le traducteur|лё тра-дюк-тё́р|переводчик}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/traduction.mp3",
+    "verified": false
+  },
+  {
+    "id": "notaire",
+    "concept": "notary",
+    "text": "le notaire",
+    "gender": "m",
+    "en": "Notary",
+    "ru": "Нотариус",
+    "ipa": "/lə nɔ.tɛʁ/",
+    "soundEn": "luh noh-TEHR",
+    "soundRu": "лё но-тэ́р",
+    "context": "Во Франции к нотариусу ходят в основном при покупке жилья и наследстве.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/notaire.mp3",
+    "verified": false
+  },
+  {
+    "id": "apostille",
+    "concept": "apostille",
+    "text": "l'apostille",
+    "gender": "f",
+    "en": "Apostille",
+    "ru": "Апостиль",
+    "ipa": "/la.pɔs.tij/",
+    "soundEn": "lah-pos-TEEY",
+    "soundRu": "ла-пос-ти́й",
+    "context": "{{ill|ий}} читается «ий»: «а-пос-ти́й». Ставится на документ в той стране, где его выдали.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/apostille.mp3",
+    "verified": false
+  },
+  {
+    "id": "signature",
+    "concept": "signature",
+    "text": "la signature",
+    "gender": "f",
+    "en": "Signature",
+    "ru": "Подпись",
+    "ipa": "/la si.ɲa.tyʁ/",
+    "soundEn": "lah see-nyah-TÜR",
+    "soundRu": "ла си-ньа-тю́р",
+    "context": "{{gn|нь}} читается «нь». Подписать — {{signer|си-ньэ́|подписывать}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/signature.mp3",
+    "verified": false
+  },
+  {
+    "id": "timbre-fiscal",
+    "concept": "state-fee",
+    "text": "le timbre fiscal",
+    "gender": "m",
+    "en": "Tax stamp (state fee)",
+    "ru": "Госпошлина (марка)",
+    "ipa": "/lə tɛ̃.bʁə fis.kal/",
+    "soundEn": "luh taⁿ-bruh fees-KAHL",
+    "soundRu": "лё тэⁿ-брё фис-ка́ль",
+    "context": "Пошлину платят, покупая электронную марку на сайте или в табачном киоске. Почтовая марка — {{le timbre|лё тэ́ⁿбр|марка}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/timbre-fiscal.mp3",
+    "verified": false
+  },
+  {
+    "id": "delai",
+    "concept": "deadline",
+    "text": "le délai",
+    "gender": "m",
+    "en": "Deadline; waiting time",
+    "ru": "Срок",
+    "ipa": "/lə de.lɛ/",
+    "soundEn": "luh day-LEH",
+    "soundRu": "лё дэ-лэ́",
+    "context": "{{dans les délais|даⁿ лэ дэ-лэ́|в срок}}, {{Quel est le délai ?|кэ-лэ лё дэ-лэ́|сколько ждать?}}",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/delai.mp3",
+    "verified": false
+  },
+  {
+    "id": "decision",
+    "concept": "decision",
+    "text": "la décision",
+    "gender": "f",
+    "en": "Decision",
+    "ru": "Решение",
+    "ipa": "/la de.si.zjɔ̃/",
+    "soundEn": "lah day-see-ZYOHⁿ",
+    "soundRu": "ла дэ-си-зьо́ⁿ",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/decision.mp3",
+    "verified": false
+  },
+  {
+    "id": "accepte",
+    "concept": "approved",
+    "text": "accepté",
+    "en": "Approved, accepted",
+    "ru": "Одобрено, принято",
+    "ipa": "/ak.sɛp.te/",
+    "soundEn": "ahk-sep-TAY",
+    "soundRu": "ак-сэп-тэ́",
+    "context": "Ж. р.: {{acceptée|ак-сэп-тэ́|одобрена}}: {{Votre demande a été acceptée|во-трё дё-маⁿ-да э-тэ ак-сэп-тэ́|ваше заявление одобрено}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/accepte.mp3",
+    "verified": false
+  },
+  {
+    "id": "refus",
+    "concept": "refusal",
+    "text": "le refus",
+    "gender": "m",
+    "en": "Refusal",
+    "ru": "Отказ",
+    "ipa": "/lə ʁə.fy/",
+    "soundEn": "luh ruh-FÜ",
+    "soundRu": "лё рё-фю́",
+    "context": "{{s|эс}} не читается. Отказать — {{refuser|рё-фю-зэ́|отказывать}}. Обжаловать — {{faire un recours|фэ-рэⁿ рё-ку́р|подать жалобу}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/refus.mp3",
+    "verified": false
+  },
+  {
+    "id": "renouvellement",
+    "concept": "extension",
+    "text": "le renouvellement",
+    "gender": "m",
+    "en": "Renewal, extension",
+    "ru": "Продление",
+    "ipa": "/lə ʁə.nu.vɛl.mɑ̃/",
+    "soundEn": "luh ruh-noo-vel-MAHⁿ",
+    "soundRu": "лё рё-ну-вэль-ма́ⁿ",
+    "context": "{{le renouvellement du titre de séjour|лё рё-ну-вэль-маⁿ дю титр дё сэ-жу́р|продление вида на жительство}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/renouvellement.mp3",
+    "verified": false
+  },
+  {
+    "id": "reservation",
+    "concept": "booking",
+    "text": "la réservation",
+    "gender": "f",
+    "en": "Booking, reservation",
+    "ru": "Бронь",
+    "ipa": "/la ʁe.zɛʁ.va.sjɔ̃/",
+    "soundEn": "lah ray-zehr-vah-SYOHⁿ",
+    "soundRu": "ла рэ-зэр-ва-сьо́ⁿ",
+    "context": "Отель, столик, билет — {{réservation|рэ-зэр-ва-сьо́ⁿ|бронь}}; к врачу и в учреждение — {{rendez-vous|раⁿ-дэ-ву́|запись, встреча}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/reservation.mp3",
+    "verified": false
+  },
+  {
+    "id": "file-dattente",
+    "concept": "queue",
+    "text": "la file d'attente",
+    "gender": "f",
+    "en": "Queue",
+    "ru": "Очередь",
+    "ipa": "/la fil da.tɑ̃t/",
+    "soundEn": "lah feel dah-TAHⁿT",
+    "soundRu": "ла филь да-та́ⁿт",
+    "context": "В разговоре — {{la queue|ла кё́|очередь}}: {{faire la queue|фэр ла кё́|стоять в очереди}}. Влезть без очереди — грубость.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/file-dattente.mp3",
+    "verified": false
+  },
+  {
+    "id": "guichet",
+    "text": "le guichet",
+    "gender": "m",
+    "en": "Counter, desk window",
+    "ru": "Окошко, стойка",
+    "ipa": "/lə ɡi.ʃɛ/",
+    "soundEn": "luh gee-SHEH",
+    "soundRu": "лё ги-шэ́",
+    "context": "На почте, в вокзальной кассе, в префектуре: {{Guichet 3|ги-шэ труа́|окно 3}}. Банкомат в народе — {{le guichet automatique|лё ги-шэ о-то-ма-ти́к|банкомат}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/guichet.mp3",
+    "verified": false
+  },
+  {
+    "id": "inscription",
+    "concept": "registration",
+    "text": "l'inscription",
+    "gender": "f",
+    "en": "Registration, enrolment",
+    "ru": "Регистрация, запись",
+    "ipa": "/lɛ̃s.kʁip.sjɔ̃/",
+    "soundEn": "laⁿs-kreep-SYOHⁿ",
+    "soundRu": "лэⁿс-крип-сьо́ⁿ",
+    "context": "{{s|эс}} и {{p|пэ}} читаются. {{s'inscrire|сэⁿс-кри́р|записаться}} в школу, в спортзал, на курсы.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/inscription.mp3",
+    "verified": false
+  },
+  {
+    "id": "adresse",
+    "concept": "address",
+    "text": "l'adresse",
+    "gender": "f",
+    "en": "Address",
+    "ru": "Адрес",
+    "ipa": "/la.dʁɛs/",
+    "soundEn": "lah-DRES",
+    "soundRu": "ла-дрэ́с",
+    "context": "Одна {{d|дэ}}, две {{s|эс}}. Подтверждение адреса — {{un justificatif de domicile|эⁿ жюс-ти-фи-ка-тиф дё до-ми-си́ль|подтверждение адреса}}: свежий счёт за электричество или договор аренды.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/adresse.mp3",
+    "verified": false
+  },
+  {
+    "id": "date-de-naissance",
+    "concept": "date-of-birth",
+    "text": "la date de naissance",
+    "gender": "f",
+    "en": "Date of birth",
+    "ru": "Дата рождения",
+    "ipa": "/la dat də nɛ.sɑ̃s/",
+    "soundEn": "lah daht duh neh-SAHⁿS",
+    "soundRu": "ла дат дё нэ-са́ⁿс",
+    "context": "Даты пишут «день/месяц/год»: 05/03/1990 — 5 марта.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/date-de-naissance.mp3",
+    "verified": false
+  },
+  {
+    "id": "lieu-de-naissance",
+    "concept": "place-of-birth",
+    "text": "le lieu de naissance",
+    "gender": "m",
+    "en": "Place of birth",
+    "ru": "Место рождения",
+    "ipa": "/lə ljø də nɛ.sɑ̃s/",
+    "soundEn": "luh lyuh duh neh-SAHⁿS",
+    "soundRu": "лё льё дё нэ-са́ⁿс",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/lieu-de-naissance.mp3",
+    "verified": false
+  },
+  {
+    "id": "situation-familiale",
+    "concept": "marital-status",
+    "text": "la situation familiale",
+    "gender": "f",
+    "en": "Marital status",
+    "ru": "Семейное положение",
+    "ipa": "/la si.tɥa.sjɔ̃ fa.mi.ljal/",
+    "soundEn": "lah see-twah-syohⁿ fah-mee-LYAHL",
+    "soundRu": "ла си-тюа-сьоⁿ фа-ми-лья́ль",
+    "context": "Варианты: {{célibataire|сэ-ли-ба-тэ́р|холост, не замужем}}, {{marié(e)|ма-рьэ́|женат, замужем}}, {{pacsé(e)|пак-сэ́|в гражданском союзе}}, {{divorcé(e)|ди-вор-сэ́|разведён(а)}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/situation-familiale.mp3",
+    "verified": false
+  },
+  {
+    "id": "prenom",
+    "concept": "first-name",
+    "text": "le prénom",
+    "gender": "m",
+    "en": "First name",
+    "ru": "Имя",
+    "ipa": "/lə pʁe.nɔ̃/",
+    "soundEn": "luh pray-NOHⁿ",
+    "soundRu": "лё прэ-но́ⁿ",
+    "context": "Отчества во Франции нет. В анкете может быть несколько имён: {{prénoms|прэ-но́ⁿ|имена}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/prenom.mp3",
+    "verified": false
+  },
+  {
+    "id": "nom",
+    "concept": "surname",
+    "text": "le nom",
+    "gender": "m",
+    "en": "Surname",
+    "ru": "Фамилия",
+    "ipa": "/lə nɔ̃/",
+    "soundEn": "luh NOHⁿ",
+    "soundRu": "лё но́ⁿ",
+    "context": "Ловушка: {{nom|ноⁿ|фамилия}} в анкетах — фамилия, а не имя! Полностью — {{nom de famille|ноⁿ дё фа-ми́й|фамилия}}; девичья — {{nom de naissance|ноⁿ дё нэ-са́ⁿс|фамилия при рождении}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/nom.mp3",
+    "verified": false
+  },
+  {
+    "id": "numero-de-securite-sociale",
+    "concept": "personal-number",
+    "text": "le numéro de sécurité sociale",
+    "gender": "m",
+    "en": "Social security number",
+    "ru": "Номер социального страхования",
+    "ipa": "/lə ny.me.ʁo də se.ky.ʁi.te sɔ.sjal/",
+    "soundEn": "luh nü-may-roh duh say-kü-ree-tay soh-SYAHL",
+    "soundRu": "лё ню-мэ-ро дё сэ-кю-ри-тэ со-сья́ль",
+    "context": "13 цифр (и ещё 2 контрольные), личный номер на всю жизнь; первая цифра — пол (1 — мужчина, 2 — женщина). Он же на карте медицинского страхования.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/numero-de-securite-sociale.mp3",
+    "verified": false
+  },
+  {
+    "id": "sexe",
+    "concept": "sex",
+    "text": "le sexe",
+    "gender": "m",
+    "en": "Sex (on forms)",
+    "ru": "Пол",
+    "ipa": "/lə sɛks/",
+    "soundEn": "luh SEKS",
+    "soundRu": "лё сэ́кс",
+    "context": "В анкетах: {{M|эм|мужской}} — {{masculin|мас-кю-лэ́ⁿ|мужской}}, {{F|эф|женский}} — {{féminin|фэ-ми-нэ́ⁿ|женский}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/sexe.mp3",
+    "verified": false
+  },
+  {
+    "id": "valable",
+    "concept": "valid",
+    "text": "valable",
+    "en": "Valid",
+    "ru": "Действительный",
+    "ipa": "/va.labl/",
+    "soundEn": "vah-LAHBL",
+    "soundRu": "ва-ла́бль",
+    "context": "{{valable jusqu'au…|ва-лабль жюс-ко́|действителен до…}}. Билет: {{valable 1 h 30|ва-лабль ю-нёр тра́ⁿт|действует полтора часа}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/valable.mp3",
+    "verified": false
+  },
+  {
+    "id": "perime",
+    "concept": "expired",
+    "text": "périmé",
+    "en": "Expired",
+    "ru": "Просроченный",
+    "ipa": "/pe.ʁi.me/",
+    "soundEn": "pay-ree-MAY",
+    "soundRu": "пэ-ри-мэ́",
+    "context": "И документ, и продукт: {{Ce yaourt est périmé|сё я-ур-тэ пэ-ри-мэ́|этот йогурт просрочен}}. О документах ещё {{expiré|экс-пи-рэ́|истёк}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/perime.mp3",
+    "verified": false
+  },
+  {
+    "id": "tampon",
+    "concept": "stamp",
+    "text": "le tampon",
+    "gender": "m",
+    "en": "Stamp (seal)",
+    "ru": "Печать, штамп",
+    "ipa": "/lə tɑ̃.pɔ̃/",
+    "soundEn": "luh tahⁿ-POHⁿ",
+    "soundRu": "лё таⁿ-по́ⁿ",
+    "context": "Ещё «тампон». Почтовая марка — {{le timbre|лё тэ́ⁿбр|марка}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/tampon.mp3",
+    "verified": false
+  },
+  {
+    "id": "attestation",
+    "concept": "certificate",
+    "text": "l'attestation",
+    "gender": "f",
+    "en": "Certificate, official note",
+    "ru": "Справка",
+    "ipa": "/la.tɛs.ta.sjɔ̃/",
+    "soundEn": "lah-tes-tah-SYOHⁿ",
+    "soundRu": "ла-тэс-та-сьо́ⁿ",
+    "context": "Французы любят справки: {{attestation d'assurance|а-тэс-та-сьоⁿ да-сю-ра́ⁿс|справка о страховке}}, {{attestation de travail|а-тэс-та-сьоⁿ дё тра-ва́й|справка с работы}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/attestation.mp3",
+    "verified": false
+  },
+  {
+    "id": "contrat",
+    "concept": "contract",
+    "text": "le contrat",
+    "gender": "m",
+    "en": "Contract",
+    "ru": "Договор, контракт",
+    "ipa": "/lə kɔ̃.tʁa/",
+    "soundEn": "luh kohⁿ-TRAH",
+    "soundRu": "лё коⁿ-тра́",
+    "context": "{{t|тэ}} не читается. Трудовой — {{le contrat de travail|лё коⁿ-тра дё тра-ва́й|трудовой договор}}: {{CDI|сэ-дэ-и́|бессрочный}} или {{CDD|сэ-дэ-дэ́|срочный}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/contrat.mp3",
+    "verified": false
+  },
+  {
+    "id": "impots",
+    "concept": "revenue-service",
+    "text": "les impôts",
+    "gender": "m",
+    "en": "Taxes; tax office",
+    "ru": "Налоги; налоговая",
+    "ipa": "/le.zɛ̃.po/",
+    "soundEn": "lay-zaⁿ-POH",
+    "soundRu": "лэ-зэⁿ-по́",
+    "context": "Декларацию подают весной на сайте {{impots.gouv.fr|эⁿ-по пуэ гув пуэ эф э́р|сайт налоговой}}. Налоговая — {{le centre des impôts|лё саⁿ-трё дэ-зэⁿ-по́|налоговая инспекция}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/fr/words/impots.mp3",
+    "verified": false
+  }
+]

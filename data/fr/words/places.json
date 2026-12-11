@@ -1,0 +1,194 @@
+[
+  {
+    "id": "ecole",
+    "concept": "school",
+    "text": "l'école",
+    "gender": "f",
+    "en": "School",
+    "ru": "Школа",
+    "ipa": "/le.kɔl/",
+    "soundEn": "lay-KOL",
+    "soundRu": "лэ-ко́ль",
+    "context": "Начальная — {{l'école primaire|лэ-коль при-мэ́р|начальная школа}}, средняя — {{le collège|лё ко-лэ́ж|средняя школа (11–15 лет)}} (не колледж!), старшая — {{le lycée|лё ли-сэ́|старшая школа}}.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/fr/words/ecole.mp3",
+    "verified": false
+  },
+  {
+    "id": "maternelle",
+    "concept": "kindergarten",
+    "text": "la maternelle",
+    "gender": "f",
+    "en": "Nursery school (3–6)",
+    "ru": "Детский сад (3–6 лет)",
+    "ipa": "/la ma.tɛʁ.nɛl/",
+    "soundEn": "lah mah-tehr-NEL",
+    "soundRu": "ла ма-тэр-нэ́ль",
+    "context": "Полностью — {{l'école maternelle|лэ-коль ма-тэр-нэ́ль|детский сад}}: бесплатная и обязательная с 3 лет. Ясли — {{la crèche|ла крэ́ш|ясли}}.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/fr/words/maternelle.mp3",
+    "verified": false
+  },
+  {
+    "id": "eglise",
+    "concept": "church",
+    "text": "l'église",
+    "gender": "f",
+    "en": "Church",
+    "ru": "Церковь",
+    "ipa": "/le.ɡliz/",
+    "soundEn": "lay-GLEEZ",
+    "soundRu": "лэ-гли́з",
+    "context": "Православная церковь — {{l'église orthodoxe|лэ-гли-зор-то-до́кс|православная церковь}}. Месса — {{la messe|ла мэ́с|месса}}.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/fr/words/eglise.mp3",
+    "verified": false
+  },
+  {
+    "id": "cathedrale",
+    "concept": "cathedral",
+    "text": "la cathédrale",
+    "gender": "f",
+    "en": "Cathedral",
+    "ru": "Собор",
+    "ipa": "/la ka.te.dʁal/",
+    "soundEn": "lah kah-tay-DRAHL",
+    "soundRu": "ла ка-тэ-дра́ль",
+    "context": "{{th|тэ-а́ш}} читается «т». {{Notre-Dame de Paris|но-трё-дам дё па-ри́|Собор Парижской Богоматери}}.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/fr/words/cathedrale.mp3",
+    "verified": false
+  },
+  {
+    "id": "abbaye",
+    "concept": "monastery",
+    "text": "l'abbaye",
+    "gender": "f",
+    "en": "Abbey, monastery",
+    "ru": "Аббатство, монастырь",
+    "ipa": "/la.be.i/",
+    "soundEn": "lah-bay-EE",
+    "soundRu": "ла-бэ-и́",
+    "context": "Читается «а-бэ-и́». Знаменитое — {{le Mont-Saint-Michel|лё моⁿ-сэⁿ-ми-шэ́ль|Мон-Сен-Мишель}}. Монастырь вообще — {{le monastère|лё мо-нас-тэ́р|монастырь}}.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/fr/words/abbaye.mp3",
+    "verified": false
+  },
+  {
+    "id": "chateau-fort",
+    "concept": "fortress",
+    "text": "le château fort",
+    "gender": "m",
+    "en": "Fortress, castle",
+    "ru": "Крепость, замок",
+    "ipa": "/lə ʃa.to fɔʁ/",
+    "soundEn": "luh shah-toh FOR",
+    "soundRu": "лё ша-то фо́р",
+    "context": "Просто {{château|ша-то́|замок, дворец}} — и замок, и дворец, и даже винодельня: {{les châteaux de la Loire|лэ ша-то дё ла луа́р|замки Луары}}.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/fr/words/chateau-fort.mp3",
+    "verified": false
+  },
+  {
+    "id": "ambassade",
+    "concept": "embassy",
+    "text": "l'ambassade",
+    "gender": "f",
+    "en": "Embassy",
+    "ru": "Посольство",
+    "ipa": "/lɑ̃.ba.sad/",
+    "soundEn": "lahⁿ-bah-SAHD",
+    "soundRu": "лаⁿ-ба-са́д",
+    "context": "Консульство — {{le consulat|лё коⁿ-сю-ла́|консульство}}.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/fr/words/ambassade.mp3",
+    "verified": false
+  },
+  {
+    "id": "commissariat",
+    "concept": "police-station",
+    "text": "le commissariat",
+    "gender": "m",
+    "en": "Police station",
+    "ru": "Полицейский участок",
+    "ipa": "/lə kɔ.mi.sa.ʁja/",
+    "soundEn": "luh koh-mee-sah-RYAH",
+    "soundRu": "лё ко-ми-са-рья́",
+    "context": "Заявление о краже — {{porter plainte|пор-тэ плэ́ⁿт|подать заявление}}. В деревнях — {{la gendarmerie|ла жаⁿ-дар-мё-ри́|жандармерия}}.",
+    "categories": [
+      "places",
+      "emergencies"
+    ],
+    "audio": "audio/fr/words/commissariat.mp3",
+    "verified": false
+  },
+  {
+    "id": "poste",
+    "concept": "post-office",
+    "text": "la poste",
+    "gender": "f",
+    "en": "Post office",
+    "ru": "Почта",
+    "ipa": "/la pɔst/",
+    "soundEn": "lah POST",
+    "soundRu": "ла по́ст",
+    "context": "{{La Poste|ла по́ст|«Почта» (компания)}} — жёлтая вывеска. Посылка — {{le colis|лё ко-ли́|посылка}}; её часто можно забрать в магазине-пункте выдачи — {{le point relais|лё пуэⁿ рё-лэ́|пункт выдачи}}.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/fr/words/poste.mp3",
+    "verified": false
+  },
+  {
+    "id": "salle-de-sport",
+    "concept": "gym",
+    "text": "la salle de sport",
+    "gender": "f",
+    "en": "Gym",
+    "ru": "Спортзал",
+    "ipa": "/la sal də spɔʁ/",
+    "soundEn": "lah sahl duh SPOR",
+    "soundRu": "ла саль дё спо́р",
+    "context": "Ещё {{la salle de gym|ла саль дё жи́м|спортзал}}. Бассейн — {{la piscine|ла пи-си́н|бассейн}}.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/fr/words/salle-de-sport.mp3",
+    "verified": false
+  },
+  {
+    "id": "zoo",
+    "concept": "zoo",
+    "text": "le zoo",
+    "gender": "m",
+    "en": "Zoo",
+    "ru": "Зоопарк",
+    "ipa": "/lə zo/",
+    "soundEn": "luh ZOH",
+    "soundRu": "лё зо́",
+    "context": "Читается «зо», одним слогом.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/fr/words/zoo.mp3",
+    "verified": false
+  }
+]

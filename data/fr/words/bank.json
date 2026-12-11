@@ -1,0 +1,352 @@
+[
+  {
+    "id": "banque",
+    "concept": "bank",
+    "text": "la banque",
+    "gender": "f",
+    "en": "Bank",
+    "ru": "Банк",
+    "ipa": "/la bɑ̃k/",
+    "soundEn": "lah BAHⁿK",
+    "soundRu": "ла ба́ⁿк",
+    "context": "Счёт — {{le compte|лё ко́ⁿт|счёт}} ({{p|пэ}} не читается): {{ouvrir un compte|у-ври-рэⁿ ко́ⁿт|открыть счёт}}. Много банков работают онлайн.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/banque.mp3",
+    "verified": false
+  },
+  {
+    "id": "agence",
+    "concept": "branch",
+    "text": "l'agence",
+    "gender": "f",
+    "en": "Branch (of a bank); agency",
+    "ru": "Отделение (банка); агентство",
+    "ipa": "/la.ʒɑ̃s/",
+    "soundEn": "lah-ZHAHⁿS",
+    "soundRu": "ла-жа́ⁿс",
+    "context": "{{l'agence bancaire|ла-жаⁿс баⁿ-кэ́р|отделение банка}}, {{l'agence immobilière|ла-жаⁿс и-мо-би-льэ́р|агентство недвижимости}}. Часто работает по записи — {{sur rendez-vous|сюр раⁿ-дэ-ву́|по записи}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/agence.mp3",
+    "verified": false
+  },
+  {
+    "id": "rib",
+    "text": "le RIB",
+    "gender": "m",
+    "en": "Bank details (account slip)",
+    "ru": "Банковские реквизиты",
+    "ipa": "/lə ʁib/",
+    "soundEn": "luh REEB",
+    "soundRu": "лё ри́б",
+    "context": "{{Relevé d'identité bancaire|рёль-вэ ди-даⁿ-ти-тэ баⁿ-кэ́р|выписка с реквизитами}}: листок с номером счёта — {{l'IBAN|ли-ба́ⁿ|номер счёта IBAN}}. Его просят везде: работодатель, хозяин квартиры, {{la CAF|ла ка́ф|касса пособий}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/rib.mp3",
+    "verified": false
+  },
+  {
+    "id": "carte-bleue",
+    "text": "la carte bleue",
+    "gender": "f",
+    "en": "Bank card (CB)",
+    "ru": "Банковская карта",
+    "ipa": "/la kaʁt blø/",
+    "soundEn": "lah kahrt BLUH",
+    "soundRu": "ла карт блё́",
+    "context": "Так по привычке называют любую банковскую карту; на кассах — {{CB|сэ-бэ́|карта}}: {{Je paie par CB|жё пэ пар сэ-бэ́|плачу картой}}. Бесконтактно — {{sans contact|саⁿ коⁿ-та́кт|бесконтактно}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/carte-bleue.mp3",
+    "verified": false
+  },
+  {
+    "id": "code-confidentiel",
+    "concept": "pin-code",
+    "text": "le code confidentiel",
+    "gender": "m",
+    "en": "PIN code",
+    "ru": "ПИН-код",
+    "ipa": "/lə kɔd kɔ̃.fi.dɑ̃.sjɛl/",
+    "soundEn": "luh kod kohⁿ-fee-dahⁿ-SYEL",
+    "soundRu": "лё код коⁿ-фи-даⁿ-сьэ́ль",
+    "context": "Обычно просто {{le code|лё ко́д|код}}. Три ошибки подряд — и карта заблокирована.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/code-confidentiel.mp3",
+    "verified": false
+  },
+  {
+    "id": "solde",
+    "concept": "balance",
+    "text": "le solde",
+    "gender": "m",
+    "en": "Balance",
+    "ru": "Баланс, остаток",
+    "ipa": "/lə sɔld/",
+    "soundEn": "luh SOLD",
+    "soundRu": "лё со́льд",
+    "context": "Не путать с {{les soldes|лэ со́льд|распродажа}} (распродажа). В банкомате: {{Consulter le solde|коⁿ-сюль-тэ лё со́льд|узнать баланс}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/solde.mp3",
+    "verified": false
+  },
+  {
+    "id": "virement",
+    "concept": "bank-transfer",
+    "text": "le virement",
+    "gender": "m",
+    "en": "Bank transfer",
+    "ru": "Перевод (денег)",
+    "ipa": "/lə viʁ.mɑ̃/",
+    "soundEn": "luh veer-MAHⁿ",
+    "soundRu": "лё вир-ма́ⁿ",
+    "context": "Квартплату и зарплату переводят так: {{faire un virement|фэ-рэⁿ вир-ма́ⁿ|сделать перевод}}. Мгновенный перевод — {{virement instantané|вир-маⁿ эⁿс-таⁿ-та-нэ́|мгновенный перевод}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/virement.mp3",
+    "verified": false
+  },
+  {
+    "id": "retrait",
+    "concept": "cash-withdrawal",
+    "text": "le retrait",
+    "gender": "m",
+    "en": "Cash withdrawal",
+    "ru": "Снятие наличных",
+    "ipa": "/lə ʁə.tʁɛ/",
+    "soundEn": "luh ruh-TREH",
+    "soundRu": "лё рё-трэ́",
+    "context": "В банкомате: {{Retrait|рё-трэ́|снятие}} — {{Retirer de l'argent|рё-ти-рэ дё лар-жа́ⁿ|снять деньги}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/retrait.mp3",
+    "verified": false
+  },
+  {
+    "id": "livret-a",
+    "concept": "savings-deposit",
+    "text": "le livret A",
+    "gender": "m",
+    "en": "Livret A (savings account)",
+    "ru": "Сберегательный счёт «Livret A»",
+    "ipa": "/lə li.vʁɛ a/",
+    "soundEn": "luh lee-vreh AH",
+    "soundRu": "лё ли-врэ а́",
+    "context": "Самый популярный вклад во Франции: без налогов, процент устанавливает государство. Сбережения — {{l'épargne|лэ-па́рнь|сбережения}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/livret-a.mp3",
+    "verified": false
+  },
+  {
+    "id": "taux-de-change",
+    "concept": "exchange-rate",
+    "text": "le taux de change",
+    "gender": "m",
+    "en": "Exchange rate",
+    "ru": "Курс валюты",
+    "ipa": "/lə to də ʃɑ̃ʒ/",
+    "soundEn": "luh toh duh SHAHⁿZH",
+    "soundRu": "лё то дё ша́ⁿж",
+    "context": "{{x|икс}} в {{taux|то|ставка, курс}} не читается. Процентная ставка — {{le taux d'intérêt|лё то дэⁿ-тэ-рэ́|процентная ставка}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/taux-de-change.mp3",
+    "verified": false
+  },
+  {
+    "id": "dollar",
+    "concept": "dollar",
+    "text": "le dollar",
+    "gender": "m",
+    "en": "Dollar",
+    "ru": "Доллар",
+    "ipa": "/lə dɔ.laʁ/",
+    "soundEn": "luh doh-LAHR",
+    "soundRu": "лё до-ла́р",
+    "context": "Ударение на конце: «до-ла́р».",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/dollar.mp3",
+    "verified": false
+  },
+  {
+    "id": "rouble",
+    "concept": "rouble",
+    "text": "le rouble",
+    "gender": "m",
+    "en": "Rouble",
+    "ru": "Рубль",
+    "ipa": "/lə ʁubl/",
+    "soundEn": "luh ROOBL",
+    "soundRu": "лё ру́бль",
+    "context": "Читается «рубль» почти как по-русски, но мягкого «л» нет.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/rouble.mp3",
+    "verified": false
+  },
+  {
+    "id": "frais-bancaires",
+    "concept": "commission",
+    "text": "les frais",
+    "gender": "m",
+    "en": "Fees, charges",
+    "ru": "Комиссия, расходы",
+    "ipa": "/le fʁɛ/",
+    "soundEn": "lay FREH",
+    "soundRu": "лэ фрэ́",
+    "context": "{{frais bancaires|фрэ баⁿ-кэ́р|банковская комиссия}}, {{sans frais|саⁿ фрэ́|без комиссии}}. Слово {{la commission|ла ко-ми-сьо́ⁿ|комиссия}} тоже есть, но реже.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/frais-bancaires.mp3",
+    "verified": false
+  },
+  {
+    "id": "pret-loan",
+    "concept": "loan",
+    "text": "le prêt",
+    "gender": "m",
+    "en": "Loan",
+    "ru": "Кредит, заём",
+    "ipa": "/lə pʁɛ/",
+    "soundEn": "luh PREH",
+    "soundRu": "лё прэ́",
+    "context": "{{t|тэ}} не читается. Ипотека — {{un prêt immobilier|эⁿ прэ-ти-мо-би-льэ́|ипотека}}. Ещё {{prêt|прэ|готов}} — «готов».",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/pret-loan.mp3",
+    "verified": false
+  },
+  {
+    "id": "montant",
+    "concept": "amount",
+    "text": "le montant",
+    "gender": "m",
+    "en": "Amount (of money)",
+    "ru": "Сумма",
+    "ipa": "/lə mɔ̃.tɑ̃/",
+    "soundEn": "luh mohⁿ-TAHⁿ",
+    "soundRu": "лё моⁿ-та́ⁿ",
+    "context": "В банкомате: {{Choisissez le montant|шуа-зи-сэ лё моⁿ-та́ⁿ|выберите сумму}}. Итого — {{le total|лё то-та́ль|итого}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/montant.mp3",
+    "verified": false
+  },
+  {
+    "id": "inserez-votre-carte",
+    "concept": "insert-your-card",
+    "text": "Insérez votre carte",
+    "en": "Insert your card",
+    "ru": "Вставьте карту",
+    "ipa": "/ɛ̃.se.ʁe vɔ.tʁə kaʁt/",
+    "soundEn": "aⁿ-say-ray voh-truh KAHRT",
+    "soundRu": "эⁿ-сэ-рэ во-трё ка́рт",
+    "context": "Надпись на банкомате. Потом — {{Composez votre code|коⁿ-по-зэ во-трё ко́д|введите код}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/inserez-votre-carte.mp3",
+    "verified": false
+  },
+  {
+    "id": "composez-votre-code",
+    "concept": "enter-your-pin",
+    "text": "Composez votre code",
+    "en": "Enter your PIN",
+    "ru": "Введите ПИН-код",
+    "ipa": "/kɔ̃.po.ze vɔ.tʁə kɔd/",
+    "soundEn": "kohⁿ-poh-zay voh-truh KOD",
+    "soundRu": "коⁿ-по-зэ во-трё ко́д",
+    "context": "На экране банкомата и терминала в магазине. Ещё пишут {{Tapez votre code|та-пэ во-трё ко́д|наберите код}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/composez-votre-code.mp3",
+    "verified": false,
+    "heard": true
+  },
+  {
+    "id": "reprenez-votre-carte",
+    "concept": "take-your-card",
+    "text": "Reprenez votre carte",
+    "en": "Take your card",
+    "ru": "Заберите карту",
+    "ipa": "/ʁə.pʁə.ne vɔ.tʁə kaʁt/",
+    "soundEn": "ruh-pruh-nay voh-truh KAHRT",
+    "soundRu": "рё-прё-нэ во-трё ка́рт",
+    "context": "Сначала карта, потом деньги: {{Prenez vos billets|прё-нэ во би-йэ́|возьмите купюры}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/reprenez-votre-carte.mp3",
+    "verified": false
+  },
+  {
+    "id": "valider",
+    "concept": "confirm",
+    "text": "valider",
+    "en": "Confirm (button)",
+    "ru": "Подтвердить",
+    "ipa": "/va.li.de/",
+    "soundEn": "vah-lee-DAY",
+    "soundRu": "ва-ли-дэ́",
+    "context": "Зелёная кнопка банкомата. Ещё «прокомпостировать, валидировать» билет. Исправить — {{corriger|ко-ри-жэ́|исправить}} (жёлтая).",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/valider.mp3",
+    "verified": false
+  },
+  {
+    "id": "annuler",
+    "concept": "cancel",
+    "text": "annuler",
+    "en": "Cancel",
+    "ru": "Отмена",
+    "ipa": "/a.ny.le/",
+    "soundEn": "ah-nü-LAY",
+    "soundRu": "а-ню-лэ́",
+    "context": "Красная кнопка банкомата. Отменить запись: {{annuler un rendez-vous|а-ню-лэ эⁿ раⁿ-дэ-ву́|отменить встречу}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/annuler.mp3",
+    "verified": false
+  },
+  {
+    "id": "cheque",
+    "text": "le chèque",
+    "gender": "m",
+    "en": "Cheque",
+    "ru": "Чек (банковский)",
+    "ipa": "/lə ʃɛk/",
+    "soundEn": "luh SHEK",
+    "soundRu": "лё шэ́к",
+    "context": "Во Франции чеками ещё платят — врачам, за квартиру. Чек из магазина — {{le ticket de caisse|лё ти-кэ дё кэ́с|кассовый чек}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/words/cheque.mp3",
+    "verified": false
+  }
+]
