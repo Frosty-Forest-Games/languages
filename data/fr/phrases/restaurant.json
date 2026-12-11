@@ -1,0 +1,760 @@
+[
+  {
+    "id": "cest-epice",
+    "concept": "is-it-spicy",
+    "text": "C'est épicé ?",
+    "en": "Is it spicy?",
+    "ru": "Это острое?",
+    "ipa": "/sɛ.te.pi.se/",
+    "soundEn": "seh-tay-pee-SAY",
+    "soundRu": "сэ-тэ-пи-сэ́",
+    "context": "Французская кухня почти не бывает острой. {{épicé|э-пи-сэ́|пряный, острый}} — со специями, {{piquant|пи-ка́ⁿ|жгучий}} — жгучий, с перцем.",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "épicé",
+        "soundRu": "э-пи-сэ́",
+        "en": "spicy",
+        "ru": "острое, пряное"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Ça pique ?",
+        "soundEn": "sah PEEK",
+        "soundRu": "са пи́к",
+        "ipa": "/sa pik/",
+        "note": "проще: «жжётся?» — про перец",
+        "audio": "audio/fr/phrases/cest-epice.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/cest-epice.mp3",
+    "verified": false
+  },
+  {
+    "id": "quest-ce-quil-y-a-dans-ce-plat",
+    "concept": "whats-in-this-dish",
+    "text": "Qu'est-ce qu'il y a dans ce plat ?",
+    "en": "What's in this dish?",
+    "ru": "Что в этом блюде?",
+    "ipa": "/kɛs.ki.li.ja dɑ̃ sə pla/",
+    "soundEn": "kes-kee-lee-yah dahⁿ suh PLAH",
+    "soundRu": "кэс-ки-ли-я даⁿ сё пла́",
+    "context": "Об аллергии: {{Je suis allergique aux noix|жё сюи-за-лэр-жи-ко нуа́|у меня аллергия на орехи}}.",
+    "breakdown": [
+      {
+        "text": "qu'est-ce qu'il y a",
+        "soundRu": "кэс-ки-ли-я́",
+        "en": "what is there",
+        "ru": "что есть"
+      },
+      {
+        "text": "dans",
+        "soundRu": "даⁿ",
+        "en": "in",
+        "ru": "в"
+      },
+      {
+        "text": "ce plat",
+        "soundRu": "сё пла́",
+        "en": "this dish",
+        "ru": "это блюдо"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est quoi, ce plat ?",
+        "soundEn": "seh KWAH, suh PLAH",
+        "soundRu": "сэ куа́, сё пла́",
+        "ipa": "/sɛ kwa sə pla/",
+        "note": "проще: «что это за блюдо?»",
+        "audio": "audio/fr/phrases/quest-ce-quil-y-a-dans-ce-plat.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/quest-ce-quil-y-a-dans-ce-plat.mp3",
+    "verified": false
+  },
+  {
+    "id": "de-leau-plate-sil-vous-plait",
+    "concept": "still-water-please",
+    "text": "De l'eau plate, s'il vous plaît",
+    "en": "Still water, please",
+    "ru": "Воду без газа, пожалуйста",
+    "ipa": "/də lo plat sil vu plɛ/",
+    "soundEn": "duh loh PLAHT, seel voo PLEH",
+    "soundRu": "дё ло пла́т, силь ву плэ́",
+    "context": "Водопроводная вода в ресторане бесплатна: {{une carafe d'eau|юн ка-раф до́|графин воды}}. Если просить просто «воды», могут принести платную бутылку.",
+    "breakdown": [
+      {
+        "text": "de l'eau",
+        "soundRu": "дё ло́",
+        "en": "some water",
+        "ru": "воды"
+      },
+      {
+        "text": "plate",
+        "soundRu": "плат",
+        "en": "still (flat)",
+        "ru": "без газа"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Une bouteille d'eau plate",
+        "soundEn": "ün boo-tehy doh PLAHT",
+        "soundRu": "юн бу-тэй до пла́т",
+        "ipa": "/yn bu.tɛj do plat/",
+        "note": "если нужна именно бутылка",
+        "audio": "audio/fr/phrases/de-leau-plate-sil-vous-plait.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/de-leau-plate-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "de-leau-gazeuse-sil-vous-plait",
+    "concept": "sparkling-water-please",
+    "text": "De l'eau gazeuse, s'il vous plaît",
+    "en": "Sparkling water, please",
+    "ru": "Воду с газом, пожалуйста",
+    "ipa": "/də lo ɡa.zøz sil vu plɛ/",
+    "soundEn": "duh loh gah-ZUHZ, seel voo PLEH",
+    "soundRu": "дё ло га-зё́з, силь ву плэ́",
+    "breakdown": [
+      {
+        "text": "de l'eau",
+        "soundRu": "дё ло́",
+        "en": "some water",
+        "ru": "воды"
+      },
+      {
+        "text": "gazeuse",
+        "soundRu": "га-зё́з",
+        "en": "sparkling",
+        "ru": "газированная"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "De l'eau pétillante",
+        "soundEn": "duh loh pay-tee-YAHⁿT",
+        "soundRu": "дё ло пэ-ти-я́ⁿт",
+        "ipa": "/də lo pe.ti.jɑ̃t/",
+        "note": "то же, чуть изысканнее",
+        "audio": "audio/fr/phrases/de-leau-gazeuse-sil-vous-plait.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/de-leau-gazeuse-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-peut-payer-separement",
+    "concept": "can-we-pay-separately",
+    "text": "On peut payer séparément ?",
+    "en": "Can we pay separately?",
+    "ru": "Можно заплатить отдельно?",
+    "ipa": "/ɔ̃ pø pe.je se.pa.ʁe.mɑ̃/",
+    "soundEn": "ohⁿ puh pay-yay say-pah-ray-MAHⁿ",
+    "soundRu": "оⁿ пё пэ-йэ сэ-па-рэ-ма́ⁿ",
+    "context": "Не везде соглашаются разбивать счёт; часто платят поровну: {{On partage en deux|оⁿ пар-таж аⁿ дё́|делим пополам}}.",
+    "breakdown": [
+      {
+        "text": "on peut",
+        "soundRu": "оⁿ пё́",
+        "en": "can we",
+        "ru": "можно (нам)"
+      },
+      {
+        "text": "payer",
+        "soundRu": "пэ-йэ́",
+        "en": "pay",
+        "ru": "заплатить"
+      },
+      {
+        "text": "séparément",
+        "soundRu": "сэ-па-рэ-ма́ⁿ",
+        "en": "separately",
+        "ru": "отдельно"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/on-peut-payer-separement.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-avez-choisi",
+    "concept": "what-would-you-like",
+    "text": "Vous avez choisi ?",
+    "en": "Have you decided? (What would you like?)",
+    "ru": "Вы выбрали? (Что желаете?)",
+    "ipa": "/vu.za.ve ʃwa.zi/",
+    "soundEn": "voo-zah-vay shwah-ZEE",
+    "soundRu": "ву-за-вэ шуа-зи́",
+    "context": "Ответить: {{Je vais prendre…|жё вэ пра́ⁿдр|я возьму…}} или {{Pas encore|па-заⁿ-ко́р|ещё нет}}.",
+    "breakdown": [
+      {
+        "text": "vous avez",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "вы (уже)"
+      },
+      {
+        "text": "choisi",
+        "soundRu": "шуа-зи́",
+        "en": "chosen",
+        "ru": "выбрали"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Qu'est-ce que je vous sers ?",
+        "soundEn": "kes-kuh zhuh voo SEHR",
+        "soundRu": "кэс-кё жё ву сэ́р",
+        "ipa": "/kɛs.kə ʒə vu sɛʁ/",
+        "note": "«что вам подать?» — в кафе, у стойки",
+        "audio": "audio/fr/phrases/vous-avez-choisi.also-1.mp3"
+      },
+      {
+        "text": "Je vous écoute",
+        "soundEn": "zhuh voo-zay-KOOT",
+        "soundRu": "жё ву-зэ-ку́т",
+        "ipa": "/ʒə vu.ze.kut/",
+        "note": "«слушаю вас» — официант готов принять заказ",
+        "audio": "audio/fr/phrases/vous-avez-choisi.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/vous-avez-choisi.mp3",
+    "verified": false
+  },
+  {
+    "id": "et-comme-boisson",
+    "concept": "anything-to-drink",
+    "text": "Et comme boisson ?",
+    "en": "And to drink?",
+    "ru": "А из напитков?",
+    "ipa": "/e kɔm bwa.sɔ̃/",
+    "soundEn": "ay kom bwah-SOHⁿ",
+    "soundRu": "э ком буа-со́ⁿ",
+    "breakdown": [
+      {
+        "text": "et",
+        "soundRu": "э",
+        "en": "and",
+        "ru": "а, и"
+      },
+      {
+        "text": "comme",
+        "soundRu": "ком",
+        "en": "as",
+        "ru": "в качестве"
+      },
+      {
+        "text": "boisson",
+        "soundRu": "буа-со́ⁿ",
+        "en": "drink",
+        "ru": "напиток"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Qu'est-ce que vous buvez ?",
+        "soundEn": "kes-kuh voo bü-VAY",
+        "soundRu": "кэс-кё ву бю-вэ́",
+        "ipa": "/kɛs.kə vu by.ve/",
+        "note": "«что будете пить?»",
+        "audio": "audio/fr/phrases/et-comme-boisson.also-1.mp3"
+      },
+      {
+        "text": "Vous prendrez un apéritif ?",
+        "soundEn": "voo prahⁿ-dray aⁿ-nah-pay-ree-TEEF",
+        "soundRu": "ву праⁿ-дрэ эⁿ-на-пэ-ри-ти́ф",
+        "ipa": "/vu pʁɑ̃.dʁe ɛ̃.na.pe.ʁi.tif/",
+        "note": "«аперитив будете?» — в начале ужина",
+        "audio": "audio/fr/phrases/et-comme-boisson.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/et-comme-boisson.mp3",
+    "verified": false
+  },
+  {
+    "id": "tout-se-passe-bien",
+    "concept": "is-everything-ok",
+    "text": "Tout se passe bien ?",
+    "en": "Is everything OK?",
+    "ru": "Всё в порядке?",
+    "ipa": "/tu sə pas bjɛ̃/",
+    "soundEn": "too suh pahs BYAⁿ",
+    "soundRu": "ту сё пас бьэ́ⁿ",
+    "context": "Ответ: {{Très bien, merci|трэ бьэ́ⁿ, мэр-си́|очень хорошо, спасибо}} или {{C'était parfait|сэ-тэ пар-фэ́|всё было отлично}}.",
+    "breakdown": [
+      {
+        "text": "tout",
+        "soundRu": "ту",
+        "en": "everything",
+        "ru": "всё"
+      },
+      {
+        "text": "se passe",
+        "soundRu": "сё па́с",
+        "en": "goes",
+        "ru": "проходит"
+      },
+      {
+        "text": "bien",
+        "soundRu": "бьэⁿ",
+        "en": "well",
+        "ru": "хорошо"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Ça a été ?",
+        "soundEn": "sah ah ay-TAY",
+        "soundRu": "са а э-тэ́",
+        "ipa": "/sa a e.te/",
+        "note": "в конце еды: «всё понравилось?»",
+        "audio": "audio/fr/phrases/tout-se-passe-bien.also-1.mp3"
+      },
+      {
+        "text": "Tout va bien ?",
+        "soundEn": "too vah BYAⁿ",
+        "soundRu": "ту ва бьэ́ⁿ",
+        "ipa": "/tu va bjɛ̃/",
+        "note": "«всё хорошо?»",
+        "audio": "audio/fr/phrases/tout-se-passe-bien.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/tout-se-passe-bien.mp3",
+    "verified": false
+  },
+  {
+    "id": "quest-ce-que-vous-me-conseillez",
+    "concept": "what-do-you-recommend",
+    "text": "Qu'est-ce que vous me conseillez ?",
+    "en": "What do you recommend?",
+    "ru": "Что посоветуете?",
+    "ipa": "/kɛs.kə vu mə kɔ̃.sɛ.je/",
+    "soundEn": "kes-kuh voo muh kohⁿ-seh-YAY",
+    "soundRu": "кэс-кё ву мё коⁿ-сэ-йэ́",
+    "breakdown": [
+      {
+        "text": "qu'est-ce que",
+        "soundRu": "кэс-кё́",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "vous me conseillez",
+        "soundRu": "ву мё коⁿ-сэ-йэ́",
+        "en": "you advise me",
+        "ru": "вы мне советуете"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Qu'est-ce que vous recommandez ?",
+        "soundEn": "kes-kuh voo ruh-koh-mahⁿ-DAY",
+        "soundRu": "кэс-кё ву рё-ко-маⁿ-дэ́",
+        "ipa": "/kɛs.kə vu ʁə.kɔ.mɑ̃.de/",
+        "note": "то же",
+        "audio": "audio/fr/phrases/quest-ce-que-vous-me-conseillez.also-1.mp3"
+      },
+      {
+        "text": "C'est quoi, la spécialité de la maison ?",
+        "soundEn": "seh KWAH, lah spay-syah-lee-tay duh lah meh-ZOHⁿ",
+        "soundRu": "сэ куа́, ла спэ-сья-ли-тэ дё ла мэ-зо́ⁿ",
+        "ipa": "/sɛ kwa la spe.sja.li.te də la mɛ.zɔ̃/",
+        "note": "«какое у вас фирменное блюдо?»",
+        "audio": "audio/fr/phrases/quest-ce-que-vous-me-conseillez.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/quest-ce-que-vous-me-conseillez.mp3",
+    "verified": false
+  },
+  {
+    "id": "pas-epice-pour-moi-sil-vous-plait",
+    "concept": "nothing-spicy-for-me",
+    "text": "Pas épicé pour moi, s'il vous plaît",
+    "en": "Nothing spicy for me, please",
+    "ru": "Мне не острое, пожалуйста",
+    "ipa": "/pa.ze.pi.se puʁ mwa sil vu plɛ/",
+    "soundEn": "pah-zay-pee-say poor MWAH, seel voo PLEH",
+    "soundRu": "па-зэ-пи-сэ пур муа́, силь ву плэ́",
+    "context": "Нужно редко: острое встречается в основном в кухнях Северной Африки и Азии.",
+    "breakdown": [
+      {
+        "text": "pas épicé",
+        "soundRu": "па-зэ-пи-сэ́",
+        "en": "not spicy",
+        "ru": "не острое"
+      },
+      {
+        "text": "pour moi",
+        "soundRu": "пур муа́",
+        "en": "for me",
+        "ru": "для меня"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je ne mange pas épicé",
+        "soundEn": "zhuh nuh mahⁿzh pah-zay-pee-SAY",
+        "soundRu": "жё нё маⁿж па-зэ-пи-сэ́",
+        "ipa": "/ʒə nə mɑ̃ʒ pa.ze.pi.se/",
+        "note": "«я не ем острое»",
+        "audio": "audio/fr/phrases/pas-epice-pour-moi-sil-vous-plait.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/pas-epice-pour-moi-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "sans-viande-sil-vous-plait",
+    "concept": "without-meat-please",
+    "text": "Sans viande, s'il vous plaît",
+    "en": "Without meat, please",
+    "ru": "Без мяса, пожалуйста",
+    "ipa": "/sɑ̃ vjɑ̃d sil vu plɛ/",
+    "soundEn": "sahⁿ VYAHⁿD, seel voo PLEH",
+    "soundRu": "саⁿ вья́ⁿд, силь ву плэ́",
+    "context": "Ловушка: {{lardons|лар-до́ⁿ|кусочки бекона}} (бекон) часто есть в салатах и киш — переспросите.",
+    "breakdown": [
+      {
+        "text": "sans",
+        "soundRu": "саⁿ",
+        "en": "without",
+        "ru": "без"
+      },
+      {
+        "text": "viande",
+        "soundRu": "вьяⁿд",
+        "en": "meat",
+        "ru": "мясо"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/sans-viande-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-suis-vegetarien",
+    "concept": "im-vegetarian",
+    "text": "Je suis végétarien",
+    "en": "I'm vegetarian",
+    "ru": "Я вегетарианец",
+    "ipa": "/ʒə sɥi ve.ʒe.ta.ʁjɛ̃/",
+    "soundEn": "zhuh swee vay-zhay-tah-RYAⁿ",
+    "soundRu": "жё сюи вэ-жэ-та-рьэ́ⁿ",
+    "context": "Веган — {{végan|вэ-га́ⁿ|веган}}, ж. р. {{végane|вэ-га́н|веганка}}. Рыбу вегетарианской многие официанты считают «не мясом» — уточняйте.",
+    "breakdown": [
+      {
+        "text": "je suis",
+        "soundRu": "жё сюи́",
+        "en": "I am",
+        "ru": "я"
+      },
+      {
+        "text": "végétarien",
+        "soundRu": "вэ-жэ-та-рьэ́ⁿ",
+        "en": "vegetarian",
+        "ru": "вегетарианец"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je suis végétarienne",
+        "soundEn": "zhuh swee vay-zhay-tah-RYEN",
+        "soundRu": "жё сюи вэ-жэ-та-рьэ́н",
+        "ipa": "/ʒə sɥi ve.ʒe.ta.ʁjɛn/",
+        "note": "женщина",
+        "audio": "audio/fr/phrases/je-suis-vegetarien.also-1.mp3"
+      },
+      {
+        "text": "Je ne mange pas de viande",
+        "soundEn": "zhuh nuh mahⁿzh pah duh VYAHⁿD",
+        "soundRu": "жё нё маⁿж па дё вья́ⁿд",
+        "ipa": "/ʒə nə mɑ̃ʒ pa də vjɑ̃d/",
+        "note": "«я не ем мяса» — понятнее везде",
+        "audio": "audio/fr/phrases/je-suis-vegetarien.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/je-suis-vegetarien.mp3",
+    "verified": false
+  },
+  {
+    "id": "a-emporter-sil-vous-plait",
+    "concept": "to-take-away-please",
+    "text": "À emporter, s'il vous plaît",
+    "en": "To take away, please",
+    "ru": "С собой, пожалуйста",
+    "ipa": "/a ɑ̃.pɔʁ.te sil vu plɛ/",
+    "soundEn": "ah ahⁿ-por-TAY, seel voo PLEH",
+    "soundRu": "а аⁿ-пор-тэ́, силь ву плэ́",
+    "context": "Кассир спросит: {{Sur place ou à emporter ?|сюр пла-су а аⁿ-пор-тэ́|здесь или с собой?}} Здесь — {{sur place|сюр пла́с|на месте}}.",
+    "breakdown": [
+      {
+        "text": "à emporter",
+        "soundRu": "а аⁿ-пор-тэ́",
+        "en": "to take away",
+        "ru": "с собой"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/a-emporter-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "verre-de-vin-rouge-sil-vous-plait",
+    "concept": "a-glass-of-red-wine-please",
+    "text": "Un verre de vin rouge, s'il vous plaît",
+    "en": "A glass of red wine, please",
+    "ru": "Бокал красного вина, пожалуйста",
+    "ipa": "/ɛ̃ vɛʁ də vɛ̃ ʁuʒ sil vu plɛ/",
+    "soundEn": "aⁿ vehr duh vaⁿ ROOZH, seel voo PLEH",
+    "soundRu": "эⁿ вэр дё вэⁿ ру́ж, силь ву плэ́",
+    "context": "Белое — {{blanc|блаⁿ|белое}}, розовое — {{rosé|ро-зэ́|розовое}}.",
+    "breakdown": [
+      {
+        "text": "un verre",
+        "soundRu": "эⁿ вэ́р",
+        "en": "a glass",
+        "ru": "бокал"
+      },
+      {
+        "text": "de vin",
+        "soundRu": "дё вэ́ⁿ",
+        "en": "of wine",
+        "ru": "вина"
+      },
+      {
+        "text": "rouge",
+        "soundRu": "руж",
+        "en": "red",
+        "ru": "красного"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Un verre de rouge",
+        "soundEn": "aⁿ vehr duh ROOZH",
+        "soundRu": "эⁿ вэр дё ру́ж",
+        "ipa": "/ɛ̃ vɛʁ də ʁuʒ/",
+        "note": "коротко, в баре",
+        "audio": "audio/fr/phrases/verre-de-vin-rouge-sil-vous-plait.also-1.mp3"
+      },
+      {
+        "text": "Un pichet de rouge",
+        "soundEn": "aⁿ pee-sheh duh ROOZH",
+        "soundRu": "эⁿ пи-шэ дё ру́ж",
+        "ipa": "/ɛ̃ pi.ʃɛ də ʁuʒ/",
+        "note": "кувшин домашнего вина — дешевле",
+        "audio": "audio/fr/phrases/verre-de-vin-rouge-sil-vous-plait.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/verre-de-vin-rouge-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-pouvez-mapporter-laddition-sil-vous-plait",
+    "concept": "bring-the-bill-please",
+    "text": "Vous pouvez m'apporter l'addition, s'il vous plaît ?",
+    "en": "Could you bring the bill, please?",
+    "ru": "Принесите счёт, пожалуйста",
+    "ipa": "/vu pu.ve ma.pɔʁ.te la.di.sjɔ̃ sil vu plɛ/",
+    "soundEn": "voo poo-vay mah-por-tay lah-dee-SYOHⁿ, seel voo PLEH",
+    "soundRu": "ву пу-вэ ма-пор-тэ ла-ди-сьо́ⁿ, силь ву плэ́",
+    "context": "Пока не попросите, счёт не принесут: торопить гостя невежливо. Можно поймать взгляд официанта и показать жест «пишу в воздухе».",
+    "breakdown": [
+      {
+        "text": "vous pouvez",
+        "soundRu": "ву пу-вэ́",
+        "en": "can you",
+        "ru": "вы можете"
+      },
+      {
+        "text": "m'apporter",
+        "soundRu": "ма-пор-тэ́",
+        "en": "bring me",
+        "ru": "принести мне"
+      },
+      {
+        "text": "l'addition",
+        "soundRu": "ла-ди-сьо́ⁿ",
+        "en": "the bill",
+        "ru": "счёт"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/vous-pouvez-mapporter-laddition-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "service-est-compris",
+    "concept": "is-service-included",
+    "text": "Le service est compris ?",
+    "en": "Is service included?",
+    "ru": "Обслуживание включено?",
+    "ipa": "/lə sɛʁ.vi.sɛ kɔ̃.pʁi/",
+    "soundEn": "luh sehr-vee-seh kohⁿ-PREE",
+    "soundRu": "лё сэр-ви-сэ коⁿ-при́",
+    "context": "По закону — да, всегда. Чаевые не обязательны: оставляют мелочь или несколько евро, если понравилось — {{un pourboire|эⁿ пур-буа́р|чаевые}}.",
+    "breakdown": [
+      {
+        "text": "le service",
+        "soundRu": "лё сэр-ви́с",
+        "en": "the service",
+        "ru": "обслуживание"
+      },
+      {
+        "text": "est compris",
+        "soundRu": "э коⁿ-при́",
+        "en": "is included",
+        "ru": "включено"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/service-est-compris.mp3",
+    "verified": false
+  },
+  {
+    "id": "cetait-tres-bon",
+    "concept": "it-was-very-tasty",
+    "text": "C'était très bon",
+    "en": "It was very good",
+    "ru": "Было очень вкусно",
+    "ipa": "/se.tɛ tʁɛ bɔ̃/",
+    "soundEn": "say-teh treh BOHⁿ",
+    "soundRu": "сэ-тэ трэ бо́ⁿ",
+    "context": "Обычный ответ на вопрос {{Ça a été ?|са а э-тэ́|всё понравилось?}}",
+    "breakdown": [
+      {
+        "text": "c'était",
+        "soundRu": "сэ-тэ́",
+        "en": "it was",
+        "ru": "это было"
+      },
+      {
+        "text": "très bon",
+        "soundRu": "трэ бо́ⁿ",
+        "en": "very good",
+        "ru": "очень вкусно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'était délicieux",
+        "soundEn": "say-teh day-lee-SYUH",
+        "soundRu": "сэ-тэ дэ-ли-сьё́",
+        "ipa": "/se.tɛ de.li.sjø/",
+        "note": "«было восхитительно»",
+        "audio": "audio/fr/phrases/cetait-tres-bon.also-1.mp3"
+      },
+      {
+        "text": "C'était parfait",
+        "soundEn": "say-teh pahr-FEH",
+        "soundRu": "сэ-тэ пар-фэ́",
+        "ipa": "/se.tɛ paʁ.fɛ/",
+        "note": "«всё было отлично»",
+        "audio": "audio/fr/phrases/cetait-tres-bon.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/fr/phrases/cetait-tres-bon.mp3",
+    "verified": false
+  }
+]

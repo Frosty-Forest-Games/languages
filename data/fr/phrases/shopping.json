@@ -1,0 +1,737 @@
+[
+  {
+    "id": "cest-tres-cher",
+    "concept": "its-very-expensive",
+    "text": "C'est très cher",
+    "en": "It's very expensive",
+    "ru": "Очень дорого",
+    "ipa": "/sɛ tʁɛ ʃɛʁ/",
+    "soundEn": "seh treh SHEHR",
+    "soundRu": "сэ трэ шэ́р",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "très",
+        "soundRu": "трэ",
+        "en": "very",
+        "ru": "очень"
+      },
+      {
+        "text": "cher",
+        "soundRu": "шэр",
+        "en": "expensive",
+        "ru": "дорого"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est trop cher",
+        "soundEn": "seh troh SHEHR",
+        "soundRu": "сэ тро шэ́р",
+        "ipa": "/sɛ tʁo ʃɛʁ/",
+        "note": "«слишком дорого»",
+        "audio": "audio/fr/phrases/cest-tres-cher.also-1.mp3"
+      },
+      {
+        "text": "C'est hors de prix !",
+        "soundEn": "seh or duh PREE",
+        "soundRu": "сэ ор дё при́",
+        "ipa": "/sɛ ɔʁ də pʁi/",
+        "note": "«безумно дорого!»",
+        "audio": "audio/fr/phrases/cest-tres-cher.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/cest-tres-cher.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-avez-moins-cher",
+    "concept": "do-you-have-a-cheaper-one",
+    "text": "Vous avez moins cher ?",
+    "en": "Do you have a cheaper one?",
+    "ru": "У вас есть подешевле?",
+    "ipa": "/vu.za.ve mwɛ̃ ʃɛʁ/",
+    "soundEn": "voo-zah-vay mwaⁿ SHEHR",
+    "soundRu": "ву-за-вэ муэⁿ шэ́р",
+    "breakdown": [
+      {
+        "text": "vous avez",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "у вас есть"
+      },
+      {
+        "text": "moins cher",
+        "soundRu": "муэⁿ шэ́р",
+        "en": "less expensive",
+        "ru": "подешевле"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Vous n'avez pas quelque chose de moins cher ?",
+        "soundEn": "voo nah-vay pah kel-kuh shohz duh mwaⁿ SHEHR",
+        "soundRu": "ву на-вэ па кэль-кё шоз дё муэⁿ шэ́р",
+        "ipa": "/vu na.ve pa kɛl.kə ʃoz də mwɛ̃ ʃɛʁ/",
+        "note": "полнее и вежливее",
+        "audio": "audio/fr/phrases/vous-avez-moins-cher.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/vous-avez-moins-cher.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-gratuit",
+    "concept": "is-it-free",
+    "text": "C'est gratuit ?",
+    "en": "Is it free?",
+    "ru": "Это бесплатно?",
+    "ipa": "/sɛ ɡʁa.tɥi/",
+    "soundEn": "seh grah-TWEE",
+    "soundRu": "сэ гра-тюи́",
+    "context": "Ловушка: {{libre|либр|свободный}} — «свободный», не «бесплатный». «За счёт заведения» — {{C'est offert|сэ-то-фэ́р|это в подарок}}.",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "gratuit",
+        "soundRu": "гра-тюи́",
+        "en": "free of charge",
+        "ru": "бесплатно"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/cest-gratuit.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-avez-du-pain",
+    "concept": "do-you-have-bread",
+    "text": "Vous avez du pain ?",
+    "en": "Do you have bread?",
+    "ru": "У вас есть хлеб?",
+    "ipa": "/vu.za.ve dy pɛ̃/",
+    "soundEn": "voo-zah-vay dü PAⁿ",
+    "soundRu": "ву-за-вэ дю пэ́ⁿ",
+    "context": "В булочной просят конкретно: {{Une baguette, s'il vous plaît|юн ба-гэ́т, силь ву плэ́|багет, пожалуйста}}. {{une tradition|юн тра-ди-сьо́ⁿ|багет «традисьон»}} — багет по традиционному рецепту, вкуснее и чуть дороже.",
+    "breakdown": [
+      {
+        "text": "vous avez",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "у вас есть"
+      },
+      {
+        "text": "du pain",
+        "soundRu": "дю пэ́ⁿ",
+        "en": "(some) bread",
+        "ru": "хлеб"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/vous-avez-du-pain.mp3",
+    "verified": false
+  },
+  {
+    "id": "celui-la-sil-vous-plait",
+    "concept": "that-one-please",
+    "text": "Celui-là, s'il vous plaît",
+    "en": "That one, please",
+    "ru": "Вон тот, пожалуйста",
+    "ipa": "/sə.lɥi.la sil vu plɛ/",
+    "soundEn": "suh-lwee-LAH, seel voo PLEH",
+    "soundRu": "сё-люи-ла́, силь ву плэ́",
+    "context": "Род зависит от слова: {{celui-là|сё-люи-ла́|вон тот}} — м. р., {{celle-là|сэль-ла́|вон та}} — ж. р. Если не знаете, покажите пальцем и скажите {{Ça, s'il vous plaît|са, силь ву плэ́|вот это, пожалуйста}}.",
+    "breakdown": [
+      {
+        "text": "celui-là",
+        "soundRu": "сё-люи-ла́",
+        "en": "that one",
+        "ru": "вон тот"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Celle-là, s'il vous plaît",
+        "soundEn": "sel-LAH, seel voo PLEH",
+        "soundRu": "сэль-ла́, силь ву плэ́",
+        "ipa": "/sɛl.la sil vu plɛ/",
+        "note": "если предмет ж. р.: {{une baguette|юн ба-гэ́т|багет}}, {{une tarte|юн та́рт|пирог}}",
+        "audio": "audio/fr/phrases/celui-la-sil-vous-plait.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/celui-la-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-le-prends",
+    "concept": "ill-take-this",
+    "text": "Je le prends",
+    "en": "I'll take it",
+    "ru": "Я возьму это",
+    "ipa": "/ʒə lə pʁɑ̃/",
+    "soundEn": "zhuh luh PRAHⁿ",
+    "soundRu": "жё лё пра́ⁿ",
+    "breakdown": [
+      {
+        "text": "je",
+        "soundRu": "жё",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "le",
+        "soundRu": "лё",
+        "en": "it",
+        "ru": "его"
+      },
+      {
+        "text": "prends",
+        "soundRu": "праⁿ",
+        "en": "take",
+        "ru": "беру"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je prends ça",
+        "soundEn": "zhuh prahⁿ SAH",
+        "soundRu": "жё праⁿ са́",
+        "ipa": "/ʒə pʁɑ̃ sa/",
+        "note": "«беру вот это»",
+        "audio": "audio/fr/phrases/je-le-prends.also-1.mp3"
+      },
+      {
+        "text": "Je la prends",
+        "soundEn": "zhuh lah PRAHⁿ",
+        "soundRu": "жё ла пра́ⁿ",
+        "ipa": "/ʒə la pʁɑ̃/",
+        "note": "если предмет ж. р.",
+        "audio": "audio/fr/phrases/je-le-prends.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/je-le-prends.mp3",
+    "verified": false
+  },
+  {
+    "id": "et-avec-ceci",
+    "concept": "anything-else",
+    "text": "Et avec ceci ?",
+    "en": "Anything else?",
+    "ru": "Что-нибудь ещё?",
+    "ipa": "/e a.vɛk sə.si/",
+    "soundEn": "ay ah-vek suh-SEE",
+    "soundRu": "э а-вэк сё-си́",
+    "context": "Классика булочных и рынков: «и к этому?» Ответ — {{C'est tout, merci|сэ ту́, мэр-си́|это всё, спасибо}}.",
+    "breakdown": [
+      {
+        "text": "et",
+        "soundRu": "э",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "avec",
+        "soundRu": "а-вэ́к",
+        "en": "with",
+        "ru": "с"
+      },
+      {
+        "text": "ceci",
+        "soundRu": "сё-си́",
+        "en": "this",
+        "ru": "этим"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Ce sera tout ?",
+        "soundEn": "suh suh-rah TOO",
+        "soundRu": "сё сё-ра ту́",
+        "ipa": "/sə sə.ʁa tu/",
+        "note": "«это всё?»",
+        "audio": "audio/fr/phrases/et-avec-ceci.also-1.mp3"
+      },
+      {
+        "text": "Autre chose ?",
+        "soundEn": "oh-truh SHOHZ",
+        "soundRu": "о-трё шо́з",
+        "ipa": "/o.tʁə ʃoz/",
+        "note": "«что-то ещё?»",
+        "audio": "audio/fr/phrases/et-avec-ceci.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/et-avec-ceci.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-voulez-le-ticket",
+    "concept": "do-you-want-the-receipt",
+    "text": "Vous voulez le ticket ?",
+    "en": "Do you want the receipt?",
+    "ru": "Чек нужен?",
+    "ipa": "/vu vu.le lə ti.kɛ/",
+    "soundEn": "voo voo-lay luh tee-KEH",
+    "soundRu": "ву ву-лэ лё ти-кэ́",
+    "context": "С 2023 года чек печатают только по просьбе. Для возврата товара он нужен.",
+    "breakdown": [
+      {
+        "text": "vous voulez",
+        "soundRu": "ву ву-лэ́",
+        "en": "do you want",
+        "ru": "вы хотите"
+      },
+      {
+        "text": "le ticket",
+        "soundRu": "лё ти-кэ́",
+        "en": "the receipt",
+        "ru": "чек"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Je vous mets le ticket ?",
+        "soundEn": "zhuh voo meh luh tee-KEH",
+        "soundRu": "жё ву мэ лё ти-кэ́",
+        "ipa": "/ʒə vu mɛ lə ti.kɛ/",
+        "note": "«положить чек?»",
+        "audio": "audio/fr/phrases/vous-voulez-le-ticket.also-1.mp3"
+      },
+      {
+        "text": "Vous voulez le ticket de carte ?",
+        "soundEn": "voo voo-lay luh tee-keh duh KAHRT",
+        "soundRu": "ву ву-лэ лё ти-кэ дё ка́рт",
+        "ipa": "/vu vu.le lə ti.kɛ də kaʁt/",
+        "note": "слип при оплате картой",
+        "audio": "audio/fr/phrases/vous-voulez-le-ticket.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/vous-voulez-le-ticket.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-une-carte-etrangere",
+    "concept": "its-a-foreign-card",
+    "text": "C'est une carte étrangère",
+    "en": "It's a foreign card",
+    "ru": "Это иностранная карта",
+    "ipa": "/sɛ.tyn kaʁt e.tʁɑ̃.ʒɛʁ/",
+    "soundEn": "seh-tün kahrt ay-trahⁿ-ZHEHR",
+    "soundRu": "сэ-тюн карт э-траⁿ-жэ́р",
+    "context": "С иностранной картой терминал чаще просит ПИН-код: {{Tapez votre code|та-пэ во-трё ко́д|введите код}}.",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "une carte",
+        "soundRu": "юн ка́рт",
+        "en": "a card",
+        "ru": "карта"
+      },
+      {
+        "text": "étrangère",
+        "soundRu": "э-траⁿ-жэ́р",
+        "en": "foreign",
+        "ru": "иностранная"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/cest-une-carte-etrangere.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-regarde-merci",
+    "concept": "im-just-looking",
+    "text": "Je regarde, merci",
+    "en": "I'm just looking, thanks",
+    "ru": "Я просто смотрю, спасибо",
+    "ipa": "/ʒə ʁə.ɡaʁd mɛʁ.si/",
+    "soundEn": "zhuh ruh-GAHRD, mehr-SEE",
+    "soundRu": "жё рё-га́рд, мэр-си́",
+    "context": "Ответ на вопрос продавца {{Je peux vous aider ?|жё пё ву-зэ-дэ́|вам помочь?}} Входя в магазин, обязательно скажите {{Bonjour|боⁿ-жу́р|здравствуйте}}.",
+    "breakdown": [
+      {
+        "text": "je regarde",
+        "soundRu": "жё рё-га́рд",
+        "en": "I'm looking",
+        "ru": "я смотрю"
+      },
+      {
+        "text": "merci",
+        "soundRu": "мэр-си́",
+        "en": "thank you",
+        "ru": "спасибо"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je regarde juste",
+        "soundEn": "zhuh ruh-gahrd ZHÜST",
+        "soundRu": "жё рё-гард жю́ст",
+        "ipa": "/ʒə ʁə.ɡaʁd ʒyst/",
+        "note": "«просто смотрю»",
+        "audio": "audio/fr/phrases/je-regarde-merci.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/je-regarde-merci.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-peux-lessayer",
+    "concept": "can-i-try-it-on",
+    "text": "Je peux l'essayer ?",
+    "en": "Can I try it on?",
+    "ru": "Можно примерить?",
+    "ipa": "/ʒə pø le.se.je/",
+    "soundEn": "zhuh puh lay-say-YAY",
+    "soundRu": "жё пё лэ-сэ-йэ́",
+    "breakdown": [
+      {
+        "text": "je peux",
+        "soundRu": "жё пё́",
+        "en": "can I",
+        "ru": "можно мне"
+      },
+      {
+        "text": "l'essayer",
+        "soundRu": "лэ-сэ-йэ́",
+        "en": "try it (on)",
+        "ru": "это примерить"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je peux essayer ?",
+        "soundEn": "zhuh puh ay-say-YAY",
+        "soundRu": "жё пё э-сэ-йэ́",
+        "ipa": "/ʒə pø e.se.je/",
+        "note": "короче",
+        "audio": "audio/fr/phrases/je-peux-lessayer.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/je-peux-lessayer.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-sont-les-cabines-dessayage",
+    "concept": "where-is-the-fitting-room",
+    "text": "Où sont les cabines d'essayage ?",
+    "en": "Where are the fitting rooms?",
+    "ru": "Где примерочная?",
+    "ipa": "/u sɔ̃ le ka.bin de.sɛ.jaʒ/",
+    "soundEn": "oo sohⁿ lay kah-been day-seh-YAHZH",
+    "soundRu": "у соⁿ лэ ка-бин дэ-сэ-я́ж",
+    "breakdown": [
+      {
+        "text": "où sont",
+        "soundRu": "у со́ⁿ",
+        "en": "where are",
+        "ru": "где"
+      },
+      {
+        "text": "les cabines",
+        "soundRu": "лэ ка-би́н",
+        "en": "the cubicles",
+        "ru": "кабинки"
+      },
+      {
+        "text": "d'essayage",
+        "soundRu": "дэ-сэ-я́ж",
+        "en": "for trying on",
+        "ru": "для примерки"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Où sont les cabines ?",
+        "soundEn": "oo sohⁿ lay kah-BEEN",
+        "soundRu": "у соⁿ лэ ка-би́н",
+        "ipa": "/u sɔ̃ le ka.bin/",
+        "note": "короче, в магазине понятно",
+        "audio": "audio/fr/phrases/ou-sont-les-cabines-dessayage.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/ou-sont-les-cabines-dessayage.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-quelle-taille",
+    "concept": "what-size-is-this",
+    "text": "C'est quelle taille ?",
+    "en": "What size is this?",
+    "ru": "Какой это размер?",
+    "ipa": "/sɛ kɛl taj/",
+    "soundEn": "seh kel TAHY",
+    "soundRu": "сэ кэль та́й",
+    "context": "Размеры одежды: французский 38 ≈ российский 44. Размер обуви — {{la pointure|ла пуэⁿ-тю́р|размер обуви}}: {{Vous faites quelle pointure ?|ву фэт кэль пуэⁿ-тю́р|какой у вас размер обуви?}}",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "quelle taille",
+        "soundRu": "кэль та́й",
+        "en": "what size",
+        "ru": "какой размер"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/cest-quelle-taille.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-lavez-en-plus-grand",
+    "concept": "do-you-have-a-bigger-one",
+    "text": "Vous l'avez en plus grand ?",
+    "en": "Do you have it in a bigger size?",
+    "ru": "Есть побольше?",
+    "ipa": "/vu la.ve ɑ̃ ply ɡʁɑ̃/",
+    "soundEn": "voo lah-vay ahⁿ plü GRAHⁿ",
+    "soundRu": "ву ла-вэ аⁿ плю гра́ⁿ",
+    "breakdown": [
+      {
+        "text": "vous l'avez",
+        "soundRu": "ву ла-вэ́",
+        "en": "do you have it",
+        "ru": "он у вас есть"
+      },
+      {
+        "text": "en plus grand",
+        "soundRu": "аⁿ плю гра́ⁿ",
+        "en": "in bigger",
+        "ru": "побольше"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Vous avez la taille au-dessus ?",
+        "soundEn": "voo-zah-vay lah tahy oh-duh-SÜ",
+        "soundRu": "ву-за-вэ ла тай о-дё-сю́",
+        "ipa": "/vu.za.ve la taj o.də.sy/",
+        "note": "«размер побольше?»",
+        "audio": "audio/fr/phrases/vous-lavez-en-plus-grand.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/vous-lavez-en-plus-grand.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-lavez-en-plus-petit",
+    "concept": "do-you-have-a-smaller-one",
+    "text": "Vous l'avez en plus petit ?",
+    "en": "Do you have it in a smaller size?",
+    "ru": "Есть поменьше?",
+    "ipa": "/vu la.ve ɑ̃ ply pə.ti/",
+    "soundEn": "voo lah-vay ahⁿ plü puh-TEE",
+    "soundRu": "ву ла-вэ аⁿ плю пё-ти́",
+    "breakdown": [
+      {
+        "text": "vous l'avez",
+        "soundRu": "ву ла-вэ́",
+        "en": "do you have it",
+        "ru": "он у вас есть"
+      },
+      {
+        "text": "en plus petit",
+        "soundRu": "аⁿ плю пё-ти́",
+        "en": "in smaller",
+        "ru": "поменьше"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Vous avez la taille en dessous ?",
+        "soundEn": "voo-zah-vay lah tahy ahⁿ duh-SOO",
+        "soundRu": "ву-за-вэ ла тай аⁿ дё-су́",
+        "ipa": "/vu.za.ve la taj ɑ̃ də.su/",
+        "note": "«размер поменьше?»",
+        "audio": "audio/fr/phrases/vous-lavez-en-plus-petit.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/vous-lavez-en-plus-petit.mp3",
+    "verified": false
+  },
+  {
+    "id": "celui-ci-sil-vous-plait",
+    "concept": "give-me-this-one-please",
+    "text": "Celui-ci, s'il vous plaît",
+    "en": "This one, please",
+    "ru": "Вот этот, пожалуйста",
+    "ipa": "/sə.lɥi.si sil vu plɛ/",
+    "soundEn": "suh-lwee-SEE, seel voo PLEH",
+    "soundRu": "сё-люи-си́, силь ву плэ́",
+    "context": "{{Donnez-moi…|до-нэ-муа́|дайте мне…}} звучит резковато; {{ci|си|здесь}} — «этот, рядом», {{là|ла|там}} — «тот».",
+    "breakdown": [
+      {
+        "text": "celui-ci",
+        "soundRu": "сё-люи-си́",
+        "en": "this one",
+        "ru": "вот этот"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Celle-ci, s'il vous plaît",
+        "soundEn": "sel-SEE, seel voo PLEH",
+        "soundRu": "сэль-си́, силь ву плэ́",
+        "ipa": "/sɛl.si sil vu plɛ/",
+        "note": "если предмет ж. р.",
+        "audio": "audio/fr/phrases/celui-ci-sil-vous-plait.also-1.mp3"
+      },
+      {
+        "text": "Je voudrais celui-ci",
+        "soundEn": "zhuh voo-dreh suh-lwee-SEE",
+        "soundRu": "жё ву-дрэ сё-люи-си́",
+        "ipa": "/ʒə vu.dʁɛ sə.lɥi.si/",
+        "note": "«я бы хотел вот этот»",
+        "audio": "audio/fr/phrases/celui-ci-sil-vous-plait.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/celui-ci-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-peux-le-rendre",
+    "concept": "can-i-return-it",
+    "text": "Je peux le rendre ?",
+    "en": "Can I return it?",
+    "ru": "Можно вернуть?",
+    "ipa": "/ʒə pø lə ʁɑ̃dʁ/",
+    "soundEn": "zhuh puh luh RAHⁿDR",
+    "soundRu": "жё пё лё ра́ⁿдр",
+    "context": "Магазин не обязан брать товар назад (часто дают только обмен или купон — {{un avoir|эⁿ-на-вуа́р|купон на сумму}}); при покупке в интернете есть 14 дней на возврат.",
+    "breakdown": [
+      {
+        "text": "je peux",
+        "soundRu": "жё пё́",
+        "en": "can I",
+        "ru": "можно мне"
+      },
+      {
+        "text": "le rendre",
+        "soundRu": "лё ра́ⁿдр",
+        "en": "give it back",
+        "ru": "его вернуть"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je peux l'échanger ?",
+        "soundEn": "zhuh puh lay-shahⁿ-ZHAY",
+        "soundRu": "жё пё лэ-шаⁿ-жэ́",
+        "ipa": "/ʒə pø le.ʃɑ̃.ʒe/",
+        "note": "«можно обменять?»",
+        "audio": "audio/fr/phrases/je-peux-le-rendre.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/je-peux-le-rendre.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-me-faites-un-petit-prix",
+    "concept": "can-you-knock-a-bit-off",
+    "text": "Vous me faites un petit prix ?",
+    "en": "Can you knock a bit off?",
+    "ru": "Немного уступите?",
+    "ipa": "/vu mə fɛt ɛ̃ pə.ti pʁi/",
+    "soundEn": "voo muh fet aⁿ puh-tee PREE",
+    "soundRu": "ву мё фэт эⁿ пё-ти при́",
+    "context": "Торгуются только на барахолке — {{la brocante|ла бро-ка́ⁿт|блошиный рынок}}, {{le vide-grenier|лё вид-грё-ньэ́|распродажа с рук}} — и иногда на рынке. В магазинах — нет.",
+    "breakdown": [
+      {
+        "text": "vous me faites",
+        "soundRu": "ву мё фэ́т",
+        "en": "you make me",
+        "ru": "вы мне сделаете"
+      },
+      {
+        "text": "un petit prix",
+        "soundRu": "эⁿ пё-ти при́",
+        "en": "a little price",
+        "ru": "скидочку"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/fr/phrases/vous-me-faites-un-petit-prix.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,663 @@
+[
+  {
+    "id": "cest-combien-le-kilo",
+    "concept": "how-much-is-a-kilo",
+    "text": "C'est combien le kilo ?",
+    "en": "How much is a kilo?",
+    "ru": "Сколько стоит килограмм?",
+    "ipa": "/sɛ kɔ̃.bjɛ̃ lə ki.lo/",
+    "soundEn": "seh kohⁿ-byaⁿ luh kee-LOH",
+    "soundRu": "сэ коⁿ-бьэⁿ лё ки-ло́",
+    "context": "На ценниках: {{le kilo|лё ки-ло́|килограмм}} или {{la pièce|ла пьэ́с|штука}} — цена за штуку.",
+    "breakdown": [
+      {
+        "text": "c'est combien",
+        "soundRu": "сэ коⁿ-бьэ́ⁿ",
+        "en": "how much is it",
+        "ru": "сколько стоит"
+      },
+      {
+        "text": "le kilo",
+        "soundRu": "лё ки-ло́",
+        "en": "the kilo",
+        "ru": "килограмм"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/cest-combien-le-kilo.mp3",
+    "verified": false
+  },
+  {
+    "id": "peu-plus-sil-vous-plait",
+    "concept": "a-bit-more-please",
+    "text": "Un peu plus, s'il vous plaît",
+    "en": "A bit more, please",
+    "ru": "Чуть больше, пожалуйста",
+    "ipa": "/ɛ̃ pø plys sil vu plɛ/",
+    "soundEn": "aⁿ puh PLÜS, seel voo PLEH",
+    "soundRu": "эⁿ пё плю́с, силь ву плэ́",
+    "context": "Здесь в {{plus|плюс|больше}} {{s|эс}} читается: «плюс». В {{ne… plus|нё плю́|больше не}} — нет.",
+    "breakdown": [
+      {
+        "text": "un peu",
+        "soundRu": "эⁿ пё́",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "plus",
+        "soundRu": "плюс",
+        "en": "more",
+        "ru": "больше"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/peu-plus-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "peu-moins-sil-vous-plait",
+    "concept": "a-bit-less-please",
+    "text": "Un peu moins, s'il vous plaît",
+    "en": "A bit less, please",
+    "ru": "Чуть меньше, пожалуйста",
+    "ipa": "/ɛ̃ pø mwɛ̃ sil vu plɛ/",
+    "soundEn": "aⁿ puh MWAⁿ, seel voo PLEH",
+    "soundRu": "эⁿ пё муэ́ⁿ, силь ву плэ́",
+    "breakdown": [
+      {
+        "text": "un peu",
+        "soundRu": "эⁿ пё́",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "moins",
+        "soundRu": "муэⁿ",
+        "en": "less",
+        "ru": "меньше"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/peu-moins-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-avez-un-sac",
+    "concept": "do-you-have-a-bag",
+    "text": "Vous avez un sac ?",
+    "en": "Do you have a bag?",
+    "ru": "У вас есть пакет?",
+    "ipa": "/vu.za.ve ɛ̃ sak/",
+    "soundEn": "voo-zah-vay aⁿ SAHK",
+    "soundRu": "ву-за-вэ эⁿ са́к",
+    "context": "Пластиковые пакеты запрещены; бумажные или многоразовые — платные. Свою сумку носят с собой.",
+    "breakdown": [
+      {
+        "text": "vous avez",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "у вас есть"
+      },
+      {
+        "text": "un sac",
+        "soundRu": "эⁿ са́к",
+        "en": "a bag",
+        "ru": "пакет"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/vous-avez-un-sac.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-voulez-un-sac",
+    "concept": "do-you-want-a-bag",
+    "text": "Vous voulez un sac ?",
+    "en": "Do you want a bag?",
+    "ru": "Пакет нужен?",
+    "ipa": "/vu vu.le ɛ̃ sak/",
+    "soundEn": "voo voo-lay aⁿ SAHK",
+    "soundRu": "ву ву-лэ эⁿ са́к",
+    "breakdown": [
+      {
+        "text": "vous voulez",
+        "soundRu": "ву ву-лэ́",
+        "en": "do you want",
+        "ru": "вы хотите"
+      },
+      {
+        "text": "un sac",
+        "soundRu": "эⁿ са́к",
+        "en": "a bag",
+        "ru": "пакет"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Il vous faut un sac ?",
+        "soundEn": "eel voo foh aⁿ SAHK",
+        "soundRu": "иль ву фо эⁿ са́к",
+        "ipa": "/il vu fo ɛ̃ sak/",
+        "note": "«вам нужен пакет?»",
+        "audio": "audio/fr/phrases/vous-voulez-un-sac.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/vous-voulez-un-sac.mp3",
+    "verified": false
+  },
+  {
+    "id": "pas-besoin-de-sac-merci",
+    "concept": "i-dont-need-a-bag",
+    "text": "Pas besoin de sac, merci",
+    "en": "I don't need a bag, thanks",
+    "ru": "Пакет не нужен, спасибо",
+    "ipa": "/pa bə.zwɛ̃ də sak mɛʁ.si/",
+    "soundEn": "pah buh-zwaⁿ duh SAHK, mehr-SEE",
+    "soundRu": "па бё-зуэⁿ дё са́к, мэр-си́",
+    "breakdown": [
+      {
+        "text": "pas besoin",
+        "soundRu": "па бё-зуэ́ⁿ",
+        "en": "no need",
+        "ru": "не нужно"
+      },
+      {
+        "text": "de sac",
+        "soundRu": "дё са́к",
+        "en": "of a bag",
+        "ru": "пакета"
+      },
+      {
+        "text": "merci",
+        "soundRu": "мэр-си́",
+        "en": "thank you",
+        "ru": "спасибо"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "J'ai mon sac",
+        "soundEn": "zhay mohⁿ SAHK",
+        "soundRu": "жэ моⁿ са́к",
+        "ipa": "/ʒe mɔ̃ sak/",
+        "note": "«у меня своя сумка»",
+        "audio": "audio/fr/phrases/pas-besoin-de-sac-merci.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/pas-besoin-de-sac-merci.mp3",
+    "verified": false
+  },
+  {
+    "id": "carte-ou-especes",
+    "concept": "card-or-cash",
+    "text": "Carte ou espèces ?",
+    "en": "Card or cash?",
+    "ru": "Картой или наличными?",
+    "ipa": "/kaʁt u ɛs.pɛs/",
+    "soundEn": "kahrt oo es-PES",
+    "soundRu": "карт у эс-пэ́с",
+    "context": "В разговоре наличные — {{le liquide|лё ли-ки́д|наличка}}: {{en liquide|аⁿ ли-ки́д|наличными}}.",
+    "breakdown": [
+      {
+        "text": "carte",
+        "soundRu": "карт",
+        "en": "card",
+        "ru": "карта"
+      },
+      {
+        "text": "ou",
+        "soundRu": "у",
+        "en": "or",
+        "ru": "или"
+      },
+      {
+        "text": "espèces",
+        "soundRu": "эс-пэ́с",
+        "en": "cash",
+        "ru": "наличные"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Vous payez comment ?",
+        "soundEn": "voo pay-yay koh-MAHⁿ",
+        "soundRu": "ву пэ-йэ ко-ма́ⁿ",
+        "ipa": "/vu pe.je kɔ.mɑ̃/",
+        "note": "«как будете платить?»",
+        "audio": "audio/fr/phrases/carte-ou-especes.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/carte-ou-especes.mp3",
+    "verified": false
+  },
+  {
+    "id": "par-carte-sil-vous-plait",
+    "concept": "by-card-please",
+    "text": "Par carte, s'il vous plaît",
+    "en": "By card, please",
+    "ru": "Картой, пожалуйста",
+    "ipa": "/paʁ kaʁt sil vu plɛ/",
+    "soundEn": "pahr KAHRT, seel voo PLEH",
+    "soundRu": "пар ка́рт, силь ву плэ́",
+    "context": "Бесконтактно — до 50 €, дальше терминал попросит ПИН-код.",
+    "breakdown": [
+      {
+        "text": "par carte",
+        "soundRu": "пар ка́рт",
+        "en": "by card",
+        "ru": "картой"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Sans contact",
+        "soundEn": "sahⁿ kohⁿ-TAHKT",
+        "soundRu": "саⁿ коⁿ-та́кт",
+        "ipa": "/sɑ̃ kɔ̃.takt/",
+        "note": "«бесконтактно» — приложить карту",
+        "audio": "audio/fr/phrases/par-carte-sil-vous-plait.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/par-carte-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-avez-de-la-monnaie",
+    "concept": "do-you-have-small-change",
+    "text": "Vous avez de la monnaie ?",
+    "en": "Do you have small change?",
+    "ru": "Мелочь есть?",
+    "ipa": "/vu.za.ve də la mɔ.nɛ/",
+    "soundEn": "voo-zah-vay duh lah moh-NEH",
+    "soundRu": "ву-за-вэ дё ла мо-нэ́",
+    "context": "Ловушка: {{la monnaie|ла мо-нэ́|мелочь; сдача}} — это мелочь и сдача, а не «монета» вообще.",
+    "breakdown": [
+      {
+        "text": "vous avez",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "у вас есть"
+      },
+      {
+        "text": "de la monnaie",
+        "soundRu": "дё ла мо-нэ́",
+        "en": "some change",
+        "ru": "мелочь"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Vous n'avez pas plus petit ?",
+        "soundEn": "voo nah-vay pah plü puh-TEE",
+        "soundRu": "ву на-вэ па плю пё-ти́",
+        "ipa": "/vu na.ve pa ply pə.ti/",
+        "note": "«нет купюры помельче?» — если даёте 50 €",
+        "audio": "audio/fr/phrases/vous-avez-de-la-monnaie.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/vous-avez-de-la-monnaie.mp3",
+    "verified": false
+  },
+  {
+    "id": "pas-besoin-du-ticket-merci",
+    "concept": "i-dont-need-the-receipt",
+    "text": "Pas besoin du ticket, merci",
+    "en": "I don't need the receipt, thanks",
+    "ru": "Чек не нужен, спасибо",
+    "ipa": "/pa bə.zwɛ̃ dy ti.kɛ mɛʁ.si/",
+    "soundEn": "pah buh-zwaⁿ dü tee-KEH, mehr-SEE",
+    "soundRu": "па бё-зуэⁿ дю ти-кэ́, мэр-си́",
+    "breakdown": [
+      {
+        "text": "pas besoin",
+        "soundRu": "па бё-зуэ́ⁿ",
+        "en": "no need",
+        "ru": "не нужно"
+      },
+      {
+        "text": "du ticket",
+        "soundRu": "дю ти-кэ́",
+        "en": "of the receipt",
+        "ru": "чека"
+      },
+      {
+        "text": "merci",
+        "soundRu": "мэр-си́",
+        "en": "thank you",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/pas-besoin-du-ticket-merci.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-est-le-lait",
+    "concept": "where-is-the-milk",
+    "text": "Où est le lait ?",
+    "en": "Where is the milk?",
+    "ru": "Где молоко?",
+    "ipa": "/u ɛ lə lɛ/",
+    "soundEn": "oo eh luh LEH",
+    "soundRu": "у э лё лэ́",
+    "context": "{{le rayon|лё рэ-йо́ⁿ|отдел, ряд}} — отдел или ряд в магазине. {{Il est en rupture|и-лэ-таⁿ рюп-тю́р|закончился (нет в наличии)}} — товар закончился.",
+    "breakdown": [
+      {
+        "text": "où est",
+        "soundRu": "у э́",
+        "en": "where is",
+        "ru": "где"
+      },
+      {
+        "text": "le lait",
+        "soundRu": "лё лэ́",
+        "en": "the milk",
+        "ru": "молоко"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Le lait, c'est dans quel rayon ?",
+        "soundEn": "luh LEH, seh dahⁿ kel reh-YOHⁿ",
+        "soundRu": "лё лэ́, сэ даⁿ кэль рэ-йо́ⁿ",
+        "ipa": "/lə lɛ sɛ dɑ̃ kɛl ʁɛ.jɔ̃/",
+        "note": "«в каком ряду молоко?»",
+        "audio": "audio/fr/phrases/ou-est-le-lait.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/ou-est-le-lait.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-sont-les-caisses",
+    "concept": "where-is-the-checkout",
+    "text": "Où sont les caisses ?",
+    "en": "Where is the checkout?",
+    "ru": "Где касса?",
+    "ipa": "/u sɔ̃ le kɛs/",
+    "soundEn": "oo sohⁿ lay KES",
+    "soundRu": "у соⁿ лэ кэ́с",
+    "context": "Кассы самообслуживания — {{les caisses automatiques|лэ кэ-со-то-ма-ти́к|кассы самообслуживания}}. {{Caisse moins de 10 articles|кэс муэⁿ дё ди-зар-ти́кль|касса до 10 товаров}} — касса для покупок до 10 штук.",
+    "breakdown": [
+      {
+        "text": "où sont",
+        "soundRu": "у со́ⁿ",
+        "en": "where are",
+        "ru": "где"
+      },
+      {
+        "text": "les caisses",
+        "soundRu": "лэ кэ́с",
+        "en": "the checkouts",
+        "ru": "кассы"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/ou-sont-les-caisses.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-avez-la-carte-du-magasin",
+    "concept": "do-you-have-a-loyalty-card",
+    "text": "Vous avez la carte du magasin ?",
+    "en": "Do you have the store card?",
+    "ru": "Есть карта магазина?",
+    "ipa": "/vu.za.ve la kaʁt dy ma.ɡa.zɛ̃/",
+    "soundEn": "voo-zah-vay lah kahrt dü mah-gah-ZAⁿ",
+    "soundRu": "ву-за-вэ ла карт дю ма-га-зэ́ⁿ",
+    "context": "Часто называют саму сеть: {{Vous avez la carte Carrefour ?|ву-за-вэ ла карт кар-фу́р|есть карта «Карфур»?}} Ответ: {{Non, je ne l'ai pas|ноⁿ, жё нё лэ па́|нет}}.",
+    "breakdown": [
+      {
+        "text": "vous avez",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "у вас есть"
+      },
+      {
+        "text": "la carte",
+        "soundRu": "ла ка́рт",
+        "en": "the card",
+        "ru": "карта"
+      },
+      {
+        "text": "du magasin",
+        "soundRu": "дю ма-га-зэ́ⁿ",
+        "en": "of the store",
+        "ru": "магазина"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Vous avez la carte de fidélité ?",
+        "soundEn": "voo-zah-vay lah kahrt duh fee-day-lee-TAY",
+        "soundRu": "ву-за-вэ ла карт дё фи-дэ-ли-тэ́",
+        "ipa": "/vu.za.ve la kaʁt də fi.de.li.te/",
+        "note": "«бонусная карта есть?»",
+        "audio": "audio/fr/phrases/vous-avez-la-carte-du-magasin.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/vous-avez-la-carte-du-magasin.mp3",
+    "verified": false
+  },
+  {
+    "id": "kilo-de-tomates-sil-vous-plait",
+    "concept": "a-kilo-of-tomatoes-please",
+    "text": "Un kilo de tomates, s'il vous plaît",
+    "en": "A kilo of tomatoes, please",
+    "ru": "Килограмм помидоров, пожалуйста",
+    "ipa": "/ɛ̃ ki.lo də tɔ.mat sil vu plɛ/",
+    "soundEn": "aⁿ kee-loh duh toh-MAHT, seel voo PLEH",
+    "soundRu": "эⁿ ки-ло дё то-ма́т, силь ву плэ́",
+    "context": "На рынке фрукты не трогают сами — выбирает продавец. Полкило — {{un demi-kilo|эⁿ дё-ми-ки-ло́|полкило}} или {{une livre|юн ли́вр|фунт (500 г)}}.",
+    "breakdown": [
+      {
+        "text": "un kilo",
+        "soundRu": "эⁿ ки-ло́",
+        "en": "a kilo",
+        "ru": "килограмм"
+      },
+      {
+        "text": "de tomates",
+        "soundRu": "дё то-ма́т",
+        "en": "of tomatoes",
+        "ru": "помидоров"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/kilo-de-tomates-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "deux-cents-grammes-de-comte",
+    "concept": "half-a-kilo-of-cheese-please",
+    "text": "Deux cents grammes de comté, s'il vous plaît",
+    "en": "200 grams of Comté, please",
+    "ru": "Двести граммов конте, пожалуйста",
+    "ipa": "/dø sɑ̃ ɡʁam də kɔ̃.te sil vu plɛ/",
+    "soundEn": "duh sahⁿ grahm duh kohⁿ-TAY, seel voo PLEH",
+    "soundRu": "дё саⁿ грам дё коⁿ-тэ́, силь ву плэ́",
+    "context": "Сыр в отделе на развес — {{la coupe|ла ку́п|нарезка на развес}} — берут граммами, не полкило. {{le comté|лё коⁿ-тэ́|конте}} — твёрдый сыр, самый популярный во Франции.",
+    "breakdown": [
+      {
+        "text": "deux cents grammes",
+        "soundRu": "дё саⁿ гра́м",
+        "en": "two hundred grams",
+        "ru": "двести граммов"
+      },
+      {
+        "text": "de comté",
+        "soundRu": "дё коⁿ-тэ́",
+        "en": "of Comté",
+        "ru": "конте (сыра)"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Une livre de fromage",
+        "soundEn": "ün leevr duh froh-MAHZH",
+        "soundRu": "юн ливр дё фро-ма́ж",
+        "ipa": "/yn livʁ də fʁɔ.maʒ/",
+        "note": "«фунт сыра» = полкило, на рынке",
+        "audio": "audio/fr/phrases/deux-cents-grammes-de-comte.also-1.mp3"
+      },
+      {
+        "text": "Un morceau comme ça",
+        "soundEn": "aⁿ mor-soh kom SAH",
+        "soundRu": "эⁿ мор-со ком са́",
+        "ipa": "/ɛ̃ mɔʁ.so kɔm sa/",
+        "note": "«кусок вот такой» — показывая ножом",
+        "audio": "audio/fr/phrases/deux-cents-grammes-de-comte.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/deux-cents-grammes-de-comte.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-pouvez-le-peser-sil-vous-plait",
+    "concept": "please-weigh-it",
+    "text": "Vous pouvez le peser, s'il vous plaît ?",
+    "en": "Could you weigh it, please?",
+    "ru": "Взвесьте, пожалуйста",
+    "ipa": "/vu pu.ve lə pə.ze sil vu plɛ/",
+    "soundEn": "voo poo-vay luh puh-ZAY, seel voo PLEH",
+    "soundRu": "ву пу-вэ лё пё-зэ́, силь ву плэ́",
+    "context": "В некоторых супермаркетах фрукты взвешивают сами на весах в отделе — {{la balance|ла ба-ла́ⁿс|весы}} — и клеят этикетку до кассы.",
+    "breakdown": [
+      {
+        "text": "vous pouvez",
+        "soundRu": "ву пу-вэ́",
+        "en": "can you",
+        "ru": "вы можете"
+      },
+      {
+        "text": "le peser",
+        "soundRu": "лё пё-зэ́",
+        "en": "weigh it",
+        "ru": "его взвесить"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/vous-pouvez-le-peser-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-frais",
+    "concept": "is-this-fresh",
+    "text": "C'est frais ?",
+    "en": "Is this fresh?",
+    "ru": "Это свежее?",
+    "ipa": "/sɛ fʁɛ/",
+    "soundEn": "seh FREH",
+    "soundRu": "сэ фрэ́",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "frais",
+        "soundRu": "фрэ",
+        "en": "fresh",
+        "ru": "свежее"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est du jour ?",
+        "soundEn": "seh dü ZHOOR",
+        "soundRu": "сэ дю жу́р",
+        "ipa": "/sɛ dy ʒuʁ/",
+        "note": "«сегодняшнее?» — о рыбе, хлебе",
+        "audio": "audio/fr/phrases/cest-frais.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/fr/phrases/cest-frais.mp3",
+    "verified": false
+  }
+]
