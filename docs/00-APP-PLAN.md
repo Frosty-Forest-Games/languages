@@ -488,6 +488,8 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **🇬🇪 Bigger Georgian, Session 7 (Dec 2026):** the greyed-out categories filled: Home and
   household (47), Body (30), Clothes (29), Weather and nature (37), Work and study (35), Animals (29),
   Phone and tech (26), 13 📱 Phone and messages phrases. No Georgian category is greyed out any more.
+- [x] **🇬🇪 Bigger Georgian, Session 8 (Dec 2026):** verb batch 3 (18 new verbs, 58 verb cards in all;
+  "hear" is the existing მესმის card), and audio for every row of the 📖 Forms tables (§16).
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
@@ -772,8 +774,8 @@ own conjugation tables.
   reading, the form, its readings and meaning) and the note. ✕, a tap outside, Escape or a swipe down
   closes it (every sheet in the app now closes this way).
 - **Audio for a form** is found by its path, `audio/<lang>/verbs/<card id>/<tense>-<person>.mp3`. A row
-  plays when tapped once its file exists, and shows 🔊 then; until then it has no sound. (The audio
-  script will make these files in a later session.)
+  plays when tapped once its file exists, and shows 🔊 then; until then it has no sound. `npm run audio`
+  makes these files (both voices) for every verb whose card has audio (Georgian since Dec 2026).
 - **Rule cards inside a word category** (Georgian 📘 "How Georgian verbs work") use the Reading card
   format (`title`, `rule`, `examples` with audio) and sit in a sub-deck of the category.
 - `npm run check-data` checks the config's `conjugation` and every verb: known tenses, persons,

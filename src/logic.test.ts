@@ -583,12 +583,12 @@ describe('📖 verb forms', () => {
     expect(people[0].categories[0]).toBe('people');
   });
 
-  it('keeps the converted verbs in Learn First with their ids, and has the verbs of batches 1 and 2', async () => {
+  it('keeps the converted verbs in Learn First with their ids, and has the verbs of batches 1, 2 and 3', async () => {
     const ka = await loadLanguage('ka');
     const words = ka.sections.words!;
     const verbs = words.cards.filter((c) => c.kind === 'word' && isVerb(c));
-    expect(verbs.length).toBe(40);
-    for (const id of ['v-love', 'v-write', 'v-sit', 'v-bring']) expect(isVerb(ka.byId.get(id) as WordCard), id).toBe(true);
+    expect(verbs.length).toBe(58);
+    for (const id of ['v-love', 'v-write', 'v-sit', 'v-bring', 'v-begin', 'v-forget', 'v-sign']) expect(isVerb(ka.byId.get(id) as WordCard), id).toBe(true);
     for (const id of ['minda', 'makvs', 'mesmis', 'vitsi', 'vlaparakob', 'gadavikhdi']) expect(isVerb(ka.byId.get(id) as WordCard), id).toBe(true);
     expect(learnFirstCards(words, all, 'needs').map((c) => c.id)).toContain('minda');
     const how = getDeck(ka, 'words', 'cat.verbs-how', all)!;

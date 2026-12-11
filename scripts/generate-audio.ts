@@ -3,7 +3,8 @@
 // Reads every card file, works out what each audio file should say and in which voice, and asks a
 // text-to-speech service for the files that are missing or whose text has changed. Each item gets
 // two files: <name>.mp3 (female voice, the default) and <name>.male.mp3 (male voice). English words
-// also get one pair per extra accent: <name>.us.mp3, <name>.us.male.mp3, and so on.
+// also get one pair per extra accent: <name>.us.mp3, <name>.us.male.mp3, and so on. Every form in a
+// verb's 📖 Forms table gets its own pair too: audio/ka/verbs/v-write/past-1sg.mp3.
 //
 //   npm run audio                  make what's missing or changed
 //   npm run audio -- --dry         only list what would be made, and how many characters that is
@@ -36,6 +37,8 @@
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { verbFormAudio } from '../src/verbs.ts';
+import type { WordCard } from '../src/types.ts';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const DATA = join(ROOT, 'data');
@@ -157,6 +160,13 @@ function collectJobs(): { jobs: Job[]; warnings: string[] } {
               const vv = config.variants?.find((x) => x.code === v);
               add(path, fix(vars[v]?.say ?? vars[v]?.text) ?? say(c), vv?.voices, `${where} (${v})`, v);
             }
+          }
+          // Verb tables (📖 Forms): one file per form, where the panel looks for it. A row shows 🔊
+          // once its file exists. Only for verbs whose own card has audio.
+          if (c.type === 'verb' && c.tenses && c.audio) {
+            for (const [tense, data] of Object.entries(c.tenses as Record<string, { forms: Record<string, Raw> }>))
+              for (const [person, form] of Object.entries(data.forms))
+                add(verbFormAudio({ ...c, lang } as unknown as WordCard, tense, person), say(form), voices, `${where} ${tense} ${person}`);
           }
           for (const e of (c.examples as Raw[] | undefined) ?? []) {
             if (typeof e.audio === 'string') add(e.audio, say(e), voices, `${where} example "${e.text}"`);

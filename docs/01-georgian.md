@@ -208,7 +208,17 @@ The shared verb system is described in the plan, §16. Georgian specifics:
   ვეხმარები, learn ვსწავლობ, sell ვყიდი, bring მომაქვს. "Can" შემიძლია and "need" მჭირდება were
   already cards. Sit and sleep are taught as "I am sitting / sleeping"; their future and past are
   "sit down / fall asleep". Ask has the written ჰ- forms (ჰკითხა), with a doubt that speech drops it.
-- **Batch 3** (Session 8): the list is in `TASK-georgian-expansion.md` §1.
+- **Batch 3 (18 new verbs, done, Session 8):** begin ვიწყებ, finish ვამთავრებ, cook ვამზადებ, wash
+  ვრეცხავ, put on ვიცვამ, forget მავიწყდება (upside-down; "I forgot" დამავიწყდა), remember მახსოვს
+  (upside-down), think ვფიქრობ, listen ვუსმენ, watch ვუყურებ, play ვთამაშობ, run ვრბივარ, go for a
+  walk ვსეირნობ, arrive ჩამოვდივარ, leave (something) ვტოვებ, come back ვბრუნდები, send ვგზავნი, sign
+  ხელს ვაწერ (two words; the past is ხელი მოვაწერე). "Hear" is the existing card მესმის, which now
+  says "I understand; I hear". "Leave" as "go away" is already in "go" (წავალ, წავედი), so the card is
+  "leave something behind". **Drive is left out:** its future and past (ვატარებ…) are uncertain;
+  add it after a native speaker confirms. Doubts: watch has no future prefix (the future looks like the
+  present); run's forms; remember's past is the imperfect form, like "love".
+- **Audio for the 📖 Forms tables (Session 8):** every row of every verb table, both voices, in
+  `audio/ka/verbs/<card id>/<tense>-<person>.mp3`. A row shows 🔊 and plays when tapped.
 
 ### Categories: card counts (`TASK-georgian-expansion.md` §4)
 Counted the way the app counts (a card in two sub-decks counts once). "Start" is the state before
@@ -220,7 +230,7 @@ is whole sentences, so it went into the 👋 Small talk phrases (Session 5), not
 | Words | 🔢 Numbers | 67 | 67 | — | — |
 | Words | 🕐 Time | 70 | 70 | — | — |
 | Words | 👋 Greetings and politeness | 26 | 26 | — | — |
-| Words | 🏃 Verbs | 33 | 51 | 60 (3 batches) | 1, 5, 8 |
+| Words | 🏃 Verbs | 33 | 69 | 60 (3 batches) | 1, 5, 8 |
 | Words | 🎨 Describing words | 0 | 59 | 50 | 2 |
 | Words | 🔤 Little words | 27 | 27 | — | — |
 | Words | 🍽 Food and drink | 68 | 94 | — | — |

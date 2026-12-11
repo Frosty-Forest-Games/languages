@@ -5407,5 +5407,3049 @@
     "audio": "audio/ka/words/v-bring.mp3",
     "verified": false,
     "doubt": "Настоящее {{მომაქვს|мо́-маквс|я несу}} — «перевёрнутое» по форме; проверить. Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-begin",
+    "type": "verb",
+    "text": "ვიწყებ",
+    "noun": {
+      "text": "დაწყება",
+      "soundRu": "да́ц'-къэ-ба",
+      "soundEn": "DAHTS'-q'eh-bah",
+      "en": "beginning; to begin",
+      "ru": "начало; начинать"
+    },
+    "verbTag": "regular",
+    "en": "I begin, I start",
+    "ru": "Я начинаю",
+    "ipa": "/vit͡sʼqʼɛb/",
+    "soundEn": "VEETS'-q'ehb",
+    "soundRu": "ви́ц'-къэб",
+    "context": "{{დავიწყე|да́-виц'-къэ|я начал}} «я начал» и {{დამავიწყდა|да́-ма-виц'-къда|я забыл}} «я забыл» звучат похоже — не путайте. «Началось!» — {{დაიწყო!|да́-иц'-къо!|началось!}}",
+    "tenses": {
+      "present": {
+        "note": "«Я» и «мы» — с {{ვ-|в-}} в начале, «мы» и «вы» — с {{-თ|-т}} в конце. «Он» — {{-ს|-с}}, «они» — {{-ენ|-эн}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვიწყებ",
+            "soundEn": "VEETS'-q'ehb",
+            "soundRu": "ви́ц'-къэб",
+            "en": "I begin",
+            "ru": "я начинаю"
+          },
+          "2sg": {
+            "text": "იწყებ",
+            "soundEn": "EETS'-q'ehb",
+            "soundRu": "и́ц'-къэб",
+            "en": "you begin",
+            "ru": "ты начинаешь"
+          },
+          "3sg": {
+            "text": "იწყებს",
+            "soundEn": "EETS'-q'ehbs",
+            "soundRu": "и́ц'-къэбс",
+            "en": "he/she begins",
+            "ru": "он/она начинает"
+          },
+          "1pl": {
+            "text": "ვიწყებთ",
+            "soundEn": "VEETS'-q'ehbt",
+            "soundRu": "ви́ц'-къэбт",
+            "en": "we begin",
+            "ru": "мы начинаем"
+          },
+          "2pl": {
+            "text": "იწყებთ",
+            "soundEn": "EETS'-q'ehbt",
+            "soundRu": "и́ц'-къэбт",
+            "en": "you (all) begin",
+            "ru": "вы начинаете"
+          },
+          "3pl": {
+            "text": "იწყებენ",
+            "soundEn": "EETS'-q'eh-behn",
+            "soundRu": "и́ц'-къэ-бэн",
+            "en": "they begin",
+            "ru": "они начинают"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее = {{და-|да-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "დავიწყებ",
+            "soundEn": "DAH-veets'-q'ehb",
+            "soundRu": "да́-виц'-къэб",
+            "en": "I will begin",
+            "ru": "я начну"
+          },
+          "2sg": {
+            "text": "დაიწყებ",
+            "soundEn": "DAH-eets'-q'ehb",
+            "soundRu": "да́-иц'-къэб",
+            "en": "you will begin",
+            "ru": "ты начнёшь"
+          },
+          "3sg": {
+            "text": "დაიწყებს",
+            "soundEn": "DAH-eets'-q'ehbs",
+            "soundRu": "да́-иц'-къэбс",
+            "en": "he/she will begin",
+            "ru": "он/она начнёт"
+          },
+          "1pl": {
+            "text": "დავიწყებთ",
+            "soundEn": "DAH-veets'-q'ehbt",
+            "soundRu": "да́-виц'-къэбт",
+            "en": "we will begin",
+            "ru": "мы начнём"
+          },
+          "2pl": {
+            "text": "დაიწყებთ",
+            "soundEn": "DAH-eets'-q'ehbt",
+            "soundRu": "да́-иц'-къэбт",
+            "en": "you (all) will begin",
+            "ru": "вы начнёте"
+          },
+          "3pl": {
+            "text": "დაიწყებენ",
+            "soundEn": "DAH-eets'-q'eh-behn",
+            "soundRu": "да́-иц'-къэ-бэн",
+            "en": "they will begin",
+            "ru": "они начнут"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ო|-о}}.",
+        "forms": {
+          "1sg": {
+            "text": "დავიწყე",
+            "soundEn": "DAH-veets'-q'eh",
+            "soundRu": "да́-виц'-къэ",
+            "en": "I began",
+            "ru": "я начал(а)"
+          },
+          "2sg": {
+            "text": "დაიწყე",
+            "soundEn": "DAH-eets'-q'eh",
+            "soundRu": "да́-иц'-къэ",
+            "en": "you began",
+            "ru": "ты начал(а)"
+          },
+          "3sg": {
+            "text": "დაიწყო",
+            "soundEn": "DAH-eets'-q'oh",
+            "soundRu": "да́-иц'-къо",
+            "en": "he/she began",
+            "ru": "он/она начал(а)"
+          },
+          "1pl": {
+            "text": "დავიწყეთ",
+            "soundEn": "DAH-veets'-q'eht",
+            "soundRu": "да́-виц'-къэт",
+            "en": "we began",
+            "ru": "мы начали"
+          },
+          "2pl": {
+            "text": "დაიწყეთ",
+            "soundEn": "DAH-eets'-q'eht",
+            "soundRu": "да́-иц'-къэт",
+            "en": "you (all) began",
+            "ru": "вы начали"
+          },
+          "3pl": {
+            "text": "დაიწყეს",
+            "soundEn": "DAH-eets'-q'ehs",
+            "soundRu": "да́-иц'-къэс",
+            "en": "they began",
+            "ru": "они начали"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-begin.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-finish",
+    "type": "verb",
+    "text": "ვამთავრებ",
+    "noun": {
+      "text": "დამთავრება",
+      "soundRu": "да́м-тав-рэ-ба",
+      "soundEn": "DAHM-tahv-reh-bah",
+      "en": "finishing; to finish",
+      "ru": "окончание; заканчивать"
+    },
+    "verbTag": "regular",
+    "en": "I finish",
+    "ru": "Я заканчиваю",
+    "ipa": "/vɑmtʰɑvrɛb/",
+    "soundEn": "VAHM-tahv-rehb",
+    "soundRu": "ва́м-тав-рэб",
+    "context": "{{უნივერსიტეტი დავამთავრე|у́-ни-вэр-си-т'э-т'и да́-вам-тав-рэ|я окончил университет}} — «я окончил университет». «Закончилось» — {{დამთავრდა|да́м-тав-рда|закончилось}}.",
+    "tenses": {
+      "present": {
+        "note": "«Я» и «мы» — с {{ვ-|в-}} в начале, «мы» и «вы» — с {{-თ|-т}} в конце. «Он» — {{-ს|-с}}, «они» — {{-ენ|-эн}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვამთავრებ",
+            "soundEn": "VAHM-tahv-rehb",
+            "soundRu": "ва́м-тав-рэб",
+            "en": "I finish",
+            "ru": "я заканчиваю"
+          },
+          "2sg": {
+            "text": "ამთავრებ",
+            "soundEn": "AHM-tahv-rehb",
+            "soundRu": "а́м-тав-рэб",
+            "en": "you finish",
+            "ru": "ты заканчиваешь"
+          },
+          "3sg": {
+            "text": "ამთავრებს",
+            "soundEn": "AHM-tahv-rehbs",
+            "soundRu": "а́м-тав-рэбс",
+            "en": "he/she finishes",
+            "ru": "он/она заканчивает"
+          },
+          "1pl": {
+            "text": "ვამთავრებთ",
+            "soundEn": "VAHM-tahv-rehbt",
+            "soundRu": "ва́м-тав-рэбт",
+            "en": "we finish",
+            "ru": "мы заканчиваем"
+          },
+          "2pl": {
+            "text": "ამთავრებთ",
+            "soundEn": "AHM-tahv-rehbt",
+            "soundRu": "а́м-тав-рэбт",
+            "en": "you (all) finish",
+            "ru": "вы заканчиваете"
+          },
+          "3pl": {
+            "text": "ამთავრებენ",
+            "soundEn": "AHM-tahv-reh-behn",
+            "soundRu": "а́м-тав-рэ-бэн",
+            "en": "they finish",
+            "ru": "они заканчивают"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее = {{და-|да-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "დავამთავრებ",
+            "soundEn": "DAH-vahm-tahv-rehb",
+            "soundRu": "да́-вам-тав-рэб",
+            "en": "I will finish",
+            "ru": "я закончу"
+          },
+          "2sg": {
+            "text": "დაამთავრებ",
+            "soundEn": "DAH-ahm-tahv-rehb",
+            "soundRu": "да́-ам-тав-рэб",
+            "en": "you will finish",
+            "ru": "ты закончишь"
+          },
+          "3sg": {
+            "text": "დაამთავრებს",
+            "soundEn": "DAH-ahm-tahv-rehbs",
+            "soundRu": "да́-ам-тав-рэбс",
+            "en": "he/she will finish",
+            "ru": "он/она закончит"
+          },
+          "1pl": {
+            "text": "დავამთავრებთ",
+            "soundEn": "DAH-vahm-tahv-rehbt",
+            "soundRu": "да́-вам-тав-рэбт",
+            "en": "we will finish",
+            "ru": "мы закончим"
+          },
+          "2pl": {
+            "text": "დაამთავრებთ",
+            "soundEn": "DAH-ahm-tahv-rehbt",
+            "soundRu": "да́-ам-тав-рэбт",
+            "en": "you (all) will finish",
+            "ru": "вы закончите"
+          },
+          "3pl": {
+            "text": "დაამთავრებენ",
+            "soundEn": "DAH-ahm-tahv-reh-behn",
+            "soundRu": "да́-ам-тав-рэ-бэн",
+            "en": "they will finish",
+            "ru": "они закончат"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "დავამთავრე",
+            "soundEn": "DAH-vahm-tahv-reh",
+            "soundRu": "да́-вам-тав-рэ",
+            "en": "I finished",
+            "ru": "я закончил(а)"
+          },
+          "2sg": {
+            "text": "დაამთავრე",
+            "soundEn": "DAH-ahm-tahv-reh",
+            "soundRu": "да́-ам-тав-рэ",
+            "en": "you finished",
+            "ru": "ты закончил(а)"
+          },
+          "3sg": {
+            "text": "დაამთავრა",
+            "soundEn": "DAH-ahm-tahv-rah",
+            "soundRu": "да́-ам-тав-ра",
+            "en": "he/she finished",
+            "ru": "он/она закончил(а)"
+          },
+          "1pl": {
+            "text": "დავამთავრეთ",
+            "soundEn": "DAH-vahm-tahv-reht",
+            "soundRu": "да́-вам-тав-рэт",
+            "en": "we finished",
+            "ru": "мы закончили"
+          },
+          "2pl": {
+            "text": "დაამთავრეთ",
+            "soundEn": "DAH-ahm-tahv-reht",
+            "soundRu": "да́-ам-тав-рэт",
+            "en": "you (all) finished",
+            "ru": "вы закончили"
+          },
+          "3pl": {
+            "text": "დაამთავრეს",
+            "soundEn": "DAH-ahm-tahv-rehs",
+            "soundRu": "да́-ам-тав-рэс",
+            "en": "they finished",
+            "ru": "они закончили"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-finish.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-cook",
+    "type": "verb",
+    "text": "ვამზადებ",
+    "noun": {
+      "text": "მომზადება",
+      "soundRu": "мо́м-за-дэ-ба",
+      "soundEn": "MOHM-zah-deh-bah",
+      "en": "preparing; to cook",
+      "ru": "приготовление; готовить"
+    },
+    "verbTag": "regular",
+    "en": "I cook, I prepare",
+    "ru": "Я готовлю",
+    "ipa": "/vɑmzɑdɛb/",
+    "soundEn": "VAHM-zah-dehb",
+    "soundRu": "ва́м-за-дэб",
+    "context": "Значит и «готовить еду», и «готовить(ся) вообще». «Варить» — {{ვხარშავ|вха́р-шав|я варю}}.",
+    "tenses": {
+      "present": {
+        "note": "«Я» и «мы» — с {{ვ-|в-}} в начале, «мы» и «вы» — с {{-თ|-т}} в конце. «Он» — {{-ს|-с}}, «они» — {{-ენ|-эн}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვამზადებ",
+            "soundEn": "VAHM-zah-dehb",
+            "soundRu": "ва́м-за-дэб",
+            "en": "I cook",
+            "ru": "я готовлю"
+          },
+          "2sg": {
+            "text": "ამზადებ",
+            "soundEn": "AHM-zah-dehb",
+            "soundRu": "а́м-за-дэб",
+            "en": "you cook",
+            "ru": "ты готовишь"
+          },
+          "3sg": {
+            "text": "ამზადებს",
+            "soundEn": "AHM-zah-dehbs",
+            "soundRu": "а́м-за-дэбс",
+            "en": "he/she cooks",
+            "ru": "он/она готовит"
+          },
+          "1pl": {
+            "text": "ვამზადებთ",
+            "soundEn": "VAHM-zah-dehbt",
+            "soundRu": "ва́м-за-дэбт",
+            "en": "we cook",
+            "ru": "мы готовим"
+          },
+          "2pl": {
+            "text": "ამზადებთ",
+            "soundEn": "AHM-zah-dehbt",
+            "soundRu": "а́м-за-дэбт",
+            "en": "you (all) cook",
+            "ru": "вы готовите"
+          },
+          "3pl": {
+            "text": "ამზადებენ",
+            "soundEn": "AHM-zah-deh-behn",
+            "soundRu": "а́м-за-дэ-бэн",
+            "en": "they cook",
+            "ru": "они готовят"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее = {{მო-|мо-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "მოვამზადებ",
+            "soundEn": "MOH-vahm-zah-dehb",
+            "soundRu": "мо́-вам-за-дэб",
+            "en": "I will cook",
+            "ru": "я приготовлю"
+          },
+          "2sg": {
+            "text": "მოამზადებ",
+            "soundEn": "MOH-ahm-zah-dehb",
+            "soundRu": "мо́-ам-за-дэб",
+            "en": "you will cook",
+            "ru": "ты приготовишь"
+          },
+          "3sg": {
+            "text": "მოამზადებს",
+            "soundEn": "MOH-ahm-zah-dehbs",
+            "soundRu": "мо́-ам-за-дэбс",
+            "en": "he/she will cook",
+            "ru": "он/она приготовит"
+          },
+          "1pl": {
+            "text": "მოვამზადებთ",
+            "soundEn": "MOH-vahm-zah-dehbt",
+            "soundRu": "мо́-вам-за-дэбт",
+            "en": "we will cook",
+            "ru": "мы приготовим"
+          },
+          "2pl": {
+            "text": "მოამზადებთ",
+            "soundEn": "MOH-ahm-zah-dehbt",
+            "soundRu": "мо́-ам-за-дэбт",
+            "en": "you (all) will cook",
+            "ru": "вы приготовите"
+          },
+          "3pl": {
+            "text": "მოამზადებენ",
+            "soundEn": "MOH-ahm-zah-deh-behn",
+            "soundRu": "мо́-ам-за-дэ-бэн",
+            "en": "they will cook",
+            "ru": "они приготовят"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "მოვამზადე",
+            "soundEn": "MOH-vahm-zah-deh",
+            "soundRu": "мо́-вам-за-дэ",
+            "en": "I cooked",
+            "ru": "я приготовил(а)"
+          },
+          "2sg": {
+            "text": "მოამზადე",
+            "soundEn": "MOH-ahm-zah-deh",
+            "soundRu": "мо́-ам-за-дэ",
+            "en": "you cooked",
+            "ru": "ты приготовил(а)"
+          },
+          "3sg": {
+            "text": "მოამზადა",
+            "soundEn": "MOH-ahm-zah-dah",
+            "soundRu": "мо́-ам-за-да",
+            "en": "he/she cooked",
+            "ru": "он/она приготовил(а)"
+          },
+          "1pl": {
+            "text": "მოვამზადეთ",
+            "soundEn": "MOH-vahm-zah-deht",
+            "soundRu": "мо́-вам-за-дэт",
+            "en": "we cooked",
+            "ru": "мы приготовили"
+          },
+          "2pl": {
+            "text": "მოამზადეთ",
+            "soundEn": "MOH-ahm-zah-deht",
+            "soundRu": "мо́-ам-за-дэт",
+            "en": "you (all) cooked",
+            "ru": "вы приготовили"
+          },
+          "3pl": {
+            "text": "მოამზადეს",
+            "soundEn": "MOH-ahm-zah-dehs",
+            "soundRu": "мо́-ам-за-дэс",
+            "en": "they cooked",
+            "ru": "они приготовили"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-cook.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-wash",
+    "type": "verb",
+    "text": "ვრეცხავ",
+    "noun": {
+      "text": "რეცხვა",
+      "soundRu": "рэ́ц-хва",
+      "soundEn": "REHTS-khvah",
+      "en": "washing; to wash",
+      "ru": "мытьё, стирка; мыть"
+    },
+    "verbTag": "regular",
+    "en": "I wash",
+    "ru": "Я мою",
+    "ipa": "/vrɛt͡sʰχɑv/",
+    "soundEn": "VREHTS-khahv",
+    "soundRu": "врэ́ц-хав",
+    "context": "Моют посуду, одежду, машину: {{ჭურჭელს ვრეცხავ|ч'у́р-ч'элс врэ́ц-хав|мою посуду}}. Руки и себя — другой глагол: {{ხელს ვიბან|хэлс ви́-бан|мою руки}}.",
+    "tenses": {
+      "present": {
+        "note": "«Я» и «мы» — с {{ვ-|в-}} в начале, «мы» и «вы» — с {{-თ|-т}} в конце. «Он» — {{-ს|-с}}, «они» — {{-ენ|-эн}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვრეცხავ",
+            "soundEn": "VREHTS-khahv",
+            "soundRu": "врэ́ц-хав",
+            "en": "I wash",
+            "ru": "я мою"
+          },
+          "2sg": {
+            "text": "რეცხავ",
+            "soundEn": "REHTS-khahv",
+            "soundRu": "рэ́ц-хав",
+            "en": "you wash",
+            "ru": "ты моешь"
+          },
+          "3sg": {
+            "text": "რეცხავს",
+            "soundEn": "REHTS-khahvs",
+            "soundRu": "рэ́ц-хавс",
+            "en": "he/she washes",
+            "ru": "он/она моет"
+          },
+          "1pl": {
+            "text": "ვრეცხავთ",
+            "soundEn": "VREHTS-khahvt",
+            "soundRu": "врэ́ц-хавт",
+            "en": "we wash",
+            "ru": "мы моем"
+          },
+          "2pl": {
+            "text": "რეცხავთ",
+            "soundEn": "REHTS-khahvt",
+            "soundRu": "рэ́ц-хавт",
+            "en": "you (all) wash",
+            "ru": "вы моете"
+          },
+          "3pl": {
+            "text": "რეცხავენ",
+            "soundEn": "REHTS-khah-vehn",
+            "soundRu": "рэ́ц-ха-вэн",
+            "en": "they wash",
+            "ru": "они моют"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее = {{გა-|га-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "გავრეცხავ",
+            "soundEn": "GAHV-rehts-khahv",
+            "soundRu": "га́в-рэц-хав",
+            "en": "I will wash",
+            "ru": "я помою"
+          },
+          "2sg": {
+            "text": "გარეცხავ",
+            "soundEn": "GAH-rehts-khahv",
+            "soundRu": "га́-рэц-хав",
+            "en": "you will wash",
+            "ru": "ты помоешь"
+          },
+          "3sg": {
+            "text": "გარეცხავს",
+            "soundEn": "GAH-rehts-khahvs",
+            "soundRu": "га́-рэц-хавс",
+            "en": "he/she will wash",
+            "ru": "он/она помоет"
+          },
+          "1pl": {
+            "text": "გავრეცხავთ",
+            "soundEn": "GAHV-rehts-khahvt",
+            "soundRu": "га́в-рэц-хавт",
+            "en": "we will wash",
+            "ru": "мы помоем"
+          },
+          "2pl": {
+            "text": "გარეცხავთ",
+            "soundEn": "GAH-rehts-khahvt",
+            "soundRu": "га́-рэц-хавт",
+            "en": "you (all) will wash",
+            "ru": "вы помоете"
+          },
+          "3pl": {
+            "text": "გარეცხავენ",
+            "soundEn": "GAH-rehts-khah-vehn",
+            "soundRu": "га́-рэц-ха-вэн",
+            "en": "they will wash",
+            "ru": "они помоют"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "გავრეცხე",
+            "soundEn": "GAHV-rehts-kheh",
+            "soundRu": "га́в-рэц-хэ",
+            "en": "I washed",
+            "ru": "я помыл(а)"
+          },
+          "2sg": {
+            "text": "გარეცხე",
+            "soundEn": "GAH-rehts-kheh",
+            "soundRu": "га́-рэц-хэ",
+            "en": "you washed",
+            "ru": "ты помыл(а)"
+          },
+          "3sg": {
+            "text": "გარეცხა",
+            "soundEn": "GAH-rehts-khah",
+            "soundRu": "га́-рэц-ха",
+            "en": "he/she washed",
+            "ru": "он/она помыл(а)"
+          },
+          "1pl": {
+            "text": "გავრეცხეთ",
+            "soundEn": "GAHV-rehts-kheht",
+            "soundRu": "га́в-рэц-хэт",
+            "en": "we washed",
+            "ru": "мы помыли"
+          },
+          "2pl": {
+            "text": "გარეცხეთ",
+            "soundEn": "GAH-rehts-kheht",
+            "soundRu": "га́-рэц-хэт",
+            "en": "you (all) washed",
+            "ru": "вы помыли"
+          },
+          "3pl": {
+            "text": "გარეცხეს",
+            "soundEn": "GAH-rehts-khehs",
+            "soundRu": "га́-рэц-хэс",
+            "en": "they washed",
+            "ru": "они помыли"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-wash.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-wear",
+    "type": "verb",
+    "text": "ვიცვამ",
+    "noun": {
+      "text": "ჩაცმა",
+      "soundRu": "ча́ц-ма",
+      "soundEn": "CHAHTS-mah",
+      "en": "dressing; to put on",
+      "ru": "одевание; надевать"
+    },
+    "verbTag": "regular",
+    "en": "I put on (clothes)",
+    "ru": "Я надеваю",
+    "ipa": "/vit͡sʰvɑm/",
+    "soundEn": "VEETS-vahm",
+    "soundRu": "ви́ц-вам",
+    "context": "«Одевайся!» — {{ჩაიცვი!|ча́-иц-ви!|одевайся!}} «Снять» — {{გახდა|га́х-да|снять}}: {{გავიხადე|га́-ви-ха-дэ|я снял}}.",
+    "tenses": {
+      "present": {
+        "note": "«Я» и «мы» — с {{ვ-|в-}} в начале, «мы» и «вы» — с {{-თ|-т}} в конце. {{ი-|и-}} в начале значит «на себя».",
+        "forms": {
+          "1sg": {
+            "text": "ვიცვამ",
+            "soundEn": "VEETS-vahm",
+            "soundRu": "ви́ц-вам",
+            "en": "I put on",
+            "ru": "я надеваю"
+          },
+          "2sg": {
+            "text": "იცვამ",
+            "soundEn": "EETS-vahm",
+            "soundRu": "и́ц-вам",
+            "en": "you put on",
+            "ru": "ты надеваешь"
+          },
+          "3sg": {
+            "text": "იცვამს",
+            "soundEn": "EETS-vahms",
+            "soundRu": "и́ц-вамс",
+            "en": "he/she puts on",
+            "ru": "он/она надевает"
+          },
+          "1pl": {
+            "text": "ვიცვამთ",
+            "soundEn": "VEETS-vahmt",
+            "soundRu": "ви́ц-вамт",
+            "en": "we put on",
+            "ru": "мы надеваем"
+          },
+          "2pl": {
+            "text": "იცვამთ",
+            "soundEn": "EETS-vahmt",
+            "soundRu": "и́ц-вамт",
+            "en": "you (all) put on",
+            "ru": "вы надеваете"
+          },
+          "3pl": {
+            "text": "იცვამენ",
+            "soundEn": "EETS-vah-mehn",
+            "soundRu": "и́ц-ва-мэн",
+            "en": "they put on",
+            "ru": "они надевают"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее = {{ჩა-|ча-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "ჩავიცვამ",
+            "soundEn": "CHAH-veets-vahm",
+            "soundRu": "ча́-виц-вам",
+            "en": "I will put on",
+            "ru": "я надену"
+          },
+          "2sg": {
+            "text": "ჩაიცვამ",
+            "soundEn": "CHAH-eets-vahm",
+            "soundRu": "ча́-иц-вам",
+            "en": "you will put on",
+            "ru": "ты наденешь"
+          },
+          "3sg": {
+            "text": "ჩაიცვამს",
+            "soundEn": "CHAH-eets-vahms",
+            "soundRu": "ча́-иц-вамс",
+            "en": "he/she will put on",
+            "ru": "он/она наденет"
+          },
+          "1pl": {
+            "text": "ჩავიცვამთ",
+            "soundEn": "CHAH-veets-vahmt",
+            "soundRu": "ча́-виц-вамт",
+            "en": "we will put on",
+            "ru": "мы наденем"
+          },
+          "2pl": {
+            "text": "ჩაიცვამთ",
+            "soundEn": "CHAH-eets-vahmt",
+            "soundRu": "ча́-иц-вамт",
+            "en": "you (all) will put on",
+            "ru": "вы наденете"
+          },
+          "3pl": {
+            "text": "ჩაიცვამენ",
+            "soundEn": "CHAH-eets-vah-mehn",
+            "soundRu": "ча́-иц-ва-мэн",
+            "en": "they will put on",
+            "ru": "они наденут"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "Прошедшее на {{-ი|-и}}: {{ჩავიცვი|ча́-виц-ви|я надел}}. «Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "ჩავიცვი",
+            "soundEn": "CHAH-veets-vee",
+            "soundRu": "ча́-виц-ви",
+            "en": "I put on",
+            "ru": "я надел(а)"
+          },
+          "2sg": {
+            "text": "ჩაიცვი",
+            "soundEn": "CHAH-eets-vee",
+            "soundRu": "ча́-иц-ви",
+            "en": "you put on",
+            "ru": "ты надел(а)"
+          },
+          "3sg": {
+            "text": "ჩაიცვა",
+            "soundEn": "CHAH-eets-vah",
+            "soundRu": "ча́-иц-ва",
+            "en": "he/she put on",
+            "ru": "он/она надел(а)"
+          },
+          "1pl": {
+            "text": "ჩავიცვით",
+            "soundEn": "CHAH-veets-veet",
+            "soundRu": "ча́-виц-вит",
+            "en": "we put on",
+            "ru": "мы надели"
+          },
+          "2pl": {
+            "text": "ჩაიცვით",
+            "soundEn": "CHAH-eets-veet",
+            "soundRu": "ча́-иц-вит",
+            "en": "you (all) put on",
+            "ru": "вы надели"
+          },
+          "3pl": {
+            "text": "ჩაიცვეს",
+            "soundEn": "CHAH-eets-vehs",
+            "soundRu": "ча́-иц-вэс",
+            "en": "they put on",
+            "ru": "они надели"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-wear.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-forget",
+    "type": "verb",
+    "text": "მავიწყდება",
+    "noun": {
+      "text": "დავიწყება",
+      "soundRu": "да́-виц'-къэ-ба",
+      "soundEn": "DAH-veets'-q'eh-bah",
+      "en": "forgetting; to forget",
+      "ru": "забвение; забывать"
+    },
+    "verbTag": "upside-down",
+    "en": "I forget",
+    "ru": "Я забываю",
+    "ipa": "/mɑvit͡sʼqʼdɛbɑ/",
+    "soundEn": "MAH-veets'-q'deh-bah",
+    "soundRu": "ма́-виц'-къдэ-ба",
+    "context": "{{დამავიწყდა|да́-ма-виц'-къда|я забыл}} — «я забыл». Не путайте с {{დავიწყე|да́-виц'-къэ|я начал}} «я начал». Есть и обычный глагол {{ვივიწყებ|ви́-виц'-къэб|я забываю}}.",
+    "tenses": {
+      "present": {
+        "pronouns": "dat",
+        "note": "Перевёрнутый глагол: буквально «мне забывается». «Я» — {{მ-|м-}}, «ты» — {{გ-|г-}}, «мы» — {{გვ-|гв-}}.",
+        "forms": {
+          "1sg": {
+            "text": "მავიწყდება",
+            "soundEn": "MAH-veets'-q'deh-bah",
+            "soundRu": "ма́-виц'-къдэ-ба",
+            "en": "I forget",
+            "ru": "я забываю"
+          },
+          "2sg": {
+            "text": "გავიწყდება",
+            "soundEn": "GAH-veets'-q'deh-bah",
+            "soundRu": "га́-виц'-къдэ-ба",
+            "en": "you forget",
+            "ru": "ты забываешь"
+          },
+          "3sg": {
+            "text": "ავიწყდება",
+            "soundEn": "AH-veets'-q'deh-bah",
+            "soundRu": "а́-виц'-къдэ-ба",
+            "en": "he/she forgets",
+            "ru": "он/она забывает"
+          },
+          "1pl": {
+            "text": "გვავიწყდება",
+            "soundEn": "GVAH-veets'-q'deh-bah",
+            "soundRu": "гва́-виц'-къдэ-ба",
+            "en": "we forget",
+            "ru": "мы забываем"
+          },
+          "2pl": {
+            "text": "გავიწყდებათ",
+            "soundEn": "GAH-veets'-q'deh-baht",
+            "soundRu": "га́-виц'-къдэ-бат",
+            "en": "you (all) forget",
+            "ru": "вы забываете"
+          },
+          "3pl": {
+            "text": "ავიწყდებათ",
+            "soundEn": "AH-veets'-q'deh-baht",
+            "soundRu": "а́-виц'-къдэ-бат",
+            "en": "they forget",
+            "ru": "они забывают"
+          }
+        }
+      },
+      "future": {
+        "pronouns": "dat",
+        "note": "Будущее = {{და-|да-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "დამავიწყდება",
+            "soundEn": "DAH-mah-veets'-q'deh-bah",
+            "soundRu": "да́-ма-виц'-къдэ-ба",
+            "en": "I will forget",
+            "ru": "я забуду"
+          },
+          "2sg": {
+            "text": "დაგავიწყდება",
+            "soundEn": "DAH-gah-veets'-q'deh-bah",
+            "soundRu": "да́-га-виц'-къдэ-ба",
+            "en": "you will forget",
+            "ru": "ты забудешь"
+          },
+          "3sg": {
+            "text": "დაავიწყდება",
+            "soundEn": "DAH-ah-veets'-q'deh-bah",
+            "soundRu": "да́-а-виц'-къдэ-ба",
+            "en": "he/she will forget",
+            "ru": "он/она забудет"
+          },
+          "1pl": {
+            "text": "დაგვავიწყდება",
+            "soundEn": "DAHG-vah-veets'-q'deh-bah",
+            "soundRu": "да́г-ва-виц'-къдэ-ба",
+            "en": "we will forget",
+            "ru": "мы забудем"
+          },
+          "2pl": {
+            "text": "დაგავიწყდებათ",
+            "soundEn": "DAH-gah-veets'-q'deh-baht",
+            "soundRu": "да́-га-виц'-къдэ-бат",
+            "en": "you (all) will forget",
+            "ru": "вы забудете"
+          },
+          "3pl": {
+            "text": "დაავიწყდებათ",
+            "soundEn": "DAH-ah-veets'-q'deh-baht",
+            "soundRu": "да́-а-виц'-къдэ-бат",
+            "en": "they will forget",
+            "ru": "они забудут"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "dat",
+        "note": "{{დამავიწყდა|да́-ма-виц'-къда|я забыл}} — «я забыл»: говорят очень часто.",
+        "forms": {
+          "1sg": {
+            "text": "დამავიწყდა",
+            "soundEn": "DAH-mah-veets'-q'dah",
+            "soundRu": "да́-ма-виц'-къда",
+            "en": "I forgot",
+            "ru": "я забыл(а)"
+          },
+          "2sg": {
+            "text": "დაგავიწყდა",
+            "soundEn": "DAH-gah-veets'-q'dah",
+            "soundRu": "да́-га-виц'-къда",
+            "en": "you forgot",
+            "ru": "ты забыл(а)"
+          },
+          "3sg": {
+            "text": "დაავიწყდა",
+            "soundEn": "DAH-ah-veets'-q'dah",
+            "soundRu": "да́-а-виц'-къда",
+            "en": "he/she forgot",
+            "ru": "он/она забыл(а)"
+          },
+          "1pl": {
+            "text": "დაგვავიწყდა",
+            "soundEn": "DAHG-vah-veets'-q'dah",
+            "soundRu": "да́г-ва-виц'-къда",
+            "en": "we forgot",
+            "ru": "мы забыли"
+          },
+          "2pl": {
+            "text": "დაგავიწყდათ",
+            "soundEn": "DAH-gah-veets'-q'daht",
+            "soundRu": "да́-га-виц'-къдат",
+            "en": "you (all) forgot",
+            "ru": "вы забыли"
+          },
+          "3pl": {
+            "text": "დაავიწყდათ",
+            "soundEn": "DAH-ah-veets'-q'daht",
+            "soundRu": "да́-а-виц'-къдат",
+            "en": "they forgot",
+            "ru": "они забыли"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-forget.mp3",
+    "verified": false,
+    "doubt": "В карточке перевёрнутая форма, как чаще говорят; обычный глагол {{ვივიწყებ|ви́-виц'-къэб|я забываю}} не показан. Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-remember",
+    "type": "verb",
+    "text": "მახსოვს",
+    "noun": {
+      "text": "დამახსოვრება",
+      "soundRu": "да́-мах-сов-рэ-ба",
+      "soundEn": "DAH-mahkh-sohv-reh-bah",
+      "en": "memorising; to remember",
+      "ru": "запоминание; помнить"
+    },
+    "verbTag": "upside-down",
+    "en": "I remember",
+    "ru": "Я помню",
+    "ipa": "/mɑχsɔvs/",
+    "soundEn": "MAHKH-sohvs",
+    "soundRu": "ма́х-совс",
+    "context": "{{არ მახსოვს|ар ма́х-совс|не помню}} — «не помню». «Я вспомнил!» — {{გამახსენდა!|га́-мах-сэн-да!|я вспомнил!}}",
+    "tenses": {
+      "present": {
+        "pronouns": "dat",
+        "note": "Перевёрнутый глагол: буквально «мне помнится». «Я» — {{მ-|м-}}, «ты» — {{გ-|г-}}, «мы» — {{გვ-|гв-}}.",
+        "forms": {
+          "1sg": {
+            "text": "მახსოვს",
+            "soundEn": "MAHKH-sohvs",
+            "soundRu": "ма́х-совс",
+            "en": "I remember",
+            "ru": "я помню"
+          },
+          "2sg": {
+            "text": "გახსოვს",
+            "soundEn": "GAHKH-sohvs",
+            "soundRu": "га́х-совс",
+            "en": "you remember",
+            "ru": "ты помнишь"
+          },
+          "3sg": {
+            "text": "ახსოვს",
+            "soundEn": "AHKH-sohvs",
+            "soundRu": "а́х-совс",
+            "en": "he/she remembers",
+            "ru": "он/она помнит"
+          },
+          "1pl": {
+            "text": "გვახსოვს",
+            "soundEn": "GVAHKH-sohvs",
+            "soundRu": "гва́х-совс",
+            "en": "we remember",
+            "ru": "мы помним"
+          },
+          "2pl": {
+            "text": "გახსოვთ",
+            "soundEn": "GAHKH-sohvt",
+            "soundRu": "га́х-совт",
+            "en": "you (all) remember",
+            "ru": "вы помните"
+          },
+          "3pl": {
+            "text": "ახსოვთ",
+            "soundEn": "AHKH-sohvt",
+            "soundRu": "а́х-совт",
+            "en": "they remember",
+            "ru": "они помнят"
+          }
+        }
+      },
+      "future": {
+        "pronouns": "dat",
+        "note": "Будущее: {{მე-|мэ-}} … {{-ება|-э-ба}}, как {{მეყვარება|мэ́къ-ва-рэ-ба|я буду любить}}.",
+        "forms": {
+          "1sg": {
+            "text": "მემახსოვრება",
+            "soundEn": "MEH-mahkh-sohv-reh-bah",
+            "soundRu": "мэ́-мах-сов-рэ-ба",
+            "en": "I will remember",
+            "ru": "я буду помнить"
+          },
+          "2sg": {
+            "text": "გემახსოვრება",
+            "soundEn": "GEH-mahkh-sohv-reh-bah",
+            "soundRu": "гэ́-мах-сов-рэ-ба",
+            "en": "you will remember",
+            "ru": "ты будешь помнить"
+          },
+          "3sg": {
+            "text": "ემახსოვრება",
+            "soundEn": "EH-mahkh-sohv-reh-bah",
+            "soundRu": "э́-мах-сов-рэ-ба",
+            "en": "he/she will remember",
+            "ru": "он/она будет помнить"
+          },
+          "1pl": {
+            "text": "გვემახსოვრება",
+            "soundEn": "GVEH-mahkh-sohv-reh-bah",
+            "soundRu": "гвэ́-мах-сов-рэ-ба",
+            "en": "we will remember",
+            "ru": "мы будем помнить"
+          },
+          "2pl": {
+            "text": "გემახსოვრებათ",
+            "soundEn": "GEH-mahkh-sohv-reh-baht",
+            "soundRu": "гэ́-мах-сов-рэ-бат",
+            "en": "you (all) will remember",
+            "ru": "вы будете помнить"
+          },
+          "3pl": {
+            "text": "ემახსოვრებათ",
+            "soundEn": "EH-mahkh-sohv-reh-baht",
+            "soundRu": "э́-мах-сов-рэ-бат",
+            "en": "they will remember",
+            "ru": "они будут помнить"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "dat",
+        "note": "Прошедшее: {{-და|-да}} в конце: {{მახსოვდა|ма́х-сов-да|я помнил}}.",
+        "forms": {
+          "1sg": {
+            "text": "მახსოვდა",
+            "soundEn": "MAHKH-sohv-dah",
+            "soundRu": "ма́х-сов-да",
+            "en": "I remembered",
+            "ru": "я помнил(а)"
+          },
+          "2sg": {
+            "text": "გახსოვდა",
+            "soundEn": "GAHKH-sohv-dah",
+            "soundRu": "га́х-сов-да",
+            "en": "you remembered",
+            "ru": "ты помнил(а)"
+          },
+          "3sg": {
+            "text": "ახსოვდა",
+            "soundEn": "AHKH-sohv-dah",
+            "soundRu": "а́х-сов-да",
+            "en": "he/she remembered",
+            "ru": "он/она помнил(а)"
+          },
+          "1pl": {
+            "text": "გვახსოვდა",
+            "soundEn": "GVAHKH-sohv-dah",
+            "soundRu": "гва́х-сов-да",
+            "en": "we remembered",
+            "ru": "мы помнили"
+          },
+          "2pl": {
+            "text": "გახსოვდათ",
+            "soundEn": "GAHKH-sohv-daht",
+            "soundRu": "га́х-сов-дат",
+            "en": "you (all) remembered",
+            "ru": "вы помнили"
+          },
+          "3pl": {
+            "text": "ახსოვდათ",
+            "soundEn": "AHKH-sohv-daht",
+            "soundRu": "а́х-сов-дат",
+            "en": "they remembered",
+            "ru": "они помнили"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-remember.mp3",
+    "verified": false,
+    "doubt": "Прошедшее {{მახსოვდა|ма́х-сов-да|я помнил}} по форме — имперфект, как у {{მიყვარდა|ми́къ-вар-да|я любил}}. Проверить. Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-think",
+    "type": "verb",
+    "text": "ვფიქრობ",
+    "noun": {
+      "text": "ფიქრი",
+      "soundRu": "пи́к-ри",
+      "soundEn": "PEEK-ree",
+      "en": "thought; to think",
+      "ru": "мысль; думать"
+    },
+    "verbTag": "regular",
+    "en": "I think",
+    "ru": "Я думаю",
+    "ipa": "/vpʰikʰrɔb/",
+    "soundEn": "VPEEK-rohb",
+    "soundRu": "впи́к-роб",
+    "context": "{{ვფიქრობ, რომ…|впи́к-роб, ром…|я думаю, что…}} — «я думаю, что…». В разговоре «по-моему» — {{მგონი|мго́-ни|по-моему}}. «Я подумаю» — {{ვიფიქრებ|ви́-пик-рэб|я подумаю}}.",
+    "tenses": {
+      "present": {
+        "note": "Настоящее на {{-ობ|-об}}, как {{ვმუშაობ|вму́-ша-об|я работаю}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვფიქრობ",
+            "soundEn": "VPEEK-rohb",
+            "soundRu": "впи́к-роб",
+            "en": "I think",
+            "ru": "я думаю"
+          },
+          "2sg": {
+            "text": "ფიქრობ",
+            "soundEn": "PEEK-rohb",
+            "soundRu": "пи́к-роб",
+            "en": "you think",
+            "ru": "ты думаешь"
+          },
+          "3sg": {
+            "text": "ფიქრობს",
+            "soundEn": "PEEK-rohbs",
+            "soundRu": "пи́к-робс",
+            "en": "he/she thinks",
+            "ru": "он/она думает"
+          },
+          "1pl": {
+            "text": "ვფიქრობთ",
+            "soundEn": "VPEEK-rohbt",
+            "soundRu": "впи́к-робт",
+            "en": "we think",
+            "ru": "мы думаем"
+          },
+          "2pl": {
+            "text": "ფიქრობთ",
+            "soundEn": "PEEK-rohbt",
+            "soundRu": "пи́к-робт",
+            "en": "you (all) think",
+            "ru": "вы думаете"
+          },
+          "3pl": {
+            "text": "ფიქრობენ",
+            "soundEn": "PEEK-roh-behn",
+            "soundRu": "пи́к-ро-бэн",
+            "en": "they think",
+            "ru": "они думают"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее: {{ი-|и-}} в начале и {{-ებ|-эб}} в конце.",
+        "forms": {
+          "1sg": {
+            "text": "ვიფიქრებ",
+            "soundEn": "VEE-peek-rehb",
+            "soundRu": "ви́-пик-рэб",
+            "en": "I will think",
+            "ru": "я подумаю"
+          },
+          "2sg": {
+            "text": "იფიქრებ",
+            "soundEn": "EE-peek-rehb",
+            "soundRu": "и́-пик-рэб",
+            "en": "you will think",
+            "ru": "ты подумаешь"
+          },
+          "3sg": {
+            "text": "იფიქრებს",
+            "soundEn": "EE-peek-rehbs",
+            "soundRu": "и́-пик-рэбс",
+            "en": "he/she will think",
+            "ru": "он/она подумает"
+          },
+          "1pl": {
+            "text": "ვიფიქრებთ",
+            "soundEn": "VEE-peek-rehbt",
+            "soundRu": "ви́-пик-рэбт",
+            "en": "we will think",
+            "ru": "мы подумаем"
+          },
+          "2pl": {
+            "text": "იფიქრებთ",
+            "soundEn": "EE-peek-rehbt",
+            "soundRu": "и́-пик-рэбт",
+            "en": "you (all) will think",
+            "ru": "вы подумаете"
+          },
+          "3pl": {
+            "text": "იფიქრებენ",
+            "soundEn": "EE-peek-reh-behn",
+            "soundRu": "и́-пик-рэ-бэн",
+            "en": "they will think",
+            "ru": "они подумают"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვიფიქრე",
+            "soundEn": "VEE-peek-reh",
+            "soundRu": "ви́-пик-рэ",
+            "en": "I thought",
+            "ru": "я подумал(а)"
+          },
+          "2sg": {
+            "text": "იფიქრე",
+            "soundEn": "EE-peek-reh",
+            "soundRu": "и́-пик-рэ",
+            "en": "you thought",
+            "ru": "ты подумал(а)"
+          },
+          "3sg": {
+            "text": "იფიქრა",
+            "soundEn": "EE-peek-rah",
+            "soundRu": "и́-пик-ра",
+            "en": "he/she thought",
+            "ru": "он/она подумал(а)"
+          },
+          "1pl": {
+            "text": "ვიფიქრეთ",
+            "soundEn": "VEE-peek-reht",
+            "soundRu": "ви́-пик-рэт",
+            "en": "we thought",
+            "ru": "мы подумали"
+          },
+          "2pl": {
+            "text": "იფიქრეთ",
+            "soundEn": "EE-peek-reht",
+            "soundRu": "и́-пик-рэт",
+            "en": "you (all) thought",
+            "ru": "вы подумали"
+          },
+          "3pl": {
+            "text": "იფიქრეს",
+            "soundEn": "EE-peek-rehs",
+            "soundRu": "и́-пик-рэс",
+            "en": "they thought",
+            "ru": "они подумали"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-think.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-listen",
+    "type": "verb",
+    "text": "ვუსმენ",
+    "noun": {
+      "text": "მოსმენა",
+      "soundRu": "мо́с-мэ-на",
+      "soundEn": "MOHS-meh-nah",
+      "en": "listening; to listen",
+      "ru": "слушание; слушать"
+    },
+    "verbTag": "irregular",
+    "en": "I listen (to)",
+    "ru": "Я слушаю",
+    "ipa": "/vusmɛn/",
+    "soundEn": "VOOS-mehn",
+    "soundRu": "ву́с-мэн",
+    "context": "«Послушайте меня!» — {{მომისმინეთ!|мо́-мис-ми-нэт!|послушайте меня!}} «Слышать» — {{მესმის|мэ́с-мис|мне слышно}}.",
+    "tenses": {
+      "present": {
+        "note": "{{უ-|у-}} значит «кого-то, что-то»: {{მუსიკას ვუსმენ|му́-си-к'ас ву́с-мэн|я слушаю музыку}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვუსმენ",
+            "soundEn": "VOOS-mehn",
+            "soundRu": "ву́с-мэн",
+            "en": "I listen",
+            "ru": "я слушаю"
+          },
+          "2sg": {
+            "text": "უსმენ",
+            "soundEn": "OOS-mehn",
+            "soundRu": "у́с-мэн",
+            "en": "you listen",
+            "ru": "ты слушаешь"
+          },
+          "3sg": {
+            "text": "უსმენს",
+            "soundEn": "OOS-mehns",
+            "soundRu": "у́с-мэнс",
+            "en": "he/she listens",
+            "ru": "он/она слушает"
+          },
+          "1pl": {
+            "text": "ვუსმენთ",
+            "soundEn": "VOOS-mehnt",
+            "soundRu": "ву́с-мэнт",
+            "en": "we listen",
+            "ru": "мы слушаем"
+          },
+          "2pl": {
+            "text": "უსმენთ",
+            "soundEn": "OOS-mehnt",
+            "soundRu": "у́с-мэнт",
+            "en": "you (all) listen",
+            "ru": "вы слушаете"
+          },
+          "3pl": {
+            "text": "უსმენენ",
+            "soundEn": "OOS-meh-nehn",
+            "soundRu": "у́с-мэ-нэн",
+            "en": "they listen",
+            "ru": "они слушают"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее = {{მო-|мо-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "მოვუსმენ",
+            "soundEn": "MOH-voos-mehn",
+            "soundRu": "мо́-вус-мэн",
+            "en": "I will listen",
+            "ru": "я послушаю"
+          },
+          "2sg": {
+            "text": "მოუსმენ",
+            "soundEn": "MOH-oos-mehn",
+            "soundRu": "мо́-ус-мэн",
+            "en": "you will listen",
+            "ru": "ты послушаешь"
+          },
+          "3sg": {
+            "text": "მოუსმენს",
+            "soundEn": "MOH-oos-mehns",
+            "soundRu": "мо́-ус-мэнс",
+            "en": "he/she will listen",
+            "ru": "он/она послушает"
+          },
+          "1pl": {
+            "text": "მოვუსმენთ",
+            "soundEn": "MOH-voos-mehnt",
+            "soundRu": "мо́-вус-мэнт",
+            "en": "we will listen",
+            "ru": "мы послушаем"
+          },
+          "2pl": {
+            "text": "მოუსმენთ",
+            "soundEn": "MOH-oos-mehnt",
+            "soundRu": "мо́-ус-мэнт",
+            "en": "you (all) will listen",
+            "ru": "вы послушаете"
+          },
+          "3pl": {
+            "text": "მოუსმენენ",
+            "soundEn": "MOH-oos-meh-nehn",
+            "soundRu": "мо́-ус-мэ-нэн",
+            "en": "they will listen",
+            "ru": "они послушают"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "В прошедшем основа меняется: {{-სმენ|-смэн|основа настоящего}} → {{-სმინ|-смин|основа прошедшего}}. «Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "მოვუსმინე",
+            "soundEn": "MOH-voos-mee-neh",
+            "soundRu": "мо́-вус-ми-нэ",
+            "en": "I listened",
+            "ru": "я послушал(а)"
+          },
+          "2sg": {
+            "text": "მოუსმინე",
+            "soundEn": "MOH-oos-mee-neh",
+            "soundRu": "мо́-ус-ми-нэ",
+            "en": "you listened",
+            "ru": "ты послушал(а)"
+          },
+          "3sg": {
+            "text": "მოუსმინა",
+            "soundEn": "MOH-oos-mee-nah",
+            "soundRu": "мо́-ус-ми-на",
+            "en": "he/she listened",
+            "ru": "он/она послушал(а)"
+          },
+          "1pl": {
+            "text": "მოვუსმინეთ",
+            "soundEn": "MOH-voos-mee-neht",
+            "soundRu": "мо́-вус-ми-нэт",
+            "en": "we listened",
+            "ru": "мы послушали"
+          },
+          "2pl": {
+            "text": "მოუსმინეთ",
+            "soundEn": "MOH-oos-mee-neht",
+            "soundRu": "мо́-ус-ми-нэт",
+            "en": "you (all) listened",
+            "ru": "вы послушали"
+          },
+          "3pl": {
+            "text": "მოუსმინეს",
+            "soundEn": "MOH-oos-mee-nehs",
+            "soundRu": "мо́-ус-ми-нэс",
+            "en": "they listened",
+            "ru": "они послушали"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-listen.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-watch",
+    "type": "verb",
+    "text": "ვუყურებ",
+    "noun": {
+      "text": "ყურება",
+      "soundRu": "къу́-рэ-ба",
+      "soundEn": "Q'OO-reh-bah",
+      "en": "watching; to watch",
+      "ru": "смотрение; смотреть"
+    },
+    "verbTag": "regular",
+    "en": "I watch",
+    "ru": "Я смотрю",
+    "ipa": "/vuqʼurɛb/",
+    "soundEn": "VOO-q'oo-rehb",
+    "soundRu": "ву́-къу-рэб",
+    "context": "«Посмотри!» (на что-то) — {{შეხედე!|шэ́-хэ-дэ!|посмотри!}}: это другой глагол, «взглянуть».",
+    "tenses": {
+      "present": {
+        "note": "{{უ-|у-}} значит «на кого-то, что-то»: {{ფილმს ვუყურებ|пилмс ву́-къу-рэб|я смотрю фильм}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვუყურებ",
+            "soundEn": "VOO-q'oo-rehb",
+            "soundRu": "ву́-къу-рэб",
+            "en": "I watch",
+            "ru": "я смотрю"
+          },
+          "2sg": {
+            "text": "უყურებ",
+            "soundEn": "OO-q'oo-rehb",
+            "soundRu": "у́-къу-рэб",
+            "en": "you watch",
+            "ru": "ты смотришь"
+          },
+          "3sg": {
+            "text": "უყურებს",
+            "soundEn": "OO-q'oo-rehbs",
+            "soundRu": "у́-къу-рэбс",
+            "en": "he/she watches",
+            "ru": "он/она смотрит"
+          },
+          "1pl": {
+            "text": "ვუყურებთ",
+            "soundEn": "VOO-q'oo-rehbt",
+            "soundRu": "ву́-къу-рэбт",
+            "en": "we watch",
+            "ru": "мы смотрим"
+          },
+          "2pl": {
+            "text": "უყურებთ",
+            "soundEn": "OO-q'oo-rehbt",
+            "soundRu": "у́-къу-рэбт",
+            "en": "you (all) watch",
+            "ru": "вы смотрите"
+          },
+          "3pl": {
+            "text": "უყურებენ",
+            "soundEn": "OO-q'oo-reh-behn",
+            "soundRu": "у́-къу-рэ-бэн",
+            "en": "they watch",
+            "ru": "они смотрят"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее звучит так же, как настоящее: приставки нет. Время видно из слов вокруг: «завтра», «вечером».",
+        "forms": {
+          "1sg": {
+            "text": "ვუყურებ",
+            "soundEn": "VOO-q'oo-rehb",
+            "soundRu": "ву́-къу-рэб",
+            "en": "I will watch",
+            "ru": "я посмотрю"
+          },
+          "2sg": {
+            "text": "უყურებ",
+            "soundEn": "OO-q'oo-rehb",
+            "soundRu": "у́-къу-рэб",
+            "en": "you will watch",
+            "ru": "ты посмотришь"
+          },
+          "3sg": {
+            "text": "უყურებს",
+            "soundEn": "OO-q'oo-rehbs",
+            "soundRu": "у́-къу-рэбс",
+            "en": "he/she will watch",
+            "ru": "он/она посмотрит"
+          },
+          "1pl": {
+            "text": "ვუყურებთ",
+            "soundEn": "VOO-q'oo-rehbt",
+            "soundRu": "ву́-къу-рэбт",
+            "en": "we will watch",
+            "ru": "мы посмотрим"
+          },
+          "2pl": {
+            "text": "უყურებთ",
+            "soundEn": "OO-q'oo-rehbt",
+            "soundRu": "у́-къу-рэбт",
+            "en": "you (all) will watch",
+            "ru": "вы посмотрите"
+          },
+          "3pl": {
+            "text": "უყურებენ",
+            "soundEn": "OO-q'oo-reh-behn",
+            "soundRu": "у́-къу-рэ-бэн",
+            "en": "they will watch",
+            "ru": "они посмотрят"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვუყურე",
+            "soundEn": "VOO-q'oo-reh",
+            "soundRu": "ву́-къу-рэ",
+            "en": "I watched",
+            "ru": "я посмотрел(а)"
+          },
+          "2sg": {
+            "text": "უყურე",
+            "soundEn": "OO-q'oo-reh",
+            "soundRu": "у́-къу-рэ",
+            "en": "you watched",
+            "ru": "ты посмотрел(а)"
+          },
+          "3sg": {
+            "text": "უყურა",
+            "soundEn": "OO-q'oo-rah",
+            "soundRu": "у́-къу-ра",
+            "en": "he/she watched",
+            "ru": "он/она посмотрел(а)"
+          },
+          "1pl": {
+            "text": "ვუყურეთ",
+            "soundEn": "VOO-q'oo-reht",
+            "soundRu": "ву́-къу-рэт",
+            "en": "we watched",
+            "ru": "мы посмотрели"
+          },
+          "2pl": {
+            "text": "უყურეთ",
+            "soundEn": "OO-q'oo-reht",
+            "soundRu": "у́-къу-рэт",
+            "en": "you (all) watched",
+            "ru": "вы посмотрели"
+          },
+          "3pl": {
+            "text": "უყურეს",
+            "soundEn": "OO-q'oo-rehs",
+            "soundRu": "у́-къу-рэс",
+            "en": "they watched",
+            "ru": "они посмотрели"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-watch.mp3",
+    "verified": false,
+    "doubt": "Будущее без приставки, такое же, как настоящее, — проверить у носителя. Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-play",
+    "type": "verb",
+    "text": "ვთამაშობ",
+    "noun": {
+      "text": "თამაში",
+      "soundRu": "та́-ма-ши",
+      "soundEn": "TAH-mah-shee",
+      "en": "game; to play",
+      "ru": "игра; играть"
+    },
+    "verbTag": "regular",
+    "en": "I play",
+    "ru": "Я играю",
+    "ipa": "/vtʰɑmɑʃɔb/",
+    "soundEn": "VTAH-mah-shohb",
+    "soundRu": "вта́-ма-шоб",
+    "context": "{{ფეხბურთს ვთამაშობ|пэ́х-буртс вта́-ма-шоб|я играю в футбол}} — «играю в футбол». {{თამაში|та́-ма-ши|игра}} — и «игра», и «играть».",
+    "tenses": {
+      "present": {
+        "note": "Настоящее на {{-ობ|-об}}, как {{ვფიქრობ|впи́к-роб|я думаю}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვთამაშობ",
+            "soundEn": "VTAH-mah-shohb",
+            "soundRu": "вта́-ма-шоб",
+            "en": "I play",
+            "ru": "я играю"
+          },
+          "2sg": {
+            "text": "თამაშობ",
+            "soundEn": "TAH-mah-shohb",
+            "soundRu": "та́-ма-шоб",
+            "en": "you play",
+            "ru": "ты играешь"
+          },
+          "3sg": {
+            "text": "თამაშობს",
+            "soundEn": "TAH-mah-shohbs",
+            "soundRu": "та́-ма-шобс",
+            "en": "he/she plays",
+            "ru": "он/она играет"
+          },
+          "1pl": {
+            "text": "ვთამაშობთ",
+            "soundEn": "VTAH-mah-shohbt",
+            "soundRu": "вта́-ма-шобт",
+            "en": "we play",
+            "ru": "мы играем"
+          },
+          "2pl": {
+            "text": "თამაშობთ",
+            "soundEn": "TAH-mah-shohbt",
+            "soundRu": "та́-ма-шобт",
+            "en": "you (all) play",
+            "ru": "вы играете"
+          },
+          "3pl": {
+            "text": "თამაშობენ",
+            "soundEn": "TAH-mah-shoh-behn",
+            "soundRu": "та́-ма-шо-бэн",
+            "en": "they play",
+            "ru": "они играют"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее: {{ი-|и-}} в начале и {{-ებ|-эб}} в конце.",
+        "forms": {
+          "1sg": {
+            "text": "ვითამაშებ",
+            "soundEn": "VEE-tah-mah-shehb",
+            "soundRu": "ви́-та-ма-шэб",
+            "en": "I will play",
+            "ru": "я поиграю"
+          },
+          "2sg": {
+            "text": "ითამაშებ",
+            "soundEn": "EE-tah-mah-shehb",
+            "soundRu": "и́-та-ма-шэб",
+            "en": "you will play",
+            "ru": "ты поиграешь"
+          },
+          "3sg": {
+            "text": "ითამაშებს",
+            "soundEn": "EE-tah-mah-shehbs",
+            "soundRu": "и́-та-ма-шэбс",
+            "en": "he/she will play",
+            "ru": "он/она поиграет"
+          },
+          "1pl": {
+            "text": "ვითამაშებთ",
+            "soundEn": "VEE-tah-mah-shehbt",
+            "soundRu": "ви́-та-ма-шэбт",
+            "en": "we will play",
+            "ru": "мы поиграем"
+          },
+          "2pl": {
+            "text": "ითამაშებთ",
+            "soundEn": "EE-tah-mah-shehbt",
+            "soundRu": "и́-та-ма-шэбт",
+            "en": "you (all) will play",
+            "ru": "вы поиграете"
+          },
+          "3pl": {
+            "text": "ითამაშებენ",
+            "soundEn": "EE-tah-mah-sheh-behn",
+            "soundRu": "и́-та-ма-шэ-бэн",
+            "en": "they will play",
+            "ru": "они поиграют"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვითამაშე",
+            "soundEn": "VEE-tah-mah-sheh",
+            "soundRu": "ви́-та-ма-шэ",
+            "en": "I played",
+            "ru": "я поиграл(а)"
+          },
+          "2sg": {
+            "text": "ითამაშე",
+            "soundEn": "EE-tah-mah-sheh",
+            "soundRu": "и́-та-ма-шэ",
+            "en": "you played",
+            "ru": "ты поиграл(а)"
+          },
+          "3sg": {
+            "text": "ითამაშა",
+            "soundEn": "EE-tah-mah-shah",
+            "soundRu": "и́-та-ма-ша",
+            "en": "he/she played",
+            "ru": "он/она поиграл(а)"
+          },
+          "1pl": {
+            "text": "ვითამაშეთ",
+            "soundEn": "VEE-tah-mah-sheht",
+            "soundRu": "ви́-та-ма-шэт",
+            "en": "we played",
+            "ru": "мы поиграли"
+          },
+          "2pl": {
+            "text": "ითამაშეთ",
+            "soundEn": "EE-tah-mah-sheht",
+            "soundRu": "и́-та-ма-шэт",
+            "en": "you (all) played",
+            "ru": "вы поиграли"
+          },
+          "3pl": {
+            "text": "ითამაშეს",
+            "soundEn": "EE-tah-mah-shehs",
+            "soundRu": "и́-та-ма-шэс",
+            "en": "they played",
+            "ru": "они поиграли"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-play.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-run",
+    "type": "verb",
+    "text": "ვრბივარ",
+    "noun": {
+      "text": "სირბილი",
+      "soundRu": "си́р-би-ли",
+      "soundEn": "SEER-bee-lee",
+      "en": "running; to run",
+      "ru": "бег; бегать"
+    },
+    "verbTag": "irregular",
+    "en": "I run",
+    "ru": "Я бегу",
+    "ipa": "/vrbivɑr/",
+    "soundEn": "VRBEE-vahr",
+    "soundRu": "врби́-вар",
+    "context": "Утренняя пробежка — {{დილის სირბილი|ди́-лис си́р-би-ли|утренняя пробежка}}.",
+    "tenses": {
+      "present": {
+        "note": "Как {{ვარ|вар|я есть}}: «ты» — {{-ხარ|-хар}}, «мы» — {{-ვართ|-варт|окончание «мы»}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვრბივარ",
+            "soundEn": "VRBEE-vahr",
+            "soundRu": "врби́-вар",
+            "en": "I run",
+            "ru": "я бегу"
+          },
+          "2sg": {
+            "text": "რბიხარ",
+            "soundEn": "RBEE-khahr",
+            "soundRu": "рби́-хар",
+            "en": "you run",
+            "ru": "ты бежишь"
+          },
+          "3sg": {
+            "text": "რბის",
+            "soundEn": "rbees",
+            "soundRu": "рбис",
+            "en": "he/she runs",
+            "ru": "он/она бежит"
+          },
+          "1pl": {
+            "text": "ვრბივართ",
+            "soundEn": "VRBEE-vahrt",
+            "soundRu": "врби́-варт",
+            "en": "we run",
+            "ru": "мы бежим"
+          },
+          "2pl": {
+            "text": "რბიხართ",
+            "soundEn": "RBEE-khahrt",
+            "soundRu": "рби́-харт",
+            "en": "you (all) run",
+            "ru": "вы бежите"
+          },
+          "3pl": {
+            "text": "რბიან",
+            "soundEn": "RBEE-ahn",
+            "soundRu": "рби́-ан",
+            "en": "they run",
+            "ru": "они бегут"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее с другой основой: {{ვირბენ|ви́р-бэн|я побегу}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვირბენ",
+            "soundEn": "VEER-behn",
+            "soundRu": "ви́р-бэн",
+            "en": "I will run",
+            "ru": "я побегу"
+          },
+          "2sg": {
+            "text": "ირბენ",
+            "soundEn": "EER-behn",
+            "soundRu": "и́р-бэн",
+            "en": "you will run",
+            "ru": "ты побежишь"
+          },
+          "3sg": {
+            "text": "ირბენს",
+            "soundEn": "EER-behns",
+            "soundRu": "и́р-бэнс",
+            "en": "he/she will run",
+            "ru": "он/она побежит"
+          },
+          "1pl": {
+            "text": "ვირბენთ",
+            "soundEn": "VEER-behnt",
+            "soundRu": "ви́р-бэнт",
+            "en": "we will run",
+            "ru": "мы побежим"
+          },
+          "2pl": {
+            "text": "ირბენთ",
+            "soundEn": "EER-behnt",
+            "soundRu": "и́р-бэнт",
+            "en": "you (all) will run",
+            "ru": "вы побежите"
+          },
+          "3pl": {
+            "text": "ირბენენ",
+            "soundEn": "EER-beh-nehn",
+            "soundRu": "и́р-бэ-нэн",
+            "en": "they will run",
+            "ru": "они побегут"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვირბინე",
+            "soundEn": "VEER-bee-neh",
+            "soundRu": "ви́р-би-нэ",
+            "en": "I ran",
+            "ru": "я бегал(а)"
+          },
+          "2sg": {
+            "text": "ირბინე",
+            "soundEn": "EER-bee-neh",
+            "soundRu": "и́р-би-нэ",
+            "en": "you ran",
+            "ru": "ты бегал(а)"
+          },
+          "3sg": {
+            "text": "ირბინა",
+            "soundEn": "EER-bee-nah",
+            "soundRu": "и́р-би-на",
+            "en": "he/she ran",
+            "ru": "он/она бегал(а)"
+          },
+          "1pl": {
+            "text": "ვირბინეთ",
+            "soundEn": "VEER-bee-neht",
+            "soundRu": "ви́р-би-нэт",
+            "en": "we ran",
+            "ru": "мы бегали"
+          },
+          "2pl": {
+            "text": "ირბინეთ",
+            "soundEn": "EER-bee-neht",
+            "soundRu": "и́р-би-нэт",
+            "en": "you (all) ran",
+            "ru": "вы бегали"
+          },
+          "3pl": {
+            "text": "ირბინეს",
+            "soundEn": "EER-bee-nehs",
+            "soundRu": "и́р-би-нэс",
+            "en": "they ran",
+            "ru": "они бегали"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-run.mp3",
+    "verified": false,
+    "doubt": "Формы непривычные — проверить каждую у носителя. Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-walk",
+    "type": "verb",
+    "text": "ვსეირნობ",
+    "noun": {
+      "text": "სეირნობა",
+      "soundRu": "сэ́-ир-но-ба",
+      "soundEn": "SEH-eer-noh-bah",
+      "en": "a walk; to go for a walk",
+      "ru": "прогулка; гулять"
+    },
+    "verbTag": "regular",
+    "en": "I go for a walk",
+    "ru": "Я гуляю",
+    "ipa": "/vsɛirnɔb/",
+    "soundEn": "VSEH-eer-nohb",
+    "soundRu": "всэ́-ир-ноб",
+    "context": "«Идти пешком» — {{ფეხით|пэ́-хит|пешком}}: {{ფეხით მივდივარ|пэ́-хит ми́в-ди-вар|я иду пешком}}.",
+    "tenses": {
+      "present": {
+        "note": "Настоящее на {{-ობ|-об}}, как {{ვთამაშობ|вта́-ма-шоб|я играю}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვსეირნობ",
+            "soundEn": "VSEH-eer-nohb",
+            "soundRu": "всэ́-ир-ноб",
+            "en": "I go for a walk",
+            "ru": "я гуляю"
+          },
+          "2sg": {
+            "text": "სეირნობ",
+            "soundEn": "SEH-eer-nohb",
+            "soundRu": "сэ́-ир-ноб",
+            "en": "you go for a walk",
+            "ru": "ты гуляешь"
+          },
+          "3sg": {
+            "text": "სეირნობს",
+            "soundEn": "SEH-eer-nohbs",
+            "soundRu": "сэ́-ир-нобс",
+            "en": "he/she goes for a walk",
+            "ru": "он/она гуляет"
+          },
+          "1pl": {
+            "text": "ვსეირნობთ",
+            "soundEn": "VSEH-eer-nohbt",
+            "soundRu": "всэ́-ир-нобт",
+            "en": "we go for a walk",
+            "ru": "мы гуляем"
+          },
+          "2pl": {
+            "text": "სეირნობთ",
+            "soundEn": "SEH-eer-nohbt",
+            "soundRu": "сэ́-ир-нобт",
+            "en": "you (all) go for a walk",
+            "ru": "вы гуляете"
+          },
+          "3pl": {
+            "text": "სეირნობენ",
+            "soundEn": "SEH-eer-noh-behn",
+            "soundRu": "сэ́-ир-но-бэн",
+            "en": "they go for a walk",
+            "ru": "они гуляют"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее: {{ი-|и-}} в начале и {{-ებ|-эб}} в конце.",
+        "forms": {
+          "1sg": {
+            "text": "ვისეირნებ",
+            "soundEn": "VEE-seh-eer-nehb",
+            "soundRu": "ви́-сэ-ир-нэб",
+            "en": "I will go for a walk",
+            "ru": "я погуляю"
+          },
+          "2sg": {
+            "text": "ისეირნებ",
+            "soundEn": "EE-seh-eer-nehb",
+            "soundRu": "и́-сэ-ир-нэб",
+            "en": "you will go for a walk",
+            "ru": "ты погуляешь"
+          },
+          "3sg": {
+            "text": "ისეირნებს",
+            "soundEn": "EE-seh-eer-nehbs",
+            "soundRu": "и́-сэ-ир-нэбс",
+            "en": "he/she will go for a walk",
+            "ru": "он/она погуляет"
+          },
+          "1pl": {
+            "text": "ვისეირნებთ",
+            "soundEn": "VEE-seh-eer-nehbt",
+            "soundRu": "ви́-сэ-ир-нэбт",
+            "en": "we will go for a walk",
+            "ru": "мы погуляем"
+          },
+          "2pl": {
+            "text": "ისეირნებთ",
+            "soundEn": "EE-seh-eer-nehbt",
+            "soundRu": "и́-сэ-ир-нэбт",
+            "en": "you (all) will go for a walk",
+            "ru": "вы погуляете"
+          },
+          "3pl": {
+            "text": "ისეირნებენ",
+            "soundEn": "EE-seh-eer-neh-behn",
+            "soundRu": "и́-сэ-ир-нэ-бэн",
+            "en": "they will go for a walk",
+            "ru": "они погуляют"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვისეირნე",
+            "soundEn": "VEE-seh-eer-neh",
+            "soundRu": "ви́-сэ-ир-нэ",
+            "en": "I went for a walk",
+            "ru": "я погулял(а)"
+          },
+          "2sg": {
+            "text": "ისეირნე",
+            "soundEn": "EE-seh-eer-neh",
+            "soundRu": "и́-сэ-ир-нэ",
+            "en": "you went for a walk",
+            "ru": "ты погулял(а)"
+          },
+          "3sg": {
+            "text": "ისეირნა",
+            "soundEn": "EE-seh-eer-nah",
+            "soundRu": "и́-сэ-ир-на",
+            "en": "he/she went for a walk",
+            "ru": "он/она погулял(а)"
+          },
+          "1pl": {
+            "text": "ვისეირნეთ",
+            "soundEn": "VEE-seh-eer-neht",
+            "soundRu": "ви́-сэ-ир-нэт",
+            "en": "we went for a walk",
+            "ru": "мы погуляли"
+          },
+          "2pl": {
+            "text": "ისეირნეთ",
+            "soundEn": "EE-seh-eer-neht",
+            "soundRu": "и́-сэ-ир-нэт",
+            "en": "you (all) went for a walk",
+            "ru": "вы погуляли"
+          },
+          "3pl": {
+            "text": "ისეირნეს",
+            "soundEn": "EE-seh-eer-nehs",
+            "soundRu": "и́-сэ-ир-нэс",
+            "en": "they went for a walk",
+            "ru": "они погуляли"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-walk.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-arrive",
+    "type": "verb",
+    "text": "ჩამოვდივარ",
+    "noun": {
+      "text": "ჩამოსვლა",
+      "soundRu": "ча́-мос-вла",
+      "soundEn": "CHAH-mohs-vlah",
+      "en": "arrival; to arrive",
+      "ru": "приезд; приезжать"
+    },
+    "verbTag": "irregular",
+    "en": "I arrive, I come (here)",
+    "ru": "Я приезжаю",
+    "ipa": "/t͡ʃʰɑmɔvdivɑr/",
+    "soundEn": "CHAH-mohv-dee-vahr",
+    "soundRu": "ча́-мов-ди-вар",
+    "context": "{{თბილისში ჩამოვედი|тби́-лис-ши ча́-мо-вэ-ди|я приехал в Тбилиси}} — «я приехал в Тбилиси». {{როდის ჩამოხვედი?|ро́-дис ча́-мох-вэ-ди?|когда ты приехал?}} — частый вопрос.",
+    "tenses": {
+      "present": {
+        "note": "Как {{მოვდივარ|мо́в-ди-вар|я иду сюда}}, но с {{ჩამო-|ча-мо-|сюда, издалека}}: «сюда, издалека».",
+        "forms": {
+          "1sg": {
+            "text": "ჩამოვდივარ",
+            "soundEn": "CHAH-mohv-dee-vahr",
+            "soundRu": "ча́-мов-ди-вар",
+            "en": "I arrive",
+            "ru": "я приезжаю"
+          },
+          "2sg": {
+            "text": "ჩამოდიხარ",
+            "soundEn": "CHAH-moh-dee-khahr",
+            "soundRu": "ча́-мо-ди-хар",
+            "en": "you arrive",
+            "ru": "ты приезжаешь"
+          },
+          "3sg": {
+            "text": "ჩამოდის",
+            "soundEn": "CHAH-moh-dees",
+            "soundRu": "ча́-мо-дис",
+            "en": "he/she arrives",
+            "ru": "он/она приезжает"
+          },
+          "1pl": {
+            "text": "ჩამოვდივართ",
+            "soundEn": "CHAH-mohv-dee-vahrt",
+            "soundRu": "ча́-мов-ди-варт",
+            "en": "we arrive",
+            "ru": "мы приезжаем"
+          },
+          "2pl": {
+            "text": "ჩამოდიხართ",
+            "soundEn": "CHAH-moh-dee-khahrt",
+            "soundRu": "ча́-мо-ди-харт",
+            "en": "you (all) arrive",
+            "ru": "вы приезжаете"
+          },
+          "3pl": {
+            "text": "ჩამოდიან",
+            "soundEn": "CHAH-moh-dee-ahn",
+            "soundRu": "ча́-мо-ди-ан",
+            "en": "they arrive",
+            "ru": "они приезжают"
+          }
+        }
+      },
+      "future": {
+        "note": "Как {{მოვალ|мо́-вал|я приду}}: «ты» — {{ჩამოხვალ|ча́-мох-вал|ты приедешь}}.",
+        "forms": {
+          "1sg": {
+            "text": "ჩამოვალ",
+            "soundEn": "CHAH-moh-vahl",
+            "soundRu": "ча́-мо-вал",
+            "en": "I will arrive",
+            "ru": "я приеду"
+          },
+          "2sg": {
+            "text": "ჩამოხვალ",
+            "soundEn": "CHAH-mohkh-vahl",
+            "soundRu": "ча́-мох-вал",
+            "en": "you will arrive",
+            "ru": "ты приедешь"
+          },
+          "3sg": {
+            "text": "ჩამოვა",
+            "soundEn": "CHAH-moh-vah",
+            "soundRu": "ча́-мо-ва",
+            "en": "he/she will arrive",
+            "ru": "он/она приедет"
+          },
+          "1pl": {
+            "text": "ჩამოვალთ",
+            "soundEn": "CHAH-moh-vahlt",
+            "soundRu": "ча́-мо-валт",
+            "en": "we will arrive",
+            "ru": "мы приедем"
+          },
+          "2pl": {
+            "text": "ჩამოხვალთ",
+            "soundEn": "CHAH-mohkh-vahlt",
+            "soundRu": "ча́-мох-валт",
+            "en": "you (all) will arrive",
+            "ru": "вы приедете"
+          },
+          "3pl": {
+            "text": "ჩამოვლენ",
+            "soundEn": "CHAH-mohv-lehn",
+            "soundRu": "ча́-мов-лэн",
+            "en": "they will arrive",
+            "ru": "они приедут"
+          }
+        }
+      },
+      "past": {
+        "note": "«Он» остаётся {{ის|ис|он}}: {{ის ჩამოვიდა|ис ча́-мо-ви-да|он приехал}}.",
+        "forms": {
+          "1sg": {
+            "text": "ჩამოვედი",
+            "soundEn": "CHAH-moh-veh-dee",
+            "soundRu": "ча́-мо-вэ-ди",
+            "en": "I arrived",
+            "ru": "я приехал(а)"
+          },
+          "2sg": {
+            "text": "ჩამოხვედი",
+            "soundEn": "CHAH-mohkh-veh-dee",
+            "soundRu": "ча́-мох-вэ-ди",
+            "en": "you arrived",
+            "ru": "ты приехал(а)"
+          },
+          "3sg": {
+            "text": "ჩამოვიდა",
+            "soundEn": "CHAH-moh-vee-dah",
+            "soundRu": "ча́-мо-ви-да",
+            "en": "he/she arrived",
+            "ru": "он/она приехал(а)"
+          },
+          "1pl": {
+            "text": "ჩამოვედით",
+            "soundEn": "CHAH-moh-veh-deet",
+            "soundRu": "ча́-мо-вэ-дит",
+            "en": "we arrived",
+            "ru": "мы приехали"
+          },
+          "2pl": {
+            "text": "ჩამოხვედით",
+            "soundEn": "CHAH-mohkh-veh-deet",
+            "soundRu": "ча́-мох-вэ-дит",
+            "en": "you (all) arrived",
+            "ru": "вы приехали"
+          },
+          "3pl": {
+            "text": "ჩამოვიდნენ",
+            "soundEn": "CHAH-moh-veed-nehn",
+            "soundRu": "ча́-мо-вид-нэн",
+            "en": "they arrived",
+            "ru": "они приехали"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-arrive.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-leave",
+    "type": "verb",
+    "text": "ვტოვებ",
+    "noun": {
+      "text": "დატოვება",
+      "soundRu": "да́-т'о-вэ-ба",
+      "soundEn": "DAH-t'oh-veh-bah",
+      "en": "leaving; to leave (behind)",
+      "ru": "оставление; оставлять"
+    },
+    "verbTag": "regular",
+    "en": "I leave (something)",
+    "ru": "Я оставляю",
+    "ipa": "/vtʼɔvɛb/",
+    "soundEn": "VT'OH-vehb",
+    "soundRu": "вт'о́-вэб",
+    "context": "Оставить вещь, место или человека: {{გასაღები დავტოვე|га́-са-гхэ-би да́в-т'о-вэ|я оставил ключ}}. «Уйти» — {{წასვლა|ц'а́с-вла|уход}}: {{წავედი|ц'а́-вэ-ди|я ушёл}}.",
+    "tenses": {
+      "present": {
+        "note": "«Я» и «мы» — с {{ვ-|в-}} в начале, «мы» и «вы» — с {{-თ|-т}} в конце. «Он» — {{-ს|-с}}, «они» — {{-ენ|-эн}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვტოვებ",
+            "soundEn": "VT'OH-vehb",
+            "soundRu": "вт'о́-вэб",
+            "en": "I leave",
+            "ru": "я оставляю"
+          },
+          "2sg": {
+            "text": "ტოვებ",
+            "soundEn": "T'OH-vehb",
+            "soundRu": "т'о́-вэб",
+            "en": "you leave",
+            "ru": "ты оставляешь"
+          },
+          "3sg": {
+            "text": "ტოვებს",
+            "soundEn": "T'OH-vehbs",
+            "soundRu": "т'о́-вэбс",
+            "en": "he/she leaves",
+            "ru": "он/она оставляет"
+          },
+          "1pl": {
+            "text": "ვტოვებთ",
+            "soundEn": "VT'OH-vehbt",
+            "soundRu": "вт'о́-вэбт",
+            "en": "we leave",
+            "ru": "мы оставляем"
+          },
+          "2pl": {
+            "text": "ტოვებთ",
+            "soundEn": "T'OH-vehbt",
+            "soundRu": "т'о́-вэбт",
+            "en": "you (all) leave",
+            "ru": "вы оставляете"
+          },
+          "3pl": {
+            "text": "ტოვებენ",
+            "soundEn": "T'OH-veh-behn",
+            "soundRu": "т'о́-вэ-бэн",
+            "en": "they leave",
+            "ru": "они оставляют"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее = {{და-|да-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "დავტოვებ",
+            "soundEn": "DAHV-t'oh-vehb",
+            "soundRu": "да́в-т'о-вэб",
+            "en": "I will leave",
+            "ru": "я оставлю"
+          },
+          "2sg": {
+            "text": "დატოვებ",
+            "soundEn": "DAH-t'oh-vehb",
+            "soundRu": "да́-т'о-вэб",
+            "en": "you will leave",
+            "ru": "ты оставишь"
+          },
+          "3sg": {
+            "text": "დატოვებს",
+            "soundEn": "DAH-t'oh-vehbs",
+            "soundRu": "да́-т'о-вэбс",
+            "en": "he/she will leave",
+            "ru": "он/она оставит"
+          },
+          "1pl": {
+            "text": "დავტოვებთ",
+            "soundEn": "DAHV-t'oh-vehbt",
+            "soundRu": "да́в-т'о-вэбт",
+            "en": "we will leave",
+            "ru": "мы оставим"
+          },
+          "2pl": {
+            "text": "დატოვებთ",
+            "soundEn": "DAH-t'oh-vehbt",
+            "soundRu": "да́-т'о-вэбт",
+            "en": "you (all) will leave",
+            "ru": "вы оставите"
+          },
+          "3pl": {
+            "text": "დატოვებენ",
+            "soundEn": "DAH-t'oh-veh-behn",
+            "soundRu": "да́-т'о-вэ-бэн",
+            "en": "they will leave",
+            "ru": "они оставят"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "დავტოვე",
+            "soundEn": "DAHV-t'oh-veh",
+            "soundRu": "да́в-т'о-вэ",
+            "en": "I left",
+            "ru": "я оставил(а)"
+          },
+          "2sg": {
+            "text": "დატოვე",
+            "soundEn": "DAH-t'oh-veh",
+            "soundRu": "да́-т'о-вэ",
+            "en": "you left",
+            "ru": "ты оставил(а)"
+          },
+          "3sg": {
+            "text": "დატოვა",
+            "soundEn": "DAH-t'oh-vah",
+            "soundRu": "да́-т'о-ва",
+            "en": "he/she left",
+            "ru": "он/она оставил(а)"
+          },
+          "1pl": {
+            "text": "დავტოვეთ",
+            "soundEn": "DAHV-t'oh-veht",
+            "soundRu": "да́в-т'о-вэт",
+            "en": "we left",
+            "ru": "мы оставили"
+          },
+          "2pl": {
+            "text": "დატოვეთ",
+            "soundEn": "DAH-t'oh-veht",
+            "soundRu": "да́-т'о-вэт",
+            "en": "you (all) left",
+            "ru": "вы оставили"
+          },
+          "3pl": {
+            "text": "დატოვეს",
+            "soundEn": "DAH-t'oh-vehs",
+            "soundRu": "да́-т'о-вэс",
+            "en": "they left",
+            "ru": "они оставили"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-leave.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-return",
+    "type": "verb",
+    "text": "ვბრუნდები",
+    "noun": {
+      "text": "დაბრუნება",
+      "soundRu": "да́б-ру-нэ-ба",
+      "soundEn": "DAHB-roo-neh-bah",
+      "en": "return; to come back",
+      "ru": "возвращение; возвращаться"
+    },
+    "verbTag": "regular",
+    "en": "I come back, I return",
+    "ru": "Я возвращаюсь",
+    "ipa": "/vbrundɛbi/",
+    "soundEn": "VBROON-deh-bee",
+    "soundRu": "вбру́н-дэ-би",
+    "context": "{{მალე დავბრუნდები|ма́-лэ да́в-брун-дэ-би|скоро вернусь}} — «скоро вернусь». Вернуть вещь — {{დავაბრუნებ|да́-ваб-ру-нэб|я верну}}.",
+    "tenses": {
+      "present": {
+        "note": "Глагол на {{-ები|-э-би}}: «мы» и «вы» — {{-ებით|-э-бит|окончание «мы», «вы»}}, «они» — {{-ებიან|-э-би-ан|окончание «они»}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვბრუნდები",
+            "soundEn": "VBROON-deh-bee",
+            "soundRu": "вбру́н-дэ-би",
+            "en": "I come back",
+            "ru": "я возвращаюсь"
+          },
+          "2sg": {
+            "text": "ბრუნდები",
+            "soundEn": "BROON-deh-bee",
+            "soundRu": "бру́н-дэ-би",
+            "en": "you come back",
+            "ru": "ты возвращаешься"
+          },
+          "3sg": {
+            "text": "ბრუნდება",
+            "soundEn": "BROON-deh-bah",
+            "soundRu": "бру́н-дэ-ба",
+            "en": "he/she comes back",
+            "ru": "он/она возвращается"
+          },
+          "1pl": {
+            "text": "ვბრუნდებით",
+            "soundEn": "VBROON-deh-beet",
+            "soundRu": "вбру́н-дэ-бит",
+            "en": "we come back",
+            "ru": "мы возвращаемся"
+          },
+          "2pl": {
+            "text": "ბრუნდებით",
+            "soundEn": "BROON-deh-beet",
+            "soundRu": "бру́н-дэ-бит",
+            "en": "you (all) come back",
+            "ru": "вы возвращаетесь"
+          },
+          "3pl": {
+            "text": "ბრუნდებიან",
+            "soundEn": "BROON-deh-bee-ahn",
+            "soundRu": "бру́н-дэ-би-ан",
+            "en": "they come back",
+            "ru": "они возвращаются"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее = {{და-|да-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "დავბრუნდები",
+            "soundEn": "DAHV-broon-deh-bee",
+            "soundRu": "да́в-брун-дэ-би",
+            "en": "I will come back",
+            "ru": "я вернусь"
+          },
+          "2sg": {
+            "text": "დაბრუნდები",
+            "soundEn": "DAHB-roon-deh-bee",
+            "soundRu": "да́б-рун-дэ-би",
+            "en": "you will come back",
+            "ru": "ты вернёшься"
+          },
+          "3sg": {
+            "text": "დაბრუნდება",
+            "soundEn": "DAHB-roon-deh-bah",
+            "soundRu": "да́б-рун-дэ-ба",
+            "en": "he/she will come back",
+            "ru": "он/она вернётся"
+          },
+          "1pl": {
+            "text": "დავბრუნდებით",
+            "soundEn": "DAHV-broon-deh-beet",
+            "soundRu": "да́в-брун-дэ-бит",
+            "en": "we will come back",
+            "ru": "мы вернёмся"
+          },
+          "2pl": {
+            "text": "დაბრუნდებით",
+            "soundEn": "DAHB-roon-deh-beet",
+            "soundRu": "да́б-рун-дэ-бит",
+            "en": "you (all) will come back",
+            "ru": "вы вернётесь"
+          },
+          "3pl": {
+            "text": "დაბრუნდებიან",
+            "soundEn": "DAHB-roon-deh-bee-ahn",
+            "soundRu": "да́б-рун-дэ-би-ан",
+            "en": "they will come back",
+            "ru": "они вернутся"
+          }
+        }
+      },
+      "past": {
+        "note": "«Он» остаётся {{ის|ис|он}}: {{ის დაბრუნდა|ис да́б-рун-да|он вернулся}}.",
+        "forms": {
+          "1sg": {
+            "text": "დავბრუნდი",
+            "soundEn": "DAHV-broon-dee",
+            "soundRu": "да́в-брун-ди",
+            "en": "I came back",
+            "ru": "я вернулся / вернулась"
+          },
+          "2sg": {
+            "text": "დაბრუნდი",
+            "soundEn": "DAHB-roon-dee",
+            "soundRu": "да́б-рун-ди",
+            "en": "you came back",
+            "ru": "ты вернулся / вернулась"
+          },
+          "3sg": {
+            "text": "დაბრუნდა",
+            "soundEn": "DAHB-roon-dah",
+            "soundRu": "да́б-рун-да",
+            "en": "he/she came back",
+            "ru": "он вернулся / она вернулась"
+          },
+          "1pl": {
+            "text": "დავბრუნდით",
+            "soundEn": "DAHV-broon-deet",
+            "soundRu": "да́в-брун-дит",
+            "en": "we came back",
+            "ru": "мы вернулись"
+          },
+          "2pl": {
+            "text": "დაბრუნდით",
+            "soundEn": "DAHB-roon-deet",
+            "soundRu": "да́б-рун-дит",
+            "en": "you (all) came back",
+            "ru": "вы вернулись"
+          },
+          "3pl": {
+            "text": "დაბრუნდნენ",
+            "soundEn": "DAHB-roon-dnehn",
+            "soundRu": "да́б-рун-днэн",
+            "en": "they came back",
+            "ru": "они вернулись"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-return.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-send",
+    "type": "verb",
+    "text": "ვგზავნი",
+    "noun": {
+      "text": "გაგზავნა",
+      "soundRu": "га́г-зав-на",
+      "soundEn": "GAHG-zahv-nah",
+      "en": "sending; to send",
+      "ru": "отправка; отправлять"
+    },
+    "verbTag": "regular",
+    "en": "I send",
+    "ru": "Я отправляю",
+    "ipa": "/vɡzɑvni/",
+    "soundEn": "VGZAHV-nee",
+    "soundRu": "вгза́в-ни",
+    "context": "«Пришлите мне» — {{გამომიგზავნეთ|га́-мо-миг-зав-нэт|пришлите мне}}: {{გამომიგზავნეთ მისამართი|га́-мо-миг-зав-нэт ми́-са-мар-ти|пришлите мне адрес}}.",
+    "tenses": {
+      "present": {
+        "note": "Глагол на {{-ი|-и}}: «он» — {{-ის|-ис}}, «они» — {{-იან|-и-ан}}.",
+        "forms": {
+          "1sg": {
+            "text": "ვგზავნი",
+            "soundEn": "VGZAHV-nee",
+            "soundRu": "вгза́в-ни",
+            "en": "I send",
+            "ru": "я отправляю"
+          },
+          "2sg": {
+            "text": "გზავნი",
+            "soundEn": "GZAHV-nee",
+            "soundRu": "гза́в-ни",
+            "en": "you send",
+            "ru": "ты отправляешь"
+          },
+          "3sg": {
+            "text": "გზავნის",
+            "soundEn": "GZAHV-nees",
+            "soundRu": "гза́в-нис",
+            "en": "he/she sends",
+            "ru": "он/она отправляет"
+          },
+          "1pl": {
+            "text": "ვგზავნით",
+            "soundEn": "VGZAHV-neet",
+            "soundRu": "вгза́в-нит",
+            "en": "we send",
+            "ru": "мы отправляем"
+          },
+          "2pl": {
+            "text": "გზავნით",
+            "soundEn": "GZAHV-neet",
+            "soundRu": "гза́в-нит",
+            "en": "you (all) send",
+            "ru": "вы отправляете"
+          },
+          "3pl": {
+            "text": "გზავნიან",
+            "soundEn": "GZAHV-nee-ahn",
+            "soundRu": "гза́в-ни-ан",
+            "en": "they send",
+            "ru": "они отправляют"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее = {{გა-|га-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "გავგზავნი",
+            "soundEn": "GAHV-gzahv-nee",
+            "soundRu": "га́в-гзав-ни",
+            "en": "I will send",
+            "ru": "я отправлю"
+          },
+          "2sg": {
+            "text": "გაგზავნი",
+            "soundEn": "GAHG-zahv-nee",
+            "soundRu": "га́г-зав-ни",
+            "en": "you will send",
+            "ru": "ты отправишь"
+          },
+          "3sg": {
+            "text": "გაგზავნის",
+            "soundEn": "GAHG-zahv-nees",
+            "soundRu": "га́г-зав-нис",
+            "en": "he/she will send",
+            "ru": "он/она отправит"
+          },
+          "1pl": {
+            "text": "გავგზავნით",
+            "soundEn": "GAHV-gzahv-neet",
+            "soundRu": "га́в-гзав-нит",
+            "en": "we will send",
+            "ru": "мы отправим"
+          },
+          "2pl": {
+            "text": "გაგზავნით",
+            "soundEn": "GAHG-zahv-neet",
+            "soundRu": "га́г-зав-нит",
+            "en": "you (all) will send",
+            "ru": "вы отправите"
+          },
+          "3pl": {
+            "text": "გაგზავნიან",
+            "soundEn": "GAHG-zahv-nee-ahn",
+            "soundRu": "га́г-зав-ни-ан",
+            "en": "they will send",
+            "ru": "они отправят"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "«Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "გავგზავნე",
+            "soundEn": "GAHV-gzahv-neh",
+            "soundRu": "га́в-гзав-нэ",
+            "en": "I sent",
+            "ru": "я отправил(а)"
+          },
+          "2sg": {
+            "text": "გაგზავნე",
+            "soundEn": "GAHG-zahv-neh",
+            "soundRu": "га́г-зав-нэ",
+            "en": "you sent",
+            "ru": "ты отправил(а)"
+          },
+          "3sg": {
+            "text": "გაგზავნა",
+            "soundEn": "GAHG-zahv-nah",
+            "soundRu": "га́г-зав-на",
+            "en": "he/she sent",
+            "ru": "он/она отправил(а)"
+          },
+          "1pl": {
+            "text": "გავგზავნეთ",
+            "soundEn": "GAHV-gzahv-neht",
+            "soundRu": "га́в-гзав-нэт",
+            "en": "we sent",
+            "ru": "мы отправили"
+          },
+          "2pl": {
+            "text": "გაგზავნეთ",
+            "soundEn": "GAHG-zahv-neht",
+            "soundRu": "га́г-зав-нэт",
+            "en": "you (all) sent",
+            "ru": "вы отправили"
+          },
+          "3pl": {
+            "text": "გაგზავნეს",
+            "soundEn": "GAHG-zahv-nehs",
+            "soundRu": "га́г-зав-нэс",
+            "en": "they sent",
+            "ru": "они отправили"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-send.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "v-sign",
+    "type": "verb",
+    "text": "ხელს ვაწერ",
+    "noun": {
+      "text": "ხელის მოწერა",
+      "soundRu": "хэ́-лис мо́-ц'э-ра",
+      "soundEn": "KHEH-lees MOH-ts'eh-rah",
+      "en": "signing; to sign",
+      "ru": "подпись; подписывать"
+    },
+    "verbTag": "regular",
+    "en": "I sign",
+    "ru": "Я подписываю",
+    "ipa": "/χɛls vɑt͡sʼɛr/",
+    "soundEn": "khehls VAH-ts'ehr",
+    "soundRu": "хэлс ва́-ц'эр",
+    "context": "«Где подписать?» — {{სად მოვაწერო ხელი?|сад мо́-ва-ц'э-ро хэ́-ли?|где подписать?}}",
+    "tenses": {
+      "present": {
+        "note": "Дословно «руку пишу (к чему-то)»: {{ხელს|хэлс|руку}} + {{ვაწერ|ва́-ц'эр|приписываю}}.",
+        "forms": {
+          "1sg": {
+            "text": "ხელს ვაწერ",
+            "soundEn": "khehls VAH-ts'ehr",
+            "soundRu": "хэлс ва́-ц'эр",
+            "en": "I sign",
+            "ru": "я подписываю"
+          },
+          "2sg": {
+            "text": "ხელს აწერ",
+            "soundEn": "khehls AH-ts'ehr",
+            "soundRu": "хэлс а́-ц'эр",
+            "en": "you sign",
+            "ru": "ты подписываешь"
+          },
+          "3sg": {
+            "text": "ხელს აწერს",
+            "soundEn": "khehls AH-ts'ehrs",
+            "soundRu": "хэлс а́-ц'эрс",
+            "en": "he/she signs",
+            "ru": "он/она подписывает"
+          },
+          "1pl": {
+            "text": "ხელს ვაწერთ",
+            "soundEn": "khehls VAH-ts'ehrt",
+            "soundRu": "хэлс ва́-ц'эрт",
+            "en": "we sign",
+            "ru": "мы подписываем"
+          },
+          "2pl": {
+            "text": "ხელს აწერთ",
+            "soundEn": "khehls AH-ts'ehrt",
+            "soundRu": "хэлс а́-ц'эрт",
+            "en": "you (all) sign",
+            "ru": "вы подписываете"
+          },
+          "3pl": {
+            "text": "ხელს აწერენ",
+            "soundEn": "khehls AH-ts'eh-rehn",
+            "soundRu": "хэлс а́-ц'э-рэн",
+            "en": "they sign",
+            "ru": "они подписывают"
+          }
+        }
+      },
+      "future": {
+        "note": "Будущее = {{მო-|мо-}} + настоящее.",
+        "forms": {
+          "1sg": {
+            "text": "ხელს მოვაწერ",
+            "soundEn": "khehls MOH-vah-ts'ehr",
+            "soundRu": "хэлс мо́-ва-ц'эр",
+            "en": "I will sign",
+            "ru": "я подпишу"
+          },
+          "2sg": {
+            "text": "ხელს მოაწერ",
+            "soundEn": "khehls MOH-ah-ts'ehr",
+            "soundRu": "хэлс мо́-а-ц'эр",
+            "en": "you will sign",
+            "ru": "ты подпишешь"
+          },
+          "3sg": {
+            "text": "ხელს მოაწერს",
+            "soundEn": "khehls MOH-ah-ts'ehrs",
+            "soundRu": "хэлс мо́-а-ц'эрс",
+            "en": "he/she will sign",
+            "ru": "он/она подпишет"
+          },
+          "1pl": {
+            "text": "ხელს მოვაწერთ",
+            "soundEn": "khehls MOH-vah-ts'ehrt",
+            "soundRu": "хэлс мо́-ва-ц'эрт",
+            "en": "we will sign",
+            "ru": "мы подпишем"
+          },
+          "2pl": {
+            "text": "ხელს მოაწერთ",
+            "soundEn": "khehls MOH-ah-ts'ehrt",
+            "soundRu": "хэлс мо́-а-ц'эрт",
+            "en": "you (all) will sign",
+            "ru": "вы подпишете"
+          },
+          "3pl": {
+            "text": "ხელს მოაწერენ",
+            "soundEn": "khehls MOH-ah-ts'eh-rehn",
+            "soundRu": "хэлс мо́-а-ц'э-рэн",
+            "en": "they will sign",
+            "ru": "они подпишут"
+          }
+        }
+      },
+      "past": {
+        "pronouns": "erg",
+        "note": "В прошедшем {{ხელს|хэлс|руку}} становится {{ხელი|хэ́-ли|рука}}. «Он» в прошедшем — {{მან|ман|он, она}}, а не {{ის|ис|он, она}}; «он» кончается на {{-ა|-а}}.",
+        "forms": {
+          "1sg": {
+            "text": "ხელი მოვაწერე",
+            "soundEn": "KHEH-lee MOH-vah-ts'eh-reh",
+            "soundRu": "хэ́-ли мо́-ва-ц'э-рэ",
+            "en": "I signed",
+            "ru": "я подписал(а)"
+          },
+          "2sg": {
+            "text": "ხელი მოაწერე",
+            "soundEn": "KHEH-lee MOH-ah-ts'eh-reh",
+            "soundRu": "хэ́-ли мо́-а-ц'э-рэ",
+            "en": "you signed",
+            "ru": "ты подписал(а)"
+          },
+          "3sg": {
+            "text": "ხელი მოაწერა",
+            "soundEn": "KHEH-lee MOH-ah-ts'eh-rah",
+            "soundRu": "хэ́-ли мо́-а-ц'э-ра",
+            "en": "he/she signed",
+            "ru": "он/она подписал(а)"
+          },
+          "1pl": {
+            "text": "ხელი მოვაწერეთ",
+            "soundEn": "KHEH-lee MOH-vah-ts'eh-reht",
+            "soundRu": "хэ́-ли мо́-ва-ц'э-рэт",
+            "en": "we signed",
+            "ru": "мы подписали"
+          },
+          "2pl": {
+            "text": "ხელი მოაწერეთ",
+            "soundEn": "KHEH-lee MOH-ah-ts'eh-reht",
+            "soundRu": "хэ́-ли мо́-а-ц'э-рэт",
+            "en": "you (all) signed",
+            "ru": "вы подписали"
+          },
+          "3pl": {
+            "text": "ხელი მოაწერეს",
+            "soundEn": "KHEH-lee MOH-ah-ts'eh-rehs",
+            "soundRu": "хэ́-ли мо́-а-ц'э-рэс",
+            "en": "they signed",
+            "ru": "они подписали"
+          }
+        }
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/ka/words/v-sign.mp3",
+    "verified": false,
+    "doubt": "Формы в 📖 Forms составлены без носителя языка — проверить каждую. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
   }
 ]
