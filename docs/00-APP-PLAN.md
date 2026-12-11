@@ -537,7 +537,10 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   Health, Emergencies, Body, People, Feelings, Culture, Clothes, Weather, Animals, Work, Tech, and the
   gaps in Time and Food), localized to Poland, with audio. Details: `02-polish.md` §8. **🇵🇱 Polish Session D:** 236 phrases in every
   phrase category (with 👂 heard phrases and "Also said" versions) and 5 new phrase decks, localized,
-  with audio. Polish is now filled to Georgian's level. Details: `02-polish.md` §9.
+  with audio. Polish is now filled to Georgian's level. Details: `02-polish.md` §9. **🇫🇷 French Session A:** the verb tables (Présent,
+  Passé composé with avoir / être, Futur; every form with its pronoun), 30 verb cards (20 new, 10 Learn
+  First verbs converted) and the 📘 "How French verbs work" deck (6 cards), with audio. Details:
+  `03-french.md` §6.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.
@@ -834,7 +837,9 @@ own conjugation tables.
   "pronouns": "erg" }`. Each form has `text`, `soundEn`, `soundRu`, `en`, `ru` (and may have `ipa`).
   `note` is one Russian line under the table (a note: foreign words as `{{word|reading|meaning}}`).
   `pronouns` names a pronoun set from the config when the tense needs other pronouns (Georgian: მას
-  for upside-down verbs, მან in the past). (The task file suggested `forms` / `formsNote`, but `forms`
+  for upside-down verbs, მან in the past). `"pronounsInForms": true` in the config is for languages whose forms
+  already start with their pronoun (French "j'ai", "nous avons": the pronoun changes the sound); the
+  table then shows only the small "I · я" label, not the pronoun again. (The task file suggested `forms` / `formsNote`, but `forms`
   was already the Swedish noun forms, so the verb data is `tenses`.)
 - **The config's `conjugation`:** `persons` (row ids with English and Russian labels), `pronouns`
   (sets, `default` required), `tenses` (id, English `name`, Russian `ru`; `"more": true` puts a tense

@@ -118,8 +118,8 @@ pronunciation; pattern → pick a word that contains that sound; 🔊 → pick t
 4. **Question words and little words:** quoi / qu'est-ce que, où, quand, combien, qui,
    pourquoi, ça, ce, je, vous, et, mais, ne… pas
 5. **Essential verbs and needs:** je voudrais (the polite "I'd like"), j'ai, il me faut,
-   je comprends / je ne comprends pas, je parle, payer, je peux, plus l'eau, l'argent, la carte,
-   le liquide, l'addition
+   je comprends / je ne comprends pas, je parle, je paie, je peux, plus l'eau, l'argent, la carte,
+   le liquide, l'addition (the verbs are verb cards with 📖 Forms since Session A, §6)
 
 ### Numbers: rule cards
 - 70 = soixante-dix (sixty-ten), 80 = quatre-vingts (four-twenties), 90 = quatre-vingt-dix
@@ -200,3 +200,38 @@ Reading card:
   "verified": false
 }
 ```
+
+---
+
+## 6. Verbs (Fill-in Session A, Dec 2026)
+
+Built on the shared verb system (master plan §16). Decisions:
+
+- **The card** shows the "I" form of the present with its pronoun (je parle, j'ai), and small under it
+  the infinitive (`noun`: parler · to speak · говорить), the type tag and 📖 Forms.
+- **Tabs:** Présent · Passé composé · Futur (the simple future). The note under Futur gives the everyday
+  future, aller + infinitive (je vais manger).
+- **Every form includes its pronoun** ("j'ai", "nous avons", "il est allé / elle est allée"), because in
+  French the pronoun carries the sound: parle, parles and parlent sound the same, and elision (j'),
+  liaison (nous‿avons, ils‿ont) and enchaînement (il‿aime) join it to the verb. The config sets
+  `"pronounsInForms": true`, so the table doesn't show the pronoun a second time (master plan §16).
+- **he / she and they** are one row with both forms: "il parle / elle parle", read and recorded side by
+  side (`say`: "il parle, elle parle"), as Polish does with its man / woman past forms.
+- **Passé composé** shows avoir or être. Verbs with être show the agreement: "je suis allé(e)",
+  "nous sommes allé(e)s", "il est allé / elle est allée"; the recording says the plain form.
+- **Liaison after the auxiliary** is shown as in careful speech (il est‿allé, ils sont‿allés); a `doubt`
+  note says that everyday speech often leaves it out.
+- **Tags:** "-er" (parler), "-ir (-iss-)" (finir), "-re" (attendre), "irregular".
+- **Readings** come from hand-written IPA (syllables split by dots) with the conventions of §1: one stress
+  mark per group on its last syllable, ⁿ for nasal vowels, ё for the weak e.
+- The Learn First verbs (j'ai, je comprends, je parle, je peux, je cherche, je vais, and payer, manger,
+  boire, acheter) became verb cards with tables; their ids and places stay. The four that were
+  infinitives now show the "I" form like the others: je paie, je mange, je bois, j'achète.
+  "Je voudrais", "il me faut" and "j'ai besoin de" stay word cards.
+- 20 new verbs in `words/verbs.json` (ids `v-be`, `v-come`…, with the Georgian concept ids): être, venir,
+  faire, donner, prendre, voir, habiter, travailler, aimer, attendre, lire, écrire, dormir, ouvrir,
+  fermer, aider, vouloir, savoir, finir, dire. The 📘 "How French verbs work" deck (6 rule cards) is in
+  `words/verbs-how.json`.
+- Session C adds the remaining ~30 verbs (find, sit, stand, call, ask, answer, learn, sell, bring, begin,
+  cook, wash, put on, forget, remember, think, listen, watch, play, return, send, arrive, run, walk,
+  leave, sign…).
