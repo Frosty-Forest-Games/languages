@@ -1,0 +1,348 @@
+[
+  {
+    "id": "ubrania",
+    "concept": "clothes",
+    "text": "ubrania",
+    "en": "Clothes",
+    "ru": "Одежда",
+    "ipa": "/uˈbraɲa/",
+    "soundEn": "oo-BRAH-nyah",
+    "soundRu": "у-бра́-ня",
+    "context": "Множественное число. Также {{ubranie|у-бра́-нье|одежда, костюм}}. Одеваться — {{ubierać się|у-бье́-рачь сье|одеваться}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/ubrania.mp3",
+    "verified": false
+  },
+  {
+    "id": "koszula",
+    "concept": "shirt",
+    "text": "koszula",
+    "gender": "f",
+    "en": "Shirt",
+    "ru": "Рубашка",
+    "ipa": "/kɔˈʂula/",
+    "soundEn": "koh-SHOO-lah",
+    "soundRu": "ко-шу́-ла",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/koszula.mp3",
+    "verified": false
+  },
+  {
+    "id": "koszulka",
+    "concept": "t-shirt",
+    "text": "koszulka",
+    "gender": "f",
+    "en": "T-shirt",
+    "ru": "Футболка",
+    "ipa": "/kɔˈʂulka/",
+    "soundEn": "koh-SHOOL-kah",
+    "soundRu": "ко-шу́л-ка",
+    "context": "От {{koszula|ко-шу́-ла|рубашка}}. Также {{T-shirt|ти́-шэрт|футболка}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/koszulka.mp3",
+    "verified": false
+  },
+  {
+    "id": "spodnie",
+    "concept": "trousers",
+    "text": "spodnie",
+    "en": "Trousers",
+    "ru": "Брюки",
+    "ipa": "/ˈspɔdɲɛ/",
+    "soundEn": "SPOHD-nyeh",
+    "soundRu": "спо́д-нье",
+    "context": "Только множественное число. Шорты — {{krótkie spodenki|кру́т-ке спо-дэ́н-ки|шорты}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/spodnie.mp3",
+    "verified": false
+  },
+  {
+    "id": "sukienka",
+    "concept": "dress",
+    "text": "sukienka",
+    "gender": "f",
+    "en": "Dress",
+    "ru": "Платье",
+    "ipa": "/suˈkjɛnka/",
+    "soundEn": "soo-KYEN-kah",
+    "soundRu": "су-ке́н-ка",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/sukienka.mp3",
+    "verified": false
+  },
+  {
+    "id": "spodnica",
+    "concept": "skirt",
+    "text": "spódnica",
+    "gender": "f",
+    "en": "Skirt",
+    "ru": "Юбка",
+    "ipa": "/spudˈɲit͡sa/",
+    "soundEn": "spood-NYEE-tsah",
+    "soundRu": "спуд-ни́-ца",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/spodnica.mp3",
+    "verified": false
+  },
+  {
+    "id": "kurtka",
+    "concept": "jacket",
+    "text": "kurtka",
+    "gender": "f",
+    "en": "Jacket",
+    "ru": "Куртка",
+    "ipa": "/ˈkurtka/",
+    "soundEn": "KOORT-kah",
+    "soundRu": "ку́рт-ка",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/kurtka.mp3",
+    "verified": false
+  },
+  {
+    "id": "plaszcz",
+    "concept": "coat",
+    "text": "płaszcz",
+    "gender": "m",
+    "en": "Coat",
+    "ru": "Пальто",
+    "ipa": "/pwaʂt͡ʂ/",
+    "soundEn": "pwahshch",
+    "soundRu": "пу̯ашч",
+    "context": "Ловушка: не «плащ», а любое пальто. Дождевик — {{płaszcz przeciwdeszczowy|пу̯ашч пшэ-чив-дэш-чо́-вы|плащ от дождя}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/plaszcz.mp3",
+    "verified": false
+  },
+  {
+    "id": "buty",
+    "concept": "shoes",
+    "text": "buty",
+    "en": "Shoes",
+    "ru": "Обувь, ботинки",
+    "ipa": "/ˈbutɨ/",
+    "soundEn": "BOO-tih",
+    "soundRu": "бу́-ты",
+    "context": "Множественное число; один ботинок — {{but|бут|ботинок}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/buty.mp3",
+    "verified": false
+  },
+  {
+    "id": "kozaki",
+    "concept": "boot",
+    "text": "kozaki",
+    "en": "Boots (tall)",
+    "ru": "Сапоги",
+    "ipa": "/kɔˈzaki/",
+    "soundEn": "koh-ZAH-kee",
+    "soundRu": "ко-за́-ки",
+    "context": "Множественное число; высокие сапоги, обычно женские.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/kozaki.mp3",
+    "verified": false
+  },
+  {
+    "id": "adidasy",
+    "concept": "trainers",
+    "text": "adidasy",
+    "en": "Trainers",
+    "ru": "Кроссовки",
+    "ipa": "/adiˈdasɨ/",
+    "soundEn": "ah-dee-DAH-sih",
+    "soundRu": "а-ди-да́-сы",
+    "context": "В разговоре так называют любые кроссовки, не только этой марки. Также {{buty sportowe|бу́-ты спор-то́-вэ|спортивная обувь}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/adidasy.mp3",
+    "verified": false
+  },
+  {
+    "id": "skarpetki",
+    "concept": "sock",
+    "text": "skarpetki",
+    "en": "Socks",
+    "ru": "Носки",
+    "ipa": "/skarˈpɛtki/",
+    "soundEn": "skahr-PET-kee",
+    "soundRu": "скар-пэ́т-ки",
+    "context": "Множественное число.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/skarpetki.mp3",
+    "verified": false
+  },
+  {
+    "id": "bielizna",
+    "concept": "underwear",
+    "text": "bielizna",
+    "gender": "f",
+    "en": "Underwear",
+    "ru": "Нижнее бельё",
+    "ipa": "/bjɛˈlizna/",
+    "soundEn": "byeh-LEEZ-nah",
+    "soundRu": "бье-ли́з-на",
+    "context": "Ещё «бельё» вообще: {{bielizna pościelowa|бье-ли́з-на пось-че-ло́-ва|постельное бельё}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/bielizna.mp3",
+    "verified": false
+  },
+  {
+    "id": "czapka",
+    "concept": "hat",
+    "text": "czapka",
+    "gender": "f",
+    "en": "Hat, cap",
+    "ru": "Шапка, кепка",
+    "ipa": "/ˈt͡ʂapka/",
+    "soundEn": "CHAHP-kah",
+    "soundRu": "ча́п-ка",
+    "context": "Шляпа — {{kapelusz|ка-пэ́-луш|шляпа}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/czapka.mp3",
+    "verified": false
+  },
+  {
+    "id": "szalik",
+    "concept": "scarf",
+    "text": "szalik",
+    "gender": "m",
+    "en": "Scarf",
+    "ru": "Шарф",
+    "ipa": "/ˈʂalik/",
+    "soundEn": "SHAH-leek",
+    "soundRu": "ша́-лик",
+    "categories": [
+      "clothes",
+      "international"
+    ],
+    "audio": "audio/pl/words/szalik.mp3",
+    "verified": false
+  },
+  {
+    "id": "rekawiczki",
+    "concept": "glove",
+    "text": "rękawiczki",
+    "en": "Gloves",
+    "ru": "Перчатки",
+    "ipa": "/rɛŋkaˈvit͡ʂki/",
+    "soundEn": "ren-kah-VEECH-kee",
+    "soundRu": "рэн-ка-ви́ч-ки",
+    "context": "Множественное число. От {{ręka|рэ́н-ка|рука}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/rekawiczki.mp3",
+    "verified": false
+  },
+  {
+    "id": "pasek",
+    "concept": "belt",
+    "text": "pasek",
+    "gender": "m",
+    "en": "Belt",
+    "ru": "Ремень, пояс",
+    "ipa": "/ˈpasɛk/",
+    "soundEn": "PAH-sek",
+    "soundRu": "па́-сэк",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/pasek.mp3",
+    "verified": false
+  },
+  {
+    "id": "okulary",
+    "concept": "glasses",
+    "text": "okulary",
+    "en": "Glasses",
+    "ru": "Очки",
+    "ipa": "/ɔkuˈlarɨ/",
+    "soundEn": "oh-koo-LAH-rih",
+    "soundRu": "о-ку-ла́-ры",
+    "context": "Множественное число. Солнечные — {{okulary przeciwsłoneczne|о-ку-ла́-ры пшэ-чиф-су̯о-нэ́ч-нэ|солнечные очки}}.",
+    "categories": [
+      "clothes",
+      "health"
+    ],
+    "audio": "audio/pl/words/okulary.mp3",
+    "verified": false
+  },
+  {
+    "id": "parasol",
+    "concept": "umbrella",
+    "text": "parasol",
+    "gender": "m",
+    "en": "Umbrella",
+    "ru": "Зонт",
+    "ipa": "/paˈrasɔl/",
+    "soundEn": "pah-RAH-sohl",
+    "soundRu": "па-ра́-сол",
+    "context": "Также {{parasolka|па-ра-со́л-ка|зонтик}}.",
+    "categories": [
+      "clothes",
+      "weather"
+    ],
+    "audio": "audio/pl/words/parasol.mp3",
+    "verified": false
+  },
+  {
+    "id": "kieszen",
+    "concept": "pocket",
+    "text": "kieszeń",
+    "gender": "f",
+    "en": "Pocket",
+    "ru": "Карман",
+    "ipa": "/ˈkjɛʂɛɲ/",
+    "soundEn": "KYEH-shen",
+    "soundRu": "ке́-шэнь",
+    "context": "Женский род.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/kieszen.mp3",
+    "verified": false
+  },
+  {
+    "id": "guzik",
+    "concept": "button",
+    "text": "guzik",
+    "gender": "m",
+    "en": "Button",
+    "ru": "Пуговица",
+    "ipa": "/ˈɡuʑik/",
+    "soundEn": "GOO-zheek",
+    "soundRu": "гу́-зик",
+    "context": "И кнопка тоже: {{nacisnąć guzik|на-чи́с-нончь гу́-зик|нажать кнопку}}.",
+    "categories": [
+      "clothes"
+    ],
+    "audio": "audio/pl/words/guzik.mp3",
+    "verified": false
+  }
+]

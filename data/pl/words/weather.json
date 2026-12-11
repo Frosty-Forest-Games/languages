@@ -1,0 +1,427 @@
+[
+  {
+    "id": "pogoda",
+    "concept": "weather",
+    "text": "pogoda",
+    "gender": "f",
+    "en": "Weather",
+    "ru": "Погода",
+    "ipa": "/pɔˈɡɔda/",
+    "soundEn": "poh-GOH-dah",
+    "soundRu": "по-го́-да",
+    "context": "Любая погода, не только хорошая: {{brzydka pogoda|бжы́т-ка по-го́-да|плохая погода}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/pogoda.mp3",
+    "verified": false
+  },
+  {
+    "id": "prognoza-pogody",
+    "concept": "weather-forecast",
+    "text": "prognoza pogody",
+    "gender": "f",
+    "en": "Weather forecast",
+    "ru": "Прогноз погоды",
+    "ipa": "/prɔɡˈnɔza pɔˈɡɔdɨ/",
+    "soundEn": "prohg-NOH-zah poh-GOH-dih",
+    "soundRu": "прог-но́-за по-го́-ды",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/prognoza-pogody.mp3",
+    "verified": false
+  },
+  {
+    "id": "slonce",
+    "concept": "sun",
+    "text": "słońce",
+    "gender": "n",
+    "en": "Sun",
+    "ru": "Солнце",
+    "ipa": "/ˈswɔɲt͡sɛ/",
+    "soundEn": "SWOHN-tseh",
+    "soundRu": "су̯о́нь-цэ",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/slonce.mp3",
+    "verified": false
+  },
+  {
+    "id": "slonecznie",
+    "concept": "sunny",
+    "text": "słonecznie",
+    "en": "Sunny",
+    "ru": "Солнечно",
+    "ipa": "/swɔˈnɛt͡ʂɲɛ/",
+    "soundEn": "swoh-NECH-nyeh",
+    "soundRu": "су̯о-нэ́ч-нье",
+    "context": "{{Jest słonecznie|ест су̯о-нэ́ч-нье|солнечно}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/slonecznie.mp3",
+    "verified": false
+  },
+  {
+    "id": "deszcz",
+    "concept": "rain",
+    "text": "deszcz",
+    "gender": "m",
+    "en": "Rain",
+    "ru": "Дождь",
+    "ipa": "/dɛʂt͡ʂ/",
+    "soundEn": "deshch",
+    "soundRu": "дэшч",
+    "context": "{{Pada deszcz|па́-да дэшч|идёт дождь}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/deszcz.mp3",
+    "verified": false
+  },
+  {
+    "id": "deszczowo",
+    "concept": "rainy",
+    "text": "deszczowo",
+    "en": "Rainy",
+    "ru": "Дождливо",
+    "ipa": "/dɛʂˈt͡ʂɔvɔ/",
+    "soundEn": "desh-CHOH-voh",
+    "soundRu": "дэш-чо́-во",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/deszczowo.mp3",
+    "verified": false
+  },
+  {
+    "id": "snieg",
+    "concept": "snow",
+    "text": "śnieg",
+    "gender": "m",
+    "en": "Snow",
+    "ru": "Снег",
+    "ipa": "/ɕɲɛk/",
+    "soundEn": "shnyek",
+    "soundRu": "сьньек",
+    "context": "{{Pada śnieg|па́-да сьньек|идёт снег}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/snieg.mp3",
+    "verified": false
+  },
+  {
+    "id": "wiatr",
+    "concept": "wind",
+    "text": "wiatr",
+    "gender": "m",
+    "en": "Wind",
+    "ru": "Ветер",
+    "ipa": "/vjatr/",
+    "soundEn": "vyahtr",
+    "soundRu": "вьятр",
+    "context": "{{Wieje wiatr|вье́-е вьятр|дует ветер}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/wiatr.mp3",
+    "verified": false
+  },
+  {
+    "id": "chmura",
+    "concept": "cloud",
+    "text": "chmura",
+    "gender": "f",
+    "en": "Cloud",
+    "ru": "Облако, туча",
+    "ipa": "/ˈxmura/",
+    "soundEn": "KHMOO-rah",
+    "soundRu": "хму́-ра",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/chmura.mp3",
+    "verified": false
+  },
+  {
+    "id": "pochmurno",
+    "concept": "cloudy",
+    "text": "pochmurno",
+    "en": "Cloudy",
+    "ru": "Облачно, пасмурно",
+    "ipa": "/pɔxˈmurnɔ/",
+    "soundEn": "pohkh-MOOR-noh",
+    "soundRu": "пох-му́р-но",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/pochmurno.mp3",
+    "verified": false
+  },
+  {
+    "id": "mgla",
+    "concept": "fog",
+    "text": "mgła",
+    "gender": "f",
+    "en": "Fog",
+    "ru": "Туман",
+    "ipa": "/mɡwa/",
+    "soundEn": "mgwah",
+    "soundRu": "мгу̯а",
+    "context": "Похоже на русское «мгла».",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/mgla.mp3",
+    "verified": false
+  },
+  {
+    "id": "burza",
+    "concept": "thunderstorm",
+    "text": "burza",
+    "gender": "f",
+    "en": "Thunderstorm",
+    "ru": "Гроза",
+    "ipa": "/ˈbuʐa/",
+    "soundEn": "BOO-zhah",
+    "soundRu": "бу́-жа",
+    "context": "Ложный друг: не «буря», а «гроза» (с громом и молнией).",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/burza.mp3",
+    "verified": false
+  },
+  {
+    "id": "mroz",
+    "concept": "frost",
+    "text": "mróz",
+    "gender": "m",
+    "en": "Frost",
+    "ru": "Мороз",
+    "ipa": "/mrus/",
+    "soundEn": "mroos",
+    "soundRu": "мрус",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/mroz.mp3",
+    "verified": false
+  },
+  {
+    "id": "stopien",
+    "concept": "degree",
+    "text": "stopień",
+    "gender": "m",
+    "en": "Degree",
+    "ru": "Градус; ступень",
+    "ipa": "/ˈstɔpjɛɲ/",
+    "soundEn": "STOH-pyen",
+    "soundRu": "сто́-пьень",
+    "context": "{{dwa stopnie|два сто́п-нье|два градуса}}, {{pięć stopni|пьенчь сто́п-ни|пять градусов}}; ниже нуля — {{minus pięć|ми́-нус пьенчь|минус пять}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/stopien.mp3",
+    "verified": false
+  },
+  {
+    "id": "przyroda",
+    "concept": "nature",
+    "text": "przyroda",
+    "gender": "f",
+    "en": "Nature",
+    "ru": "Природа",
+    "ipa": "/pʂɨˈrɔda/",
+    "soundEn": "pshih-ROH-dah",
+    "soundRu": "пшы-ро́-да",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/przyroda.mp3",
+    "verified": false
+  },
+  {
+    "id": "niebo",
+    "concept": "sky",
+    "text": "niebo",
+    "gender": "n",
+    "en": "Sky; heaven",
+    "ru": "Небо",
+    "ipa": "/ˈɲɛbɔ/",
+    "soundEn": "NYEH-boh",
+    "soundRu": "нье́-бо",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/niebo.mp3",
+    "verified": false
+  },
+  {
+    "id": "ksiezyc",
+    "concept": "moon",
+    "text": "księżyc",
+    "gender": "m",
+    "en": "Moon",
+    "ru": "Луна, месяц",
+    "ipa": "/ˈkɕɛ̃ʐɨt͡s/",
+    "soundEn": "KSHEN-zhits",
+    "soundRu": "ксье́н-жыц",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/ksiezyc.mp3",
+    "verified": false
+  },
+  {
+    "id": "gora",
+    "concept": "mountain",
+    "text": "góra",
+    "gender": "f",
+    "en": "Mountain",
+    "ru": "Гора",
+    "ipa": "/ˈɡura/",
+    "soundEn": "GOO-rah",
+    "soundRu": "гу́-ра",
+    "context": "Горы — {{góry|гу́-ры|горы}}; самые известные — {{Tatry|та́-тры|Татры}} у Закопане. Также «верх»: {{na górze|на гу́-жэ|наверху}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/gora.mp3",
+    "verified": false
+  },
+  {
+    "id": "morze",
+    "concept": "sea",
+    "text": "morze",
+    "gender": "n",
+    "en": "Sea",
+    "ru": "Море",
+    "ipa": "/ˈmɔʐɛ/",
+    "soundEn": "MOH-zheh",
+    "soundRu": "мо́-жэ",
+    "context": "Польское море — Балтийское: {{nad morzem|нат мо́-жэм|на море}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/morze.mp3",
+    "verified": false
+  },
+  {
+    "id": "jezioro",
+    "concept": "lake",
+    "text": "jezioro",
+    "gender": "n",
+    "en": "Lake",
+    "ru": "Озеро",
+    "ipa": "/jɛˈʑɔrɔ/",
+    "soundEn": "yeh-ZHOH-roh",
+    "soundRu": "е-зьо́-ро",
+    "context": "Край тысячи озёр — {{Mazury|ма-зу́-ры|Мазуры}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/jezioro.mp3",
+    "verified": false
+  },
+  {
+    "id": "las",
+    "concept": "forest",
+    "text": "las",
+    "gender": "m",
+    "en": "Forest",
+    "ru": "Лес",
+    "ipa": "/las/",
+    "soundEn": "lahs",
+    "soundRu": "лас",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/las.mp3",
+    "verified": false
+  },
+  {
+    "id": "drzewo",
+    "concept": "tree",
+    "text": "drzewo",
+    "gender": "n",
+    "en": "Tree; wood",
+    "ru": "Дерево",
+    "ipa": "/ˈdʐɛvɔ/",
+    "soundEn": "DZHEH-voh",
+    "soundRu": "джэ́-во",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/drzewo.mp3",
+    "verified": false
+  },
+  {
+    "id": "kwiat",
+    "concept": "flower",
+    "text": "kwiat",
+    "gender": "m",
+    "en": "Flower",
+    "ru": "Цветок",
+    "ipa": "/kfjat/",
+    "soundEn": "kfyaht",
+    "soundRu": "кфьят",
+    "context": "Множественное — {{kwiaty|кфья́-ты|цветы}}.",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/kwiat.mp3",
+    "verified": false
+  },
+  {
+    "id": "trawa",
+    "concept": "grass",
+    "text": "trawa",
+    "gender": "f",
+    "en": "Grass",
+    "ru": "Трава",
+    "ipa": "/ˈtrava/",
+    "soundEn": "TRAH-vah",
+    "soundRu": "тра́-ва",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/trawa.mp3",
+    "verified": false
+  },
+  {
+    "id": "kamien",
+    "concept": "stone",
+    "text": "kamień",
+    "gender": "m",
+    "en": "Stone",
+    "ru": "Камень",
+    "ipa": "/ˈkamjɛɲ/",
+    "soundEn": "KAH-myen",
+    "soundRu": "ка́-мьень",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/kamien.mp3",
+    "verified": false
+  },
+  {
+    "id": "ziemia",
+    "concept": "earth",
+    "text": "ziemia",
+    "gender": "f",
+    "en": "Earth, ground, soil",
+    "ru": "Земля",
+    "ipa": "/ˈʑɛmja/",
+    "soundEn": "ZHEH-myah",
+    "soundRu": "зье́-мья",
+    "categories": [
+      "weather"
+    ],
+    "audio": "audio/pl/words/ziemia.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,423 @@
+[
+  {
+    "id": "praca",
+    "concept": "work",
+    "text": "praca",
+    "gender": "f",
+    "en": "Work, job",
+    "ru": "Работа",
+    "ipa": "/ˈprat͡sa/",
+    "soundEn": "PRAH-tsah",
+    "soundRu": "пра́-ца",
+    "context": "{{w pracy|фпра́-цы|на работе}}. {{Szukam pracy|шу́-кам пра́-цы|я ищу работу}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/praca.mp3",
+    "verified": false
+  },
+  {
+    "id": "zawod",
+    "concept": "profession",
+    "text": "zawód",
+    "gender": "m",
+    "en": "Profession",
+    "ru": "Профессия",
+    "ipa": "/ˈzavut/",
+    "soundEn": "ZAH-voot",
+    "soundRu": "за́-вут",
+    "context": "{{Kim pan jest z zawodu?|ким пан ест зза-во́-ду|кто вы по профессии?}}",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/zawod.mp3",
+    "verified": false
+  },
+  {
+    "id": "szef",
+    "concept": "boss",
+    "text": "szef",
+    "gender": "m",
+    "en": "Boss",
+    "ru": "Начальник, шеф",
+    "ipa": "/ʂɛf/",
+    "soundEn": "shef",
+    "soundRu": "шэф",
+    "context": "Начальница — {{szefowa|шэ-фо́-ва|начальница}}. Шеф-повар — {{szef kuchni|шэф ку́х-ни|шеф-повар}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/szef.mp3",
+    "verified": false
+  },
+  {
+    "id": "pracownik",
+    "concept": "employee",
+    "text": "pracownik",
+    "gender": "m",
+    "en": "Employee",
+    "ru": "Сотрудник, работник",
+    "ipa": "/praˈt͡sɔvɲik/",
+    "soundEn": "prah-TSOHV-nyeek",
+    "soundRu": "пра-цо́в-ник",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/pracownik.mp3",
+    "verified": false
+  },
+  {
+    "id": "firma",
+    "concept": "company",
+    "text": "firma",
+    "gender": "f",
+    "en": "Company",
+    "ru": "Фирма, компания",
+    "ipa": "/ˈfirma/",
+    "soundEn": "FEER-mah",
+    "soundRu": "фи́р-ма",
+    "categories": [
+      "work",
+      "international"
+    ],
+    "audio": "audio/pl/words/firma.mp3",
+    "verified": false
+  },
+  {
+    "id": "spotkanie",
+    "concept": "meeting",
+    "text": "spotkanie",
+    "gender": "n",
+    "en": "Meeting",
+    "ru": "Встреча, совещание",
+    "ipa": "/spɔtˈkaɲɛ/",
+    "soundEn": "spoht-KAH-nyeh",
+    "soundRu": "спот-ка́-нье",
+    "context": "{{Mam spotkanie|мам спот-ка́-нье|у меня встреча}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/spotkanie.mp3",
+    "verified": false
+  },
+  {
+    "id": "pensja",
+    "concept": "salary",
+    "text": "pensja",
+    "gender": "f",
+    "en": "Salary",
+    "ru": "Зарплата",
+    "ipa": "/ˈpɛnsja/",
+    "soundEn": "PEN-syah",
+    "soundRu": "пэ́н-сья",
+    "context": "Ловушка: не «пенсия»! Пенсия — {{emerytura|э-мэ-ры-ту́-ра|пенсия}}. В разговоре зарплата — ещё и {{wypłata|вы-пу̯а́-та|выплата, зарплата}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/pensja.mp3",
+    "verified": false
+  },
+  {
+    "id": "urlop",
+    "concept": "holiday-leave-from-work",
+    "text": "urlop",
+    "gender": "m",
+    "en": "Holiday (leave from work)",
+    "ru": "Отпуск",
+    "ipa": "/ˈurlɔp/",
+    "soundEn": "OOR-lohp",
+    "soundRu": "у́р-лоп",
+    "context": "{{Jestem na urlopie|е́с-тэм на ур-ло́-пье|я в отпуске}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/urlop.mp3",
+    "verified": false
+  },
+  {
+    "id": "dzien-wolny",
+    "concept": "day-off",
+    "text": "dzień wolny",
+    "gender": "m",
+    "en": "Day off",
+    "ru": "Выходной день",
+    "ipa": "/d͡ʑɛɲ ˈvɔlnɨ/",
+    "soundEn": "jen VOHL-nih",
+    "soundRu": "джень во́л-ны",
+    "context": "{{wolny|во́л-ны|свободный}}. Выходные — {{weekend|вэ-э́-кэнт|выходные}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/dzien-wolny.mp3",
+    "verified": false
+  },
+  {
+    "id": "zyciorys",
+    "concept": "cv",
+    "text": "życiorys",
+    "gender": "m",
+    "en": "CV",
+    "ru": "Резюме",
+    "ipa": "/ʐɨˈt͡ɕɔrɨs/",
+    "soundEn": "zhih-CHOH-ris",
+    "soundRu": "жы-чо́-рыс",
+    "context": "Также говорят {{CV|си-ви́|резюме}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/zyciorys.mp3",
+    "verified": false
+  },
+  {
+    "id": "rozmowa-kwalifikacyjna",
+    "concept": "job-interview",
+    "text": "rozmowa kwalifikacyjna",
+    "gender": "f",
+    "en": "Job interview",
+    "ru": "Собеседование",
+    "ipa": "/rɔzˈmɔva kfalifikaˈt͡sɨjna/",
+    "soundEn": "rohz-MOH-vah kfah-lee-fee-kah-TSIY-nah",
+    "soundRu": "роз-мо́-ва кфа-ли-фи-ка-цы́й-на",
+    "context": "{{rozmowa|роз-мо́-ва|разговор}} + {{kwalifikacyjna|кфа-ли-фи-ка-цы́й-на|квалификационная}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/rozmowa-kwalifikacyjna.mp3",
+    "verified": false
+  },
+  {
+    "id": "e-mail",
+    "concept": "email",
+    "text": "e-mail",
+    "gender": "m",
+    "en": "Email",
+    "ru": "Электронная почта, письмо",
+    "ipa": "/ˈimɛjl/",
+    "soundEn": "EE-meyl",
+    "soundRu": "и́-мэйл",
+    "context": "Читается «имейл». В разговоре пишут и {{mejl|мэйл|имейл}}.",
+    "categories": [
+      "work",
+      "tech",
+      "international"
+    ],
+    "audio": "audio/pl/words/e-mail.mp3",
+    "verified": false
+  },
+  {
+    "id": "nauczyciel",
+    "concept": "teacher",
+    "text": "nauczyciel",
+    "gender": "m",
+    "en": "Teacher",
+    "ru": "Учитель",
+    "ipa": "/nauˈt͡ʂɨt͡ɕɛl/",
+    "soundEn": "nah-oo-CHIH-chel",
+    "soundRu": "на-у-чы́-чел",
+    "context": "Учительница — {{nauczycielka|на-у-чы-че́л-ка|учительница}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/nauczyciel.mp3",
+    "verified": false
+  },
+  {
+    "id": "uczen",
+    "concept": "pupil",
+    "text": "uczeń",
+    "gender": "m",
+    "en": "Pupil",
+    "ru": "Ученик",
+    "ipa": "/ˈut͡ʂɛɲ/",
+    "soundEn": "OO-chen",
+    "soundRu": "у́-чэнь",
+    "context": "Ученица — {{uczennica|у-чэн-ни́-ца|ученица}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/uczen.mp3",
+    "verified": false
+  },
+  {
+    "id": "wykladowca",
+    "concept": "lecturer",
+    "text": "wykładowca",
+    "gender": "m",
+    "en": "Lecturer",
+    "ru": "Преподаватель (вуза)",
+    "ipa": "/vɨkwaˈdɔft͡sa/",
+    "soundEn": "vih-kwah-DOHF-tsah",
+    "soundRu": "вы-ку̯а-до́ф-ца",
+    "context": "Мужской род, хотя на {{-a|а}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/wykladowca.mp3",
+    "verified": false
+  },
+  {
+    "id": "lekcja",
+    "concept": "lesson",
+    "text": "lekcja",
+    "gender": "f",
+    "en": "Lesson",
+    "ru": "Урок",
+    "ipa": "/ˈlɛkt͡sja/",
+    "soundEn": "LEK-tsyah",
+    "soundRu": "ле́к-цья",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/lekcja.mp3",
+    "verified": false
+  },
+  {
+    "id": "wyklad",
+    "concept": "lecture",
+    "text": "wykład",
+    "gender": "m",
+    "en": "Lecture",
+    "ru": "Лекция",
+    "ipa": "/ˈvɨkwat/",
+    "soundEn": "VIH-kwaht",
+    "soundRu": "вы́-ку̯ат",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/wyklad.mp3",
+    "verified": false
+  },
+  {
+    "id": "zadanie-domowe",
+    "concept": "homework",
+    "text": "zadanie domowe",
+    "gender": "n",
+    "en": "Homework",
+    "ru": "Домашнее задание",
+    "ipa": "/zaˈdaɲɛ dɔˈmɔvɛ/",
+    "soundEn": "zah-DAH-nyeh doh-MOH-veh",
+    "soundRu": "за-да́-нье до-мо́-вэ",
+    "context": "Также {{praca domowa|пра́-ца до-мо́-ва|домашняя работа}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/zadanie-domowe.mp3",
+    "verified": false
+  },
+  {
+    "id": "egzamin",
+    "concept": "exam",
+    "text": "egzamin",
+    "gender": "m",
+    "en": "Exam",
+    "ru": "Экзамен",
+    "ipa": "/ɛɡˈzamin/",
+    "soundEn": "eg-ZAH-meen",
+    "soundRu": "эг-за́-мин",
+    "context": "{{zdać egzamin|здачь эг-за́-мин|сдать экзамен}} — значит «сдать успешно».",
+    "categories": [
+      "work",
+      "international"
+    ],
+    "audio": "audio/pl/words/egzamin.mp3",
+    "verified": false
+  },
+  {
+    "id": "studia",
+    "concept": "studying",
+    "text": "studia",
+    "en": "University studies",
+    "ru": "Учёба в вузе",
+    "ipa": "/ˈstudja/",
+    "soundEn": "STOO-dyah",
+    "soundRu": "сту́-дья",
+    "context": "Только множественное число: {{Jestem na studiach|е́с-тэм на сту́-дьях|я учусь в университете}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/studia.mp3",
+    "verified": false
+  },
+  {
+    "id": "ksiazka",
+    "concept": "book",
+    "text": "książka",
+    "gender": "f",
+    "en": "Book",
+    "ru": "Книга",
+    "ipa": "/ˈkɕɔ̃ʂka/",
+    "soundEn": "KSHONSH-kah",
+    "soundRu": "ксьо́нш-ка",
+    "context": "Книжный магазин — {{księgarnia|ксьен-га́р-ня|книжный магазин}}.",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/ksiazka.mp3",
+    "verified": false
+  },
+  {
+    "id": "podrecznik",
+    "concept": "textbook",
+    "text": "podręcznik",
+    "gender": "m",
+    "en": "Textbook",
+    "ru": "Учебник",
+    "ipa": "/pɔˈdrɛnt͡ʂɲik/",
+    "soundEn": "poh-DRENCH-nyeek",
+    "soundRu": "по-дрэ́нч-ник",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/podrecznik.mp3",
+    "verified": false
+  },
+  {
+    "id": "zeszyt",
+    "concept": "exercise-book",
+    "text": "zeszyt",
+    "gender": "m",
+    "en": "Exercise book",
+    "ru": "Тетрадь",
+    "ipa": "/ˈzɛʂɨt/",
+    "soundEn": "ZEH-shit",
+    "soundRu": "зэ́-шыт",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/zeszyt.mp3",
+    "verified": false
+  },
+  {
+    "id": "dlugopis",
+    "concept": "pen",
+    "text": "długopis",
+    "gender": "m",
+    "en": "Pen",
+    "ru": "Ручка",
+    "ipa": "/dwuˈɡɔpis/",
+    "soundEn": "dwoo-GOH-pees",
+    "soundRu": "ду̯у-го́-пис",
+    "context": "Дословно «долгопис». Можно попросить: {{Ma pan długopis?|ма пан ду̯у-го́-пис|у вас есть ручка?}}",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/dlugopis.mp3",
+    "verified": false
+  },
+  {
+    "id": "olowek",
+    "concept": "pencil",
+    "text": "ołówek",
+    "gender": "m",
+    "en": "Pencil",
+    "ru": "Карандаш",
+    "ipa": "/ɔˈwuvɛk/",
+    "soundEn": "oh-WOO-vek",
+    "soundRu": "о-у̯у́-вэк",
+    "categories": [
+      "work"
+    ],
+    "audio": "audio/pl/words/olowek.mp3",
+    "verified": false
+  }
+]

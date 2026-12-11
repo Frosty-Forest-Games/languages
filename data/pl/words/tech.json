@@ -1,0 +1,323 @@
+[
+  {
+    "id": "komorka",
+    "concept": "mobile-phone",
+    "text": "komórka",
+    "gender": "f",
+    "en": "Mobile phone",
+    "ru": "Мобильный телефон",
+    "ipa": "/kɔˈmurka/",
+    "soundEn": "koh-MOOR-kah",
+    "soundRu": "ко-му́р-ка",
+    "context": "Разговорное, дословно «клетка». {{numer komórki|ну́-мэр ко-му́р-ки|номер мобильного}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/komorka.mp3",
+    "verified": false
+  },
+  {
+    "id": "smartfon",
+    "concept": "smartphone",
+    "text": "smartfon",
+    "gender": "m",
+    "en": "Smartphone",
+    "ru": "Смартфон",
+    "ipa": "/ˈsmartfɔn/",
+    "soundEn": "SMAHRT-fohn",
+    "soundRu": "сма́рт-фон",
+    "categories": [
+      "tech",
+      "international"
+    ],
+    "audio": "audio/pl/words/smartfon.mp3",
+    "verified": false
+  },
+  {
+    "id": "ladowarka",
+    "concept": "charger",
+    "text": "ładowarka",
+    "gender": "f",
+    "en": "Charger",
+    "ru": "Зарядка",
+    "ipa": "/wadɔˈvarka/",
+    "soundEn": "wah-doh-VAHR-kah",
+    "soundRu": "у̯а-до-ва́р-ка",
+    "context": "{{Telefon mi się rozładował|тэ-ле́-фон ми сье ро-зу̯а-до́-вау̯|у меня сел телефон}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/ladowarka.mp3",
+    "verified": false
+  },
+  {
+    "id": "bateria",
+    "concept": "battery",
+    "text": "bateria",
+    "gender": "f",
+    "en": "Battery",
+    "ru": "Батарея, аккумулятор",
+    "ipa": "/baˈtɛrja/",
+    "soundEn": "bah-TEH-ryah",
+    "soundRu": "ба-тэ́-рья",
+    "context": "И аккумулятор телефона, и батарейка.",
+    "categories": [
+      "tech",
+      "international"
+    ],
+    "audio": "audio/pl/words/bateria.mp3",
+    "verified": false
+  },
+  {
+    "id": "haslo",
+    "concept": "password",
+    "text": "hasło",
+    "gender": "n",
+    "en": "Password",
+    "ru": "Пароль",
+    "ipa": "/ˈxaswɔ/",
+    "soundEn": "KHAH-swoh",
+    "soundRu": "ха́-су̯о",
+    "context": "Также «лозунг». {{Jakie jest hasło?|я́-ке ест ха́-су̯о|какой пароль?}}",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/haslo.mp3",
+    "verified": false
+  },
+  {
+    "id": "karta-sim",
+    "concept": "sim-card",
+    "text": "karta SIM",
+    "gender": "f",
+    "en": "SIM card",
+    "ru": "Сим-карта",
+    "ipa": "/ˈkarta sim/",
+    "soundEn": "KAHR-tah seem",
+    "soundRu": "ка́р-та сим",
+    "context": "Карту для туристов продают в киосках и салонах связи; нужен паспорт.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/karta-sim.mp3",
+    "verified": false
+  },
+  {
+    "id": "numer",
+    "concept": "number",
+    "text": "numer",
+    "gender": "m",
+    "en": "Number",
+    "ru": "Номер",
+    "ipa": "/ˈnumɛr/",
+    "soundEn": "NOO-mer",
+    "soundRu": "ну́-мэр",
+    "context": "{{numer telefonu|ну́-мэр тэ-ле-фо́-ну|номер телефона}}.",
+    "categories": [
+      "tech",
+      "international"
+    ],
+    "audio": "audio/pl/words/numer.mp3",
+    "verified": false
+  },
+  {
+    "id": "polaczenie",
+    "concept": "call",
+    "text": "połączenie",
+    "gender": "n",
+    "en": "Call; connection",
+    "ru": "Звонок; соединение",
+    "ipa": "/pɔwɔnˈt͡ʂɛɲɛ/",
+    "soundEn": "poh-wohn-CHEH-nyeh",
+    "soundRu": "по-у̯он-чэ́-нье",
+    "context": "Также «пересадка» в поезде: {{połączenie z|по-у̯он-чэ́-нье с|стыковка с}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/polaczenie.mp3",
+    "verified": false
+  },
+  {
+    "id": "nieodebrane-polaczenie",
+    "concept": "missed-call",
+    "text": "nieodebrane połączenie",
+    "gender": "n",
+    "en": "Missed call",
+    "ru": "Пропущенный звонок",
+    "ipa": "/ɲɛɔdɛˈbranɛ pɔwɔnˈt͡ʂɛɲɛ/",
+    "soundEn": "nyeh-oh-deh-BRAH-neh poh-wohn-CHEH-nyeh",
+    "soundRu": "нье-о-дэ-бра́-нэ по-у̯он-чэ́-нье",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/nieodebrane-polaczenie.mp3",
+    "verified": false
+  },
+  {
+    "id": "wiadomosc",
+    "concept": "message",
+    "text": "wiadomość",
+    "gender": "f",
+    "en": "Message",
+    "ru": "Сообщение",
+    "ipa": "/vjaˈdɔmɔɕt͡ɕ/",
+    "soundEn": "vyah-DOH-mohshch",
+    "soundRu": "вья-до́-мосьчь",
+    "context": "Также «новость»: {{wiadomości|вья-до-мо́сь-чи|новости}}. Эсэмэска — {{esemes|э-сэ́-мэс|эсэмэс}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/wiadomosc.mp3",
+    "verified": false
+  },
+  {
+    "id": "aplikacja",
+    "concept": "app",
+    "text": "aplikacja",
+    "gender": "f",
+    "en": "App",
+    "ru": "Приложение",
+    "ipa": "/apliˈkat͡sja/",
+    "soundEn": "ah-plee-KAH-tsyah",
+    "soundRu": "а-пли-ка́-цья",
+    "categories": [
+      "tech",
+      "international"
+    ],
+    "audio": "audio/pl/words/aplikacja.mp3",
+    "verified": false
+  },
+  {
+    "id": "ekran",
+    "concept": "screen",
+    "text": "ekran",
+    "gender": "m",
+    "en": "Screen",
+    "ru": "Экран",
+    "ipa": "/ˈɛkran/",
+    "soundEn": "EH-krahn",
+    "soundRu": "э́-кран",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/ekran.mp3",
+    "verified": false
+  },
+  {
+    "id": "laptop",
+    "concept": "laptop",
+    "text": "laptop",
+    "gender": "m",
+    "en": "Laptop",
+    "ru": "Ноутбук",
+    "ipa": "/ˈlaptɔp/",
+    "soundEn": "LAHP-tohp",
+    "soundRu": "ла́п-топ",
+    "categories": [
+      "tech",
+      "international"
+    ],
+    "audio": "audio/pl/words/laptop.mp3",
+    "verified": false
+  },
+  {
+    "id": "kod",
+    "concept": "code",
+    "text": "kod",
+    "gender": "m",
+    "en": "Code",
+    "ru": "Код",
+    "ipa": "/kɔt/",
+    "soundEn": "koht",
+    "soundRu": "кот",
+    "context": "{{kod pocztowy|кот поч-то́-вы|почтовый индекс}}, {{kod BLIK|кот блик|блик-код}}.",
+    "categories": [
+      "tech",
+      "international"
+    ],
+    "audio": "audio/pl/words/kod.mp3",
+    "verified": false
+  },
+  {
+    "id": "wideo",
+    "concept": "video",
+    "text": "wideo",
+    "gender": "n",
+    "en": "Video",
+    "ru": "Видео",
+    "ipa": "/viˈdɛɔ/",
+    "soundEn": "vee-DEH-oh",
+    "soundRu": "ви-дэ́-о",
+    "context": "Не склоняется. Также {{filmik|фи́л-мик|видео, ролик}}.",
+    "categories": [
+      "tech",
+      "international"
+    ],
+    "audio": "audio/pl/words/wideo.mp3",
+    "verified": false
+  },
+  {
+    "id": "sluchawki",
+    "concept": "headphones",
+    "text": "słuchawki",
+    "en": "Headphones",
+    "ru": "Наушники",
+    "ipa": "/swuˈxafki/",
+    "soundEn": "swoo-KHAHF-kee",
+    "soundRu": "су̯у-ха́ф-ки",
+    "context": "Множественное число. Одна трубка телефона — {{słuchawka|су̯у-ха́ф-ка|трубка}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/sluchawki.mp3",
+    "verified": false
+  },
+  {
+    "id": "pobierz",
+    "concept": "download",
+    "text": "pobierz",
+    "en": "Download (button)",
+    "ru": "Скачать (кнопка)",
+    "ipa": "/ˈpɔbjɛʂ/",
+    "soundEn": "POH-byesh",
+    "soundRu": "по́-бьеш",
+    "context": "Кнопка в приложениях. Глагол — {{pobrać|по́-брачь|скачать}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/pobierz.mp3",
+    "verified": false
+  },
+  {
+    "id": "wlacz",
+    "concept": "switching-on",
+    "text": "włącz",
+    "en": "Switch on (button)",
+    "ru": "Включить (кнопка)",
+    "ipa": "/vwɔnt͡ʂ/",
+    "soundEn": "vwohnch",
+    "soundRu": "ву̯онч",
+    "context": "Глагол — {{włączyć|ву̯о́н-чычь|включить}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/wlacz.mp3",
+    "verified": false
+  },
+  {
+    "id": "wylacz",
+    "concept": "switching-off",
+    "text": "wyłącz",
+    "en": "Switch off (button)",
+    "ru": "Выключить (кнопка)",
+    "ipa": "/ˈvɨwɔnt͡ʂ/",
+    "soundEn": "VIH-wohnch",
+    "soundRu": "вы́-у̯онч",
+    "context": "Глагол — {{wyłączyć|вы-у̯о́н-чычь|выключить}}.",
+    "categories": [
+      "tech"
+    ],
+    "audio": "audio/pl/words/wylacz.mp3",
+    "verified": false
+  }
+]

@@ -781,5 +781,199 @@
       "time-dates"
     ],
     "verified": false
+  },
+  {
+    "id": "wieczorem",
+    "concept": "in-the-evening",
+    "text": "wieczorem",
+    "en": "In the evening",
+    "ru": "Вечером",
+    "ipa": "/vjɛˈt͡ʂɔrɛm/",
+    "soundEn": "vyeh-CHOH-rem",
+    "soundRu": "вье-чо́-рэм",
+    "context": "От {{wieczór|вье́-чур|вечер}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/wieczorem.mp3",
+    "verified": false
+  },
+  {
+    "id": "w-nocy",
+    "concept": "at-night",
+    "text": "w nocy",
+    "en": "At night",
+    "ru": "Ночью",
+    "ipa": "/ˈvnɔt͡sɨ/",
+    "soundEn": "VNOH-tsih",
+    "soundRu": "вно́-цы",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/w-nocy.mp3",
+    "verified": false
+  },
+  {
+    "id": "sekunda",
+    "concept": "second",
+    "text": "sekunda",
+    "gender": "f",
+    "en": "Second",
+    "ru": "Секунда",
+    "ipa": "/sɛˈkunda/",
+    "soundEn": "seh-KOON-dah",
+    "soundRu": "сэ-ку́н-да",
+    "context": "{{Sekundę!|сэ-ку́н-дэ|секунду!}}",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/sekunda.mp3",
+    "verified": false
+  },
+  {
+    "id": "czas",
+    "concept": "time",
+    "text": "czas",
+    "gender": "m",
+    "en": "Time",
+    "ru": "Время",
+    "ipa": "/t͡ʂas/",
+    "soundEn": "chahs",
+    "soundRu": "час",
+    "context": "{{Nie mam czasu|нье мам ча́-су|у меня нет времени}}. Ловушка: «час» — {{godzina|го-джи́-на|час}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/czas.mp3",
+    "verified": false
+  },
+  {
+    "id": "od-razu",
+    "concept": "right-now",
+    "text": "od razu",
+    "en": "Right away",
+    "ru": "Сразу, сейчас же",
+    "ipa": "/ɔt ˈrazu/",
+    "soundEn": "oht RAH-zoo",
+    "soundRu": "от ра́-зу",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/od-razu.mp3",
+    "verified": false
+  },
+  {
+    "id": "niedlugo",
+    "concept": "soon",
+    "text": "niedługo",
+    "en": "Soon",
+    "ru": "Скоро",
+    "ipa": "/ɲɛˈdwuɡɔ/",
+    "soundEn": "nyeh-DWOO-goh",
+    "soundRu": "нье-ду̯у́-го",
+    "context": "Также {{wkrótce|фкру́т-цэ|вскоре}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/niedlugo.mp3",
+    "verified": false
+  },
+  {
+    "id": "codziennie",
+    "concept": "every-day",
+    "text": "codziennie",
+    "en": "Every day",
+    "ru": "Каждый день",
+    "ipa": "/t͡sɔˈd͡ʑɛnɲɛ/",
+    "soundEn": "tsoh-JEN-nyeh",
+    "soundRu": "цо-дже́н-нье",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/pl/words/codziennie.mp3",
+    "verified": false
+  },
+  {
+    "id": "pol",
+    "concept": "half",
+    "text": "pół",
+    "en": "Half",
+    "ru": "Половина, пол-",
+    "ipa": "/puw/",
+    "soundEn": "poow",
+    "soundRu": "пуу̯",
+    "context": "{{pół godziny|пуу̯ го-джи́-ны|полчаса}}, {{pół kilo|пуу̯ ки́-ло|полкило}}. Время: {{wpół do trzeciej|фпуу̯ до тшэ́-чей|половина третьего}}.",
+    "categories": [
+      "time-clock"
+    ],
+    "audio": "audio/pl/words/pol.mp3",
+    "verified": false
+  },
+  {
+    "id": "data",
+    "concept": "date-full-date-e-g-on-a-form",
+    "text": "data",
+    "gender": "f",
+    "en": "Date",
+    "ru": "Дата",
+    "ipa": "/ˈdata/",
+    "soundEn": "DAH-tah",
+    "soundRu": "да́-та",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/pl/words/data.mp3",
+    "verified": false
+  },
+  {
+    "id": "wiek",
+    "concept": "century",
+    "text": "wiek",
+    "gender": "m",
+    "en": "Century; age",
+    "ru": "Век; возраст",
+    "ipa": "/vjɛk/",
+    "soundEn": "vyek",
+    "soundRu": "вьек",
+    "context": "{{dwudziesty pierwszy wiek|дву-дже́с-ты пье́р-фшы вьек|двадцать первый век}}. В анкете — «возраст».",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/pl/words/wiek.mp3",
+    "verified": false
+  },
+  {
+    "id": "urodziny",
+    "concept": "birthday",
+    "text": "urodziny",
+    "en": "Birthday",
+    "ru": "День рождения",
+    "ipa": "/urɔˈd͡ʑinɨ/",
+    "soundEn": "oo-roh-JEE-nih",
+    "soundRu": "у-ро-джи́-ны",
+    "context": "Множественное число. {{Wszystkiego najlepszego z okazji urodzin!|фшыст-ке́-го най-леп-шэ́-го зо-ка́-зьи у-ро́-джин|с днём рождения!}}",
+    "categories": [
+      "time-dates"
+    ],
+    "audio": "audio/pl/words/urodziny.mp3",
+    "verified": false
+  },
+  {
+    "id": "swieto",
+    "concept": "holiday",
+    "text": "święto",
+    "gender": "n",
+    "en": "Holiday, feast day",
+    "ru": "Праздник",
+    "ipa": "/ˈɕfjɛntɔ/",
+    "soundEn": "SHFYEN-toh",
+    "soundRu": "сьфье́н-то",
+    "context": "{{Wesołych Świąt!|вэ-со́-у̯ых сьфьонт|весёлых праздников!}}",
+    "categories": [
+      "time-dates",
+      "culture"
+    ],
+    "audio": "audio/pl/words/swieto.mp3",
+    "verified": false
   }
 ]

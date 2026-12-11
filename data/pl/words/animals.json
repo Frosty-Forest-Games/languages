@@ -1,0 +1,462 @@
+[
+  {
+    "id": "zwierze",
+    "concept": "animal",
+    "text": "zwierzę",
+    "gender": "n",
+    "en": "Animal",
+    "ru": "Животное, зверь",
+    "ipa": "/ˈzvjɛʐɛ/",
+    "soundEn": "ZVYEH-zheh",
+    "soundRu": "звье́-жэ",
+    "context": "Множественное — {{zwierzęta|звье-жэ́н-та|животные}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/zwierze.mp3",
+    "verified": false
+  },
+  {
+    "id": "pies",
+    "concept": "dog",
+    "text": "pies",
+    "gender": "m",
+    "en": "Dog",
+    "ru": "Собака, пёс",
+    "ipa": "/pjɛs/",
+    "soundEn": "pyes",
+    "soundRu": "пьес",
+    "context": "Формы теряют {{ie|е}}: {{z psem|спсэм|с собакой}}. Табличка: {{Uwaga, zły pies!|у-ва́-га зу̯ы пьес|осторожно, злая собака!}}",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/pies.mp3",
+    "verified": false
+  },
+  {
+    "id": "szczeniak",
+    "concept": "puppy",
+    "text": "szczeniak",
+    "gender": "m",
+    "en": "Puppy",
+    "ru": "Щенок",
+    "ipa": "/ˈʂt͡ʂɛɲak/",
+    "soundEn": "SHCHEH-nyahk",
+    "soundRu": "шчэ́-няк",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/szczeniak.mp3",
+    "verified": false
+  },
+  {
+    "id": "kot",
+    "concept": "cat",
+    "text": "kot",
+    "gender": "m",
+    "en": "Cat",
+    "ru": "Кот, кошка",
+    "ipa": "/kɔt/",
+    "soundEn": "koht",
+    "soundRu": "кот",
+    "context": "Кошка — {{kotka|ко́т-ка|кошка}}, но обычно говорят просто {{kot|кот|кот}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/kot.mp3",
+    "verified": false
+  },
+  {
+    "id": "kotek",
+    "concept": "kitten",
+    "text": "kotek",
+    "gender": "m",
+    "en": "Kitten",
+    "ru": "Котёнок",
+    "ipa": "/ˈkɔtɛk/",
+    "soundEn": "KOH-tek",
+    "soundRu": "ко́-тэк",
+    "context": "Также ласково: «котик».",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/kotek.mp3",
+    "verified": false
+  },
+  {
+    "id": "ptak",
+    "concept": "bird",
+    "text": "ptak",
+    "gender": "m",
+    "en": "Bird",
+    "ru": "Птица",
+    "ipa": "/ptak/",
+    "soundEn": "ptahk",
+    "soundRu": "птак",
+    "context": "Мужской род.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/ptak.mp3",
+    "verified": false
+  },
+  {
+    "id": "kon",
+    "concept": "horse",
+    "text": "koń",
+    "gender": "m",
+    "en": "Horse",
+    "ru": "Лошадь, конь",
+    "ipa": "/kɔɲ/",
+    "soundEn": "kohn",
+    "soundRu": "конь",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/kon.mp3",
+    "verified": false
+  },
+  {
+    "id": "osiol",
+    "concept": "donkey",
+    "text": "osioł",
+    "gender": "m",
+    "en": "Donkey",
+    "ru": "Осёл",
+    "ipa": "/ˈɔɕɔw/",
+    "soundEn": "OH-shohw",
+    "soundRu": "о́-сьоу̯",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/osiol.mp3",
+    "verified": false
+  },
+  {
+    "id": "krowa",
+    "concept": "cow",
+    "text": "krowa",
+    "gender": "f",
+    "en": "Cow",
+    "ru": "Корова",
+    "ipa": "/ˈkrɔva/",
+    "soundEn": "KROH-vah",
+    "soundRu": "кро́-ва",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/krowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "owca",
+    "concept": "sheep",
+    "text": "owca",
+    "gender": "f",
+    "en": "Sheep",
+    "ru": "Овца",
+    "ipa": "/ˈɔft͡sa/",
+    "soundEn": "OHF-tsah",
+    "soundRu": "о́ф-ца",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/owca.mp3",
+    "verified": false
+  },
+  {
+    "id": "swinia",
+    "concept": "pig",
+    "text": "świnia",
+    "gender": "f",
+    "en": "Pig",
+    "ru": "Свинья",
+    "ipa": "/ˈɕfiɲa/",
+    "soundEn": "SHFEE-nyah",
+    "soundRu": "сьфи́-ня",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/swinia.mp3",
+    "verified": false
+  },
+  {
+    "id": "koza",
+    "concept": "goat",
+    "text": "koza",
+    "gender": "f",
+    "en": "Goat",
+    "ru": "Коза",
+    "ipa": "/ˈkɔza/",
+    "soundEn": "KOH-zah",
+    "soundRu": "ко́-за",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/koza.mp3",
+    "verified": false
+  },
+  {
+    "id": "kogut",
+    "concept": "rooster",
+    "text": "kogut",
+    "gender": "m",
+    "en": "Rooster",
+    "ru": "Петух",
+    "ipa": "/ˈkɔɡut/",
+    "soundEn": "KOH-goot",
+    "soundRu": "ко́-гут",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/kogut.mp3",
+    "verified": false
+  },
+  {
+    "id": "mysz",
+    "concept": "mouse",
+    "text": "mysz",
+    "gender": "f",
+    "en": "Mouse",
+    "ru": "Мышь",
+    "ipa": "/mɨʂ/",
+    "soundEn": "mish",
+    "soundRu": "мыш",
+    "context": "И компьютерная мышь тоже.",
+    "categories": [
+      "animals",
+      "tech"
+    ],
+    "audio": "audio/pl/words/mysz.mp3",
+    "verified": false
+  },
+  {
+    "id": "krolik",
+    "concept": "rabbit",
+    "text": "królik",
+    "gender": "m",
+    "en": "Rabbit",
+    "ru": "Кролик",
+    "ipa": "/ˈkrulik/",
+    "soundEn": "KROO-leek",
+    "soundRu": "кру́-лик",
+    "context": "Заяц — {{zając|за́-йонц|заяц}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/krolik.mp3",
+    "verified": false
+  },
+  {
+    "id": "niedzwiedz",
+    "concept": "bear",
+    "text": "niedźwiedź",
+    "gender": "m",
+    "en": "Bear",
+    "ru": "Медведь",
+    "ipa": "/ˈɲɛd͡ʑvjɛt͡ɕ/",
+    "soundEn": "NYEJ-vyech",
+    "soundRu": "нье́дж-вьечь",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/niedzwiedz.mp3",
+    "verified": false
+  },
+  {
+    "id": "wilk",
+    "concept": "wolf",
+    "text": "wilk",
+    "gender": "m",
+    "en": "Wolf",
+    "ru": "Волк",
+    "ipa": "/vilk/",
+    "soundEn": "veelk",
+    "soundRu": "вилк",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/wilk.mp3",
+    "verified": false
+  },
+  {
+    "id": "lis",
+    "concept": "fox",
+    "text": "lis",
+    "gender": "m",
+    "en": "Fox",
+    "ru": "Лиса",
+    "ipa": "/lis/",
+    "soundEn": "lees",
+    "soundRu": "лис",
+    "context": "Мужской род!",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/lis.mp3",
+    "verified": false
+  },
+  {
+    "id": "tygrys",
+    "concept": "tiger",
+    "text": "tygrys",
+    "gender": "m",
+    "en": "Tiger",
+    "ru": "Тигр",
+    "ipa": "/ˈtɨɡrɨs/",
+    "soundEn": "TIH-gris",
+    "soundRu": "ты́-грыс",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/tygrys.mp3",
+    "verified": false
+  },
+  {
+    "id": "lew",
+    "concept": "lion",
+    "text": "lew",
+    "gender": "m",
+    "en": "Lion",
+    "ru": "Лев",
+    "ipa": "/lɛf/",
+    "soundEn": "lef",
+    "soundRu": "леф",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/lew.mp3",
+    "verified": false
+  },
+  {
+    "id": "orzel",
+    "concept": "eagle",
+    "text": "orzeł",
+    "gender": "m",
+    "en": "Eagle",
+    "ru": "Орёл",
+    "ipa": "/ˈɔʐɛw/",
+    "soundEn": "OH-zhew",
+    "soundRu": "о́-жэу̯",
+    "context": "Белый орёл — герб Польши: {{Orzeł Biały|о́-жэу̯ бья́-у̯ы|Белый орёл}}.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/orzel.mp3",
+    "verified": false
+  },
+  {
+    "id": "waz",
+    "concept": "snake",
+    "text": "wąż",
+    "gender": "m",
+    "en": "Snake",
+    "ru": "Змея",
+    "ipa": "/vɔ̃ʂ/",
+    "soundEn": "vonsh",
+    "soundRu": "вонш",
+    "context": "Мужской род. Также «шланг».",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/waz.mp3",
+    "verified": false
+  },
+  {
+    "id": "pszczola",
+    "concept": "bee",
+    "text": "pszczoła",
+    "gender": "f",
+    "en": "Bee",
+    "ru": "Пчела",
+    "ipa": "/ˈpʂt͡ʂɔwa/",
+    "soundEn": "PSHCHOH-wah",
+    "soundRu": "пшчо́-у̯а",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/pszczola.mp3",
+    "verified": false
+  },
+  {
+    "id": "mucha",
+    "concept": "fly",
+    "text": "mucha",
+    "gender": "f",
+    "en": "Fly",
+    "ru": "Муха",
+    "ipa": "/ˈmuxa/",
+    "soundEn": "MOO-khah",
+    "soundRu": "му́-ха",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/mucha.mp3",
+    "verified": false
+  },
+  {
+    "id": "komar",
+    "concept": "mosquito",
+    "text": "komar",
+    "gender": "m",
+    "en": "Mosquito",
+    "ru": "Комар",
+    "ipa": "/ˈkɔmar/",
+    "soundEn": "KOH-mahr",
+    "soundRu": "ко́-мар",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/komar.mp3",
+    "verified": false
+  },
+  {
+    "id": "mrowka",
+    "concept": "ant",
+    "text": "mrówka",
+    "gender": "f",
+    "en": "Ant",
+    "ru": "Муравей",
+    "ipa": "/ˈmrufka/",
+    "soundEn": "MROOF-kah",
+    "soundRu": "мру́ф-ка",
+    "context": "Женский род.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/mrowka.mp3",
+    "verified": false
+  },
+  {
+    "id": "zubr",
+    "text": "żubr",
+    "gender": "m",
+    "en": "European bison",
+    "ru": "Зубр",
+    "ipa": "/ʐupr/",
+    "soundEn": "zhoopr",
+    "soundRu": "жупр",
+    "context": "Символ Польши: живёт в {{Puszcza Białowieska|пу́ш-ча бья-у̯о-вье́с-ка|Беловежская пуща}}. Так же называется пиво.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/zubr.mp3",
+    "verified": false
+  },
+  {
+    "id": "bocian",
+    "text": "bocian",
+    "gender": "m",
+    "en": "Stork",
+    "ru": "Аист",
+    "ipa": "/ˈbɔt͡ɕan/",
+    "soundEn": "BOH-chahn",
+    "soundRu": "бо́-чан",
+    "context": "Летом аисты гнездятся на столбах в деревнях; в Польше их очень много.",
+    "categories": [
+      "animals"
+    ],
+    "audio": "audio/pl/words/bocian.mp3",
+    "verified": false
+  }
+]

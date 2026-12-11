@@ -2135,5 +2135,46 @@
     },
     "audio": "audio/pl/words/chce-mi-sie-pic.mp3",
     "verified": false
+  },
+  {
+    "id": "prosze-poczekac",
+    "concept": "wait",
+    "text": "proszę poczekać",
+    "en": "Wait, please",
+    "ru": "Подождите, пожалуйста",
+    "ipa": "/ˈprɔʂɛ pɔˈt͡ʂɛkat͡ɕ/",
+    "soundEn": "PROH-sheh poh-CHEH-kahch",
+    "soundRu": "про́-шэ по-чэ́-качь",
+    "context": "Коротко: {{Chwileczkę|хфи-ле́ч-кэ|минуточку}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 30
+    },
+    "audio": "audio/pl/words/prosze-poczekac.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-mi-pomoc",
+    "concept": "help-me",
+    "text": "proszę mi pomóc",
+    "en": "Help me, please",
+    "ru": "Помогите мне, пожалуйста",
+    "ipa": "/ˈprɔʂɛ mi ˈpɔmut͡s/",
+    "soundEn": "PROH-sheh mee POH-moots",
+    "soundRu": "про́-шэ ми по́-муц",
+    "context": "В беде — {{Pomocy!|по-мо́-цы|помогите!}}",
+    "categories": [
+      "verbs",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 31
+    },
+    "audio": "audio/pl/words/prosze-mi-pomoc.mp3",
+    "verified": false
   }
 ]

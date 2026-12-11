@@ -1157,5 +1157,187 @@
     ],
     "audio": "audio/pl/words/sernik.mp3",
     "verified": false
+  },
+  {
+    "id": "brzoskwinia",
+    "concept": "peach",
+    "text": "brzoskwinia",
+    "gender": "f",
+    "en": "Peach",
+    "ru": "Персик",
+    "ipa": "/bʐɔsˈkfiɲa/",
+    "soundEn": "bzhohs-KFEE-nyah",
+    "soundRu": "бжос-кфи́-ня",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/brzoskwinia.mp3",
+    "verified": false
+  },
+  {
+    "id": "melon",
+    "concept": "melon",
+    "text": "melon",
+    "gender": "m",
+    "en": "Melon",
+    "ru": "Дыня",
+    "ipa": "/ˈmɛlɔn/",
+    "soundEn": "MEH-lohn",
+    "soundRu": "мэ́-лон",
+    "context": "Арбуз — {{arbuz|а́р-бус|арбуз}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/melon.mp3",
+    "verified": false
+  },
+  {
+    "id": "granat",
+    "concept": "pomegranate",
+    "text": "granat",
+    "gender": "m",
+    "en": "Pomegranate",
+    "ru": "Гранат",
+    "ipa": "/ˈɡranat/",
+    "soundEn": "GRAH-naht",
+    "soundRu": "гра́-нат",
+    "context": "Также «граната». От этого слова — {{granatowy|гра-на-то́-вы|тёмно-синий}}.",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/granat.mp3",
+    "verified": false
+  },
+  {
+    "id": "figa",
+    "concept": "fig",
+    "text": "figa",
+    "gender": "f",
+    "en": "Fig",
+    "ru": "Инжир",
+    "ipa": "/ˈfiɡa/",
+    "soundEn": "FEE-gah",
+    "soundRu": "фи́-га",
+    "categories": [
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/figa.mp3",
+    "verified": false
+  },
+  {
+    "id": "jagniecina",
+    "concept": "lamb",
+    "text": "jagnięcina",
+    "gender": "f",
+    "en": "Lamb (meat)",
+    "ru": "Баранина",
+    "ipa": "/jaɡɲɛɲˈt͡ɕina/",
+    "soundEn": "yahg-nyen-CHEE-nah",
+    "soundRu": "яг-ньен-чи́-на",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/jagniecina.mp3",
+    "verified": false
+  },
+  {
+    "id": "pstrag",
+    "concept": "trout",
+    "text": "pstrąg",
+    "gender": "m",
+    "en": "Trout",
+    "ru": "Форель",
+    "ipa": "/pstrɔŋk/",
+    "soundEn": "pstrohnk",
+    "soundRu": "пстронк",
+    "context": "Горная форель — блюдо Закопане.",
+    "categories": [
+      "food-meat-fish"
+    ],
+    "audio": "audio/pl/words/pstrag.mp3",
+    "verified": false
+  },
+  {
+    "id": "baklazan",
+    "concept": "eggplant",
+    "text": "bakłażan",
+    "gender": "m",
+    "en": "Aubergine",
+    "ru": "Баклажан",
+    "ipa": "/baˈkwaʐan/",
+    "soundEn": "bah-KWAH-zhahn",
+    "soundRu": "ба-ку̯а́-жан",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/baklazan.mp3",
+    "verified": false
+  },
+  {
+    "id": "kolendra",
+    "concept": "coriander",
+    "text": "kolendra",
+    "gender": "f",
+    "en": "Coriander",
+    "ru": "Кинза",
+    "ipa": "/kɔˈlɛndra/",
+    "soundEn": "koh-LEN-drah",
+    "soundRu": "ко-ле́н-дра",
+    "categories": [
+      "food-vegetables"
+    ],
+    "audio": "audio/pl/words/kolendra.mp3",
+    "verified": false
+  },
+  {
+    "id": "orzech-wloski",
+    "concept": "walnut",
+    "text": "orzech włoski",
+    "gender": "m",
+    "en": "Walnut",
+    "ru": "Грецкий орех",
+    "ipa": "/ˈɔʐɛx ˈvwɔski/",
+    "soundEn": "OH-zhekh VWOHS-kee",
+    "soundRu": "о́-жэх ву̯о́с-ки",
+    "context": "Дословно «итальянский орех». Орехи — {{orzechy|о-жэ́-хы|орехи}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/orzech-wloski.mp3",
+    "verified": false
+  },
+  {
+    "id": "woda-mineralna",
+    "concept": "mineral-water",
+    "text": "woda mineralna",
+    "gender": "f",
+    "en": "Mineral water",
+    "ru": "Минеральная вода",
+    "ipa": "/ˈvɔda minɛˈralna/",
+    "soundEn": "VOH-dah mee-neh-RAHL-nah",
+    "soundRu": "во́-да ми-нэ-ра́л-на",
+    "context": "Так называют любую бутилированную воду.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/woda-mineralna.mp3",
+    "verified": false
+  },
+  {
+    "id": "lemoniada",
+    "concept": "lemonade",
+    "text": "lemoniada",
+    "gender": "f",
+    "en": "Lemonade",
+    "ru": "Лимонад",
+    "ipa": "/lɛmɔˈɲada/",
+    "soundEn": "leh-moh-NYAH-dah",
+    "soundRu": "ле-мо-ня́-да",
+    "context": "В кафе — домашний лимонад из лимонов; газировка — {{napój gazowany|на́-пуй га-зо-ва́-ны|газированный напиток}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "audio": "audio/pl/words/lemoniada.mp3",
+    "verified": false
   }
 ]
