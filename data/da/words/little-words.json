@@ -1,6 +1,7 @@
 [
   {
     "id": "hvad",
+    "concept": "what",
     "text": "hvad",
     "en": "What",
     "ru": "Что",
@@ -20,6 +21,7 @@
   },
   {
     "id": "hvor",
+    "concept": "where",
     "text": "hvor",
     "en": "Where",
     "ru": "Где, куда",
@@ -40,6 +42,7 @@
   },
   {
     "id": "hvornar",
+    "concept": "when",
     "text": "hvornår",
     "en": "When",
     "ru": "Когда",
@@ -59,6 +62,7 @@
   },
   {
     "id": "hvordan",
+    "concept": "how",
     "text": "hvordan",
     "en": "How",
     "ru": "Как",
@@ -77,6 +81,7 @@
   },
   {
     "id": "hvor-meget",
+    "concept": "how-much",
     "text": "hvor meget",
     "en": "How much",
     "ru": "Сколько",
@@ -96,6 +101,7 @@
   },
   {
     "id": "hvem",
+    "concept": "who",
     "text": "hvem",
     "en": "Who",
     "ru": "Кто",
@@ -115,6 +121,7 @@
   },
   {
     "id": "hvorfor",
+    "concept": "why",
     "text": "hvorfor",
     "en": "Why",
     "ru": "Почему",
@@ -133,6 +140,7 @@
   },
   {
     "id": "hvilken",
+    "concept": "which",
     "text": "hvilken",
     "en": "Which",
     "ru": "Какой, который",
@@ -151,6 +159,7 @@
   },
   {
     "id": "det-her",
+    "concept": "this",
     "text": "det her",
     "en": "This (one)",
     "ru": "Вот это",
@@ -171,6 +180,7 @@
   },
   {
     "id": "det-der",
+    "concept": "that",
     "text": "det der",
     "en": "That (one)",
     "ru": "Вон то",
@@ -190,6 +200,7 @@
   },
   {
     "id": "det",
+    "concept": "it",
     "text": "det",
     "en": "It / That",
     "ru": "Это, оно",
@@ -209,6 +220,7 @@
   },
   {
     "id": "jeg",
+    "concept": "i",
     "text": "jeg",
     "en": "I",
     "ru": "Я",
@@ -228,6 +240,7 @@
   },
   {
     "id": "du",
+    "concept": "you",
     "text": "du",
     "en": "You",
     "ru": "Ты",
@@ -247,6 +260,7 @@
   },
   {
     "id": "han-hun",
+    "concept": "he",
     "text": "han / hun",
     "en": "He / She",
     "ru": "Он / Она",
@@ -268,6 +282,7 @@
   },
   {
     "id": "vi",
+    "concept": "we",
     "text": "vi",
     "en": "We",
     "ru": "Мы",
@@ -286,6 +301,7 @@
   },
   {
     "id": "de",
+    "concept": "they",
     "text": "de",
     "en": "They",
     "ru": "Они",
@@ -304,6 +320,7 @@
   },
   {
     "id": "og",
+    "concept": "and",
     "text": "og",
     "en": "And",
     "ru": "И",
@@ -323,6 +340,7 @@
   },
   {
     "id": "men",
+    "concept": "but",
     "text": "men",
     "en": "But",
     "ru": "Но",
@@ -341,6 +359,7 @@
   },
   {
     "id": "eller",
+    "concept": "or",
     "text": "eller",
     "en": "Or",
     "ru": "Или",
@@ -359,6 +378,7 @@
   },
   {
     "id": "ikke",
+    "concept": "not",
     "text": "ikke",
     "en": "Not",
     "ru": "Не",
@@ -378,6 +398,7 @@
   },
   {
     "id": "ogsa",
+    "concept": "also-too",
     "text": "også",
     "en": "Also, too",
     "ru": "Тоже, также",
@@ -397,6 +418,7 @@
   },
   {
     "id": "meget",
+    "concept": "much",
     "text": "meget",
     "en": "Very; much",
     "ru": "Очень; много",
@@ -415,6 +437,7 @@
   },
   {
     "id": "kun",
+    "concept": "only",
     "text": "kun",
     "en": "Only",
     "ru": "Только",

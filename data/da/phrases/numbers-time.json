@@ -1,6 +1,7 @@
 [
   {
     "id": "hvilken-dato",
+    "concept": "whats-the-date-today",
     "text": "Hvilken dato er det i dag?",
     "en": "What's the date today?",
     "ru": "Какое сегодня число?",
@@ -53,6 +54,7 @@
   },
   {
     "id": "hvornar-abner-i",
+    "concept": "when-do-you-open",
     "text": "Hvornår åbner I?",
     "en": "When do you open?",
     "ru": "Когда вы открываетесь?",
@@ -88,6 +90,7 @@
   },
   {
     "id": "hvor-laenge-har-i-abent",
+    "concept": "how-long-are-you-open",
     "text": "Hvor længe har I åbent?",
     "en": "How long are you open?",
     "ru": "До скольки вы работаете?",
@@ -134,6 +137,7 @@
   },
   {
     "id": "om-fem-minutter",
+    "concept": "in-five-minutes",
     "text": "Om fem minutter.",
     "en": "In five minutes.",
     "ru": "Через пять минут.",
@@ -168,6 +172,7 @@
   },
   {
     "id": "jeg-kommer-for-sent",
+    "concept": "ill-be-late",
     "text": "Jeg kommer for sent.",
     "en": "I'll be late.",
     "ru": "Я опоздаю.",
@@ -209,6 +214,7 @@
   },
   {
     "id": "jeg-har-ikke-tid",
+    "concept": "i-dont-have-time",
     "text": "Jeg har ikke tid.",
     "en": "I don't have time.",
     "ru": "У меня нет времени.",
@@ -249,6 +255,7 @@
   },
   {
     "id": "vi-ses-i-morgen",
+    "concept": "see-you-tomorrow",
     "text": "Vi ses i morgen.",
     "en": "See you tomorrow.",
     "ru": "До завтра.",
@@ -290,6 +297,7 @@
   },
   {
     "id": "hvad-koster-en-billet",
+    "concept": "how-much-is-a-ticket",
     "text": "Hvad koster en billet?",
     "en": "How much is a ticket?",
     "ru": "Сколько стоит билет?",
@@ -330,6 +338,7 @@
   },
   {
     "id": "to-billetter",
+    "concept": "two-tickets-please",
     "text": "To billetter, tak.",
     "en": "Two tickets, please.",
     "ru": "Два билета, пожалуйста.",
@@ -364,6 +373,7 @@
   },
   {
     "id": "et-bord-til-to",
+    "concept": "a-table-for-two-please",
     "text": "Et bord til to, tak.",
     "en": "A table for two, please.",
     "ru": "Столик на двоих, пожалуйста.",
@@ -410,6 +420,7 @@
   },
   {
     "id": "hvor-gammel-er-du",
+    "concept": "how-old-are-you",
     "text": "Hvor gammel er du?",
     "en": "How old are you?",
     "ru": "Сколько тебе лет?",
@@ -451,6 +462,7 @@
   },
   {
     "id": "jeg-er-tredive-ar",
+    "concept": "im-thirty",
     "text": "Jeg er tredive år.",
     "en": "I'm thirty.",
     "ru": "Мне тридцать лет.",
@@ -491,6 +503,7 @@
   },
   {
     "id": "klokken-er-halv-tre",
+    "concept": "its-half-past-two",
     "text": "Klokken er halv tre.",
     "en": "It's half past two.",
     "ru": "Половина третьего.",

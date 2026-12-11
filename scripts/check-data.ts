@@ -76,11 +76,13 @@ function diagramParts(lang: string, deck: string): Set<string> | null {
 
 let total = 0;
 let unverified = 0;
+/** 🔗 Sister languages: group → concept → language → where the card is. */
+const concepts = new Map<string, Map<string, Map<string, string>>>();
 
 for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSync(join(ROOT, d)).isDirectory())) {
   const config = JSON.parse(readFileSync(join(ROOT, lang, 'config.json'), 'utf8')) as {
     code: string; cardKind: string; sections: Section[]; variants?: { code: string }[];
-    voices?: Record<string, unknown>; regionVoices?: Record<string, unknown>;
+    voices?: Record<string, unknown>; regionVoices?: Record<string, unknown>; sisters?: string;
   };
   if (config.code !== lang) warn(`${lang}/config.json`, `code "${config.code}" doesn't match the folder name`);
   const variantCodes = new Set((config.variants ?? []).map((v) => v.code));
@@ -148,6 +150,20 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
           if (c.accent !== undefined && c.accent !== 1 && c.accent !== 2) warn(at, 'accent must be 1 or 2');
           if (c.stod !== undefined && c.stod !== true) warn(at, 'stod must be true (or left out)');
           if (c.stod && !String(c.soundRu ?? '').includes('ˀ')) warn(at, 'a word with stød shows ˀ in its readings');
+          if (c.concept !== undefined) {
+            const concept = String(c.concept);
+            if (!/^[a-z0-9][a-z0-9._-]*$/.test(concept)) warn(at, 'concept must be lowercase letters, digits, ".", "_" or "-"');
+            if (!config.sisters) warn(at, 'has a concept, but the config has no "sisters" group');
+            else if ('rule' in c || 'letter' in c) warn(at, 'only word and phrase cards can have a concept');
+            else {
+              const group = concepts.get(config.sisters) ?? new Map<string, Map<string, string>>();
+              concepts.set(config.sisters, group);
+              const langs = group.get(concept) ?? new Map<string, string>();
+              group.set(concept, langs);
+              if (langs.has(lang)) warn(at, `concept "${concept}" is already on ${langs.get(lang)} (one card per language)`);
+              else langs.set(lang, at);
+            }
+          }
           for (const e of ('letter' in c ? (c.examples as Record<string, unknown>[] | undefined) ?? [] : []))
             if (!e.soundRu) warn(at, `example "${e.text}" needs "soundRu" (how to read it)`);
           const ex = c.example as Record<string, unknown> | undefined;
@@ -289,6 +305,11 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
     }
   }
 }
+
+// A concept links cards across sister languages, so it needs a card in at least two of them.
+for (const group of concepts.values())
+  for (const [concept, langs] of group)
+    if (langs.size < 2) warn([...langs.values()][0], `concept "${concept}" has no card in any sister language`);
 
 if (problems.length) {
   console.log(`❌ ${problems.length} problem(s):\n`);

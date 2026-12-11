@@ -128,5 +128,5 @@ anden / anden.
 - **Prices** are said "X kronor och Y öre" ("en krona" for 1), shown as "12,50 kr" in Number practice.
 - **Voice test** (Sofie and Mattias): sju, sjuksköterska, tjugo, barn and "Anden flyger. Anden i
   flaskan." were all heard correctly by speech-to-text.
-- **🔗 Sister languages** is not built yet: it needs at least two of the three languages, so it comes
-  with Norwegian.
+- **🔗 Sister languages** came after Norwegian and Danish (Dec 2026): Swedish cards are linked to
+  theirs through `concept` (plan §13).

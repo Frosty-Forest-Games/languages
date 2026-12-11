@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { LANG_ORDER, configs, loadLanguage, mergeCategories, myLanguages } from './data';
 import { getDeck, getMenu, getPackDeck, learnFirstCards } from './decks';
+import { conceptIndex, sisterCodes, sisterWords } from './sisters';
 import { STARRED, createPack, deletePack, inAnyPack, nextPackName, removeFromPack, renamePack, resolveIds, toggleId, togglePackCard } from './packs';
 import type { LangCode } from './types';
 import { formsOf, glyphFor, letterForms } from './letters';
@@ -519,6 +520,35 @@ describe('number practice ranges', () => {
       const v = Number(c.en);
       expect(v >= 50 && v <= 99).toBe(true);
     }
+  });
+});
+
+describe('🔗 sister languages', () => {
+  it('links Swedish, Norwegian and Danish, in the given order, and no other language', () => {
+    expect(sisterCodes('no', configs, LANG_ORDER)).toEqual(['sv', 'da']);
+    expect(sisterCodes('da', configs, ['da', 'no', 'ka', 'sv'])).toEqual(['no', 'sv']);
+    expect(sisterCodes('ka', configs, LANG_ORDER)).toEqual([]);
+  });
+
+  it('shows the same word in the sister languages that are switched on', async () => {
+    const [sv, no, da] = await Promise.all([loadLanguage('sv'), loadLanguage('no'), loadLanguage('da')]);
+    const indexes = { sv: conceptIndex(sv.cards), no: conceptIndex(no.cards), da: conceptIndex(da.cards) };
+    const seven = no.byId.get('n7')!;
+    const both = sisterWords(seven, ['sv', 'da'], ['sv', 'no', 'da'], indexes);
+    expect(both.map((s) => `${s.lang}:${s.card.text}`)).toEqual(['sv:sju', 'da:syv']);
+    expect(sisterWords(seven, ['sv', 'da'], ['no', 'da'], indexes).map((s) => s.lang)).toEqual(['da']);
+    expect(sisterWords(seven, ['sv', 'da'], ['no'], indexes)).toEqual([]);
+    // A card without a counterpart has no row.
+    expect(sisterWords(no.byId.get('vinmonopolet')!, ['sv', 'da'], ['sv', 'no', 'da'], indexes)).toEqual([]);
+    // Phrases are linked too.
+    expect(sisterWords(da.byId.get('hvad-koster-det')!, ['sv', 'no'], ['sv', 'no', 'da'], indexes).map((s) => s.card.text)).toEqual(['Vad kostar det?', 'Hva koster det?']);
+  });
+
+  it('links most Learn First words and phrases in all three languages', async () => {
+    const [sv, no, da] = await Promise.all([loadLanguage('sv'), loadLanguage('no'), loadLanguage('da')]);
+    const ix = [sv, no, da].map((d) => conceptIndex(d.cards));
+    const inAll = [...ix[0].keys()].filter((k) => ix[1].has(k) && ix[2].has(k));
+    expect(inAll.length).toBeGreaterThan(200);
   });
 });
 

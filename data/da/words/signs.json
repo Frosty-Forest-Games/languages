@@ -1,6 +1,7 @@
 [
   {
     "id": "indgang",
+    "concept": "entrance",
     "text": "indgang",
     "en": "Entrance",
     "ru": "Вход",
@@ -41,6 +42,7 @@
   },
   {
     "id": "udgang",
+    "concept": "exit",
     "text": "udgang",
     "en": "Exit",
     "ru": "Выход",
@@ -80,6 +82,7 @@
   },
   {
     "id": "nodudgang",
+    "concept": "emergency-exit",
     "text": "nødudgang",
     "en": "Emergency exit",
     "ru": "Аварийный выход",
@@ -101,6 +104,7 @@
   },
   {
     "id": "aben",
+    "concept": "open",
     "text": "åben",
     "en": "Open",
     "ru": "Открыто",
@@ -121,6 +125,7 @@
   },
   {
     "id": "lukket",
+    "concept": "closed",
     "text": "lukket",
     "en": "Closed",
     "ru": "Закрыто",
@@ -141,6 +146,7 @@
   },
   {
     "id": "skub",
+    "concept": "push",
     "text": "skub",
     "en": "Push",
     "ru": "От себя (толкать)",
@@ -159,6 +165,7 @@
   },
   {
     "id": "traek",
+    "concept": "pull",
     "text": "træk",
     "en": "Pull",
     "ru": "На себя (тянуть)",
@@ -177,6 +184,7 @@
   },
   {
     "id": "toilet",
+    "concept": "toilet",
     "text": "toilet",
     "en": "Toilet",
     "ru": "Туалет",
@@ -216,6 +224,7 @@
   },
   {
     "id": "herrer",
+    "concept": "mens",
     "text": "herrer",
     "en": "Men's (toilet)",
     "ru": "Мужской (туалет)",
@@ -234,6 +243,7 @@
   },
   {
     "id": "damer",
+    "concept": "womens",
     "text": "damer",
     "en": "Women's (toilet)",
     "ru": "Женский (туалет)",
@@ -253,6 +263,7 @@
   },
   {
     "id": "apotek",
+    "concept": "pharmacy",
     "text": "apotek",
     "en": "Pharmacy",
     "ru": "Аптека",
@@ -293,6 +304,7 @@
   },
   {
     "id": "kasse",
+    "concept": "cash-desk-checkout",
     "text": "kasse",
     "en": "Cash desk, checkout",
     "ru": "Касса",
@@ -331,6 +343,7 @@
   },
   {
     "id": "station",
+    "concept": "station",
     "text": "station",
     "en": "Station",
     "ru": "Станция, вокзал",
@@ -372,6 +385,7 @@
   },
   {
     "id": "spor",
+    "concept": "track-platform",
     "text": "spor",
     "en": "Track, platform",
     "ru": "Путь (на вокзале)",
@@ -412,6 +426,7 @@
   },
   {
     "id": "stoppested",
+    "concept": "bus-stop",
     "text": "stoppested",
     "en": "Bus stop",
     "ru": "Остановка",
@@ -451,6 +466,7 @@
   },
   {
     "id": "forbudt",
+    "concept": "prohibited",
     "text": "forbudt",
     "en": "Prohibited",
     "ru": "Запрещено",
@@ -489,6 +505,7 @@
   },
   {
     "id": "rygning-forbudt",
+    "concept": "no-smoking",
     "text": "rygning forbudt",
     "en": "No smoking",
     "ru": "Курить запрещено",
@@ -567,6 +584,7 @@
   },
   {
     "id": "udsalg",
+    "concept": "sale",
     "text": "udsalg",
     "en": "Sale",
     "ru": "Распродажа",

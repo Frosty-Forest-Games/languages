@@ -11,7 +11,7 @@ import '@fontsource/handjet/armenian-500.css';
 import './styles.css';
 
 import type { LangCode } from './types';
-import { configs, loadLanguage, myLanguages } from './data';
+import { configs, loadLanguage, loadSisters, myLanguages } from './data';
 import { getGeneral, getLastRoute, setLastRoute } from './storage';
 import { makeCtx, parseHash, sectionHash, type Ctx, type Route } from './ui/app';
 import { archiveScreen } from './ui/archive';
@@ -147,7 +147,7 @@ async function render(): Promise<void> {
   }
 
   if (!app.childElementCount) app.replaceChildren(h('div', { class: 'loading' }, 'Loading…'));
-  const data = await loadLanguage(route.lang);
+  const [data] = await Promise.all([loadLanguage(route.lang), loadSisters(route.lang)]);
   if (token !== renderToken) return; // a newer navigation started meanwhile
 
   const ctx = makeCtx(data, route, go, () => void render());

@@ -1,6 +1,7 @@
 [
   {
     "id": "jeg-vil-gerne-have",
+    "concept": "id-like",
     "text": "jeg vil gerne have",
     "en": "I'd like",
     "ru": "Я бы хотел(а)",
@@ -23,6 +24,7 @@
   },
   {
     "id": "kan-jeg-fa",
+    "concept": "can-i-have",
     "text": "kan jeg få …?",
     "en": "Can I have …?",
     "ru": "Можно мне…?",
@@ -46,6 +48,7 @@
   },
   {
     "id": "jeg-har",
+    "concept": "i-have",
     "text": "jeg har",
     "en": "I have",
     "ru": "У меня есть",
@@ -66,6 +69,7 @@
   },
   {
     "id": "jeg-har-brug-for",
+    "concept": "i-need",
     "text": "jeg har brug for",
     "en": "I need",
     "ru": "Мне нужно",
@@ -86,6 +90,7 @@
   },
   {
     "id": "jeg-forstar",
+    "concept": "i-understand",
     "text": "jeg forstår",
     "en": "I understand",
     "ru": "Я понимаю",
@@ -105,6 +110,7 @@
   },
   {
     "id": "jeg-forstar-ikke",
+    "concept": "i-dont-understand",
     "text": "jeg forstår ikke",
     "en": "I don't understand",
     "ru": "Я не понимаю",
@@ -124,6 +130,7 @@
   },
   {
     "id": "tale",
+    "concept": "to-speak",
     "text": "tale",
     "en": "To speak",
     "ru": "Говорить",
@@ -142,6 +149,7 @@
   },
   {
     "id": "betale",
+    "concept": "to-pay",
     "text": "betale",
     "en": "To pay",
     "ru": "Платить",
@@ -162,6 +170,7 @@
   },
   {
     "id": "kan",
+    "concept": "can",
     "text": "kan",
     "en": "Can",
     "ru": "Могу, можно",
@@ -180,6 +189,7 @@
   },
   {
     "id": "jeg-ved",
+    "concept": "i-know",
     "text": "jeg ved",
     "en": "I know",
     "ru": "Я знаю",
@@ -199,6 +209,7 @@
   },
   {
     "id": "hjaelp",
+    "concept": "help",
     "text": "hjælp!",
     "en": "Help!",
     "ru": "Помогите!",
@@ -219,6 +230,7 @@
   },
   {
     "id": "vand",
+    "concept": "water",
     "text": "vand",
     "en": "Water",
     "ru": "Вода",
@@ -253,6 +265,7 @@
   },
   {
     "id": "penge",
+    "concept": "money",
     "text": "penge",
     "en": "Money",
     "ru": "Деньги",
@@ -271,6 +284,7 @@
   },
   {
     "id": "kort",
+    "concept": "card",
     "text": "kort",
     "en": "Card",
     "ru": "Карта (банковская)",
@@ -310,6 +324,7 @@
   },
   {
     "id": "kontanter",
+    "concept": "cash",
     "text": "kontanter",
     "en": "Cash",
     "ru": "Наличные",
@@ -330,6 +345,7 @@
   },
   {
     "id": "regningen",
+    "concept": "the-bill",
     "text": "regningen",
     "en": "The bill",
     "ru": "Счёт",
@@ -349,6 +365,7 @@
   },
   {
     "id": "billet",
+    "concept": "ticket",
     "text": "billet",
     "en": "Ticket",
     "ru": "Билет",
@@ -367,6 +384,7 @@
   },
   {
     "id": "mad",
+    "concept": "food",
     "text": "mad",
     "en": "Food",
     "ru": "Еда",
@@ -386,6 +404,7 @@
   },
   {
     "id": "laege",
+    "concept": "doctor",
     "text": "læge",
     "en": "Doctor",
     "ru": "Врач",
@@ -405,6 +424,7 @@
   },
   {
     "id": "politi",
+    "concept": "police",
     "text": "politi",
     "en": "Police",
     "ru": "Полиция",
@@ -424,6 +444,7 @@
   },
   {
     "id": "nogle",
+    "concept": "key",
     "text": "nøgle",
     "en": "Key",
     "ru": "Ключ",

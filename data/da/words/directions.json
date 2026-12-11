@@ -1,6 +1,7 @@
 [
   {
     "id": "venstre",
+    "concept": "left",
     "text": "venstre",
     "en": "Left",
     "ru": "Налево, левый",
@@ -19,6 +20,7 @@
   },
   {
     "id": "hojre",
+    "concept": "right",
     "text": "højre",
     "en": "Right",
     "ru": "Направо, правый",
@@ -37,6 +39,7 @@
   },
   {
     "id": "ligeud",
+    "concept": "straight-ahead",
     "text": "ligeud",
     "en": "Straight ahead",
     "ru": "Прямо",
@@ -57,6 +60,7 @@
   },
   {
     "id": "tilbage",
+    "concept": "back",
     "text": "tilbage",
     "en": "Back",
     "ru": "Назад",
@@ -76,6 +80,7 @@
   },
   {
     "id": "her",
+    "concept": "here",
     "text": "her",
     "en": "Here",
     "ru": "Здесь",
@@ -97,6 +102,7 @@
   },
   {
     "id": "der",
+    "concept": "there",
     "text": "der",
     "en": "There",
     "ru": "Там",
@@ -117,6 +123,7 @@
   },
   {
     "id": "op",
+    "concept": "up",
     "text": "op",
     "en": "Up",
     "ru": "Вверх",
@@ -135,6 +142,7 @@
   },
   {
     "id": "ned",
+    "concept": "down",
     "text": "ned",
     "en": "Down",
     "ru": "Вниз",
@@ -154,6 +162,7 @@
   },
   {
     "id": "taet-pa",
+    "concept": "near-close-by",
     "text": "tæt på",
     "en": "Near, close by",
     "ru": "Близко, рядом",
@@ -173,6 +182,7 @@
   },
   {
     "id": "langt-vaek",
+    "concept": "far",
     "text": "langt væk",
     "en": "Far away",
     "ru": "Далеко",
@@ -192,6 +202,7 @@
   },
   {
     "id": "gade",
+    "concept": "street",
     "text": "gade",
     "en": "Street",
     "ru": "Улица",
@@ -231,6 +242,7 @@
   },
   {
     "id": "hjorne",
+    "concept": "corner",
     "text": "hjørne",
     "en": "Corner",
     "ru": "Угол",

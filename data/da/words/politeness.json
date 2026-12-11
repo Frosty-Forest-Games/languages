@@ -1,6 +1,7 @@
 [
   {
     "id": "hej",
+    "concept": "hi",
     "text": "hej",
     "en": "Hi / Hello",
     "ru": "Привет / Здравствуйте",
@@ -20,6 +21,7 @@
   },
   {
     "id": "hej-hej",
+    "concept": "bye",
     "text": "hej hej",
     "en": "Bye! (casual)",
     "ru": "Пока!",
@@ -79,6 +81,7 @@
   },
   {
     "id": "godmorgen",
+    "concept": "good-morning",
     "text": "godmorgen",
     "en": "Good morning",
     "ru": "Доброе утро",
@@ -118,6 +121,7 @@
   },
   {
     "id": "godnat",
+    "concept": "good-night",
     "text": "godnat",
     "en": "Good night",
     "ru": "Спокойной ночи",
@@ -136,6 +140,7 @@
   },
   {
     "id": "tak",
+    "concept": "thank-you",
     "text": "tak",
     "en": "Thank you",
     "ru": "Спасибо",
@@ -173,6 +178,7 @@
   },
   {
     "id": "tusind-tak",
+    "concept": "thank-you-very-much",
     "text": "tusind tak",
     "en": "Thank you very much",
     "ru": "Огромное спасибо",
@@ -212,6 +218,7 @@
   },
   {
     "id": "ja",
+    "concept": "yes",
     "text": "ja",
     "en": "Yes",
     "ru": "Да",
@@ -230,6 +237,7 @@
   },
   {
     "id": "nej",
+    "concept": "no",
     "text": "nej",
     "en": "No",
     "ru": "Нет",
@@ -248,6 +256,7 @@
   },
   {
     "id": "jo",
+    "concept": "yes-to-a-negative-question",
     "text": "jo",
     "en": "Yes (to a negative question)",
     "ru": "Да (в ответ на вопрос с «не»)",
@@ -269,6 +278,7 @@
   },
   {
     "id": "okay",
+    "concept": "ok",
     "text": "okay",
     "en": "OK",
     "ru": "Хорошо / Ладно",
@@ -287,6 +297,7 @@
   },
   {
     "id": "undskyld",
+    "concept": "excuse-me",
     "text": "undskyld",
     "en": "Excuse me / Sorry",
     "ru": "Извините / Простите",
@@ -326,6 +337,7 @@
   },
   {
     "id": "vaersgo",
+    "concept": "here-you-are",
     "text": "værsgo",
     "en": "Here you are / Help yourself",
     "ru": "Пожалуйста (вот, берите)",
@@ -345,6 +357,7 @@
   },
   {
     "id": "tak-for-mad",
+    "concept": "thanks-for-the-meal",
     "text": "tak for mad",
     "en": "Thanks for the meal",
     "ru": "Спасибо за еду",
@@ -364,6 +377,7 @@
   },
   {
     "id": "tak-for-sidst",
+    "concept": "thanks-for-last-time",
     "text": "tak for sidst",
     "en": "Thanks for last time",
     "ru": "Спасибо за прошлую встречу",
@@ -383,6 +397,7 @@
   },
   {
     "id": "velkommen",
+    "concept": "welcome",
     "text": "velkommen",
     "en": "Welcome",
     "ru": "Добро пожаловать",

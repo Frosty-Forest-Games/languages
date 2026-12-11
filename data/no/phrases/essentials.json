@@ -1,6 +1,7 @@
 [
   {
     "id": "hva-koster-det",
+    "concept": "how-much-is-it",
     "text": "Hva koster det?",
     "en": "How much is it?",
     "ru": "Сколько это стоит?",
@@ -39,6 +40,7 @@
   },
   {
     "id": "jeg-forstar-ikke-ph",
+    "concept": "i-dont-understand-phrase",
     "text": "Jeg forstår ikke.",
     "en": "I don't understand.",
     "ru": "Я не понимаю.",
@@ -77,6 +79,7 @@
   },
   {
     "id": "kan-jeg-fa-regningen",
+    "concept": "can-i-have-the-bill",
     "text": "Kan jeg få regningen?",
     "en": "Can I have the bill?",
     "ru": "Можно счёт?",
@@ -122,6 +125,7 @@
   },
   {
     "id": "hvor-er",
+    "concept": "where-is",
     "text": "Hvor er …?",
     "en": "Where is …?",
     "ru": "Где …?",
@@ -154,6 +158,7 @@
   },
   {
     "id": "hvor-er-toalettet",
+    "concept": "where-is-the-toilet",
     "text": "Hvor er toalettet?",
     "en": "Where is the toilet?",
     "ru": "Где туалет?",
@@ -192,6 +197,7 @@
   },
   {
     "id": "snakker-du-engelsk",
+    "concept": "do-you-speak-english",
     "text": "Snakker du engelsk?",
     "en": "Do you speak English?",
     "ru": "Вы говорите по-английски?",
@@ -231,6 +237,7 @@
   },
   {
     "id": "snakker-du-russisk",
+    "concept": "do-you-speak-russian",
     "text": "Snakker du russisk?",
     "en": "Do you speak Russian?",
     "ru": "Вы говорите по-русски?",
@@ -269,6 +276,7 @@
   },
   {
     "id": "saktere-takk",
+    "concept": "speak-slower",
     "text": "Saktere, takk.",
     "en": "Slower, please.",
     "ru": "Помедленнее, пожалуйста.",
@@ -302,6 +310,7 @@
   },
   {
     "id": "kan-du-gjenta",
+    "concept": "can-you-repeat-that",
     "text": "Kan du gjenta?",
     "en": "Can you repeat that?",
     "ru": "Можете повторить?",
@@ -340,6 +349,7 @@
   },
   {
     "id": "betale-med-kort",
+    "concept": "can-i-pay-by-card",
     "text": "Kan jeg betale med kort?",
     "en": "Can I pay by card?",
     "ru": "Можно заплатить картой?",
@@ -391,6 +401,7 @@
   },
   {
     "id": "snakker-ikke-norsk",
+    "concept": "i-dont-speak-the-language",
     "text": "Jeg snakker ikke norsk.",
     "en": "I don't speak Norwegian.",
     "ru": "Я не говорю по-норвежски.",
@@ -435,6 +446,7 @@
   },
   {
     "id": "snakker-litt-norsk",
+    "concept": "i-speak-a-little",
     "text": "Jeg snakker litt norsk.",
     "en": "I speak a little Norwegian.",
     "ru": "Я немного говорю по-норвежски.",
@@ -479,6 +491,7 @@
   },
   {
     "id": "bra-takk",
+    "concept": "fine-thanks",
     "text": "Bra, takk.",
     "en": "Fine, thanks.",
     "ru": "Хорошо, спасибо.",
@@ -512,6 +525,7 @@
   },
   {
     "id": "hva-heter-du",
+    "concept": "whats-your-name",
     "text": "Hva heter du?",
     "en": "What's your name?",
     "ru": "Как тебя зовут?",
@@ -550,6 +564,7 @@
   },
   {
     "id": "jeg-heter",
+    "concept": "my-name-is",
     "text": "Jeg heter …",
     "en": "My name is …",
     "ru": "Меня зовут …",
@@ -582,6 +597,7 @@
   },
   {
     "id": "hvor-kommer-du-fra",
+    "concept": "where-are-you-from",
     "text": "Hvor kommer du fra?",
     "en": "Where are you from?",
     "ru": "Откуда ты?",
@@ -626,6 +642,7 @@
   },
   {
     "id": "fra-russland",
+    "concept": "im-from-russia",
     "text": "Jeg kommer fra Russland.",
     "en": "I'm from Russia.",
     "ru": "Я из России.",
@@ -670,6 +687,7 @@
   },
   {
     "id": "kan-jeg-fa-menyen",
+    "concept": "can-i-have-the-menu",
     "text": "Kan jeg få menyen?",
     "en": "Can I have the menu?",
     "ru": "Можно меню?",
@@ -714,6 +732,7 @@
   },
   {
     "id": "en-kaffe-takk",
+    "concept": "a-coffee-please",
     "text": "En kaffe, takk.",
     "en": "A coffee, please.",
     "ru": "Кофе, пожалуйста.",
@@ -753,6 +772,7 @@
   },
   {
     "id": "et-glass-vann",
+    "concept": "a-glass-of-water-please",
     "text": "Et glass vann, takk.",
     "en": "A glass of water, please.",
     "ru": "Стакан воды, пожалуйста.",
@@ -798,6 +818,7 @@
   },
   {
     "id": "det-var-godt",
+    "concept": "it-tasted-good",
     "text": "Det var godt!",
     "en": "That was good!",
     "ru": "Было вкусно!",
@@ -837,6 +858,7 @@
   },
   {
     "id": "nei-takk",
+    "concept": "no-thank-you",
     "text": "Nei takk.",
     "en": "No, thank you.",
     "ru": "Нет, спасибо.",
@@ -869,6 +891,7 @@
   },
   {
     "id": "et-oyeblikk",
+    "concept": "just-a-moment",
     "text": "Et øyeblikk.",
     "en": "Just a moment.",
     "ru": "Одну минуту.",
@@ -901,6 +924,7 @@
   },
   {
     "id": "denne-takk",
+    "concept": "this-one-please",
     "text": "Denne, takk.",
     "en": "This one, please.",
     "ru": "Вот этот, пожалуйста.",
@@ -933,6 +957,7 @@
   },
   {
     "id": "hva-er-dette",
+    "concept": "what-is-this",
     "text": "Hva er dette?",
     "en": "What is this?",
     "ru": "Что это?",
@@ -971,6 +996,7 @@
   },
   {
     "id": "jeg-vet-ikke",
+    "concept": "i-dont-know",
     "text": "Jeg vet ikke.",
     "en": "I don't know.",
     "ru": "Я не знаю.",
@@ -1009,6 +1035,7 @@
   },
   {
     "id": "ingen-fare",
+    "concept": "no-problem",
     "text": "Ingen fare.",
     "en": "No problem.",
     "ru": "Ничего страшного.",
@@ -1042,6 +1069,7 @@
   },
   {
     "id": "hvordan-kommer-jeg-til-sentrum",
+    "concept": "how-do-i-get-to-the-centre",
     "text": "Hvordan kommer jeg til sentrum?",
     "en": "How do I get to the centre?",
     "ru": "Как пройти в центр?",
@@ -1092,6 +1120,7 @@
   },
   {
     "id": "er-det-langt",
+    "concept": "is-it-far",
     "text": "Er det langt?",
     "en": "Is it far?",
     "ru": "Это далеко?",
@@ -1130,6 +1159,7 @@
   },
   {
     "id": "kan-du-stoppe-her",
+    "concept": "can-you-stop-here",
     "text": "Kan du stoppe her?",
     "en": "Can you stop here?",
     "ru": "Можете остановить здесь?",
@@ -1174,6 +1204,7 @@
   },
   {
     "id": "kan-du-hjelpe-meg",
+    "concept": "can-you-help-me",
     "text": "Kan du hjelpe meg?",
     "en": "Can you help me?",
     "ru": "Можете мне помочь?",
@@ -1218,6 +1249,7 @@
   },
   {
     "id": "hjelp-ph",
+    "concept": "help-phrase",
     "text": "Hjelp!",
     "en": "Help!",
     "ru": "Помогите!",
@@ -1244,6 +1276,7 @@
   },
   {
     "id": "ring-en-ambulanse",
+    "concept": "call-an-ambulance",
     "text": "Ring en ambulanse!",
     "en": "Call an ambulance!",
     "ru": "Вызовите скорую!",
@@ -1283,6 +1316,7 @@
   },
   {
     "id": "ring-politiet",
+    "concept": "call-the-police",
     "text": "Ring politiet!",
     "en": "Call the police!",
     "ru": "Вызовите полицию!",
@@ -1315,6 +1349,7 @@
   },
   {
     "id": "jeg-har-gatt-meg-vill",
+    "concept": "im-lost",
     "text": "Jeg har gått meg vill.",
     "en": "I'm lost.",
     "ru": "Я заблудился.",
@@ -1366,6 +1401,7 @@
   },
   {
     "id": "jeg-foler-meg-darlig",
+    "concept": "i-dont-feel-well",
     "text": "Jeg føler meg dårlig.",
     "en": "I don't feel well.",
     "ru": "Мне плохо.",
@@ -1410,6 +1446,7 @@
   },
   {
     "id": "hva-er-klokka",
+    "concept": "what-time-is-it",
     "text": "Hva er klokka?",
     "en": "What time is it?",
     "ru": "Который час?",

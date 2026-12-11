@@ -1,6 +1,7 @@
 [
   {
     "id": "i-dag",
+    "concept": "today",
     "text": "i dag",
     "en": "Today",
     "ru": "Сегодня",
@@ -17,6 +18,7 @@
   },
   {
     "id": "i-morgen",
+    "concept": "tomorrow",
     "text": "i morgen",
     "en": "Tomorrow",
     "ru": "Завтра",
@@ -32,6 +34,7 @@
   },
   {
     "id": "i-gar",
+    "concept": "yesterday",
     "text": "i går",
     "en": "Yesterday",
     "ru": "Вчера",
@@ -47,6 +50,7 @@
   },
   {
     "id": "nu",
+    "concept": "now",
     "text": "nu",
     "en": "Now",
     "ru": "Сейчас",
@@ -61,6 +65,7 @@
   },
   {
     "id": "senere",
+    "concept": "later",
     "text": "senere",
     "en": "Later",
     "ru": "Позже",
@@ -75,6 +80,7 @@
   },
   {
     "id": "snart",
+    "concept": "soon",
     "text": "snart",
     "en": "Soon",
     "ru": "Скоро",
@@ -90,6 +96,7 @@
   },
   {
     "id": "tidligt",
+    "concept": "early",
     "text": "tidligt",
     "en": "Early",
     "ru": "Рано",
@@ -105,6 +112,7 @@
   },
   {
     "id": "sent",
+    "concept": "late",
     "text": "sent",
     "en": "Late",
     "ru": "Поздно",
@@ -120,6 +128,7 @@
   },
   {
     "id": "allerede",
+    "concept": "already",
     "text": "allerede",
     "en": "Already",
     "ru": "Уже",
@@ -134,6 +143,7 @@
   },
   {
     "id": "stadig",
+    "concept": "still",
     "text": "stadig",
     "en": "Still",
     "ru": "Всё ещё",
@@ -149,6 +159,7 @@
   },
   {
     "id": "altid",
+    "concept": "always",
     "text": "altid",
     "en": "Always",
     "ru": "Всегда",
@@ -164,6 +175,7 @@
   },
   {
     "id": "aldrig",
+    "concept": "never",
     "text": "aldrig",
     "en": "Never",
     "ru": "Никогда",
@@ -178,6 +190,7 @@
   },
   {
     "id": "ofte",
+    "concept": "often",
     "text": "ofte",
     "en": "Often",
     "ru": "Часто",
@@ -192,6 +205,7 @@
   },
   {
     "id": "nogle-gange",
+    "concept": "sometimes",
     "text": "nogle gange",
     "en": "Sometimes",
     "ru": "Иногда",
@@ -207,6 +221,7 @@
   },
   {
     "id": "morgen",
+    "concept": "morning",
     "text": "morgen",
     "en": "Morning",
     "ru": "Утро",
@@ -221,6 +236,7 @@
   },
   {
     "id": "eftermiddag",
+    "concept": "afternoon",
     "text": "eftermiddag",
     "en": "Afternoon",
     "ru": "День, после обеда",
@@ -236,6 +252,7 @@
   },
   {
     "id": "aften",
+    "concept": "evening",
     "text": "aften",
     "en": "Evening",
     "ru": "Вечер",
@@ -250,6 +267,7 @@
   },
   {
     "id": "nat",
+    "concept": "night",
     "text": "nat",
     "en": "Night",
     "ru": "Ночь",
@@ -264,6 +282,7 @@
   },
   {
     "id": "dag",
+    "concept": "day",
     "text": "dag",
     "en": "Day",
     "ru": "День",
@@ -279,6 +298,7 @@
   },
   {
     "id": "uge",
+    "concept": "week",
     "text": "uge",
     "en": "Week",
     "ru": "Неделя",
@@ -294,6 +314,7 @@
   },
   {
     "id": "maned",
+    "concept": "month",
     "text": "måned",
     "en": "Month",
     "ru": "Месяц",
@@ -308,6 +329,7 @@
   },
   {
     "id": "ar",
+    "concept": "year",
     "text": "år",
     "en": "Year",
     "ru": "Год",
@@ -323,6 +345,7 @@
   },
   {
     "id": "time",
+    "concept": "hour",
     "text": "time",
     "en": "Hour",
     "ru": "Час",
@@ -338,6 +361,7 @@
   },
   {
     "id": "minut",
+    "concept": "minute",
     "text": "minut",
     "en": "Minute",
     "ru": "Минута",
@@ -352,6 +376,7 @@
   },
   {
     "id": "kvarter",
+    "concept": "a-quarter-of-an-hour",
     "text": "kvarter",
     "en": "A quarter of an hour",
     "ru": "Четверть часа",

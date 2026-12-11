@@ -97,6 +97,11 @@ export interface LangConfig {
    * The Quiz button is greyed out and the Quiz shortcuts are hidden.
    */
   quiz?: boolean;
+  /**
+   * 🔗 Sister languages (§13): languages with the same group ("scandinavian") show each other's word
+   * on cards that share a `concept`.
+   */
+  sisters?: string;
 }
 
 // ---------- Cards (data/<lang>/<section>/*.json, each file is an array of cards) ----------
@@ -130,6 +135,11 @@ export interface WordFields {
   accent?: 1 | 2;
   /** Danish stød (a short catch in the throat) that tells words apart; marked ˀ in the readings. */
   stod?: boolean;
+  /**
+   * 🔗 Sister languages: the same id on the cards that mean the same thing in sister languages
+   * ("house" on Swedish hus, Norwegian hus and Danish hus). At most one card per language.
+   */
+  concept?: string;
 }
 
 interface CardCommon {

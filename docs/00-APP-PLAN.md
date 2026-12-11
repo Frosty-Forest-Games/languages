@@ -466,9 +466,11 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   forms, phrases), Numbers (the Nordic number builder; Danish has an extra "50–99 practice" deck),
   Time, audio (Pernille and Finn; Christel and Jeppe). Details: `10-norwegian.md` and
   `11-danish.md` (Decisions made while building).
+- [x] **🔗 Sister languages (§13)** for Swedish, Norwegian and Danish: 252 shared concepts, the 🔗 row
+  with audio on word and phrase cards, check-data rules, a checklist step (§15 step 8).
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
-  🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian and 🇩🇰 Danish (done), then 🔗 Sister languages (§13), then
+  🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
   🇹🇷 Turkish, 🇩🇪 German, 🇵🇹 Portuguese, 🇳🇱 Dutch.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
@@ -609,6 +611,27 @@ These three languages are closely related, and a learner of one benefits from se
 - Later, with the Quiz add-ons (§10): a "Scandinavian comparison" quiz type.
 - The same mechanism can link Spanish and Portuguese (and others) later.
 
+**Built (Dec 2026):**
+- **Groups:** a language's config says `"sisters": "scandinavian"`; languages with the same group are
+  sisters. A new group (e.g. `"iberian"` for Spanish and Portuguese) needs only this and the concepts.
+- **Concepts:** a word or phrase card has `"concept": "<id>"` (same id format as card ids). At most
+  one card per language has a concept, and every concept is on cards in at least two languages of
+  the group: check-data checks both. Reading cards have none (they are about each language's own
+  sounds). Swedish, Norwegian and Danish share 252 concepts on 738 cards (234 are in all three):
+  the cards were matched by meaning, and by hand where the English differs ("I don't speak
+  Swedish / Norwegian / Danish" are one concept). Not linked: words with no counterpart
+  (Vinmonopolet, hæ?) or a different meaning (innkjøring forbudt is "no entry for vehicles",
+  adgang forbudt "no entry").
+- **On the card:** the full card (Learn, after Reveal in Test, Quiz answers) shows a
+  **🔗 Sister languages** list under the meaning: flag, word and Russian reading of each sister that
+  is switched on in Settings → My languages, in the user's language order. Tapping a sister word
+  plays its audio (with the chosen voice); it doesn't leave the card. No row when no sister is on or
+  none has the concept. The Test front never shows it (it would give the answer away).
+- **Loading:** opening a language also loads its sisters' cards (`loadSisters` in `src/data.ts`;
+  logic in `src/sisters.ts`).
+- **False friends** (same look, different meaning, e.g. rolig) are not marked yet: none of the
+  current cards has one. When categories add some, a ⚠ note in the row is the plan.
+
 ## 14. Shared features: deck start buttons, ⭐ Starred, 📌 My packs (Dec 2026)
 
 **Rule:** these features, like the Archive, the modes, audio and variants, are built **once** in the
@@ -677,10 +700,10 @@ language, today's and future ones. There is no language-specific code for them.
 
 ## 15. New-language checklist
 
-Run this for every new language. Steps 2–7 are automated: `npm run build`, then
+Run this for every new language. Steps 2–8 are automated: `npm run build`, then
 `npx vite preview --port 4177`, then **`npm run checklist -- <codes>`** (no codes = every language). It
 opens every deck in a phone-sized browser and runs the test pack (`scripts/checklist.cjs`). Checked for
-all seven languages in Dec 2026.
+all nine languages in Dec 2026.
 
 1. Code in `LangCode` and `LANG_ORDER`, round flag, `data/<code>/config.json`, fonts, number builder
    (§11). `npm run check-data` and `npm test` pass (the tests loop over every configured language).
@@ -694,4 +717,7 @@ all seven languages in Dec 2026.
    (it stays with 📦), then delete the pack (the cards keep their stars).
 6. ⭐ Starred appears at the top of My packs after starring, and disappears when the last star goes.
 7. Languages with variants: an `onlyIn` card of a hidden variant still shows in a pack, with its note.
+8. Languages with sister languages (§13): a linked number card shows 🔗 with every sister language,
+   and the row goes when the sisters are switched off in My languages. Link the new language's
+   cards with `concept` (check-data warns about a concept no sister has).
 

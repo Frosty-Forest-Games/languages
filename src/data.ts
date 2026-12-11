@@ -4,6 +4,7 @@ import sharedCategories from '../data/_shared/categories.json';
 import { isPracticeDeck, practiceCards, practiceRange, type NumberParts } from './numbers';
 import { getGeneral, getLangChoice, getLangSettings } from './storage';
 import { loadDiagrams } from './diagrams';
+import { conceptIndex, sisterCodes, sisterWords, type ConceptIndex, type SisterWord } from './sisters';
 
 // Configs are small and needed at start-up (language switcher), so they load right away.
 const configFiles = import.meta.glob<LangConfig>('../data/*/config.json', { eager: true, import: 'default' });
@@ -106,6 +107,33 @@ export function loadLanguage(code: LangCode): Promise<LangData> {
     loaded.set(code, p);
   }
   return p;
+}
+
+// ---------- 🔗 Sister languages (§13) ----------
+
+const conceptIndexes: Partial<Record<LangCode, ConceptIndex>> = {};
+
+/**
+ * Loads the sister languages of a language (Swedish, Norwegian, Danish), so its cards can show the
+ * same word in them. A sister that fails to load is skipped: the cards then just don't show it.
+ */
+export async function loadSisters(code: LangCode): Promise<void> {
+  await Promise.all(
+    sisterCodes(code, configs, LANG_ORDER).map(async (c) => {
+      if (conceptIndexes[c]) return;
+      try {
+        conceptIndexes[c] = conceptIndex((await loadLanguage(c)).cards);
+      } catch {
+        /* skipped */
+      }
+    }),
+  );
+}
+
+/** The card's word in its sister languages that are switched on, in the user's language order. */
+export function sistersOf(card: Card): SisterWord[] {
+  const { all, active } = myLanguages();
+  return sisterWords(card, sisterCodes(card.lang, configs, all), active, conceptIndexes);
 }
 
 /**

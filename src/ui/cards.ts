@@ -4,8 +4,9 @@ import { reportAudio, unreportAudio, type VariantChoice } from '../storage';
 import { FORM_LABELS, formsOf, glyphFor, type LetterForm } from '../letters';
 import { mainVariantFor, resolveExample, resolveWord, sameWord, shownVariantsFor, type ResolvedWord } from '../variants';
 import { parseRich } from '../rich';
-import { audioButton } from './audio';
-import { audioSource, audioUrl } from '../data';
+import { audioButton, play } from './audio';
+import { audioSource, audioUrl, configs, sistersOf } from '../data';
+import { flag } from './icons';
 import { diagramView } from '../diagrams';
 import { buzz, h, sheet, toast, type Child } from './dom';
 
@@ -217,6 +218,28 @@ function variantBlock(card: WordCard, ctx: CardCtx, main: ResolvedWord): HTMLEle
   );
 }
 
+/** 🔗 The same word in the sister languages that are switched on (§13). Tap one to hear it. */
+function sisterRow(card: WordCard): HTMLElement | null {
+  const sisters = sistersOf(card);
+  if (!sisters.length) return null;
+  return h('section', { class: 'detail sisters' },
+    h('h3', null, '🔗 Sister languages'),
+    h('ul', { class: 'sister-list' }, sisters.map(({ lang, card: s }) => {
+      const path = typeof s.audio === 'string' ? s.audio : undefined;
+      const can = !!audioUrl(path);
+      const name = configs[lang]?.name ?? lang;
+      return h('li', null, h(can ? 'button' : 'div', {
+        class: 'sister',
+        'aria-label': can ? `Play ${name}: ${s.text}` : `${name}: ${s.text}`,
+        onclick: can ? (e: Event) => { e.stopPropagation(); play(path); } : undefined,
+      },
+        flag(lang, 22),
+        h('span', { class: 'target small', lang }, s.text),
+        s.soundRu && h('span', { class: 'reading-inline', lang: 'ru' }, s.soundRu),
+        can && h('span', { class: 'sister-play', 'aria-hidden': 'true' }, '🔊')));
+    })));
+}
+
 function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
   const v = mainVariantFor(card, ctx.variants);
   const w = resolveWord(card, v);
@@ -230,6 +253,7 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
       pron(w.ipa, w.soundEn, w.soundRu),
       h('div', { class: 'meaning' }, h('div', { class: 'en' }, w.en), h('div', { class: 'ru', lang: 'ru' }, w.ru)),
       wordAudioFor(card, v, ctx).standard && audioNote(ctx)),
+    sisterRow(card),
     rich(w.notes, card.lang, 'note center'),
     variantBlock(card, ctx, w),
     card.forms?.length &&

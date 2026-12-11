@@ -553,6 +553,14 @@ h1, h2, h3, p, figure { margin: 0; }
 .breakdown, .examples { list-style: none; margin: 0; padding: 0; }
 .breakdown li { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--line); }
 .breakdown li:last-child { border-bottom: none; }
+/* 🔗 Sister languages: the same word in Swedish / Norwegian / Danish, tap to hear it */
+.sister-list { display: flex; flex-direction: column; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.sister { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 48px; padding: 6px 12px; border-radius: 14px;
+  background: var(--surface-2); color: var(--text); text-align: left; font: inherit; border: none; flex-wrap: wrap; }
+button.sister { cursor: pointer; }
+button.sister:active { transform: scale(0.98); }
+.sister .target.small { font-size: calc(1.05rem * var(--tscale)); }
+.sister-play { margin-left: auto; font-size: 0.95rem; }
 .reading-inline { color: var(--muted); font-size: 0.95rem; }
 
 /* A foreign word inside a Russian note: the word, then (reading · meaning). */

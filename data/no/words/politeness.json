@@ -1,6 +1,7 @@
 [
   {
     "id": "hei",
+    "concept": "hi",
     "text": "hei",
     "en": "Hi / Hello",
     "ru": "Привет / Здравствуйте",
@@ -20,6 +21,7 @@
   },
   {
     "id": "hei-hei",
+    "concept": "hi-hi",
     "text": "hei hei",
     "en": "Hi! / Bye! (cheerful)",
     "ru": "Привет! / Пока! (весело)",
@@ -39,6 +41,7 @@
   },
   {
     "id": "ha-det",
+    "concept": "bye",
     "text": "ha det",
     "en": "Bye",
     "ru": "Пока / До свидания",
@@ -59,6 +62,7 @@
   },
   {
     "id": "god-morgen",
+    "concept": "good-morning",
     "text": "god morgen",
     "en": "Good morning",
     "ru": "Доброе утро",
@@ -78,6 +82,7 @@
   },
   {
     "id": "god-kveld",
+    "concept": "good-evening",
     "text": "god kveld",
     "en": "Good evening",
     "ru": "Добрый вечер",
@@ -97,6 +102,7 @@
   },
   {
     "id": "god-natt",
+    "concept": "good-night",
     "text": "god natt",
     "en": "Good night",
     "ru": "Спокойной ночи",
@@ -115,6 +121,7 @@
   },
   {
     "id": "takk",
+    "concept": "thank-you",
     "text": "takk",
     "en": "Thank you",
     "ru": "Спасибо",
@@ -134,6 +141,7 @@
   },
   {
     "id": "tusen-takk",
+    "concept": "thank-you-very-much",
     "text": "tusen takk",
     "en": "Thank you very much",
     "ru": "Большое спасибо",
@@ -153,6 +161,7 @@
   },
   {
     "id": "ja",
+    "concept": "yes",
     "text": "ja",
     "en": "Yes",
     "ru": "Да",
@@ -171,6 +180,7 @@
   },
   {
     "id": "nei",
+    "concept": "no",
     "text": "nei",
     "en": "No",
     "ru": "Нет",
@@ -189,6 +199,7 @@
   },
   {
     "id": "jo",
+    "concept": "yes-to-a-negative-question",
     "text": "jo",
     "en": "Yes (to a negative question)",
     "ru": "Да (в ответ на вопрос с «не»)",
@@ -209,6 +220,7 @@
   },
   {
     "id": "ok",
+    "concept": "ok",
     "text": "ok",
     "en": "OK",
     "ru": "Хорошо / Ладно",
@@ -228,6 +240,7 @@
   },
   {
     "id": "unnskyld",
+    "concept": "excuse-me",
     "text": "unnskyld",
     "en": "Excuse me / Sorry",
     "ru": "Извините / Простите",
@@ -247,6 +260,7 @@
   },
   {
     "id": "beklager",
+    "concept": "sorry",
     "text": "beklager",
     "en": "I'm sorry",
     "ru": "Мне жаль / Сожалею",
@@ -285,6 +299,7 @@
   },
   {
     "id": "vaer-sa-god",
+    "concept": "here-you-are",
     "text": "vær så god",
     "en": "Here you are / Help yourself / You're welcome",
     "ru": "Вот, пожалуйста / Угощайтесь / Не за что",
@@ -323,6 +338,7 @@
   },
   {
     "id": "takk-for-maten",
+    "concept": "thanks-for-the-meal",
     "text": "takk for maten",
     "en": "Thanks for the meal",
     "ru": "Спасибо за еду",
@@ -343,6 +359,7 @@
   },
   {
     "id": "takk-for-sist",
+    "concept": "thanks-for-last-time",
     "text": "takk for sist",
     "en": "Thanks for last time",
     "ru": "Спасибо за прошлую встречу",
@@ -362,6 +379,7 @@
   },
   {
     "id": "velkommen",
+    "concept": "welcome",
     "text": "velkommen",
     "en": "Welcome",
     "ru": "Добро пожаловать",
@@ -380,6 +398,7 @@
   },
   {
     "id": "skal",
+    "concept": "cheers",
     "text": "skål!",
     "en": "Cheers!",
     "ru": "Ваше здоровье!",
@@ -400,6 +419,7 @@
   },
   {
     "id": "hvordan-gar-det",
+    "concept": "how-are-you",
     "text": "hvordan går det?",
     "en": "How are you?",
     "ru": "Как дела?",

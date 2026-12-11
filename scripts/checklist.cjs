@@ -147,6 +147,23 @@ async function checkLang(browser, lang) {
       await page.screenshot({ path: `${SHOTS}/15-${lang}-variant.png` });
     } else console.log(`(${lang}: no onlyIn card outside the main variant)`);
   }
+  // ---- 🔗 sister languages (§13): a linked card shows its sisters, and they go when switched off
+  if (cfg.sisters) {
+    const sisters = fs.readdirSync(ROOT).filter((d) => d !== lang && !d.startsWith('_') && fs.existsSync(`${ROOT}${d}/config.json`)
+      && JSON.parse(fs.readFileSync(`${ROOT}${d}/config.json`, 'utf8')).sisters === cfg.sisters);
+    await page.evaluate(() => localStorage.removeItem('cards.languages'));
+    await open(`#/${lang}/words/deck/cat.numbers-0-20`);
+    await click('.start-btn:has-text("In order")');
+    const n = await page.locator('button.sister').count();
+    ok(n === sisters.length, `${lang} 🔗 shows ${n} of ${sisters.length} sister languages`);
+    await page.screenshot({ path: `${SHOTS}/13-${lang}-sisters.png` });
+    await page.evaluate((off) => localStorage.setItem('cards.languages', JSON.stringify({ order: [], off })), sisters);
+    await open(`#/${lang}/words/deck/cat.numbers-0-20`);
+    await click('.start-btn:has-text("In order")');
+    ok(await page.locator('.sisters').count() === 0, `${lang} 🔗 hidden with the sister languages switched off`);
+    await page.evaluate(() => localStorage.removeItem('cards.languages'));
+  }
+
   ok(errors.length === 0, `${lang} no errors ${errors.join(' | ')}`);
   console.log(`${lang}: checked ${n0} decks`);
   await ctx.close();

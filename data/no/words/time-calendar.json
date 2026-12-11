@@ -1,6 +1,7 @@
 [
   {
     "id": "mandag",
+    "concept": "monday",
     "text": "mandag",
     "en": "Monday",
     "ru": "Понедельник",
@@ -16,6 +17,7 @@
   },
   {
     "id": "tirsdag",
+    "concept": "tuesday",
     "text": "tirsdag",
     "en": "Tuesday",
     "ru": "Вторник",
@@ -31,6 +33,7 @@
   },
   {
     "id": "onsdag",
+    "concept": "wednesday",
     "text": "onsdag",
     "en": "Wednesday",
     "ru": "Среда",
@@ -45,6 +48,7 @@
   },
   {
     "id": "torsdag",
+    "concept": "thursday",
     "text": "torsdag",
     "en": "Thursday",
     "ru": "Четверг",
@@ -59,6 +63,7 @@
   },
   {
     "id": "fredag",
+    "concept": "friday",
     "text": "fredag",
     "en": "Friday",
     "ru": "Пятница",
@@ -73,6 +78,7 @@
   },
   {
     "id": "lordag",
+    "concept": "saturday",
     "text": "lørdag",
     "en": "Saturday",
     "ru": "Суббота",
@@ -88,6 +94,7 @@
   },
   {
     "id": "sondag",
+    "concept": "sunday",
     "text": "søndag",
     "en": "Sunday",
     "ru": "Воскресенье",
@@ -102,6 +109,7 @@
   },
   {
     "id": "januar",
+    "concept": "january",
     "text": "januar",
     "en": "January",
     "ru": "Январь",
@@ -116,6 +124,7 @@
   },
   {
     "id": "februar",
+    "concept": "february",
     "text": "februar",
     "en": "February",
     "ru": "Февраль",
@@ -130,6 +139,7 @@
   },
   {
     "id": "mars",
+    "concept": "march",
     "text": "mars",
     "en": "March",
     "ru": "Март",
@@ -144,6 +154,7 @@
   },
   {
     "id": "april",
+    "concept": "april",
     "text": "april",
     "en": "April",
     "ru": "Апрель",
@@ -158,6 +169,7 @@
   },
   {
     "id": "mai",
+    "concept": "may",
     "text": "mai",
     "en": "May",
     "ru": "Май",
@@ -172,6 +184,7 @@
   },
   {
     "id": "juni",
+    "concept": "june",
     "text": "juni",
     "en": "June",
     "ru": "Июнь",
@@ -186,6 +199,7 @@
   },
   {
     "id": "juli",
+    "concept": "july",
     "text": "juli",
     "en": "July",
     "ru": "Июль",
@@ -200,6 +214,7 @@
   },
   {
     "id": "august",
+    "concept": "august",
     "text": "august",
     "en": "August",
     "ru": "Август",
@@ -214,6 +229,7 @@
   },
   {
     "id": "september",
+    "concept": "september",
     "text": "september",
     "en": "September",
     "ru": "Сентябрь",
@@ -228,6 +244,7 @@
   },
   {
     "id": "oktober",
+    "concept": "october",
     "text": "oktober",
     "en": "October",
     "ru": "Октябрь",
@@ -242,6 +259,7 @@
   },
   {
     "id": "november",
+    "concept": "november",
     "text": "november",
     "en": "November",
     "ru": "Ноябрь",
@@ -256,6 +274,7 @@
   },
   {
     "id": "desember",
+    "concept": "december",
     "text": "desember",
     "en": "December",
     "ru": "Декабрь",
@@ -270,6 +289,7 @@
   },
   {
     "id": "var-season",
+    "concept": "spring",
     "text": "vår",
     "en": "Spring",
     "ru": "Весна",
@@ -284,6 +304,7 @@
   },
   {
     "id": "sommer",
+    "concept": "summer",
     "text": "sommer",
     "en": "Summer",
     "ru": "Лето",
@@ -298,6 +319,7 @@
   },
   {
     "id": "host",
+    "concept": "autumn",
     "text": "høst",
     "en": "Autumn",
     "ru": "Осень",
@@ -312,6 +334,7 @@
   },
   {
     "id": "vinter",
+    "concept": "winter",
     "text": "vinter",
     "en": "Winter",
     "ru": "Зима",
