@@ -51,7 +51,7 @@ async function checkLang(browser, lang) {
       if (await page.locator('.empty-state:has-text("No cards here yet")').count()) continue;
       decks++;
       const row = (await page.locator('.start-row').innerText().catch(() => '')).replace(/\s+/g, ' ');
-      const practice = key.endsWith('numbers-practice');
+      const practice = /numbers-practice(-\d+-\d+)?$/.test(key); // incl. a range deck such as numbers-practice-50-99
       ok(practice ? /In order Random|In order New numbers/.test(row) && !/only/.test(row) : /In order Random only \(\d+\)/.test(row), `${lang}/${s.id}/${key} start row: ${row}`);
       if (!practice && decks <= 40) {
         const cls = await page.locator('.card').first().getAttribute('class').catch(() => null);

@@ -460,9 +460,15 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   pitch accent), Learn First (5 word decks with noun forms, phrases), Numbers (with Number practice
   in kronor), Time, audio (Sofie and Mattias). Details: `09-swedish.md` (Decisions made while
   building).
-- [ ] **Phase 14+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
+- [x] **Phase 14: 🇳🇴 Norwegian and 🇩🇰 Danish.** Reading (Norwegian: 7 letter cards, 5 sound cards,
+  4 rule cards with the pitch accent and Bokmål / Nynorsk; Danish: 5 letter cards, 5 sound cards with
+  the soft d and stød, a rule card, and 8 "Expect this" cards), Learn First (5 word decks with noun
+  forms, phrases), Numbers (the Nordic number builder; Danish has an extra "50–99 practice" deck),
+  Time, audio (Pernille and Finn; Christel and Jeppe). Details: `10-norwegian.md` and
+  `11-danish.md` (Decisions made while building).
+- [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
-  🇦🇲 Armenian and 🇸🇪 Swedish (done), then 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13), then
+  🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian and 🇩🇰 Danish (done), then 🔗 Sister languages (§13), then
   🇹🇷 Turkish, 🇩🇪 German, 🇵🇹 Portuguese, 🇳🇱 Dutch.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
@@ -539,7 +545,13 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
   its own alphabet, and a number builder in `src/numbers.ts` for Number practice.
 - **Word forms** (decided in Phase 13): a word card can have `"forms"` (a list of text + readings +
   meaning, e.g. a Swedish noun's en/ett form, definite and plural), shown under "Forms", and
-  `"accent": 1 | 2` (Swedish pitch accent). check-data checks both.
+  `"accent": 1 | 2` (Swedish pitch accent). check-data checks both. Danish words with stød have
+  `"stod": true` and ˀ in their readings (decided in Phase 14); check-data checks that they agree.
+- **Nordic numbers** (decided in Phase 14): Norwegian and Danish share one builder (`"system":
+  "nordic"` in `number-parts.json`; `"unitsFirst": true` for Danish enogtyve). A language can add a
+  Number practice deck for a range by adding a sub-deck `numbers-practice-LO-HI` (e.g.
+  `numbers-practice-50-99`) to its own copy of the Numbers category in its config: it asks only
+  numbers in that range, without prices.
 - **Diagrams** (decided in Phase 10): each part a card can show has `data-part="…"` in the SVG
   (classes: `zone` = a highlight area with no outline, `line` = an outline only, `dot`, `dashed` = a
   hidden part such as the tang). A card's `"diagram": { "deck": "knife", "highlight": "tang" }` shows

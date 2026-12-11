@@ -108,3 +108,27 @@ Janteloven. Food: brunost, lefse, fårikål, vafler, rakfisk, kjøttkaker, skill
 ## 5. Audio
 Azure nb-NO (Bokmål / Eastern). Run the voice test (see `05b-spanish-audio.md`) on: kjøre, sjø,
 norsk, barn, god, hva, bønder / bønner.
+
+---
+
+## Decisions made while building (Phase 14)
+
+- **Readings come from hand-written IPA,** as in Swedish: each word's IPA is written with syllables
+  and stress, and one script turns it into `soundEn` / `soundRu`. Long vowels are doubled ("фии́-рэ",
+  "FEE-re"); retroflexes are plain т / д / н / л; ç (the kj-sound) is «хь»; ʂ is «ш»; u is «ю».
+  After a consonant, j softens the next vowel with ь: fjorten «фьюу́-тэн».
+- **English readings:** ei is "ai" (jeg "yai", as in §2), ø is "u" short and "ur" long (as Swedish ö).
+- **Articles:** the article en reads «эн» (short), the number en «ээн» (long).
+- **Pitch accent ♪ is marked only where it decides the meaning** (the Reading rule with bønder /
+  bønner and tanken / tanken, said inside short sentences), as in Swedish.
+- **Nouns show their forms** (en / ei / et form, definite, plural); where both en and ei are normal,
+  both are shown ("ei kasse / en kasse", "kassa / kassen").
+- **de / dem** read «дии» / «дэм» (standard); the Oslo «дом» is explained in the rule and noted
+  as a doubt (§2 asked for "dom").
+- **Numbers:** tens first, one word under 100 (tjueen); hundreds and thousands are separate words
+  with og before the last part under 100 (hundre og fem, to tusen og fem). Seven is sju (syv is in
+  a rule card). The old way (enogtjue) has its own rule card.
+- **Prices:** "X kroner og Y øre" ("en krone" for 1), shown as "12,50 kr" in Number practice.
+- **Voice test** (Pernille and Finn): kjøre, sjø, norsk, barn, god and hva were heard correctly by
+  speech-to-text. bønder / bønner differ only by melody, which speech-to-text can't hear: a native
+  speaker should check them.

@@ -110,3 +110,33 @@ smørrebrød, frikadeller, flæskesteg, wienerbrød, rugbrød, æbleskiver, rød
 Azure da-DK. **Danish TTS must be checked especially carefully** (soft d, stød, swallowed
 consonants). Run the voice test (see `05b-spanish-audio.md`) on: mad, rødgrød med fløde, hun /
 hund, man / mand, meget, København, halvfjerds. Human recordings are most valuable here.
+
+---
+
+## Decisions made while building (Phase 14)
+
+- **Readings come from hand-written IPA** (Copenhagen), turned into `soundEn` / `soundRu` by the
+  same script as Norwegian. Long vowels are doubled; stød is kept as ˀ in both readings ("хунˀ").
+- **The soft d is written ð** in both Russian and English readings ("мэð", "meth"): Russian has no
+  letter for it, and the Reading card explains the sound. The r after a vowel and the ending -er are
+  a light «а» ("моаˀ", "вэ́-на"). The letter a is «э» in most words (mad «мэð», kat «кэт») and «а»
+  next to r and before k / ng (tak, far), as the Reading card explains.
+- **English readings:** ej / aj are "ai" (hej "hai", jeg "yai"), not "ay".
+- **`"stod": true`** is set on every word card whose reading has ˀ; check-data checks that the two
+  agree.
+- **Reading has a fourth category, 👂 Expect this: written vs spoken** (meget, tage, mig / dig /
+  sig, sige / sagde, have, København, tog, også), each with a short sentence.
+- **Stød pairs are spoken inside short sentences** (Hun er her. / Hun har en hund. etc.): in the
+  voice test, single words were often misheard, sentences never.
+- **Numbers:** units first with og, one word under 100 (enogtyve, treoghalvfjerds). The stress mark
+  in these numbers is on the tens part, the same in every card and in Number practice; a doubt asks
+  a native speaker to check it. Hundreds and thousands are separate words with og before the last
+  part (hundrede og femogtyve). Years before 2000 use hundreds (nitten hundrede og syvogfirs).
+- **Number practice has an extra deck "50–99 practice"** (`numbers-practice-50-99`): the Danish
+  config overrides the shared Numbers category and adds it. Any `numbers-practice-LO-HI` deck works
+  this way in any language.
+- **Prices:** "X kroner og Y øre" ("en krone" for 1).
+- **Voices:** Christel (female) and Jeppe (male). speech-to-text misheard some of Christel's single
+  words in the voice test (mad, hun, man, mand), but none of her short sentences; Jeppe was right on
+  all words.
+  Danish audio still needs a native check (§5).
