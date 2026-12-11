@@ -1,0 +1,1210 @@
+[
+  {
+    "id": "il-fait-chaud-aujourdhui",
+    "concept": "its-hot-today",
+    "text": "Il fait chaud aujourd'hui",
+    "en": "It's hot today",
+    "ru": "Сегодня жарко",
+    "ipa": "/il fɛ ʃo o.ʒuʁ.dɥi/",
+    "soundEn": "eel feh shoh oh-zhoor-DWEE",
+    "soundRu": "иль фэ шо о-жур-дюи́",
+    "context": "О погоде говорят через {{il fait|иль фэ́|(погода) делает}}: {{Il fait beau|иль фэ бо́|хорошая погода}}, {{Il fait froid|иль фэ фруа́|холодно}}.",
+    "breakdown": [
+      {
+        "text": "il fait",
+        "soundRu": "иль фэ́",
+        "en": "it is (weather)",
+        "ru": "(погода) стоит"
+      },
+      {
+        "text": "chaud",
+        "soundRu": "шо",
+        "en": "hot",
+        "ru": "жарко"
+      },
+      {
+        "text": "aujourd'hui",
+        "soundRu": "о-жур-дюи́",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/il-fait-chaud-aujourdhui.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-fait-froid-aujourdhui",
+    "concept": "its-cold-today",
+    "text": "Il fait froid aujourd'hui",
+    "en": "It's cold today",
+    "ru": "Сегодня холодно",
+    "ipa": "/il fɛ fʁwa o.ʒuʁ.dɥi/",
+    "soundEn": "eel feh frwah oh-zhoor-DWEE",
+    "soundRu": "иль фэ фруа о-жур-дюи́",
+    "context": "Про себя: {{J'ai froid|жэ фруа́|мне холодно}} — буквально «у меня холод».",
+    "breakdown": [
+      {
+        "text": "il fait",
+        "soundRu": "иль фэ́",
+        "en": "it is (weather)",
+        "ru": "(погода) стоит"
+      },
+      {
+        "text": "froid",
+        "soundRu": "фруа",
+        "en": "cold",
+        "ru": "холодно"
+      },
+      {
+        "text": "aujourd'hui",
+        "soundRu": "о-жур-дюи́",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/il-fait-froid-aujourdhui.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-tres-beau",
+    "concept": "its-very-beautiful",
+    "text": "C'est très beau",
+    "en": "It's very beautiful",
+    "ru": "Очень красиво",
+    "ipa": "/sɛ tʁɛ bo/",
+    "soundEn": "seh treh BOH",
+    "soundRu": "сэ трэ бо́",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "très",
+        "soundRu": "трэ",
+        "en": "very",
+        "ru": "очень"
+      },
+      {
+        "text": "beau",
+        "soundRu": "бо",
+        "en": "beautiful",
+        "ru": "красиво"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est magnifique !",
+        "soundEn": "seh mah-nyee-FEEK",
+        "soundRu": "сэ ма-ньи-фи́к",
+        "ipa": "/sɛ ma.ɲi.fik/",
+        "note": "ещё сильнее: «великолепно!»",
+        "audio": "audio/fr/phrases/cest-tres-beau.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/cest-tres-beau.mp3",
+    "verified": false
+  },
+  {
+    "id": "le-francais-est-difficile-mais-tres-beau",
+    "concept": "the-language-is-difficult-but-very-beautiful",
+    "text": "Le français est difficile, mais très beau",
+    "en": "French is difficult but very beautiful",
+    "ru": "Французский трудный, но очень красивый",
+    "ipa": "/lə fʁɑ̃.sɛ ɛ di.fi.sil mɛ tʁɛ bo/",
+    "soundEn": "luh frahⁿ-seh eh dee-fee-SEEL, meh treh BOH",
+    "soundRu": "лё фраⁿ-сэ э ди-фи-си́ль, мэ трэ бо́",
+    "context": "Названия языков пишут с маленькой буквы и с артиклем: {{le français|лё фраⁿ-сэ́|французский}}. Люди — с большой: {{un Français|эⁿ фраⁿ-сэ́|француз}}.",
+    "breakdown": [
+      {
+        "text": "le français",
+        "soundRu": "лё фраⁿ-сэ́",
+        "en": "French (language)",
+        "ru": "французский язык"
+      },
+      {
+        "text": "est",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "difficile",
+        "soundRu": "ди-фи-си́ль",
+        "en": "difficult",
+        "ru": "трудный"
+      },
+      {
+        "text": "mais",
+        "soundRu": "мэ",
+        "en": "but",
+        "ru": "но"
+      },
+      {
+        "text": "très beau",
+        "soundRu": "трэ бо́",
+        "en": "very beautiful",
+        "ru": "очень красивый"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/le-francais-est-difficile-mais-tres-beau.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-habitez-pres-dici",
+    "concept": "do-you-live-nearby",
+    "text": "Vous habitez près d'ici ?",
+    "en": "Do you live nearby?",
+    "ru": "Вы живёте рядом?",
+    "ipa": "/vu.za.bi.te pʁɛ di.si/",
+    "soundEn": "voo-zah-bee-tay preh dee-SEE",
+    "soundRu": "ву-за-би-тэ прэ ди-си́",
+    "context": "Связка: {{vous habitez|ву-за-би-тэ́|вы живёте}} — «ву-за-би-тэ». {{h|аш}} не читается.",
+    "breakdown": [
+      {
+        "text": "vous habitez",
+        "soundRu": "ву-за-би-тэ́",
+        "en": "you live",
+        "ru": "вы живёте"
+      },
+      {
+        "text": "près d'ici",
+        "soundRu": "прэ ди-си́",
+        "en": "near here",
+        "ru": "недалеко отсюда"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/vous-habitez-pres-dici.mp3",
+    "verified": false
+  },
+  {
+    "id": "quest-ce-que-vous-faites-dans-la-vie",
+    "concept": "what-do-you-do",
+    "text": "Qu'est-ce que vous faites dans la vie ?",
+    "en": "What do you do (for work)?",
+    "ru": "Чем вы занимаетесь?",
+    "ipa": "/kɛs.kə vu fɛt dɑ̃ la vi/",
+    "soundEn": "kes-kuh voo fet dahⁿ lah VEE",
+    "soundRu": "кэс-кё ву фэт даⁿ ла ви́",
+    "context": "Буквально «что вы делаете в жизни?» — так спрашивают о работе.",
+    "breakdown": [
+      {
+        "text": "qu'est-ce que",
+        "soundRu": "кэс-кё́",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "vous faites",
+        "soundRu": "ву фэ́т",
+        "en": "you do",
+        "ru": "вы делаете"
+      },
+      {
+        "text": "dans la vie",
+        "soundRu": "даⁿ ла ви́",
+        "en": "in life",
+        "ru": "в жизни"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Vous faites quoi dans la vie ?",
+        "soundEn": "voo fet kwah dahⁿ lah VEE",
+        "soundRu": "ву фэт куа даⁿ ла ви́",
+        "ipa": "/vu fɛt kwa dɑ̃ la vi/",
+        "note": "проще, в разговоре",
+        "audio": "audio/fr/phrases/quest-ce-que-vous-faites-dans-la-vie.also-1.mp3"
+      },
+      {
+        "text": "Tu fais quoi dans la vie ?",
+        "soundEn": "tü feh kwah dahⁿ lah VEE",
+        "soundRu": "тю фэ куа даⁿ ла ви́",
+        "ipa": "/ty fɛ kwa dɑ̃ la vi/",
+        "note": "на «ты»",
+        "audio": "audio/fr/phrases/quest-ce-que-vous-faites-dans-la-vie.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/quest-ce-que-vous-faites-dans-la-vie.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-cree-des-casse-tetes",
+    "concept": "im-a-puzzle-designer",
+    "text": "Je crée des casse-têtes",
+    "en": "I'm a puzzle designer (I create puzzles)",
+    "ru": "Я дизайнер головоломок",
+    "ipa": "/ʒə kʁe de kas.tɛt/",
+    "soundEn": "zhuh kray day kahs-TET",
+    "soundRu": "жё крэ дэ кас-тэ́т",
+    "context": "{{un casse-tête|эⁿ кас-тэ́т|головоломка}} — буквально «ломай-голова». {{un puzzle|эⁿ пё́зль|пазл}} по-французски — только пазл из кусочков.",
+    "breakdown": [
+      {
+        "text": "je crée",
+        "soundRu": "жё крэ́",
+        "en": "I create",
+        "ru": "я создаю"
+      },
+      {
+        "text": "des casse-têtes",
+        "soundRu": "дэ кас-тэ́т",
+        "en": "puzzles, brain teasers",
+        "ru": "головоломки"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je suis concepteur de casse-têtes",
+        "soundEn": "zhuh swee kohⁿ-sep-tuhr duh kahs-TET",
+        "soundRu": "жё сюи коⁿ-сэп-тёр дё кас-тэ́т",
+        "ipa": "/ʒə sɥi kɔ̃.sɛp.tœʁ də kas.tɛt/",
+        "note": "«я разработчик головоломок»: звучит как название профессии",
+        "audio": "audio/fr/phrases/je-cree-des-casse-tetes.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/je-cree-des-casse-tetes.mp3",
+    "verified": false,
+    "doubt": "Названия профессии нет в словарях; «concepteur de casse-têtes» понятно, но проверить у носителя."
+  },
+  {
+    "id": "quelle-belle-journee",
+    "concept": "what-a-beautiful-day",
+    "text": "Quelle belle journée !",
+    "en": "What a beautiful day!",
+    "ru": "Какой прекрасный день!",
+    "ipa": "/kɛl bɛl ʒuʁ.ne/",
+    "soundEn": "kel bel zhoor-NAY",
+    "soundRu": "кэль бэль жур-нэ́",
+    "context": "{{la journée|ла жур-нэ́|день (весь день)}} — день как отрезок времени; {{le jour|лё жу́р|день}} — день как дата. Поэтому {{Bonne journée !|бон жур-нэ́|хорошего дня!}}",
+    "breakdown": [
+      {
+        "text": "quelle",
+        "soundRu": "кэль",
+        "en": "what (a)",
+        "ru": "какой"
+      },
+      {
+        "text": "belle",
+        "soundRu": "бэль",
+        "en": "beautiful",
+        "ru": "прекрасный"
+      },
+      {
+        "text": "journée",
+        "soundRu": "жур-нэ́",
+        "en": "day",
+        "ru": "день"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/quelle-belle-journee.mp3",
+    "verified": false
+  },
+  {
+    "id": "prenez-soin-de-vous",
+    "concept": "take-care",
+    "text": "Prenez soin de vous",
+    "en": "Take care",
+    "ru": "Берегите себя",
+    "ipa": "/pʁə.ne swɛ̃ də vu/",
+    "soundEn": "pruh-nay swaⁿ duh VOO",
+    "soundRu": "прё-нэ суэⁿ дё ву́",
+    "breakdown": [
+      {
+        "text": "prenez soin",
+        "soundRu": "прё-нэ суэ́ⁿ",
+        "en": "take care",
+        "ru": "заботьтесь"
+      },
+      {
+        "text": "de vous",
+        "soundRu": "дё ву́",
+        "en": "of yourself",
+        "ru": "о себе"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Prends soin de toi",
+        "soundEn": "prahⁿ swaⁿ duh TWAH",
+        "soundRu": "праⁿ суэⁿ дё туа́",
+        "ipa": "/pʁɑ̃ swɛ̃ də twa/",
+        "note": "на «ты»",
+        "audio": "audio/fr/phrases/prenez-soin-de-vous.also-1.mp3"
+      },
+      {
+        "text": "Bonne continuation !",
+        "soundEn": "bon kohⁿ-tee-nwah-SYOHⁿ",
+        "soundRu": "бон коⁿ-ти-нюа-сьо́ⁿ",
+        "ipa": "/bɔn kɔ̃.ti.nɥa.sjɔ̃/",
+        "note": "«всего хорошего, удачи дальше» — при прощании надолго",
+        "audio": "audio/fr/phrases/prenez-soin-de-vous.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/prenez-soin-de-vous.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-avez-vous-appris-le-francais",
+    "concept": "where-did-you-learn-the-language",
+    "text": "Où avez-vous appris le français ?",
+    "en": "Where did you learn French?",
+    "ru": "Где вы выучили французский?",
+    "ipa": "/u a.ve.vu.za.pʁi lə fʁɑ̃.sɛ/",
+    "soundEn": "oo ah-vay-voo-zah-pree luh frahⁿ-SEH",
+    "soundRu": "у а-вэ-ву-за-при лё фраⁿ-сэ́",
+    "context": "Ответ: {{Je l'apprends tout seul|жё ла-праⁿ ту сё́ль|учу сам}} или {{Avec une appli|а-вэ-кюн а-пли́|по приложению}}.",
+    "breakdown": [
+      {
+        "text": "où",
+        "soundRu": "у",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "avez-vous appris",
+        "soundRu": "а-вэ-ву-за-при́",
+        "en": "did you learn",
+        "ru": "вы выучили"
+      },
+      {
+        "text": "le français",
+        "soundRu": "лё фраⁿ-сэ́",
+        "en": "French",
+        "ru": "французский"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Vous avez appris le français où ?",
+        "soundEn": "voo-zah-vay-zah-pree luh frahⁿ-seh OO",
+        "soundRu": "ву-за-вэ-за-при лё фраⁿ-сэ у́",
+        "ipa": "/vu.za.ve.za.pʁi lə fʁɑ̃.sɛ u/",
+        "note": "в разговоре",
+        "audio": "audio/fr/phrases/ou-avez-vous-appris-le-francais.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/ou-avez-vous-appris-le-francais.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-parlez-bien-francais",
+    "concept": "you-speak-the-language-well",
+    "text": "Vous parlez bien français !",
+    "en": "You speak French well!",
+    "ru": "Вы хорошо говорите по-французски!",
+    "ipa": "/vu paʁ.le bjɛ̃ fʁɑ̃.sɛ/",
+    "soundEn": "voo pahr-lay byaⁿ frahⁿ-SEH",
+    "soundRu": "ву пар-лэ бьэⁿ фраⁿ-сэ́",
+    "context": "Скромный ответ: {{Merci, j'essaie !|мэр-си́, жэ-сэ́|спасибо, стараюсь!}}",
+    "breakdown": [
+      {
+        "text": "vous parlez",
+        "soundRu": "ву пар-лэ́",
+        "en": "you speak",
+        "ru": "вы говорите"
+      },
+      {
+        "text": "bien",
+        "soundRu": "бьэⁿ",
+        "en": "well",
+        "ru": "хорошо"
+      },
+      {
+        "text": "français",
+        "soundRu": "фраⁿ-сэ́",
+        "en": "French",
+        "ru": "по-французски"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/vous-parlez-bien-francais.mp3",
+    "verified": false
+  },
+  {
+    "id": "et-toi",
+    "concept": "and-you",
+    "text": "Et toi ?",
+    "en": "And you? (informal)",
+    "ru": "А ты?",
+    "ipa": "/e twa/",
+    "soundEn": "ay TWAH",
+    "soundRu": "э туа́",
+    "context": "{{Ça va ? — Ça va, et toi ?|са ва́, са ва́, э туа́|как дела? — нормально, а ты?}}",
+    "breakdown": [
+      {
+        "text": "et",
+        "soundRu": "э",
+        "en": "and",
+        "ru": "и, а"
+      },
+      {
+        "text": "toi",
+        "soundRu": "туа",
+        "en": "you",
+        "ru": "ты"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/et-toi.mp3",
+    "verified": false
+  },
+  {
+    "id": "et-vous",
+    "concept": "and-you-polite",
+    "text": "Et vous ?",
+    "en": "And you? (polite)",
+    "ru": "А вы?",
+    "ipa": "/e vu/",
+    "soundEn": "ay VOO",
+    "soundRu": "э ву́",
+    "context": "{{Très bien, merci. Et vous ?|трэ бьэ́ⁿ, мэр-си́, э ву́|очень хорошо, спасибо. А вы?}}",
+    "breakdown": [
+      {
+        "text": "et",
+        "soundRu": "э",
+        "en": "and",
+        "ru": "и, а"
+      },
+      {
+        "text": "vous",
+        "soundRu": "ву",
+        "en": "you (polite)",
+        "ru": "вы"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/et-vous.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-viens-de-russie",
+    "concept": "im-from-russia",
+    "text": "Je viens de Russie",
+    "en": "I'm from Russia",
+    "ru": "Я из России",
+    "ipa": "/ʒə vjɛ̃ də ʁy.si/",
+    "soundEn": "zhuh vyaⁿ duh rü-SEE",
+    "soundRu": "жё вьэⁿ дё рю-си́",
+    "context": "Буквально «я прихожу из России». Национальность — {{Je suis russe|жё сюи рю́с|я русский / русская}}.",
+    "breakdown": [
+      {
+        "text": "je viens",
+        "soundRu": "жё вьэ́ⁿ",
+        "en": "I come",
+        "ru": "я приехал"
+      },
+      {
+        "text": "de Russie",
+        "soundRu": "дё рю-си́",
+        "en": "from Russia",
+        "ru": "из России"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/je-viens-de-russie.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-etes-ici-depuis-longtemps",
+    "concept": "how-long-have-you-been-here",
+    "text": "Vous êtes ici depuis longtemps ?",
+    "en": "How long have you been here?",
+    "ru": "Давно вы здесь?",
+    "ipa": "/vu.zɛt i.si də.pɥi lɔ̃.tɑ̃/",
+    "soundEn": "voo-zet ee-see duh-pwee lohⁿ-TAHⁿ",
+    "soundRu": "ву-зэт и-си дё-пюи лоⁿ-та́ⁿ",
+    "context": "С {{depuis|дё-пюи́|с, уже (какое-то время)}} французы говорят в настоящем времени: «вы здесь с давних пор?»",
+    "breakdown": [
+      {
+        "text": "vous êtes",
+        "soundRu": "ву-зэ́т",
+        "en": "you are",
+        "ru": "вы (есть)"
+      },
+      {
+        "text": "ici",
+        "soundRu": "и-си́",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "depuis longtemps",
+        "soundRu": "дё-пюи лоⁿ-та́ⁿ",
+        "en": "for a long time",
+        "ru": "давно"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/vous-etes-ici-depuis-longtemps.mp3",
+    "verified": false
+  },
+  {
+    "id": "jhabite-ici-depuis-un-an",
+    "concept": "ive-lived-here-for-a-year",
+    "text": "J'habite ici depuis un an",
+    "en": "I've lived here for a year",
+    "ru": "Я живу здесь уже год",
+    "ipa": "/ʒa.bi.ti.si də.pɥi ɛ̃.nɑ̃/",
+    "soundEn": "zhah-bee-tee-see duh-pwee aⁿ-NAHⁿ",
+    "soundRu": "жа-би-ти-си дё-пюи эⁿ-на́ⁿ",
+    "context": "Настоящее время, как в русском: «живу уже год». Связка {{un an|эⁿ-на́ⁿ|один год}} — «эⁿ-наⁿ».",
+    "breakdown": [
+      {
+        "text": "j'habite",
+        "soundRu": "жа-би́т",
+        "en": "I live",
+        "ru": "я живу"
+      },
+      {
+        "text": "ici",
+        "soundRu": "и-си́",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "depuis un an",
+        "soundRu": "дё-пюи эⁿ-на́ⁿ",
+        "en": "for a year (now)",
+        "ru": "уже год"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/jhabite-ici-depuis-un-an.mp3",
+    "verified": false
+  },
+  {
+    "id": "japprends-le-francais",
+    "concept": "im-learning-the-language",
+    "text": "J'apprends le français",
+    "en": "I'm learning French",
+    "ru": "Я учу французский",
+    "ipa": "/ʒa.pʁɑ̃ lə fʁɑ̃.sɛ/",
+    "soundEn": "zhah-prahⁿ luh frahⁿ-SEH",
+    "soundRu": "жа-праⁿ лё фраⁿ-сэ́",
+    "breakdown": [
+      {
+        "text": "j'apprends",
+        "soundRu": "жа-пра́ⁿ",
+        "en": "I'm learning",
+        "ru": "я учу"
+      },
+      {
+        "text": "le français",
+        "soundRu": "лё фраⁿ-сэ́",
+        "en": "French",
+        "ru": "французский"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "J'apprends le français depuis six mois",
+        "soundEn": "zhah-prahⁿ luh frahⁿ-seh duh-pwee see MWAH",
+        "soundRu": "жа-праⁿ лё фраⁿ-сэ дё-пюи си муа́",
+        "ipa": "/ʒa.pʁɑ̃ lə fʁɑ̃.sɛ də.pɥi si mwa/",
+        "note": "«учу французский полгода»",
+        "audio": "audio/fr/phrases/japprends-le-francais.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/japprends-le-francais.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-nai-pas-bien-compris",
+    "concept": "i-didnt-catch-that",
+    "text": "Je n'ai pas bien compris",
+    "en": "I didn't catch that",
+    "ru": "Я не расслышал(а), не понял(а)",
+    "ipa": "/ʒə ne pa bjɛ̃ kɔ̃.pʁi/",
+    "soundEn": "zhuh nay pah byaⁿ kohⁿ-PREE",
+    "soundRu": "жё нэ па бьэⁿ коⁿ-при́",
+    "context": "Говорить {{Quoi ?|куа|что?}} — грубовато.",
+    "breakdown": [
+      {
+        "text": "je n'ai pas compris",
+        "soundRu": "жё нэ па коⁿ-при́",
+        "en": "I didn't understand",
+        "ru": "я не понял(а)"
+      },
+      {
+        "text": "bien",
+        "soundRu": "бьэⁿ",
+        "en": "well",
+        "ru": "хорошо"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Pardon ?",
+        "soundEn": "pahr-DOHⁿ",
+        "soundRu": "пар-до́ⁿ",
+        "ipa": "/paʁ.dɔ̃/",
+        "note": "коротко: «простите, что?»",
+        "audio": "audio/fr/phrases/je-nai-pas-bien-compris.also-1.mp3"
+      },
+      {
+        "text": "Comment ?",
+        "soundEn": "koh-MAHⁿ",
+        "soundRu": "ко-ма́ⁿ",
+        "ipa": "/kɔ.mɑ̃/",
+        "note": "«как, простите?», в разговоре",
+        "audio": "audio/fr/phrases/je-nai-pas-bien-compris.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/je-nai-pas-bien-compris.mp3",
+    "verified": false
+  },
+  {
+    "id": "moi-de-meme",
+    "concept": "nice-to-meet-you-too",
+    "text": "Moi de même",
+    "en": "Nice to meet you too (Likewise)",
+    "ru": "Мне тоже (приятно)",
+    "ipa": "/mwa də mɛm/",
+    "soundEn": "mwah duh MEM",
+    "soundRu": "муа дё мэ́м",
+    "context": "Ответ на {{Enchanté(e) !|аⁿ-шаⁿ-тэ́|очень приятно}}.",
+    "breakdown": [
+      {
+        "text": "moi",
+        "soundRu": "муа",
+        "en": "me",
+        "ru": "я, мне"
+      },
+      {
+        "text": "de même",
+        "soundRu": "дё мэ́м",
+        "en": "likewise",
+        "ru": "так же"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Enchanté !",
+        "soundEn": "ahⁿ-shahⁿ-TAY",
+        "soundRu": "аⁿ-шаⁿ-тэ́",
+        "ipa": "/ɑ̃.ʃɑ̃.te/",
+        "note": "чаще всего на «Enchanté» отвечают тем же словом",
+        "audio": "audio/fr/phrases/moi-de-meme.also-1.mp3"
+      },
+      {
+        "text": "Également",
+        "soundEn": "ay-gahl-MAHⁿ",
+        "soundRu": "э-галь-ма́ⁿ",
+        "ipa": "/e.ɡal.mɑ̃/",
+        "note": "«взаимно»",
+        "audio": "audio/fr/phrases/moi-de-meme.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/moi-de-meme.mp3",
+    "verified": false
+  },
+  {
+    "id": "quel-temps-fait-il",
+    "concept": "whats-the-weather-like",
+    "text": "Quel temps fait-il ?",
+    "en": "What's the weather like?",
+    "ru": "Какая погода?",
+    "ipa": "/kɛl tɑ̃ fɛ.til/",
+    "soundEn": "kel tahⁿ feh-TEEL",
+    "soundRu": "кэль таⁿ фэ-ти́ль",
+    "context": "{{le temps|лё та́ⁿ|погода; время}} значит и «погода», и «время».",
+    "breakdown": [
+      {
+        "text": "quel temps",
+        "soundRu": "кэль та́ⁿ",
+        "en": "what weather",
+        "ru": "какая погода"
+      },
+      {
+        "text": "fait-il",
+        "soundRu": "фэ-ти́ль",
+        "en": "is it (making)",
+        "ru": "(она) делает"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Il fait quel temps ?",
+        "soundEn": "eel feh kel TAHⁿ",
+        "soundRu": "иль фэ кэль та́ⁿ",
+        "ipa": "/il fɛ kɛl tɑ̃/",
+        "note": "в разговоре",
+        "audio": "audio/fr/phrases/quel-temps-fait-il.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/quel-temps-fait-il.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-fait-beau",
+    "concept": "the-weather-is-nice",
+    "text": "Il fait beau",
+    "en": "The weather is nice",
+    "ru": "Хорошая погода",
+    "ipa": "/il fɛ bo/",
+    "soundEn": "eel feh BOH",
+    "soundRu": "иль фэ бо́",
+    "context": "Плохая погода — {{Il fait mauvais|иль фэ мо-вэ́|плохая погода}}; солнечно — {{Il y a du soleil|иль-я дю со-лэ́й|солнечно}}.",
+    "breakdown": [
+      {
+        "text": "il fait",
+        "soundRu": "иль фэ́",
+        "en": "it is (weather)",
+        "ru": "(погода) стоит"
+      },
+      {
+        "text": "beau",
+        "soundRu": "бо",
+        "en": "nice",
+        "ru": "хорошая"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/il-fait-beau.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-pleut",
+    "concept": "its-raining",
+    "text": "Il pleut",
+    "en": "It's raining",
+    "ru": "Идёт дождь",
+    "ipa": "/il plø/",
+    "soundEn": "eel PLUH",
+    "soundRu": "иль плё́",
+    "context": "Дождь — {{la pluie|ла плюи́|дождь}}. Зонт — {{le parapluie|лё па-ра-плюи́|зонтик}}. Снег идёт — {{Il neige|иль нэ́ж|идёт снег}}.",
+    "breakdown": [
+      {
+        "text": "il pleut",
+        "soundRu": "иль плё́",
+        "en": "it rains",
+        "ru": "идёт дождь"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/il-pleut.mp3",
+    "verified": false
+  },
+  {
+    "id": "felicitations",
+    "concept": "congratulations",
+    "text": "Félicitations !",
+    "en": "Congratulations!",
+    "ru": "Поздравляю!",
+    "ipa": "/fe.li.si.ta.sjɔ̃/",
+    "soundEn": "fay-lee-see-tah-SYOHⁿ",
+    "soundRu": "фэ-ли-си-та-сьо́ⁿ",
+    "context": "Говорят и друзьям, и незнакомым.",
+    "breakdown": [
+      {
+        "text": "félicitations",
+        "soundRu": "фэ-ли-си-та-сьо́ⁿ",
+        "en": "congratulations",
+        "ru": "поздравления"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Bravo !",
+        "soundEn": "brah-VOH",
+        "soundRu": "бра-во́",
+        "ipa": "/bʁa.vo/",
+        "note": "другу: «молодец!»",
+        "audio": "audio/fr/phrases/felicitations.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/felicitations.mp3",
+    "verified": false
+  },
+  {
+    "id": "toutes-mes-felicitations",
+    "concept": "congratulations-polite",
+    "text": "Toutes mes félicitations !",
+    "en": "Congratulations! (warm, polite)",
+    "ru": "Примите мои поздравления!",
+    "ipa": "/tut me fe.li.si.ta.sjɔ̃/",
+    "soundEn": "toot may fay-lee-see-tah-SYOHⁿ",
+    "soundRu": "тут мэ фэ-ли-си-та-сьо́ⁿ",
+    "context": "Торжественнее; подходит для открыток и коллег.",
+    "breakdown": [
+      {
+        "text": "toutes mes",
+        "soundRu": "тут мэ́",
+        "en": "all my",
+        "ru": "все мои"
+      },
+      {
+        "text": "félicitations",
+        "soundRu": "фэ-ли-си-та-сьо́ⁿ",
+        "en": "congratulations",
+        "ru": "поздравления"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/toutes-mes-felicitations.mp3",
+    "verified": false
+  },
+  {
+    "id": "joyeux-anniversaire",
+    "concept": "happy-birthday",
+    "text": "Joyeux anniversaire !",
+    "en": "Happy birthday!",
+    "ru": "С днём рождения!",
+    "ipa": "/ʒwa.jø.za.ni.vɛʁ.sɛʁ/",
+    "soundEn": "zhwah-yuh-zah-nee-vehr-SEHR",
+    "soundRu": "жуа-йё-за-ни-вэр-сэ́р",
+    "context": "Связка «з»: {{joyeux anniversaire|жуа-йё-за-ни-вэр-сэ́р|с днём рождения}}. {{anniversaire|а-ни-вэр-сэ́р|годовщина; день рождения}} — и день рождения, и годовщина.",
+    "breakdown": [
+      {
+        "text": "joyeux",
+        "soundRu": "жуа-йё́",
+        "en": "happy",
+        "ru": "радостный"
+      },
+      {
+        "text": "anniversaire",
+        "soundRu": "а-ни-вэр-сэ́р",
+        "en": "birthday",
+        "ru": "день рождения"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Bon anniversaire !",
+        "soundEn": "boh-nah-nee-vehr-SEHR",
+        "soundRu": "бо-на-ни-вэр-сэ́р",
+        "ipa": "/bɔ.na.ni.vɛʁ.sɛʁ/",
+        "note": "так же часто",
+        "audio": "audio/fr/phrases/joyeux-anniversaire.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/joyeux-anniversaire.mp3",
+    "verified": false
+  },
+  {
+    "id": "bonne-chance",
+    "concept": "good-luck",
+    "text": "Bonne chance !",
+    "en": "Good luck!",
+    "ru": "Удачи!",
+    "ipa": "/bɔn ʃɑ̃s/",
+    "soundEn": "bon SHAHⁿS",
+    "soundRu": "бон ша́ⁿс",
+    "context": "{{Bon courage !|боⁿ ку-ра́ж|держитесь!}} французы говорят очень часто — например, человеку, который идёт на работу.",
+    "breakdown": [
+      {
+        "text": "bonne",
+        "soundRu": "бон",
+        "en": "good",
+        "ru": "хорошая"
+      },
+      {
+        "text": "chance",
+        "soundRu": "шаⁿс",
+        "en": "luck",
+        "ru": "удача"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Bon courage !",
+        "soundEn": "bohⁿ koo-RAHZH",
+        "soundRu": "боⁿ ку-ра́ж",
+        "ipa": "/bɔ̃ ku.ʁaʒ/",
+        "note": "«держись!», перед трудным делом или работой",
+        "audio": "audio/fr/phrases/bonne-chance.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/bonne-chance.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-avez-une-famille",
+    "concept": "do-you-have-a-family",
+    "text": "Vous avez une famille ?",
+    "en": "Do you have a family?",
+    "ru": "У вас есть семья?",
+    "ipa": "/vu.za.ve yn fa.mij/",
+    "soundEn": "voo-zah-vay ün fah-MEEY",
+    "soundRu": "ву-за-вэ юн фа-ми́й",
+    "context": "Буквы {{ille|ий|(сочетание букв)}} в {{famille|фа-ми́й|семья}} читаются «ий».",
+    "breakdown": [
+      {
+        "text": "vous avez",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "у вас есть"
+      },
+      {
+        "text": "une famille",
+        "soundRu": "юн фа-ми́й",
+        "en": "a family",
+        "ru": "семья"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/vous-avez-une-famille.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-avez-des-enfants",
+    "concept": "do-you-have-children",
+    "text": "Vous avez des enfants ?",
+    "en": "Do you have children?",
+    "ru": "У вас есть дети?",
+    "ipa": "/vu.za.ve de.zɑ̃.fɑ̃/",
+    "soundEn": "voo-zah-vay day-zahⁿ-FAHⁿ",
+    "soundRu": "ву-за-вэ дэ-заⁿ-фа́ⁿ",
+    "context": "Две связки: {{vous avez|ву-за-вэ́|у вас есть}} и {{des enfants|дэ-заⁿ-фа́ⁿ|дети}}.",
+    "breakdown": [
+      {
+        "text": "vous avez",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "у вас есть"
+      },
+      {
+        "text": "des enfants",
+        "soundRu": "дэ-заⁿ-фа́ⁿ",
+        "en": "children",
+        "ru": "дети"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/vous-avez-des-enfants.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-travaillez-ou",
+    "concept": "where-do-you-work",
+    "text": "Vous travaillez où ?",
+    "en": "Where do you work?",
+    "ru": "Где вы работаете?",
+    "ipa": "/vu tʁa.va.je u/",
+    "soundEn": "voo trah-vah-yay OO",
+    "soundRu": "ву тра-ва-йэ у́",
+    "breakdown": [
+      {
+        "text": "vous travaillez",
+        "soundRu": "ву тра-ва-йэ́",
+        "en": "you work",
+        "ru": "вы работаете"
+      },
+      {
+        "text": "où",
+        "soundRu": "у",
+        "en": "where",
+        "ru": "где"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Où travaillez-vous ?",
+        "soundEn": "oo trah-vah-yay-VOO",
+        "soundRu": "у тра-ва-йэ-ву́",
+        "ipa": "/u tʁa.va.je.vu/",
+        "note": "книжный порядок слов",
+        "audio": "audio/fr/phrases/vous-travaillez-ou.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/vous-travaillez-ou.mp3",
+    "verified": false
+  },
+  {
+    "id": "jaime-beaucoup-la-france",
+    "concept": "i-really-like-the-country",
+    "text": "J'aime beaucoup la France",
+    "en": "I really like France",
+    "ru": "Мне очень нравится Франция",
+    "ipa": "/ʒɛm bo.ku la fʁɑ̃s/",
+    "soundEn": "zhem boh-koo lah FRAHⁿS",
+    "soundRu": "жэм бо-ку ла фра́ⁿс",
+    "context": "Названия стран — с артиклем: {{la France|ла фра́ⁿс|Франция}}, {{la Russie|ла рю-си́|Россия}}.",
+    "breakdown": [
+      {
+        "text": "j'aime",
+        "soundRu": "жэм",
+        "en": "I like, I love",
+        "ru": "я люблю"
+      },
+      {
+        "text": "beaucoup",
+        "soundRu": "бо-ку́",
+        "en": "a lot",
+        "ru": "очень"
+      },
+      {
+        "text": "la France",
+        "soundRu": "ла фра́ⁿс",
+        "en": "France",
+        "ru": "Франция"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/jaime-beaucoup-la-france.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-se-fait-la-bise",
+    "text": "On se fait la bise ?",
+    "en": "Shall we kiss on the cheek? (la bise)",
+    "ru": "Поцелуемся при встрече?",
+    "ipa": "/ɔ̃ sə fɛ la biz/",
+    "soundEn": "ohⁿ suh feh lah BEEZ",
+    "soundRu": "оⁿ сё фэ ла би́з",
+    "context": "{{la bise|ла би́з|поцелуй в щёку}} — приветствие среди друзей и знакомых: касаются щеками, 2 раза (в некоторых регионах 3 или 4). С незнакомыми и на работе обычно жмут руку.",
+    "breakdown": [
+      {
+        "text": "on se fait",
+        "soundRu": "оⁿ сё фэ́",
+        "en": "we do (to each other)",
+        "ru": "мы делаем друг другу"
+      },
+      {
+        "text": "la bise",
+        "soundRu": "ла би́з",
+        "en": "cheek kiss",
+        "ru": "поцелуй в щёку"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/on-se-fait-la-bise.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-se-tutoie",
+    "text": "On se tutoie ?",
+    "en": "Shall we say «tu»?",
+    "ru": "Перейдём на «ты»?",
+    "ipa": "/ɔ̃ sə ty.twa/",
+    "soundEn": "ohⁿ suh tü-TWAH",
+    "soundRu": "оⁿ сё тю-туа́",
+    "context": "Обращаться на {{tu|тю|ты}} — {{tutoyer|тю-туа-йэ́|быть на «ты»}}, на {{vous|ву|вы}} — {{vouvoyer|ву-вуа-йэ́|быть на «вы»}}. Обычно предлагает старший или женщина.",
+    "breakdown": [
+      {
+        "text": "on se tutoie",
+        "soundRu": "оⁿ сё тю-туа́",
+        "en": "we say «tu» to each other",
+        "ru": "мы на «ты»"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/on-se-tutoie.mp3",
+    "verified": false
+  },
+  {
+    "id": "bon-week-end",
+    "text": "Bon week-end !",
+    "en": "Have a nice weekend!",
+    "ru": "Хороших выходных!",
+    "ipa": "/bɔ̃ wi.kɛnd/",
+    "soundEn": "bohⁿ wee-KEND",
+    "soundRu": "боⁿ уи-кэ́нд",
+    "context": "В пятницу так прощаются в магазине и на работе. Ответ: {{Merci, vous aussi !|мэр-си́, ву-зо-си́|спасибо, вам тоже!}}",
+    "breakdown": [
+      {
+        "text": "bon",
+        "soundRu": "боⁿ",
+        "en": "good",
+        "ru": "хороший"
+      },
+      {
+        "text": "week-end",
+        "soundRu": "уи-кэ́нд",
+        "en": "weekend",
+        "ru": "выходные"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/fr/phrases/bon-week-end.mp3",
+    "verified": false
+  }
+]
