@@ -1,0 +1,1073 @@
+[
+  {
+    "id": "jakie-dokumenty-sa-potrzebne",
+    "concept": "what-documents-are-needed",
+    "text": "Jakie dokumenty są potrzebne?",
+    "en": "What documents are needed?",
+    "ru": "Какие документы нужны?",
+    "ipa": "/ˈjakjɛ dɔkuˈmɛntɨ sɔ̃ pɔˈtʂɛbnɛ/",
+    "soundEn": "YAH-kyeh doh-koo-MEN-tih son poh-TSHEB-neh",
+    "soundRu": "я́-ке до-ку-мэ́н-ты сон по-тшэ́б-нэ",
+    "breakdown": [
+      {
+        "text": "jakie",
+        "soundRu": "я́-ке",
+        "en": "what",
+        "ru": "какие"
+      },
+      {
+        "text": "dokumenty",
+        "soundRu": "до-ку-мэ́н-ты",
+        "en": "documents",
+        "ru": "документы"
+      },
+      {
+        "text": "są",
+        "soundRu": "сон",
+        "en": "are",
+        "ru": "есть"
+      },
+      {
+        "text": "potrzebne",
+        "soundRu": "по-тшэ́б-нэ",
+        "en": "needed",
+        "ru": "нужны"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/jakie-dokumenty-sa-potrzebne.mp3",
+    "verified": false
+  },
+  {
+    "id": "chce-zlozyc-wniosek-o-karte-pobytu",
+    "concept": "i-want-a-residence-permit",
+    "text": "Chcę złożyć wniosek o kartę pobytu",
+    "en": "I want to apply for a residence permit",
+    "ru": "Я хочу подать заявление на вид на жительство",
+    "ipa": "/xt͡sɛ ˈzwɔʐɨt͡ɕ ˈvɲɔsɛk ɔ ˈkartɛ pɔˈbɨtu/",
+    "soundEn": "khtseh ZWOH-zhich VNYOH-sek oh KAHR-teh poh-BIH-too",
+    "soundRu": "хцэ зу̯о́-жычь внё́-сэк о ка́р-тэ по-бы́-ту",
+    "context": "Подают в {{urząd wojewódzki|у́-жонт во-е-ву́ц-ки|воеводское управление}}, обычно по записи.",
+    "breakdown": [
+      {
+        "text": "chcę",
+        "soundRu": "хцэ",
+        "en": "I want",
+        "ru": "хочу"
+      },
+      {
+        "text": "złożyć",
+        "soundRu": "зу̯о́-жычь",
+        "en": "to submit",
+        "ru": "подать"
+      },
+      {
+        "text": "wniosek",
+        "soundRu": "внё́-сэк",
+        "en": "application",
+        "ru": "заявление"
+      },
+      {
+        "text": "o",
+        "soundRu": "о",
+        "en": "for",
+        "ru": "на"
+      },
+      {
+        "text": "kartę pobytu",
+        "soundRu": "ка́р-тэ по-бы́-ту",
+        "en": "residence card",
+        "ru": "карту побыту"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/chce-zlozyc-wniosek-o-karte-pobytu.mp3",
+    "verified": false
+  },
+  {
+    "id": "jestem-umowiony-jestem-umowiona",
+    "concept": "i-have-an-appointment",
+    "text": "Jestem umówiony / Jestem umówiona",
+    "en": "I have an appointment (man / woman)",
+    "ru": "У меня запись",
+    "ipa": "/ˈjɛstɛm umuˈvjɔnɨ ‖ ˈjɛstɛm umuˈvjɔna/",
+    "soundEn": "YES-tem oo-moo-VYOH-nih / YES-tem oo-moo-VYOH-nah",
+    "soundRu": "е́с-тэм у-му-вьо́-ны / е́с-тэм у-му-вьо́-на",
+    "breakdown": [
+      {
+        "text": "jestem",
+        "soundRu": "е́с-тэм",
+        "en": "I am",
+        "ru": "я есть"
+      },
+      {
+        "text": "umówiony",
+        "soundRu": "у-му-вьо́-ны",
+        "en": "booked (man)",
+        "ru": "записан"
+      },
+      {
+        "text": "umówiona",
+        "soundRu": "у-му-вьо́-на",
+        "en": "booked (woman)",
+        "ru": "записана"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Mam wizytę na dziesiątą",
+        "soundEn": "mahm vee-ZIH-teh nah jeh-SHOHN-ton",
+        "soundRu": "мам ви-зы́-тэ на дже-сьо́н-тон",
+        "ipa": "/mam viˈzɨtɛ na d͡ʑɛˈɕɔntɔ̃/",
+        "note": "«у меня запись на десять»",
+        "audio": "audio/pl/phrases/jestem-umowiony-jestem-umowiona.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/jestem-umowiony-jestem-umowiona.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-teraz-moja-kolej",
+    "concept": "is-it-my-turn",
+    "text": "Czy teraz moja kolej?",
+    "en": "Is it my turn?",
+    "ru": "Моя очередь?",
+    "ipa": "/t͡ʂɨ ˈtɛras ˈmɔja ˈkɔlɛj/",
+    "soundEn": "chih TEH-rahs MOH-yah KOH-ley",
+    "soundRu": "чы тэ́-рас мо́-я ко́-лей",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "teraz",
+        "soundRu": "тэ́-рас",
+        "en": "now",
+        "ru": "сейчас"
+      },
+      {
+        "text": "moja",
+        "soundRu": "мо́-я",
+        "en": "my",
+        "ru": "моя"
+      },
+      {
+        "text": "kolej",
+        "soundRu": "ко́-лей",
+        "en": "turn",
+        "ru": "очередь"
+      }
+    ],
+    "categories": [
+      "documents",
+      "queues"
+    ],
+    "audio": "audio/pl/phrases/czy-teraz-moja-kolej.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-mam-podpisac",
+    "concept": "where-do-i-sign",
+    "text": "Gdzie mam podpisać?",
+    "en": "Where do I sign?",
+    "ru": "Где расписаться?",
+    "ipa": "/ɡd͡ʑɛ mam pɔtˈpisat͡ɕ/",
+    "soundEn": "gjeh mahm poht-PEE-sahch",
+    "soundRu": "гдже мам пот-пи́-сачь",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I should",
+        "ru": "мне нужно"
+      },
+      {
+        "text": "podpisać",
+        "soundRu": "пот-пи́-сачь",
+        "en": "to sign",
+        "ru": "подписать"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/gdzie-mam-podpisac.mp3",
+    "verified": false
+  },
+  {
+    "id": "potrzebuje-kopii",
+    "concept": "i-need-a-copy",
+    "text": "Potrzebuję kopii",
+    "en": "I need a copy",
+    "ru": "Мне нужна копия",
+    "ipa": "/pɔtʂɛˈbujɛ ˈkɔpji/",
+    "soundEn": "poh-tsheh-BOO-yeh KOH-pyee",
+    "soundRu": "по-тшэ-бу́-е ко́-пи",
+    "context": "Ксерокопию называют {{ksero|ксэ́-ро|ксерокс}}: {{Gdzie mogę zrobić ksero|гдже мо́-гэ зро́-бичь ксэ́-ро|где сделать копию}}.",
+    "breakdown": [
+      {
+        "text": "potrzebuję",
+        "soundRu": "по-тшэ-бу́-е",
+        "en": "I need",
+        "ru": "нуждаюсь"
+      },
+      {
+        "text": "kopii",
+        "soundRu": "ко́-пи",
+        "en": "a copy",
+        "ru": "копии"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/potrzebuje-kopii.mp3",
+    "verified": false
+  },
+  {
+    "id": "kiedy-bedzie-gotowe",
+    "concept": "when-will-it-be-ready",
+    "text": "Kiedy będzie gotowe?",
+    "en": "When will it be ready?",
+    "ru": "Когда будет готово?",
+    "ipa": "/ˈkjɛdɨ ˈbɛɲd͡ʑɛ ɡɔˈtɔvɛ/",
+    "soundEn": "KYEH-dih BEN-jeh goh-TOH-veh",
+    "soundRu": "ке́-ды бэ́н-дже го-то́-вэ",
+    "breakdown": [
+      {
+        "text": "kiedy",
+        "soundRu": "ке́-ды",
+        "en": "when",
+        "ru": "когда"
+      },
+      {
+        "text": "będzie",
+        "soundRu": "бэ́н-дже",
+        "en": "will be",
+        "ru": "будет"
+      },
+      {
+        "text": "gotowe",
+        "soundRu": "го-то́-вэ",
+        "en": "ready",
+        "ru": "готово"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/kiedy-bedzie-gotowe.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-tlumaczenie-musi-byc-przysiegle",
+    "concept": "does-the-translation-have-to-be-notarized",
+    "text": "Czy tłumaczenie musi być przysięgłe?",
+    "en": "Does the translation have to be certified?",
+    "ru": "Перевод должен быть присяжным?",
+    "ipa": "/t͡ʂɨ twumaˈt͡ʂɛɲɛ ˈmuɕi bɨt͡ɕ pʂɨˈɕɛŋɡwɛ/",
+    "soundEn": "chih twoo-mah-CHEH-nyeh MOO-shee bich pshih-SHEN-gweh",
+    "soundRu": "чы ту̯у-ма-чэ́-нье му́-си бычь пшы-сье́н-гу̯э",
+    "context": "В Польше официальный перевод делает {{tłumacz przysięgły|ту̯у́-мач пшы-сье́н-гу̯ы|присяжный переводчик}}, нотариус не нужен.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "tłumaczenie",
+        "soundRu": "ту̯у-ма-чэ́-нье",
+        "en": "translation",
+        "ru": "перевод"
+      },
+      {
+        "text": "musi być",
+        "soundRu": "му́-си бычь",
+        "en": "must be",
+        "ru": "должен быть"
+      },
+      {
+        "text": "przysięgłe",
+        "soundRu": "пшы-сье́н-гу̯э",
+        "en": "sworn, certified",
+        "ru": "присяжный"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/czy-tlumaczenie-musi-byc-przysiegle.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-umiem-pisac-po-polsku",
+    "concept": "i-cant-write-in-the-language",
+    "text": "Nie umiem pisać po polsku",
+    "en": "I can't write in Polish",
+    "ru": "Я не умею писать по-польски",
+    "ipa": "/ɲɛ ˈumjɛm ˈpisat͡ɕ pɔ ˈpɔlsku/",
+    "soundEn": "nyeh OO-myem PEE-sahch poh POHL-skoo",
+    "soundRu": "нье у́-мьем пи́-сачь по по́л-ску",
+    "breakdown": [
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "umiem",
+        "soundRu": "у́-мьем",
+        "en": "I know how",
+        "ru": "умею"
+      },
+      {
+        "text": "pisać",
+        "soundRu": "пи́-сачь",
+        "en": "to write",
+        "ru": "писать"
+      },
+      {
+        "text": "po polsku",
+        "soundRu": "по по́л-ску",
+        "en": "in Polish",
+        "ru": "по-польски"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/nie-umiem-pisac-po-polsku.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-moze-mi-pan-pomoc-wypelnic-formularz",
+    "concept": "please-help-me-fill-in-the-form",
+    "text": "Czy może mi pan pomóc wypełnić formularz?",
+    "en": "Could you help me fill in the form? (to a man)",
+    "ru": "Помогите мне заполнить анкету? (мужчине)",
+    "ipa": "/t͡ʂɨ ˈmɔʐɛ mi pan ˈpɔmut͡s vɨˈpɛwɲit͡ɕ fɔrˈmulaʂ/",
+    "soundEn": "chih MOH-zheh mee pahn POH-moots vih-PEW-nyeech fohr-MOO-lahsh",
+    "soundRu": "чы мо́-жэ ми пан по́-муц вы-пэ́у̯-ничь фор-му́-лаш",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "może",
+        "soundRu": "мо́-жэ",
+        "en": "can",
+        "ru": "может"
+      },
+      {
+        "text": "mi",
+        "soundRu": "ми",
+        "en": "me",
+        "ru": "мне"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "pomóc",
+        "soundRu": "по́-муц",
+        "en": "to help",
+        "ru": "помочь"
+      },
+      {
+        "text": "wypełnić",
+        "soundRu": "вы-пэ́у̯-ничь",
+        "en": "to fill in",
+        "ru": "заполнить"
+      },
+      {
+        "text": "formularz",
+        "soundRu": "фор-му́-лаш",
+        "en": "form",
+        "ru": "анкету"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Czy może mi pani pomóc wypełnić formularz?",
+        "soundEn": "chih MOH-zheh mee PAH-nyee POH-moots vih-PEW-nyeech fohr-MOO-lahsh",
+        "soundRu": "чы мо́-жэ ми па́-ни по́-муц вы-пэ́у̯-ничь фор-му́-лаш",
+        "ipa": "/t͡ʂɨ ˈmɔʐɛ mi ˈpaɲi ˈpɔmut͡s vɨˈpɛwɲit͡ɕ fɔrˈmulaʂ/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/czy-moze-mi-pan-pomoc-wypelnic-formularz.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/czy-moze-mi-pan-pomoc-wypelnic-formularz.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-moge-pobrac-numerek",
+    "concept": "where-do-i-get-a-queue-number",
+    "text": "Gdzie mogę pobrać numerek?",
+    "en": "Where do I get a queue number?",
+    "ru": "Где взять номерок?",
+    "ipa": "/ɡd͡ʑɛ ˈmɔɡɛ ˈpɔbrat͡ɕ nuˈmɛrɛk/",
+    "soundEn": "gjeh MOH-geh POH-brahch noo-MEH-rek",
+    "soundRu": "гдже мо́-гэ по́-брачь ну-мэ́-рэк",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "mogę",
+        "soundRu": "мо́-гэ",
+        "en": "I can",
+        "ru": "могу"
+      },
+      {
+        "text": "pobrać",
+        "soundRu": "по́-брачь",
+        "en": "to take",
+        "ru": "взять"
+      },
+      {
+        "text": "numerek",
+        "soundRu": "ну-мэ́-рэк",
+        "en": "queue ticket",
+        "ru": "номерок"
+      }
+    ],
+    "categories": [
+      "documents",
+      "queues"
+    ],
+    "audio": "audio/pl/phrases/gdzie-moge-pobrac-numerek.mp3",
+    "verified": false
+  },
+  {
+    "id": "do-ktorego-okienka-mam-podejsc",
+    "concept": "which-window-do-i-go-to",
+    "text": "Do którego okienka mam podejść?",
+    "en": "Which window do I go to?",
+    "ru": "К какому окошку подойти?",
+    "ipa": "/dɔ ktuˈrɛɡɔ ɔˈkjɛnka mam ˈpɔdɛjɕt͡ɕ/",
+    "soundEn": "doh ktoo-REH-goh oh-KYEN-kah mahm POH-deyshch",
+    "soundRu": "до кту-рэ́-го о-ке́н-ка мам по́-дэйсьчь",
+    "context": "На табло: номер и {{stanowisko|ста-но-ви́с-ко|окно, место}}, например {{stanowisko pięć|ста-но-ви́с-ко пьенчь|окно пять}}.",
+    "breakdown": [
+      {
+        "text": "do którego",
+        "soundRu": "до кту-рэ́-го",
+        "en": "to which",
+        "ru": "к какому"
+      },
+      {
+        "text": "okienka",
+        "soundRu": "о-ке́н-ка",
+        "en": "window",
+        "ru": "окошку"
+      },
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I should",
+        "ru": "мне нужно"
+      },
+      {
+        "text": "podejść",
+        "soundRu": "по́-дэйсьчь",
+        "en": "to go up to",
+        "ru": "подойти"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/do-ktorego-okienka-mam-podejsc.mp3",
+    "verified": false
+  },
+  {
+    "id": "ile-wynosi-oplata",
+    "concept": "how-much-is-the-fee",
+    "text": "Ile wynosi opłata?",
+    "en": "How much is the fee?",
+    "ru": "Сколько стоит услуга?",
+    "ipa": "/ˈilɛ vɨˈnɔɕi ɔˈpwata/",
+    "soundEn": "EE-leh vih-NOH-shee oh-PWAH-tah",
+    "soundRu": "и́-ле вы-но́-си о-пу̯а́-та",
+    "breakdown": [
+      {
+        "text": "ile",
+        "soundRu": "и́-ле",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "wynosi",
+        "soundRu": "вы-но́-си",
+        "en": "amounts to",
+        "ru": "составляет"
+      },
+      {
+        "text": "opłata",
+        "soundRu": "о-пу̯а́-та",
+        "en": "fee",
+        "ru": "оплата"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/ile-wynosi-oplata.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-mam-zaplacic",
+    "concept": "where-do-i-pay",
+    "text": "Gdzie mam zapłacić?",
+    "en": "Where do I pay?",
+    "ru": "Где мне заплатить?",
+    "ipa": "/ɡd͡ʑɛ mam zaˈpwat͡ɕit͡ɕ/",
+    "soundEn": "gjeh mahm zah-PWAH-cheech",
+    "soundRu": "гдже мам за-пу̯а́-чичь",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I should",
+        "ru": "мне нужно"
+      },
+      {
+        "text": "zapłacić",
+        "soundRu": "за-пу̯а́-чичь",
+        "en": "to pay",
+        "ru": "заплатить"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/gdzie-mam-zaplacic.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-mozna-to-przedluzyc",
+    "concept": "can-i-extend-it",
+    "text": "Czy można to przedłużyć?",
+    "en": "Can it be extended?",
+    "ru": "Можно продлить?",
+    "ipa": "/t͡ʂɨ ˈmɔʐna tɔ pʂɛˈdwuʐɨt͡ɕ/",
+    "soundEn": "chih MOHZH-nah toh psheh-DWOO-zhich",
+    "soundRu": "чы мо́ж-на то пшэ-ду̯у́-жычь",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "można",
+        "soundRu": "мо́ж-на",
+        "en": "one can",
+        "ru": "можно"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "przedłużyć",
+        "soundRu": "пшэ-ду̯у́-жычь",
+        "en": "to extend",
+        "ru": "продлить"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/czy-mozna-to-przedluzyc.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-to-moj-paszport",
+    "concept": "here-is-my-passport",
+    "text": "Proszę, to mój paszport",
+    "en": "Here is my passport",
+    "ru": "Вот мой паспорт",
+    "ipa": "/ˈprɔʂɛ tɔ muj ˈpaʂpɔrt/",
+    "soundEn": "PROH-sheh toh mooy PAHSH-pohrt",
+    "soundRu": "про́-шэ то муй па́ш-порт",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "here you are",
+        "ru": "пожалуйста, вот"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this (is)",
+        "ru": "это"
+      },
+      {
+        "text": "mój",
+        "soundRu": "муй",
+        "en": "my",
+        "ru": "мой"
+      },
+      {
+        "text": "paszport",
+        "soundRu": "па́ш-порт",
+        "en": "passport",
+        "ru": "паспорт"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/prosze-to-moj-paszport.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-rozumiem-moze-pan-wyjasnic-prosciej",
+    "concept": "i-dont-understand-can-you-explain-more-simply",
+    "text": "Nie rozumiem, może pan wyjaśnić prościej?",
+    "en": "I don't understand, can you explain more simply? (to a man)",
+    "ru": "Я не понимаю, объясните попроще? (мужчине)",
+    "ipa": "/ɲɛ rɔˈzumjɛm ˈmɔʐɛ pan vɨˈjaɕɲit͡ɕ ˈprɔɕt͡ɕɛj/",
+    "soundEn": "nyeh roh-ZOO-myem MOH-zheh pahn vih-YAHSH-nyeech PROHSH-chey",
+    "soundRu": "нье ро-зу́-мьем мо́-жэ пан вы-я́сь-ничь про́сь-чей",
+    "breakdown": [
+      {
+        "text": "nie rozumiem",
+        "soundRu": "нье ро-зу́-мьем",
+        "en": "I don't understand",
+        "ru": "не понимаю"
+      },
+      {
+        "text": "może",
+        "soundRu": "мо́-жэ",
+        "en": "can",
+        "ru": "может"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "wyjaśnić",
+        "soundRu": "вы-я́сь-ничь",
+        "en": "to explain",
+        "ru": "объяснить"
+      },
+      {
+        "text": "prościej",
+        "soundRu": "про́сь-чей",
+        "en": "more simply",
+        "ru": "проще"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Nie rozumiem, może pani wyjaśnić prościej?",
+        "soundEn": "nyeh roh-ZOO-myem MOH-zheh PAH-nyee vih-YAHSH-nyeech PROHSH-chey",
+        "soundRu": "нье ро-зу́-мьем мо́-жэ па́-ни вы-я́сь-ничь про́сь-чей",
+        "ipa": "/ɲɛ rɔˈzumjɛm ˈmɔʐɛ ˈpaɲi vɨˈjaɕɲit͡ɕ ˈprɔɕt͡ɕɛj/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/nie-rozumiem-moze-pan-wyjasnic-prosciej.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/nie-rozumiem-moze-pan-wyjasnic-prosciej.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-moge-mowic-po-rosyjsku",
+    "concept": "can-i-speak-russian",
+    "text": "Czy mogę mówić po rosyjsku?",
+    "en": "Can I speak Russian?",
+    "ru": "Можно по-русски?",
+    "ipa": "/t͡ʂɨ ˈmɔɡɛ ˈmuvit͡ɕ pɔ rɔˈsɨjsku/",
+    "soundEn": "chih MOH-geh MOO-veech poh roh-SIY-skoo",
+    "soundRu": "чы мо́-гэ му́-вичь по ро-сы́й-ску",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "mogę",
+        "soundRu": "мо́-гэ",
+        "en": "I can",
+        "ru": "могу"
+      },
+      {
+        "text": "mówić",
+        "soundRu": "му́-вичь",
+        "en": "to speak",
+        "ru": "говорить"
+      },
+      {
+        "text": "po rosyjsku",
+        "soundRu": "по ро-сы́й-ску",
+        "en": "in Russian",
+        "ru": "по-русски"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Czy mogę mówić po angielsku?",
+        "soundEn": "chih MOH-geh MOO-veech poh ahn-GYEL-skoo",
+        "soundRu": "чы мо́-гэ му́-вичь по ан-гье́л-ску",
+        "ipa": "/t͡ʂɨ ˈmɔɡɛ ˈmuvit͡ɕ pɔ anˈɡjɛlsku/",
+        "note": "«можно по-английски?»",
+        "audio": "audio/pl/phrases/czy-moge-mowic-po-rosyjsku.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/czy-moge-mowic-po-rosyjsku.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-czekac-na-swoj-numer",
+    "concept": "wait-for-your-number",
+    "text": "Proszę czekać na swój numer",
+    "en": "Wait for your number",
+    "ru": "Ждите свой номер",
+    "ipa": "/ˈprɔʂɛ ˈt͡ʂɛkat͡ɕ na sfuj ˈnumɛr/",
+    "soundEn": "PROH-sheh CHEH-kahch nah sfooy NOO-mer",
+    "soundRu": "про́-шэ чэ́-качь на сфуй ну́-мэр",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "czekać",
+        "soundRu": "чэ́-качь",
+        "en": "to wait",
+        "ru": "ждать"
+      },
+      {
+        "text": "na swój",
+        "soundRu": "на сфуй",
+        "en": "for your (own)",
+        "ru": "свой"
+      },
+      {
+        "text": "numer",
+        "soundRu": "ну́-мэр",
+        "en": "number",
+        "ru": "номер"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "documents",
+      "queues"
+    ],
+    "audio": "audio/pl/phrases/prosze-czekac-na-swoj-numer.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-wypelnic-ten-formularz",
+    "concept": "fill-in-this-form",
+    "text": "Proszę wypełnić ten formularz",
+    "en": "Fill in this form",
+    "ru": "Заполните эту форму",
+    "ipa": "/ˈprɔʂɛ vɨˈpɛwɲit͡ɕ tɛn fɔrˈmulaʂ/",
+    "soundEn": "PROH-sheh vih-PEW-nyeech ten fohr-MOO-lahsh",
+    "soundRu": "про́-шэ вы-пэ́у̯-ничь тэн фор-му́-лаш",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "wypełnić",
+        "soundRu": "вы-пэ́у̯-ничь",
+        "en": "to fill in",
+        "ru": "заполнить"
+      },
+      {
+        "text": "ten",
+        "soundRu": "тэн",
+        "en": "this",
+        "ru": "этот"
+      },
+      {
+        "text": "formularz",
+        "soundRu": "фор-му́-лаш",
+        "en": "form",
+        "ru": "бланк"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Proszę wypełnić wniosek",
+        "soundEn": "PROH-sheh vih-PEW-nyeech VNYOH-sek",
+        "soundRu": "про́-шэ вы-пэ́у̯-ничь внё́-сэк",
+        "ipa": "/ˈprɔʂɛ vɨˈpɛwɲit͡ɕ ˈvɲɔsɛk/",
+        "note": "«заполните заявление»",
+        "audio": "audio/pl/phrases/prosze-wypelnic-ten-formularz.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/prosze-wypelnic-ten-formularz.mp3",
+    "verified": false
+  },
+  {
+    "id": "potrzebna-jest-kopia",
+    "concept": "you-need-a-copy",
+    "text": "Potrzebna jest kopia",
+    "en": "You need a copy",
+    "ru": "Нужна копия",
+    "ipa": "/pɔˈtʂɛbna jɛst ˈkɔpja/",
+    "soundEn": "poh-TSHEB-nah yest KOH-pyah",
+    "soundRu": "по-тшэ́б-на ест ко́-пья",
+    "breakdown": [
+      {
+        "text": "potrzebna",
+        "soundRu": "по-тшэ́б-на",
+        "en": "needed",
+        "ru": "нужна"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "kopia",
+        "soundRu": "ко́-пья",
+        "en": "copy",
+        "ru": "копия"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/potrzebna-jest-kopia.mp3",
+    "verified": false
+  },
+  {
+    "id": "potrzebne-jest-tlumaczenie-przysiegle",
+    "concept": "you-need-a-translation",
+    "text": "Potrzebne jest tłumaczenie przysięgłe",
+    "en": "You need a certified translation",
+    "ru": "Нужен присяжный перевод",
+    "ipa": "/pɔˈtʂɛbnɛ jɛst twumaˈt͡ʂɛɲɛ pʂɨˈɕɛŋɡwɛ/",
+    "soundEn": "poh-TSHEB-neh yest twoo-mah-CHEH-nyeh pshih-SHEN-gweh",
+    "soundRu": "по-тшэ́б-нэ ест ту̯у-ма-чэ́-нье пшы-сье́н-гу̯э",
+    "breakdown": [
+      {
+        "text": "potrzebne",
+        "soundRu": "по-тшэ́б-нэ",
+        "en": "needed",
+        "ru": "нужен"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "tłumaczenie",
+        "soundRu": "ту̯у-ма-чэ́-нье",
+        "en": "translation",
+        "ru": "перевод"
+      },
+      {
+        "text": "przysięgłe",
+        "soundRu": "пшы-сье́н-гу̯э",
+        "en": "sworn, certified",
+        "ru": "присяжный"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/potrzebne-jest-tlumaczenie-przysiegle.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-przyjsc-za-piec-dni",
+    "concept": "come-back-in-five-days",
+    "text": "Proszę przyjść za pięć dni",
+    "en": "Come back in five days",
+    "ru": "Приходите через пять дней",
+    "ipa": "/ˈprɔʂɛ pʂɨjɕt͡ɕ za pjɛɲt͡ɕ dɲi/",
+    "soundEn": "PROH-sheh pshiyshch zah pyench dnyee",
+    "soundRu": "про́-шэ пшыйсьчь за пьенчь дни",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "przyjść",
+        "soundRu": "пшыйсьчь",
+        "en": "to come",
+        "ru": "прийти"
+      },
+      {
+        "text": "za",
+        "soundRu": "за",
+        "en": "in (time)",
+        "ru": "через"
+      },
+      {
+        "text": "pięć dni",
+        "soundRu": "пьенчь дни",
+        "en": "five days",
+        "ru": "пять дней"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/prosze-przyjsc-za-piec-dni.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeszcze-nie-jest-gotowe",
+    "concept": "its-not-ready-yet",
+    "text": "Jeszcze nie jest gotowe",
+    "en": "It's not ready yet",
+    "ru": "Ещё не готово",
+    "ipa": "/ˈjɛʂt͡ʂɛ ɲɛ jɛst ɡɔˈtɔvɛ/",
+    "soundEn": "YESH-cheh nyeh yest goh-TOH-veh",
+    "soundRu": "е́ш-чэ нье ест го-то́-вэ",
+    "breakdown": [
+      {
+        "text": "jeszcze",
+        "soundRu": "е́ш-чэ",
+        "en": "still",
+        "ru": "ещё"
+      },
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "gotowe",
+        "soundRu": "го-то́-вэ",
+        "en": "ready",
+        "ru": "готово"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/jeszcze-nie-jest-gotowe.mp3",
+    "verified": false
+  },
+  {
+    "id": "jest-gotowe-mozna-odebrac",
+    "concept": "its-ready-you-can-pick-it-up",
+    "text": "Jest gotowe, można odebrać",
+    "en": "It's ready, you can pick it up",
+    "ru": "Готово, можете забрать",
+    "ipa": "/jɛst ɡɔˈtɔvɛ ˈmɔʐna ɔˈdɛbrat͡ɕ/",
+    "soundEn": "yest goh-TOH-veh MOHZH-nah oh-DEH-brahch",
+    "soundRu": "ест го-то́-вэ мо́ж-на о-дэ́-брачь",
+    "breakdown": [
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "gotowe",
+        "soundRu": "го-то́-вэ",
+        "en": "ready",
+        "ru": "готово"
+      },
+      {
+        "text": "można",
+        "soundRu": "мо́ж-на",
+        "en": "one can",
+        "ru": "можно"
+      },
+      {
+        "text": "odebrać",
+        "soundRu": "о-дэ́-брачь",
+        "en": "to pick up",
+        "ru": "забрать"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/jest-gotowe-mozna-odebrac.mp3",
+    "verified": false
+  }
+]

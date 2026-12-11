@@ -365,5 +365,21 @@
     ],
     "audio": "audio/pl/words/anuluj.mp3",
     "verified": false
+  },
+  {
+    "id": "wprowadz-pin",
+    "concept": "enter-your-pin",
+    "text": "Wprowadź PIN",
+    "en": "Enter your PIN",
+    "ru": "Введите ПИН-код",
+    "ipa": "/ˈfprɔvat͡ɕ pin/",
+    "soundEn": "FPROH-vahch peen",
+    "soundRu": "фпро́-вачь пин",
+    "context": "Надпись на терминале и в банкомате. Кассир скажет {{Proszę wpisać PIN|про́-шэ фпи́-сачь пин|введите ПИН}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/wprowadz-pin.mp3",
+    "verified": false
   }
 ]

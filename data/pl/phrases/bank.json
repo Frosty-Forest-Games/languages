@@ -1,0 +1,619 @@
+[
+  {
+    "id": "gdzie-jest-bankomat",
+    "concept": "wheres-an-atm",
+    "text": "Gdzie jest bankomat?",
+    "en": "Where's an ATM?",
+    "ru": "Где банкомат?",
+    "ipa": "/ɡd͡ʑɛ jɛst banˈkɔmat/",
+    "soundEn": "gjeh yest bahn-KOH-maht",
+    "soundRu": "гдже ест бан-ко́-мат",
+    "context": "Лучше банкомат банка: у уличных бывает большая {{prowizja|про-ви́-зья|комиссия}}.",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "bankomat",
+        "soundRu": "бан-ко́-мат",
+        "en": "ATM",
+        "ru": "банкомат"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/gdzie-jest-bankomat.mp3",
+    "verified": false
+  },
+  {
+    "id": "chcialbym-otworzyc-konto-chcialabym-otworzyc-konto",
+    "concept": "i-want-to-open-an-account",
+    "text": "Chciałbym otworzyć konto / Chciałabym otworzyć konto",
+    "en": "I want to open an account (man / woman)",
+    "ru": "Я хотел / хотела бы открыть счёт",
+    "ipa": "/ˈxt͡ɕawbɨm ɔtˈfɔʐɨt͡ɕ ˈkɔntɔ ‖ ˈxt͡ɕawabɨm ɔtˈfɔʐɨt͡ɕ ˈkɔntɔ/",
+    "soundEn": "KHCHAHW-bim oht-FOH-zhich KOHN-toh / KHCHAH-wah-bim oht-FOH-zhich KOHN-toh",
+    "soundRu": "хча́у̯-бым от-фо́-жычь ко́н-то / хча́-у̯а-бым от-фо́-жычь ко́н-то",
+    "breakdown": [
+      {
+        "text": "chciałbym",
+        "soundRu": "хча́у̯-бым",
+        "en": "I'd like (man)",
+        "ru": "я хотел бы"
+      },
+      {
+        "text": "chciałabym",
+        "soundRu": "хча́-у̯а-бым",
+        "en": "I'd like (woman)",
+        "ru": "я хотела бы"
+      },
+      {
+        "text": "otworzyć",
+        "soundRu": "от-фо́-жычь",
+        "en": "to open",
+        "ru": "открыть"
+      },
+      {
+        "text": "konto",
+        "soundRu": "ко́н-то",
+        "en": "account",
+        "ru": "счёт"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/chcialbym-otworzyc-konto-chcialabym-otworzyc-konto.mp3",
+    "verified": false
+  },
+  {
+    "id": "chce-wymienic-dolary",
+    "concept": "i-want-to-change-dollars",
+    "text": "Chcę wymienić dolary",
+    "en": "I want to change dollars",
+    "ru": "Я хочу поменять доллары",
+    "ipa": "/xt͡sɛ vɨˈmjɛɲit͡ɕ dɔˈlarɨ/",
+    "soundEn": "khtseh vih-MYEH-nyeech doh-LAH-rih",
+    "soundRu": "хцэ вы-мье́-ничь до-ла́-ры",
+    "context": "Меняют в {{kantor|ка́н-тор|обменный пункт}}: курс там обычно лучше, чем в банке.",
+    "breakdown": [
+      {
+        "text": "chcę",
+        "soundRu": "хцэ",
+        "en": "I want",
+        "ru": "хочу"
+      },
+      {
+        "text": "wymienić",
+        "soundRu": "вы-мье́-ничь",
+        "en": "to exchange",
+        "ru": "поменять"
+      },
+      {
+        "text": "dolary",
+        "soundRu": "до-ла́-ры",
+        "en": "dollars",
+        "ru": "доллары"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/chce-wymienic-dolary.mp3",
+    "verified": false
+  },
+  {
+    "id": "jaki-jest-dzis-kurs",
+    "concept": "whats-the-rate-today",
+    "text": "Jaki jest dziś kurs?",
+    "en": "What's the rate today?",
+    "ru": "Какой сегодня курс?",
+    "ipa": "/ˈjaki jɛst d͡ʑiɕ kurs/",
+    "soundEn": "YAH-kee yest jeesh koors",
+    "soundRu": "я́-ки ест джись курс",
+    "breakdown": [
+      {
+        "text": "jaki",
+        "soundRu": "я́-ки",
+        "en": "what",
+        "ru": "какой"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "dziś",
+        "soundRu": "джись",
+        "en": "today",
+        "ru": "сегодня"
+      },
+      {
+        "text": "kurs",
+        "soundRu": "курс",
+        "en": "rate",
+        "ru": "курс"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Po ile dolar?",
+        "soundEn": "poh EE-leh DOH-lahr",
+        "soundRu": "по и́-ле до́-лар",
+        "ipa": "/pɔ ˈilɛ ˈdɔlar/",
+        "note": "в обменнике: «почём доллар?»",
+        "audio": "audio/pl/phrases/jaki-jest-dzis-kurs.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/jaki-jest-dzis-kurs.mp3",
+    "verified": false
+  },
+  {
+    "id": "ile-wynosi-prowizja",
+    "concept": "how-much-is-the-commission",
+    "text": "Ile wynosi prowizja?",
+    "en": "How much is the commission?",
+    "ru": "Сколько комиссия?",
+    "ipa": "/ˈilɛ vɨˈnɔɕi prɔˈvizja/",
+    "soundEn": "EE-leh vih-NOH-shee proh-VEE-zyah",
+    "soundRu": "и́-ле вы-но́-си про-ви́-зья",
+    "breakdown": [
+      {
+        "text": "ile",
+        "soundRu": "и́-ле",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "wynosi",
+        "soundRu": "вы-но́-си",
+        "en": "amounts to",
+        "ru": "составляет"
+      },
+      {
+        "text": "prowizja",
+        "soundRu": "про-ви́-зья",
+        "en": "commission",
+        "ru": "комиссия"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Jaka jest prowizja?",
+        "soundEn": "YAH-kah yest proh-VEE-zyah",
+        "soundRu": "я́-ка ест про-ви́-зья",
+        "ipa": "/ˈjaka jɛst prɔˈvizja/",
+        "note": "«какая комиссия?»",
+        "audio": "audio/pl/phrases/ile-wynosi-prowizja.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/ile-wynosi-prowizja.mp3",
+    "verified": false
+  },
+  {
+    "id": "zgubilem-karte-zgubilam-karte",
+    "concept": "i-lost-my-card",
+    "text": "Zgubiłem kartę / Zgubiłam kartę",
+    "en": "I lost my card (man / woman)",
+    "ru": "Я потерял / потеряла карту",
+    "ipa": "/zɡuˈbiwɛm ˈkartɛ ‖ zɡuˈbiwam ˈkartɛ/",
+    "soundEn": "zgoo-BEE-wem KAHR-teh / zgoo-BEE-wahm KAHR-teh",
+    "soundRu": "згу-би́-у̯эм ка́р-тэ / згу-би́-у̯ам ка́р-тэ",
+    "context": "Сразу заблокируйте карту в приложении банка: {{zastrzec kartę|за́с-тшэц ка́р-тэ|заблокировать карту}}.",
+    "breakdown": [
+      {
+        "text": "zgubiłem",
+        "soundRu": "згу-би́-у̯эм",
+        "en": "I lost (man)",
+        "ru": "я потерял"
+      },
+      {
+        "text": "zgubiłam",
+        "soundRu": "згу-би́-у̯ам",
+        "en": "I lost (woman)",
+        "ru": "я потеряла"
+      },
+      {
+        "text": "kartę",
+        "soundRu": "ка́р-тэ",
+        "en": "card",
+        "ru": "карту"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/zgubilem-karte-zgubilam-karte.mp3",
+    "verified": false
+  },
+  {
+    "id": "bankomat-nie-oddal-karty",
+    "concept": "the-atm-didnt-give-my-card-back",
+    "text": "Bankomat nie oddał karty",
+    "en": "The ATM didn't give my card back",
+    "ru": "Банкомат не вернул карту",
+    "ipa": "/banˈkɔmat ɲɛ ˈɔddaw ˈkartɨ/",
+    "soundEn": "bahn-KOH-maht nyeh OHD-dahw KAHR-tih",
+    "soundRu": "бан-ко́-мат нье о́д-дау̯ ка́р-ты",
+    "breakdown": [
+      {
+        "text": "bankomat",
+        "soundRu": "бан-ко́-мат",
+        "en": "ATM",
+        "ru": "банкомат"
+      },
+      {
+        "text": "nie oddał",
+        "soundRu": "нье о́д-дау̯",
+        "en": "didn't give back",
+        "ru": "не отдал"
+      },
+      {
+        "text": "karty",
+        "soundRu": "ка́р-ты",
+        "en": "the card",
+        "ru": "карты"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Bankomat zatrzymał kartę",
+        "soundEn": "bahn-KOH-maht zah-TSHIH-mahw KAHR-teh",
+        "soundRu": "бан-ко́-мат за-тшы́-мау̯ ка́р-тэ",
+        "ipa": "/banˈkɔmat zaˈtʂɨmaw ˈkartɛ/",
+        "note": "«банкомат задержал карту»",
+        "audio": "audio/pl/phrases/bankomat-nie-oddal-karty.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/bankomat-nie-oddal-karty.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-potwierdzenie",
+    "concept": "a-receipt-please",
+    "text": "Poproszę potwierdzenie",
+    "en": "A receipt (confirmation), please",
+    "ru": "Квитанцию, пожалуйста",
+    "ipa": "/pɔˈprɔʂɛ pɔtfjɛrˈd͡zɛɲɛ/",
+    "soundEn": "poh-PROH-sheh poht-fyer-DZEH-nyeh",
+    "soundRu": "по-про́-шэ пот-фьер-дзэ́-нье",
+    "context": "В банке и банкомате чек называется {{potwierdzenie|пот-фьер-дзэ́-нье|подтверждение}}; в магазине — {{paragon|па-ра́-гон|чек}}.",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like",
+        "ru": "попрошу"
+      },
+      {
+        "text": "potwierdzenie",
+        "soundRu": "пот-фьер-дзэ́-нье",
+        "en": "confirmation slip",
+        "ru": "подтверждение"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/poprosze-potwierdzenie.mp3",
+    "verified": false
+  },
+  {
+    "id": "chce-wyplacic-pieniadze",
+    "concept": "i-want-to-withdraw-money",
+    "text": "Chcę wypłacić pieniądze",
+    "en": "I want to withdraw money",
+    "ru": "Я хочу снять деньги",
+    "ipa": "/xt͡sɛ vɨˈpwat͡ɕit͡ɕ pjɛˈɲɔnd͡zɛ/",
+    "soundEn": "khtseh vih-PWAH-cheech pyeh-NYOHN-dzeh",
+    "soundRu": "хцэ вы-пу̯а́-чичь пье-нё́н-дзэ",
+    "breakdown": [
+      {
+        "text": "chcę",
+        "soundRu": "хцэ",
+        "en": "I want",
+        "ru": "хочу"
+      },
+      {
+        "text": "wypłacić",
+        "soundRu": "вы-пу̯а́-чичь",
+        "en": "to withdraw",
+        "ru": "снять"
+      },
+      {
+        "text": "pieniądze",
+        "soundRu": "пье-нё́н-дзэ",
+        "en": "money",
+        "ru": "деньги"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/chce-wyplacic-pieniadze.mp3",
+    "verified": false
+  },
+  {
+    "id": "chce-zrobic-przelew",
+    "concept": "i-want-to-transfer-money",
+    "text": "Chcę zrobić przelew",
+    "en": "I want to transfer money",
+    "ru": "Я хочу сделать перевод",
+    "ipa": "/xt͡sɛ ˈzrɔbit͡ɕ ˈpʂɛlɛf/",
+    "soundEn": "khtseh ZROH-beech PSHEH-lef",
+    "soundRu": "хцэ зро́-бичь пшэ́-леф",
+    "breakdown": [
+      {
+        "text": "chcę",
+        "soundRu": "хцэ",
+        "en": "I want",
+        "ru": "хочу"
+      },
+      {
+        "text": "zrobić",
+        "soundRu": "зро́-бичь",
+        "en": "to make",
+        "ru": "сделать"
+      },
+      {
+        "text": "przelew",
+        "soundRu": "пшэ́-леф",
+        "en": "transfer",
+        "ru": "перевод"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/chce-zrobic-przelew.mp3",
+    "verified": false
+  },
+  {
+    "id": "moja-karta-jest-zablokowana",
+    "concept": "my-card-is-blocked",
+    "text": "Moja karta jest zablokowana",
+    "en": "My card is blocked",
+    "ru": "Моя карта заблокирована",
+    "ipa": "/ˈmɔja ˈkarta jɛst zablɔkɔˈvana/",
+    "soundEn": "MOH-yah KAHR-tah yest zah-bloh-koh-VAH-nah",
+    "soundRu": "мо́-я ка́р-та ест за-бло-ко-ва́-на",
+    "breakdown": [
+      {
+        "text": "moja",
+        "soundRu": "мо́-я",
+        "en": "my",
+        "ru": "моя"
+      },
+      {
+        "text": "karta",
+        "soundRu": "ка́р-та",
+        "en": "card",
+        "ru": "карта"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "zablokowana",
+        "soundRu": "за-бло-ко-ва́-на",
+        "en": "blocked",
+        "ru": "заблокирована"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/moja-karta-jest-zablokowana.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-moge-zaplacic-przelewem",
+    "concept": "can-i-pay-by-transfer",
+    "text": "Czy mogę zapłacić przelewem?",
+    "en": "Can I pay by transfer?",
+    "ru": "Можно оплатить переводом?",
+    "ipa": "/t͡ʂɨ ˈmɔɡɛ zaˈpwat͡ɕit͡ɕ pʂɛˈlɛvɛm/",
+    "soundEn": "chih MOH-geh zah-PWAH-cheech psheh-LEH-vem",
+    "soundRu": "чы мо́-гэ за-пу̯а́-чичь пшэ-ле́-вэм",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "mogę",
+        "soundRu": "мо́-гэ",
+        "en": "I can",
+        "ru": "могу"
+      },
+      {
+        "text": "zapłacić",
+        "soundRu": "за-пу̯а́-чичь",
+        "en": "to pay",
+        "ru": "заплатить"
+      },
+      {
+        "text": "przelewem",
+        "soundRu": "пшэ-ле́-вэм",
+        "en": "by transfer",
+        "ru": "переводом"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Może być BLIK?",
+        "soundEn": "MOH-zheh bich bleek",
+        "soundRu": "мо́-жэ бычь блик",
+        "ipa": "/ˈmɔʐɛ bɨt͡ɕ blik/",
+        "note": "а можно кодом {{BLIK|блик|код оплаты}}?",
+        "audio": "audio/pl/phrases/czy-moge-zaplacic-przelewem.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/czy-moge-zaplacic-przelewem.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-pobrac-numerek",
+    "concept": "take-a-number",
+    "text": "Proszę pobrać numerek",
+    "en": "Take a number",
+    "ru": "Возьмите номерок",
+    "ipa": "/ˈprɔʂɛ ˈpɔbrat͡ɕ nuˈmɛrɛk/",
+    "soundEn": "PROH-sheh POH-brahch noo-MEH-rek",
+    "soundRu": "про́-шэ по́-брачь ну-мэ́-рэк",
+    "context": "Номерок берут в автомате у входа и ждут, пока он появится на табло.",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "pobrać",
+        "soundRu": "по́-брачь",
+        "en": "to take",
+        "ru": "взять"
+      },
+      {
+        "text": "numerek",
+        "soundRu": "ну-мэ́-рэк",
+        "en": "queue ticket",
+        "ru": "номерок"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "bank",
+      "documents",
+      "queues"
+    ],
+    "audio": "audio/pl/phrases/prosze-pobrac-numerek.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-paszport",
+    "concept": "your-passport-please",
+    "text": "Poproszę paszport",
+    "en": "Your passport, please",
+    "ru": "Паспорт, пожалуйста",
+    "ipa": "/pɔˈprɔʂɛ ˈpaʂpɔrt/",
+    "soundEn": "poh-PROH-sheh PAHSH-pohrt",
+    "soundRu": "по-про́-шэ па́ш-порт",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like",
+        "ru": "попрошу"
+      },
+      {
+        "text": "paszport",
+        "soundRu": "па́ш-порт",
+        "en": "passport",
+        "ru": "паспорт"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Paszport, proszę",
+        "soundEn": "PAHSH-pohrt PROH-sheh",
+        "soundRu": "па́ш-порт про́-шэ",
+        "ipa": "/ˈpaʂpɔrt ˈprɔʂɛ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/poprosze-paszport.also-1.mp3"
+      },
+      {
+        "text": "Poproszę dokument",
+        "soundEn": "poh-PROH-sheh doh-KOO-ment",
+        "soundRu": "по-про́-шэ до-ку́-мэнт",
+        "ipa": "/pɔˈprɔʂɛ dɔˈkumɛnt/",
+        "note": "«ваш документ, пожалуйста»",
+        "audio": "audio/pl/phrases/poprosze-paszport.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "bank",
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/poprosze-paszport.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-tu-podpisac",
+    "concept": "sign-here",
+    "text": "Proszę tu podpisać",
+    "en": "Sign here, please",
+    "ru": "Подпишите здесь, пожалуйста",
+    "ipa": "/ˈprɔʂɛ tu pɔtˈpisat͡ɕ/",
+    "soundEn": "PROH-sheh too poht-PEE-sahch",
+    "soundRu": "про́-шэ ту пот-пи́-сачь",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "tu",
+        "soundRu": "ту",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "podpisać",
+        "soundRu": "пот-пи́-сачь",
+        "en": "to sign",
+        "ru": "подписать"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Tutaj podpis",
+        "soundEn": "TOO-tai POHT-pees",
+        "soundRu": "ту́-тай по́т-пис",
+        "ipa": "/ˈtutaj ˈpɔtpis/",
+        "note": "коротко: «здесь подпись»",
+        "audio": "audio/pl/phrases/prosze-tu-podpisac.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank",
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/prosze-tu-podpisac.mp3",
+    "verified": false
+  }
+]

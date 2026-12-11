@@ -1,0 +1,797 @@
+[
+  {
+    "id": "nie-ma-pradu",
+    "concept": "theres-no-electricity",
+    "text": "Nie ma prądu",
+    "en": "There's no electricity",
+    "ru": "Света нет",
+    "ipa": "/ɲɛ ma ˈprɔndu/",
+    "soundEn": "nyeh mah PROHN-doo",
+    "soundRu": "нье ма про́н-ду",
+    "context": "Сначала проверьте щиток: {{korki|ко́р-ки|пробки}} или {{bezpieczniki|бэс-пьеч-ни́-ки|предохранители}}.",
+    "breakdown": [
+      {
+        "text": "nie ma",
+        "soundRu": "нье ма",
+        "en": "there is no",
+        "ru": "нет"
+      },
+      {
+        "text": "prądu",
+        "soundRu": "про́н-ду",
+        "en": "electricity",
+        "ru": "тока, света"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/nie-ma-pradu.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-ma-cieplej-wody",
+    "concept": "theres-no-hot-water",
+    "text": "Nie ma ciepłej wody",
+    "en": "There's no hot water",
+    "ru": "Нет горячей воды",
+    "ipa": "/ɲɛ ma ˈt͡ɕɛpwɛj ˈvɔdɨ/",
+    "soundEn": "nyeh mah CHEH-pwey VOH-dih",
+    "soundRu": "нье ма че́-пу̯эй во́-ды",
+    "context": "Горячая вода по-польски «тёплая»: {{ciepła woda|че́-пу̯а во́-да|горячая вода}}.",
+    "breakdown": [
+      {
+        "text": "nie ma",
+        "soundRu": "нье ма",
+        "en": "there is no",
+        "ru": "нет"
+      },
+      {
+        "text": "ciepłej",
+        "soundRu": "че́-пу̯эй",
+        "en": "warm, hot",
+        "ru": "тёплой"
+      },
+      {
+        "text": "wody",
+        "soundRu": "во́-ды",
+        "en": "water",
+        "ru": "воды"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/nie-ma-cieplej-wody.mp3",
+    "verified": false
+  },
+  {
+    "id": "kran-cieknie",
+    "concept": "the-tap-is-leaking",
+    "text": "Kran cieknie",
+    "en": "The tap is leaking",
+    "ru": "Кран течёт",
+    "ipa": "/kran ˈt͡ɕɛkɲɛ/",
+    "soundEn": "krahn CHEK-nyeh",
+    "soundRu": "кран че́к-нье",
+    "breakdown": [
+      {
+        "text": "kran",
+        "soundRu": "кран",
+        "en": "tap",
+        "ru": "кран"
+      },
+      {
+        "text": "cieknie",
+        "soundRu": "че́к-нье",
+        "en": "is leaking",
+        "ru": "течёт"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/kran-cieknie.mp3",
+    "verified": false
+  },
+  {
+    "id": "ogrzewanie-nie-dziala",
+    "concept": "the-heating-doesnt-work",
+    "text": "Ogrzewanie nie działa",
+    "en": "The heating doesn't work",
+    "ru": "Отопление не работает",
+    "ipa": "/ɔɡʐɛˈvaɲɛ ɲɛ ˈd͡ʑawa/",
+    "soundEn": "oh-gzheh-VAH-nyeh nyeh JAH-wah",
+    "soundRu": "о-гжэ-ва́-нье нье джа́-у̯а",
+    "breakdown": [
+      {
+        "text": "ogrzewanie",
+        "soundRu": "о-гжэ-ва́-нье",
+        "en": "heating",
+        "ru": "отопление"
+      },
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "działa",
+        "soundRu": "джа́-у̯а",
+        "en": "works",
+        "ru": "работает"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Kaloryfer jest zimny",
+        "soundEn": "kah-loh-RIH-fer yest ZHEEM-nih",
+        "soundRu": "ка-ло-ры́-фэр ест зи́м-ны",
+        "ipa": "/kalɔˈrɨfɛr jɛst ˈʑimnɨ/",
+        "note": "«батарея холодная»",
+        "audio": "audio/pl/phrases/ogrzewanie-nie-dziala.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/ogrzewanie-nie-dziala.mp3",
+    "verified": false
+  },
+  {
+    "id": "lodowka-sie-zepsula",
+    "concept": "the-fridge-broke",
+    "text": "Lodówka się zepsuła",
+    "en": "The fridge broke",
+    "ru": "Холодильник сломался",
+    "ipa": "/lɔˈdufka ɕɛ zɛpˈsuwa/",
+    "soundEn": "loh-DOOF-kah sheh zep-SOO-wah",
+    "soundRu": "ло-ду́ф-ка сье зэп-су́-у̯а",
+    "context": "Сломан — {{zepsuty|зэп-су́-ты|сломанный}}: {{Pralka jest zepsuta|пра́л-ка ест зэп-су́-та|стиральная машина сломана}}.",
+    "breakdown": [
+      {
+        "text": "lodówka",
+        "soundRu": "ло-ду́ф-ка",
+        "en": "fridge",
+        "ru": "холодильник"
+      },
+      {
+        "text": "się zepsuła",
+        "soundRu": "сье зэп-су́-у̯а",
+        "en": "broke",
+        "ru": "сломалась"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/lodowka-sie-zepsula.mp3",
+    "verified": false
+  },
+  {
+    "id": "potrzebuje-hydraulika",
+    "concept": "i-need-a-plumber",
+    "text": "Potrzebuję hydraulika",
+    "en": "I need a plumber",
+    "ru": "Мне нужен сантехник",
+    "ipa": "/pɔtʂɛˈbujɛ xɨdrawˈlika/",
+    "soundEn": "poh-tsheh-BOO-yeh khih-drahw-LEE-kah",
+    "soundRu": "по-тшэ-бу́-е хы-драу̯-ли́-ка",
+    "breakdown": [
+      {
+        "text": "potrzebuję",
+        "soundRu": "по-тшэ-бу́-е",
+        "en": "I need",
+        "ru": "нуждаюсь"
+      },
+      {
+        "text": "hydraulika",
+        "soundRu": "хы-драу̯-ли́-ка",
+        "en": "a plumber",
+        "ru": "сантехника"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/potrzebuje-hydraulika.mp3",
+    "verified": false
+  },
+  {
+    "id": "zgubilem-klucz-zgubilam-klucz",
+    "concept": "ive-lost-my-key",
+    "text": "Zgubiłem klucz / Zgubiłam klucz",
+    "en": "I've lost my key (man / woman)",
+    "ru": "Я потерял / потеряла ключ",
+    "ipa": "/zɡuˈbiwɛm klut͡ʂ ‖ zɡuˈbiwam klut͡ʂ/",
+    "soundEn": "zgoo-BEE-wem klooch / zgoo-BEE-wahm klooch",
+    "soundRu": "згу-би́-у̯эм клуч / згу-би́-у̯ам клуч",
+    "context": "Ключи — {{klucze|клу́-чэ|ключи}}: {{Zgubiłem klucze|згу-би́-у̯эм клу́-чэ|я потерял ключи}}.",
+    "breakdown": [
+      {
+        "text": "zgubiłem",
+        "soundRu": "згу-би́-у̯эм",
+        "en": "I lost (man)",
+        "ru": "я потерял"
+      },
+      {
+        "text": "zgubiłam",
+        "soundRu": "згу-би́-у̯ам",
+        "en": "I lost (woman)",
+        "ru": "я потеряла"
+      },
+      {
+        "text": "klucz",
+        "soundRu": "клуч",
+        "en": "key",
+        "ru": "ключ"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/zgubilem-klucz-zgubilam-klucz.mp3",
+    "verified": false
+  },
+  {
+    "id": "wynajmuje-mieszkanie",
+    "concept": "im-renting-an-apartment",
+    "text": "Wynajmuję mieszkanie",
+    "en": "I'm renting a flat",
+    "ru": "Я снимаю квартиру",
+    "ipa": "/vɨnajˈmujɛ mjɛʂˈkaɲɛ/",
+    "soundEn": "vih-nai-MOO-yeh myesh-KAH-nyeh",
+    "soundRu": "вы-най-му́-е мьеш-ка́-нье",
+    "context": "Снимать и сдавать — одно слово: {{wynajmować|вы-най-мо́-вачь|снимать, сдавать}}. В объявлении: {{do wynajęcia|до вы-на-е́н-ча|сдаётся}}.",
+    "breakdown": [
+      {
+        "text": "wynajmuję",
+        "soundRu": "вы-най-му́-е",
+        "en": "I'm renting",
+        "ru": "снимаю"
+      },
+      {
+        "text": "mieszkanie",
+        "soundRu": "мьеш-ка́-нье",
+        "en": "flat",
+        "ru": "квартиру"
+      }
+    ],
+    "categories": [
+      "hotel",
+      "small-talk"
+    ],
+    "audio": "audio/pl/phrases/wynajmuje-mieszkanie.mp3",
+    "verified": false
+  },
+  {
+    "id": "ile-kosztuje-wynajem",
+    "concept": "how-much-is-the-rent",
+    "text": "Ile kosztuje wynajem?",
+    "en": "How much is the rent?",
+    "ru": "Сколько стоит аренда?",
+    "ipa": "/ˈilɛ kɔʂˈtujɛ vɨˈnajɛm/",
+    "soundEn": "EE-leh kohsh-TOO-yeh vih-NAH-yehm",
+    "soundRu": "и́-ле кош-ту́-е вы-на́-ем",
+    "context": "В объявлениях часто: цена плюс {{czynsz|чынш|квартплата}} и {{media|мэ́-дья|коммунальные услуги}} по счётчикам.",
+    "breakdown": [
+      {
+        "text": "ile",
+        "soundRu": "и́-ле",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "kosztuje",
+        "soundRu": "кош-ту́-е",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "wynajem",
+        "soundRu": "вы-на́-ем",
+        "en": "renting",
+        "ru": "аренда"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/ile-kosztuje-wynajem.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-media-sa-wliczone",
+    "concept": "are-utilities-included",
+    "text": "Czy media są wliczone?",
+    "en": "Are utilities included?",
+    "ru": "Коммуналка включена?",
+    "ipa": "/t͡ʂɨ ˈmɛdja sɔ̃ vliˈt͡ʂɔnɛ/",
+    "soundEn": "chih MEH-dyah son vlee-CHOH-neh",
+    "soundRu": "чы мэ́-дья сон вли-чо́-нэ",
+    "context": "{{media|мэ́-дья|коммунальные услуги}} — свет, газ, вода, отопление.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "media",
+        "soundRu": "мэ́-дья",
+        "en": "utilities",
+        "ru": "коммунальные услуги"
+      },
+      {
+        "text": "są",
+        "soundRu": "сон",
+        "en": "are",
+        "ru": "есть"
+      },
+      {
+        "text": "wliczone",
+        "soundRu": "вли-чо́-нэ",
+        "en": "included",
+        "ru": "включены"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Czy czynsz jest wliczony?",
+        "soundEn": "chih chinsh yest vlee-CHOH-nih",
+        "soundRu": "чы чынш ест вли-чо́-ны",
+        "ipa": "/t͡ʂɨ t͡ʂɨnʂ jɛst vliˈt͡ʂɔnɨ/",
+        "note": "«а квартплата включена?»",
+        "audio": "audio/pl/phrases/czy-media-sa-wliczone.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/czy-media-sa-wliczone.mp3",
+    "verified": false
+  },
+  {
+    "id": "kiedy-mam-zaplacic",
+    "concept": "when-do-i-have-to-pay",
+    "text": "Kiedy mam zapłacić?",
+    "en": "When do I have to pay?",
+    "ru": "Когда мне нужно заплатить?",
+    "ipa": "/ˈkjɛdɨ mam zaˈpwat͡ɕit͡ɕ/",
+    "soundEn": "KYEH-dih mahm zah-PWAH-cheech",
+    "soundRu": "ке́-ды мам за-пу̯а́-чичь",
+    "breakdown": [
+      {
+        "text": "kiedy",
+        "soundRu": "ке́-ды",
+        "en": "when",
+        "ru": "когда"
+      },
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I should",
+        "ru": "мне нужно"
+      },
+      {
+        "text": "zapłacić",
+        "soundRu": "за-пу̯а́-чичь",
+        "en": "to pay",
+        "ru": "заплатить"
+      }
+    ],
+    "categories": [
+      "hotel",
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/kiedy-mam-zaplacic.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-ma-gazu",
+    "concept": "theres-no-gas",
+    "text": "Nie ma gazu",
+    "en": "There's no gas",
+    "ru": "Нет газа",
+    "ipa": "/ɲɛ ma ˈɡazu/",
+    "soundEn": "nyeh mah GAH-zoo",
+    "soundRu": "нье ма га́-зу",
+    "context": "Запах газа — звоните {{dziewięćset dziewięćdziesiąt dwa|дже́-вьен-чьсэт дже-вьен-дждже́-сьонт два|девятьсот девяносто два}} (992) или 112.",
+    "breakdown": [
+      {
+        "text": "nie ma",
+        "soundRu": "нье ма",
+        "en": "there is no",
+        "ru": "нет"
+      },
+      {
+        "text": "gazu",
+        "soundRu": "га́-зу",
+        "en": "gas",
+        "ru": "газа"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/nie-ma-gazu.mp3",
+    "verified": false
+  },
+  {
+    "id": "z-sufitu-cieknie-woda",
+    "concept": "water-is-leaking-from-the-ceiling",
+    "text": "Z sufitu cieknie woda",
+    "en": "Water is leaking from the ceiling",
+    "ru": "С потолка течёт вода",
+    "ipa": "/ssuˈfitu ˈt͡ɕɛkɲɛ ˈvɔda/",
+    "soundEn": "ssoo-FEE-too CHEK-nyeh VOH-dah",
+    "soundRu": "ссу-фи́-ту че́к-нье во́-да",
+    "context": "Обычно виноват сосед сверху: {{sąsiad z góry|со́н-сят згу́-ры|сосед сверху}}.",
+    "breakdown": [
+      {
+        "text": "z sufitu",
+        "soundRu": "ссу-фи́-ту",
+        "en": "from the ceiling",
+        "ru": "с потолка"
+      },
+      {
+        "text": "cieknie",
+        "soundRu": "че́к-нье",
+        "en": "is leaking",
+        "ru": "течёт"
+      },
+      {
+        "text": "woda",
+        "soundRu": "во́-да",
+        "en": "water",
+        "ru": "вода"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/z-sufitu-cieknie-woda.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-przyslac-elektryka",
+    "concept": "please-send-an-electrician",
+    "text": "Proszę przysłać elektryka",
+    "en": "Please send an electrician",
+    "ru": "Пришлите электрика, пожалуйста",
+    "ipa": "/ˈprɔʂɛ ˈpʂɨswat͡ɕ ɛlɛkˈtrɨka/",
+    "soundEn": "PROH-sheh PSHIH-swahch eh-lek-TRIH-kah",
+    "soundRu": "про́-шэ пшы́-су̯ачь э-лек-тры́-ка",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "przysłać",
+        "soundRu": "пшы́-су̯ачь",
+        "en": "to send",
+        "ru": "прислать"
+      },
+      {
+        "text": "elektryka",
+        "soundRu": "э-лек-тры́-ка",
+        "en": "an electrician",
+        "ru": "электрика"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/prosze-przyslac-elektryka.mp3",
+    "verified": false
+  },
+  {
+    "id": "kiedy-moze-pan-przyjsc",
+    "concept": "when-can-you-come",
+    "text": "Kiedy może pan przyjść?",
+    "en": "When can you come? (to a man)",
+    "ru": "Когда вы можете прийти? (мужчине)",
+    "ipa": "/ˈkjɛdɨ ˈmɔʐɛ pan pʂɨjɕt͡ɕ/",
+    "soundEn": "KYEH-dih MOH-zheh pahn pshiyshch",
+    "soundRu": "ке́-ды мо́-жэ пан пшыйсьчь",
+    "breakdown": [
+      {
+        "text": "kiedy",
+        "soundRu": "ке́-ды",
+        "en": "when",
+        "ru": "когда"
+      },
+      {
+        "text": "może",
+        "soundRu": "мо́-жэ",
+        "en": "can",
+        "ru": "может"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "przyjść",
+        "soundRu": "пшыйсьчь",
+        "en": "to come",
+        "ru": "прийти"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Kiedy może pani przyjść?",
+        "soundEn": "KYEH-dih MOH-zheh PAH-nyee pshiyshch",
+        "soundRu": "ке́-ды мо́-жэ па́-ни пшыйсьчь",
+        "ipa": "/ˈkjɛdɨ ˈmɔʐɛ ˈpaɲi pʂɨjɕt͡ɕ/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/kiedy-moze-pan-przyjsc.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/kiedy-moze-pan-przyjsc.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-odda-pan-kaucje",
+    "concept": "will-you-give-back-the-deposit",
+    "text": "Czy odda pan kaucję?",
+    "en": "Will you give back the deposit? (to a man)",
+    "ru": "Вы вернёте залог? (мужчине)",
+    "ipa": "/t͡ʂɨ ˈɔdda pan ˈkawt͡sjɛ/",
+    "soundEn": "chih OHD-dah pahn KAHW-tsyeh",
+    "soundRu": "чы о́д-да пан ка́у̯-цье",
+    "context": "Залог за квартиру — {{kaucja|ка́у̯-цья|залог}}, обычно в размере месячной платы.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "odda",
+        "soundRu": "о́д-да",
+        "en": "will give back",
+        "ru": "отдаст"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "kaucję",
+        "soundRu": "ка́у̯-цье",
+        "en": "the deposit",
+        "ru": "залог"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Czy odda pani kaucję?",
+        "soundEn": "chih OHD-dah PAH-nyee KAHW-tsyeh",
+        "soundRu": "чы о́д-да па́-ни ка́у̯-цье",
+        "ipa": "/t͡ʂɨ ˈɔdda ˈpaɲi ˈkawt͡sjɛ/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/czy-odda-pan-kaucje.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/czy-odda-pan-kaucje.mp3",
+    "verified": false
+  },
+  {
+    "id": "jak-mam-placic-rachunki",
+    "concept": "where-do-i-pay-the-bills",
+    "text": "Jak mam płacić rachunki?",
+    "en": "How do I pay the bills?",
+    "ru": "Как платить по счетам?",
+    "ipa": "/jak mam ˈpwat͡ɕit͡ɕ raˈxunki/",
+    "soundEn": "yahk mahm PWAH-cheech rah-KHOON-kee",
+    "soundRu": "як мам пу̯а́-чичь ра-ху́н-ки",
+    "context": "Обычно переводом с банковского счёта: {{przelew|пшэ́-леф|перевод}}.",
+    "breakdown": [
+      {
+        "text": "jak",
+        "soundRu": "як",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "mam",
+        "soundRu": "мам",
+        "en": "I should",
+        "ru": "мне нужно"
+      },
+      {
+        "text": "płacić",
+        "soundRu": "пу̯а́-чичь",
+        "en": "to pay",
+        "ru": "платить"
+      },
+      {
+        "text": "rachunki",
+        "soundRu": "ра-ху́н-ки",
+        "en": "bills",
+        "ru": "счета"
+      }
+    ],
+    "categories": [
+      "hotel",
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/jak-mam-placic-rachunki.mp3",
+    "verified": false
+  },
+  {
+    "id": "chcialbym-przedluzyc-umowe-chcialabym-przedluzyc-umowe",
+    "concept": "id-like-to-extend-the-contract",
+    "text": "Chciałbym przedłużyć umowę / Chciałabym przedłużyć umowę",
+    "en": "I'd like to extend the contract (man / woman)",
+    "ru": "Я хотел / хотела бы продлить договор",
+    "ipa": "/ˈxt͡ɕawbɨm pʂɛˈdwuʐɨt͡ɕ uˈmɔvɛ ‖ ˈxt͡ɕawabɨm pʂɛˈdwuʐɨt͡ɕ uˈmɔvɛ/",
+    "soundEn": "KHCHAHW-bim psheh-DWOO-zhich oo-MOH-veh / KHCHAH-wah-bim psheh-DWOO-zhich oo-MOH-veh",
+    "soundRu": "хча́у̯-бым пшэ-ду̯у́-жычь у-мо́-вэ / хча́-у̯а-бым пшэ-ду̯у́-жычь у-мо́-вэ",
+    "breakdown": [
+      {
+        "text": "chciałbym",
+        "soundRu": "хча́у̯-бым",
+        "en": "I'd like (man)",
+        "ru": "я хотел бы"
+      },
+      {
+        "text": "chciałabym",
+        "soundRu": "хча́-у̯а-бым",
+        "en": "I'd like (woman)",
+        "ru": "я хотела бы"
+      },
+      {
+        "text": "przedłużyć",
+        "soundRu": "пшэ-ду̯у́-жычь",
+        "en": "to extend",
+        "ru": "продлить"
+      },
+      {
+        "text": "umowę",
+        "soundRu": "у-мо́-вэ",
+        "en": "the contract",
+        "ru": "договор"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/chcialbym-przedluzyc-umowe-chcialabym-przedluzyc-umowe.mp3",
+    "verified": false
+  },
+  {
+    "id": "wyprowadzam-sie-pierwszego-marca",
+    "concept": "im-moving-out-on-1-march",
+    "text": "Wyprowadzam się pierwszego marca",
+    "en": "I'm moving out on 1 March",
+    "ru": "Первого марта я съезжаю",
+    "ipa": "/vɨprɔˈvad͡zam ɕɛ pjɛrˈfʂɛɡɔ ˈmart͡sa/",
+    "soundEn": "vih-proh-VAH-dzahm sheh pyer-FSHEH-goh MAHR-tsah",
+    "soundRu": "вы-про-ва́-дзам сье пьер-фшэ́-го ма́р-ца",
+    "context": "Въезжать — {{wprowadzać się|фпро-ва́-дзачь сье|въезжать}}. Дата — порядковым числом в родительном падеже: {{pierwszego marca|пьер-фшэ́-го ма́р-ца|первого марта}}.",
+    "breakdown": [
+      {
+        "text": "wyprowadzam się",
+        "soundRu": "вы-про-ва́-дзам сье",
+        "en": "I'm moving out",
+        "ru": "съезжаю"
+      },
+      {
+        "text": "pierwszego",
+        "soundRu": "пьер-фшэ́-го",
+        "en": "on the first",
+        "ru": "первого"
+      },
+      {
+        "text": "marca",
+        "soundRu": "ма́р-ца",
+        "en": "of March",
+        "ru": "марта"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/wyprowadzam-sie-pierwszego-marca.mp3",
+    "verified": false
+  },
+  {
+    "id": "przyjde-jutro",
+    "concept": "ill-come-tomorrow",
+    "text": "Przyjdę jutro",
+    "en": "I'll come tomorrow",
+    "ru": "Я приду завтра",
+    "ipa": "/ˈpʂɨjdɛ ˈjutrɔ/",
+    "soundEn": "PSHIY-deh YOO-troh",
+    "soundRu": "пшы́й-дэ ю́-тро",
+    "context": "Так обещают мастера и хозяева квартир.",
+    "breakdown": [
+      {
+        "text": "przyjdę",
+        "soundRu": "пшы́й-дэ",
+        "en": "I'll come",
+        "ru": "приду"
+      },
+      {
+        "text": "jutro",
+        "soundRu": "ю́-тро",
+        "en": "tomorrow",
+        "ru": "завтра"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Będę jutro",
+        "soundEn": "BEN-deh YOO-troh",
+        "soundRu": "бэ́н-дэ ю́-тро",
+        "ipa": "/ˈbɛndɛ ˈjutrɔ/",
+        "note": "«буду завтра»",
+        "audio": "audio/pl/phrases/przyjde-jutro.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/przyjde-jutro.mp3",
+    "verified": false
+  },
+  {
+    "id": "kto-tam",
+    "concept": "who-is-it",
+    "text": "Kto tam?",
+    "en": "Who is it?",
+    "ru": "Кто там?",
+    "ipa": "/ktɔ tam/",
+    "soundEn": "ktoh tahm",
+    "soundRu": "кто там",
+    "breakdown": [
+      {
+        "text": "kto",
+        "soundRu": "кто",
+        "en": "who",
+        "ru": "кто"
+      },
+      {
+        "text": "tam",
+        "soundRu": "там",
+        "en": "there",
+        "ru": "там"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Słucham?",
+        "soundEn": "SWOO-khahm",
+        "soundRu": "су̯у́-хам",
+        "ipa": "/ˈswuxam/",
+        "note": "по домофону: «слушаю?»",
+        "audio": "audio/pl/phrases/kto-tam.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/pl/phrases/kto-tam.mp3",
+    "verified": false
+  }
+]
