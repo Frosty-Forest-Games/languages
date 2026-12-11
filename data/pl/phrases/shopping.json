@@ -1,0 +1,821 @@
+[
+  {
+    "id": "to-bardzo-drogie",
+    "concept": "its-very-expensive",
+    "text": "To bardzo drogie",
+    "en": "It's very expensive",
+    "ru": "Это очень дорого",
+    "ipa": "/tɔ ˈbard͡zɔ ˈdrɔɡjɛ/",
+    "soundEn": "toh BAHR-dzoh DROH-gyeh",
+    "soundRu": "то ба́р-дзо дро́-гье",
+    "breakdown": [
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "bardzo",
+        "soundRu": "ба́р-дзо",
+        "en": "very",
+        "ru": "очень"
+      },
+      {
+        "text": "drogie",
+        "soundRu": "дро́-гье",
+        "en": "expensive",
+        "ru": "дорогое"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Ale drogo!",
+        "soundEn": "AH-leh DROH-goh",
+        "soundRu": "а́-ле дро́-го",
+        "ipa": "/ˈalɛ ˈdrɔɡɔ/",
+        "note": "восклицание: «ну и дорого!»",
+        "audio": "audio/pl/phrases/to-bardzo-drogie.also-1.mp3"
+      },
+      {
+        "text": "Za drogo",
+        "soundEn": "zah DROH-goh",
+        "soundRu": "за дро́-го",
+        "ipa": "/za ˈdrɔɡɔ/",
+        "note": "«слишком дорого»",
+        "audio": "audio/pl/phrases/to-bardzo-drogie.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/to-bardzo-drogie.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-jest-cos-tanszego",
+    "concept": "do-you-have-a-cheaper-one",
+    "text": "Czy jest coś tańszego?",
+    "en": "Do you have anything cheaper?",
+    "ru": "Есть что-нибудь подешевле?",
+    "ipa": "/t͡ʂɨ jɛst t͡sɔɕ taɲˈʂɛɡɔ/",
+    "soundEn": "chih yest tsohsh tahn-SHEH-goh",
+    "soundRu": "чы ест цось тань-шэ́-го",
+    "context": "{{czy|чы|ли}} в начале — просто знак вопроса; в разговоре его часто опускают.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is there",
+        "ru": "есть"
+      },
+      {
+        "text": "coś",
+        "soundRu": "цось",
+        "en": "something",
+        "ru": "что-нибудь"
+      },
+      {
+        "text": "tańszego",
+        "soundRu": "тань-шэ́-го",
+        "en": "cheaper",
+        "ru": "дешевле"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Jest coś tańszego?",
+        "soundEn": "yest tsohsh tahn-SHEH-goh",
+        "soundRu": "ест цось тань-шэ́-го",
+        "ipa": "/jɛst t͡sɔɕ taɲˈʂɛɡɔ/",
+        "note": "разговорно, без {{czy|чы|ли}}",
+        "audio": "audio/pl/phrases/czy-jest-cos-tanszego.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/czy-jest-cos-tanszego.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-to-jest-za-darmo",
+    "concept": "is-it-free",
+    "text": "Czy to jest za darmo?",
+    "en": "Is it free (of charge)?",
+    "ru": "Это бесплатно?",
+    "ipa": "/t͡ʂɨ tɔ jɛst za ˈdarmɔ/",
+    "soundEn": "chih toh yest zah DAHR-moh",
+    "soundRu": "чы то ест за да́р-мо",
+    "context": "На вывесках: {{bezpłatny|бэс-пу̯а́т-ны|бесплатный}}, {{gratis|гра́-тис|бесплатно}}.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "za darmo",
+        "soundRu": "за да́р-мо",
+        "en": "for free",
+        "ru": "даром, бесплатно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Za darmo?",
+        "soundEn": "zah DAHR-moh",
+        "soundRu": "за да́р-мо",
+        "ipa": "/za ˈdarmɔ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/czy-to-jest-za-darmo.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/czy-to-jest-za-darmo.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-jest-chleb",
+    "concept": "do-you-have-bread",
+    "text": "Czy jest chleb?",
+    "en": "Do you have bread?",
+    "ru": "Хлеб есть?",
+    "ipa": "/t͡ʂɨ jɛst xlɛp/",
+    "soundEn": "chih yest khlep",
+    "soundRu": "чы ест хлеп",
+    "context": "В магазине спрашивают «есть ли»; во множественном числе — {{czy są bułki|чы сон бу́у̯-ки|есть ли булочки}}.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is there",
+        "ru": "есть"
+      },
+      {
+        "text": "chleb",
+        "soundRu": "хлеп",
+        "en": "bread",
+        "ru": "хлеб"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Jest chleb?",
+        "soundEn": "yest khlep",
+        "soundRu": "ест хлеп",
+        "ipa": "/jɛst xlɛp/",
+        "note": "разговорно",
+        "audio": "audio/pl/phrases/czy-jest-chleb.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/czy-jest-chleb.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-tamto",
+    "concept": "that-one-please",
+    "text": "Poproszę tamto",
+    "en": "That one, please",
+    "ru": "Вон то, пожалуйста",
+    "ipa": "/pɔˈprɔʂɛ ˈtamtɔ/",
+    "soundEn": "poh-PROH-sheh TAHM-toh",
+    "soundRu": "по-про́-шэ та́м-то",
+    "context": "{{to|то|это}} — рядом, {{tamto|та́м-то|то}} — подальше.",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like",
+        "ru": "попрошу"
+      },
+      {
+        "text": "tamto",
+        "soundRu": "та́м-то",
+        "en": "that (one)",
+        "ru": "то"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Tamto, proszę",
+        "soundEn": "TAHM-toh PROH-sheh",
+        "soundRu": "та́м-то про́-шэ",
+        "ipa": "/ˈtamtɔ ˈprɔʂɛ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/poprosze-tamto.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/poprosze-tamto.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-ten",
+    "concept": "give-me-this-one-please",
+    "text": "Poproszę ten",
+    "en": "This one, please",
+    "ru": "Вот этот, пожалуйста",
+    "ipa": "/pɔˈprɔʂɛ tɛn/",
+    "soundEn": "poh-PROH-sheh ten",
+    "soundRu": "по-про́-шэ тэн",
+    "context": "Слово меняется по роду предмета: {{ten|тэн|этот}} (м. р.), {{tę|тэ|эту}} (ж. р.), {{to|то|это}} (ср. р.).",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like",
+        "ru": "попрошу"
+      },
+      {
+        "text": "ten",
+        "soundRu": "тэн",
+        "en": "this (one)",
+        "ru": "этот"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/poprosze-ten.mp3",
+    "verified": false
+  },
+  {
+    "id": "wezme-to",
+    "concept": "ill-take-this",
+    "text": "Wezmę to",
+    "en": "I'll take this",
+    "ru": "Я возьму это",
+    "ipa": "/ˈvɛzmɛ tɔ/",
+    "soundEn": "VEZ-meh toh",
+    "soundRu": "вэ́з-мэ то",
+    "context": "{{wezmę|вэ́з-мэ|возьму}} — будущее от {{wziąć|взьончь|взять}}.",
+    "breakdown": [
+      {
+        "text": "wezmę",
+        "soundRu": "вэ́з-мэ",
+        "en": "I'll take",
+        "ru": "возьму"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Biorę to",
+        "soundEn": "BYOH-reh toh",
+        "soundRu": "бьо́-рэ то",
+        "ipa": "/ˈbjɔrɛ tɔ/",
+        "note": "«беру»: тоже часто",
+        "audio": "audio/pl/phrases/wezme-to.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/wezme-to.mp3",
+    "verified": false
+  },
+  {
+    "id": "cos-jeszcze",
+    "concept": "anything-else",
+    "text": "Coś jeszcze?",
+    "en": "Anything else?",
+    "ru": "Что-нибудь ещё?",
+    "ipa": "/t͡sɔɕ ˈjɛʂt͡ʂɛ/",
+    "soundEn": "tsohsh YESH-cheh",
+    "soundRu": "цось е́ш-чэ",
+    "context": "Ответ: {{To wszystko, dziękuję|то фшы́ст-ко джен-ку́-е|это всё, спасибо}}.",
+    "breakdown": [
+      {
+        "text": "coś",
+        "soundRu": "цось",
+        "en": "something",
+        "ru": "что-нибудь"
+      },
+      {
+        "text": "jeszcze",
+        "soundRu": "е́ш-чэ",
+        "en": "more, else",
+        "ru": "ещё"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Czy to wszystko?",
+        "soundEn": "chih toh FSHIST-koh",
+        "soundRu": "чы то фшы́ст-ко",
+        "ipa": "/t͡ʂɨ tɔ ˈfʂɨstkɔ/",
+        "note": "кассир: «это всё?»",
+        "audio": "audio/pl/phrases/cos-jeszcze.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/cos-jeszcze.mp3",
+    "verified": false
+  },
+  {
+    "id": "potrzebny-paragon",
+    "concept": "do-you-want-the-receipt",
+    "text": "Potrzebny paragon?",
+    "en": "Do you want the receipt?",
+    "ru": "Чек нужен?",
+    "ipa": "/pɔˈtʂɛbnɨ paˈraɡɔn/",
+    "soundEn": "poh-TSHEB-nih pah-RAH-gohn",
+    "soundRu": "по-тшэ́б-ны па-ра́-гон",
+    "context": "Обычному покупателю хватает {{paragon|па-ра́-гон|чек}}.",
+    "breakdown": [
+      {
+        "text": "potrzebny",
+        "soundRu": "по-тшэ́б-ны",
+        "en": "needed",
+        "ru": "нужен"
+      },
+      {
+        "text": "paragon",
+        "soundRu": "па-ра́-гон",
+        "en": "receipt",
+        "ru": "чек"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Paragon?",
+        "soundEn": "pah-RAH-gohn",
+        "soundRu": "па-ра́-гон",
+        "ipa": "/paˈraɡɔn/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/potrzebny-paragon.also-1.mp3"
+      },
+      {
+        "text": "Paragon czy faktura?",
+        "soundEn": "pah-RAH-gohn chih fahk-TOO-rah",
+        "soundRu": "па-ра́-гон чы фак-ту́-ра",
+        "ipa": "/paˈraɡɔn t͡ʂɨ fakˈtura/",
+        "note": "«чек или счёт-фактура?» — фактура нужна фирмам",
+        "audio": "audio/pl/phrases/potrzebny-paragon.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/potrzebny-paragon.mp3",
+    "verified": false
+  },
+  {
+    "id": "to-zagraniczna-karta",
+    "concept": "its-a-foreign-card",
+    "text": "To zagraniczna karta",
+    "en": "It's a foreign card",
+    "ru": "Это иностранная карта",
+    "ipa": "/tɔ zaɡraˈɲit͡ʂna ˈkarta/",
+    "soundEn": "toh zah-grah-NYEECH-nah KAHR-tah",
+    "soundRu": "то за-гра-ни́ч-на ка́р-та",
+    "context": "Если терминал предлагает свою валюту, выбирайте злотые: {{bez przewalutowania|бэс пшэ-ва-лу-то-ва́-ня|без конвертации}}.",
+    "breakdown": [
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "zagraniczna",
+        "soundRu": "за-гра-ни́ч-на",
+        "en": "foreign",
+        "ru": "иностранная"
+      },
+      {
+        "text": "karta",
+        "soundRu": "ка́р-та",
+        "en": "card",
+        "ru": "карта"
+      }
+    ],
+    "categories": [
+      "shopping",
+      "bank"
+    ],
+    "audio": "audio/pl/phrases/to-zagraniczna-karta.mp3",
+    "verified": false
+  },
+  {
+    "id": "tylko-sie-rozgladam",
+    "concept": "im-just-looking",
+    "text": "Tylko się rozglądam",
+    "en": "I'm just looking",
+    "ru": "Я просто смотрю",
+    "ipa": "/ˈtɨlkɔ ɕɛ rɔzˈɡlɔndam/",
+    "soundEn": "TIL-koh sheh rohz-GLOHN-dahm",
+    "soundRu": "ты́л-ко сье роз-гло́н-дам",
+    "context": "Ответ продавцу на {{W czym mogę pomóc|фчым мо́-гэ по́-муц|чем могу помочь}}.",
+    "breakdown": [
+      {
+        "text": "tylko",
+        "soundRu": "ты́л-ко",
+        "en": "only",
+        "ru": "только"
+      },
+      {
+        "text": "się rozglądam",
+        "soundRu": "сье роз-гло́н-дам",
+        "en": "I look around",
+        "ru": "осматриваюсь"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Tylko oglądam",
+        "soundEn": "TIL-koh oh-GLOHN-dahm",
+        "soundRu": "ты́л-ко о-гло́н-дам",
+        "ipa": "/ˈtɨlkɔ ɔˈɡlɔndam/",
+        "note": "«только смотрю»: тоже можно",
+        "audio": "audio/pl/phrases/tylko-sie-rozgladam.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/tylko-sie-rozgladam.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-moge-to-przymierzyc",
+    "concept": "can-i-try-it-on",
+    "text": "Czy mogę to przymierzyć?",
+    "en": "Can I try it on?",
+    "ru": "Можно примерить?",
+    "ipa": "/t͡ʂɨ ˈmɔɡɛ tɔ pʂɨˈmjɛʐɨt͡ɕ/",
+    "soundEn": "chih MOH-geh toh pshih-MYEH-zhich",
+    "soundRu": "чы мо́-гэ то пшы-мье́-жычь",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "mogę",
+        "soundRu": "мо́-гэ",
+        "en": "I can",
+        "ru": "могу"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "przymierzyć",
+        "soundRu": "пшы-мье́-жычь",
+        "en": "to try on",
+        "ru": "примерить"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Mogę przymierzyć?",
+        "soundEn": "MOH-geh pshih-MYEH-zhich",
+        "soundRu": "мо́-гэ пшы-мье́-жычь",
+        "ipa": "/ˈmɔɡɛ pʂɨˈmjɛʐɨt͡ɕ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/czy-moge-to-przymierzyc.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/czy-moge-to-przymierzyc.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-jest-przymierzalnia",
+    "concept": "where-is-the-fitting-room",
+    "text": "Gdzie jest przymierzalnia?",
+    "en": "Where is the fitting room?",
+    "ru": "Где примерочная?",
+    "ipa": "/ɡd͡ʑɛ jɛst pʂɨmjɛˈʐalɲa/",
+    "soundEn": "gjeh yest pshih-myeh-ZHAHL-nyah",
+    "soundRu": "гдже ест пшы-мье-жа́л-ня",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "przymierzalnia",
+        "soundRu": "пшы-мье-жа́л-ня",
+        "en": "fitting room",
+        "ru": "примерочная"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/gdzie-jest-przymierzalnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "jaki-to-rozmiar",
+    "concept": "what-size-is-this",
+    "text": "Jaki to rozmiar?",
+    "en": "What size is this?",
+    "ru": "Какой это размер?",
+    "ipa": "/ˈjaki tɔ ˈrɔzmjar/",
+    "soundEn": "YAH-kee toh ROHZ-myahr",
+    "soundRu": "я́-ки то ро́з-мьяр",
+    "context": "Обувь тоже: {{rozmiar czterdzieści dwa|ро́з-мьяр чтэр-дже́сь-чи два|размер сорок два}}.",
+    "breakdown": [
+      {
+        "text": "jaki",
+        "soundRu": "я́-ки",
+        "en": "what",
+        "ru": "какой"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "rozmiar",
+        "soundRu": "ро́з-мьяр",
+        "en": "size",
+        "ru": "размер"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/jaki-to-rozmiar.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-jest-wiekszy-rozmiar",
+    "concept": "do-you-have-a-bigger-one",
+    "text": "Czy jest większy rozmiar?",
+    "en": "Do you have a bigger size?",
+    "ru": "Есть размер побольше?",
+    "ipa": "/t͡ʂɨ jɛst ˈvjɛŋkʂɨ ˈrɔzmjar/",
+    "soundEn": "chih yest VYEN-kshih ROHZ-myahr",
+    "soundRu": "чы ест вье́н-кшы ро́з-мьяр",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is there",
+        "ru": "есть"
+      },
+      {
+        "text": "większy",
+        "soundRu": "вье́н-кшы",
+        "en": "bigger",
+        "ru": "больше"
+      },
+      {
+        "text": "rozmiar",
+        "soundRu": "ро́з-мьяр",
+        "en": "size",
+        "ru": "размер"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Jest większy?",
+        "soundEn": "yest VYEN-kshih",
+        "soundRu": "ест вье́н-кшы",
+        "ipa": "/jɛst ˈvjɛŋkʂɨ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/czy-jest-wiekszy-rozmiar.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/czy-jest-wiekszy-rozmiar.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-jest-mniejszy-rozmiar",
+    "concept": "do-you-have-a-smaller-one",
+    "text": "Czy jest mniejszy rozmiar?",
+    "en": "Do you have a smaller size?",
+    "ru": "Есть размер поменьше?",
+    "ipa": "/t͡ʂɨ jɛst ˈmɲɛjʂɨ ˈrɔzmjar/",
+    "soundEn": "chih yest MNYEY-shih ROHZ-myahr",
+    "soundRu": "чы ест мнье́й-шы ро́з-мьяр",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is there",
+        "ru": "есть"
+      },
+      {
+        "text": "mniejszy",
+        "soundRu": "мнье́й-шы",
+        "en": "smaller",
+        "ru": "меньше"
+      },
+      {
+        "text": "rozmiar",
+        "soundRu": "ро́з-мьяр",
+        "en": "size",
+        "ru": "размер"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Jest mniejszy?",
+        "soundEn": "yest MNYEY-shih",
+        "soundRu": "ест мнье́й-шы",
+        "ipa": "/jɛst ˈmɲɛjʂɨ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/czy-jest-mniejszy-rozmiar.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/czy-jest-mniejszy-rozmiar.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-moge-to-zwrocic",
+    "concept": "can-i-return-it",
+    "text": "Czy mogę to zwrócić?",
+    "en": "Can I return it?",
+    "ru": "Можно это вернуть?",
+    "ipa": "/t͡ʂɨ ˈmɔɡɛ tɔ ˈzvrut͡ɕit͡ɕ/",
+    "soundEn": "chih MOH-geh toh ZVROO-cheech",
+    "soundRu": "чы мо́-гэ то звру́-чичь",
+    "context": "Понадобится {{paragon|па-ра́-гон|чек}}. Обменять — {{wymienić|вы-мье́-ничь|обменять}}.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "mogę",
+        "soundRu": "мо́-гэ",
+        "en": "I can",
+        "ru": "могу"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "zwrócić",
+        "soundRu": "звру́-чичь",
+        "en": "to return",
+        "ru": "вернуть"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Można to zwrócić?",
+        "soundEn": "MOHZH-nah toh ZVROO-cheech",
+        "soundRu": "мо́ж-на то звру́-чичь",
+        "ipa": "/ˈmɔʐna tɔ ˈzvrut͡ɕit͡ɕ/",
+        "note": "безлично: «это можно вернуть?»",
+        "audio": "audio/pl/phrases/czy-moge-to-zwrocic.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/czy-moge-to-zwrocic.mp3",
+    "verified": false
+  },
+  {
+    "id": "moze-pan-troche-opuscic",
+    "concept": "can-you-knock-a-bit-off",
+    "text": "Może pan trochę opuścić?",
+    "en": "Can you knock a bit off? (to a man)",
+    "ru": "Уступите немного? (мужчине)",
+    "ipa": "/ˈmɔʐɛ pan ˈtrɔxɛ ɔˈpuɕt͡ɕit͡ɕ/",
+    "soundEn": "MOH-zheh pahn TROH-kheh oh-POOSH-cheech",
+    "soundRu": "мо́-жэ пан тро́-хэ о-пу́сь-чичь",
+    "context": "Торгуются только на рынке и при покупке с рук; в магазинах цены твёрдые.",
+    "breakdown": [
+      {
+        "text": "może",
+        "soundRu": "мо́-жэ",
+        "en": "can",
+        "ru": "может"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "trochę",
+        "soundRu": "тро́-хэ",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "opuścić",
+        "soundRu": "о-пу́сь-чичь",
+        "en": "to lower (the price)",
+        "ru": "сбавить"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Może pani trochę opuścić?",
+        "soundEn": "MOH-zheh PAH-nyee TROH-kheh oh-POOSH-cheech",
+        "soundRu": "мо́-жэ па́-ни тро́-хэ о-пу́сь-чичь",
+        "ipa": "/ˈmɔʐɛ ˈpaɲi ˈtrɔxɛ ɔˈpuɕt͡ɕit͡ɕ/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/moze-pan-troche-opuscic.also-1.mp3"
+      },
+      {
+        "text": "Jest jakiś rabat?",
+        "soundEn": "yest YAH-keesh RAH-baht",
+        "soundRu": "ест я́-кись ра́-бат",
+        "ipa": "/jɛst ˈjakiɕ ˈrabat/",
+        "note": "в магазине: «есть какая-то скидка?»",
+        "audio": "audio/pl/phrases/moze-pan-troche-opuscic.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/moze-pan-troche-opuscic.mp3",
+    "verified": false
+  }
+]

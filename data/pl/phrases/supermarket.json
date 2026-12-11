@@ -1,0 +1,731 @@
+[
+  {
+    "id": "ile-kosztuje-kilo",
+    "concept": "how-much-is-a-kilo",
+    "text": "Ile kosztuje kilo?",
+    "en": "How much is a kilo?",
+    "ru": "Сколько стоит килограмм?",
+    "ipa": "/ˈilɛ kɔʂˈtujɛ ˈkilɔ/",
+    "soundEn": "EE-leh kohsh-TOO-yeh KEE-loh",
+    "soundRu": "и́-ле кош-ту́-е ки́-ло",
+    "breakdown": [
+      {
+        "text": "ile",
+        "soundRu": "и́-ле",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "kosztuje",
+        "soundRu": "кош-ту́-е",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "kilo",
+        "soundRu": "ки́-ло",
+        "en": "kilo",
+        "ru": "кило"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Po ile jest kilo?",
+        "soundEn": "poh EE-leh yest KEE-loh",
+        "soundRu": "по и́-ле ест ки́-ло",
+        "ipa": "/pɔ ˈilɛ jɛst ˈkilɔ/",
+        "note": "на рынке: «почём кило?»",
+        "audio": "audio/pl/phrases/ile-kosztuje-kilo.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/ile-kosztuje-kilo.mp3",
+    "verified": false
+  },
+  {
+    "id": "troche-wiecej-prosze",
+    "concept": "a-bit-more-please",
+    "text": "Trochę więcej, proszę",
+    "en": "A bit more, please",
+    "ru": "Чуть больше, пожалуйста",
+    "ipa": "/ˈtrɔxɛ ˈvjɛnt͡sɛj ˈprɔʂɛ/",
+    "soundEn": "TROH-kheh VYEN-tsey PROH-sheh",
+    "soundRu": "тро́-хэ вье́н-цэй про́-шэ",
+    "breakdown": [
+      {
+        "text": "trochę",
+        "soundRu": "тро́-хэ",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "więcej",
+        "soundRu": "вье́н-цэй",
+        "en": "more",
+        "ru": "больше"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/troche-wiecej-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "troche-mniej-prosze",
+    "concept": "a-bit-less-please",
+    "text": "Trochę mniej, proszę",
+    "en": "A bit less, please",
+    "ru": "Чуть меньше, пожалуйста",
+    "ipa": "/ˈtrɔxɛ mɲɛj ˈprɔʂɛ/",
+    "soundEn": "TROH-kheh mnyey PROH-sheh",
+    "soundRu": "тро́-хэ мньей про́-шэ",
+    "breakdown": [
+      {
+        "text": "trochę",
+        "soundRu": "тро́-хэ",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "mniej",
+        "soundRu": "мньей",
+        "en": "less",
+        "ru": "меньше"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/troche-mniej-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "poprosze-torbe",
+    "concept": "do-you-have-a-bag",
+    "text": "Poproszę torbę",
+    "en": "A bag, please",
+    "ru": "Пакет, пожалуйста",
+    "ipa": "/pɔˈprɔʂɛ ˈtɔrbɛ/",
+    "soundEn": "poh-PROH-sheh TOHR-beh",
+    "soundRu": "по-про́-шэ то́р-бэ",
+    "context": "Пакеты на кассе платные. Пластиковый пакет — {{reklamówka|рэ-кла-му́ф-ка|пакет-майка}}.",
+    "breakdown": [
+      {
+        "text": "poproszę",
+        "soundRu": "по-про́-шэ",
+        "en": "I'd like",
+        "ru": "попрошу"
+      },
+      {
+        "text": "torbę",
+        "soundRu": "то́р-бэ",
+        "en": "a bag",
+        "ru": "пакет, сумку"
+      }
+    ],
+    "categories": [
+      "supermarket",
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/poprosze-torbe.mp3",
+    "verified": false
+  },
+  {
+    "id": "potrzebna-torba",
+    "concept": "do-you-want-a-bag",
+    "text": "Potrzebna torba?",
+    "en": "Do you want a bag?",
+    "ru": "Пакет нужен?",
+    "ipa": "/pɔˈtʂɛbna ˈtɔrba/",
+    "soundEn": "poh-TSHEB-nah TOHR-bah",
+    "soundRu": "по-тшэ́б-на то́р-ба",
+    "breakdown": [
+      {
+        "text": "potrzebna",
+        "soundRu": "по-тшэ́б-на",
+        "en": "needed",
+        "ru": "нужна"
+      },
+      {
+        "text": "torba",
+        "soundRu": "то́р-ба",
+        "en": "bag",
+        "ru": "пакет, сумка"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Reklamówkę?",
+        "soundEn": "reh-klah-MOOF-keh",
+        "soundRu": "рэ-кла-му́ф-кэ",
+        "ipa": "/rɛklaˈmufkɛ/",
+        "note": "коротко: «пакет?»",
+        "audio": "audio/pl/phrases/potrzebna-torba.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket",
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/potrzebna-torba.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-potrzebuje-torby",
+    "concept": "i-dont-need-a-bag",
+    "text": "Nie potrzebuję torby",
+    "en": "I don't need a bag",
+    "ru": "Пакет не нужен",
+    "ipa": "/ɲɛ pɔtʂɛˈbujɛ ˈtɔrbɨ/",
+    "soundEn": "nyeh poh-tsheh-BOO-yeh TOHR-bih",
+    "soundRu": "нье по-тшэ-бу́-е то́р-бы",
+    "context": "После {{nie|нье|не}} — родительный падеж: {{torba|то́р-ба|пакет}} → {{torby|то́р-бы|пакета}}.",
+    "breakdown": [
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "potrzebuję",
+        "soundRu": "по-тшэ-бу́-е",
+        "en": "I need",
+        "ru": "нуждаюсь"
+      },
+      {
+        "text": "torby",
+        "soundRu": "то́р-бы",
+        "en": "a bag",
+        "ru": "пакета"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Dziękuję, nie trzeba",
+        "soundEn": "jen-KOO-yeh nyeh TSHEH-bah",
+        "soundRu": "джен-ку́-е нье тшэ́-ба",
+        "ipa": "/d͡ʑɛŋˈkujɛ ɲɛ ˈtʂɛba/",
+        "note": "«спасибо, не надо»",
+        "audio": "audio/pl/phrases/nie-potrzebuje-torby.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket",
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/nie-potrzebuje-torby.mp3",
+    "verified": false
+  },
+  {
+    "id": "karta-czy-gotowka",
+    "concept": "card-or-cash",
+    "text": "Kartą czy gotówką?",
+    "en": "Card or cash?",
+    "ru": "Картой или наличными?",
+    "ipa": "/ˈkartɔ̃ t͡ʂɨ ɡɔˈtufkɔ̃/",
+    "soundEn": "KAHR-ton chih goh-TOOF-kon",
+    "soundRu": "ка́р-тон чы го-ту́ф-кон",
+    "breakdown": [
+      {
+        "text": "kartą",
+        "soundRu": "ка́р-тон",
+        "en": "by card",
+        "ru": "картой"
+      },
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "or",
+        "ru": "или"
+      },
+      {
+        "text": "gotówką",
+        "soundRu": "го-ту́ф-кон",
+        "en": "in cash",
+        "ru": "наличными"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Jak płacimy?",
+        "soundEn": "yahk pwah-CHEE-mih",
+        "soundRu": "як пу̯а-чи́-мы",
+        "ipa": "/jak pwaˈt͡ɕimɨ/",
+        "note": "кассир: «как платим?»",
+        "audio": "audio/pl/phrases/karta-czy-gotowka.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket",
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/karta-czy-gotowka.mp3",
+    "verified": false
+  },
+  {
+    "id": "karta-prosze",
+    "concept": "by-card-please",
+    "text": "Kartą, proszę",
+    "en": "By card, please",
+    "ru": "Картой, пожалуйста",
+    "ipa": "/ˈkartɔ̃ ˈprɔʂɛ/",
+    "soundEn": "KAHR-ton PROH-sheh",
+    "soundRu": "ка́р-тон про́-шэ",
+    "breakdown": [
+      {
+        "text": "kartą",
+        "soundRu": "ка́р-тон",
+        "en": "by card",
+        "ru": "картой"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Płacę kartą",
+        "soundEn": "PWAH-tseh KAHR-ton",
+        "soundRu": "пу̯а́-цэ ка́р-тон",
+        "ipa": "/ˈpwat͡sɛ ˈkartɔ̃/",
+        "note": "полностью: «плачу картой»",
+        "audio": "audio/pl/phrases/karta-prosze.also-1.mp3"
+      },
+      {
+        "text": "Płacę BLIKIEM",
+        "soundEn": "PWAH-tseh BLEE-kyem",
+        "soundRu": "пу̯а́-цэ бли́-кем",
+        "ipa": "/ˈpwat͡sɛ ˈblikjɛm/",
+        "note": "кодом {{BLIK|блик|код оплаты}} из приложения банка",
+        "audio": "audio/pl/phrases/karta-prosze.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket",
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/karta-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "ma-pan-drobne",
+    "concept": "do-you-have-small-change",
+    "text": "Ma pan drobne?",
+    "en": "Do you have small change? (to a man)",
+    "ru": "Мелочь есть? (мужчине)",
+    "ipa": "/ma pan ˈdrɔbnɛ/",
+    "soundEn": "mah pahn DROHB-neh",
+    "soundRu": "ма пан дро́б-нэ",
+    "context": "Если нет: {{Nie mam drobnych|нье мам дро́б-ных|у меня нет мелочи}}.",
+    "breakdown": [
+      {
+        "text": "ma",
+        "soundRu": "ма",
+        "en": "has",
+        "ru": "имеет"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "drobne",
+        "soundRu": "дро́б-нэ",
+        "en": "small change",
+        "ru": "мелочь"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Ma pani drobne?",
+        "soundEn": "mah PAH-nyee DROHB-neh",
+        "soundRu": "ма па́-ни дро́б-нэ",
+        "ipa": "/ma ˈpaɲi ˈdrɔbnɛ/",
+        "note": "если вы женщина",
+        "audio": "audio/pl/phrases/ma-pan-drobne.also-1.mp3"
+      },
+      {
+        "text": "Nie ma pan drobniej?",
+        "soundEn": "nyeh mah pahn DROHB-nyey",
+        "soundRu": "нье ма пан дро́б-ньей",
+        "ipa": "/ɲɛ ma pan ˈdrɔbɲɛj/",
+        "note": "«а помельче нет?» — когда даёте крупную купюру",
+        "audio": "audio/pl/phrases/ma-pan-drobne.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket",
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/ma-pan-drobne.mp3",
+    "verified": false
+  },
+  {
+    "id": "nie-potrzebuje-paragonu",
+    "concept": "i-dont-need-the-receipt",
+    "text": "Nie potrzebuję paragonu",
+    "en": "I don't need the receipt",
+    "ru": "Чек не нужен",
+    "ipa": "/ɲɛ pɔtʂɛˈbujɛ paraˈɡɔnu/",
+    "soundEn": "nyeh poh-tsheh-BOO-yeh pah-rah-GOH-noo",
+    "soundRu": "нье по-тшэ-бу́-е па-ра-го́-ну",
+    "breakdown": [
+      {
+        "text": "nie",
+        "soundRu": "нье",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "potrzebuję",
+        "soundRu": "по-тшэ-бу́-е",
+        "en": "I need",
+        "ru": "нуждаюсь"
+      },
+      {
+        "text": "paragonu",
+        "soundRu": "па-ра-го́-ну",
+        "en": "the receipt",
+        "ru": "чека"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Bez paragonu, dziękuję",
+        "soundEn": "bes pah-rah-GOH-noo jen-KOO-yeh",
+        "soundRu": "бэс па-ра-го́-ну джен-ку́-е",
+        "ipa": "/bɛs paraˈɡɔnu d͡ʑɛŋˈkujɛ/",
+        "note": "«без чека, спасибо»",
+        "audio": "audio/pl/phrases/nie-potrzebuje-paragonu.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket",
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/nie-potrzebuje-paragonu.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-jest-mleko",
+    "concept": "where-is-the-milk",
+    "text": "Gdzie jest mleko?",
+    "en": "Where is the milk?",
+    "ru": "Где молоко?",
+    "ipa": "/ɡd͡ʑɛ jɛst ˈmlɛkɔ/",
+    "soundEn": "gjeh yest MLEH-koh",
+    "soundRu": "гдже ест мле́-ко",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "mleko",
+        "soundRu": "мле́-ко",
+        "en": "milk",
+        "ru": "молоко"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/gdzie-jest-mleko.mp3",
+    "verified": false
+  },
+  {
+    "id": "gdzie-jest-kasa",
+    "concept": "where-is-the-checkout",
+    "text": "Gdzie jest kasa?",
+    "en": "Where is the checkout?",
+    "ru": "Где касса?",
+    "ipa": "/ɡd͡ʑɛ jɛst ˈkasa/",
+    "soundEn": "gjeh yest KAH-sah",
+    "soundRu": "гдже ест ка́-са",
+    "context": "Касса самообслуживания — {{kasa samoobsługowa|ка́-са са-мо-оп-су̯у-го́-ва|касса самообслуживания}}.",
+    "breakdown": [
+      {
+        "text": "gdzie",
+        "soundRu": "гдже",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "kasa",
+        "soundRu": "ка́-са",
+        "en": "checkout",
+        "ru": "касса"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/gdzie-jest-kasa.mp3",
+    "verified": false
+  },
+  {
+    "id": "ma-pan-karte-lojalnosciowa",
+    "concept": "do-you-have-a-loyalty-card",
+    "text": "Ma pan kartę lojalnościową?",
+    "en": "Do you have a loyalty card? (to a man)",
+    "ru": "Есть бонусная карта? (мужчине)",
+    "ipa": "/ma pan ˈkartɛ lɔjalnɔɕˈt͡ɕɔvɔ̃/",
+    "soundEn": "mah pahn KAHR-teh loh-yahl-nohsh-CHOH-von",
+    "soundRu": "ма пан ка́р-тэ ло-ял-нось-чо́-вон",
+    "context": "В сетях чаще спрашивают про своё приложение, например {{Moja Biedronka|мо́-я бье-дро́н-ка|Моя Бедронка}}. Ответ: {{Nie mam|нье мам|нет}}.",
+    "breakdown": [
+      {
+        "text": "ma",
+        "soundRu": "ма",
+        "en": "has",
+        "ru": "имеет"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "kartę",
+        "soundRu": "ка́р-тэ",
+        "en": "card",
+        "ru": "карту"
+      },
+      {
+        "text": "lojalnościową",
+        "soundRu": "ло-ял-нось-чо́-вон",
+        "en": "loyalty",
+        "ru": "бонусную"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Ma pani kartę lojalnościową?",
+        "soundEn": "mah PAH-nyee KAHR-teh loh-yahl-nohsh-CHOH-von",
+        "soundRu": "ма па́-ни ка́р-тэ ло-ял-нось-чо́-вон",
+        "ipa": "/ma ˈpaɲi ˈkartɛ lɔjalnɔɕˈt͡ɕɔvɔ̃/",
+        "note": "если вы женщина",
+        "audio": "audio/pl/phrases/ma-pan-karte-lojalnosciowa.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/ma-pan-karte-lojalnosciowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "kilo-pomidorow-prosze",
+    "concept": "a-kilo-of-tomatoes-please",
+    "text": "Kilo pomidorów, proszę",
+    "en": "A kilo of tomatoes, please",
+    "ru": "Килограмм помидоров, пожалуйста",
+    "ipa": "/ˈkilɔ pɔmiˈdɔruf ˈprɔʂɛ/",
+    "soundEn": "KEE-loh poh-mee-DOH-roof PROH-sheh",
+    "soundRu": "ки́-ло по-ми-до́-руф про́-шэ",
+    "breakdown": [
+      {
+        "text": "kilo",
+        "soundRu": "ки́-ло",
+        "en": "a kilo",
+        "ru": "кило"
+      },
+      {
+        "text": "pomidorów",
+        "soundRu": "по-ми-до́-руф",
+        "en": "of tomatoes",
+        "ru": "помидоров"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Poproszę kilo pomidorów",
+        "soundEn": "poh-PROH-sheh KEE-loh poh-mee-DOH-roof",
+        "soundRu": "по-про́-шэ ки́-ло по-ми-до́-руф",
+        "ipa": "/pɔˈprɔʂɛ ˈkilɔ pɔmiˈdɔruf/",
+        "note": "полностью",
+        "audio": "audio/pl/phrases/kilo-pomidorow-prosze.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/kilo-pomidorow-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "pol-kilo-sera-prosze",
+    "concept": "half-a-kilo-of-cheese-please",
+    "text": "Pół kilo sera, proszę",
+    "en": "Half a kilo of cheese, please",
+    "ru": "Полкило сыра, пожалуйста",
+    "ipa": "/puw ˈkilɔ ˈsɛra ˈprɔʂɛ/",
+    "soundEn": "poow KEE-loh SEH-rah PROH-sheh",
+    "soundRu": "пуу̯ ки́-ло сэ́-ра про́-шэ",
+    "context": "На развес сыр и колбасу часто просят в {{deko|дэ́-ко|10 грамм}}: {{dwadzieścia deko sera|два-дже́сь-ча дэ́-ко сэ́-ра|двести грамм сыра}}.",
+    "breakdown": [
+      {
+        "text": "pół",
+        "soundRu": "пуу̯",
+        "en": "half",
+        "ru": "пол-"
+      },
+      {
+        "text": "kilo",
+        "soundRu": "ки́-ло",
+        "en": "a kilo",
+        "ru": "кило"
+      },
+      {
+        "text": "sera",
+        "soundRu": "сэ́-ра",
+        "en": "of cheese",
+        "ru": "сыра"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/pol-kilo-sera-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-to-zwazyc",
+    "concept": "please-weigh-it",
+    "text": "Proszę to zważyć",
+    "en": "Please weigh it",
+    "ru": "Взвесьте, пожалуйста",
+    "ipa": "/ˈprɔʂɛ tɔ ˈzvaʐɨt͡ɕ/",
+    "soundEn": "PROH-sheh toh ZVAH-zhich",
+    "soundRu": "про́-шэ то зва́-жычь",
+    "context": "В некоторых супермаркетах овощи взвешивают сами на весах в зале и клеят наклейку.",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "zważyć",
+        "soundRu": "зва́-жычь",
+        "en": "to weigh",
+        "ru": "взвесить"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/prosze-to-zwazyc.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-to-jest-swieze",
+    "concept": "is-this-fresh",
+    "text": "Czy to jest świeże?",
+    "en": "Is this fresh?",
+    "ru": "Это свежее?",
+    "ipa": "/t͡ʂɨ tɔ jɛst ˈɕfjɛʐɛ/",
+    "soundEn": "chih toh yest SHFYEH-zheh",
+    "soundRu": "чы то ест сьфье́-жэ",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "świeże",
+        "soundRu": "сьфье́-жэ",
+        "en": "fresh",
+        "ru": "свежее"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Świeże?",
+        "soundEn": "SHFYEH-zheh",
+        "soundRu": "сьфье́-жэ",
+        "ipa": "/ˈɕfjɛʐɛ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/czy-to-jest-swieze.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/czy-to-jest-swieze.mp3",
+    "verified": false
+  }
+]

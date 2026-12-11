@@ -1,0 +1,351 @@
+[
+  {
+    "id": "kto-ostatni",
+    "concept": "whos-last",
+    "text": "Kto ostatni?",
+    "en": "Who's last (in the queue)?",
+    "ru": "Кто последний?",
+    "ipa": "/ktɔ ɔsˈtatɲi/",
+    "soundEn": "ktoh ohs-TAHT-nyee",
+    "soundRu": "кто ос-та́т-ни",
+    "context": "Спрашивают в поликлинике, на почте, в офисе. Вас тоже так спросят — ответ {{ja|я|я}}.",
+    "breakdown": [
+      {
+        "text": "kto",
+        "soundRu": "кто",
+        "en": "who",
+        "ru": "кто"
+      },
+      {
+        "text": "ostatni",
+        "soundRu": "ос-та́т-ни",
+        "en": "last",
+        "ru": "последний"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Kto jest ostatni?",
+        "soundEn": "ktoh yest ohs-TAHT-nyee",
+        "soundRu": "кто ест ос-та́т-ни",
+        "ipa": "/ktɔ jɛst ɔsˈtatɲi/",
+        "note": "полностью",
+        "audio": "audio/pl/phrases/kto-ostatni.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/pl/phrases/kto-ostatni.mp3",
+    "verified": false
+  },
+  {
+    "id": "jestem-za-panem",
+    "concept": "im-after-you",
+    "text": "Jestem za panem",
+    "en": "I'm after you (to a man)",
+    "ru": "Я за вами (мужчине)",
+    "ipa": "/ˈjɛstɛm za ˈpanɛm/",
+    "soundEn": "YES-tem zah PAH-nem",
+    "soundRu": "е́с-тэм за па́-нэм",
+    "breakdown": [
+      {
+        "text": "jestem",
+        "soundRu": "е́с-тэм",
+        "en": "I am",
+        "ru": "я есть"
+      },
+      {
+        "text": "za",
+        "soundRu": "за",
+        "en": "behind, after",
+        "ru": "за"
+      },
+      {
+        "text": "panem",
+        "soundRu": "па́-нэм",
+        "en": "you (to a man)",
+        "ru": "вами (мужчиной)"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Jestem za panią",
+        "soundEn": "YES-tem zah PAH-nyon",
+        "soundRu": "е́с-тэм за па́-нён",
+        "ipa": "/ˈjɛstɛm za ˈpaɲɔ̃/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/jestem-za-panem.also-1.mp3"
+      },
+      {
+        "text": "Stoję za panem",
+        "soundEn": "STOH-yeh zah PAH-nem",
+        "soundRu": "сто́-е за па́-нэм",
+        "ipa": "/ˈstɔjɛ za ˈpanɛm/",
+        "note": "«стою за вами»",
+        "audio": "audio/pl/phrases/jestem-za-panem.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/pl/phrases/jestem-za-panem.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-pan-stoi-w-kolejce",
+    "concept": "are-you-in-the-queue",
+    "text": "Czy pan stoi w kolejce?",
+    "en": "Are you in the queue? (to a man)",
+    "ru": "Вы стоите в очереди? (мужчине)",
+    "ipa": "/t͡ʂɨ pan ˈstɔi fkɔˈlɛjt͡sɛ/",
+    "soundEn": "chih pahn STOH-ee fkoh-LEY-tseh",
+    "soundRu": "чы пан сто́-и фко-ле́й-цэ",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "stoi",
+        "soundRu": "сто́-и",
+        "en": "stands",
+        "ru": "стоит"
+      },
+      {
+        "text": "w kolejce",
+        "soundRu": "фко-ле́й-цэ",
+        "en": "in the queue",
+        "ru": "в очереди"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Czy pani stoi w kolejce?",
+        "soundEn": "chih PAH-nyee STOH-ee fkoh-LEY-tseh",
+        "soundRu": "чы па́-ни сто́-и фко-ле́й-цэ",
+        "ipa": "/t͡ʂɨ ˈpaɲi ˈstɔi fkɔˈlɛjt͡sɛ/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/czy-pan-stoi-w-kolejce.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/pl/phrases/czy-pan-stoi-w-kolejce.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-to-kolejka-do-kasy",
+    "concept": "is-this-the-queue-for-the-checkout",
+    "text": "Czy to kolejka do kasy?",
+    "en": "Is this the queue for the checkout?",
+    "ru": "Это очередь в кассу?",
+    "ipa": "/t͡ʂɨ tɔ kɔˈlɛjka dɔ ˈkasɨ/",
+    "soundEn": "chih toh koh-LEY-kah doh KAH-sih",
+    "soundRu": "чы то ко-ле́й-ка до ка́-сы",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "kolejka",
+        "soundRu": "ко-ле́й-ка",
+        "en": "queue",
+        "ru": "очередь"
+      },
+      {
+        "text": "do kasy",
+        "soundRu": "до ка́-сы",
+        "en": "to the checkout",
+        "ru": "в кассу"
+      }
+    ],
+    "categories": [
+      "queues",
+      "supermarket"
+    ],
+    "audio": "audio/pl/phrases/czy-to-kolejka-do-kasy.mp3",
+    "verified": false
+  },
+  {
+    "id": "teraz-moja-kolej",
+    "concept": "its-my-turn-now",
+    "text": "Teraz moja kolej",
+    "en": "It's my turn now",
+    "ru": "Сейчас моя очередь",
+    "ipa": "/ˈtɛras ˈmɔja ˈkɔlɛj/",
+    "soundEn": "TEH-rahs MOH-yah KOH-ley",
+    "soundRu": "тэ́-рас мо́-я ко́-лей",
+    "context": "Очередь из людей — {{kolejka|ко-ле́й-ка|очередь}}, а «моя очередь» — {{moja kolej|мо́-я ко́-лей|моя очередь}}.",
+    "breakdown": [
+      {
+        "text": "teraz",
+        "soundRu": "тэ́-рас",
+        "en": "now",
+        "ru": "сейчас"
+      },
+      {
+        "text": "moja",
+        "soundRu": "мо́-я",
+        "en": "my",
+        "ru": "моя"
+      },
+      {
+        "text": "kolej",
+        "soundRu": "ко́-лей",
+        "en": "turn",
+        "ru": "очередь"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/pl/phrases/teraz-moja-kolej.mp3",
+    "verified": false
+  },
+  {
+    "id": "prosze-przodem",
+    "concept": "after-you-go-ahead",
+    "text": "Proszę przodem",
+    "en": "After you, go ahead",
+    "ru": "Проходите, сначала вы",
+    "ipa": "/ˈprɔʂɛ ˈpʂɔdɛm/",
+    "soundEn": "PROH-sheh PSHOH-dem",
+    "soundRu": "про́-шэ пшо́-дэм",
+    "breakdown": [
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      },
+      {
+        "text": "przodem",
+        "soundRu": "пшо́-дэм",
+        "en": "in front, first",
+        "ru": "вперёд"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Proszę bardzo",
+        "soundEn": "PROH-sheh BAHR-dzoh",
+        "soundRu": "про́-шэ ба́р-дзо",
+        "ipa": "/ˈprɔʂɛ ˈbard͡zɔ/",
+        "note": "просто: «пожалуйста»",
+        "audio": "audio/pl/phrases/prosze-przodem.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/pl/phrases/prosze-przodem.mp3",
+    "verified": false
+  },
+  {
+    "id": "pan-jest-za-mna",
+    "concept": "youre-after-me",
+    "text": "Pan jest za mną",
+    "en": "You're after me (to a man)",
+    "ru": "Вы за мной (мужчине)",
+    "ipa": "/pan jɛst za mnɔ̃/",
+    "soundEn": "pahn yest zah mnon",
+    "soundRu": "пан ест за мнон",
+    "breakdown": [
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "za mną",
+        "soundRu": "за мнон",
+        "en": "after me",
+        "ru": "за мной"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Pani jest za mną",
+        "soundEn": "PAH-nyee yest zah mnon",
+        "soundRu": "па́-ни ест за мнон",
+        "ipa": "/ˈpaɲi jɛst za mnɔ̃/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/pan-jest-za-mna.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/pl/phrases/pan-jest-za-mna.mp3",
+    "verified": false
+  },
+  {
+    "id": "nastepny-prosze",
+    "concept": "next",
+    "text": "Następny, proszę!",
+    "en": "Next!",
+    "ru": "Следующий!",
+    "ipa": "/nasˈtɛmpnɨ ˈprɔʂɛ/",
+    "soundEn": "nahs-TEM-pnih PROH-sheh",
+    "soundRu": "нас-тэ́м-пны про́-шэ",
+    "breakdown": [
+      {
+        "text": "następny",
+        "soundRu": "нас-тэ́м-пны",
+        "en": "next",
+        "ru": "следующий"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Następna osoba, proszę",
+        "soundEn": "nahs-TEM-pnah oh-SOH-bah PROH-sheh",
+        "soundRu": "нас-тэ́м-пна о-со́-ба про́-шэ",
+        "ipa": "/nasˈtɛmpna ɔˈsɔba ˈprɔʂɛ/",
+        "note": "«следующий человек»",
+        "audio": "audio/pl/phrases/nastepny-prosze.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues",
+      "documents"
+    ],
+    "audio": "audio/pl/phrases/nastepny-prosze.mp3",
+    "verified": false
+  }
+]
