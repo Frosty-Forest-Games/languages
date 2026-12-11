@@ -1,0 +1,586 @@
+[
+  {
+    "id": "autobus",
+    "concept": "bus",
+    "text": "autobus",
+    "gender": "m",
+    "en": "Bus",
+    "ru": "Автобус",
+    "ipa": "/awˈtɔbus/",
+    "soundEn": "ahw-TOH-boos",
+    "soundRu": "ау̯-то́-бус",
+    "context": "{{autobusem|ау̯-то-бу́-сэм|на автобусе}}. Ночной — {{autobus nocny|ау̯-то́-бус но́ц-ны|ночной автобус}}, с буквой {{N|эн}} в номере.",
+    "categories": [
+      "transport",
+      "international"
+    ],
+    "audio": "audio/pl/words/autobus.mp3",
+    "verified": false
+  },
+  {
+    "id": "tramwaj",
+    "text": "tramwaj",
+    "gender": "m",
+    "en": "Tram",
+    "ru": "Трамвай",
+    "ipa": "/ˈtramvaj/",
+    "soundEn": "TRAHM-vai",
+    "soundRu": "тра́м-вай",
+    "context": "Трамваи есть почти во всех больших городах. {{tramwajem|трам-ва́-ем|на трамвае}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/tramwaj.mp3",
+    "verified": false
+  },
+  {
+    "id": "pociag",
+    "concept": "train",
+    "text": "pociąg",
+    "gender": "m",
+    "en": "Train",
+    "ru": "Поезд",
+    "ipa": "/ˈpɔt͡ɕɔŋk/",
+    "soundEn": "POH-chohnk",
+    "soundRu": "по́-чонк",
+    "context": "{{pociągiem|по-чо́н-гьем|поездом}}. Дальние поезда — {{PKP Intercity|пэ-ка-пэ́ ин-тэр-си́-ти|польские железные дороги, дальние поезда}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/pociag.mp3",
+    "verified": false
+  },
+  {
+    "id": "dworzec-kolejowy",
+    "concept": "railway-station",
+    "text": "dworzec kolejowy",
+    "gender": "m",
+    "en": "Railway station",
+    "ru": "Железнодорожный вокзал",
+    "ipa": "/ˈdvɔʐɛt͡s kɔlɛˈjɔvɨ/",
+    "soundEn": "DVOH-zhets koh-leh-YOH-vih",
+    "soundRu": "дво́-жэц ко-ле-йо́-вы",
+    "context": "Обычно просто {{dworzec|дво́-жэц|вокзал}}. Главный вокзал во многих городах — {{Dworzec Główny|дво́-жэц гу̯у́в-ны|Главный вокзал}}, в Варшаве — {{Warszawa Centralna|вар-ша́-ва цэн-тра́л-на|Варшава-Центральная}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/dworzec-kolejowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "dworzec-autobusowy",
+    "concept": "bus-station",
+    "text": "dworzec autobusowy",
+    "gender": "m",
+    "en": "Bus station",
+    "ru": "Автовокзал",
+    "ipa": "/ˈdvɔʐɛt͡s awtɔbuˈsɔvɨ/",
+    "soundEn": "DVOH-zhets ahw-toh-boo-SOH-vih",
+    "soundRu": "дво́-жэц ау̯-то-бу-со́-вы",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/dworzec-autobusowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "samolot",
+    "concept": "plane",
+    "text": "samolot",
+    "gender": "m",
+    "en": "Plane",
+    "ru": "Самолёт",
+    "ipa": "/saˈmɔlɔt/",
+    "soundEn": "sah-MOH-loht",
+    "soundRu": "са-мо́-лот",
+    "context": "{{samolotem|са-мо-ло́-тэм|на самолёте}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/samolot.mp3",
+    "verified": false
+  },
+  {
+    "id": "lotnisko",
+    "concept": "airport",
+    "text": "lotnisko",
+    "gender": "n",
+    "en": "Airport",
+    "ru": "Аэропорт",
+    "ipa": "/lɔtˈɲiskɔ/",
+    "soundEn": "loht-NYEES-koh",
+    "soundRu": "лот-ни́с-ко",
+    "context": "Не «аэропорт»! От {{lot|лот|полёт, рейс}}. {{na lotnisko|на лот-ни́с-ко|в аэропорт}}, {{na lotnisku|на лот-ни́с-ку|в аэропорту}}.",
+    "categories": [
+      "transport",
+      "international"
+    ],
+    "audio": "audio/pl/words/lotnisko.mp3",
+    "verified": false
+  },
+  {
+    "id": "lot",
+    "concept": "flight",
+    "text": "lot",
+    "gender": "m",
+    "en": "Flight",
+    "ru": "Рейс; полёт",
+    "ipa": "/lɔt/",
+    "soundEn": "loht",
+    "soundRu": "лот",
+    "context": "{{numer lotu|ну́-мэр ло́-ту|номер рейса}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/lot.mp3",
+    "verified": false
+  },
+  {
+    "id": "odloty",
+    "concept": "departures",
+    "text": "odloty",
+    "en": "Departures (airport)",
+    "ru": "Вылет (табло)",
+    "ipa": "/ɔˈdlɔtɨ/",
+    "soundEn": "oh-DLOH-tih",
+    "soundRu": "о-дло́-ты",
+    "context": "Табло в аэропорту. Одно слово — {{odlot|о́-длот|вылет}}.",
+    "categories": [
+      "transport",
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/odloty.mp3",
+    "verified": false
+  },
+  {
+    "id": "przyloty",
+    "concept": "arrivals",
+    "text": "przyloty",
+    "en": "Arrivals (airport)",
+    "ru": "Прилёт (табло)",
+    "ipa": "/pʂɨˈlɔtɨ/",
+    "soundEn": "pshih-LOH-tih",
+    "soundRu": "пшы-ло́-ты",
+    "context": "Табло в аэропорту. Одно слово — {{przylot|пшы́-лот|прилёт}}.",
+    "categories": [
+      "transport",
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/przyloty.mp3",
+    "verified": false
+  },
+  {
+    "id": "kolejka-linowa",
+    "concept": "cable-car",
+    "text": "kolejka linowa",
+    "gender": "f",
+    "en": "Cable car",
+    "ru": "Канатная дорога",
+    "ipa": "/kɔˈlɛjka liˈnɔva/",
+    "soundEn": "koh-LEY-kah lee-NOH-vah",
+    "soundRu": "ко-ле́й-ка ли-но́-ва",
+    "context": "Самая известная — на {{Kasprowy Wierch|кас-про́-вы вьерх|Каспров Верх}} в Закопане. {{kolejka|ко-ле́й-ка|очередь; канатная дорога, электричка}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/kolejka-linowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "samochod",
+    "concept": "car",
+    "text": "samochód",
+    "gender": "m",
+    "en": "Car",
+    "ru": "Машина, автомобиль",
+    "ipa": "/saˈmɔxut/",
+    "soundEn": "sah-MOH-khoot",
+    "soundRu": "са-мо́-хут",
+    "context": "{{samochodem|са-мо-хо́-дэм|на машине}}; разговорно {{auto|а́у̯-то|авто}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/samochod.mp3",
+    "verified": false
+  },
+  {
+    "id": "rower",
+    "concept": "bicycle",
+    "text": "rower",
+    "gender": "m",
+    "en": "Bicycle",
+    "ru": "Велосипед",
+    "ipa": "/ˈrɔvɛr/",
+    "soundEn": "ROH-ver",
+    "soundRu": "ро́-вэр",
+    "context": "{{rowerem|ро-вэ́-рэм|на велосипеде}}. Велодорожка — {{ścieżka rowerowa|сьче́ш-ка ро-вэ-ро́-ва|велодорожка}}.",
+    "categories": [
+      "transport",
+      "international"
+    ],
+    "audio": "audio/pl/words/rower.mp3",
+    "verified": false
+  },
+  {
+    "id": "kierowca",
+    "concept": "driver",
+    "text": "kierowca",
+    "gender": "m",
+    "en": "Driver",
+    "ru": "Водитель",
+    "ipa": "/kjɛˈrɔft͡sa/",
+    "soundEn": "kyeh-ROHF-tsah",
+    "soundRu": "ке-ро́ф-ца",
+    "context": "Мужской род, хотя на {{-a|а}}, как русское «слуга».",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/kierowca.mp3",
+    "verified": false
+  },
+  {
+    "id": "pasazer",
+    "concept": "passenger",
+    "text": "pasażer",
+    "gender": "m",
+    "en": "Passenger",
+    "ru": "Пассажир",
+    "ipa": "/paˈsaʐɛr/",
+    "soundEn": "pah-SAH-zher",
+    "soundRu": "па-са́-жэр",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/pasazer.mp3",
+    "verified": false
+  },
+  {
+    "id": "miejsce",
+    "concept": "seat",
+    "text": "miejsce",
+    "gender": "n",
+    "en": "Seat; place",
+    "ru": "Место",
+    "ipa": "/ˈmjɛjst͡sɛ/",
+    "soundEn": "MYEY-stseh",
+    "soundRu": "мье́й-сцэ",
+    "context": "{{Czy to miejsce jest wolne?|чы то мье́й-сцэ ест во́л-нэ|это место свободно?}} Ловушка: город — {{miasto|мья́с-то|город}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/miejsce.mp3",
+    "verified": false
+  },
+  {
+    "id": "bagaz",
+    "concept": "luggage",
+    "text": "bagaż",
+    "gender": "m",
+    "en": "Luggage",
+    "ru": "Багаж",
+    "ipa": "/ˈbaɡaʂ/",
+    "soundEn": "BAH-gahsh",
+    "soundRu": "ба́-гаш",
+    "context": "{{bagaż podręczny|ба́-гаш по-дрэ́н-чны|ручная кладь}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/bagaz.mp3",
+    "verified": false
+  },
+  {
+    "id": "walizka",
+    "concept": "suitcase",
+    "text": "walizka",
+    "gender": "f",
+    "en": "Suitcase",
+    "ru": "Чемодан",
+    "ipa": "/vaˈliska/",
+    "soundEn": "vah-LEES-kah",
+    "soundRu": "ва-ли́с-ка",
+    "categories": [
+      "transport",
+      "international"
+    ],
+    "audio": "audio/pl/words/walizka.mp3",
+    "verified": false
+  },
+  {
+    "id": "droga",
+    "concept": "road",
+    "text": "droga",
+    "gender": "f",
+    "en": "Road; way",
+    "ru": "Дорога; путь",
+    "ipa": "/ˈdrɔɡa/",
+    "soundEn": "DROH-gah",
+    "soundRu": "дро́-га",
+    "context": "Ловушка: {{drogi|дро́-ги|дорогой}} — прилагательное. {{Szerokiej drogi!|шэ-ро́-кей дро́-ги|счастливого пути!}}",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/droga.mp3",
+    "verified": false
+  },
+  {
+    "id": "zakret",
+    "concept": "turn",
+    "text": "zakręt",
+    "gender": "m",
+    "en": "Turn, bend (in the road)",
+    "ru": "Поворот",
+    "ipa": "/ˈzakrɛnt/",
+    "soundEn": "ZAH-krent",
+    "soundRu": "за́-крэнт",
+    "context": "«Повернуть» — {{skręcić|скрэ́н-чичь|повернуть}}: {{skręcić w lewo|скрэ́н-чичь вле́-во|повернуть налево}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/zakret.mp3",
+    "verified": false
+  },
+  {
+    "id": "karta-miejska",
+    "concept": "travel-card",
+    "text": "karta miejska",
+    "gender": "f",
+    "en": "City travel card",
+    "ru": "Проездная карта",
+    "ipa": "/ˈkarta ˈmjɛjska/",
+    "soundEn": "KAHR-tah MYEY-skah",
+    "soundRu": "ка́р-та мье́й-ска",
+    "context": "На неё записывают проездной — {{bilet okresowy|би́-лет о-крэ-со́-вы|проездной на срок}}. Также оплачивают проезд картой и в приложении.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/karta-miejska.mp3",
+    "verified": false
+  },
+  {
+    "id": "doladowanie",
+    "concept": "top-up",
+    "text": "doładowanie",
+    "gender": "n",
+    "en": "Top-up",
+    "ru": "Пополнение",
+    "ipa": "/dɔwadɔˈvaɲɛ/",
+    "soundEn": "doh-wah-doh-VAH-nyeh",
+    "soundRu": "до-у̯а-до-ва́-нье",
+    "context": "Пополнить карту или телефон: {{doładowanie telefonu|до-у̯а-до-ва́-нье тэ-ле-фо́-ну|пополнение телефона}}.",
+    "categories": [
+      "transport",
+      "tech"
+    ],
+    "audio": "audio/pl/words/doladowanie.mp3",
+    "verified": false
+  },
+  {
+    "id": "kasownik",
+    "text": "kasownik",
+    "gender": "m",
+    "en": "Ticket validator",
+    "ru": "Компостер",
+    "ipa": "/kaˈsɔvɲik/",
+    "soundEn": "kah-SOHV-nyeek",
+    "soundRu": "ка-со́в-ник",
+    "context": "Бумажный билет нужно сразу после входа {{skasować|ска-со́-вачь|прокомпостировать}} в компостере. Непробитый билет недействителен!",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/kasownik.mp3",
+    "verified": false
+  },
+  {
+    "id": "bilet-normalny",
+    "text": "bilet normalny",
+    "gender": "m",
+    "en": "Full-fare ticket",
+    "ru": "Полный билет",
+    "ipa": "/ˈbilɛt nɔrˈmalnɨ/",
+    "soundEn": "BEE-let nohr-MAHL-nih",
+    "soundRu": "би́-лет нор-ма́л-ны",
+    "context": "На автомате две кнопки: {{normalny|нор-ма́л-ны|полный}} и {{ulgowy|ул-го́-вы|льготный}}. Турист почти всегда берёт полный.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/bilet-normalny.mp3",
+    "verified": false
+  },
+  {
+    "id": "bilet-ulgowy",
+    "text": "bilet ulgowy",
+    "gender": "m",
+    "en": "Reduced-fare ticket",
+    "ru": "Льготный билет",
+    "ipa": "/ˈbilɛt ulˈɡɔvɨ/",
+    "soundEn": "BEE-let ool-GOH-vih",
+    "soundRu": "би́-лет ул-го́-вы",
+    "context": "Только с документом на льготу (например, польский студенческий). Без него при проверке — штраф.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/bilet-ulgowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "bilet-czasowy",
+    "text": "bilet czasowy",
+    "gender": "m",
+    "en": "Time ticket (20, 75 minutes…)",
+    "ru": "Билет на время",
+    "ipa": "/ˈbilɛt t͡ʂaˈsɔvɨ/",
+    "soundEn": "BEE-let chah-SOH-vih",
+    "soundRu": "би́-лет ча-со́-вы",
+    "context": "Во многих городах билет действует определённое время, с пересадками. Есть и {{bilet jednorazowy|би́-лет ед-но-ра-зо́-вы|разовый билет}} на одну поездку.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/bilet-czasowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "biletomat",
+    "text": "biletomat",
+    "gender": "m",
+    "en": "Ticket machine",
+    "ru": "Билетный автомат",
+    "ipa": "/bilɛˈtɔmat/",
+    "soundEn": "bee-leh-TOH-maht",
+    "soundRu": "би-ле-то́-мат",
+    "context": "Есть на остановках и во многих трамваях и автобусах; оплата картой.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/biletomat.mp3",
+    "verified": false
+  },
+  {
+    "id": "przesiadka",
+    "text": "przesiadka",
+    "gender": "f",
+    "en": "Change (of trains, buses)",
+    "ru": "Пересадка",
+    "ipa": "/pʂɛˈɕatka/",
+    "soundEn": "psheh-SHAHT-kah",
+    "soundRu": "пшэ-ся́т-ка",
+    "context": "{{bez przesiadki|бэс пшэ-ся́т-ки|без пересадки}}. Пересесть — {{przesiąść się|пшэ́-сьонсьчь сье|пересесть}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/przesiadka.mp3",
+    "verified": false
+  },
+  {
+    "id": "peron",
+    "text": "peron",
+    "gender": "m",
+    "en": "Platform",
+    "ru": "Платформа, перрон",
+    "ipa": "/ˈpɛrɔn/",
+    "soundEn": "PEH-rohn",
+    "soundRu": "пэ́-рон",
+    "context": "На польских вокзалах указывают и платформу, и путь: {{peron trzy, tor pięć|пэ́-рон тшы тор пьенчь|платформа три, путь пять}}. Не перепутайте!",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/peron.mp3",
+    "verified": false
+  },
+  {
+    "id": "tor",
+    "text": "tor",
+    "gender": "m",
+    "en": "Track (at a station)",
+    "ru": "Путь (на вокзале)",
+    "ipa": "/tɔr/",
+    "soundEn": "tohr",
+    "soundRu": "тор",
+    "context": "На одной платформе два пути — смотрите оба номера.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/tor.mp3",
+    "verified": false
+  },
+  {
+    "id": "rozklad-jazdy",
+    "text": "rozkład jazdy",
+    "gender": "m",
+    "en": "Timetable",
+    "ru": "Расписание",
+    "ipa": "/ˈrɔskwat ˈjazdɨ/",
+    "soundEn": "ROHS-kwaht YAHZ-dih",
+    "soundRu": "ро́с-ку̯ат я́з-ды",
+    "context": "{{rozkład|ро́с-ку̯ат|расписание}} + {{jazdy|я́з-ды|езды}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/rozklad-jazdy.mp3",
+    "verified": false
+  },
+  {
+    "id": "kontrola-biletow",
+    "text": "kontrola biletów",
+    "gender": "f",
+    "en": "Ticket inspection",
+    "ru": "Проверка билетов",
+    "ipa": "/kɔnˈtrɔla biˈlɛtuf/",
+    "soundEn": "kohn-TROH-lah bee-LEH-toof",
+    "soundRu": "кон-тро́-ла би-ле́-туф",
+    "context": "Контролёр — {{kontroler|кон-тро́-лер|контролёр}}. Без билета — {{mandat|ма́н-дат|штраф}}.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/kontrola-biletow.mp3",
+    "verified": false
+  },
+  {
+    "id": "mandat",
+    "text": "mandat",
+    "gender": "m",
+    "en": "Fine (penalty)",
+    "ru": "Штраф",
+    "ipa": "/ˈmandat/",
+    "soundEn": "MAHN-daht",
+    "soundRu": "ма́н-дат",
+    "context": "Ловушка: не «мандат», а «штраф» — за проезд без билета, за парковку.",
+    "categories": [
+      "transport",
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/mandat.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-zadanie",
+    "text": "na żądanie",
+    "en": "On request (request stop)",
+    "ru": "По требованию",
+    "ipa": "/na ʐɔnˈdaɲɛ/",
+    "soundEn": "nah zhohn-DAH-nyeh",
+    "soundRu": "на жон-да́-нье",
+    "context": "{{przystanek na żądanie|пшыс-та́-нэк на жон-да́-нье|остановка по требованию}}: нажмите кнопку {{STOP|стоп|стоп}}, иначе автобус проедет мимо.",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/pl/words/na-zadanie.mp3",
+    "verified": false
+  },
+  {
+    "id": "postoj-taksowek",
+    "text": "postój taksówek",
+    "gender": "m",
+    "en": "Taxi rank",
+    "ru": "Стоянка такси",
+    "ipa": "/ˈpɔstuj takˈsuvɛk/",
+    "soundEn": "POHS-tooy tahk-SOO-vek",
+    "soundRu": "по́с-туй так-су́-вэк",
+    "context": "Табличка {{TAXI|та́к-си|такси}} у вокзалов и аэропортов.",
+    "categories": [
+      "transport",
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/postoj-taksowek.mp3",
+    "verified": false
+  }
+]

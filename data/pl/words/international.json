@@ -1,0 +1,685 @@
+[
+  {
+    "id": "pizza",
+    "concept": "pizza",
+    "text": "pizza",
+    "gender": "f",
+    "en": "Pizza",
+    "ru": "Пицца",
+    "ipa": "/ˈpit͡sa/",
+    "soundEn": "PEE-tsah",
+    "soundRu": "пи́-ца",
+    "context": "Читается «пица», с одним «ц».",
+    "categories": [
+      "international",
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/pizza.mp3",
+    "verified": false
+  },
+  {
+    "id": "salatka",
+    "concept": "salad",
+    "text": "sałatka",
+    "gender": "f",
+    "en": "Salad",
+    "ru": "Салат (блюдо)",
+    "ipa": "/saˈwatka/",
+    "soundEn": "sah-WAHT-kah",
+    "soundRu": "са-у̯а́т-ка",
+    "context": "Ловушка: {{sałata|са-у̯а́-та|латук}} — это зелень, а блюдо — {{sałatka|са-у̯а́т-ка|салат}}.",
+    "categories": [
+      "international",
+      "restaurant"
+    ],
+    "audio": "audio/pl/words/salatka.mp3",
+    "verified": false
+  },
+  {
+    "id": "czekolada",
+    "concept": "chocolate",
+    "text": "czekolada",
+    "gender": "f",
+    "en": "Chocolate",
+    "ru": "Шоколад",
+    "ipa": "/t͡ʂɛkɔˈlada/",
+    "soundEn": "cheh-koh-LAH-dah",
+    "soundRu": "чэ-ко-ла́-да",
+    "context": "Женский род: {{gorąca czekolada|го-ро́н-ца чэ-ко-ла́-да|горячий шоколад}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/czekolada.mp3",
+    "verified": false
+  },
+  {
+    "id": "banan",
+    "concept": "banana",
+    "text": "banan",
+    "gender": "m",
+    "en": "Banana",
+    "ru": "Банан",
+    "ipa": "/ˈbanan/",
+    "soundEn": "BAH-nahn",
+    "soundRu": "ба́-нан",
+    "context": "Ударение на первый слог, как почти везде в двухсложных словах.",
+    "categories": [
+      "international",
+      "food-fruit"
+    ],
+    "audio": "audio/pl/words/banan.mp3",
+    "verified": false
+  },
+  {
+    "id": "telefon",
+    "concept": "telephone",
+    "text": "telefon",
+    "gender": "m",
+    "en": "Telephone",
+    "ru": "Телефон",
+    "ipa": "/tɛˈlɛfɔn/",
+    "soundEn": "teh-LEH-fohn",
+    "soundRu": "тэ-ле́-фон",
+    "context": "Ударение на предпоследний слог, не как в русском. Мобильный — {{komórka|ко-му́р-ка|мобильник}}.",
+    "categories": [
+      "international",
+      "tech"
+    ],
+    "audio": "audio/pl/words/telefon.mp3",
+    "verified": false
+  },
+  {
+    "id": "komputer",
+    "concept": "computer",
+    "text": "komputer",
+    "gender": "m",
+    "en": "Computer",
+    "ru": "Компьютер",
+    "ipa": "/kɔmˈputɛr/",
+    "soundEn": "kohm-POO-ter",
+    "soundRu": "ком-пу́-тэр",
+    "context": "Пишется с {{u|у}}: без «ь».",
+    "categories": [
+      "international",
+      "tech"
+    ],
+    "audio": "audio/pl/words/komputer.mp3",
+    "verified": false
+  },
+  {
+    "id": "zdjecie",
+    "concept": "photo-international",
+    "text": "zdjęcie",
+    "gender": "n",
+    "en": "Photo",
+    "ru": "Фото, снимок",
+    "ipa": "/ˈzdjɛɲt͡ɕɛ/",
+    "soundEn": "ZDYEN-cheh",
+    "soundRu": "здье́н-че",
+    "context": "Не международное слово! {{foto|фо́-то|фото}} — разговорное. {{Czy mogę zrobić zdjęcie?|чы мо́-гэ зро́-бичь здье́н-че|можно сфотографировать?}}",
+    "categories": [
+      "international",
+      "tech"
+    ],
+    "audio": "audio/pl/words/zdjecie.mp3",
+    "verified": false
+  },
+  {
+    "id": "benzyna",
+    "concept": "petrol",
+    "text": "benzyna",
+    "gender": "f",
+    "en": "Petrol",
+    "ru": "Бензин",
+    "ipa": "/bɛnˈzɨna/",
+    "soundEn": "ben-ZIH-nah",
+    "soundRu": "бэн-зы́-на",
+    "context": "Заправка — {{stacja benzynowa|ста́-цья бэн-зы-но́-ва|автозаправка}}. Дизель — {{olej napędowy|о́-лей на-пэн-до́-вы|дизельное топливо}}, на колонке {{ON|о-эн|дизель}}.",
+    "categories": [
+      "international",
+      "transport"
+    ],
+    "audio": "audio/pl/words/benzyna.mp3",
+    "verified": false
+  },
+  {
+    "id": "hotel",
+    "concept": "hotel",
+    "text": "hotel",
+    "gender": "m",
+    "en": "Hotel",
+    "ru": "Гостиница, отель",
+    "ipa": "/ˈxɔtɛl/",
+    "soundEn": "KHOH-tel",
+    "soundRu": "хо́-тэл",
+    "context": "Ударение на первый слог: хо́-тэл. {{w hotelu|фхо-тэ́-лу|в гостинице}}.",
+    "categories": [
+      "international",
+      "places"
+    ],
+    "audio": "audio/pl/words/hotel.mp3",
+    "verified": false
+  },
+  {
+    "id": "biuro",
+    "concept": "office",
+    "text": "biuro",
+    "gender": "n",
+    "en": "Office",
+    "ru": "Офис, бюро",
+    "ipa": "/ˈbjurɔ/",
+    "soundEn": "BYOO-roh",
+    "soundRu": "бью́-ро",
+    "context": "{{biuro podróży|бью́-ро по-дру́-жы|турагентство}}, {{biuro rzeczy znalezionych|бью́-ро жэ́-чы зна-ле-зьо́-ных|бюро находок}}.",
+    "categories": [
+      "international",
+      "work"
+    ],
+    "audio": "audio/pl/words/biuro.mp3",
+    "verified": false
+  },
+  {
+    "id": "biznes",
+    "concept": "business",
+    "text": "biznes",
+    "gender": "m",
+    "en": "Business",
+    "ru": "Бизнес",
+    "ipa": "/ˈbiznɛs/",
+    "soundEn": "BEEZ-nes",
+    "soundRu": "би́з-нэс",
+    "context": "Пишется как слышится.",
+    "categories": [
+      "international",
+      "work"
+    ],
+    "audio": "audio/pl/words/biznes.mp3",
+    "verified": false
+  },
+  {
+    "id": "student",
+    "concept": "student",
+    "text": "student",
+    "gender": "m",
+    "en": "Student",
+    "ru": "Студент",
+    "ipa": "/ˈstudɛnt/",
+    "soundEn": "STOO-dent",
+    "soundRu": "сту́-дэнт",
+    "context": "Студентка — {{studentka|сту-дэ́нт-ка|студентка}}.",
+    "categories": [
+      "international",
+      "work"
+    ],
+    "audio": "audio/pl/words/student.mp3",
+    "verified": false
+  },
+  {
+    "id": "turysta",
+    "concept": "tourist",
+    "text": "turysta",
+    "gender": "m",
+    "en": "Tourist",
+    "ru": "Турист",
+    "ipa": "/tuˈrɨsta/",
+    "soundEn": "too-RIS-tah",
+    "soundRu": "ту-ры́с-та",
+    "context": "Мужской род, хотя на {{-a|а}}. Туристка — {{turystka|ту-ры́ст-ка|туристка}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/turysta.mp3",
+    "verified": false
+  },
+  {
+    "id": "klinika",
+    "concept": "clinic",
+    "text": "klinika",
+    "gender": "f",
+    "en": "Clinic",
+    "ru": "Клиника",
+    "ipa": "/ˈkliɲika/",
+    "soundEn": "KLEE-nyee-kah",
+    "soundRu": "кли́-ни-ка",
+    "context": "Ударение на третий слог от конца, как в словах на {{-ika|и-ка}}. Поликлиника — {{przychodnia|пшы-хо́д-ня|поликлиника}}.",
+    "categories": [
+      "international",
+      "health"
+    ],
+    "audio": "audio/pl/words/klinika.mp3",
+    "verified": false
+  },
+  {
+    "id": "problem",
+    "concept": "problem",
+    "text": "problem",
+    "gender": "m",
+    "en": "Problem",
+    "ru": "Проблема",
+    "ipa": "/ˈprɔblɛm/",
+    "soundEn": "PROH-blem",
+    "soundRu": "про́-блем",
+    "context": "Мужской род! {{Nie ma problemu|нье ма про-бле́-му|нет проблем}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/problem.mp3",
+    "verified": false
+  },
+  {
+    "id": "pomysl",
+    "concept": "idea",
+    "text": "pomysł",
+    "gender": "m",
+    "en": "Idea",
+    "ru": "Идея, мысль",
+    "ipa": "/ˈpɔmɨsw/",
+    "soundEn": "POH-misw",
+    "soundRu": "по́-мысу̯",
+    "context": "Не международное слово: «идея» обычно {{pomysł|по́-мыс|идея}}. {{Dobry pomysł!|до́-бры по́-мысу̯|хорошая идея!}}",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/pomysl.mp3",
+    "verified": false
+  },
+  {
+    "id": "muzyka",
+    "concept": "music",
+    "text": "muzyka",
+    "gender": "f",
+    "en": "Music",
+    "ru": "Музыка",
+    "ipa": "/ˈmuzɨka/",
+    "soundEn": "MOO-zih-kah",
+    "soundRu": "му́-зы-ка",
+    "context": "Ударение на третий слог от конца: му́-зы-ка, как в русском.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/muzyka.mp3",
+    "verified": false
+  },
+  {
+    "id": "koncert",
+    "concept": "concert",
+    "text": "koncert",
+    "gender": "m",
+    "en": "Concert",
+    "ru": "Концерт",
+    "ipa": "/ˈkɔnt͡sɛrt/",
+    "soundEn": "KOHN-tsert",
+    "soundRu": "ко́н-цэрт",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/koncert.mp3",
+    "verified": false
+  },
+  {
+    "id": "festiwal",
+    "concept": "festival",
+    "text": "festiwal",
+    "gender": "m",
+    "en": "Festival",
+    "ru": "Фестиваль",
+    "ipa": "/fɛsˈtival/",
+    "soundEn": "fes-TEE-vahl",
+    "soundRu": "фэс-ти́-вал",
+    "context": "Пишется с {{w|в}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/festiwal.mp3",
+    "verified": false
+  },
+  {
+    "id": "teatr",
+    "concept": "theatre",
+    "text": "teatr",
+    "gender": "m",
+    "en": "Theatre",
+    "ru": "Театр",
+    "ipa": "/ˈtɛatr/",
+    "soundEn": "TEH-ahtr",
+    "soundRu": "тэ́-атр",
+    "context": "Ударение на первый слог: тэ́-атр.",
+    "categories": [
+      "international",
+      "places"
+    ],
+    "audio": "audio/pl/words/teatr.mp3",
+    "verified": false
+  },
+  {
+    "id": "kino",
+    "concept": "cinema",
+    "text": "kino",
+    "gender": "n",
+    "en": "Cinema",
+    "ru": "Кинотеатр, кино",
+    "ipa": "/ˈkinɔ/",
+    "soundEn": "KEE-noh",
+    "soundRu": "ки́-но",
+    "context": "В отличие от русского, склоняется: {{do kina|до ки́-на|в кино}}, {{w kinie|фки́-нье|в кино}}.",
+    "categories": [
+      "international",
+      "places"
+    ],
+    "audio": "audio/pl/words/kino.mp3",
+    "verified": false
+  },
+  {
+    "id": "film",
+    "concept": "film",
+    "text": "film",
+    "gender": "m",
+    "en": "Film",
+    "ru": "Фильм",
+    "ipa": "/film/",
+    "soundEn": "feelm",
+    "soundRu": "филм",
+    "context": "{{film z napisami|филм зна-пи-са́-ми|фильм с субтитрами}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/film.mp3",
+    "verified": false
+  },
+  {
+    "id": "muzeum",
+    "concept": "museum",
+    "text": "muzeum",
+    "gender": "n",
+    "en": "Museum",
+    "ru": "Музей",
+    "ipa": "/muˈzɛum/",
+    "soundEn": "moo-ZEH-oom",
+    "soundRu": "му-зэ́-ум",
+    "context": "Ударение: му-зэ́-ум. В единственном числе не склоняется: {{w muzeum|вму-зэ́-ум|в музее}}.",
+    "categories": [
+      "international",
+      "places"
+    ],
+    "audio": "audio/pl/words/muzeum.mp3",
+    "verified": false
+  },
+  {
+    "id": "uniwersytet",
+    "concept": "university",
+    "text": "uniwersytet",
+    "gender": "m",
+    "en": "University",
+    "ru": "Университет",
+    "ipa": "/uɲivɛrˈsɨtɛt/",
+    "soundEn": "oo-nyee-ver-SIH-tet",
+    "soundRu": "у-ни-вэр-сы́-тэт",
+    "categories": [
+      "international",
+      "work",
+      "places"
+    ],
+    "audio": "audio/pl/words/uniwersytet.mp3",
+    "verified": false
+  },
+  {
+    "id": "biblioteka",
+    "concept": "library",
+    "text": "biblioteka",
+    "gender": "f",
+    "en": "Library",
+    "ru": "Библиотека",
+    "ipa": "/bibljɔˈtɛka/",
+    "soundEn": "bee-blyoh-TEH-kah",
+    "soundRu": "би-бльо-тэ́-ка",
+    "context": "Ловушка: книжный магазин — {{księgarnia|ксьен-га́р-ня|книжный магазин}}.",
+    "categories": [
+      "international",
+      "places"
+    ],
+    "audio": "audio/pl/words/biblioteka.mp3",
+    "verified": false
+  },
+  {
+    "id": "wycieczka",
+    "concept": "excursion",
+    "text": "wycieczka",
+    "gender": "f",
+    "en": "Trip, guided tour",
+    "ru": "Экскурсия, поездка",
+    "ipa": "/vɨˈt͡ɕɛt͡ʂka/",
+    "soundEn": "vih-CHECH-kah",
+    "soundRu": "вы-че́ч-ка",
+    "context": "Не международное слово. С гидом — {{zwiedzanie z przewodnikiem|звье-дза́-нье спшэ-вод-ни́-кем|экскурсия с гидом}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/wycieczka.mp3",
+    "verified": false
+  },
+  {
+    "id": "sport",
+    "concept": "sport",
+    "text": "sport",
+    "gender": "m",
+    "en": "Sport",
+    "ru": "Спорт",
+    "ipa": "/spɔrt/",
+    "soundEn": "spohrt",
+    "soundRu": "спорт",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/sport.mp3",
+    "verified": false
+  },
+  {
+    "id": "pilka-nozna",
+    "concept": "football",
+    "text": "piłka nożna",
+    "gender": "f",
+    "en": "Football",
+    "ru": "Футбол",
+    "ipa": "/ˈpiwka ˈnɔʐna/",
+    "soundEn": "PEEW-kah NOHZH-nah",
+    "soundRu": "пи́у̯-ка но́ж-на",
+    "context": "Дословно «ножной мяч»: {{piłka|пи́у̯-ка|мяч}}. Разговорно {{futbol|фу́д-бол|футбол}}. Матч — {{mecz|мэч|матч}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/pl/words/pilka-nozna.mp3",
+    "verified": false
+  },
+  {
+    "id": "temperatura",
+    "concept": "temperature",
+    "text": "temperatura",
+    "gender": "f",
+    "en": "Temperature",
+    "ru": "Температура",
+    "ipa": "/tɛmpɛraˈtura/",
+    "soundEn": "tem-peh-rah-TOO-rah",
+    "soundRu": "тэм-пэ-ра-ту́-ра",
+    "context": "{{Mam temperaturę|мам тэм-пэ-ра-ту́-рэ|у меня температура}}.",
+    "categories": [
+      "international",
+      "health",
+      "weather"
+    ],
+    "audio": "audio/pl/words/temperatura.mp3",
+    "verified": false
+  },
+  {
+    "id": "dzinsy",
+    "concept": "jeans",
+    "text": "dżinsy",
+    "en": "Jeans",
+    "ru": "Джинсы",
+    "ipa": "/ˈd͡ʐinsɨ/",
+    "soundEn": "JEEN-sih",
+    "soundRu": "джи́н-сы",
+    "context": "Английское слово, записанное польскими буквами: {{dż|дж}}. Только множественное число.",
+    "categories": [
+      "international",
+      "clothes"
+    ],
+    "audio": "audio/pl/words/dzinsy.mp3",
+    "verified": false
+  },
+  {
+    "id": "sweter",
+    "concept": "sweater",
+    "text": "sweter",
+    "gender": "m",
+    "en": "Sweater",
+    "ru": "Свитер",
+    "ipa": "/ˈsfɛtɛr/",
+    "soundEn": "SFEH-ter",
+    "soundRu": "сфэ́-тэр",
+    "context": "Читается «сфэтэр»: {{w|ф}} после {{s|с}} оглушается.",
+    "categories": [
+      "international",
+      "clothes"
+    ],
+    "audio": "audio/pl/words/sweter.mp3",
+    "verified": false
+  },
+  {
+    "id": "szampon",
+    "concept": "shampoo",
+    "text": "szampon",
+    "gender": "m",
+    "en": "Shampoo",
+    "ru": "Шампунь",
+    "ipa": "/ˈʂampɔn/",
+    "soundEn": "SHAHM-pohn",
+    "soundRu": "ша́м-пон",
+    "context": "Мужской род и на конце {{on|он}}.",
+    "categories": [
+      "international",
+      "home"
+    ],
+    "audio": "audio/pl/words/szampon.mp3",
+    "verified": false
+  },
+  {
+    "id": "weekend",
+    "concept": "the-weekend",
+    "text": "weekend",
+    "gender": "m",
+    "en": "The weekend",
+    "ru": "Выходные",
+    "ipa": "/ˈwikɛnt/",
+    "soundEn": "WEE-kent",
+    "soundRu": "у̯и́-кэнт",
+    "context": "Читается «уикенд». {{w weekend|ву̯и́-кэнт|в выходные}}.",
+    "categories": [
+      "international",
+      "time-words"
+    ],
+    "audio": "audio/pl/words/weekend.mp3",
+    "verified": false
+  },
+  {
+    "id": "wi-fi",
+    "concept": "wi-fi",
+    "text": "wi-fi",
+    "en": "Wi-Fi",
+    "ru": "Вайфай",
+    "ipa": "/ˈwifi/",
+    "soundEn": "WEE-fee",
+    "soundRu": "у̯и́-фи",
+    "context": "Читается «уи-фи». Пароль — {{hasło|ха́-су̯о|пароль}}: {{Jakie jest hasło do wi-fi?|я́-ке ест ха́-су̯о до у̯и́-фи|какой пароль от вайфая?}}",
+    "categories": [
+      "international",
+      "tech"
+    ],
+    "audio": "audio/pl/words/wi-fi.mp3",
+    "verified": false
+  },
+  {
+    "id": "internet",
+    "concept": "internet",
+    "text": "internet",
+    "gender": "m",
+    "en": "Internet",
+    "ru": "Интернет",
+    "ipa": "/inˈtɛrnɛt/",
+    "soundEn": "een-TER-net",
+    "soundRu": "ин-тэ́р-нэт",
+    "context": "Склоняется: {{w internecie|вин-тэр-нэ́-че|в интернете}}.",
+    "categories": [
+      "international",
+      "tech"
+    ],
+    "audio": "audio/pl/words/internet.mp3",
+    "verified": false
+  },
+  {
+    "id": "menedzer",
+    "text": "menedżer",
+    "gender": "m",
+    "en": "Manager",
+    "ru": "Менеджер",
+    "ipa": "/mɛˈnɛd͡ʐɛr/",
+    "soundEn": "meh-NEH-jer",
+    "soundRu": "мэ-нэ́-джэр",
+    "context": "Английское слово польскими буквами: {{dż|дж}}.",
+    "categories": [
+      "international",
+      "work"
+    ],
+    "audio": "audio/pl/words/menedzer.mp3",
+    "verified": false
+  },
+  {
+    "id": "keczup",
+    "text": "keczup",
+    "gender": "m",
+    "en": "Ketchup",
+    "ru": "Кетчуп",
+    "ipa": "/ˈkɛt͡ʂup/",
+    "soundEn": "KEH-choop",
+    "soundRu": "кэ́-чуп",
+    "context": "Английское слово польскими буквами: {{cz|ч}}.",
+    "categories": [
+      "international",
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/keczup.mp3",
+    "verified": false
+  },
+  {
+    "id": "czipsy",
+    "text": "czipsy",
+    "en": "Crisps (chips)",
+    "ru": "Чипсы",
+    "ipa": "/ˈt͡ʂipsɨ/",
+    "soundEn": "CHEEP-sih",
+    "soundRu": "чи́п-сы",
+    "context": "Только множественное число.",
+    "categories": [
+      "international",
+      "food-basics"
+    ],
+    "audio": "audio/pl/words/czipsy.mp3",
+    "verified": false
+  },
+  {
+    "id": "kemping",
+    "text": "kemping",
+    "gender": "m",
+    "en": "Campsite",
+    "ru": "Кемпинг",
+    "ipa": "/ˈkɛmpiŋk/",
+    "soundEn": "KEM-peenk",
+    "soundRu": "кэ́м-пинк",
+    "context": "Читается «кемпинк»: на конце {{ng|нк}}.",
+    "categories": [
+      "international",
+      "places"
+    ],
+    "audio": "audio/pl/words/kemping.mp3",
+    "verified": false
+  }
+]

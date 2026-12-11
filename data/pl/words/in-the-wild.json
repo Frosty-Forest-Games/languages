@@ -1,0 +1,577 @@
+[
+  {
+    "id": "aleja",
+    "concept": "avenue",
+    "text": "aleja",
+    "gender": "f",
+    "en": "Avenue",
+    "ru": "Аллея, проспект",
+    "ipa": "/aˈlɛja/",
+    "soundEn": "ah-LEH-yah",
+    "soundRu": "а-ле́-я",
+    "context": "На табличках — {{al.|ал|аллея}}: {{Aleje Jerozolimskie|а-ле́-е е-ро-зо-ли́м-ске|Иерусалимские аллеи}} в Варшаве.",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/pl/words/aleja.mp3",
+    "verified": false
+  },
+  {
+    "id": "plac",
+    "concept": "square-in-the-wild",
+    "text": "plac",
+    "gender": "m",
+    "en": "Square",
+    "ru": "Площадь",
+    "ipa": "/plat͡s/",
+    "soundEn": "plahts",
+    "soundRu": "плац",
+    "context": "На табличках — {{pl.|пл|площадь}}. {{na placu|на пла́-цу|на площади}}.",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/pl/words/plac.mp3",
+    "verified": false
+  },
+  {
+    "id": "rynek",
+    "text": "rynek",
+    "gender": "m",
+    "en": "Main square (market square)",
+    "ru": "Рыночная площадь",
+    "ipa": "/ˈrɨnɛk/",
+    "soundEn": "RIH-nek",
+    "soundRu": "ры́-нэк",
+    "context": "Главная площадь старого города: {{Rynek Główny|ры́-нэк гу̯у́в-ны|главная площадь}} в Кракове. Также «рынок» в экономике.",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/pl/words/rynek.mp3",
+    "verified": false
+  },
+  {
+    "id": "targ",
+    "concept": "market",
+    "text": "targ",
+    "gender": "m",
+    "en": "Market",
+    "ru": "Рынок, базар",
+    "ipa": "/tark/",
+    "soundEn": "tahrk",
+    "soundRu": "тарк",
+    "context": "Также {{targowisko|тар-го-ви́с-ко|рынок}} и {{bazar|ба́-зар|базар}}. Крытый рынок — {{hala targowa|ха́-ла тар-го́-ва|крытый рынок}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping",
+      "places"
+    ],
+    "audio": "audio/pl/words/targ.mp3",
+    "verified": false
+  },
+  {
+    "id": "osiedle",
+    "concept": "neighbourhood",
+    "text": "osiedle",
+    "gender": "n",
+    "en": "Housing estate, neighbourhood",
+    "ru": "Жилой район, микрорайон",
+    "ipa": "/ɔˈɕɛdlɛ/",
+    "soundEn": "oh-SHEH-dleh",
+    "soundRu": "о-сье́-дле",
+    "context": "Обычно из многоэтажек. В адресах — {{os.|ос|жилой район}}.",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/pl/words/osiedle.mp3",
+    "verified": false
+  },
+  {
+    "id": "dzielnica",
+    "concept": "district",
+    "text": "dzielnica",
+    "gender": "f",
+    "en": "District",
+    "ru": "Район (города)",
+    "ipa": "/d͡ʑɛlˈɲit͡sa/",
+    "soundEn": "jel-NYEE-tsah",
+    "soundRu": "джел-ни́-ца",
+    "context": "Варшава делится на 18 районов, например {{Mokotów|мо-ко́-туф|Мокотув}}.",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/pl/words/dzielnica.mp3",
+    "verified": false
+  },
+  {
+    "id": "budynek",
+    "concept": "building",
+    "text": "budynek",
+    "gender": "m",
+    "en": "Building",
+    "ru": "Здание",
+    "ipa": "/buˈdɨnɛk/",
+    "soundEn": "boo-DIH-nek",
+    "soundRu": "бу-ды́-нэк",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/pl/words/budynek.mp3",
+    "verified": false
+  },
+  {
+    "id": "klatka-schodowa",
+    "text": "klatka schodowa",
+    "gender": "f",
+    "en": "Stairwell, entrance",
+    "ru": "Подъезд, лестничная клетка",
+    "ipa": "/ˈklatka sxɔˈdɔva/",
+    "soundEn": "KLAHT-kah skhoh-DOH-vah",
+    "soundRu": "кла́т-ка схо-до́-ва",
+    "context": "Коротко — {{klatka|кла́т-ка|клетка; подъезд}}. Номер квартиры в адресе — после дроби: {{Długa 5/12|ду̯у́-га|дом 5, квартира 12}}.",
+    "categories": [
+      "in-the-wild",
+      "home"
+    ],
+    "audio": "audio/pl/words/klatka-schodowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "most",
+    "concept": "bridge",
+    "text": "most",
+    "gender": "m",
+    "en": "Bridge",
+    "ru": "Мост",
+    "ipa": "/mɔst/",
+    "soundEn": "mohst",
+    "soundRu": "мост",
+    "categories": [
+      "in-the-wild",
+      "city"
+    ],
+    "audio": "audio/pl/words/most.mp3",
+    "verified": false
+  },
+  {
+    "id": "piekarnia",
+    "concept": "bakery",
+    "text": "piekarnia",
+    "gender": "f",
+    "en": "Bakery",
+    "ru": "Пекарня",
+    "ipa": "/pjɛˈkarɲa/",
+    "soundEn": "pyeh-KAHR-nyah",
+    "soundRu": "пье-ка́р-ня",
+    "context": "От {{piec|пьец|печь}}. Кондитерская — {{cukiernia|цу-ке́р-ня|кондитерская}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping",
+      "places"
+    ],
+    "audio": "audio/pl/words/piekarnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "cukiernia",
+    "text": "cukiernia",
+    "gender": "f",
+    "en": "Cake shop",
+    "ru": "Кондитерская",
+    "ipa": "/t͡suˈkjɛrɲa/",
+    "soundEn": "tsoo-KYER-nyah",
+    "soundRu": "цу-ке́р-ня",
+    "context": "Торты, пирожные и {{pączki|по́н-чки|пончики}}. От {{cukier|цу́-кер|сахар}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/cukiernia.mp3",
+    "verified": false
+  },
+  {
+    "id": "zabka",
+    "text": "Żabka",
+    "gender": "f",
+    "en": "Żabka (corner shop chain)",
+    "ru": "Жабка (сеть магазинов у дома)",
+    "ipa": "/ˈʐapka/",
+    "soundEn": "ZHAHP-kah",
+    "soundRu": "жа́п-ка",
+    "context": "Дословно «лягушка». Маленькие магазины с зелёной вывеской, на каждом углу, открыты допоздна; есть кофе и хот-доги.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/zabka.mp3",
+    "verified": false
+  },
+  {
+    "id": "sklep-spozywczy",
+    "text": "sklep spożywczy",
+    "gender": "m",
+    "en": "Grocery shop",
+    "ru": "Продуктовый магазин",
+    "ipa": "/sklɛp spɔˈʐɨft͡ʂɨ/",
+    "soundEn": "sklep spoh-ZHIF-chih",
+    "soundRu": "склеп спо-жы́ф-чы",
+    "context": "На вывеске часто просто {{spożywczy|спо-жы́ф-чы|продуктовый}}. Ловушка: {{sklep|склеп|магазин}}, не «склеп».",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/sklep-spozywczy.mp3",
+    "verified": false
+  },
+  {
+    "id": "warzywniak",
+    "text": "warzywniak",
+    "gender": "m",
+    "en": "Greengrocer",
+    "ru": "Овощная лавка",
+    "ipa": "/vaˈʐɨvɲak/",
+    "soundEn": "vah-ZHIV-nyahk",
+    "soundRu": "ва-жы́в-няк",
+    "context": "Разговорное слово, от {{warzywa|ва-жы́-ва|овощи}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/warzywniak.mp3",
+    "verified": false
+  },
+  {
+    "id": "sklep-monopolowy",
+    "text": "sklep monopolowy",
+    "gender": "m",
+    "en": "Off-licence (liquor shop)",
+    "ru": "Винный магазин",
+    "ipa": "/sklɛp mɔnɔpɔˈlɔvɨ/",
+    "soundEn": "sklep moh-noh-poh-LOH-vih",
+    "soundRu": "склеп мо-но-по-ло́-вы",
+    "context": "На вывеске часто {{alkohole|ал-ко-хо́-ле|алкогольные напитки}}. Алкоголь продают только с 18 лет и могут спросить документ.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/sklep-monopolowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "fryzjer",
+    "concept": "hairdressers",
+    "text": "fryzjer",
+    "gender": "m",
+    "en": "Hairdresser",
+    "ru": "Парикмахер, парикмахерская",
+    "ipa": "/ˈfrɨzjɛr/",
+    "soundEn": "FRIH-zyer",
+    "soundRu": "фры́-зьер",
+    "context": "На вывеске также {{salon fryzjerski|са́-лон фры-зье́р-ски|парикмахерская}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/fryzjer.mp3",
+    "verified": false
+  },
+  {
+    "id": "salon-kosmetyczny",
+    "concept": "beauty-salon",
+    "text": "salon kosmetyczny",
+    "gender": "m",
+    "en": "Beauty salon",
+    "ru": "Салон красоты",
+    "ipa": "/ˈsalɔn kɔsmɛˈtɨt͡ʂnɨ/",
+    "soundEn": "SAH-lohn kohs-meh-TICH-nih",
+    "soundRu": "са́-лон кос-мэ-ты́ч-ны",
+    "context": "{{kosmetyczka|кос-мэ-ты́ч-ка|косметолог; косметичка}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/salon-kosmetyczny.mp3",
+    "verified": false
+  },
+  {
+    "id": "naprawa",
+    "concept": "repair",
+    "text": "naprawa",
+    "gender": "f",
+    "en": "Repair",
+    "ru": "Ремонт (починка)",
+    "ipa": "/naˈprava/",
+    "soundEn": "nah-PRAH-vah",
+    "soundRu": "на-пра́-ва",
+    "context": "{{naprawa obuwia|на-пра́-ва о-бу́-вья|ремонт обуви}}, {{naprawa telefonów|на-пра́-ва тэ-ле-фо́-нуф|ремонт телефонов}}. Ремонт квартиры или дороги — {{remont|рэ́-монт|ремонт}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/naprawa.mp3",
+    "verified": false
+  },
+  {
+    "id": "remont",
+    "text": "remont",
+    "gender": "m",
+    "en": "Renovation; roadworks",
+    "ru": "Ремонт (помещения, дороги)",
+    "ipa": "/ˈrɛmɔnt/",
+    "soundEn": "REH-mohnt",
+    "soundRu": "рэ́-монт",
+    "context": "Табличка: {{Remont|рэ́-монт|ремонт}} — закрыто на ремонт или ремонт дороги.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/remont.mp3",
+    "verified": false
+  },
+  {
+    "id": "materialy-budowlane",
+    "concept": "building-materials",
+    "text": "materiały budowlane",
+    "en": "Building materials (hardware store)",
+    "ru": "Стройматериалы",
+    "ipa": "/matɛˈrjawɨ budɔˈvlanɛ/",
+    "soundEn": "mah-teh-RYAH-wih boo-doh-VLAH-neh",
+    "soundRu": "ма-тэ-рья́-у̯ы бу-до-вла́-нэ",
+    "context": "Большие строительные магазины обычно на окраине города.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/materialy-budowlane.mp3",
+    "verified": false
+  },
+  {
+    "id": "kwiaciarnia",
+    "concept": "flowers",
+    "text": "kwiaciarnia",
+    "gender": "f",
+    "en": "Florist",
+    "ru": "Цветочный магазин",
+    "ipa": "/kfjaˈt͡ɕarɲa/",
+    "soundEn": "kfyah-CHAHR-nyah",
+    "soundRu": "кфья-ча́р-ня",
+    "context": "От {{kwiaty|кфья́-ты|цветы}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/kwiaciarnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "optyk",
+    "concept": "optician",
+    "text": "optyk",
+    "gender": "m",
+    "en": "Optician",
+    "ru": "Оптика",
+    "ipa": "/ˈɔptɨk/",
+    "soundEn": "OHP-tik",
+    "soundRu": "о́п-тык",
+    "context": "Очки — {{okulary|о-ку-ла́-ры|очки}}.",
+    "categories": [
+      "in-the-wild",
+      "shopping",
+      "health"
+    ],
+    "audio": "audio/pl/words/optyk.mp3",
+    "verified": false
+  },
+  {
+    "id": "dentysta",
+    "concept": "dentist-dental-clinic",
+    "text": "dentysta",
+    "gender": "m",
+    "en": "Dentist",
+    "ru": "Стоматолог, зубной врач",
+    "ipa": "/dɛnˈtɨsta/",
+    "soundEn": "den-TIS-tah",
+    "soundRu": "дэн-ты́с-та",
+    "context": "На вывеске — {{gabinet stomatologiczny|га-би́-нэт сто-ма-то-ло-ги́ч-ны|стоматологический кабинет}}.",
+    "categories": [
+      "in-the-wild",
+      "health"
+    ],
+    "audio": "audio/pl/words/dentysta.mp3",
+    "verified": false
+  },
+  {
+    "id": "pralnia",
+    "concept": "laundry",
+    "text": "pralnia",
+    "gender": "f",
+    "en": "Laundry",
+    "ru": "Прачечная",
+    "ipa": "/ˈpralɲa/",
+    "soundEn": "PRAHL-nyah",
+    "soundRu": "пра́л-ня",
+    "context": "Химчистка — {{pralnia chemiczna|пра́л-ня хэ-ми́ч-на|химчистка}}.",
+    "categories": [
+      "in-the-wild",
+      "home"
+    ],
+    "audio": "audio/pl/words/pralnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "parking",
+    "concept": "parking",
+    "text": "parking",
+    "gender": "m",
+    "en": "Car park",
+    "ru": "Парковка, стоянка",
+    "ipa": "/ˈparkiŋk/",
+    "soundEn": "PAHR-keenk",
+    "soundRu": "па́р-кинк",
+    "context": "Читается «паркинк». {{parking płatny|па́р-кинк пу̯а́т-ны|платная парковка}}. В центре городов — {{strefa płatnego parkowania|стрэ́-фа пу̯ат-нэ́-го пар-ко-ва́-ня|зона платной парковки}}.",
+    "categories": [
+      "in-the-wild",
+      "transport",
+      "international"
+    ],
+    "audio": "audio/pl/words/parking.mp3",
+    "verified": false
+  },
+  {
+    "id": "wyjazd",
+    "text": "wyjazd",
+    "gender": "m",
+    "en": "Exit (for cars); departure",
+    "ru": "Выезд; отъезд",
+    "ipa": "/ˈvɨjast/",
+    "soundEn": "VIH-yahst",
+    "soundRu": "вы́-яст",
+    "context": "Для машин: {{wjazd|вьяст|въезд}} и {{wyjazd|вы́-яст|выезд}}. Для людей: {{wejście|вэ́й-сьче|вход}} и {{wyjście|вы́й-сьче|выход}}. На воротах: {{Nie zastawiać|нье зас-та́-вьячь|не загораживать}}.",
+    "categories": [
+      "in-the-wild",
+      "transport"
+    ],
+    "audio": "audio/pl/words/wyjazd.mp3",
+    "verified": false
+  },
+  {
+    "id": "teren-prywatny",
+    "concept": "private-property",
+    "text": "teren prywatny",
+    "gender": "m",
+    "en": "Private property",
+    "ru": "Частная территория",
+    "ipa": "/ˈtɛrɛn prɨˈvatnɨ/",
+    "soundEn": "TEH-ren prih-VAHT-nih",
+    "soundRu": "тэ́-рэн пры-ва́т-ны",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/teren-prywatny.mp3",
+    "verified": false
+  },
+  {
+    "id": "tylko-dla-personelu",
+    "concept": "staff-only",
+    "text": "tylko dla personelu",
+    "en": "Staff only",
+    "ru": "Только для персонала",
+    "ipa": "/ˈtɨlkɔ dla pɛrsɔˈnɛlu/",
+    "soundEn": "TIL-koh dlah per-soh-NEH-loo",
+    "soundRu": "ты́л-ко дла пэр-со-нэ́-лу",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/tylko-dla-personelu.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-sprzedaz",
+    "concept": "for-sale",
+    "text": "na sprzedaż",
+    "en": "For sale",
+    "ru": "Продаётся",
+    "ipa": "/na ˈspʂɛdaʂ/",
+    "soundEn": "nah SPSHEH-dahsh",
+    "soundRu": "на спшэ́-даш",
+    "context": "На машинах и окнах часто просто {{sprzedam|спшэ́-дам|продам}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/na-sprzedaz.mp3",
+    "verified": false
+  },
+  {
+    "id": "do-wynajecia",
+    "concept": "for-rent",
+    "text": "do wynajęcia",
+    "en": "For rent",
+    "ru": "Сдаётся",
+    "ipa": "/dɔ vɨnaˈjɛɲt͡ɕa/",
+    "soundEn": "doh vih-nah-YEHN-chah",
+    "soundRu": "до вы-на-е́н-ча",
+    "context": "Также {{wynajmę|вы-на́й-мэ|сдам}}.",
+    "categories": [
+      "in-the-wild",
+      "home"
+    ],
+    "audio": "audio/pl/words/do-wynajecia.mp3",
+    "verified": false
+  },
+  {
+    "id": "droga-bez-przejazdu",
+    "concept": "dead-end",
+    "text": "droga bez przejazdu",
+    "gender": "f",
+    "en": "No through road",
+    "ru": "Тупик (проезда нет)",
+    "ipa": "/ˈdrɔɡa bɛs pʂɛˈjazdu/",
+    "soundEn": "DROH-gah bes psheh-YAHZ-doo",
+    "soundRu": "дро́-га бэс пшэ-я́з-ду",
+    "context": "В разговоре — {{ślepa uliczka|сьле́-па у-ли́ч-ка|тупик}}.",
+    "categories": [
+      "in-the-wild",
+      "transport"
+    ],
+    "audio": "audio/pl/words/droga-bez-przejazdu.mp3",
+    "verified": false
+  },
+  {
+    "id": "nastepna-stacja",
+    "concept": "next-station",
+    "text": "następna stacja",
+    "gender": "f",
+    "en": "Next station",
+    "ru": "Следующая станция",
+    "ipa": "/nasˈtɛmpna ˈstat͡sja/",
+    "soundEn": "nahs-TEM-pnah STAH-tsyah",
+    "soundRu": "нас-тэ́м-пна ста́-цья",
+    "context": "Объявление в метро. В трамвае и автобусе — {{następny przystanek|нас-тэ́м-пны пшыс-та́-нэк|следующая остановка}}.",
+    "categories": [
+      "in-the-wild",
+      "transport"
+    ],
+    "audio": "audio/pl/words/nastepna-stacja.mp3",
+    "verified": false
+  },
+  {
+    "id": "calodobowy",
+    "text": "całodobowy",
+    "en": "Open 24 hours",
+    "ru": "Круглосуточный",
+    "ipa": "/t͡sawɔdɔˈbɔvɨ/",
+    "soundEn": "tsah-woh-doh-BOH-vih",
+    "soundRu": "ца-у̯о-до-бо́-вы",
+    "context": "На вывеске также {{czynne całą dobę|чы́н-нэ ца́-у̯он до́-бэ|открыто круглосуточно}} или «24 часа» (цифрами).",
+    "categories": [
+      "in-the-wild",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/calodobowy.mp3",
+    "verified": false
+  }
+]
