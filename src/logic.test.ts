@@ -21,6 +21,7 @@ import { cardLines, noteText, reportText, reviewText } from './review';
 import type { Card, WordCard } from './types';
 import { isVisible, mainVariantFor, resolveWord, shownVariantsFor } from './variants';
 import { isVerb, verbFormAudio, verbTables } from './verbs';
+import { signsIn } from './signs';
 
 const all = () => true;
 
@@ -529,6 +530,16 @@ describe('number practice ranges', () => {
       const v = Number(c.en);
       expect(v >= 50 && v <= 99).toBe(true);
     }
+  });
+});
+
+describe('signs in the readings', () => {
+  it('finds the special signs a card uses, in the config order, and every language explains its own', () => {
+    expect(signsIn(['мэð', 'хунˀ'], configs.da.readingSigns)).toEqual(['ð', 'ˀ']);
+    expect(signsIn(['так'], configs.da.readingSigns)).toEqual([]);
+    expect(signsIn(['зу̯о́-ты'], configs.pl.readingSigns)).toEqual(['у̯']);
+    expect(signsIn(["к'а́-ри"], configs.ka.readingSigns)).toEqual(["'"]);
+    for (const code of ['da', 'es', 'fr', 'hy', 'ka', 'no', 'pl', 'sv'] as LangCode[]) expect(Object.keys(configs[code].readingSigns ?? {}).length, code).toBeGreaterThan(0);
   });
 });
 

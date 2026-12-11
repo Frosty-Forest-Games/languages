@@ -50,6 +50,9 @@
         ] }
       ] }
   ],
+  "readingSigns": {
+    "θ": "Звук {{z|θ}} и {{c|θ}} перед {{e|э}} и {{i|и}} в Испании: кончик языка между зубами, как английское {{en:th}} в {{en:think}}. В Латинской Америке здесь просто «с»."
+  },
   "voices": { "default": { "female": "es-ES-ElviraNeural", "male": "es-ES-AlvaroNeural" } },
   "variants": [
     { "code": "es", "name": "Spain", "flag": "🇪🇸", "regions": "Spain (standard Peninsular)",

@@ -1071,3 +1071,14 @@ button.verb-row:active { transform: scale(0.98); }
 .more-tenses summary::after { content: ' ▾'; margin-left: 6px; color: var(--muted); }
 .more-tenses[open] summary::after { content: ' ▴'; }
 .more-tenses h3 { font-size: 1rem; margin: 8px 0; }
+
+/* Signs in the readings (ð, ˀ, θ, ' …): a small key at the bottom of a card */
+.sign-key { margin-top: 14px; padding: 8px 12px; border-radius: 14px; background: var(--surface-2); font-size: 0.9rem; }
+.sign-key summary { min-height: 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; cursor: pointer; color: var(--muted); list-style: none; }
+.sign-key summary::-webkit-details-marker { display: none; }
+.sign-key summary::after { content: '▾'; margin-left: auto; }
+.sign-key[open] summary::after { content: '▴'; }
+.sign-key ul { list-style: none; margin: 6px 0 2px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.sign-key li { display: flex; gap: 10px; align-items: baseline; }
+.sign-key li p { margin: 0; }
+.sign-chip { display: inline-flex; justify-content: center; min-width: 1.8em; padding: 1px 6px; border-radius: 8px; background: var(--surface); font-weight: 700; color: var(--text); }

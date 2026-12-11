@@ -9,6 +9,7 @@ import { audioSource, audioUrl, configs, sistersOf } from '../data';
 import { flag } from './icons';
 import { diagramView } from '../diagrams';
 import { isVerb } from '../verbs';
+import { signsIn } from '../signs';
 import { verbHero } from './verbs';
 import { buzz, h, sheet, toast, type Child } from './dom';
 
@@ -406,12 +407,32 @@ function englishFull(card: EnglishCard, ctx: CardCtx): HTMLElement {
 }
 
 export function renderFull(card: Card, ctx: CardCtx): HTMLElement {
-  switch (card.kind) {
-    case 'word': return wordFull(card, ctx);
-    case 'letter': return letterFull(card, ctx);
-    case 'reading': return readingFull(card, ctx);
-    case 'english': return englishFull(card, ctx);
-  }
+  const el = (() => {
+    switch (card.kind) {
+      case 'word': return wordFull(card, ctx);
+      case 'letter': return letterFull(card, ctx);
+      case 'reading': return readingFull(card, ctx);
+      case 'english': return englishFull(card, ctx);
+    }
+  })();
+  const key = signKey(el, ctx.config, card.lang);
+  if (key) el.insertBefore(key, el.querySelector(':scope > .card-foot'));
+  return el;
+}
+
+// ---------- Signs in the readings (ð, ˀ, θ, ' …) ----------
+
+/** The readings shown on a card (sound-alikes, not IPA), where special signs can appear. */
+const READING_SELECTOR = '.pchip:not(.ipa) .pchip-value, .reading-inline, .mention-reading, .example-pron > span:not(.ipa-inline), .variant-sound';
+
+/** A small key under the card: the signs its readings use. Tap to see what each means. */
+function signKey(el: HTMLElement, config: LangConfig, lang: string): HTMLElement | null {
+  const texts = [...el.querySelectorAll(READING_SELECTOR)].map((e) => e.textContent ?? '');
+  const found = signsIn(texts, config.readingSigns);
+  if (!found.length) return null;
+  return h('details', { class: 'sign-key' },
+    h('summary', null, h('span', { class: 'sign-key-label' }, 'Signs in the readings:'), ' ', found.map((s) => h('span', { class: 'sign-chip' }, s))),
+    h('ul', null, found.map((s) => h('li', null, h('span', { class: 'sign-chip' }, s), rich(config.readingSigns![s], lang)))));
 }
 
 // ---------- Test mode: the front of the card ----------

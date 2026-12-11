@@ -48,5 +48,8 @@
       "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] }
     }
   ],
+  "readingSigns": {
+    "♪": "Двойная мелодия слова: на ударном слоге голос опускается, а на следующем снова поднимается, слово звучит «напевно». Иногда только она различает слова: {{anden|а́н-дэн|утка}} и {{anden|а́н-дэн♪|дух}}."
+  },
   "voices": { "default": { "female": "sv-SE-SofieNeural", "male": "sv-SE-MattiasNeural" } }
 }

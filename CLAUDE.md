@@ -27,7 +27,8 @@
 ## Content accuracy
 - Accuracy of foreign-language content matters more than speed. Never invent words.
 - Mark every new card `"verified": false`. Note any doubt in the data.
-- Keep the pronunciation spelling conventions from each language file consistent.
+- Keep the pronunciation spelling conventions from each language file consistent. Special signs in
+  readings (ð, θ, ⁿ, ˀ, ' …) stay, but each one must be explained in the config's `readingSigns` (plan §17).
 - **Every word in the language being learned comes with how to read it and what it means**, wherever
   it appears, including inside Russian notes (`context`, `rule`, `notes`, `doubt`, `exceptions`).
   Write it as `{{word|reading|meaning}}`, or `{{letter|reading}}` for a single letter or sound.

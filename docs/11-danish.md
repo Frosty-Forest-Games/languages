@@ -117,8 +117,10 @@ hund, man / mand, meget, København, halvfjerds. Human recordings are most valua
 
 - **Readings come from hand-written IPA** (Copenhagen), turned into `soundEn` / `soundRu` by the
   same script as Norwegian. Long vowels are doubled; stød is kept as ˀ in both readings ("хунˀ").
-- **The soft d is written ð** in both Russian and English readings ("мэð", "meth"): Russian has no
-  letter for it, and the Reading card explains the sound. The r after a vowel and the ending -er are
+- **The soft d is written ð** in Russian readings ("мэð"; English readings use "th", "meth"). The owner
+  first asked for «д», then decided to keep ð (Dec 2026): the special signs stay, and every card that
+  uses one shows a key that explains it (plan §17), e.g. ð "very soft д, almost л". Russian has no letter for it; the Reading card
+  explains the sound too. The r after a vowel and the ending -er are
   a light «а» ("моаˀ", "вэ́-на"). The letter a is «э» in most words (mad «мэð», kat «кэт») and «а»
   next to r and before k / ng (tak, far), as the Reading card explains.
 - **English readings:** ej / aj are "ai" (hej "hai", jeg "yai"), not "ay".

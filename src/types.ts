@@ -104,6 +104,12 @@ export interface LangConfig {
    * on cards that share a `concept`.
    */
   sisters?: string;
+  /**
+   * Special signs in the Russian / English readings (Danish ð and ˀ, Spanish θ, Georgian ' …) and what
+   * each means, in Russian (a note: foreign words as {{word|reading|meaning}}). A card whose readings
+   * use a sign shows it in a small "Signs in the readings" key.
+   */
+  readingSigns?: Record<string, string>;
   /** Verb tables (the 📖 Forms panel): persons, pronouns and tense names. Only languages with verb cards. */
   conjugation?: ConjugationConfig;
 }

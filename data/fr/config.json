@@ -33,5 +33,8 @@
     { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
       "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] } }
   ],
+  "readingSigns": {
+    "ⁿ": "Носовой гласный: гласная звучит «в нос», а «н» не произносится. «эⁿ» — это «э», сказанное в нос: {{vingt|вэⁿ|двадцать}}."
+  },
   "voices": { "default": { "female": "fr-FR-DeniseNeural", "male": "fr-FR-HenriNeural" } }
 }

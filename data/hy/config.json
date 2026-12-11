@@ -28,6 +28,9 @@
     { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
       "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] } }
   ],
+  "readingSigns": {
+    "һ": "Лёгкий выдох, как английское {{en:h}} в {{en:hello}}: тише и мягче русского «х»."
+  },
   "voices": { "default": { "female": "hy-AM-AnahitNeural", "male": "hy-AM-HaykNeural" } },
   "variants": [
     { "code": "east", "name": "Eastern", "flag": "🇦🇲", "regions": "Armenia, Russia, Iran",

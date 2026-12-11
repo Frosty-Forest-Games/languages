@@ -729,6 +729,7 @@ all nine languages in Dec 2026.
 8. Languages with sister languages (§13): a linked number card shows 🔗 with every sister language,
    and the row goes when the sisters are switched off in My languages. Link the new language's
    cards with `concept` (check-data warns about a concept no sister has).
+9. Special signs in the readings (ð, θ, ' …) are explained in the config's `readingSigns` (§17).
 
 ---
 
@@ -762,4 +763,21 @@ own conjugation tables.
   format (`title`, `rule`, `examples` with audio) and sit in a sub-deck of the category.
 - `npm run check-data` checks the config's `conjugation` and every verb: known tenses, persons,
   pronoun sets and tags, all five fields on every form, and the notes.
+
+---
+
+## 17. Signs in the readings (Dec 2026)
+
+The Russian and English sound-alikes keep a few special signs where Russian has no letter for the
+sound, so the readings stay accurate: Danish ð (the soft d) and ˀ (stød), Spanish θ, French ⁿ (nasal
+vowels), Polish у̯ (ł), Armenian and Georgian һ, Georgian ' (the "popped" consonants), Swedish and
+Norwegian ♪ (the two-peaked melody). The owner decided to keep them rather than simplify, but every
+sign must be explained where it is seen:
+
+- Each language's config has **`readingSigns`**: sign → a short Russian explanation (a note:
+  foreign words as `{{word|reading|meaning}}`, English as `{{en:…}}`), checked by `npm run check-data`.
+- A card whose readings (the RU / EN chips, word-by-word readings, example readings, readings inside
+  notes; not the IPA) use one of these signs shows a small **"Signs in the readings: ð ˀ"** line at the
+  bottom; tapping it opens the explanations. Shared code: `src/signs.ts`, `signKey` in `src/ui/cards.ts`.
+- A new language that uses a special sign adds it to `readingSigns` (part of the new-language checklist).
 

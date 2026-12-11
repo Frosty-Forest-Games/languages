@@ -128,9 +128,10 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
   const config = JSON.parse(readFileSync(join(ROOT, lang, 'config.json'), 'utf8')) as {
     code: string; cardKind: string; sections: Section[]; variants?: { code: string }[];
     voices?: Record<string, unknown>; regionVoices?: Record<string, unknown>; sisters?: string;
-    conjugation?: Conjugation;
+    conjugation?: Conjugation; readingSigns?: Record<string, string>;
   };
   checkConjugationConfig(lang, config.conjugation);
+  for (const [sign, text] of Object.entries(config.readingSigns ?? {})) checkNote(`${lang}/config.json readingSigns "${sign}"`, lang, text, 'explanation');
   if (config.code !== lang) warn(`${lang}/config.json`, `code "${config.code}" doesn't match the folder name`);
   const variantCodes = new Set((config.variants ?? []).map((v) => v.code));
   // English regions: the accents in "voices" plus the extra voices in "regionVoices".

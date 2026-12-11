@@ -30,5 +30,8 @@
     { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
       "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] } }
   ],
+  "readingSigns": {
+    "у̯": "Краткое «у», которое сливается с соседней гласной в один слог, как английское {{en:w}}: так звучит {{ł|у̯}} — {{złoty|зу̯о́-ты|злотый}}."
+  },
   "voices": { "default": { "female": "pl-PL-ZofiaNeural", "male": "pl-PL-MarekNeural" } }
 }
