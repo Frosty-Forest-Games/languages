@@ -314,3 +314,32 @@ Built on the shared verb system (master plan §16). Decisions:
   *lecturer* (the card has a `doubt` note).
 - **Audio:** card texts with " / " (je suis content / contente) get a spoken `say` text, so the voice
   doesn't read the slash; three older cards (ce / cette, quel, je suis perdu) were fixed the same way.
+
+## 9. Fill-in Session D (Dec 2026)
+
+- **239 new phrases, all `"verified": false`, with audio (both voices, "Also said" versions too):**
+  Restaurant 17, Shopping 18, Supermarket 17, Transport 18, Time and numbers 15, Queues 8, Home,
+  landlord and repairs 21, Bank 15, Offices and documents 27, Doctor 19, Emergencies 10, Culture 13,
+  Everyday expressions 19, Phone 22. Every Georgian phrase concept now has a French card.
+- **New phrase decks in the config**, as in Polish: 🏠 Home, landlord and repairs (the shared "hotel"
+  deck renamed), 🛒 Supermarket, 🏦 Bank and money, 🏛 Offices and documents, 🧍 Queues.
+- **New phrase files:** `restaurant.json`, `shopping.json`, `supermarket.json`, `transport.json`,
+  `queues.json`, `home.json`, `bank.json`, `documents.json`, `doctor.json`, `emergencies.json`,
+  `culture.json`, `everyday.json`, `phone.json`; time and numbers went into `numbers-time.json`.
+- **👂 Heard phrases, localized:** Vous avez choisi ? / Je vous écoute, Et comme boisson ?, Ça a été ?,
+  Et avec ceci ?, Vous voulez le ticket ?, Carte ou espèces ?, Vous n'avez pas plus petit ?, la carte de
+  fidélité, Au suivant !, C'est de la part de qui ?, Qu'est-ce qui vous amène ?, Vous avez votre carte
+  Vitale ?, Prenez un ticket, Attendez qu'on appelle votre numéro, C'est la pause déjeuner, Cul sec !,
+  Servez-vous !
+- **Adapted to France:** no "who's last?" in queues (people just join the end: "C'est la fin de la
+  queue ?"); a sworn translator (traduction assermentée) in place of a notary; the residence permit
+  applied for online (ANEF); the duty pharmacy and 3237; 15 / 18 / 112; Doctolib; the deposit returned
+  within one or two months; the lease that renews itself; notice before moving out; WhatsApp in place of
+  Telegram; cheese bought in grams ("Deux cents grammes de comté") for "half a kilo of cheese"; Lyon and
+  Montmartre in place of Batumi and Vake; Orthodox Easter greetings with "Joyeuses Pâques" as the
+  usual French one.
+- **Gendered phrases:** the main text is the man's form and the woman's form is an "Also said" item
+  (Je suis végétarien / végétarienne, fatigué / fatiguée), so no card text needs a slash.
+- **Doubts to check with a native speaker** (each card has a `doubt` note): Wero as the name of the
+  phone-number transfer system, the language level needed for citizenship, and which Orthodox Easter
+  reply is more usual in France.

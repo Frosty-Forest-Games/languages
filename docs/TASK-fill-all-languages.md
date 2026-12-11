@@ -137,7 +137,7 @@ concept count per category.
 `npm run missing-concepts -- --lang <code>` (master plan §11 "Concept backbone").
 
 **Then per language, 4 sessions:**
-**Done:** 🇵🇱 Polish Sessions A, B, C and D: Polish is complete (Dec 2026). 🇫🇷 French Sessions A, B and C (Dec 2026).
+**Done:** 🇵🇱 Polish Sessions A, B, C and D: Polish is complete (Dec 2026). 🇫🇷 French Sessions A, B, C and D: French is complete (Dec 2026).
 
 Notes from 🇵🇱 Polish Session B, for the other languages:
 - **Link the old cards first.** Most cards built before Step 0 have no `concept`, so `missing-concepts`
@@ -182,6 +182,14 @@ Notes from 🇫🇷 French Session C:
   text ("content, contente"), or the voice reads the slash.
 - Where the language uses one word for both "morning" and "in the morning" (le matin), don't make a
   second card: skip the concept and say so in the docs.
+
+Notes from 🇫🇷 French Session D:
+- Put the man's form in the card text and the woman's form in "Also said" (Je suis végétarien /
+  végétarienne): no slash, no `say` needed, and both forms get audio.
+- A word card can already hold a phrase-like text (santé !): pick a fuller phrase for the phrase concept
+  (À votre santé !) and keep the word card as it is.
+- Where a Georgian habit doesn't exist in the country (asking "who's last?" in a queue), write what people
+  there do instead and say so in the note.
 1. **Session A:** run `missing-concepts`, show the table (what the language has vs Georgian),
    then the **verb system** for this language (§3.2: config, tables) + ~20 verbs + the "How verbs work" deck
 2. **Session B:** categories, first half: Learn First check, Small talk, Shop / Supermarket, Restaurant
