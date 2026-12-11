@@ -1,0 +1,336 @@
+[
+  {
+    "id": "alo-gisment",
+    "text": "ალო, გისმენთ",
+    "en": "Hello? (answering the phone)",
+    "ru": "Алло, слушаю",
+    "ipa": "/ɑlɔ ɡismɛntʰ/",
+    "soundEn": "AH-loh GEES-mehnt",
+    "soundRu": "а́-ло ги́с-мэнт",
+    "breakdown": [
+      {
+        "text": "ალო",
+        "soundRu": "а́-ло",
+        "en": "hello (on the phone)",
+        "ru": "алло"
+      },
+      {
+        "text": "გისმენთ",
+        "soundRu": "ги́с-мэнт",
+        "en": "I’m listening to you",
+        "ru": "слушаю вас"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "ალო?",
+        "soundEn": "AH-loh",
+        "soundRu": "а́-ло",
+        "ipa": "/ɑlɔ/",
+        "note": "чаще всего",
+        "audio": "audio/ka/phrases/alo-gisment.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/ka/phrases/alo-gisment.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gesmit",
+    "text": "გესმით?",
+    "en": "Can you hear me?",
+    "ru": "Вы меня слышите?",
+    "ipa": "/ɡɛsmitʰ/",
+    "soundEn": "GEHS-meet",
+    "soundRu": "гэ́с-мит",
+    "breakdown": [
+      {
+        "text": "გესმით",
+        "soundRu": "гэ́с-мит",
+        "en": "you hear (polite)",
+        "ru": "вам слышно"
+      }
+    ],
+    "context": "Тот же глагол, что {{მესმის|мэ́с-мис|мне слышно}}.",
+    "alsoSaid": [
+      {
+        "text": "გესმის?",
+        "soundEn": "GEHS-mees",
+        "soundRu": "гэ́с-мис",
+        "ipa": "/ɡɛsmis/",
+        "note": "на «ты»",
+        "audio": "audio/ka/phrases/gesmit.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/ka/phrases/gesmit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gadmogirekavt",
+    "text": "გადმოგირეკავთ",
+    "en": "I’ll call you back",
+    "ru": "Я вам перезвоню",
+    "ipa": "/ɡɑdmɔɡirɛkʼɑvtʰ/",
+    "soundEn": "GAHD-moh-gee-reh-k'ahvt",
+    "soundRu": "га́д-мо-ги-рэ-к'авт",
+    "breakdown": [
+      {
+        "text": "გადმოგირეკავთ",
+        "soundRu": "га́д-мо-ги-рэ-к'авт",
+        "en": "I will call you back (polite)",
+        "ru": "я вам перезвоню"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "გადმოგირეკავ",
+        "soundEn": "GAHD-moh-gee-reh-k'ahv",
+        "soundRu": "га́д-мо-ги-рэ-к'ав",
+        "ipa": "/ɡɑdmɔɡirɛkʼɑv/",
+        "note": "на «ты»",
+        "audio": "audio/ka/phrases/gadmogirekavt.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/ka/phrases/gadmogirekavt.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "akhla-ver-vlaparakob",
+    "text": "ახლა ვერ ვლაპარაკობ",
+    "en": "I can’t talk now",
+    "ru": "Сейчас не могу говорить",
+    "ipa": "/ɑχlɑ vɛr vlɑpʼɑrɑkʼɔb/",
+    "soundEn": "AHKH-lah vehr VLAH-p'ah-rah-k'ohb",
+    "soundRu": "а́х-ла вэр вла́-п'а-ра-к'об",
+    "breakdown": [
+      {
+        "text": "ახლა",
+        "soundRu": "а́х-ла",
+        "en": "now",
+        "ru": "сейчас"
+      },
+      {
+        "text": "ვერ",
+        "soundRu": "вэр",
+        "en": "cannot",
+        "ru": "не могу"
+      },
+      {
+        "text": "ვლაპარაკობ",
+        "soundRu": "вла́-п'а-ра-к'об",
+        "en": "I speak",
+        "ru": "я говорю"
+      }
+    ],
+    "context": "{{ვერ|вэр|не могу}} — «не могу», {{არ|ар|не}} — просто «не».",
+    "alsoSaid": [
+      {
+        "text": "ახლა არ მცალია",
+        "soundEn": "AHKH-lah ahr MTSAH-lee-ah",
+        "soundRu": "а́х-ла ар мца́-ли-а",
+        "ipa": "/ɑχlɑ ɑr mt͡sʰɑliɑ/",
+        "note": "«мне сейчас некогда»",
+        "audio": "audio/ka/phrases/akhla-ver-vlaparakob.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/ka/phrases/akhla-ver-vlaparakob.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "misamarti-gamomigzavnet",
+    "text": "მისამართი გამომიგზავნეთ",
+    "en": "Send me the address",
+    "ru": "Пришлите мне адрес",
+    "ipa": "/misɑmɑrtʰi ɡɑmɔmiɡzɑvnɛtʰ/",
+    "soundEn": "MEE-sah-mahr-tee GAH-moh-meeg-zahv-neht",
+    "soundRu": "ми́-са-мар-ти га́-мо-миг-зав-нэт",
+    "breakdown": [
+      {
+        "text": "მისამართი",
+        "soundRu": "ми́-са-мар-ти",
+        "en": "address",
+        "ru": "адрес"
+      },
+      {
+        "text": "გამომიგზავნეთ",
+        "soundRu": "га́-мо-миг-зав-нэт",
+        "en": "send me (polite)",
+        "ru": "пришлите мне"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "მისამართი მომწერე",
+        "soundEn": "MEE-sah-mahr-tee MOHM-ts'eh-reh",
+        "soundRu": "ми́-са-мар-ти мо́м-ц'э-рэ",
+        "ipa": "/misɑmɑrtʰi mɔmt͡sʼɛrɛ/",
+        "note": "другу: «напиши адрес»",
+        "audio": "audio/ka/phrases/misamarti-gamomigzavnet.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/ka/phrases/misamarti-gamomigzavnet.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "telegramshi-momtseret",
+    "text": "ტელეგრამში მომწერეთ",
+    "en": "Write to me on Telegram",
+    "ru": "Напишите мне в Телеграм",
+    "ipa": "/tʼɛlɛɡrɑmʃi mɔmt͡sʼɛrɛtʰ/",
+    "soundEn": "T'EH-lehg-rahm-shee MOHM-ts'eh-reht",
+    "soundRu": "т'э́-лэг-рам-ши мо́м-ц'э-рэт",
+    "breakdown": [
+      {
+        "text": "ტელეგრამში",
+        "soundRu": "т'э́-лэг-рам-ши",
+        "en": "in Telegram",
+        "ru": "в Телеграм"
+      },
+      {
+        "text": "მომწერეთ",
+        "soundRu": "мо́м-ц'э-рэт",
+        "en": "write to me (polite)",
+        "ru": "напишите мне"
+      }
+    ],
+    "context": "Так же с WhatsApp: {{ვოთსაპში მომწერეთ|во́т-сап'-ши мо́м-ц'э-рэт|напишите в WhatsApp}}.",
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/ka/phrases/telegramshi-momtseret.mp3",
+    "verified": false,
+    "doubt": "Проверить, как обычно пишут WhatsApp грузинскими буквами. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "vin-brdzandebit",
+    "text": "ვინ ბრძანდებით?",
+    "en": "Who’s calling?",
+    "ru": "Кто это? (по телефону)",
+    "ipa": "/vin brd͡zɑndɛbitʰ/",
+    "soundEn": "veen BRDZAHN-deh-beet",
+    "soundRu": "вин брдза́н-дэ-бит",
+    "breakdown": [
+      {
+        "text": "ვინ",
+        "soundRu": "вин",
+        "en": "who",
+        "ru": "кто"
+      },
+      {
+        "text": "ბრძანდებით",
+        "soundRu": "брдза́н-дэ-бит",
+        "en": "you are (very polite)",
+        "ru": "вы (есть)"
+      }
+    ],
+    "context": "Очень вежливое «кто вы?».",
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "ვინ ხართ?",
+        "soundEn": "veen khahrt",
+        "soundRu": "вин харт",
+        "ipa": "/vin χɑrtʰ/",
+        "note": "проще",
+        "audio": "audio/ka/phrases/vin-brdzandebit.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/ka/phrases/vin-brdzandebit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "nomeri-shegeshalat",
+    "text": "ნომერი შეგეშალათ",
+    "en": "You have the wrong number",
+    "ru": "Вы ошиблись номером",
+    "ipa": "/nɔmɛri ʃɛɡɛʃɑlɑtʰ/",
+    "soundEn": "NOH-meh-ree SHEH-geh-shah-laht",
+    "soundRu": "но́-мэ-ри шэ́-гэ-ша-лат",
+    "breakdown": [
+      {
+        "text": "ნომერი",
+        "soundRu": "но́-мэ-ри",
+        "en": "number",
+        "ru": "номер"
+      },
+      {
+        "text": "შეგეშალათ",
+        "soundRu": "шэ́-гэ-ша-лат",
+        "en": "you got wrong (polite)",
+        "ru": "вы ошиблись"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "შეგეშალათ",
+        "soundEn": "SHEH-geh-shah-laht",
+        "soundRu": "шэ́-гэ-ша-лат",
+        "ipa": "/ʃɛɡɛʃɑlɑtʰ/",
+        "note": "коротко: «вы ошиблись»",
+        "audio": "audio/ka/phrases/nomeri-shegeshalat.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/ka/phrases/nomeri-shegeshalat.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tkveni-kodia",
+    "text": "თქვენი კოდია",
+    "en": "Your code is…",
+    "ru": "Ваш код…",
+    "ipa": "/tʰkʰvɛni kʼɔdiɑ/",
+    "soundEn": "TKVEH-nee K'OH-dee-ah",
+    "soundRu": "тквэ́-ни к'о́-ди-а",
+    "breakdown": [
+      {
+        "text": "თქვენი",
+        "soundRu": "тквэ́-ни",
+        "en": "your",
+        "ru": "ваш"
+      },
+      {
+        "text": "კოდია",
+        "soundRu": "к'о́-ди-а",
+        "en": "code is",
+        "ru": "код (есть)"
+      }
+    ],
+    "context": "Так начинаются SMS с кодом; дальше идут цифры. Ещё пишут {{ერთჯერადი კოდი|э́р-тджэ-ра-ди к'о́-ди|одноразовый код}}.",
+    "heard": true,
+    "categories": [
+      "phone",
+      "bank"
+    ],
+    "audio": "audio/ka/phrases/tkveni-kodia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

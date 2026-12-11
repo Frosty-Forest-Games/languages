@@ -1,0 +1,420 @@
+[
+  {
+    "id": "martla",
+    "text": "მართლა?",
+    "en": "Really?",
+    "ru": "Правда?",
+    "ipa": "/mɑrtʰlɑ/",
+    "soundEn": "MAHR-tlah",
+    "soundRu": "ма́р-тла",
+    "breakdown": [
+      {
+        "text": "მართლა",
+        "soundRu": "ма́р-тла",
+        "en": "really",
+        "ru": "правда"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/martla.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mgoni-ki",
+    "text": "მგონი, კი",
+    "en": "I think so",
+    "ru": "Думаю, да",
+    "ipa": "/mɡɔni kʼi/",
+    "soundEn": "MGOH-nee k'ee",
+    "soundRu": "мго́-ни к'и",
+    "breakdown": [
+      {
+        "text": "მგონი",
+        "soundRu": "мго́-ни",
+        "en": "I think, it seems to me",
+        "ru": "по-моему"
+      },
+      {
+        "text": "კი",
+        "soundRu": "к'и",
+        "en": "yes",
+        "ru": "да"
+      }
+    ],
+    "context": "«Думаю, нет» — {{მგონი, არა|мго́-ни, а́-ра|думаю, нет}}.",
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/mgoni-ki.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sul-ertia",
+    "text": "სულ ერთია",
+    "en": "It doesn’t matter",
+    "ru": "Всё равно",
+    "ipa": "/sul ɛrtʰiɑ/",
+    "soundEn": "sool EHR-tee-ah",
+    "soundRu": "сул э́р-ти-а",
+    "breakdown": [
+      {
+        "text": "სულ",
+        "soundRu": "сул",
+        "en": "all, entirely",
+        "ru": "совсем"
+      },
+      {
+        "text": "ერთია",
+        "soundRu": "э́р-ти-а",
+        "en": "it is one",
+        "ru": "одно"
+      }
+    ],
+    "context": "Дословно «всё одно».",
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/sul-ertia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsavidet",
+    "text": "წავიდეთ",
+    "en": "Let’s go",
+    "ru": "Пойдём",
+    "ipa": "/t͡sʼɑvidɛtʰ/",
+    "soundEn": "TS'AH-vee-deht",
+    "soundRu": "ц'а́-ви-дэт",
+    "breakdown": [
+      {
+        "text": "წავიდეთ",
+        "soundRu": "ц'а́-ви-дэт",
+        "en": "let’s go",
+        "ru": "пойдём"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "წავედით!",
+        "soundEn": "TS'AH-veh-deet",
+        "soundRu": "ц'а́-вэ-дит",
+        "ipa": "/t͡sʼɑvɛditʰ/",
+        "note": "«пошли!» — уже уходя",
+        "audio": "audio/ka/phrases/tsavidet.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/tsavidet.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shemobrdzandit",
+    "text": "შემობრძანდით",
+    "en": "Come in",
+    "ru": "Проходите, входите",
+    "ipa": "/ʃɛmɔbrd͡zɑnditʰ/",
+    "soundEn": "SHEH-mohb-rdzahn-deet",
+    "soundRu": "шэ́-моб-рдзан-дит",
+    "breakdown": [
+      {
+        "text": "შემობრძანდით",
+        "soundRu": "шэ́-моб-рдзан-дит",
+        "en": "come in (very polite)",
+        "ru": "входите"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "შემოდი",
+        "soundEn": "SHEH-moh-dee",
+        "soundRu": "шэ́-мо-ди",
+        "ipa": "/ʃɛmɔdi/",
+        "note": "на «ты»",
+        "audio": "audio/ka/phrases/shemobrdzandit.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/shemobrdzandit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "nu-ghelavt",
+    "text": "ნუ ღელავთ",
+    "en": "Don’t worry",
+    "ru": "Не волнуйтесь",
+    "ipa": "/nu ɣɛlɑvtʰ/",
+    "soundEn": "noo GHEH-lahvt",
+    "soundRu": "ну гхэ́-лавт",
+    "breakdown": [
+      {
+        "text": "ნუ",
+        "soundRu": "ну",
+        "en": "don’t",
+        "ru": "не (надо)"
+      },
+      {
+        "text": "ღელავთ",
+        "soundRu": "гхэ́-лавт",
+        "en": "you worry (polite)",
+        "ru": "вы волнуетесь"
+      }
+    ],
+    "context": "{{ნუ|ну|не надо}} — «не надо» в просьбах.",
+    "alsoSaid": [
+      {
+        "text": "ნუ ნერვიულობ",
+        "soundEn": "noo NEHR-vee-oo-lohb",
+        "soundRu": "ну нэ́р-ви-у-лоб",
+        "ipa": "/nu nɛrviulɔb/",
+        "note": "на «ты»: «не нервничай»",
+        "audio": "audio/ka/phrases/nu-ghelavt.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/nu-ghelavt.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "qvelaperi-kargadaa",
+    "text": "ყველაფერი კარგადაა",
+    "en": "Everything’s fine",
+    "ru": "Всё хорошо",
+    "ipa": "/qʼvɛlɑpʰɛri kʼɑrɡɑdɑɑ/",
+    "soundEn": "Q'VEH-lah-peh-ree K'AHR-gah-dah-ah",
+    "soundRu": "къвэ́-ла-пэ-ри к'а́р-га-да-а",
+    "breakdown": [
+      {
+        "text": "ყველაფერი",
+        "soundRu": "къвэ́-ла-пэ-ри",
+        "en": "everything",
+        "ru": "всё"
+      },
+      {
+        "text": "კარგადაა",
+        "soundRu": "к'а́р-га-да-а",
+        "en": "is well",
+        "ru": "хорошо"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/qvelaperi-kargadaa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shesanishnavia",
+    "text": "შესანიშნავია!",
+    "en": "Great!",
+    "ru": "Отлично!",
+    "ipa": "/ʃɛsɑniʃnɑviɑ/",
+    "soundEn": "SHEH-sah-neesh-nah-vee-ah",
+    "soundRu": "шэ́-са-ниш-на-ви-а",
+    "breakdown": [
+      {
+        "text": "შესანიშნავია",
+        "soundRu": "шэ́-са-ниш-на-ви-а",
+        "en": "it is excellent",
+        "ru": "отлично"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "მაგარია!",
+        "soundEn": "MAH-gah-ree-ah",
+        "soundRu": "ма́-га-ри-а",
+        "ipa": "/mɑɡɑriɑ/",
+        "note": "разговорно: «круто!»",
+        "audio": "audio/ka/phrases/shesanishnavia.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/shesanishnavia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ra-samtsukharoa",
+    "text": "რა სამწუხაროა",
+    "en": "What a pity",
+    "ru": "Как жаль",
+    "ipa": "/rɑ sɑmt͡sʼuχɑrɔɑ/",
+    "soundEn": "rah SAHM-ts'oo-khah-roh-ah",
+    "soundRu": "ра са́м-ц'у-ха-ро-а",
+    "breakdown": [
+      {
+        "text": "რა",
+        "soundRu": "ра",
+        "en": "what (a)",
+        "ru": "как"
+      },
+      {
+        "text": "სამწუხაროა",
+        "soundRu": "са́м-ц'у-ха-ро-а",
+        "en": "it is a pity",
+        "ru": "жаль"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "რა ცუდია",
+        "soundEn": "rah TSOO-dee-ah",
+        "soundRu": "ра цу́-ди-а",
+        "ipa": "/rɑ t͡sʰudiɑ/",
+        "note": "проще: «как плохо»",
+        "audio": "audio/ka/phrases/ra-samtsukharoa.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/ra-samtsukharoa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "seriozulad",
+    "text": "სერიოზულად?",
+    "en": "Seriously?",
+    "ru": "Серьёзно?",
+    "ipa": "/sɛriɔzulɑd/",
+    "soundEn": "SEH-ree-oh-zoo-lahd",
+    "soundRu": "сэ́-ри-о-зу-лад",
+    "breakdown": [
+      {
+        "text": "სერიოზულად",
+        "soundRu": "сэ́-ри-о-зу-лад",
+        "en": "seriously",
+        "ru": "серьёзно"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/seriozulad.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ghmertma-knas",
+    "text": "ღმერთმა ქნას",
+    "en": "God willing",
+    "ru": "Дай Бог",
+    "ipa": "/ɣmɛrtʰmɑ kʰnɑs/",
+    "soundEn": "GHMEHR-tmah knahs",
+    "soundRu": "гхмэ́р-тма кнас",
+    "breakdown": [
+      {
+        "text": "ღმერთმა",
+        "soundRu": "гхмэ́р-тма",
+        "en": "God",
+        "ru": "Бог"
+      },
+      {
+        "text": "ქნას",
+        "soundRu": "кнас",
+        "en": "may do",
+        "ru": "пусть сделает"
+      }
+    ],
+    "context": "Говорят очень часто, и верующие, и нет.",
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/ghmertma-knas.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "modi",
+    "text": "მოდი!",
+    "en": "Come on!",
+    "ru": "Давай!",
+    "ipa": "/mɔdi/",
+    "soundEn": "MOH-dee",
+    "soundRu": "мо́-ди",
+    "breakdown": [
+      {
+        "text": "მოდი",
+        "soundRu": "мо́-ди",
+        "en": "come",
+        "ru": "иди сюда; давай"
+      }
+    ],
+    "context": "Ещё значит «иди сюда». {{მოდი, წავიდეთ|мо́-ди, ц'а́-ви-дэт|давай, пойдём}} — «давай, пойдём».",
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "აბა!",
+        "soundEn": "AH-bah",
+        "soundRu": "а́-ба",
+        "ipa": "/ɑbɑ/",
+        "note": "«ну!, давай!»",
+        "audio": "audio/ka/phrases/modi.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/modi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ra-khdeba",
+    "text": "რა ხდება?",
+    "en": "What’s up?",
+    "ru": "Что происходит? Как дела?",
+    "ipa": "/rɑ χdɛbɑ/",
+    "soundEn": "rah KHDEH-bah",
+    "soundRu": "ра хдэ́-ба",
+    "breakdown": [
+      {
+        "text": "რა",
+        "soundRu": "ра",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "ხდება",
+        "soundRu": "хдэ́-ба",
+        "en": "is happening",
+        "ru": "происходит"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "რა ამბავია?",
+        "soundEn": "rah AHM-bah-vee-ah",
+        "soundRu": "ра а́м-ба-ви-а",
+        "ipa": "/rɑ ɑmbɑviɑ/",
+        "note": "«какие новости?»",
+        "audio": "audio/ka/phrases/ra-khdeba.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/ra-khdeba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

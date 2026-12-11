@@ -485,18 +485,19 @@ problem, Help!) are not repeated as phrases.
 | ⭐ Learn First (phrases) | 43 | 47 | 1 |
 | 👋 Small talk | 34 | 44 | 1 |
 | 🛒 Shopping | 20 | 35 | 1 |
-| 🛒 Supermarket | 14 | 29 | 1 |
-| ☕ Restaurant | 18 | 27 | 1 |
-| 🏦 Bank and money | 11 | 29 | 2 |
-| 💬 Everyday expressions and reactions | 25 | 31 | 3 |
+| 🛒 Supermarket | 14 | 30 | 1 |
+| ☕ Restaurant | 18 | 28 | 1 |
+| 🏦 Bank and money | 11 | 30 | 2 |
+| 💬 Everyday expressions and reactions | 25 | 45 | 3 |
 | 🚕 Transport and taxi | 12 | 23 | 2 |
 | 🏠 Home, landlord and repairs (id `hotel`) | 11 | 23 | 2 |
 | 🏛 Documents and offices | 11 | 33 | 2 |
-| 💊 Doctor and pharmacy | 14 | 14 | 3 |
-| 🚨 Emergencies | 10 | 10 | 3 |
-| 📱 Phone and messages | 13 | 13 | 3 |
-| 🕐 Time / 🔢 Numbers | 13 / 7 | 13 / 7 | 3 |
-| 🎭 Culture | 5 | 5 | 3 |
+| 💊 Doctor and pharmacy | 14 | 23 | 3 |
+| 🚨 Emergencies | 10 | 14 | 3 |
+| 📱 Phone and messages | 13 | 22 | 3 |
+| 🕐 Time / 🔢 Numbers | 13 / 7 | 19 / 7 | 3 |
+| 🧍 Queues (new) | 0 | 8 | 3 |
+| 🎭 Culture | 5 | 14 | 3 |
 
 **Session 1 (Dec 2026):** new phrases in `phrases/phrases1-learn-first.json`, `phrases1-small-talk.json`,
 `phrases1-shop.json`, `phrases1-restaurant.json`.
@@ -538,6 +539,29 @@ problem, Help!) are not repeated as phrases.
   back in five days, 👂 not ready yet, 👂 ready, you can pick it up. **📩 SMS about your documents**
   (`sms-public-service-hall`, a Reading card): the key words and four typical lines; doubt: typical
   wording, not copied from real messages.
+**Session 3 (Dec 2026):** `phrases/phrases3-doctor.json`, `-emergencies`, `-phone`, `-time`, `-culture`,
+`-queues`, `-everyday`. **🧍 Queues** is a new Georgian phrase category (config, after Documents).
+- **💊 Doctor (+8):** allergic to penicillin (a slot), anything for a headache (a slot), before or after food,
+  make an appointment (doubt), 👂 do you have insurance, 👂 what's bothering you (რა გაწუხებთ?), 👂 take one
+  tablet three times a day, is there a 24-hour pharmacy nearby (the task marked it 👂, but it's a question
+  you ask, so it isn't). "Also said" on I feel unwell (თავს ცუდად ვგრძნობ).
+- **🚨 Emergencies (+4):** it's urgent, fire! (also იწვის!), 👂 what happened, 👂 calm down. Help!, Careful!
+  and Fire are word cards already.
+- **📱 Phone (+9):** hello (ალო, გისმენთ), can you hear me, I'll call you back, I can't talk now, send me the
+  address, write to me on Telegram (doubt: how WhatsApp is spelled), 👂 who's calling (ვინ ბრძანდებით?),
+  👂 wrong number (ნომერი შეგეშალათ), 👂 your code is…; "the connection is bad" (კავშირი ცუდია) on ცუდად ისმის.
+- **🕐 Time (+6):** half past three (ოთხის ნახევარია, "half of four"), I'll come on Monday, I'll be there in
+  ten minutes, sorry I'm late, 👂 closed for lunch, 👂 open from nine to six. "When?" is a word card already.
+- **🎭 Culture (+9):** to your health, to our friendship, thank you for the hospitality, everything was
+  delicious, I can't drink any more, just a little, 👂 drink to the bottom, 👂 eat, eat!, 👂 you're our guest;
+  "Also said" გაგვიმარჯოს! on the word card გაუმარჯოს!
+- **🧍 Queues (+8):** who's last (also 👂), I'm after you, are you in the queue, is this the queue for the
+  checkout (doubt), it's my turn now, after you / go ahead (ჯერ თქვენ), 👂 you're after me, 👂 next!
+- **💬 Everyday (+13):** really, I think so, it doesn't matter, let's go, come in, don't worry, everything's
+  fine, great, what a pity, seriously, God willing, 👂 come on! (მოდი, აბა!), 👂 what's up; "Also said"
+  აბა რა! on the word card "Of course". "Exactly" is a word card already.
+- Audio check: speech-to-text hears ბოლომდე დალიეთ! as დალიე (in both voices); likely the recogniser, to
+  be checked by ear.
 - Not done (optional in the task): a 👂 quiz question with a random variant (quizzes come last), and
   tapping a breakdown word to open its card.
 

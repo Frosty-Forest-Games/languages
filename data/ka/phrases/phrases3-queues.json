@@ -1,0 +1,316 @@
+[
+  {
+    "id": "bolo-vin-aris",
+    "text": "ბოლო ვინ არის?",
+    "en": "Who’s last (in the queue)?",
+    "ru": "Кто последний?",
+    "ipa": "/bɔlɔ vin ɑris/",
+    "soundEn": "BOH-loh veen AH-rees",
+    "soundRu": "бо́-ло вин а́-рис",
+    "breakdown": [
+      {
+        "text": "ბოლო",
+        "soundRu": "бо́-ло",
+        "en": "last",
+        "ru": "последний"
+      },
+      {
+        "text": "ვინ",
+        "soundRu": "вин",
+        "en": "who",
+        "ru": "кто"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "context": "Спрашивают, вставая в очередь. Вас тоже так спросят.",
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "ბოლო ვინაა?",
+        "soundEn": "BOH-loh VEE-nah-ah",
+        "soundRu": "бо́-ло ви́-на-а",
+        "ipa": "/bɔlɔ vinɑɑ/",
+        "note": "разговорно",
+        "audio": "audio/ka/phrases/bolo-vin-aris.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/ka/phrases/bolo-vin-aris.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tkvens-shemdeg-var",
+    "text": "თქვენს შემდეგ ვარ",
+    "en": "I’m after you",
+    "ru": "Я за вами",
+    "ipa": "/tʰkʰvɛns ʃɛmdɛɡ vɑr/",
+    "soundEn": "tkvehns SHEHM-dehg vahr",
+    "soundRu": "тквэнс шэ́м-дэг вар",
+    "breakdown": [
+      {
+        "text": "თქვენს",
+        "soundRu": "тквэнс",
+        "en": "your",
+        "ru": "вашего"
+      },
+      {
+        "text": "შემდეგ",
+        "soundRu": "шэ́м-дэг",
+        "en": "after",
+        "ru": "после"
+      },
+      {
+        "text": "ვარ",
+        "soundRu": "вар",
+        "en": "I am",
+        "ru": "я есть"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "თქვენ მერე ვარ",
+        "soundEn": "tkvehn MEH-reh vahr",
+        "soundRu": "тквэн мэ́-рэ вар",
+        "ipa": "/tʰkʰvɛn mɛrɛ vɑr/",
+        "note": "разговорно",
+        "audio": "audio/ka/phrases/tkvens-shemdeg-var.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/ka/phrases/tkvens-shemdeg-var.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rigshi-dgakhart",
+    "text": "რიგში დგახართ?",
+    "en": "Are you in the queue?",
+    "ru": "Вы стоите в очереди?",
+    "ipa": "/riɡʃi dɡɑχɑrtʰ/",
+    "soundEn": "REEG-shee DGAH-khahrt",
+    "soundRu": "ри́г-ши дга́-харт",
+    "breakdown": [
+      {
+        "text": "რიგში",
+        "soundRu": "ри́г-ши",
+        "en": "in the queue",
+        "ru": "в очереди"
+      },
+      {
+        "text": "დგახართ",
+        "soundRu": "дга́-харт",
+        "en": "you are standing (polite)",
+        "ru": "вы стоите"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/ka/phrases/rigshi-dgakhart.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "salaros-rigi-esaa",
+    "text": "სალაროს რიგი ესაა?",
+    "en": "Is this the queue for the checkout?",
+    "ru": "Это очередь в кассу?",
+    "ipa": "/sɑlɑrɔs riɡi ɛsɑɑ/",
+    "soundEn": "SAH-lah-rohs REE-gee EH-sah-ah",
+    "soundRu": "са́-ла-рос ри́-ги э́-са-а",
+    "breakdown": [
+      {
+        "text": "სალაროს",
+        "soundRu": "са́-ла-рос",
+        "en": "checkout’s",
+        "ru": "кассы"
+      },
+      {
+        "text": "რიგი",
+        "soundRu": "ри́-ги",
+        "en": "queue",
+        "ru": "очередь"
+      },
+      {
+        "text": "ესაა",
+        "soundRu": "э́-са-а",
+        "en": "is this",
+        "ru": "это"
+      }
+    ],
+    "context": "Подставьте: {{ექიმის რიგი ესაა?|э́-ки-мис ри́-ги э́-са-а?|это очередь к врачу?}}",
+    "categories": [
+      "queues",
+      "supermarket"
+    ],
+    "audio": "audio/ka/phrases/salaros-rigi-esaa.mp3",
+    "verified": false,
+    "doubt": "Проверить, что так говорят естественно. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "akhla-chemi-rigia",
+    "text": "ახლა ჩემი რიგია",
+    "en": "It’s my turn now",
+    "ru": "Сейчас моя очередь",
+    "ipa": "/ɑχlɑ t͡ʃʰɛmi riɡiɑ/",
+    "soundEn": "AHKH-lah CHEH-mee REE-gee-ah",
+    "soundRu": "а́х-ла чэ́-ми ри́-ги-а",
+    "breakdown": [
+      {
+        "text": "ახლა",
+        "soundRu": "а́х-ла",
+        "en": "now",
+        "ru": "сейчас"
+      },
+      {
+        "text": "ჩემი",
+        "soundRu": "чэ́-ми",
+        "en": "my",
+        "ru": "моя"
+      },
+      {
+        "text": "რიგია",
+        "soundRu": "ри́-ги-а",
+        "en": "turn it is",
+        "ru": "очередь"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "მე ვიყავი პირველი",
+        "soundEn": "meh VEE-q'ah-vee P'EER-veh-lee",
+        "soundRu": "мэ ви́-къа-ви п'и́р-вэ-ли",
+        "ipa": "/mɛ viqʼɑvi pʼirvɛli/",
+        "note": "«я был первым»",
+        "audio": "audio/ka/phrases/akhla-chemi-rigia.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/ka/phrases/akhla-chemi-rigia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "jer-tkven",
+    "text": "ჯერ თქვენ",
+    "en": "After you, go ahead",
+    "ru": "Сначала вы, проходите",
+    "ipa": "/d͡ʒɛr tʰkʰvɛn/",
+    "soundEn": "jehr tkvehn",
+    "soundRu": "джэр тквэн",
+    "breakdown": [
+      {
+        "text": "ჯერ",
+        "soundRu": "джэр",
+        "en": "first",
+        "ru": "сначала"
+      },
+      {
+        "text": "თქვენ",
+        "soundRu": "тквэн",
+        "en": "you (polite)",
+        "ru": "вы"
+      }
+    ],
+    "context": "Пропуская вперёд: в очереди, в дверях.",
+    "alsoSaid": [
+      {
+        "text": "ჯერ შენ",
+        "soundEn": "jehr shehn",
+        "soundRu": "джэр шэн",
+        "ipa": "/d͡ʒɛr ʃɛn/",
+        "note": "на «ты»",
+        "audio": "audio/ka/phrases/jer-tkven.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues",
+      "everyday"
+    ],
+    "audio": "audio/ka/phrases/jer-tkven.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chems-shemdeg-khart",
+    "text": "ჩემს შემდეგ ხართ",
+    "en": "You’re after me",
+    "ru": "Вы за мной",
+    "ipa": "/t͡ʃʰɛms ʃɛmdɛɡ χɑrtʰ/",
+    "soundEn": "chehms SHEHM-dehg khahrt",
+    "soundRu": "чэмс шэ́м-дэг харт",
+    "breakdown": [
+      {
+        "text": "ჩემს",
+        "soundRu": "чэмс",
+        "en": "my",
+        "ru": "моего"
+      },
+      {
+        "text": "შემდეგ",
+        "soundRu": "шэ́м-дэг",
+        "en": "after",
+        "ru": "после"
+      },
+      {
+        "text": "ხართ",
+        "soundRu": "харт",
+        "en": "you are (polite)",
+        "ru": "вы есть"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "ჩემ მერე ხართ",
+        "soundEn": "chehm MEH-reh khahrt",
+        "soundRu": "чэм мэ́-рэ харт",
+        "ipa": "/t͡ʃʰɛm mɛrɛ χɑrtʰ/",
+        "note": "разговорно",
+        "audio": "audio/ka/phrases/chems-shemdeg-khart.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/ka/phrases/chems-shemdeg-khart.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shemdegi",
+    "text": "შემდეგი!",
+    "en": "Next!",
+    "ru": "Следующий!",
+    "ipa": "/ʃɛmdɛɡi/",
+    "soundEn": "SHEHM-deh-gee",
+    "soundRu": "шэ́м-дэ-ги",
+    "breakdown": [
+      {
+        "text": "შემდეგი",
+        "soundRu": "шэ́м-дэ-ги",
+        "en": "next",
+        "ru": "следующий"
+      }
+    ],
+    "heard": true,
+    "categories": [
+      "queues"
+    ],
+    "audio": "audio/ka/phrases/shemdegi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

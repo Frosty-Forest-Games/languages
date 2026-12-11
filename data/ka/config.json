@@ -44,7 +44,8 @@
         { "id": "hotel", "name": "Home, landlord and repairs", "icon": "🏠" },
         { "id": "supermarket", "name": "Supermarket", "icon": "🛒", "after": "shopping" },
         { "id": "bank", "name": "Bank and money", "icon": "🏦", "after": "shopping" },
-        { "id": "documents", "name": "Documents and offices", "icon": "🏛", "after": "hotel" }
+        { "id": "documents", "name": "Documents and offices", "icon": "🏛", "after": "hotel" },
+        { "id": "queues", "name": "Queues", "icon": "🧍", "after": "documents" }
       ] }
   ],
   "conjugation": {

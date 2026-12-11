@@ -1,0 +1,134 @@
+[
+  {
+    "id": "sastsrapoa",
+    "text": "სასწრაფოა",
+    "en": "It’s urgent",
+    "ru": "Это срочно",
+    "ipa": "/sɑst͡sʼrɑpʰɔɑ/",
+    "soundEn": "SAHS-ts'rah-poh-ah",
+    "soundRu": "са́с-ц'ра-по-а",
+    "breakdown": [
+      {
+        "text": "სასწრაფოა",
+        "soundRu": "са́с-ц'ра-по-а",
+        "en": "it is urgent",
+        "ru": "срочно"
+      }
+    ],
+    "context": "От {{სასწრაფო|са́с-ц'ра-по|срочный; скорая}} — так же называют и скорую помощь.",
+    "categories": [
+      "emergencies",
+      "doctor"
+    ],
+    "audio": "audio/ka/phrases/sastsrapoa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khandzaria",
+    "text": "ხანძარია!",
+    "en": "Fire!",
+    "ru": "Пожар!",
+    "ipa": "/χɑnd͡zɑriɑ/",
+    "soundEn": "KHAHN-dzah-ree-ah",
+    "soundRu": "ха́н-дза-ри-а",
+    "breakdown": [
+      {
+        "text": "ხანძარია",
+        "soundRu": "ха́н-дза-ри-а",
+        "en": "it is a fire",
+        "ru": "пожар"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "იწვის!",
+        "soundEn": "EETS'-vees",
+        "soundRu": "и́ц'-вис",
+        "ipa": "/it͡sʼvis/",
+        "note": "«горит!»",
+        "audio": "audio/ka/phrases/khandzaria.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/ka/phrases/khandzaria.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ra-mokhda",
+    "text": "რა მოხდა?",
+    "en": "What happened?",
+    "ru": "Что случилось?",
+    "ipa": "/rɑ mɔχdɑ/",
+    "soundEn": "rah MOHKH-dah",
+    "soundRu": "ра мо́х-да",
+    "breakdown": [
+      {
+        "text": "რა",
+        "soundRu": "ра",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "მოხდა",
+        "soundRu": "мо́х-да",
+        "en": "happened",
+        "ru": "случилось"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "რა გჭირთ?",
+        "soundEn": "rah gch'eert",
+        "soundRu": "ра гч'ирт",
+        "ipa": "/rɑ ɡt͡ʃʼirtʰ/",
+        "note": "«что с вами?»",
+        "audio": "audio/ka/phrases/ra-mokhda.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/ka/phrases/ra-mokhda.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "damshviddit",
+    "text": "დამშვიდდით",
+    "en": "Calm down",
+    "ru": "Успокойтесь",
+    "ipa": "/dɑmʃvidditʰ/",
+    "soundEn": "DAHM-shveed-deet",
+    "soundRu": "да́м-швид-дит",
+    "breakdown": [
+      {
+        "text": "დამშვიდდით",
+        "soundRu": "да́м-швид-дит",
+        "en": "calm down (polite)",
+        "ru": "успокойтесь"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "დამშვიდდი",
+        "soundEn": "DAHM-shveed-dee",
+        "soundRu": "да́м-швид-ди",
+        "ipa": "/dɑmʃviddi/",
+        "note": "на «ты»",
+        "audio": "audio/ka/phrases/damshviddit.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/ka/phrases/damshviddit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]
