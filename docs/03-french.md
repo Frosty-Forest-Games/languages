@@ -235,3 +235,47 @@ Built on the shared verb system (master plan §16). Decisions:
 - Session C adds the remaining ~30 verbs (find, sit, stand, call, ask, answer, learn, sell, bring, begin,
   cook, wash, put on, forget, remember, think, listen, watch, play, return, send, arrive, run, walk,
   leave, sign…).
+
+## 7. Fill-in Session B (Dec 2026)
+
+- **Concepts:** the French cards made before the concept backbone were linked by hand to their Georgian
+  concept ids (319 cards), so `npm run missing-concepts -- --lang fr` is now accurate.
+- **274 new cards, all `"verified": false`, with audio (both voices):** Learn First check 34, describing
+  words 37, connecting words 16, City 11, Read it in the wild 26, Transport 26, Shopping 8, Supermarket
+  and labels 23, Restaurant 18, Reading a French menu 13, International words 29, Small talk phrases 33.
+- **Learn First check:** new words: le passage piéton, le centre-ville, ce / cette, on peut ?, aidez-moi,
+  donnez-moi…, attendez, l'euro (in place of Georgia's lari), le prix, le taxi, j'ai faim, j'ai soif,
+  la nourriture, merci beaucoup, ce n'est pas grave, ouais, bien, entrée interdite, interdit de fumer,
+  l'hôpital, le métro, la station, la pause déjeuner, le distributeur, le bureau de change, la police.
+  New phrases: J'ai compris, De l'eau s'il vous plaît, Je ne veux pas ça, J'ai besoin d'aide, Oui s'il
+  vous plaît (with the "Merci = no thanks" trap), Je ne parle pas bien français, Comment on dit ça en
+  français ?, Vous pouvez me l'écrire ? Moved into Learn First: encore, maintenant, plus tard, je veux,
+  je sais.
+- **New word files:** `city.json`, `describing.json` (adjectives in the masculine, the feminine and
+  the before-a-vowel forms in the note), `connecting.json`, `in-the-wild.json`, `transport.json`,
+  `shopping.json`, `supermarket.json`, `restaurant.json`, `menu.json`, `international.json`.
+  Phrases: `phrases/small-talk.json`.
+- **New categories** in the config, as in Polish: 🔗 Connecting words, 🔤 International words,
+  🛒 Supermarket and labels, 🪧 Read it in the wild, and ☕ Restaurant with the 📜 "Reading a French
+  menu" sub-deck (the national dishes from `food.json` appear there too).
+- **Localized, not translated:** Métro, RER, le passe Navigo (official spelling "passe"), composter,
+  la correspondance, le quai / la voie, l'aller-retour, la grève, l'amende, le tabac, toutes directions,
+  l'arrondissement (the Paris postcode trick), Bât. B on addresses, la boulangerie (always say
+  Bonjour), la pause déjeuner, le ticket de caisse (printed only on request since 2023), the plastic
+  bag ban, the 1 € trolley coin, milk cap colours, crème fraîche and fromage blanc for сметана and
+  творог, bio, le menu vs la carte (a false friend), les entrées (= starters), la formule, le plat du
+  jour, la cuisson (saignant / à point / bien cuit), service compris and le pourboire, un café = an
+  espresso, un demi, l'apéro, la terrasse, la galette, un grec (kebab), la bise, on se tutoie ?,
+  bon week-end !, Bon courage !
+- **International words** show the surprises for a Russian speaker: the stress on the last syllable
+  (taxi, photo, hôtel, musique), silent endings (sport, concert, chocolat), pizza = «пидза», bus =
+  «бюс», and the words French doesn't share: l'ordinateur, l'essence, le bureau, la visite guidée,
+  la fac.
+- **One card for two concepts:** "la place" carries the concept *seat* and says "square" in its note
+  (the Georgian *square* concept is left without a French card).
+- **Skipped on purpose:** warm (no one word: "il fait doux", "tiède", in the note of "chaud"), salads as a
+  menu section (the salade card covers it), café as a place (the café card), kefir, "produced on"
+  (rare on French labels), calling a taxi, good morning (French says bonjour), and the Georgian polite
+  doubles (yes, please, thank you, hello in reply), which French doesn't have.
+- **Doubts to check with a native speaker:** "Je crée des casse-têtes" for "I'm a puzzle designer" (the
+  card has a `doubt` note); the liaison in "pas encore" (both ways are said).

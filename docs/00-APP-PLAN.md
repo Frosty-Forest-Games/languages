@@ -540,7 +540,10 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   with audio. Polish is now filled to Georgian's level. Details: `02-polish.md` §9. **🇫🇷 French Session A:** the verb tables (Présent,
   Passé composé with avoir / être, Futur; every form with its pronoun), 30 verb cards (20 new, 10 Learn
   First verbs converted) and the 📘 "How French verbs work" deck (6 cards), with audio. Details:
-  `03-french.md` §6.
+  `03-french.md` §6. **🇫🇷 French Session B:** 319 old cards linked to concepts and 274 new cards
+  (Learn First check, describing and connecting words, City, Read it in the wild, Transport, Shopping,
+  Supermarket, Restaurant and the French menu deck, International words, Small talk), localized to
+  France, with audio. Details: `03-french.md` §7.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.
