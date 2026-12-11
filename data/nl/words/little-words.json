@@ -1,0 +1,475 @@
+[
+  {
+    "id": "wat",
+    "text": "wat",
+    "en": "What",
+    "ru": "Что",
+    "ipa": "/ʋɑt/",
+    "soundEn": "wat",
+    "soundRu": "ват",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 1
+    },
+    "audio": {
+      "nl": "audio/nl/words/wat.nl.mp3",
+      "be": "audio/nl/words/wat.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "waar",
+    "text": "waar",
+    "en": "Where",
+    "ru": "Где, куда",
+    "ipa": "/ʋaːr/",
+    "soundEn": "waar",
+    "soundRu": "ваар",
+    "context": "И «где», и «куда». Откуда — {{waar vandaan|ваар ван-даа́н|откуда}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 2
+    },
+    "audio": {
+      "nl": "audio/nl/words/waar.nl.mp3",
+      "be": "audio/nl/words/waar.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "wanneer",
+    "text": "wanneer",
+    "en": "When",
+    "ru": "Когда",
+    "ipa": "/ʋɑ.ˈneːr/",
+    "soundEn": "wa-NAYR",
+    "soundRu": "ва-нээ́р",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 3
+    },
+    "audio": {
+      "nl": "audio/nl/words/wanneer.nl.mp3",
+      "be": "audio/nl/words/wanneer.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hoe",
+    "text": "hoe",
+    "en": "How",
+    "ru": "Как",
+    "ipa": "/ɦu/",
+    "soundEn": "hoo",
+    "soundRu": "ху",
+    "context": "{{Hoe gaat het?|ху хаат эт|как дела?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 4
+    },
+    "audio": {
+      "nl": "audio/nl/words/hoe.nl.mp3",
+      "be": "audio/nl/words/hoe.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hoeveel",
+    "text": "hoeveel",
+    "en": "How much, how many",
+    "ru": "Сколько",
+    "ipa": "/ɦu.ˈveːl/",
+    "soundEn": "hoo-VAYL",
+    "soundRu": "ху-вээ́л",
+    "breakdown": [
+      {
+        "text": "hoe",
+        "soundRu": "ху",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "veel",
+        "soundRu": "вээл",
+        "en": "much",
+        "ru": "много"
+      }
+    ],
+    "context": "{{Hoeveel kost het?|ху-вээ́л кост эт|сколько это стоит?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 5
+    },
+    "audio": {
+      "nl": "audio/nl/words/hoeveel.nl.mp3",
+      "be": "audio/nl/words/hoeveel.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "wie",
+    "text": "wie",
+    "en": "Who",
+    "ru": "Кто",
+    "ipa": "/ʋi/",
+    "soundEn": "wee",
+    "soundRu": "ви",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 6
+    },
+    "audio": {
+      "nl": "audio/nl/words/wie.nl.mp3",
+      "be": "audio/nl/words/wie.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "waarom",
+    "text": "waarom",
+    "en": "Why",
+    "ru": "Почему",
+    "ipa": "/ʋaː.ˈrɔm/",
+    "soundEn": "waa-ROM",
+    "soundRu": "ваа-ро́м",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 7
+    },
+    "audio": {
+      "nl": "audio/nl/words/waarom.nl.mp3",
+      "be": "audio/nl/words/waarom.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "welk-welke",
+    "text": "welk / welke",
+    "en": "Which",
+    "ru": "Который, какой",
+    "ipa": "/ʋɛlk ˈʋɛl.kə/",
+    "soundEn": "welk WEL-kuh",
+    "soundRu": "вэлк вэ́л-кэ",
+    "say": "welk, welke",
+    "context": "{{welk|вэлк|который}} — со словами на {{het|эт}}, {{welke|вэ́л-кэ|который}} — с остальными: {{Welke trein?|вэ́л-кэ трэйн|какой поезд?}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 8
+    },
+    "audio": {
+      "nl": "audio/nl/words/welk-welke.nl.mp3",
+      "be": "audio/nl/words/welk-welke.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dit-dat",
+    "text": "dit / dat",
+    "en": "This / that",
+    "ru": "Это / то",
+    "ipa": "/dɪt dɑt/",
+    "soundEn": "dit dat",
+    "soundRu": "дит дат",
+    "say": "dit, dat",
+    "context": "{{Wat is dit?|ват ис дит|что это?}} {{dat|дат|то}} — о том, что дальше.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 9
+    },
+    "audio": {
+      "nl": "audio/nl/words/dit-dat.nl.mp3",
+      "be": "audio/nl/words/dit-dat.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik",
+    "text": "ik",
+    "en": "I",
+    "ru": "Я",
+    "ipa": "/ɪk/",
+    "soundEn": "ik",
+    "soundRu": "ик",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 10
+    },
+    "audio": {
+      "nl": "audio/nl/words/ik.nl.mp3",
+      "be": "audio/nl/words/ik.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "wij-we",
+    "text": "wij / we",
+    "en": "We",
+    "ru": "Мы",
+    "ipa": "/ʋɛi ʋə/",
+    "soundEn": "wey wuh",
+    "soundRu": "вэй вэ",
+    "say": "wij, we",
+    "context": "{{wij|вэй|мы}} — с ударением, {{we|вэ|мы}} — в обычной речи.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 11
+    },
+    "audio": {
+      "nl": "audio/nl/words/wij-we.nl.mp3",
+      "be": "audio/nl/words/wij-we.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hij-zij",
+    "text": "hij / zij",
+    "en": "He / she",
+    "ru": "Он / она",
+    "ipa": "/ɦɛi zɛi/",
+    "soundEn": "hey zey",
+    "soundRu": "хэй зэй",
+    "say": "hij, zij",
+    "context": "В обычной речи {{zij|зэй|она}} звучит как {{ze|зэ|она}}. {{zij|зэй|они}} — ещё и «они».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 12
+    },
+    "audio": {
+      "nl": "audio/nl/words/hij-zij.nl.mp3",
+      "be": "audio/nl/words/hij-zij.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "en",
+    "text": "en",
+    "en": "And",
+    "ru": "И",
+    "ipa": "/ɛn/",
+    "soundEn": "en",
+    "soundRu": "эн",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 13
+    },
+    "audio": {
+      "nl": "audio/nl/words/en.nl.mp3",
+      "be": "audio/nl/words/en.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "maar",
+    "text": "maar",
+    "en": "But",
+    "ru": "Но",
+    "ipa": "/maːr/",
+    "soundEn": "maar",
+    "soundRu": "маар",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 14
+    },
+    "audio": {
+      "nl": "audio/nl/words/maar.nl.mp3",
+      "be": "audio/nl/words/maar.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "of",
+    "text": "of",
+    "en": "Or",
+    "ru": "Или",
+    "ipa": "/ɔf/",
+    "soundEn": "of",
+    "soundRu": "оф",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 15
+    },
+    "audio": {
+      "nl": "audio/nl/words/of.nl.mp3",
+      "be": "audio/nl/words/of.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "niet",
+    "text": "niet",
+    "en": "Not",
+    "ru": "Не",
+    "ipa": "/nit/",
+    "soundEn": "neet",
+    "soundRu": "нит",
+    "context": "{{Ik begrijp het niet|ик бэ-хрэ́йп эт нит|я не понимаю}}. Перед существительным вместо него — {{geen|хээн|никакой, нет}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 16
+    },
+    "audio": {
+      "nl": "audio/nl/words/niet.nl.mp3",
+      "be": "audio/nl/words/niet.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "geen",
+    "text": "geen",
+    "en": "No, not a",
+    "ru": "Никакой, нет",
+    "ipa": "/ɣeːn/",
+    "soundEn": "khayn",
+    "soundRu": "хээн",
+    "context": "«Не» для существительных: {{Ik heb geen geld|ик хэп хээн хэлт|у меня нет денег}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 17
+    },
+    "audio": {
+      "nl": "audio/nl/words/geen.nl.mp3",
+      "be": "audio/nl/words/geen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ook",
+    "text": "ook",
+    "en": "Also, too",
+    "ru": "Тоже",
+    "ipa": "/oːk/",
+    "soundEn": "ohk",
+    "soundRu": "оок",
+    "context": "{{Ik ook|ик оок|я тоже}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 18
+    },
+    "audio": {
+      "nl": "audio/nl/words/ook.nl.mp3",
+      "be": "audio/nl/words/ook.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "heel",
+    "text": "heel",
+    "en": "Very",
+    "ru": "Очень",
+    "ipa": "/ɦeːl/",
+    "soundEn": "hayl",
+    "soundRu": "хээл",
+    "context": "{{heel goed|хээл хут|очень хорошо}}. Ещё «целый».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 19
+    },
+    "audio": {
+      "nl": "audio/nl/words/heel.nl.mp3",
+      "be": "audio/nl/words/heel.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "alleen",
+    "text": "alleen",
+    "en": "Only; alone",
+    "ru": "Только; один",
+    "ipa": "/ɑ.ˈleːn/",
+    "soundEn": "a-LAYN",
+    "soundRu": "а-лээ́н",
+    "context": "{{alleen pin|а-лээ́н пин|только картой}} — частая табличка на кассе.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 20
+    },
+    "audio": {
+      "nl": "audio/nl/words/alleen.nl.mp3",
+      "be": "audio/nl/words/alleen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "er-is-er-zijn",
+    "text": "er is / er zijn",
+    "en": "There is / there are",
+    "ru": "Есть, имеется",
+    "ipa": "/ɛr ˈɪs ɛr ˈzɛin/",
+    "soundEn": "er is er zeyn",
+    "soundRu": "эр ис эр зэйн",
+    "say": "er is, er zijn",
+    "context": "{{Is er hier een wc?|ис эр хир эн вээ-сээ́|здесь есть туалет?}}",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 21
+    },
+    "audio": {
+      "nl": "audio/nl/words/er-is-er-zijn.nl.mp3",
+      "be": "audio/nl/words/er-is-er-zijn.be.mp3"
+    },
+    "verified": false
+  }
+]

@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "hoeveel-kost-het",
+    "text": "Hoeveel kost het?",
+    "en": "How much is it?",
+    "ru": "Сколько это стоит?",
+    "ipa": "/ɦu.ˈveːl ˈkɔst ət/",
+    "soundEn": "hoo-VAYL kost uht",
+    "soundRu": "ху-вээ́л кост эт",
+    "breakdown": [
+      {
+        "text": "hoeveel",
+        "soundRu": "ху-вээ́л",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "kost",
+        "soundRu": "кост",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "het",
+        "soundRu": "эт",
+        "en": "it",
+        "ru": "это"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 1
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/hoeveel-kost-het.nl.mp3",
+      "be": "audio/nl/phrases/hoeveel-kost-het.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "de-rekening-alstublieft",
+    "text": "De rekening, alstublieft.",
+    "en": "The bill, please.",
+    "ru": "Счёт, пожалуйста.",
+    "ipa": "/də ˈreː.kə.nɪŋ ˌɑls.ty.ˈblift/",
+    "soundEn": "duh RAY-kuh-ning als-tü-BLEEFT",
+    "soundRu": "дэ рээ́-кэ-нинг алс-тю-бли́фт",
+    "breakdown": [
+      {
+        "text": "de rekening",
+        "soundRu": "дэ рээ́-кэ-нинг",
+        "en": "the bill",
+        "ru": "счёт"
+      },
+      {
+        "text": "alstublieft",
+        "soundRu": "алс-тю-бли́фт",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 2
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/de-rekening-alstublieft.nl.mp3",
+      "be": "audio/nl/phrases/de-rekening-alstublieft.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mag-ik-afrekenen",
+    "text": "Mag ik afrekenen?",
+    "en": "Can I pay, please?",
+    "ru": "Можно рассчитаться?",
+    "ipa": "/mɑx ɪk ˈɑf.reː.kə.nə/",
+    "soundEn": "makh ik AF-ray-kuh-nuh",
+    "soundRu": "мах ик а́ф-рээ-кэ-нэ",
+    "breakdown": [
+      {
+        "text": "mag",
+        "soundRu": "мах",
+        "en": "may",
+        "ru": "можно"
+      },
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "afrekenen",
+        "soundRu": "а́ф-рээ-кэ-нэ",
+        "en": "settle the bill",
+        "ru": "рассчитаться"
+      }
+    ],
+    "context": "Так просят счёт в кафе. Часто платят прямо за столиком картой.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 3
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/mag-ik-afrekenen.nl.mp3",
+      "be": "audio/nl/phrases/mag-ik-afrekenen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kan-ik-pinnen",
+    "text": "Kan ik pinnen?",
+    "en": "Can I pay by card?",
+    "ru": "Можно картой?",
+    "ipa": "/kɑn ɪk ˈpɪ.nə/",
+    "soundEn": "kan ik PI-nuh",
+    "soundRu": "кан ик пи́-нэ",
+    "breakdown": [
+      {
+        "text": "kan",
+        "soundRu": "кан",
+        "en": "can",
+        "ru": "могу"
+      },
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "pinnen",
+        "soundRu": "пи́-нэ",
+        "en": "pay by card",
+        "ru": "платить картой"
+      }
+    ],
+    "context": "Ответ часто {{ja hoor|яа хоор|да, конечно}}. В Нидерландах картой платят почти везде.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 4
+    },
+    "variants": {
+      "be": {
+        "text": "Kan ik met de kaart betalen?",
+        "ipa": "/kɑn ɪk mɛt də ˈkaːrt bə.ˈtaː.lə/",
+        "soundEn": "kan ik met duh kaart buh-TAA-luh",
+        "soundRu": "кан ик мэт дэ каарт бэ-таа́-лэ",
+        "breakdown": [
+          {
+            "text": "kan",
+            "soundRu": "кан",
+            "en": "can",
+            "ru": "могу"
+          },
+          {
+            "text": "ik",
+            "soundRu": "ик",
+            "en": "I",
+            "ru": "я"
+          },
+          {
+            "text": "met de kaart",
+            "soundRu": "мэт дэ каарт",
+            "en": "with the card",
+            "ru": "картой"
+          },
+          {
+            "text": "betalen",
+            "soundRu": "бэ-таа́-лэ",
+            "en": "pay",
+            "ru": "платить"
+          }
+        ],
+        "notes": "Во Фландрии {{pinnen|пи́-нэ|платить картой}} не говорят."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/kan-ik-pinnen.nl.mp3",
+      "be": "audio/nl/phrases/kan-ik-pinnen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "waar-is",
+    "text": "Waar is …?",
+    "en": "Where is …?",
+    "ru": "Где …?",
+    "ipa": "/ʋaːr ˈɪs/",
+    "soundEn": "waar is",
+    "soundRu": "ваар ис",
+    "say": "Waar is",
+    "breakdown": [
+      {
+        "text": "waar",
+        "soundRu": "ваар",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "is",
+        "soundRu": "ис",
+        "en": "is",
+        "ru": "находится"
+      }
+    ],
+    "context": "Нужное слово ставят в конец: {{Waar is het station?|ваар ис эт ста-шо́н|где вокзал?}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 5
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/waar-is.nl.mp3",
+      "be": "audio/nl/phrases/waar-is.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "waar-is-het-toilet",
+    "text": "Waar is het toilet?",
+    "en": "Where is the toilet?",
+    "ru": "Где туалет?",
+    "ipa": "/ʋaːr ɪs ət tʋa.ˈlɛt/",
+    "soundEn": "waar is uht twa-LET",
+    "soundRu": "ваар ис эт тва-лэ́т",
+    "breakdown": [
+      {
+        "text": "waar",
+        "soundRu": "ваар",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "is",
+        "soundRu": "ис",
+        "en": "is",
+        "ru": "находится"
+      },
+      {
+        "text": "het toilet",
+        "soundRu": "эт тва-лэ́т",
+        "en": "the toilet",
+        "ru": "туалет"
+      }
+    ],
+    "context": "Так же часто: {{Waar is de wc?|ваар ис дэ вээ-сээ́|где туалет?}}.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 6
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/waar-is-het-toilet.nl.mp3",
+      "be": "audio/nl/phrases/waar-is-het-toilet.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "spreekt-u-engels",
+    "text": "Spreekt u Engels?",
+    "en": "Do you speak English?",
+    "ru": "Вы говорите по-английски?",
+    "ipa": "/ˈspreːkt y ˈɛŋ.əls/",
+    "soundEn": "spraykt ü ENG-uhls",
+    "soundRu": "спрээкт ю э́нг-элс",
+    "breakdown": [
+      {
+        "text": "spreekt",
+        "soundRu": "спрээкт",
+        "en": "speak",
+        "ru": "говорите"
+      },
+      {
+        "text": "u",
+        "soundRu": "ю",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "Engels",
+        "soundRu": "э́нг-элс",
+        "en": "English",
+        "ru": "английский"
+      }
+    ],
+    "context": "В вопросе глагол стоит первым. По-английски в Нидерландах говорят почти все.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 7
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/spreekt-u-engels.nl.mp3",
+      "be": "audio/nl/phrases/spreekt-u-engels.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "spreekt-u-russisch",
+    "text": "Spreekt u Russisch?",
+    "en": "Do you speak Russian?",
+    "ru": "Вы говорите по-русски?",
+    "ipa": "/ˈspreːkt y ˈrʏ.sis/",
+    "soundEn": "spraykt ü RU-sees",
+    "soundRu": "спрээкт ю рю́-сис",
+    "breakdown": [
+      {
+        "text": "spreekt",
+        "soundRu": "спрээкт",
+        "en": "speak",
+        "ru": "говорите"
+      },
+      {
+        "text": "u",
+        "soundRu": "ю",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "Russisch",
+        "soundRu": "рю́-сис",
+        "en": "Russian",
+        "ru": "русский"
+      }
+    ],
+    "context": "{{-isch|ис|окончание прилагательных}} в конце читается «-ис».",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 8
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/spreekt-u-russisch.nl.mp3",
+      "be": "audio/nl/phrases/spreekt-u-russisch.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-spreek-geen-nederlands",
+    "text": "Ik spreek geen Nederlands.",
+    "en": "I don’t speak Dutch.",
+    "ru": "Я не говорю по-нидерландски.",
+    "ipa": "/ɪk ˈspreːk ɣeːn ˈneː.dər.lɑnts/",
+    "soundEn": "ik sprayk khayn NAY-duhr-lants",
+    "soundRu": "ик спрээк хээн нээ́-дэр-лантс",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "spreek",
+        "soundRu": "спрээк",
+        "en": "speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "geen",
+        "soundRu": "хээн",
+        "en": "no",
+        "ru": "никакой"
+      },
+      {
+        "text": "Nederlands",
+        "soundRu": "нээ́-дэр-лантс",
+        "en": "Dutch",
+        "ru": "нидерландский"
+      }
+    ],
+    "context": "Дословно «я говорю никакой нидерландский». Во Фландрии язык тоже называют {{Nederlands|нээ́-дэр-лантс|нидерландский}}, а в разговоре — {{Vlaams|влаамс|фламандский}}.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 9
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/ik-spreek-geen-nederlands.nl.mp3",
+      "be": "audio/nl/phrases/ik-spreek-geen-nederlands.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-spreek-een-beetje-nederlands",
+    "text": "Ik spreek een beetje Nederlands.",
+    "en": "I speak a little Dutch.",
+    "ru": "Я немного говорю по-нидерландски.",
+    "ipa": "/ɪk ˈspreːk ən ˈbeː.cə ˈneː.dər.lɑnts/",
+    "soundEn": "ik sprayk uhn BAY-tyuh NAY-duhr-lants",
+    "soundRu": "ик спрээк эн бээ́-тье нээ́-дэр-лантс",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "spreek",
+        "soundRu": "спрээк",
+        "en": "speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "een beetje",
+        "soundRu": "эн бээ́-тье",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "Nederlands",
+        "soundRu": "нээ́-дэр-лантс",
+        "en": "Dutch",
+        "ru": "нидерландский"
+      }
+    ],
+    "context": "Голландцы часто сразу переходят на английский. Эта фраза помогает остаться в нидерландском.",
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 10
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/ik-spreek-een-beetje-nederlands.nl.mp3",
+      "be": "audio/nl/phrases/ik-spreek-een-beetje-nederlands.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "langzamer-alstublieft",
+    "text": "Langzamer, alstublieft.",
+    "en": "Slower, please.",
+    "ru": "Помедленнее, пожалуйста.",
+    "ipa": "/ˈlɑŋ.zaː.mər ˌɑls.ty.ˈblift/",
+    "soundEn": "LANG-zaa-muhr als-tü-BLEEFT",
+    "soundRu": "ла́нг-заа-мэр алс-тю-бли́фт",
+    "breakdown": [
+      {
+        "text": "langzamer",
+        "soundRu": "ла́нг-заа-мэр",
+        "en": "slower",
+        "ru": "медленнее"
+      },
+      {
+        "text": "alstublieft",
+        "soundRu": "алс-тю-бли́фт",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 11
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/langzamer-alstublieft.nl.mp3",
+      "be": "audio/nl/phrases/langzamer-alstublieft.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kunt-u-dat-herhalen",
+    "text": "Kunt u dat herhalen?",
+    "en": "Can you repeat that?",
+    "ru": "Можете повторить?",
+    "ipa": "/kʏnt y dɑt ɦɛr.ˈɦaː.lə/",
+    "soundEn": "kunt ü dat her-HAA-luh",
+    "soundRu": "кюнт ю дат хэр-хаа́-лэ",
+    "breakdown": [
+      {
+        "text": "kunt",
+        "soundRu": "кюнт",
+        "en": "can",
+        "ru": "можете"
+      },
+      {
+        "text": "u",
+        "soundRu": "ю",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "dat",
+        "soundRu": "дат",
+        "en": "that",
+        "ru": "это"
+      },
+      {
+        "text": "herhalen",
+        "soundRu": "хэр-хаа́-лэ",
+        "en": "repeat",
+        "ru": "повторить"
+      }
+    ],
+    "context": "Второй глагол уходит в конец фразы.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 12
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/kunt-u-dat-herhalen.nl.mp3",
+      "be": "audio/nl/phrases/kunt-u-dat-herhalen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kunt-u-mij-helpen",
+    "text": "Kunt u mij helpen?",
+    "en": "Can you help me?",
+    "ru": "Вы можете мне помочь?",
+    "ipa": "/kʏnt y mɛi ˈɦɛl.pə/",
+    "soundEn": "kunt ü mey HEL-puh",
+    "soundRu": "кюнт ю мэй хэ́л-пэ",
+    "breakdown": [
+      {
+        "text": "kunt",
+        "soundRu": "кюнт",
+        "en": "can",
+        "ru": "можете"
+      },
+      {
+        "text": "u",
+        "soundRu": "ю",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "mij",
+        "soundRu": "мэй",
+        "en": "me",
+        "ru": "мне"
+      },
+      {
+        "text": "helpen",
+        "soundRu": "хэ́л-пэ",
+        "en": "help",
+        "ru": "помочь"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 13
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/kunt-u-mij-helpen.nl.mp3",
+      "be": "audio/nl/phrases/kunt-u-mij-helpen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bel-een-ambulance",
+    "text": "Bel een ambulance!",
+    "en": "Call an ambulance!",
+    "ru": "Вызовите скорую!",
+    "ipa": "/bɛl ən ˌɑm.by.ˈlɑn.sə/",
+    "soundEn": "bel uhn am-bü-LAN-suh",
+    "soundRu": "бэл эн ам-бю-ла́н-сэ",
+    "breakdown": [
+      {
+        "text": "bel",
+        "soundRu": "бэл",
+        "en": "call",
+        "ru": "позвоните, вызовите"
+      },
+      {
+        "text": "een",
+        "soundRu": "эн",
+        "en": "a",
+        "ru": "одну"
+      },
+      {
+        "text": "de ambulance",
+        "soundRu": "дэ ам-бю-ла́н-сэ",
+        "en": "ambulance",
+        "ru": "скорая помощь"
+      }
+    ],
+    "context": "Скорая, пожарные и полиция — 112.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 14
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/bel-een-ambulance.nl.mp3",
+      "be": "audio/nl/phrases/bel-een-ambulance.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bel-de-politie",
+    "text": "Bel de politie!",
+    "en": "Call the police!",
+    "ru": "Вызовите полицию!",
+    "ipa": "/bɛl də po.ˈli.tsi/",
+    "soundEn": "bel duh po-LEE-tsee",
+    "soundRu": "бэл дэ по-ли́-тси",
+    "breakdown": [
+      {
+        "text": "bel",
+        "soundRu": "бэл",
+        "en": "call",
+        "ru": "позвоните, вызовите"
+      },
+      {
+        "text": "de politie",
+        "soundRu": "дэ по-ли́-тси",
+        "en": "the police",
+        "ru": "полиция"
+      }
+    ],
+    "context": "{{bellen|бэ́-лэ|звонить}} — «звонить», не «звенеть».",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 15
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/bel-de-politie.nl.mp3",
+      "be": "audio/nl/phrases/bel-de-politie.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-ben-verdwaald",
+    "text": "Ik ben verdwaald.",
+    "en": "I’m lost.",
+    "ru": "Я заблудился.",
+    "ipa": "/ɪk bɛn vər.ˈdʋaːlt/",
+    "soundEn": "ik ben vuhr-DWAALT",
+    "soundRu": "ик бэн вэр-дваа́лт",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "ben",
+        "soundRu": "бэн",
+        "en": "am",
+        "ru": "есть"
+      },
+      {
+        "text": "verdwaald",
+        "soundRu": "вэр-дваа́лт",
+        "en": "lost",
+        "ru": "заблудившийся"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 16
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/ik-ben-verdwaald.nl.mp3",
+      "be": "audio/nl/phrases/ik-ben-verdwaald.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-voel-me-niet-lekker",
+    "text": "Ik voel me niet lekker.",
+    "en": "I don’t feel well.",
+    "ru": "Мне нехорошо.",
+    "ipa": "/ɪk ˈvul mə nit ˈlɛ.kər/",
+    "soundEn": "ik vool muh neet LE-kuhr",
+    "soundRu": "ик вул мэ нит лэ́-кэр",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "voel",
+        "soundRu": "вул",
+        "en": "feel",
+        "ru": "чувствую"
+      },
+      {
+        "text": "me",
+        "soundRu": "мэ",
+        "en": "myself",
+        "ru": "себя"
+      },
+      {
+        "text": "niet",
+        "soundRu": "нит",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "lekker",
+        "soundRu": "лэ́-кэр",
+        "en": "nice, well",
+        "ru": "хорошо, приятно"
+      }
+    ],
+    "context": "{{lekker|лэ́-кэр|вкусно, приятно}} — «вкусно», но и вообще «хорошо, приятно».",
+    "categories": [
+      "doctor"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 17
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/ik-voel-me-niet-lekker.nl.mp3",
+      "be": "audio/nl/phrases/ik-voel-me-niet-lekker.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hoe-gaat-het",
+    "text": "Hoe gaat het?",
+    "en": "How are you?",
+    "ru": "Как дела?",
+    "ipa": "/ɦu ˈɣaːt ət/",
+    "soundEn": "hoo khaat uht",
+    "soundRu": "ху хаат эт",
+    "breakdown": [
+      {
+        "text": "hoe",
+        "soundRu": "ху",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "gaat",
+        "soundRu": "хаат",
+        "en": "goes",
+        "ru": "идёт"
+      },
+      {
+        "text": "het",
+        "soundRu": "эт",
+        "en": "it",
+        "ru": "это"
+      }
+    ],
+    "context": "Вежливо — {{Hoe gaat het met u?|ху хаат эт мэт ю|как у вас дела?}}.",
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 18
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/hoe-gaat-het.nl.mp3",
+      "be": "audio/nl/phrases/hoe-gaat-het.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "goed-dank-je",
+    "text": "Goed, dank je.",
+    "en": "Fine, thanks.",
+    "ru": "Хорошо, спасибо.",
+    "ipa": "/ɣut ˈdɑŋk jə/",
+    "soundEn": "khoot dank yuh",
+    "soundRu": "хут данк е",
+    "breakdown": [
+      {
+        "text": "goed",
+        "soundRu": "хут",
+        "en": "good",
+        "ru": "хорошо"
+      },
+      {
+        "text": "dank je",
+        "soundRu": "данк е",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "context": "Можно спросить в ответ: {{En met jou?|эн мэт йау|а у тебя?}}.",
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 19
+    },
+    "variants": {
+      "be": {
+        "notes": "Во Фландрии часто: {{Goed, merci!|хут мэр-си́|хорошо, спасибо!}}."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/goed-dank-je.nl.mp3",
+      "be": "audio/nl/phrases/goed-dank-je.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hoe-heet-u",
+    "text": "Hoe heet u?",
+    "en": "What’s your name?",
+    "ru": "Как вас зовут?",
+    "ipa": "/ɦu ˈɦeːt y/",
+    "soundEn": "hoo hayt ü",
+    "soundRu": "ху хээт ю",
+    "breakdown": [
+      {
+        "text": "hoe",
+        "soundRu": "ху",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "heet",
+        "soundRu": "хээт",
+        "en": "are called",
+        "ru": "зовётесь"
+      },
+      {
+        "text": "u",
+        "soundRu": "ю",
+        "en": "you (polite)",
+        "ru": "вы"
+      }
+    ],
+    "context": "На «ты» — {{Hoe heet je?|ху хээт е|как тебя зовут?}}.",
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 20
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/hoe-heet-u.nl.mp3",
+      "be": "audio/nl/phrases/hoe-heet-u.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-heet",
+    "text": "Ik heet …",
+    "en": "My name is …",
+    "ru": "Меня зовут …",
+    "ipa": "/ɪk ˈɦeːt/",
+    "soundEn": "ik hayt",
+    "soundRu": "ик хээт",
+    "say": "Ik heet",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "heet",
+        "soundRu": "хээт",
+        "en": "am called",
+        "ru": "зовусь"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 21
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/ik-heet.nl.mp3",
+      "be": "audio/nl/phrases/ik-heet.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "waar-komt-u-vandaan",
+    "text": "Waar komt u vandaan?",
+    "en": "Where are you from?",
+    "ru": "Откуда вы?",
+    "ipa": "/ʋaːr ˈkɔmt y vɑn.ˈdaːn/",
+    "soundEn": "waar komt ü van-DAAN",
+    "soundRu": "ваар комт ю ван-даа́н",
+    "breakdown": [
+      {
+        "text": "waar",
+        "soundRu": "ваар",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "komt",
+        "soundRu": "комт",
+        "en": "come",
+        "ru": "приходите"
+      },
+      {
+        "text": "u",
+        "soundRu": "ю",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "vandaan",
+        "soundRu": "ван-даа́н",
+        "en": "from",
+        "ru": "оттуда"
+      }
+    ],
+    "context": "«Откуда» разбито на две части: {{waar|ваар|где}} … {{vandaan|ван-даа́н|оттуда}}.",
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 22
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/waar-komt-u-vandaan.nl.mp3",
+      "be": "audio/nl/phrases/waar-komt-u-vandaan.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-kom-uit-rusland",
+    "text": "Ik kom uit Rusland.",
+    "en": "I’m from Russia.",
+    "ru": "Я из России.",
+    "ipa": "/ɪk kɔm œyt ˈrʏs.lɑnt/",
+    "soundEn": "ik kom öyt RUS-lant",
+    "soundRu": "ик ком ёйт рю́с-лант",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "kom",
+        "soundRu": "ком",
+        "en": "come",
+        "ru": "прихожу"
+      },
+      {
+        "text": "uit",
+        "soundRu": "ёйт",
+        "en": "from, out of",
+        "ru": "из"
+      },
+      {
+        "text": "Rusland",
+        "soundRu": "рю́с-лант",
+        "en": "Russia",
+        "ru": "Россия"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 23
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/ik-kom-uit-rusland.nl.mp3",
+      "be": "audio/nl/phrases/ik-kom-uit-rusland.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "de-menukaart-alstublieft",
+    "text": "De menukaart, alstublieft.",
+    "en": "The menu, please.",
+    "ru": "Меню, пожалуйста.",
+    "ipa": "/də mə.ˈny.kaːrt ˌɑls.ty.ˈblift/",
+    "soundEn": "duh muh-NÜ-kaart als-tü-BLEEFT",
+    "soundRu": "дэ мэ-ню́-каарт алс-тю-бли́фт",
+    "breakdown": [
+      {
+        "text": "de menukaart",
+        "soundRu": "дэ мэ-ню́-каарт",
+        "en": "the menu",
+        "ru": "меню"
+      },
+      {
+        "text": "alstublieft",
+        "soundRu": "алс-тю-бли́фт",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "Коротко — {{de kaart|дэ каарт|меню, карта}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 24
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/de-menukaart-alstublieft.nl.mp3",
+      "be": "audio/nl/phrases/de-menukaart-alstublieft.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "een-koffie-alstublieft",
+    "text": "Een koffie, alstublieft.",
+    "en": "A coffee, please.",
+    "ru": "Кофе, пожалуйста.",
+    "ipa": "/ən ˈkɔ.fi ˌɑls.ty.ˈblift/",
+    "soundEn": "uhn KO-fee als-tü-BLEEFT",
+    "soundRu": "эн ко́-фи алс-тю-бли́фт",
+    "breakdown": [
+      {
+        "text": "een",
+        "soundRu": "эн",
+        "en": "a",
+        "ru": "один"
+      },
+      {
+        "text": "de koffie",
+        "soundRu": "дэ ко́-фи",
+        "en": "coffee",
+        "ru": "кофе"
+      },
+      {
+        "text": "alstublieft",
+        "soundRu": "алс-тю-бли́фт",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "К кофе обычно дают печенье. С молоком — {{koffie verkeerd|ко́-фи вэр-кээ́рт|кофе с молоком}}, дословно «неправильный кофе».",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 25
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/een-koffie-alstublieft.nl.mp3",
+      "be": "audio/nl/phrases/een-koffie-alstublieft.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "een-glas-water-alstublieft",
+    "text": "Een glas water, alstublieft.",
+    "en": "A glass of water, please.",
+    "ru": "Стакан воды, пожалуйста.",
+    "ipa": "/ən ˈɣlɑs ˈʋaː.tər ˌɑls.ty.ˈblift/",
+    "soundEn": "uhn khlas WAA-tuhr als-tü-BLEEFT",
+    "soundRu": "эн хлас ваа́-тэр алс-тю-бли́фт",
+    "breakdown": [
+      {
+        "text": "een glas",
+        "soundRu": "эн хлас",
+        "en": "a glass",
+        "ru": "стакан"
+      },
+      {
+        "text": "water",
+        "soundRu": "ваа́-тэр",
+        "en": "water",
+        "ru": "воды"
+      },
+      {
+        "text": "alstublieft",
+        "soundRu": "алс-тю-бли́фт",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "Воду из-под крана просят так: {{een glas kraanwater|эн хлас краа́н-ваа-тэр|стакан воды из-под крана}}. Дают не везде.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 26
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/een-glas-water-alstublieft.nl.mp3",
+      "be": "audio/nl/phrases/een-glas-water-alstublieft.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "het-was-heel-lekker",
+    "text": "Het was heel lekker!",
+    "en": "It was delicious!",
+    "ru": "Было очень вкусно!",
+    "ipa": "/ət ʋɑs ɦeːl ˈlɛ.kər/",
+    "soundEn": "uht was hayl LE-kuhr",
+    "soundRu": "эт вас хээл лэ́-кэр",
+    "breakdown": [
+      {
+        "text": "het",
+        "soundRu": "эт",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "was",
+        "soundRu": "вас",
+        "en": "was",
+        "ru": "было"
+      },
+      {
+        "text": "heel",
+        "soundRu": "хээл",
+        "en": "very",
+        "ru": "очень"
+      },
+      {
+        "text": "lekker",
+        "soundRu": "лэ́-кэр",
+        "en": "tasty",
+        "ru": "вкусно"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 27
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/het-was-heel-lekker.nl.mp3",
+      "be": "audio/nl/phrases/het-was-heel-lekker.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nee-dank-u",
+    "text": "Nee, dank u.",
+    "en": "No, thank you.",
+    "ru": "Нет, спасибо.",
+    "ipa": "/neː ˈdɑŋk y/",
+    "soundEn": "nay dank ü",
+    "soundRu": "нээ данк ю",
+    "breakdown": [
+      {
+        "text": "nee",
+        "soundRu": "нээ",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "text": "dank u",
+        "soundRu": "данк ю",
+        "en": "thank you",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 28
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/nee-dank-u.nl.mp3",
+      "be": "audio/nl/phrases/nee-dank-u.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-zoek",
+    "text": "Ik zoek …",
+    "en": "I’m looking for …",
+    "ru": "Я ищу …",
+    "ipa": "/ɪk ˈzuk/",
+    "soundEn": "ik zook",
+    "soundRu": "ик зук",
+    "say": "Ik zoek",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "zoek",
+        "soundRu": "зук",
+        "en": "look for",
+        "ru": "ищу"
+      }
+    ],
+    "context": "{{Ik zoek het station|ик зук эт ста-шо́н|я ищу вокзал}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 29
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/ik-zoek.nl.mp3",
+      "be": "audio/nl/phrases/ik-zoek.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-kijk-alleen-even",
+    "text": "Ik kijk alleen even.",
+    "en": "I’m just looking.",
+    "ru": "Я просто смотрю.",
+    "ipa": "/ɪk ˈkɛik ɑ.ˈleːn ˈeː.və/",
+    "soundEn": "ik keyk a-LAYN AY-vuh",
+    "soundRu": "ик кэйк а-лээ́н ээ́-вэ",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "kijk",
+        "soundRu": "кэйк",
+        "en": "look",
+        "ru": "смотрю"
+      },
+      {
+        "text": "alleen",
+        "soundRu": "а-лээ́н",
+        "en": "only",
+        "ru": "только"
+      },
+      {
+        "text": "even",
+        "soundRu": "ээ́-вэ",
+        "en": "for a moment",
+        "ru": "немножко"
+      }
+    ],
+    "context": "Ответ продавцу на {{Kan ik u helpen?|кан ик ю хэ́л-пэ|вам помочь?}} {{even|ээ́-вэ|немножко, на минутку}} смягчает почти любую фразу.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 30
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/ik-kijk-alleen-even.nl.mp3",
+      "be": "audio/nl/phrases/ik-kijk-alleen-even.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mag-ik-even-langs",
+    "text": "Mag ik even langs?",
+    "en": "Can I get past?",
+    "ru": "Можно пройти?",
+    "ipa": "/mɑx ɪk ˈeː.və ˈlɑŋs/",
+    "soundEn": "makh ik AY-vuh langs",
+    "soundRu": "мах ик ээ́-вэ лангс",
+    "breakdown": [
+      {
+        "text": "mag",
+        "soundRu": "мах",
+        "en": "may",
+        "ru": "можно"
+      },
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "even",
+        "soundRu": "ээ́-вэ",
+        "en": "for a moment",
+        "ru": "на минутку"
+      },
+      {
+        "text": "langs",
+        "soundRu": "лангс",
+        "en": "past",
+        "ru": "мимо"
+      }
+    ],
+    "context": "В автобусе, в магазине, в толпе. Можно начать с {{sorry|со́-ри|простите}}.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 31
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/mag-ik-even-langs.nl.mp3",
+      "be": "audio/nl/phrases/mag-ik-even-langs.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "geen-probleem",
+    "text": "Geen probleem.",
+    "en": "No problem.",
+    "ru": "Без проблем.",
+    "ipa": "/ɣeːn pro.ˈbleːm/",
+    "soundEn": "khayn pro-BLAYM",
+    "soundRu": "хээн про-блээ́м",
+    "breakdown": [
+      {
+        "text": "geen",
+        "soundRu": "хээн",
+        "en": "no",
+        "ru": "никакой"
+      },
+      {
+        "text": "het probleem",
+        "soundRu": "эт про-блээ́м",
+        "en": "problem",
+        "ru": "проблема"
+      }
+    ],
+    "context": "Ещё говорят {{Geen zorgen|хээн зо́р-хэ|не беспокойтесь}}.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 32
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/geen-probleem.nl.mp3",
+      "be": "audio/nl/phrases/geen-probleem.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "heeft-u-wifi",
+    "text": "Heeft u wifi?",
+    "en": "Do you have wifi?",
+    "ru": "У вас есть вайфай?",
+    "ipa": "/ɦeːft y ˈʋaːi.faːi/",
+    "soundEn": "hayft ü WAAI-faai",
+    "soundRu": "хээфт ю ваа́й-фаай",
+    "breakdown": [
+      {
+        "text": "heeft",
+        "soundRu": "хээфт",
+        "en": "have",
+        "ru": "имеете"
+      },
+      {
+        "text": "u",
+        "soundRu": "ю",
+        "en": "you (polite)",
+        "ru": "вы"
+      },
+      {
+        "text": "de wifi",
+        "soundRu": "дэ ваа́й-фаай",
+        "en": "wifi",
+        "ru": "вайфай"
+      }
+    ],
+    "context": "Пароль — {{het wachtwoord|эт ва́хт-воорт|пароль}}.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 33
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/heeft-u-wifi.nl.mp3",
+      "be": "audio/nl/phrases/heeft-u-wifi.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-heb-een-kamer-gereserveerd",
+    "text": "Ik heb een kamer gereserveerd.",
+    "en": "I’ve booked a room.",
+    "ru": "Я забронировал номер.",
+    "ipa": "/ɪk ɦɛp ən ˈkaː.mər ɣə.ˌreː.zər.ˈveːrt/",
+    "soundEn": "ik hep uhn KAA-muhr khuh-ray-zuhr-VAYRT",
+    "soundRu": "ик хэп эн каа́-мэр хэ-рээ-зэр-вээ́рт",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "heb",
+        "soundRu": "хэп",
+        "en": "have",
+        "ru": "имею"
+      },
+      {
+        "text": "een kamer",
+        "soundRu": "эн каа́-мэр",
+        "en": "a room",
+        "ru": "номер, комнату"
+      },
+      {
+        "text": "gereserveerd",
+        "soundRu": "хэ-рээ-зэр-вээ́рт",
+        "en": "booked",
+        "ru": "забронировано"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 34
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/ik-heb-een-kamer-gereserveerd.nl.mp3",
+      "be": "audio/nl/phrases/ik-heb-een-kamer-gereserveerd.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "is-dit-de-trein-naar-amsterdam",
+    "text": "Is dit de trein naar Amsterdam?",
+    "en": "Is this the train to Amsterdam?",
+    "ru": "Это поезд в Амстердам?",
+    "ipa": "/ɪs dɪt də ˈtrɛin naːr ˌɑm.stər.ˈdɑm/",
+    "soundEn": "is dit duh treyn naar am-stuhr-DAM",
+    "soundRu": "ис дит дэ трэйн наар ам-стэр-да́м",
+    "breakdown": [
+      {
+        "text": "is",
+        "soundRu": "ис",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "dit",
+        "soundRu": "дит",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "de trein",
+        "soundRu": "дэ трэйн",
+        "en": "the train",
+        "ru": "поезд"
+      },
+      {
+        "text": "naar",
+        "soundRu": "наар",
+        "en": "to",
+        "ru": "в, к"
+      },
+      {
+        "text": "Amsterdam",
+        "soundRu": "ам-стэр-да́м",
+        "en": "Amsterdam",
+        "ru": "Амстердам"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 35
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/is-dit-de-trein-naar-amsterdam.nl.mp3",
+      "be": "audio/nl/phrases/is-dit-de-trein-naar-amsterdam.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hoe-kom-ik-bij-het-station",
+    "text": "Hoe kom ik bij het station?",
+    "en": "How do I get to the station?",
+    "ru": "Как пройти к вокзалу?",
+    "ipa": "/ɦu ˈkɔm ɪk bɛi ət sta.ˈʃɔn/",
+    "soundEn": "hoo kom ik bey uht sta-SHON",
+    "soundRu": "ху ком ик бэй эт ста-шо́н",
+    "breakdown": [
+      {
+        "text": "hoe",
+        "soundRu": "ху",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "kom",
+        "soundRu": "ком",
+        "en": "come",
+        "ru": "приду"
+      },
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "bij",
+        "soundRu": "бэй",
+        "en": "at, to",
+        "ru": "к"
+      },
+      {
+        "text": "het station",
+        "soundRu": "эт ста-шо́н",
+        "en": "the station",
+        "ru": "вокзал"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 36
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/hoe-kom-ik-bij-het-station.nl.mp3",
+      "be": "audio/nl/phrases/hoe-kom-ik-bij-het-station.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "is-het-ver",
+    "text": "Is het ver?",
+    "en": "Is it far?",
+    "ru": "Это далеко?",
+    "ipa": "/ɪs ət ˈvɛr/",
+    "soundEn": "is uht ver",
+    "soundRu": "ис эт вэр",
+    "breakdown": [
+      {
+        "text": "is",
+        "soundRu": "ис",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "het",
+        "soundRu": "эт",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "ver",
+        "soundRu": "вэр",
+        "en": "far",
+        "ru": "далеко"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 37
+    },
+    "audio": {
+      "nl": "audio/nl/phrases/is-het-ver.nl.mp3",
+      "be": "audio/nl/phrases/is-het-ver.be.mp3"
+    },
+    "verified": false
+  }
+]

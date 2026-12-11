@@ -1,0 +1,308 @@
+[
+  {
+    "id": "links",
+    "text": "links",
+    "en": "Left",
+    "ru": "Налево, слева",
+    "ipa": "/lɪŋks/",
+    "soundEn": "links",
+    "soundRu": "линкс",
+    "context": "Повернуть налево — {{linksaf|линкс-а́ф|налево (поворот)}}: {{Ga hier linksaf|хаа хир линкс-а́ф|здесь поверните налево}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 1
+    },
+    "audio": {
+      "nl": "audio/nl/words/links.nl.mp3",
+      "be": "audio/nl/words/links.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rechts",
+    "text": "rechts",
+    "en": "Right",
+    "ru": "Направо, справа",
+    "ipa": "/rɛxts/",
+    "soundEn": "rekhts",
+    "soundRu": "рэхтс",
+    "context": "Повернуть направо — {{rechtsaf|рэхтс-а́ф|направо (поворот)}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "audio": {
+      "nl": "audio/nl/words/rechts.nl.mp3",
+      "be": "audio/nl/words/rechts.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rechtdoor",
+    "text": "rechtdoor",
+    "en": "Straight ahead",
+    "ru": "Прямо",
+    "ipa": "/rɛx.ˈdoːr/",
+    "soundEn": "rekh-DOHR",
+    "soundRu": "рэх-доо́р",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 3
+    },
+    "audio": {
+      "nl": "audio/nl/words/rechtdoor.nl.mp3",
+      "be": "audio/nl/words/rechtdoor.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "terug",
+    "text": "terug",
+    "en": "Back",
+    "ru": "Назад",
+    "ipa": "/tə.ˈrʏx/",
+    "soundEn": "tuh-RUKH",
+    "soundRu": "тэ-рю́х",
+    "context": "Конечное {{g|х}} звучит как «х».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "audio": {
+      "nl": "audio/nl/words/terug.nl.mp3",
+      "be": "audio/nl/words/terug.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hier",
+    "text": "hier",
+    "en": "Here",
+    "ru": "Здесь",
+    "ipa": "/ɦir/",
+    "soundEn": "heer",
+    "soundRu": "хир",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "audio": {
+      "nl": "audio/nl/words/hier.nl.mp3",
+      "be": "audio/nl/words/hier.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "daar",
+    "text": "daar",
+    "en": "There",
+    "ru": "Там",
+    "ipa": "/daːr/",
+    "soundEn": "daar",
+    "soundRu": "даар",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": {
+      "nl": "audio/nl/words/daar.nl.mp3",
+      "be": "audio/nl/words/daar.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "boven",
+    "text": "boven",
+    "en": "Up, upstairs",
+    "ru": "Наверху",
+    "ipa": "/ˈboː.və/",
+    "soundEn": "BOH-vuh",
+    "soundRu": "боо́-вэ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "audio": {
+      "nl": "audio/nl/words/boven.nl.mp3",
+      "be": "audio/nl/words/boven.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "beneden",
+    "text": "beneden",
+    "en": "Down, downstairs",
+    "ru": "Внизу",
+    "ipa": "/bə.ˈneː.də/",
+    "soundEn": "buh-NAY-duh",
+    "soundRu": "бэ-нээ́-дэ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": {
+      "nl": "audio/nl/words/beneden.nl.mp3",
+      "be": "audio/nl/words/beneden.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dichtbij",
+    "text": "dichtbij",
+    "en": "Near",
+    "ru": "Близко",
+    "ipa": "/dɪxt.ˈbɛi/",
+    "soundEn": "dikht-BEY",
+    "soundRu": "дихт-бэ́й",
+    "context": "{{Is het dichtbij?|ис эт дихт-бэ́й|это близко?}}",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "audio": {
+      "nl": "audio/nl/words/dichtbij.nl.mp3",
+      "be": "audio/nl/words/dichtbij.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ver",
+    "text": "ver",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/vɛr/",
+    "soundEn": "ver",
+    "soundRu": "вэр",
+    "context": "{{Is het ver?|ис эт вэр|это далеко?}}",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "audio": {
+      "nl": "audio/nl/words/ver.nl.mp3",
+      "be": "audio/nl/words/ver.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "straat",
+    "text": "de straat",
+    "en": "Street",
+    "ru": "Улица",
+    "ipa": "/də straːt/",
+    "soundEn": "duh straat",
+    "soundRu": "дэ страат",
+    "forms": [
+      {
+        "text": "de straten",
+        "soundRu": "дэ страа́-тэ",
+        "en": "streets",
+        "ru": "улицы"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "audio": {
+      "nl": "audio/nl/words/straat.nl.mp3",
+      "be": "audio/nl/words/straat.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hoek",
+    "text": "de hoek",
+    "en": "Corner",
+    "ru": "Угол",
+    "ipa": "/də ɦuk/",
+    "soundEn": "duh hook",
+    "soundRu": "дэ хук",
+    "forms": [
+      {
+        "text": "de hoeken",
+        "soundRu": "дэ ху́-кэ",
+        "en": "corners",
+        "ru": "углы"
+      }
+    ],
+    "context": "{{om de hoek|ом дэ хук|за углом}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": {
+      "nl": "audio/nl/words/hoek.nl.mp3",
+      "be": "audio/nl/words/hoek.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "brug",
+    "text": "de brug",
+    "en": "Bridge",
+    "ru": "Мост",
+    "ipa": "/də brʏx/",
+    "soundEn": "duh brukh",
+    "soundRu": "дэ брюх",
+    "forms": [
+      {
+        "text": "de bruggen",
+        "soundRu": "дэ брю́-хэ",
+        "en": "bridges",
+        "ru": "мосты"
+      }
+    ],
+    "context": "В городах с каналами мосты — главные ориентиры.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 13
+    },
+    "audio": {
+      "nl": "audio/nl/words/brug.nl.mp3",
+      "be": "audio/nl/words/brug.be.mp3"
+    },
+    "verified": false
+  }
+]

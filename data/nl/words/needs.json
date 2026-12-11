@@ -1,0 +1,773 @@
+[
+  {
+    "id": "ik-wil-graag",
+    "text": "ik wil graag",
+    "en": "I would like",
+    "ru": "Я бы хотел",
+    "ipa": "/ɪk ʋɪl ˈɣraːx/",
+    "soundEn": "ik wil khraakh",
+    "soundRu": "ик вил храах",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "wil",
+        "soundRu": "вил",
+        "en": "want",
+        "ru": "хочу"
+      },
+      {
+        "text": "graag",
+        "soundRu": "храах",
+        "en": "gladly",
+        "ru": "охотно"
+      }
+    ],
+    "context": "Вежливое «я хочу» в магазине и кафе: {{Ik wil graag een koffie|ик вил храах эн ко́-фи|я бы хотел кофе}}. Ещё вежливее — {{Ik zou graag … willen|ик зау храах ви́-лэ|я хотел бы …}}.",
+    "categories": [
+      "verbs",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 1
+    },
+    "audio": {
+      "nl": "audio/nl/words/ik-wil-graag.nl.mp3",
+      "be": "audio/nl/words/ik-wil-graag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-wil",
+    "text": "ik wil",
+    "en": "I want",
+    "ru": "Я хочу",
+    "ipa": "/ɪk ˈʋɪl/",
+    "soundEn": "ik wil",
+    "soundRu": "ик вил",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "wil",
+        "soundRu": "вил",
+        "en": "want",
+        "ru": "хочу"
+      }
+    ],
+    "context": "Без {{graag|храах|охотно}} звучит прямо, но голландцы так говорят часто. Из глагола {{willen|ви́-лэ|хотеть}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 2
+    },
+    "audio": {
+      "nl": "audio/nl/words/ik-wil.nl.mp3",
+      "be": "audio/nl/words/ik-wil.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mag-ik",
+    "text": "mag ik …?",
+    "en": "May I have …?",
+    "ru": "Можно мне …?",
+    "ipa": "/mɑx ˈɪk/",
+    "soundEn": "makh ik",
+    "soundRu": "мах ик",
+    "say": "mag ik",
+    "breakdown": [
+      {
+        "text": "mag",
+        "soundRu": "мах",
+        "en": "may",
+        "ru": "можно"
+      },
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "мне"
+      }
+    ],
+    "context": "Самая простая просьба: {{Mag ik de rekening?|мах ик дэ рээ́-кэ-нинг|можно счёт?}}, {{Mag ik een tas?|мах ик эн тас|можно пакет?}}.",
+    "categories": [
+      "verbs",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 3
+    },
+    "audio": {
+      "nl": "audio/nl/words/mag-ik.nl.mp3",
+      "be": "audio/nl/words/mag-ik.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-heb",
+    "text": "ik heb",
+    "en": "I have",
+    "ru": "У меня есть",
+    "ipa": "/ɪk ˈɦɛp/",
+    "soundEn": "ik hep",
+    "soundRu": "ик хэп",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "heb",
+        "soundRu": "хэп",
+        "en": "have",
+        "ru": "имею"
+      }
+    ],
+    "context": "Из глагола {{hebben|хэ́-бэ|иметь}}. Конечное {{b|п}} звучит как «п».",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 4
+    },
+    "audio": {
+      "nl": "audio/nl/words/ik-heb.nl.mp3",
+      "be": "audio/nl/words/ik-heb.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-heb-nodig",
+    "text": "ik heb … nodig",
+    "en": "I need …",
+    "ru": "Мне нужно …",
+    "ipa": "/ɪk ɦɛp ˈnoː.dəx/",
+    "soundEn": "ik hep NOH-duhkh",
+    "soundRu": "ик хэп ноо́-дэх",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "heb",
+        "soundRu": "хэп",
+        "en": "have",
+        "ru": "имею"
+      },
+      {
+        "text": "nodig",
+        "soundRu": "ноо́-дэх",
+        "en": "needed",
+        "ru": "нужным"
+      }
+    ],
+    "context": "Нужное слово ставят в середину: {{Ik heb een dokter nodig|ик хэп эн до́к-тэр ноо́-дэх|мне нужен врач}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 5
+    },
+    "audio": {
+      "nl": "audio/nl/words/ik-heb-nodig.nl.mp3",
+      "be": "audio/nl/words/ik-heb-nodig.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-begrijp-het",
+    "text": "ik begrijp het",
+    "en": "I understand",
+    "ru": "Я понимаю",
+    "ipa": "/ɪk bə.ˈɣrɛip ət/",
+    "soundEn": "ik buh-KHREYP uht",
+    "soundRu": "ик бэ-хрэ́йп эт",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "begrijp",
+        "soundRu": "бэ-хрэ́йп",
+        "en": "understand",
+        "ru": "понимаю"
+      },
+      {
+        "text": "het",
+        "soundRu": "эт",
+        "en": "it",
+        "ru": "это"
+      }
+    ],
+    "context": "Из глагола {{begrijpen|бэ-хрэ́й-пэ|понимать}}. {{het|эт|это}} — «это»; в речи звучит как «эт».",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 6
+    },
+    "audio": {
+      "nl": "audio/nl/words/ik-begrijp-het.nl.mp3",
+      "be": "audio/nl/words/ik-begrijp-het.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-begrijp-het-niet",
+    "text": "ik begrijp het niet",
+    "en": "I don’t understand",
+    "ru": "Я не понимаю",
+    "ipa": "/ɪk bə.ˈɣrɛip ət ˈnit/",
+    "soundEn": "ik buh-KHREYP uht neet",
+    "soundRu": "ик бэ-хрэ́йп эт нит",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "begrijp",
+        "soundRu": "бэ-хрэ́йп",
+        "en": "understand",
+        "ru": "понимаю"
+      },
+      {
+        "text": "het",
+        "soundRu": "эт",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "niet",
+        "soundRu": "нит",
+        "en": "not",
+        "ru": "не"
+      }
+    ],
+    "context": "«Не» стоит в конце: {{niet|нит|не}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 7
+    },
+    "audio": {
+      "nl": "audio/nl/words/ik-begrijp-het-niet.nl.mp3",
+      "be": "audio/nl/words/ik-begrijp-het-niet.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ik-weet-het-niet",
+    "text": "ik weet het niet",
+    "en": "I don’t know",
+    "ru": "Я не знаю",
+    "ipa": "/ɪk ˈʋeːt ət ˈnit/",
+    "soundEn": "ik wayt uht neet",
+    "soundRu": "ик вээт эт нит",
+    "breakdown": [
+      {
+        "text": "ik",
+        "soundRu": "ик",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "weet",
+        "soundRu": "вээт",
+        "en": "know",
+        "ru": "знаю"
+      },
+      {
+        "text": "het",
+        "soundRu": "эт",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "niet",
+        "soundRu": "нит",
+        "en": "not",
+        "ru": "не"
+      }
+    ],
+    "context": "Из глагола {{weten|вээ́-тэ|знать}}. Разговорно — {{geen idee|хээн и-дээ́|без понятия}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 8
+    },
+    "audio": {
+      "nl": "audio/nl/words/ik-weet-het-niet.nl.mp3",
+      "be": "audio/nl/words/ik-weet-het-niet.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "spreken",
+    "text": "spreken",
+    "en": "To speak",
+    "ru": "Говорить",
+    "ipa": "/ˈspreː.kə/",
+    "soundEn": "SPRAY-kuh",
+    "soundRu": "спрээ́-кэ",
+    "context": "{{Ik spreek Russisch|ик спрээк рю́-сис|я говорю по-русски}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 9
+    },
+    "audio": {
+      "nl": "audio/nl/words/spreken.nl.mp3",
+      "be": "audio/nl/words/spreken.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "betalen",
+    "text": "betalen",
+    "en": "To pay",
+    "ru": "Платить",
+    "ipa": "/bə.ˈtaː.lə/",
+    "soundEn": "buh-TAA-luh",
+    "soundRu": "бэ-таа́-лэ",
+    "context": "{{Kan ik betalen?|кан ик бэ-таа́-лэ|можно расплатиться?}} — так просят счёт в кафе.",
+    "categories": [
+      "verbs",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 10
+    },
+    "audio": {
+      "nl": "audio/nl/words/betalen.nl.mp3",
+      "be": "audio/nl/words/betalen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kunnen",
+    "text": "kunnen",
+    "en": "Can, to be able",
+    "ru": "Мочь",
+    "ipa": "/ˈkʏ.nə/",
+    "soundEn": "KU-nuh",
+    "soundRu": "кю́-нэ",
+    "context": "{{Kunt u mij helpen?|кюнт ю мэй хэ́л-пэ|вы можете мне помочь?}} — вежливая просьба.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 11
+    },
+    "audio": {
+      "nl": "audio/nl/words/kunnen.nl.mp3",
+      "be": "audio/nl/words/kunnen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "help",
+    "text": "help!",
+    "en": "Help!",
+    "ru": "Помогите!",
+    "ipa": "/ɦɛlp/",
+    "soundEn": "help",
+    "soundRu": "хэлп",
+    "context": "Экстренный номер в Нидерландах и Бельгии — 112.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 12
+    },
+    "audio": {
+      "nl": "audio/nl/words/help.nl.mp3",
+      "be": "audio/nl/words/help.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "water",
+    "text": "het water",
+    "en": "Water",
+    "ru": "Вода",
+    "ipa": "/ət ˈʋaː.tər/",
+    "soundEn": "uht WAA-tuhr",
+    "soundRu": "эт ваа́-тэр",
+    "context": "Вода из-под крана — {{het kraanwater|эт краа́н-ваа-тэр|водопроводная вода}}, её можно пить. С газом — {{bruisend|брё́й-сэнт|газированная}}, без газа — {{plat|плат|негазированная}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 13
+    },
+    "audio": {
+      "nl": "audio/nl/words/water.nl.mp3",
+      "be": "audio/nl/words/water.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "geld",
+    "text": "het geld",
+    "en": "Money",
+    "ru": "Деньги",
+    "ipa": "/ət ɣɛlt/",
+    "soundEn": "uht khelt",
+    "soundRu": "эт хэлт",
+    "context": "Слово в единственном числе: «деньги» — оно одно.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 14
+    },
+    "audio": {
+      "nl": "audio/nl/words/geld.nl.mp3",
+      "be": "audio/nl/words/geld.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pinnen",
+    "text": "pinnen",
+    "en": "To pay by card",
+    "ru": "Платить картой",
+    "ipa": "/ˈpɪ.nə/",
+    "soundEn": "PI-nuh",
+    "soundRu": "пи́-нэ",
+    "context": "В Нидерландах почти всё оплачивают картой, многие кассы не берут наличные. Банкомат — {{de pinautomaat|дэ пи́н-ау-то-маат|банкомат}}.",
+    "categories": [
+      "shopping",
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 15
+    },
+    "variants": {
+      "be": {
+        "notes": "Во Фландрии так не говорят: платят {{met de kaart|мэт дэ каарт|картой}} или «бэнконтактом»: {{met Bancontact|мэт ба́н-кон-такт|картой Bancontact}}."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/words/pinnen.nl.mp3",
+      "be": "audio/nl/words/pinnen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pinpas",
+    "text": "de pinpas",
+    "en": "Bank card",
+    "ru": "Банковская карта",
+    "ipa": "/də ˈpɪn.pɑs/",
+    "soundEn": "duh PIN-pas",
+    "soundRu": "дэ пи́н-пас",
+    "forms": [
+      {
+        "text": "de pinpassen",
+        "soundRu": "дэ пи́н-па-сэ",
+        "en": "bank cards",
+        "ru": "банковские карты"
+      }
+    ],
+    "context": "Дебетовая карта местного банка. Кредитка — {{de creditcard|дэ крэ́-дит-каарт|кредитная карта}}; её берут не везде.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 16
+    },
+    "variants": {
+      "be": {
+        "text": "de bankkaart",
+        "ipa": "/də ˈbɑŋk.kaːrt/",
+        "soundEn": "duh BANK-kaart",
+        "soundRu": "дэ ба́нк-каарт",
+        "notes": "Во Фландрии — {{de bankkaart|дэ ба́нк-каарт|банковская карта}}."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/words/pinpas.nl.mp3",
+      "be": "audio/nl/words/pinpas.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "contant",
+    "text": "contant",
+    "en": "In cash",
+    "ru": "Наличными",
+    "ipa": "/kɔn.ˈtɑnt/",
+    "soundEn": "kon-TANT",
+    "soundRu": "кон-та́нт",
+    "context": "{{Contant of pinnen?|кон-та́нт оф пи́-нэ|наличными или картой?}} — вопрос на кассе.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 17
+    },
+    "audio": {
+      "nl": "audio/nl/words/contant.nl.mp3",
+      "be": "audio/nl/words/contant.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rekening",
+    "text": "de rekening",
+    "en": "The bill",
+    "ru": "Счёт",
+    "ipa": "/də ˈreː.kə.nɪŋ/",
+    "soundEn": "duh RAY-kuh-ning",
+    "soundRu": "дэ рээ́-кэ-нинг",
+    "forms": [
+      {
+        "text": "de rekeningen",
+        "soundRu": "дэ рээ́-кэ-ни-нгэ",
+        "en": "bills",
+        "ru": "счета"
+      }
+    ],
+    "context": "{{De rekening, alstublieft|дэ рээ́-кэ-нинг алс-тю-бли́фт|счёт, пожалуйста}}. Чаевые небольшие: округляют сумму.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 18
+    },
+    "audio": {
+      "nl": "audio/nl/words/rekening.nl.mp3",
+      "be": "audio/nl/words/rekening.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kaartje",
+    "text": "het kaartje",
+    "en": "Ticket",
+    "ru": "Билет",
+    "ipa": "/ət ˈkaːr.cə/",
+    "soundEn": "uht KAAR-tyuh",
+    "soundRu": "эт каа́р-тье",
+    "forms": [
+      {
+        "text": "de kaartjes",
+        "soundRu": "дэ каа́р-тьес",
+        "en": "tickets",
+        "ru": "билеты"
+      }
+    ],
+    "context": "Билет на поезд, автобус, в кино. В Нидерландах проезд оплачивают и картой прямо у турникета: {{inchecken|и́н-тшэ-кэ|отметиться на входе}} и {{uitchecken|ё́йт-тшэ-кэ|отметиться на выходе}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 19
+    },
+    "variants": {
+      "be": {
+        "notes": "Во Фландрии часто говорят {{het ticket|эт ти́-кэт|билет}}."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/words/kaartje.nl.mp3",
+      "be": "audio/nl/words/kaartje.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "toilet",
+    "text": "het toilet",
+    "en": "Toilet",
+    "ru": "Туалет",
+    "ipa": "/ət tʋa.ˈlɛt/",
+    "soundEn": "uht twa-LET",
+    "soundRu": "эт тва-лэ́т",
+    "forms": [
+      {
+        "text": "de toiletten",
+        "soundRu": "дэ тва-лэ́-тэ",
+        "en": "toilets",
+        "ru": "туалеты"
+      }
+    ],
+    "context": "{{Waar is het toilet?|ваар ис эт тва-лэ́т|где туалет?}}",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 20
+    },
+    "audio": {
+      "nl": "audio/nl/words/toilet.nl.mp3",
+      "be": "audio/nl/words/toilet.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dokter",
+    "text": "de dokter",
+    "en": "Doctor",
+    "ru": "Врач",
+    "ipa": "/də ˈdɔk.tər/",
+    "soundEn": "duh DOK-tuhr",
+    "soundRu": "дэ до́к-тэр",
+    "forms": [
+      {
+        "text": "de dokters",
+        "soundRu": "дэ до́к-тэрс",
+        "en": "doctors",
+        "ru": "врачи"
+      }
+    ],
+    "context": "Семейный врач, к которому идут сначала, — {{de huisarts|дэ хё́йс-артс|семейный врач}}.",
+    "categories": [
+      "health",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 21
+    },
+    "audio": {
+      "nl": "audio/nl/words/dokter.nl.mp3",
+      "be": "audio/nl/words/dokter.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "politie",
+    "text": "de politie",
+    "en": "Police",
+    "ru": "Полиция",
+    "ipa": "/də po.ˈli.tsi/",
+    "soundEn": "duh po-LEE-tsee",
+    "soundRu": "дэ по-ли́-тси",
+    "context": "Экстренный номер — 112. {{-tie|тси}} в конце слова читается «-ци».",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 22
+    },
+    "audio": {
+      "nl": "audio/nl/words/politie.nl.mp3",
+      "be": "audio/nl/words/politie.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sleutel",
+    "text": "de sleutel",
+    "en": "Key",
+    "ru": "Ключ",
+    "ipa": "/də ˈsløː.təl/",
+    "soundEn": "duh SLÖ-tuhl",
+    "soundRu": "дэ слё́-тэл",
+    "forms": [
+      {
+        "text": "de sleutels",
+        "soundRu": "дэ слё́-тэлс",
+        "en": "keys",
+        "ru": "ключи"
+      }
+    ],
+    "categories": [
+      "home"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 23
+    },
+    "audio": {
+      "nl": "audio/nl/words/sleutel.nl.mp3",
+      "be": "audio/nl/words/sleutel.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mobieltje",
+    "text": "het mobieltje",
+    "en": "Mobile phone",
+    "ru": "Мобильный телефон",
+    "ipa": "/ət mo.ˈbil.cə/",
+    "soundEn": "uht mo-BEEL-tyuh",
+    "soundRu": "эт мо-би́л-тье",
+    "forms": [
+      {
+        "text": "de mobieltjes",
+        "soundRu": "дэ мо-би́л-тьес",
+        "en": "mobile phones",
+        "ru": "мобильные"
+      }
+    ],
+    "context": "Ещё просто {{de telefoon|дэ тэ-лэ-фоо́н|телефон}}.",
+    "categories": [
+      "tech"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 24
+    },
+    "variants": {
+      "be": {
+        "text": "de gsm",
+        "ipa": "/də ˌɣeː.ɛs.ˈɛm/",
+        "soundEn": "duh khay-es-EM",
+        "soundRu": "дэ хээ-эс-э́м",
+        "notes": "Во Фландрии мобильный называют {{de gsm|дэ хээ-эс-э́м|мобильный телефон}}, по буквам."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/words/mobieltje.nl.mp3",
+      "be": "audio/nl/words/mobieltje.be.mp3"
+    },
+    "verified": false
+  }
+]

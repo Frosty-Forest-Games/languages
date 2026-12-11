@@ -265,6 +265,31 @@ export interface GermanParts {
 }
 
 /**
+ * Dutch: like German, the unit comes before the ten (eenentwintig) and a number under a thousand is
+ * one word; "en" is written "ën" after a unit ending in e (tweeëntwintig, drieëntwintig), and a
+ * space follows "duizend" (tweeduizend vijfentwintig). 1 alone is written "één", inside a number "een".
+ */
+export interface DutchParts {
+  system: 'dutch';
+  /** 0 to 19 (1 = één, said alone). */
+  units: NumberPiece[];
+  /** een: 1 inside a number (eenentwintig, honderdeen). */
+  one: NumberPiece;
+  /** 20, 30 … 90. */
+  tens: Record<string, NumberPiece>;
+  /** en: between the unit and the ten. */
+  and: NumberPiece;
+  /** ën: the same "en" after a unit ending in e (twee, drie). */
+  andAfterE: NumberPiece;
+  /** honderd: 100 alone, 200 = tweehonderd. */
+  hundred: NumberPiece;
+  /** duizend: 1000 alone, 2000 = tweeduizend; a space after it. */
+  thousand: NumberPiece;
+  /** € 2,50 = twee euro vijftig; under one euro: vijftig cent. Euro and cent don't take a plural. */
+  money: { sign: string; signBefore?: boolean; decimal: string; major: NumberPiece; minor: NumberPiece };
+}
+
+/**
  * Portuguese: separate words joined by "e" (vinte e um, cento e três, mil e quinhentos). Every piece
  * has its sound in each variant (br, pt), and its own spelling where they differ (16, 17, 19).
  */
@@ -295,7 +320,7 @@ export interface PortugueseMoney {
   minor: { one: SpanishPiece; many: SpanishPiece };
 }
 
-export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts | SwedishParts | NordicParts | TurkishParts | GermanParts | PortugueseParts;
+export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts | SwedishParts | NordicParts | TurkishParts | GermanParts | PortugueseParts | DutchParts;
 
 /** One piece of a built number, as it is said, with what it stands for. */
 interface Part {
@@ -573,6 +598,39 @@ function german(n: number, p: GermanParts, last = true): Part[] {
   if (!Number.isInteger(n) || n < 0 || n >= 1_000_000) throw new RangeError(`Can't build ${n}`);
   const parts = germanPieces(n, p, last);
   return parts.map((part, i) => ({ ...part, glued: i < parts.length - 1 }));
+}
+
+// ---------- Dutch: units before tens; one word below a thousand, a space after duizend ----------
+
+function dutchBelow1000(n: number, p: DutchParts): Part[] {
+  if (n === 1) return [{ piece: p.one, label: '1' }];
+  if (n < 20) return [{ piece: p.units[n], label: String(n) }];
+  if (n < 100) {
+    const t = Math.floor(n / 10) * 10;
+    const r = n % 10;
+    const tens: Part = { piece: p.tens[t], label: String(t) };
+    if (!r) return [tens];
+    const unit: Part = r === 1 ? { piece: p.one, label: '1' } : { piece: p.units[r], label: String(r) };
+    const and = unit.piece.text.endsWith('e') ? p.andAfterE : p.and;
+    return [unit, { piece: and, label: '+' }, tens];
+  }
+  const h = Math.floor(n / 100);
+  const r = n % 100;
+  const head: Part[] = [...(h === 1 ? [] : dutchBelow1000(h, p)), { piece: p.hundred, label: h === 1 ? '100' : '× 100' }];
+  return r ? [...head, ...dutchBelow1000(r, p)] : head;
+}
+
+/** Each group glued into one word (twee|ën|twintig); a space after duizend. */
+function dutch(n: number, p: DutchParts): Part[] {
+  if (!Number.isInteger(n) || n < 0 || n >= 1_000_000) throw new RangeError(`Can't build ${n}`);
+  if (n === 1) return [{ piece: p.units[1], label: '1' }];
+  if (n === 0) return [{ piece: p.units[0], label: '0' }];
+  const glue = (parts: Part[]) => parts.map((part, i) => ({ ...part, glued: i < parts.length - 1 }));
+  if (n < 1000) return glue(dutchBelow1000(n, p));
+  const k = Math.floor(n / 1000);
+  const r = n % 1000;
+  const head = glue([...(k === 1 ? [] : dutchBelow1000(k, p)), { piece: p.thousand, label: k === 1 ? '1000' : '× 1000' }]);
+  return r ? [...head.map((x, i) => (i === head.length - 1 ? { ...x, glued: false } : x)), ...glue(dutchBelow1000(r, p))] : head;
 }
 
 // ---------- French: 70 = 60 + 10, 80 = 4 × 20; sounds change with what follows ----------
@@ -883,6 +941,7 @@ export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
   if (parts.system === 'nordic') return assemble(nordic(n, parts), false);
   if (parts.system === 'turkish') return assemble(turkish(n, parts), false);
   if (parts.system === 'german') return assemble(german(n, parts), false);
+  if (parts.system === 'dutch') return assemble(dutch(n, parts), false);
   return assemble(georgian(n, parts), true);
 }
 
@@ -926,6 +985,13 @@ export function buildPrice(major: number, minor: number, parts: NumberParts): Bu
     const m = parts.money;
     if (major) list.push(...german(major, parts, false), { piece: m.major, label: m.major.en ?? m.sign });
     if (minor) list.push(...german(minor, parts), ...(major ? [] : [{ piece: m.minor, label: m.minor.en ?? '' }]));
+    return assemble(list, false);
+  }
+  if (parts.system === 'dutch') {
+    // twee euro vijftig; € 1: één euro; under one euro: vijftig cent
+    const m = parts.money;
+    if (major) list.push(...dutch(major, parts), { piece: m.major, label: m.major.en ?? m.sign });
+    if (minor) list.push(...dutch(minor, parts), ...(major ? [] : [{ piece: m.minor, label: m.minor.en ?? '' }]));
     return assemble(list, false);
   }
   if (parts.system === 'turkish') {
@@ -1050,6 +1116,7 @@ export function practiceCards(parts: NumberParts, lang: LangCode, seed: number, 
       const label = parts.system === 'spanish' || parts.system === 'portuguese'
         ? built.variants![Object.keys(built.variants!)[0]].label!
         : parts.system === 'armenian' ? `${major} ${parts.money.sign}`
+        : parts.system === 'dutch' && parts.money.signBefore ? `${parts.money.sign} ${major}${parts.money.decimal}${String(minor).padStart(2, '0')}`
         : `${major}${parts.system === 'georgian' ? '.' : parts.money.decimal}${String(minor).padStart(2, '0')} ${parts.money.sign}`;
       cards.push(practiceCard(lang, id, label, built));
     } else {

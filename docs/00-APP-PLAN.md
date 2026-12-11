@@ -513,10 +513,16 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   (5 word decks with 110 words, 37 phrases), Numbers (the Portuguese number builder, Number practice in
   reais and euros), Time, 14 time and number phrases, 🇧🇷 audio (Francisca and Antonio). Details:
   `08-portuguese.md` (Decisions made while building).
-- [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
+- [x] **Phase 18: 🇳🇱 Dutch (Dec 2026).** 🇳🇱 Netherlands as the main variant and 🇧🇪 Flemish as the
+  second (own words where they differ: goeiendag, smakelijk, bankkaart, gsm; excuseer only in 🇧🇪),
+  Reading (2 decks, 14 cards), Learn First (5 word decks with 108 words, 37 phrases), Numbers (the
+  Dutch number builder, Number practice in euros), Time (with "vijf voor half drie"), 14 time and
+  number phrases, audio (Fenna and Maarten; Dena and Arnaud for the 🇧🇪 words). Details:
+  `07-dutch.md` (Decisions made while building).
+- [x] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
-  🇹🇷 Turkish (done), 🇩🇪 German (done), 🇵🇹 Portuguese (done), then 🇳🇱 Dutch.
+  🇹🇷 Turkish (done), 🇩🇪 German (done), 🇵🇹 Portuguese (done), 🇳🇱 Dutch (done).
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.
@@ -610,6 +616,10 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
   before a number under 100 or a round hundred. A piece may carry a per-variant `text` (🇧🇷 dezesseis /
   🇵🇹 dezasseis). Prices per variant: "dois reais e cinquenta centavos" (R$ 2,50), "dois euros e
   cinquenta cêntimos" (2,50 €).
+- **Dutch numbers** (decided in Phase 18): `"system": "dutch"`: units before tens with "en"
+  (eenentwintig), written "ën" after twee and drie (tweeëntwintig); one word below a thousand and a
+  space after "duizend" (tweeduizend vijfentwintig); 1 alone is "één", inside a number "een"; prices
+  "twee euro vijftig", "vijftig cent", shown as "€ 2,50" (`signBefore`).
 - **Diagrams** (decided in Phase 10): each part a card can show has `data-part="…"` in the SVG
   (classes: `zone` = a highlight area with no outline, `line` = an outline only, `dot`, `dashed` = a
   hidden part such as the tang). A card's `"diagram": { "deck": "knife", "highlight": "tang" }` shows

@@ -35,6 +35,7 @@ const FOREIGN: Record<string, RegExp> = {
   tr: /[A-Za-zÀ-ÖØ-öø-ž]+/, // ğ ı İ ş are inside À-ž
   de: /[A-Za-zÀ-ÖØ-öø-ž]+/,
   pt: /[A-Za-zÀ-ÖØ-öø-ž]+/,
+  nl: /[A-Za-zÀ-ÖØ-öø-ž]+/,
 };
 const NOTE_FIELDS = ['context', 'rule', 'notes', 'doubt'];
 
@@ -391,6 +392,13 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         ...units,
         ...[20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), p.tens[t]]),
         ['ein', p.one], ['und', p.and], ['100', p.hundred], ['1000', p.thousand], ['money major', p.money.major], ['money minor', p.money.minor],
+      ];
+    } else if (parts.system === 'dutch') {
+      const p = parts;
+      pieces = [
+        ...units,
+        ...[20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), p.tens[t]]),
+        ['een', p.one], ['en', p.and], ['ën', p.andAfterE], ['100', p.hundred], ['1000', p.thousand], ['money major', p.money.major], ['money minor', p.money.minor],
       ];
     } else if (parts.system === 'turkish') {
       const p = parts;

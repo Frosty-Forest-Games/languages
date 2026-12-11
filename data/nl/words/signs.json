@@ -1,0 +1,692 @@
+[
+  {
+    "id": "ingang",
+    "text": "de ingang",
+    "en": "Entrance",
+    "ru": "Вход",
+    "ipa": "/də ˈɪn.ɣɑŋ/",
+    "soundEn": "duh IN-khang",
+    "soundRu": "дэ и́н-ханг",
+    "forms": [
+      {
+        "text": "de ingangen",
+        "soundRu": "дэ и́н-ха-нгэ",
+        "en": "entrances",
+        "ru": "входы"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 1
+    },
+    "audio": {
+      "nl": "audio/nl/words/ingang.nl.mp3",
+      "be": "audio/nl/words/ingang.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "uitgang",
+    "text": "de uitgang",
+    "en": "Exit",
+    "ru": "Выход",
+    "ipa": "/də ˈœyt.ɣɑŋ/",
+    "soundEn": "duh ÖYT-khang",
+    "soundRu": "дэ ё́йт-ханг",
+    "forms": [
+      {
+        "text": "de uitgangen",
+        "soundRu": "дэ ё́йт-ха-нгэ",
+        "en": "exits",
+        "ru": "выходы"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 2
+    },
+    "audio": {
+      "nl": "audio/nl/words/uitgang.nl.mp3",
+      "be": "audio/nl/words/uitgang.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nooduitgang",
+    "text": "de nooduitgang",
+    "en": "Emergency exit",
+    "ru": "Запасный выход",
+    "ipa": "/də ˈnoːt.œyt.ɣɑŋ/",
+    "soundEn": "duh NOHT-öyt-khang",
+    "soundRu": "дэ ноо́т-ёйт-ханг",
+    "forms": [
+      {
+        "text": "de nooduitgangen",
+        "soundRu": "дэ ноо́т-ёйт-ха-нгэ",
+        "en": "emergency exits",
+        "ru": "запасные выходы"
+      }
+    ],
+    "breakdown": [
+      {
+        "text": "de nood",
+        "soundRu": "дэ ноот",
+        "en": "need, emergency",
+        "ru": "беда"
+      },
+      {
+        "text": "de uitgang",
+        "soundRu": "дэ ё́йт-ханг",
+        "en": "exit",
+        "ru": "выход"
+      }
+    ],
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 3
+    },
+    "audio": {
+      "nl": "audio/nl/words/nooduitgang.nl.mp3",
+      "be": "audio/nl/words/nooduitgang.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "open",
+    "text": "open",
+    "en": "Open",
+    "ru": "Открыто",
+    "ipa": "/ˈoː.pə/",
+    "soundEn": "OH-puh",
+    "soundRu": "оо́-пэ",
+    "context": "Конечное {{-en|э}} обычно не читается: «оо́пэ».",
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 4
+    },
+    "audio": {
+      "nl": "audio/nl/words/open.nl.mp3",
+      "be": "audio/nl/words/open.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "gesloten",
+    "text": "gesloten",
+    "en": "Closed",
+    "ru": "Закрыто",
+    "ipa": "/ɣə.ˈsloː.tə/",
+    "soundEn": "khuh-SLOH-tuh",
+    "soundRu": "хэ-слоо́-тэ",
+    "context": "В воскресенье многие магазины открываются только днём, а в маленьких городах бывают закрыты.",
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 5
+    },
+    "audio": {
+      "nl": "audio/nl/words/gesloten.nl.mp3",
+      "be": "audio/nl/words/gesloten.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "duwen",
+    "text": "duwen",
+    "en": "Push",
+    "ru": "От себя",
+    "ipa": "/ˈdy.ʋə/",
+    "soundEn": "DÜ-wuh",
+    "soundRu": "дю́-вэ",
+    "context": "На двери. Не путать с {{trekken|трэ́-кэ|на себя}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 6
+    },
+    "audio": {
+      "nl": "audio/nl/words/duwen.nl.mp3",
+      "be": "audio/nl/words/duwen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "trekken",
+    "text": "trekken",
+    "en": "Pull",
+    "ru": "На себя",
+    "ipa": "/ˈtrɛ.kə/",
+    "soundEn": "TRE-kuh",
+    "soundRu": "трэ́-кэ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 7
+    },
+    "audio": {
+      "nl": "audio/nl/words/trekken.nl.mp3",
+      "be": "audio/nl/words/trekken.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dames",
+    "text": "dames",
+    "en": "Ladies",
+    "ru": "Женский (туалет)",
+    "ipa": "/ˈdaː.məs/",
+    "soundEn": "DAA-muhs",
+    "soundRu": "даа́-мэс",
+    "context": "На двери туалета. Одна дама — {{de dame|дэ даа́-мэ|дама}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 8
+    },
+    "audio": {
+      "nl": "audio/nl/words/dames.nl.mp3",
+      "be": "audio/nl/words/dames.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "heren",
+    "text": "heren",
+    "en": "Gentlemen",
+    "ru": "Мужской (туалет)",
+    "ipa": "/ˈɦeː.rə/",
+    "soundEn": "HAY-ruh",
+    "soundRu": "хээ́-рэ",
+    "context": "На двери туалета. Один господин — {{de heer|дэ хээр|господин}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 9
+    },
+    "audio": {
+      "nl": "audio/nl/words/heren.nl.mp3",
+      "be": "audio/nl/words/heren.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "wc",
+    "text": "wc",
+    "en": "Toilet",
+    "ru": "Туалет",
+    "ipa": "/ʋeː.ˈseː/",
+    "soundEn": "way-SAY",
+    "soundRu": "вээ-сээ́",
+    "context": "Спрашивают: {{Waar is de wc?|ваар ис дэ вээ-сээ́|где туалет?}}. Читается по буквам: «вээ-сээ». В кафе и на вокзалах туалет часто платный.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 10
+    },
+    "audio": {
+      "nl": "audio/nl/words/wc.nl.mp3",
+      "be": "audio/nl/words/wc.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bezet",
+    "text": "bezet",
+    "en": "Occupied",
+    "ru": "Занято",
+    "ipa": "/bə.ˈzɛt/",
+    "soundEn": "buh-ZET",
+    "soundRu": "бэ-зэ́т",
+    "context": "На двери туалета или о месте: {{Is deze plaats bezet?|ис дээ́-зэ плаатс бэ-зэ́т|это место занято?}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 11
+    },
+    "audio": {
+      "nl": "audio/nl/words/bezet.nl.mp3",
+      "be": "audio/nl/words/bezet.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vrij",
+    "text": "vrij",
+    "en": "Free (not occupied)",
+    "ru": "Свободно",
+    "ipa": "/vrɛi/",
+    "soundEn": "vrey",
+    "soundRu": "врэй",
+    "context": "Свободно, не занято. Бесплатно — другое слово: {{gratis|храа́-тис|бесплатно}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 12
+    },
+    "audio": {
+      "nl": "audio/nl/words/vrij.nl.mp3",
+      "be": "audio/nl/words/vrij.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "apotheek",
+    "text": "de apotheek",
+    "en": "Pharmacy",
+    "ru": "Аптека",
+    "ipa": "/də ˌa.po.ˈteːk/",
+    "soundEn": "duh a-po-TAYK",
+    "soundRu": "дэ а-по-тээ́к",
+    "forms": [
+      {
+        "text": "de apotheken",
+        "soundRu": "дэ а-по-тээ́-кэ",
+        "en": "pharmacies",
+        "ru": "аптеки"
+      }
+    ],
+    "context": "Лекарства по рецепту. Простые лекарства без рецепта продаёт и аптека-магазин {{de drogist|дэ дро-хи́ст|магазин косметики и лекарств}}.",
+    "categories": [
+      "health",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 13
+    },
+    "audio": {
+      "nl": "audio/nl/words/apotheek.nl.mp3",
+      "be": "audio/nl/words/apotheek.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kassa",
+    "text": "de kassa",
+    "en": "Checkout, till",
+    "ru": "Касса",
+    "ipa": "/də ˈkɑ.sa/",
+    "soundEn": "duh KA-sa",
+    "soundRu": "дэ ка́-са",
+    "forms": [
+      {
+        "text": "de kassa’s",
+        "soundRu": "дэ ка́-сас",
+        "en": "tills",
+        "ru": "кассы"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 14
+    },
+    "audio": {
+      "nl": "audio/nl/words/kassa.nl.mp3",
+      "be": "audio/nl/words/kassa.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "station",
+    "text": "het station",
+    "en": "Railway station",
+    "ru": "Вокзал, станция",
+    "ipa": "/ət sta.ˈʃɔn/",
+    "soundEn": "uht sta-SHON",
+    "soundRu": "эт ста-шо́н",
+    "forms": [
+      {
+        "text": "de stations",
+        "soundRu": "дэ ста-шо́нс",
+        "en": "stations",
+        "ru": "вокзалы"
+      }
+    ],
+    "context": "Главный вокзал города — {{het centraal station|эт сэн-траа́л ста-шо́н|центральный вокзал}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 15
+    },
+    "audio": {
+      "nl": "audio/nl/words/station.nl.mp3",
+      "be": "audio/nl/words/station.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "spoor",
+    "text": "het spoor",
+    "en": "Track, platform",
+    "ru": "Путь (платформа)",
+    "ipa": "/ət spoːr/",
+    "soundEn": "uht spohr",
+    "soundRu": "эт споор",
+    "forms": [
+      {
+        "text": "de sporen",
+        "soundRu": "дэ споо́-рэ",
+        "en": "tracks",
+        "ru": "пути"
+      }
+    ],
+    "context": "Поезда отправляются с «путей»: {{spoor 5|споор вэйф|путь 5}}. Сама платформа — {{het perron|эт пэ-ро́н|перрон}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 16
+    },
+    "audio": {
+      "nl": "audio/nl/words/spoor.nl.mp3",
+      "be": "audio/nl/words/spoor.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "halte",
+    "text": "de halte",
+    "en": "Stop (bus, tram)",
+    "ru": "Остановка",
+    "ipa": "/də ˈɦɑl.tə/",
+    "soundEn": "duh HAL-tuh",
+    "soundRu": "дэ ха́л-тэ",
+    "forms": [
+      {
+        "text": "de haltes",
+        "soundRu": "дэ ха́л-тэс",
+        "en": "stops",
+        "ru": "остановки"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 17
+    },
+    "audio": {
+      "nl": "audio/nl/words/halte.nl.mp3",
+      "be": "audio/nl/words/halte.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "uitrit",
+    "text": "de uitrit",
+    "en": "Exit (for cars), driveway",
+    "ru": "Выезд",
+    "ipa": "/də ˈœyt.rɪt/",
+    "soundEn": "duh ÖYT-rit",
+    "soundRu": "дэ ё́йт-рит",
+    "forms": [
+      {
+        "text": "de uitritten",
+        "soundRu": "дэ ё́йт-ри-тэ",
+        "en": "exits",
+        "ru": "выезды"
+      }
+    ],
+    "context": "Выезд для машин: перед ним нельзя парковаться. Табличка {{uitrit vrijlaten|ё́йт-рит врэ́й-лаа-тэ|не загораживать выезд}}.",
+    "categories": [
+      "city",
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 18
+    },
+    "audio": {
+      "nl": "audio/nl/words/uitrit.nl.mp3",
+      "be": "audio/nl/words/uitrit.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "verboden-toegang",
+    "text": "verboden toegang",
+    "en": "No entry",
+    "ru": "Вход воспрещён",
+    "ipa": "/vər.ˈboː.də ˈtu.ɣɑŋ/",
+    "soundEn": "vuhr-BOH-duh TOO-khang",
+    "soundRu": "вэр-боо́-дэ ту́-ханг",
+    "breakdown": [
+      {
+        "text": "verboden",
+        "soundRu": "вэр-боо́-дэ",
+        "en": "forbidden",
+        "ru": "запрещён"
+      },
+      {
+        "text": "de toegang",
+        "soundRu": "дэ ту́-ханг",
+        "en": "access",
+        "ru": "доступ, вход"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 19
+    },
+    "audio": {
+      "nl": "audio/nl/words/verboden-toegang.nl.mp3",
+      "be": "audio/nl/words/verboden-toegang.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "verboden-te-roken",
+    "text": "verboden te roken",
+    "en": "No smoking",
+    "ru": "Курить запрещено",
+    "ipa": "/vər.ˈboː.də tə ˈroː.kə/",
+    "soundEn": "vuhr-BOH-duh tuh ROH-kuh",
+    "soundRu": "вэр-боо́-дэ тэ роо́-кэ",
+    "breakdown": [
+      {
+        "text": "verboden",
+        "soundRu": "вэр-боо́-дэ",
+        "en": "forbidden",
+        "ru": "запрещено"
+      },
+      {
+        "text": "te",
+        "soundRu": "тэ",
+        "en": "to",
+        "ru": "частица перед глаголом"
+      },
+      {
+        "text": "roken",
+        "soundRu": "роо́-кэ",
+        "en": "to smoke",
+        "ru": "курить"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 20
+    },
+    "audio": {
+      "nl": "audio/nl/words/verboden-te-roken.nl.mp3",
+      "be": "audio/nl/words/verboden-te-roken.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "let-op",
+    "text": "let op",
+    "en": "Attention, watch out",
+    "ru": "Внимание, осторожно",
+    "ipa": "/ˈlɛt ˈɔp/",
+    "soundEn": "let op",
+    "soundRu": "лэт оп",
+    "breakdown": [
+      {
+        "text": "let",
+        "soundRu": "лэт",
+        "en": "pay attention",
+        "ru": "обратите внимание"
+      },
+      {
+        "text": "op",
+        "soundRu": "оп",
+        "en": "on",
+        "ru": "на"
+      }
+    ],
+    "context": "Например, {{Let op: trap!|лэт оп трап|осторожно: лестница!}}.",
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 21
+    },
+    "audio": {
+      "nl": "audio/nl/words/let-op.nl.mp3",
+      "be": "audio/nl/words/let-op.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "gratis",
+    "text": "gratis",
+    "en": "Free (no charge)",
+    "ru": "Бесплатно",
+    "ipa": "/ˈɣraː.tɪs/",
+    "soundEn": "KHRAA-tis",
+    "soundRu": "храа́-тис",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 22
+    },
+    "audio": {
+      "nl": "audio/nl/words/gratis.nl.mp3",
+      "be": "audio/nl/words/gratis.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "aanbieding",
+    "text": "de aanbieding",
+    "en": "Special offer",
+    "ru": "Предложение, скидка",
+    "ipa": "/də ˈaːn.bi.dɪŋ/",
+    "soundEn": "duh AAN-bee-ding",
+    "soundRu": "дэ аа́н-би-динг",
+    "forms": [
+      {
+        "text": "de aanbiedingen",
+        "soundRu": "дэ аа́н-би-ди-нгэ",
+        "en": "offers",
+        "ru": "предложения"
+      }
+    ],
+    "context": "Товар по сниженной цене. Распродажа — {{de uitverkoop|дэ ё́йт-фэр-кооп|распродажа}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 23
+    },
+    "audio": {
+      "nl": "audio/nl/words/aanbieding.nl.mp3",
+      "be": "audio/nl/words/aanbieding.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "fietspad",
+    "text": "het fietspad",
+    "en": "Bike lane",
+    "ru": "Велодорожка",
+    "ipa": "/ət ˈfits.pɑt/",
+    "soundEn": "uht FEETS-pat",
+    "soundRu": "эт фи́тс-пат",
+    "forms": [
+      {
+        "text": "de fietspaden",
+        "soundRu": "дэ фи́тс-паа-дэ",
+        "en": "bike lanes",
+        "ru": "велодорожки"
+      }
+    ],
+    "breakdown": [
+      {
+        "text": "de fiets",
+        "soundRu": "дэ фитс",
+        "en": "bicycle",
+        "ru": "велосипед"
+      },
+      {
+        "text": "het pad",
+        "soundRu": "эт пат",
+        "en": "path",
+        "ru": "дорожка"
+      }
+    ],
+    "context": "Велодорожки везде, часто красного цвета. Не ходите по ним: велосипедисты едут быстро и звонят.",
+    "categories": [
+      "transport",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 24
+    },
+    "audio": {
+      "nl": "audio/nl/words/fietspad.nl.mp3",
+      "be": "audio/nl/words/fietspad.be.mp3"
+    },
+    "verified": false
+  }
+]

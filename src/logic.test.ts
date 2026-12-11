@@ -17,6 +17,7 @@ import daNumberParts from '../data/da/number-parts.json';
 import trNumberParts from '../data/tr/number-parts.json';
 import deNumberParts from '../data/de/number-parts.json';
 import ptNumberParts from '../data/pt/number-parts.json';
+import nlNumberParts from '../data/nl/number-parts.json';
 import { makeQuestion, makeRound, quizOn, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -531,6 +532,36 @@ describe('Portuguese numbers', () => {
     expect(p.pt.label).toBe('2,50 €');
     expect(buildPrice(1, 0, parts).variants!.br.text).toBe('um real');
     expect(buildPrice(0, 1, parts).variants!.pt.text).toBe('um cêntimo');
+  });
+});
+
+describe('Dutch numbers', () => {
+  const parts = nlNumberParts as unknown as NumberParts;
+  const n = (x: number) => buildNumber(x, parts).text;
+
+  it('puts units before tens, with ën after twee and drie, and a space after duizend', () => {
+    expect(n(1)).toBe('één');
+    expect(n(21)).toBe('eenentwintig');
+    expect(n(22)).toBe('tweeëntwintig');
+    expect(n(33)).toBe('drieëndertig');
+    expect(n(45)).toBe('vijfenveertig');
+    expect(n(100)).toBe('honderd');
+    expect(n(101)).toBe('honderdeen');
+    expect(n(354)).toBe('driehonderdvierenvijftig');
+    expect(n(1000)).toBe('duizend');
+    expect(n(1200)).toBe('duizend tweehonderd');
+    expect(n(2025)).toBe('tweeduizend vijfentwintig');
+    expect(n(21_001)).toBe('eenentwintigduizend een');
+    expect(buildNumber(22, parts).breakdown.map((b) => b.text)).toEqual(['twee', 'ën', 'twintig']);
+  });
+
+  it('says prices in euros, with the sign first', () => {
+    expect(buildPrice(2, 50, parts).text).toBe('twee euro vijftig');
+    expect(buildPrice(1, 0, parts).text).toBe('één euro');
+    expect(buildPrice(0, 50, parts).text).toBe('vijftig cent');
+    expect(buildPrice(21, 0, parts).text).toBe('eenentwintig euro');
+    const price = practiceCards(parts, 'nl', 7, 200).find((c) => c.id.startsWith('practice-price-'));
+    expect(price?.en).toMatch(/^€ \d+,\d\d$/);
   });
 });
 

@@ -156,8 +156,9 @@ function collectJobs(): { jobs: Job[]; warnings: string[] } {
             const words = (v?: string) => `${(v && vars[v]?.say) ?? (v && vars[v]?.text) ?? say(c)}|${(v && vars[v]?.ipa) ?? c.ipa}`;
             for (const [v, path] of Object.entries(c.audio as Record<string, string>)) {
               if (!wanted(v)) continue;
-              // A variant that says the word exactly like the standard one plays the standard's file.
-              if (std && v !== std && words(v) === words(std)) continue;
+              // A variant that says the word exactly like the standard one plays the standard's file
+              // (if the card has one: a card only in that variant needs its own).
+              if (std && v !== std && std in (c.audio as Record<string, string>) && words(v) === words(std)) continue;
               const vv = config.variants?.find((x) => x.code === v);
               add(path, fix(vars[v]?.say ?? vars[v]?.text) ?? say(c), vv?.voices, `${where} (${v})`, v);
             }

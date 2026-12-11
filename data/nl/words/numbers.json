@@ -1,0 +1,763 @@
+[
+  {
+    "id": "n0",
+    "text": "nul",
+    "en": "0",
+    "ru": "Ноль",
+    "ipa": "/nʏl/",
+    "soundEn": "nul",
+    "soundRu": "нюл",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n0.nl.mp3",
+      "be": "audio/nl/words/n0.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n1",
+    "text": "één",
+    "en": "1",
+    "ru": "Один",
+    "ipa": "/eːn/",
+    "soundEn": "ayn",
+    "soundRu": "ээн",
+    "context": "Число «один» пишут с ударениями, {{één|ээн|один}}, чтобы не спутать с артиклем {{een|эн|какой-то, один}}, который звучит коротко: «эн». Внутри числа ударения не пишут: {{eenentwintig|ээн-эн-тви́н-тэх|двадцать один}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n1.nl.mp3",
+      "be": "audio/nl/words/n1.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n2",
+    "text": "twee",
+    "en": "2",
+    "ru": "Два",
+    "ipa": "/tʋeː/",
+    "soundEn": "tway",
+    "soundRu": "твээ",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n2.nl.mp3",
+      "be": "audio/nl/words/n2.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n3",
+    "text": "drie",
+    "en": "3",
+    "ru": "Три",
+    "ipa": "/dri/",
+    "soundEn": "dree",
+    "soundRu": "дри",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n3.nl.mp3",
+      "be": "audio/nl/words/n3.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n4",
+    "text": "vier",
+    "en": "4",
+    "ru": "Четыре",
+    "ipa": "/vir/",
+    "soundEn": "veer",
+    "soundRu": "вир",
+    "context": "А «сорок» — {{veertig|вээ́р-тэх|сорок}}, через «ээ».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n4.nl.mp3",
+      "be": "audio/nl/words/n4.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n5",
+    "text": "vijf",
+    "en": "5",
+    "ru": "Пять",
+    "ipa": "/vɛif/",
+    "soundEn": "veyf",
+    "soundRu": "вэйф",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n5.nl.mp3",
+      "be": "audio/nl/words/n5.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n6",
+    "text": "zes",
+    "en": "6",
+    "ru": "Шесть",
+    "ipa": "/zɛs/",
+    "soundEn": "zes",
+    "soundRu": "зэс",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n6.nl.mp3",
+      "be": "audio/nl/words/n6.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n7",
+    "text": "zeven",
+    "en": "7",
+    "ru": "Семь",
+    "ipa": "/ˈzeː.vən/",
+    "soundEn": "ZAY-vuhn",
+    "soundRu": "зээ́-вэн",
+    "context": "Конечное {{-en|эн}} в числах обычно слышно. Отдельно его часто глотают: «зээ́вэ».",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n7.nl.mp3",
+      "be": "audio/nl/words/n7.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n8",
+    "text": "acht",
+    "en": "8",
+    "ru": "Восемь",
+    "ipa": "/ɑxt/",
+    "soundEn": "akht",
+    "soundRu": "ахт",
+    "context": "«Восемнадцать» пишется с двумя {{t|т}}: {{achttien|а́х-тин|восемнадцать}} ({{acht|ахт|восемь}} + {{tien|тин|десять}}).",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n8.nl.mp3",
+      "be": "audio/nl/words/n8.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n9",
+    "text": "negen",
+    "en": "9",
+    "ru": "Девять",
+    "ipa": "/ˈneː.ɣən/",
+    "soundEn": "NAY-khuhn",
+    "soundRu": "нээ́-хэн",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n9.nl.mp3",
+      "be": "audio/nl/words/n9.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n10",
+    "text": "tien",
+    "en": "10",
+    "ru": "Десять",
+    "ipa": "/tin/",
+    "soundEn": "teen",
+    "soundRu": "тин",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n10.nl.mp3",
+      "be": "audio/nl/words/n10.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n11",
+    "text": "elf",
+    "en": "11",
+    "ru": "Одиннадцать",
+    "ipa": "/ɛlf/",
+    "soundEn": "elf",
+    "soundRu": "элф",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n11.nl.mp3",
+      "be": "audio/nl/words/n11.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n12",
+    "text": "twaalf",
+    "en": "12",
+    "ru": "Двенадцать",
+    "ipa": "/tʋaːlf/",
+    "soundEn": "twaalf",
+    "soundRu": "тваалф",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n12.nl.mp3",
+      "be": "audio/nl/words/n12.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n13",
+    "text": "dertien",
+    "en": "13",
+    "ru": "Тринадцать",
+    "ipa": "/ˈdɛr.tin/",
+    "soundEn": "DER-teen",
+    "soundRu": "дэ́р-тин",
+    "context": "Не {{drie-|дри|три}}: {{dertien|дэ́р-тин|тринадцать}}, как и {{dertig|дэ́р-тэх|тридцать}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n13.nl.mp3",
+      "be": "audio/nl/words/n13.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n14",
+    "text": "veertien",
+    "en": "14",
+    "ru": "Четырнадцать",
+    "ipa": "/ˈveːr.tin/",
+    "soundEn": "VAYR-teen",
+    "soundRu": "вээ́р-тин",
+    "context": "{{vier|вир|четыре}} меняется на {{veer|вээр|«четыре» в числах}}: {{veertien|вээ́р-тин|четырнадцать}}, {{veertig|вээ́р-тэх|сорок}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n14.nl.mp3",
+      "be": "audio/nl/words/n14.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n15",
+    "text": "vijftien",
+    "en": "15",
+    "ru": "Пятнадцать",
+    "ipa": "/ˈvɛif.tin/",
+    "soundEn": "VEYF-teen",
+    "soundRu": "вэ́йф-тин",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n15.nl.mp3",
+      "be": "audio/nl/words/n15.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n16",
+    "text": "zestien",
+    "en": "16",
+    "ru": "Шестнадцать",
+    "ipa": "/ˈzɛs.tin/",
+    "soundEn": "ZES-teen",
+    "soundRu": "зэ́с-тин",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n16.nl.mp3",
+      "be": "audio/nl/words/n16.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n17",
+    "text": "zeventien",
+    "en": "17",
+    "ru": "Семнадцать",
+    "ipa": "/ˈzeː.vən.tin/",
+    "soundEn": "ZAY-vuhn-teen",
+    "soundRu": "зээ́-вэн-тин",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n17.nl.mp3",
+      "be": "audio/nl/words/n17.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n18",
+    "text": "achttien",
+    "en": "18",
+    "ru": "Восемнадцать",
+    "ipa": "/ˈɑx.tin/",
+    "soundEn": "AKH-teen",
+    "soundRu": "а́х-тин",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n18.nl.mp3",
+      "be": "audio/nl/words/n18.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n19",
+    "text": "negentien",
+    "en": "19",
+    "ru": "Девятнадцать",
+    "ipa": "/ˈneː.ɣən.tin/",
+    "soundEn": "NAY-khuhn-teen",
+    "soundRu": "нээ́-хэн-тин",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n19.nl.mp3",
+      "be": "audio/nl/words/n19.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n20",
+    "text": "twintig",
+    "en": "20",
+    "ru": "Двадцать",
+    "ipa": "/ˈtʋɪn.təx/",
+    "soundEn": "TWIN-tuhkh",
+    "soundRu": "тви́н-тэх",
+    "categories": [
+      "numbers-tens",
+      "numbers-0-20"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n20.nl.mp3",
+      "be": "audio/nl/words/n20.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n30",
+    "text": "dertig",
+    "en": "30",
+    "ru": "Тридцать",
+    "ipa": "/ˈdɛr.təx/",
+    "soundEn": "DER-tuhkh",
+    "soundRu": "дэ́р-тэх",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n30.nl.mp3",
+      "be": "audio/nl/words/n30.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n40",
+    "text": "veertig",
+    "en": "40",
+    "ru": "Сорок",
+    "ipa": "/ˈveːr.təx/",
+    "soundEn": "VAYR-tuhkh",
+    "soundRu": "вээ́р-тэх",
+    "context": "Не {{viertig|ви́р-тэх|так неправильно}}: {{vier|вир|четыре}} меняется на {{veer|вээр|«четыре» в числах}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n40.nl.mp3",
+      "be": "audio/nl/words/n40.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n50",
+    "text": "vijftig",
+    "en": "50",
+    "ru": "Пятьдесят",
+    "ipa": "/ˈvɛif.təx/",
+    "soundEn": "VEYF-tuhkh",
+    "soundRu": "вэ́йф-тэх",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n50.nl.mp3",
+      "be": "audio/nl/words/n50.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n60",
+    "text": "zestig",
+    "en": "60",
+    "ru": "Шестьдесят",
+    "ipa": "/ˈzɛs.təx/",
+    "soundEn": "ZES-tuhkh",
+    "soundRu": "зэ́с-тэх",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n60.nl.mp3",
+      "be": "audio/nl/words/n60.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n70",
+    "text": "zeventig",
+    "en": "70",
+    "ru": "Семьдесят",
+    "ipa": "/ˈzeː.vən.təx/",
+    "soundEn": "ZAY-vuhn-tuhkh",
+    "soundRu": "зээ́-вэн-тэх",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n70.nl.mp3",
+      "be": "audio/nl/words/n70.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n80",
+    "text": "tachtig",
+    "en": "80",
+    "ru": "Восемьдесят",
+    "ipa": "/ˈtɑx.təx/",
+    "soundEn": "TAKH-tuhkh",
+    "soundRu": "та́х-тэх",
+    "context": "Начинается с {{t|т}}: {{tachtig|та́х-тэх|восемьдесят}}, хотя «восемь» — {{acht|ахт|восемь}}.",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n80.nl.mp3",
+      "be": "audio/nl/words/n80.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n90",
+    "text": "negentig",
+    "en": "90",
+    "ru": "Девяносто",
+    "ipa": "/ˈneː.ɣən.təx/",
+    "soundEn": "NAY-khuhn-tuhkh",
+    "soundRu": "нээ́-хэн-тэх",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n90.nl.mp3",
+      "be": "audio/nl/words/n90.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n100",
+    "text": "honderd",
+    "en": "100",
+    "ru": "Сто",
+    "ipa": "/ˈɦɔn.dərt/",
+    "soundEn": "HON-duhrt",
+    "soundRu": "хо́н-дэрт",
+    "context": "Без «один»: просто {{honderd|хо́н-дэрт|сто}}. 200 — {{tweehonderd|твээ-хо́н-дэрт|двести}}, одним словом.",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n100.nl.mp3",
+      "be": "audio/nl/words/n100.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n200",
+    "text": "tweehonderd",
+    "en": "200",
+    "ru": "Двести",
+    "ipa": "/tʋeːˈɦɔn.dərt/",
+    "soundEn": "tway-HON-duhrt",
+    "soundRu": "твээ-хо́н-дэрт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n200.nl.mp3",
+      "be": "audio/nl/words/n200.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n300",
+    "text": "driehonderd",
+    "en": "300",
+    "ru": "Триста",
+    "ipa": "/driˈɦɔn.dərt/",
+    "soundEn": "dree-HON-duhrt",
+    "soundRu": "дри-хо́н-дэрт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n300.nl.mp3",
+      "be": "audio/nl/words/n300.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n400",
+    "text": "vierhonderd",
+    "en": "400",
+    "ru": "Четыреста",
+    "ipa": "/virˈɦɔn.dərt/",
+    "soundEn": "veer-HON-duhrt",
+    "soundRu": "вир-хо́н-дэрт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n400.nl.mp3",
+      "be": "audio/nl/words/n400.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n500",
+    "text": "vijfhonderd",
+    "en": "500",
+    "ru": "Пятьсот",
+    "ipa": "/vɛifˈɦɔn.dərt/",
+    "soundEn": "veyf-HON-duhrt",
+    "soundRu": "вэйф-хо́н-дэрт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n500.nl.mp3",
+      "be": "audio/nl/words/n500.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n600",
+    "text": "zeshonderd",
+    "en": "600",
+    "ru": "Шестьсот",
+    "ipa": "/zɛsˈɦɔn.dərt/",
+    "soundEn": "zes-HON-duhrt",
+    "soundRu": "зэс-хо́н-дэрт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n600.nl.mp3",
+      "be": "audio/nl/words/n600.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n700",
+    "text": "zevenhonderd",
+    "en": "700",
+    "ru": "Семьсот",
+    "ipa": "/ˈzeː.vənˈɦɔn.dərt/",
+    "soundEn": "ZAY-vuhn-HON-duhrt",
+    "soundRu": "зээ́-вэн-хо́н-дэрт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n700.nl.mp3",
+      "be": "audio/nl/words/n700.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n800",
+    "text": "achthonderd",
+    "en": "800",
+    "ru": "Восемьсот",
+    "ipa": "/ɑxtˈɦɔn.dərt/",
+    "soundEn": "akht-HON-duhrt",
+    "soundRu": "ахт-хо́н-дэрт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n800.nl.mp3",
+      "be": "audio/nl/words/n800.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n900",
+    "text": "negenhonderd",
+    "en": "900",
+    "ru": "Девятьсот",
+    "ipa": "/ˈneː.ɣənˈɦɔn.dərt/",
+    "soundEn": "NAY-khuhn-HON-duhrt",
+    "soundRu": "нээ́-хэн-хо́н-дэрт",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n900.nl.mp3",
+      "be": "audio/nl/words/n900.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n1000",
+    "text": "duizend",
+    "en": "1000",
+    "ru": "Тысяча",
+    "ipa": "/ˈdœy.zənt/",
+    "soundEn": "DÖY-zuhnt",
+    "soundRu": "дё́й-зэнт",
+    "context": "Без «один»: просто {{duizend|дё́й-зэнт|тысяча}}. После него пишут пробел: {{duizend vijf|дё́й-зэнт вэйф|тысяча пять}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n1000.nl.mp3",
+      "be": "audio/nl/words/n1000.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n2000",
+    "text": "tweeduizend",
+    "en": "2000",
+    "ru": "Две тысячи",
+    "ipa": "/tʋeːˈdœy.zənt/",
+    "soundEn": "tway-DÖY-zuhnt",
+    "soundRu": "твээ-дё́й-зэнт",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n2000.nl.mp3",
+      "be": "audio/nl/words/n2000.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n5000",
+    "text": "vijfduizend",
+    "en": "5000",
+    "ru": "Пять тысяч",
+    "ipa": "/vɛifˈdœy.zənt/",
+    "soundEn": "veyf-DÖY-zuhnt",
+    "soundRu": "вэйф-дё́й-зэнт",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n5000.nl.mp3",
+      "be": "audio/nl/words/n5000.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n10000",
+    "text": "tienduizend",
+    "en": "10000",
+    "ru": "Десять тысяч",
+    "ipa": "/tinˈdœy.zənt/",
+    "soundEn": "teen-DÖY-zuhnt",
+    "soundRu": "тин-дё́й-зэнт",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n10000.nl.mp3",
+      "be": "audio/nl/words/n10000.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "n100000",
+    "text": "honderdduizend",
+    "en": "100000",
+    "ru": "Сто тысяч",
+    "ipa": "/ˈɦɔn.dərtˈdœy.zənt/",
+    "soundEn": "HON-duhrt-DÖY-zuhnt",
+    "soundRu": "хо́н-дэрт-дё́й-зэнт",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/n100000.nl.mp3",
+      "be": "audio/nl/words/n100000.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "een-miljoen",
+    "text": "een miljoen",
+    "en": "1000000",
+    "ru": "Миллион",
+    "ipa": "/ən mɪl.ˈjun/",
+    "soundEn": "uhn mil-YOON",
+    "soundRu": "эн мил-ю́н",
+    "context": "Отдельным словом. Два миллиона — {{twee miljoen|твээ мил-ю́н|два миллиона}}, без окончания.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/een-miljoen.nl.mp3",
+      "be": "audio/nl/words/een-miljoen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "een-miljard",
+    "text": "een miljard",
+    "en": "1000000000",
+    "ru": "Миллиард",
+    "ipa": "/ən mɪl.ˈjɑrt/",
+    "soundEn": "uhn mil-YART",
+    "soundRu": "эн мил-я́рт",
+    "context": "Осторожно: {{een biljoen|эн бил-ю́н|триллион}} — это триллион, а не миллиард.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/een-miljard.nl.mp3",
+      "be": "audio/nl/words/een-miljard.be.mp3"
+    },
+    "verified": false
+  }
+]

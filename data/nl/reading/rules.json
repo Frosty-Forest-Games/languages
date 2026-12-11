@@ -1,0 +1,282 @@
+[
+  {
+    "id": "long-short",
+    "pattern": "aa · a",
+    "title": "Long and short vowels",
+    "ipa": "/aː/ · /ɑ/",
+    "soundEn": "aa · a",
+    "soundRu": "аа · а",
+    "rule": "Главное правило чтения. Двойная гласная — всегда долгая: {{maan|маан|луна}}. Одна гласная долгая, если слог на ней кончается (открытый слог): {{maken|маа́-кэ|делать}} — «маа́-кэ». Одна гласная перед согласной в том же слоге — краткая: {{man|ман|мужчина}}. Поэтому согласную удваивают, чтобы гласная осталась краткой: {{mannen|ма́-нэ|мужчины}}, а двойную гласную в открытом слоге пишут одной буквой: {{maan|маан|луна}} → {{manen|маа́-нэ|луны}}.",
+    "examples": [
+      {
+        "text": "man",
+        "ipa": "/mɑn/",
+        "soundRu": "ман",
+        "en": "man",
+        "ru": "мужчина",
+        "audio": {
+          "nl": "audio/nl/reading/man.nl.mp3",
+          "be": "audio/nl/reading/man.be.mp3"
+        }
+      },
+      {
+        "text": "maan",
+        "ipa": "/maːn/",
+        "soundRu": "маан",
+        "en": "moon",
+        "ru": "луна",
+        "audio": {
+          "nl": "audio/nl/reading/maan.nl.mp3",
+          "be": "audio/nl/reading/maan.be.mp3"
+        }
+      },
+      {
+        "text": "mannen",
+        "ipa": "/ˈmɑ.nə/",
+        "soundRu": "ма́-нэ",
+        "en": "men",
+        "ru": "мужчины",
+        "audio": {
+          "nl": "audio/nl/reading/mannen.nl.mp3",
+          "be": "audio/nl/reading/mannen.be.mp3"
+        }
+      },
+      {
+        "text": "maken",
+        "ipa": "/ˈmaː.kə/",
+        "soundRu": "маа́-кэ",
+        "en": "to make",
+        "ru": "делать",
+        "audio": {
+          "nl": "audio/nl/reading/maken.nl.mp3",
+          "be": "audio/nl/reading/maken.be.mp3"
+        }
+      },
+      {
+        "text": "bom",
+        "ipa": "/bɔm/",
+        "soundRu": "бом",
+        "en": "bomb",
+        "ru": "бомба",
+        "audio": {
+          "nl": "audio/nl/reading/bom.nl.mp3",
+          "be": "audio/nl/reading/bom.be.mp3"
+        }
+      },
+      {
+        "text": "bomen",
+        "ipa": "/ˈboː.mə/",
+        "soundRu": "боо́-мэ",
+        "en": "trees",
+        "ru": "деревья",
+        "audio": {
+          "nl": "audio/nl/reading/bomen.nl.mp3",
+          "be": "audio/nl/reading/bomen.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "final-en",
+    "pattern": "-en",
+    "title": "Final -en: the n is dropped",
+    "ipa": "/ə/",
+    "soundEn": "uh",
+    "soundRu": "э",
+    "rule": "В окончании {{-en|э}} в обычной речи «н» не слышно, остаётся короткое «э»: {{lopen|лоо́-пэ|идти}} — «лоо́-пэ». Так у глаголов и у множественного числа. На северо-востоке Нидерландов и в чётком чтении «н» звучит.",
+    "examples": [
+      {
+        "text": "lopen",
+        "ipa": "/ˈloː.pə/",
+        "soundRu": "лоо́-пэ",
+        "en": "to walk",
+        "ru": "идти пешком",
+        "audio": {
+          "nl": "audio/nl/reading/lopen.nl.mp3",
+          "be": "audio/nl/reading/lopen.be.mp3"
+        }
+      },
+      {
+        "text": "eten",
+        "ipa": "/ˈeː.tə/",
+        "soundRu": "ээ́-тэ",
+        "en": "to eat",
+        "ru": "есть",
+        "audio": {
+          "nl": "audio/nl/reading/eten.nl.mp3",
+          "be": "audio/nl/reading/eten.be.mp3"
+        }
+      },
+      {
+        "text": "boeken",
+        "ipa": "/ˈbu.kə/",
+        "soundRu": "бу́-кэ",
+        "en": "books",
+        "ru": "книги",
+        "audio": {
+          "nl": "audio/nl/reading/boeken.nl.mp3",
+          "be": "audio/nl/reading/boeken.be.mp3"
+        }
+      },
+      {
+        "text": "open",
+        "ipa": "/ˈoː.pə/",
+        "soundRu": "оо́-пэ",
+        "en": "open",
+        "ru": "открыто",
+        "audio": {
+          "nl": "audio/nl/reading/open-en.nl.mp3",
+          "be": "audio/nl/reading/open-en.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "diminutives",
+    "pattern": "-je · -tje · -pje · -etje",
+    "title": "Little words: -je, -tje, -pje, -etje",
+    "ipa": "/jə/ · /cə/ · /pjə/",
+    "soundEn": "yuh · tyuh · pyuh",
+    "soundRu": "е · тье · пье",
+    "rule": "Уменьшительное окончание очень частое: так говорят не только о маленьком, но и ласково или по привычке: {{een biertje|эн би́р-тье|пивко}}. Все такие слова среднего рода, с {{het|эт}}. Окончание зависит от конца слова: {{-je|е}} после большинства согласных, {{-tje|тье}} после гласной и {{l|л}}, {{n|н}}, {{r|р}}, {{w|в}}, {{-pje|пье}} после {{m|м}}, {{-etje|э-тье|уменьшительное окончание}} после краткой гласной с {{l|л}}, {{m|м}}, {{n|н}}, {{r|р}}, {{ng|нг}}. {{sje|шье}} читается «шье»: {{huisje|хё́й-шье|домик}}.",
+    "examples": [
+      {
+        "text": "huisje",
+        "ipa": "/ˈɦœy.ɕə/",
+        "soundRu": "хё́й-шье",
+        "en": "little house",
+        "ru": "домик",
+        "audio": {
+          "nl": "audio/nl/reading/huisje.nl.mp3",
+          "be": "audio/nl/reading/huisje.be.mp3"
+        }
+      },
+      {
+        "text": "biertje",
+        "ipa": "/ˈbir.cə/",
+        "soundRu": "би́р-тье",
+        "en": "a beer",
+        "ru": "пивко",
+        "audio": {
+          "nl": "audio/nl/reading/biertje.nl.mp3",
+          "be": "audio/nl/reading/biertje.be.mp3"
+        }
+      },
+      {
+        "text": "boompje",
+        "ipa": "/ˈboːm.pjə/",
+        "soundRu": "боо́м-пье",
+        "en": "little tree",
+        "ru": "деревце",
+        "audio": {
+          "nl": "audio/nl/reading/boompje.nl.mp3",
+          "be": "audio/nl/reading/boompje.be.mp3"
+        }
+      },
+      {
+        "text": "bloemetje",
+        "ipa": "/ˈblu.mə.cə/",
+        "soundRu": "блу́-мэ-тье",
+        "en": "little flower",
+        "ru": "цветочек",
+        "audio": {
+          "nl": "audio/nl/reading/bloemetje.nl.mp3",
+          "be": "audio/nl/reading/bloemetje.be.mp3"
+        }
+      },
+      {
+        "text": "kopje",
+        "ipa": "/ˈkɔp.jə/",
+        "soundRu": "ко́п-ье",
+        "en": "cup",
+        "ru": "чашка",
+        "audio": {
+          "nl": "audio/nl/reading/kopje.nl.mp3",
+          "be": "audio/nl/reading/kopje.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false,
+    "doubt": "Правило выбора окончания упрощено; есть исключения."
+  },
+  {
+    "id": "stress",
+    "pattern": "ˈ",
+    "title": "Stress",
+    "soundEn": "CAPS",
+    "soundRu": "´",
+    "rule": "Ударение обычно на первом слоге корня: {{vader|ваа́-дэр|отец}}. Приставки {{be-|бэ}}, {{ge-|хэ}}, {{ver-|вэр}} безударные, и в них {{e|э}} звучит коротко: {{betalen|бэ-таа́-лэ|платить}}. Заимствования часто с ударением в конце: {{station|ста-шо́н|вокзал}}. В чтении ударный слог помечен знаком ´ и большими буквами в английской записи.",
+    "examples": [
+      {
+        "text": "vader",
+        "ipa": "/ˈvaː.dər/",
+        "soundRu": "ваа́-дэр",
+        "en": "father",
+        "ru": "отец",
+        "audio": {
+          "nl": "audio/nl/reading/vader.nl.mp3",
+          "be": "audio/nl/reading/vader.be.mp3"
+        }
+      },
+      {
+        "text": "betalen",
+        "ipa": "/bə.ˈtaː.lə/",
+        "soundRu": "бэ-таа́-лэ",
+        "en": "to pay",
+        "ru": "платить",
+        "audio": {
+          "nl": "audio/nl/reading/betalen.nl.mp3",
+          "be": "audio/nl/reading/betalen.be.mp3"
+        }
+      },
+      {
+        "text": "gesloten",
+        "ipa": "/ɣə.ˈsloː.tə/",
+        "soundRu": "хэ-слоо́-тэ",
+        "en": "closed",
+        "ru": "закрыто",
+        "audio": {
+          "nl": "audio/nl/reading/gesloten.nl.mp3",
+          "be": "audio/nl/reading/gesloten.be.mp3"
+        }
+      },
+      {
+        "text": "vertrekken",
+        "ipa": "/vər.ˈtrɛ.kə/",
+        "soundRu": "вэр-трэ́-кэ",
+        "en": "to leave",
+        "ru": "уезжать",
+        "audio": {
+          "nl": "audio/nl/reading/vertrekken.nl.mp3",
+          "be": "audio/nl/reading/vertrekken.be.mp3"
+        }
+      },
+      {
+        "text": "station",
+        "ipa": "/sta.ˈʃɔn/",
+        "soundRu": "ста-шо́н",
+        "en": "station",
+        "ru": "вокзал",
+        "audio": {
+          "nl": "audio/nl/reading/station.nl.mp3",
+          "be": "audio/nl/reading/station.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  }
+]

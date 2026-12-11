@@ -1,0 +1,400 @@
+[
+  {
+    "id": "maandag",
+    "text": "maandag",
+    "en": "Monday",
+    "ru": "Понедельник",
+    "ipa": "/ˈmaːn.dɑx/",
+    "soundEn": "MAAN-dakh",
+    "soundRu": "маа́н-дах",
+    "context": "Дни недели пишут с маленькой буквы. «В понедельник» — {{op maandag|оп маа́н-дах|в понедельник}} или просто {{maandag|маа́н-дах|в понедельник}}.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/maandag.nl.mp3",
+      "be": "audio/nl/words/maandag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dinsdag",
+    "text": "dinsdag",
+    "en": "Tuesday",
+    "ru": "Вторник",
+    "ipa": "/ˈdɪnz.dɑx/",
+    "soundEn": "DINZ-dakh",
+    "soundRu": "ди́нз-дах",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/dinsdag.nl.mp3",
+      "be": "audio/nl/words/dinsdag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "woensdag",
+    "text": "woensdag",
+    "en": "Wednesday",
+    "ru": "Среда",
+    "ipa": "/ˈʋunz.dɑx/",
+    "soundEn": "WOONZ-dakh",
+    "soundRu": "ву́нз-дах",
+    "context": "Дословно «день Одина (Вотана)».",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/woensdag.nl.mp3",
+      "be": "audio/nl/words/woensdag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "donderdag",
+    "text": "donderdag",
+    "en": "Thursday",
+    "ru": "Четверг",
+    "ipa": "/ˈdɔn.dər.dɑx/",
+    "soundEn": "DON-duhr-dakh",
+    "soundRu": "до́н-дэр-дах",
+    "context": "Дословно «день грома» (бога Тора). Во многих городах в четверг магазины работают до вечера: {{koopavond|коо́п-аа-вонт|вечер покупок}}.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/donderdag.nl.mp3",
+      "be": "audio/nl/words/donderdag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vrijdag",
+    "text": "vrijdag",
+    "en": "Friday",
+    "ru": "Пятница",
+    "ipa": "/ˈvrɛi.dɑx/",
+    "soundEn": "VREY-dakh",
+    "soundRu": "врэ́й-дах",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/vrijdag.nl.mp3",
+      "be": "audio/nl/words/vrijdag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zaterdag",
+    "text": "zaterdag",
+    "en": "Saturday",
+    "ru": "Суббота",
+    "ipa": "/ˈzaː.tər.dɑx/",
+    "soundEn": "ZAA-tuhr-dakh",
+    "soundRu": "заа́-тэр-дах",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/zaterdag.nl.mp3",
+      "be": "audio/nl/words/zaterdag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zondag",
+    "text": "zondag",
+    "en": "Sunday",
+    "ru": "Воскресенье",
+    "ipa": "/ˈzɔn.dɑx/",
+    "soundEn": "ZON-dakh",
+    "soundRu": "зо́н-дах",
+    "context": "Дословно «день солнца».",
+    "categories": [
+      "time-days"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/zondag.nl.mp3",
+      "be": "audio/nl/words/zondag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "januari",
+    "text": "januari",
+    "en": "January",
+    "ru": "Январь",
+    "ipa": "/ˌjɑ.ny.ˈaː.ri/",
+    "soundEn": "ya-nü-AA-ree",
+    "soundRu": "я-ню-аа́-ри",
+    "context": "Месяцы пишут с маленькой буквы. «В январе» — {{in januari|ин я-ню-аа́-ри|в январе}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/januari.nl.mp3",
+      "be": "audio/nl/words/januari.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "februari",
+    "text": "februari",
+    "en": "February",
+    "ru": "Февраль",
+    "ipa": "/ˌfeː.bry.ˈaː.ri/",
+    "soundEn": "fay-brü-AA-ree",
+    "soundRu": "фээ-брю-аа́-ри",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/februari.nl.mp3",
+      "be": "audio/nl/words/februari.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "maart",
+    "text": "maart",
+    "en": "March",
+    "ru": "Март",
+    "ipa": "/maːrt/",
+    "soundEn": "maart",
+    "soundRu": "маарт",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/maart.nl.mp3",
+      "be": "audio/nl/words/maart.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "april",
+    "text": "april",
+    "en": "April",
+    "ru": "Апрель",
+    "ipa": "/a.ˈprɪl/",
+    "soundEn": "a-PRIL",
+    "soundRu": "а-при́л",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/april.nl.mp3",
+      "be": "audio/nl/words/april.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mei",
+    "text": "mei",
+    "en": "May",
+    "ru": "Май",
+    "ipa": "/mɛi/",
+    "soundEn": "mey",
+    "soundRu": "мэй",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/mei.nl.mp3",
+      "be": "audio/nl/words/mei.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "juni",
+    "text": "juni",
+    "en": "June",
+    "ru": "Июнь",
+    "ipa": "/ˈjy.ni/",
+    "soundEn": "YÜ-nee",
+    "soundRu": "ю́-ни",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/juni.nl.mp3",
+      "be": "audio/nl/words/juni.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "juli",
+    "text": "juli",
+    "en": "July",
+    "ru": "Июль",
+    "ipa": "/ˈjy.li/",
+    "soundEn": "YÜ-lee",
+    "soundRu": "ю́-ли",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/juli.nl.mp3",
+      "be": "audio/nl/words/juli.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "augustus",
+    "text": "augustus",
+    "en": "August",
+    "ru": "Август",
+    "ipa": "/ʌu.ˈɣʏs.tʏs/",
+    "soundEn": "ow-KHUS-tus",
+    "soundRu": "ау-хю́с-тюс",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/augustus.nl.mp3",
+      "be": "audio/nl/words/augustus.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "september",
+    "text": "september",
+    "en": "September",
+    "ru": "Сентябрь",
+    "ipa": "/sɛp.ˈtɛm.bər/",
+    "soundEn": "sep-TEM-buhr",
+    "soundRu": "сэп-тэ́м-бэр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/september.nl.mp3",
+      "be": "audio/nl/words/september.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "oktober",
+    "text": "oktober",
+    "en": "October",
+    "ru": "Октябрь",
+    "ipa": "/ɔk.ˈtoː.bər/",
+    "soundEn": "ok-TOH-buhr",
+    "soundRu": "ок-тоо́-бэр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/oktober.nl.mp3",
+      "be": "audio/nl/words/oktober.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "november",
+    "text": "november",
+    "en": "November",
+    "ru": "Ноябрь",
+    "ipa": "/no.ˈvɛm.bər/",
+    "soundEn": "no-VEM-buhr",
+    "soundRu": "но-вэ́м-бэр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/november.nl.mp3",
+      "be": "audio/nl/words/november.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "december",
+    "text": "december",
+    "en": "December",
+    "ru": "Декабрь",
+    "ipa": "/de.ˈsɛm.bər/",
+    "soundEn": "de-SEM-buhr",
+    "soundRu": "дэ-сэ́м-бэр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/december.nl.mp3",
+      "be": "audio/nl/words/december.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "lente",
+    "text": "de lente",
+    "en": "Spring",
+    "ru": "Весна",
+    "ipa": "/də ˈlɛn.tə/",
+    "soundEn": "duh LEN-tuh",
+    "soundRu": "дэ лэ́н-тэ",
+    "context": "«Весной» — {{in de lente|ин дэ лэ́н-тэ|весной}}. Ещё говорят {{het voorjaar|эт воо́р-яар|весна}}.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/lente.nl.mp3",
+      "be": "audio/nl/words/lente.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zomer",
+    "text": "de zomer",
+    "en": "Summer",
+    "ru": "Лето",
+    "ipa": "/də ˈzoː.mər/",
+    "soundEn": "duh ZOH-muhr",
+    "soundRu": "дэ зоо́-мэр",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/zomer.nl.mp3",
+      "be": "audio/nl/words/zomer.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "herfst",
+    "text": "de herfst",
+    "en": "Autumn",
+    "ru": "Осень",
+    "ipa": "/də ɦɛrfst/",
+    "soundEn": "duh herfst",
+    "soundRu": "дэ хэрфст",
+    "context": "Ещё говорят {{het najaar|эт наа́-яар|осень}}.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/herfst.nl.mp3",
+      "be": "audio/nl/words/herfst.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "winter",
+    "text": "de winter",
+    "en": "Winter",
+    "ru": "Зима",
+    "ipa": "/də ˈʋɪn.tər/",
+    "soundEn": "duh WIN-tuhr",
+    "soundRu": "дэ ви́н-тэр",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/winter.nl.mp3",
+      "be": "audio/nl/words/winter.be.mp3"
+    },
+    "verified": false
+  }
+]

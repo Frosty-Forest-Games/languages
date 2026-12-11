@@ -1,0 +1,519 @@
+[
+  {
+    "id": "eerste",
+    "text": "eerste",
+    "en": "1st",
+    "ru": "Первый",
+    "ipa": "/ˈeːr.stə/",
+    "soundEn": "AYR-stuh",
+    "soundRu": "ээ́р-стэ",
+    "context": "Цифрой пишут {{1e|ээ́р-стэ|первый}}. Окончание {{-ste|стэ}} — у 1, 8 и чисел от двадцати.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/eerste.nl.mp3",
+      "be": "audio/nl/words/eerste.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tweede",
+    "text": "tweede",
+    "en": "2nd",
+    "ru": "Второй",
+    "ipa": "/ˈtʋeː.də/",
+    "soundEn": "TWAY-duh",
+    "soundRu": "твээ́-дэ",
+    "context": "У остальных — {{-de|дэ}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/tweede.nl.mp3",
+      "be": "audio/nl/words/tweede.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "derde",
+    "text": "derde",
+    "en": "3rd",
+    "ru": "Третий",
+    "ipa": "/ˈdɛr.də/",
+    "soundEn": "DER-duh",
+    "soundRu": "дэ́р-дэ",
+    "context": "Неправильное: не {{driede|дри́-дэ|так неправильно}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/derde.nl.mp3",
+      "be": "audio/nl/words/derde.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vierde",
+    "text": "vierde",
+    "en": "4th",
+    "ru": "Четвёртый",
+    "ipa": "/ˈvir.də/",
+    "soundEn": "VEER-duh",
+    "soundRu": "ви́р-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/vierde.nl.mp3",
+      "be": "audio/nl/words/vierde.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vijfde",
+    "text": "vijfde",
+    "en": "5th",
+    "ru": "Пятый",
+    "ipa": "/ˈvɛif.də/",
+    "soundEn": "VEYF-duh",
+    "soundRu": "вэ́йф-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/vijfde.nl.mp3",
+      "be": "audio/nl/words/vijfde.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zesde",
+    "text": "zesde",
+    "en": "6th",
+    "ru": "Шестой",
+    "ipa": "/ˈzɛs.də/",
+    "soundEn": "ZES-duh",
+    "soundRu": "зэ́с-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/zesde.nl.mp3",
+      "be": "audio/nl/words/zesde.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "zevende",
+    "text": "zevende",
+    "en": "7th",
+    "ru": "Седьмой",
+    "ipa": "/ˈzeː.vən.də/",
+    "soundEn": "ZAY-vuhn-duh",
+    "soundRu": "зээ́-вэн-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/zevende.nl.mp3",
+      "be": "audio/nl/words/zevende.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "achtste",
+    "text": "achtste",
+    "en": "8th",
+    "ru": "Восьмой",
+    "ipa": "/ˈɑxt.stə/",
+    "soundEn": "AKHT-stuh",
+    "soundRu": "а́хт-стэ",
+    "context": "С {{-ste|стэ}}, как {{eerste|ээ́р-стэ|первый}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/achtste.nl.mp3",
+      "be": "audio/nl/words/achtste.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "negende",
+    "text": "negende",
+    "en": "9th",
+    "ru": "Девятый",
+    "ipa": "/ˈneː.ɣən.də/",
+    "soundEn": "NAY-khuhn-duh",
+    "soundRu": "нээ́-хэн-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/negende.nl.mp3",
+      "be": "audio/nl/words/negende.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tiende",
+    "text": "tiende",
+    "en": "10th",
+    "ru": "Десятый",
+    "ipa": "/ˈtin.də/",
+    "soundEn": "TEEN-duh",
+    "soundRu": "ти́н-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/tiende.nl.mp3",
+      "be": "audio/nl/words/tiende.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "twintigste",
+    "text": "twintigste",
+    "en": "20th",
+    "ru": "Двадцатый",
+    "ipa": "/ˈtʋɪn.təx.stə/",
+    "soundEn": "TWIN-tuhkh-stuh",
+    "soundRu": "тви́н-тэх-стэ",
+    "context": "С двадцати окончание {{-ste|стэ}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/twintigste.nl.mp3",
+      "be": "audio/nl/words/twintigste.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "honderdste",
+    "text": "honderdste",
+    "en": "100th",
+    "ru": "Сотый",
+    "ipa": "/ˈɦɔn.dərt.stə/",
+    "soundEn": "HON-duhrt-stuh",
+    "soundRu": "хо́н-дэрт-стэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/honderdste.nl.mp3",
+      "be": "audio/nl/words/honderdste.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "laatste",
+    "text": "laatste",
+    "en": "Last",
+    "ru": "Последний",
+    "ipa": "/ˈlaːt.stə/",
+    "soundEn": "LAAT-stuh",
+    "soundRu": "лаа́т-стэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/laatste.nl.mp3",
+      "be": "audio/nl/words/laatste.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rule-units-first",
+    "pattern": "21 = 1 + 20",
+    "title": "Units before tens: eenentwintig",
+    "rule": "Как в немецком, единицы называют раньше десятков, через {{en|эн|и}}: {{eenentwintig|ээн-эн-тви́н-тэх|двадцать один}} — дословно «один-и-двадцать». После {{twee|твээ|два}} и {{drie|дри|три}} над {{e|э}} ставят точки, чтобы гласные не слились: {{tweeëntwintig|твээ-эн-тви́н-тэх|двадцать два}}. Записывая на слух, пишите сначала вторую цифру.",
+    "examples": [
+      {
+        "text": "eenentwintig",
+        "ipa": "/eːnənˈtʋɪn.təx/",
+        "soundRu": "ээн-эн-тви́н-тэх",
+        "en": "21",
+        "ru": "двадцать один",
+        "audio": {
+          "nl": "audio/nl/words/eenentwintig.nl.mp3",
+          "be": "audio/nl/words/eenentwintig.be.mp3"
+        }
+      },
+      {
+        "text": "tweeëntwintig",
+        "ipa": "/tʋeːənˈtʋɪn.təx/",
+        "soundRu": "твээ-эн-тви́н-тэх",
+        "en": "22",
+        "ru": "двадцать два",
+        "audio": {
+          "nl": "audio/nl/words/tweeentwintig.nl.mp3",
+          "be": "audio/nl/words/tweeentwintig.be.mp3"
+        }
+      },
+      {
+        "text": "vijfendertig",
+        "ipa": "/vɛifənˈdɛr.təx/",
+        "soundRu": "вэйф-эн-дэ́р-тэх",
+        "en": "35",
+        "ru": "тридцать пять",
+        "audio": {
+          "nl": "audio/nl/words/vijfendertig.nl.mp3",
+          "be": "audio/nl/words/vijfendertig.be.mp3"
+        }
+      },
+      {
+        "text": "achtennegentig",
+        "ipa": "/ɑxtənˈneː.ɣən.təx/",
+        "soundRu": "ахт-эн-нээ́-хэн-тэх",
+        "en": "98",
+        "ru": "девяносто восемь",
+        "audio": {
+          "nl": "audio/nl/words/achtennegentig.nl.mp3",
+          "be": "audio/nl/words/achtennegentig.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-tien-tig",
+    "title": "-tien and -tig",
+    "rule": "13–19 кончаются на {{-tien|тин|-надцать}}, десятки — на {{-tig|тэх|-дцать}}. Запомните три особых: {{dertien|дэ́р-тин|тринадцать}} / {{dertig|дэ́р-тэх|тридцать}} (не {{drie-|дри|три}}), {{veertien|вээ́р-тин|четырнадцать}} / {{veertig|вээ́р-тэх|сорок}} (не {{vier-|вир|четыре}}) и {{tachtig|та́х-тэх|восемьдесят}} (с {{t|т}} впереди).",
+    "examples": [
+      {
+        "text": "dertien",
+        "ipa": "/ˈdɛr.tin/",
+        "soundRu": "дэ́р-тин",
+        "en": "13",
+        "ru": "тринадцать",
+        "audio": {
+          "nl": "audio/nl/words/dertien-rule.nl.mp3",
+          "be": "audio/nl/words/dertien-rule.be.mp3"
+        }
+      },
+      {
+        "text": "dertig",
+        "ipa": "/ˈdɛr.təx/",
+        "soundRu": "дэ́р-тэх",
+        "en": "30",
+        "ru": "тридцать",
+        "audio": {
+          "nl": "audio/nl/words/dertig-rule.nl.mp3",
+          "be": "audio/nl/words/dertig-rule.be.mp3"
+        }
+      },
+      {
+        "text": "veertien",
+        "ipa": "/ˈveːr.tin/",
+        "soundRu": "вээ́р-тин",
+        "en": "14",
+        "ru": "четырнадцать",
+        "audio": {
+          "nl": "audio/nl/words/veertien-rule.nl.mp3",
+          "be": "audio/nl/words/veertien-rule.be.mp3"
+        }
+      },
+      {
+        "text": "veertig",
+        "ipa": "/ˈveːr.təx/",
+        "soundRu": "вээ́р-тэх",
+        "en": "40",
+        "ru": "сорок",
+        "audio": {
+          "nl": "audio/nl/words/veertig-rule.nl.mp3",
+          "be": "audio/nl/words/veertig-rule.be.mp3"
+        }
+      },
+      {
+        "text": "tachtig",
+        "ipa": "/ˈtɑx.təx/",
+        "soundRu": "та́х-тэх",
+        "en": "80",
+        "ru": "восемьдесят",
+        "audio": {
+          "nl": "audio/nl/words/tachtig-rule.nl.mp3",
+          "be": "audio/nl/words/tachtig-rule.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-one-word",
+    "title": "One word up to a thousand, then a space",
+    "rule": "Число до тысячи пишется одним словом: {{driehonderdvierenvijftig|дри-хо́н-дэрт-вир-эн-вэ́йф-тэх|триста пятьдесят четыре}}. После {{duizend|дё́й-зэнт|тысяча}} ставят пробел: {{tweeduizend vijfentwintig|твээ-дё́й-зэнт вэйф-эн-тви́н-тэх|две тысячи двадцать пять}}. Числа от 1100 до 1999 часто называют сотнями: {{twaalfhonderd|тваалф-хо́н-дэрт|тысяча двести (двенадцать сотен)}}.",
+    "examples": [
+      {
+        "text": "driehonderdvierenvijftig",
+        "ipa": "/driˈɦɔn.dərtvirənˈvɛif.təx/",
+        "soundRu": "дри-хо́н-дэрт-вир-эн-вэ́йф-тэх",
+        "en": "354",
+        "ru": "триста пятьдесят четыре",
+        "audio": {
+          "nl": "audio/nl/words/driehonderdvierenvijftig.nl.mp3",
+          "be": "audio/nl/words/driehonderdvierenvijftig.be.mp3"
+        }
+      },
+      {
+        "text": "duizend tweehonderd",
+        "ipa": "/ˈdœy.zənt tʋeːˈɦɔn.dərt/",
+        "soundRu": "дё́й-зэнт твээ-хо́н-дэрт",
+        "en": "1200",
+        "ru": "тысяча двести",
+        "audio": {
+          "nl": "audio/nl/words/duizend-tweehonderd.nl.mp3",
+          "be": "audio/nl/words/duizend-tweehonderd.be.mp3"
+        }
+      },
+      {
+        "text": "tweeduizend vijfentwintig",
+        "ipa": "/tʋeːˈdœy.zənt vɛifənˈtʋɪn.təx/",
+        "soundRu": "твээ-дё́й-зэнт вэйф-эн-тви́н-тэх",
+        "en": "2025",
+        "ru": "две тысячи двадцать пять",
+        "audio": {
+          "nl": "audio/nl/words/tweeduizend-vijfentwintig.nl.mp3",
+          "be": "audio/nl/words/tweeduizend-vijfentwintig.be.mp3"
+        }
+      },
+      {
+        "text": "honderdeen",
+        "ipa": "/ˈɦɔn.dərteːn/",
+        "soundRu": "хо́н-дэрт-ээн",
+        "en": "101",
+        "ru": "сто один",
+        "audio": {
+          "nl": "audio/nl/words/honderdeen.nl.mp3",
+          "be": "audio/nl/words/honderdeen.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Пробел после {{duizend|дё́й-зэнт|тысяча}} — правило Нидерландского языкового союза; в жизни пишут и слитно. Как часто 1100–1999 называют сотнями в обычных числах (не в годах), проверить."
+  },
+  {
+    "id": "rule-een",
+    "pattern": "een · één",
+    "title": "een or één?",
+    "rule": "{{een|эн|какой-то}} без ударений — артикль, звучит коротко: «эн». {{één|ээн|один}} — число «один», звучит долго: «ээн». На письме ударения ставят, только если иначе не понять. {{een koffie|эн ко́-фи|кофе}} — просто «кофе», {{één koffie|ээн ко́-фи|одна чашка кофе}} — именно одну чашку.",
+    "examples": [
+      {
+        "text": "een koffie",
+        "ipa": "/ən ˈkɔ.fi/",
+        "soundRu": "эн ко́-фи",
+        "en": "a coffee",
+        "ru": "кофе",
+        "audio": {
+          "nl": "audio/nl/words/een-koffie.nl.mp3",
+          "be": "audio/nl/words/een-koffie.be.mp3"
+        }
+      },
+      {
+        "text": "één koffie",
+        "ipa": "/ˈeːn ˈkɔ.fi/",
+        "soundRu": "ээн ко́-фи",
+        "en": "one coffee",
+        "ru": "одна чашка кофе",
+        "audio": {
+          "nl": "audio/nl/words/een-koffie-one.nl.mp3",
+          "be": "audio/nl/words/een-koffie-one.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-prices",
+    "pattern": "€",
+    "title": "Prices: euro and cent",
+    "rule": "Цену читают так: {{twee euro vijftig|твээ ё́-ро вэ́йф-тэх|два евро пятьдесят}} (€ 2,50), без слова {{cent|сэнт|цент}} в конце. Меньше евро — {{vijftig cent|вэ́йф-тэх сэнт|пятьдесят центов}}. {{euro|ё́-ро|евро}} и {{cent|сэнт|цент}} после числа не меняются. Знак евро пишут перед суммой, копейки отделяют запятой, тысячи — точкой: € 1.250,00. В Нидерландах цены часто округляют до 5 центов при оплате наличными.",
+    "examples": [
+      {
+        "text": "twee euro vijftig",
+        "ipa": "/tʋeː ˈøː.ro ˈvɛif.təx/",
+        "soundRu": "твээ ё́-ро вэ́йф-тэх",
+        "en": "€ 2,50",
+        "ru": "два евро пятьдесят",
+        "audio": {
+          "nl": "audio/nl/words/twee-euro-vijftig.nl.mp3",
+          "be": "audio/nl/words/twee-euro-vijftig.be.mp3"
+        }
+      },
+      {
+        "text": "één euro",
+        "ipa": "/eːn ˈøː.ro/",
+        "soundRu": "ээн ё́-ро",
+        "en": "€ 1,00",
+        "ru": "один евро",
+        "audio": {
+          "nl": "audio/nl/words/een-euro.nl.mp3",
+          "be": "audio/nl/words/een-euro.be.mp3"
+        }
+      },
+      {
+        "text": "vijftig cent",
+        "ipa": "/ˈvɛif.təx ˈsɛnt/",
+        "soundRu": "вэ́йф-тэх сэнт",
+        "en": "€ 0,50",
+        "ru": "пятьдесят центов",
+        "audio": {
+          "nl": "audio/nl/words/vijftig-cent.nl.mp3",
+          "be": "audio/nl/words/vijftig-cent.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-years",
+    "title": "Years before 2000: in hundreds",
+    "rule": "Годы до 2000 называют сотнями: {{negentienhonderdnegenentachtig|нээ́-хэн-тин-хо́н-дэрт-нээ́-хэн-эн-та́х-тэх|1989}} — «девятнадцать сотен восемьдесят девять». С 2000 года — как обычное число: {{tweeduizend zesentwintig|твээ-дё́й-зэнт зэс-эн-тви́н-тэх|2026}}. «В 1989 году» — {{in 1989|ин нээ́-хэн-тин-хо́н-дэрт-нээ́-хэн-эн-та́х-тэх|в 1989 году}}.",
+    "examples": [
+      {
+        "text": "negentienhonderdnegenentachtig",
+        "ipa": "/ˈneː.ɣən.tin.ˈɦɔn.dərt.ˈneː.ɣən.ən.ˈtɑx.təx/",
+        "soundRu": "нээ́-хэн-тин-хо́н-дэрт-нээ́-хэн-эн-та́х-тэх",
+        "en": "the year 1989",
+        "ru": "1989 год",
+        "audio": {
+          "nl": "audio/nl/words/negentienhonderdnegenentachtig.nl.mp3",
+          "be": "audio/nl/words/negentienhonderdnegenentachtig.be.mp3"
+        }
+      },
+      {
+        "text": "tweeduizend zesentwintig",
+        "ipa": "/tʋeː.ˈdœy.zənt zɛs.ən.ˈtʋɪn.təx/",
+        "soundRu": "твээ-дё́й-зэнт зэс-эн-тви́н-тэх",
+        "en": "the year 2026",
+        "ru": "2026 год",
+        "audio": {
+          "nl": "audio/nl/words/tweeduizend-zesentwintig-year.nl.mp3",
+          "be": "audio/nl/words/tweeduizend-zesentwintig-year.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules",
+      "time-dates"
+    ],
+    "verified": false
+  }
+]

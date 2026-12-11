@@ -1,0 +1,259 @@
+{
+  "system": "dutch",
+  "units": [
+    {
+      "text": "nul",
+      "ipa": "nʏl",
+      "soundEn": "nul",
+      "soundRu": "нюл",
+      "ru": "ноль"
+    },
+    {
+      "text": "één",
+      "ipa": "eːn",
+      "soundEn": "ayn",
+      "soundRu": "ээн",
+      "ru": "один"
+    },
+    {
+      "text": "twee",
+      "ipa": "tʋeː",
+      "soundEn": "tway",
+      "soundRu": "твээ",
+      "ru": "два"
+    },
+    {
+      "text": "drie",
+      "ipa": "dri",
+      "soundEn": "dree",
+      "soundRu": "дри",
+      "ru": "три"
+    },
+    {
+      "text": "vier",
+      "ipa": "vir",
+      "soundEn": "veer",
+      "soundRu": "вир",
+      "ru": "четыре"
+    },
+    {
+      "text": "vijf",
+      "ipa": "vɛif",
+      "soundEn": "veyf",
+      "soundRu": "вэйф",
+      "ru": "пять"
+    },
+    {
+      "text": "zes",
+      "ipa": "zɛs",
+      "soundEn": "zes",
+      "soundRu": "зэс",
+      "ru": "шесть"
+    },
+    {
+      "text": "zeven",
+      "ipa": "ˈzeː.vən",
+      "soundEn": "ZAY-vuhn",
+      "soundRu": "зээ́-вэн",
+      "ru": "семь"
+    },
+    {
+      "text": "acht",
+      "ipa": "ɑxt",
+      "soundEn": "akht",
+      "soundRu": "ахт",
+      "ru": "восемь"
+    },
+    {
+      "text": "negen",
+      "ipa": "ˈneː.ɣən",
+      "soundEn": "NAY-khuhn",
+      "soundRu": "нээ́-хэн",
+      "ru": "девять"
+    },
+    {
+      "text": "tien",
+      "ipa": "tin",
+      "soundEn": "teen",
+      "soundRu": "тин",
+      "ru": "десять"
+    },
+    {
+      "text": "elf",
+      "ipa": "ɛlf",
+      "soundEn": "elf",
+      "soundRu": "элф",
+      "ru": "одиннадцать"
+    },
+    {
+      "text": "twaalf",
+      "ipa": "tʋaːlf",
+      "soundEn": "twaalf",
+      "soundRu": "тваалф",
+      "ru": "двенадцать"
+    },
+    {
+      "text": "dertien",
+      "ipa": "ˈdɛr.tin",
+      "soundEn": "DER-teen",
+      "soundRu": "дэ́р-тин",
+      "ru": "тринадцать"
+    },
+    {
+      "text": "veertien",
+      "ipa": "ˈveːr.tin",
+      "soundEn": "VAYR-teen",
+      "soundRu": "вээ́р-тин",
+      "ru": "четырнадцать"
+    },
+    {
+      "text": "vijftien",
+      "ipa": "ˈvɛif.tin",
+      "soundEn": "VEYF-teen",
+      "soundRu": "вэ́йф-тин",
+      "ru": "пятнадцать"
+    },
+    {
+      "text": "zestien",
+      "ipa": "ˈzɛs.tin",
+      "soundEn": "ZES-teen",
+      "soundRu": "зэ́с-тин",
+      "ru": "шестнадцать"
+    },
+    {
+      "text": "zeventien",
+      "ipa": "ˈzeː.vən.tin",
+      "soundEn": "ZAY-vuhn-teen",
+      "soundRu": "зээ́-вэн-тин",
+      "ru": "семнадцать"
+    },
+    {
+      "text": "achttien",
+      "ipa": "ˈɑx.tin",
+      "soundEn": "AKH-teen",
+      "soundRu": "а́х-тин",
+      "ru": "восемнадцать"
+    },
+    {
+      "text": "negentien",
+      "ipa": "ˈneː.ɣən.tin",
+      "soundEn": "NAY-khuhn-teen",
+      "soundRu": "нээ́-хэн-тин",
+      "ru": "девятнадцать"
+    }
+  ],
+  "one": {
+    "text": "een",
+    "ipa": "eːn",
+    "soundEn": "ayn",
+    "soundRu": "ээн",
+    "ru": "один (внутри числа)"
+  },
+  "tens": {
+    "20": {
+      "text": "twintig",
+      "ipa": "ˈtʋɪn.təx",
+      "soundEn": "TWIN-tuhkh",
+      "soundRu": "тви́н-тэх",
+      "ru": "двадцать"
+    },
+    "30": {
+      "text": "dertig",
+      "ipa": "ˈdɛr.təx",
+      "soundEn": "DER-tuhkh",
+      "soundRu": "дэ́р-тэх",
+      "ru": "тридцать"
+    },
+    "40": {
+      "text": "veertig",
+      "ipa": "ˈveːr.təx",
+      "soundEn": "VAYR-tuhkh",
+      "soundRu": "вээ́р-тэх",
+      "ru": "сорок"
+    },
+    "50": {
+      "text": "vijftig",
+      "ipa": "ˈvɛif.təx",
+      "soundEn": "VEYF-tuhkh",
+      "soundRu": "вэ́йф-тэх",
+      "ru": "пятьдесят"
+    },
+    "60": {
+      "text": "zestig",
+      "ipa": "ˈzɛs.təx",
+      "soundEn": "ZES-tuhkh",
+      "soundRu": "зэ́с-тэх",
+      "ru": "шестьдесят"
+    },
+    "70": {
+      "text": "zeventig",
+      "ipa": "ˈzeː.vən.təx",
+      "soundEn": "ZAY-vuhn-tuhkh",
+      "soundRu": "зээ́-вэн-тэх",
+      "ru": "семьдесят"
+    },
+    "80": {
+      "text": "tachtig",
+      "ipa": "ˈtɑx.təx",
+      "soundEn": "TAKH-tuhkh",
+      "soundRu": "та́х-тэх",
+      "ru": "восемьдесят"
+    },
+    "90": {
+      "text": "negentig",
+      "ipa": "ˈneː.ɣən.təx",
+      "soundEn": "NAY-khuhn-tuhkh",
+      "soundRu": "нээ́-хэн-тэх",
+      "ru": "девяносто"
+    }
+  },
+  "and": {
+    "text": "en",
+    "ipa": "ən",
+    "soundEn": "uhn",
+    "soundRu": "эн",
+    "ru": "и"
+  },
+  "andAfterE": {
+    "text": "ën",
+    "ipa": "ən",
+    "soundEn": "uhn",
+    "soundRu": "эн",
+    "ru": "и (после e)"
+  },
+  "hundred": {
+    "text": "honderd",
+    "ipa": "ˈɦɔn.dərt",
+    "soundEn": "HON-duhrt",
+    "soundRu": "хо́н-дэрт",
+    "ru": "сто"
+  },
+  "thousand": {
+    "text": "duizend",
+    "ipa": "ˈdœy.zənt",
+    "soundEn": "DÖY-zuhnt",
+    "soundRu": "дё́й-зэнт",
+    "ru": "тысяча"
+  },
+  "money": {
+    "sign": "€",
+    "signBefore": true,
+    "decimal": ",",
+    "major": {
+      "text": "euro",
+      "ipa": "ˈøː.ro",
+      "soundEn": "Ö-ro",
+      "soundRu": "ё́-ро",
+      "ru": "евро",
+      "en": "euro"
+    },
+    "minor": {
+      "text": "cent",
+      "ipa": "sɛnt",
+      "soundEn": "sent",
+      "soundRu": "сэнт",
+      "ru": "цент",
+      "en": "cent"
+    }
+  }
+}

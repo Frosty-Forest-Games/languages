@@ -1,0 +1,818 @@
+[
+  {
+    "id": "hallo",
+    "text": "hallo",
+    "en": "Hello",
+    "ru": "Привет / Здравствуйте",
+    "ipa": "/ˈɦɑ.loː/",
+    "soundEn": "HA-loh",
+    "soundRu": "ха́-лоо",
+    "context": "Годится почти везде: друзьям, в магазине, по телефону.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 1
+    },
+    "audio": {
+      "nl": "audio/nl/words/hallo.nl.mp3",
+      "be": "audio/nl/words/hallo.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hoi",
+    "text": "hoi",
+    "en": "Hi",
+    "ru": "Привет",
+    "ipa": "/ɦɔi/",
+    "soundEn": "hoy",
+    "soundRu": "хой",
+    "context": "Неформально, между знакомыми и молодыми. Отвечают тоже {{hoi|хой|привет}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 2
+    },
+    "audio": {
+      "nl": "audio/nl/words/hoi.nl.mp3",
+      "be": "audio/nl/words/hoi.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "goedemorgen",
+    "text": "goedemorgen",
+    "en": "Good morning",
+    "ru": "Доброе утро",
+    "ipa": "/ˌɣu.də.ˈmɔr.ɣə/",
+    "soundEn": "khoo-duh-MOR-khuh",
+    "soundRu": "ху-дэ-мо́р-хэ",
+    "breakdown": [
+      {
+        "text": "goede",
+        "soundRu": "ху́-дэ",
+        "en": "good",
+        "ru": "доброе"
+      },
+      {
+        "text": "de morgen",
+        "soundRu": "дэ мо́р-хэ",
+        "en": "morning",
+        "ru": "утро"
+      }
+    ],
+    "context": "Примерно до 12 часов. Конечное {{-en|э}} почти не слышно. В разговоре часто {{goeiemorgen|ху-е-мо́р-хэ|доброе утро}}, а коротко — {{morgen!|мо́р-хэ|утро!}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "audio": {
+      "nl": "audio/nl/words/goedemorgen.nl.mp3",
+      "be": "audio/nl/words/goedemorgen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "goedemiddag",
+    "text": "goedemiddag",
+    "en": "Good afternoon",
+    "ru": "Добрый день",
+    "ipa": "/ˌɣu.də.ˈmɪ.dɑx/",
+    "soundEn": "khoo-duh-MI-dakh",
+    "soundRu": "ху-дэ-ми́-дах",
+    "breakdown": [
+      {
+        "text": "goede",
+        "soundRu": "ху́-дэ",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "de middag",
+        "soundRu": "дэ ми́-дах",
+        "en": "afternoon",
+        "ru": "день, полдень"
+      }
+    ],
+    "context": "Примерно с 12 до 18 часов.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "audio": {
+      "nl": "audio/nl/words/goedemiddag.nl.mp3",
+      "be": "audio/nl/words/goedemiddag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "goedenavond",
+    "text": "goedenavond",
+    "en": "Good evening",
+    "ru": "Добрый вечер",
+    "ipa": "/ˌɣu.də.ˈnaː.vɔnt/",
+    "soundEn": "khoo-duh-NAA-vont",
+    "soundRu": "ху-дэ-наа́-вонт",
+    "breakdown": [
+      {
+        "text": "goeden",
+        "soundRu": "ху́-дэ",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "de avond",
+        "soundRu": "дэ аа́-вонт",
+        "en": "evening",
+        "ru": "вечер"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "audio": {
+      "nl": "audio/nl/words/goedenavond.nl.mp3",
+      "be": "audio/nl/words/goedenavond.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "goedendag",
+    "text": "goedendag",
+    "en": "Good day / Hello",
+    "ru": "Добрый день / Здравствуйте",
+    "ipa": "/ˌɣu.də.ˈdɑx/",
+    "soundEn": "khoo-duh-DAKH",
+    "soundRu": "ху-дэ-да́х",
+    "breakdown": [
+      {
+        "text": "goeden",
+        "soundRu": "ху́-дэ",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "de dag",
+        "soundRu": "дэ дах",
+        "en": "day",
+        "ru": "день"
+      }
+    ],
+    "context": "В Нидерландах звучит официально и немного старомодно.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "variants": {
+      "be": {
+        "text": "goeiendag",
+        "ipa": "/ˌɣu.jən.ˈdɑx/",
+        "soundEn": "khoo-yuhn-DAKH",
+        "soundRu": "ху-ен-да́х",
+        "breakdown": [
+          {
+            "text": "goeien",
+            "soundRu": "ху́-ен",
+            "en": "good",
+            "ru": "добрый"
+          },
+          {
+            "text": "de dag",
+            "soundRu": "дэ дах",
+            "en": "day",
+            "ru": "день"
+          }
+        ],
+        "notes": "Во Фландрии — самое обычное вежливое «здравствуйте» в магазине и в кафе. Им же и прощаются."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/words/goedendag.nl.mp3",
+      "be": "audio/nl/words/goedendag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dag",
+    "text": "dag",
+    "en": "Hi / Bye",
+    "ru": "Здравствуйте / До свидания",
+    "ipa": "/dɑx/",
+    "soundEn": "dakh",
+    "soundRu": "дах",
+    "context": "Короткое слово и для встречи, и для прощания. Продавцу на выходе говорят {{dag!|дах|до свидания!}} или {{dag hoor!|дах хоор|до свидания!}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 7
+    },
+    "audio": {
+      "nl": "audio/nl/words/dag.nl.mp3",
+      "be": "audio/nl/words/dag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "doei",
+    "text": "doei",
+    "en": "Bye",
+    "ru": "Пока",
+    "ipa": "/dui/",
+    "soundEn": "dooy",
+    "soundRu": "дуй",
+    "context": "Неформальное «пока» в Нидерландах. Часто удваивают: {{doei doei!|дуй дуй|пока-пока!}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 8
+    },
+    "variants": {
+      "be": {
+        "notes": "Во Фландрии {{doei|дуй|пока}} говорят мало: прощаются {{dag|дах|пока}} или {{salut|са-лю́|пока}}."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/words/doei.nl.mp3",
+      "be": "audio/nl/words/doei.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tot-ziens",
+    "text": "tot ziens",
+    "en": "Goodbye",
+    "ru": "До свидания",
+    "ipa": "/tɔt ˈsins/",
+    "soundEn": "tot seens",
+    "soundRu": "тот синс",
+    "breakdown": [
+      {
+        "text": "tot",
+        "soundRu": "тот",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "ziens",
+        "soundRu": "зинс",
+        "en": "seeing",
+        "ru": "встречи"
+      }
+    ],
+    "context": "Вежливое прощание. {{z|з}} после {{t|т}} звучит как «с». Скоро увидимся — {{tot straks|тот стракс|до скорого}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 9
+    },
+    "audio": {
+      "nl": "audio/nl/words/tot-ziens.nl.mp3",
+      "be": "audio/nl/words/tot-ziens.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dank-u-wel",
+    "text": "dank u wel",
+    "en": "Thank you",
+    "ru": "Спасибо (на «вы»)",
+    "ipa": "/ˌdɑŋk y ˈʋɛl/",
+    "soundEn": "dank ü wel",
+    "soundRu": "данк ю вэл",
+    "breakdown": [
+      {
+        "text": "dank",
+        "soundRu": "данк",
+        "en": "thanks",
+        "ru": "спасибо"
+      },
+      {
+        "text": "u",
+        "soundRu": "ю",
+        "en": "you (polite)",
+        "ru": "вам"
+      },
+      {
+        "text": "wel",
+        "soundRu": "вэл",
+        "en": "well, indeed",
+        "ru": "хорошо, очень"
+      }
+    ],
+    "context": "Вежливое «спасибо» незнакомым, продавцу, официанту.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "variants": {
+      "be": {
+        "notes": "Во Фландрии очень часто говорят {{merci|мэр-си́|спасибо}}, из французского."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/words/dank-u-wel.nl.mp3",
+      "be": "audio/nl/words/dank-u-wel.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dank-je-wel",
+    "text": "dank je wel",
+    "en": "Thanks",
+    "ru": "Спасибо (на «ты»)",
+    "ipa": "/ˌdɑŋk jə ˈʋɛl/",
+    "soundEn": "dank yuh wel",
+    "soundRu": "данк е вэл",
+    "breakdown": [
+      {
+        "text": "dank",
+        "soundRu": "данк",
+        "en": "thanks",
+        "ru": "спасибо"
+      },
+      {
+        "text": "je",
+        "soundRu": "е",
+        "en": "you",
+        "ru": "тебе"
+      },
+      {
+        "text": "wel",
+        "soundRu": "вэл",
+        "en": "well, indeed",
+        "ru": "хорошо, очень"
+      }
+    ],
+    "context": "На «ты»: друзьям, коллегам. В Нидерландах так говорят и в магазине.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "audio": {
+      "nl": "audio/nl/words/dank-je-wel.nl.mp3",
+      "be": "audio/nl/words/dank-je-wel.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bedankt",
+    "text": "bedankt",
+    "en": "Thanks",
+    "ru": "Спасибо",
+    "ipa": "/bə.ˈdɑŋkt/",
+    "soundEn": "buh-DANKT",
+    "soundRu": "бэ-да́нкт",
+    "context": "Годится и на «ты», и на «вы». Ещё — {{hartelijk bedankt|ха́р-тэ-лэк бэ-да́нкт|большое спасибо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "audio": {
+      "nl": "audio/nl/words/bedankt.nl.mp3",
+      "be": "audio/nl/words/bedankt.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "alstublieft",
+    "text": "alstublieft",
+    "en": "Please / Here you are",
+    "ru": "Пожалуйста (на «вы»)",
+    "ipa": "/ˌɑls.ty.ˈblift/",
+    "soundEn": "als-tü-BLEEFT",
+    "soundRu": "алс-тю-бли́фт",
+    "breakdown": [
+      {
+        "text": "als",
+        "soundRu": "алс",
+        "en": "if",
+        "ru": "если"
+      },
+      {
+        "text": "u",
+        "soundRu": "ю",
+        "en": "you (polite)",
+        "ru": "вам"
+      },
+      {
+        "text": "blieft",
+        "soundRu": "блифт",
+        "en": "pleases",
+        "ru": "угодно"
+      }
+    ],
+    "context": "Два случая. В просьбе: «пожалуйста» ({{Een koffie, alstublieft|эн ко́-фи алс-тю-бли́фт|кофе, пожалуйста}}). Протягивая вещь: «вот, держите» — так говорит продавец, отдавая сдачу. Дословно «если вам угодно». На письме сокращают {{a.u.b.|а-ю-бээ́|пожалуйста}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 13
+    },
+    "variants": {
+      "be": {
+        "notes": "Во Фландрии {{alstublieft|алс-тю-бли́фт|пожалуйста}} — ещё и ответ на «спасибо» («не за что»). В Нидерландах в ответ говорят {{graag gedaan|храах хэ-даа́н|не за что}}."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/words/alstublieft.nl.mp3",
+      "be": "audio/nl/words/alstublieft.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "alsjeblieft",
+    "text": "alsjeblieft",
+    "en": "Please / Here you are (informal)",
+    "ru": "Пожалуйста (на «ты»)",
+    "ipa": "/ˌɑl.ʃə.ˈblift/",
+    "soundEn": "al-shuh-BLEEFT",
+    "soundRu": "ал-шэ-бли́фт",
+    "breakdown": [
+      {
+        "text": "als",
+        "soundRu": "алс",
+        "en": "if",
+        "ru": "если"
+      },
+      {
+        "text": "je",
+        "soundRu": "е",
+        "en": "you",
+        "ru": "тебе"
+      },
+      {
+        "text": "blieft",
+        "soundRu": "блифт",
+        "en": "pleases",
+        "ru": "угодно"
+      }
+    ],
+    "context": "То же, что {{alstublieft|алс-тю-бли́фт|пожалуйста}}, но на «ты». Сокращение — {{a.u.b.|а-ю-бээ́|пожалуйста}} только для «вы».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 14
+    },
+    "audio": {
+      "nl": "audio/nl/words/alsjeblieft.nl.mp3",
+      "be": "audio/nl/words/alsjeblieft.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "graag-gedaan",
+    "text": "graag gedaan",
+    "en": "You’re welcome",
+    "ru": "Не за что",
+    "ipa": "/ˈɣraːx ɣə.ˈdaːn/",
+    "soundEn": "khraakh khuh-DAAN",
+    "soundRu": "храах хэ-даа́н",
+    "breakdown": [
+      {
+        "text": "graag",
+        "soundRu": "храах",
+        "en": "gladly",
+        "ru": "охотно"
+      },
+      {
+        "text": "gedaan",
+        "soundRu": "хэ-даа́н",
+        "en": "done",
+        "ru": "сделано"
+      }
+    ],
+    "context": "Ответ на «спасибо». Дословно «охотно сделано».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 15
+    },
+    "audio": {
+      "nl": "audio/nl/words/graag-gedaan.nl.mp3",
+      "be": "audio/nl/words/graag-gedaan.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ja",
+    "text": "ja",
+    "en": "Yes",
+    "ru": "Да",
+    "ipa": "/jaː/",
+    "soundEn": "yaa",
+    "soundRu": "яа",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
+    },
+    "audio": {
+      "nl": "audio/nl/words/ja.nl.mp3",
+      "be": "audio/nl/words/ja.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nee",
+    "text": "nee",
+    "en": "No",
+    "ru": "Нет",
+    "ipa": "/neː/",
+    "soundEn": "nay",
+    "soundRu": "нээ",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "audio": {
+      "nl": "audio/nl/words/nee.nl.mp3",
+      "be": "audio/nl/words/nee.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "oke",
+    "text": "oké",
+    "en": "OK",
+    "ru": "Хорошо, ладно",
+    "ipa": "/o.ˈkeː/",
+    "soundEn": "o-KAY",
+    "soundRu": "о-кээ́",
+    "context": "Пишут и {{oké|о-кээ́|хорошо}}, и {{ok|о-кээ́|хорошо}}. Ещё — {{prima|при́-ма|отлично, хорошо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "audio": {
+      "nl": "audio/nl/words/oke.nl.mp3",
+      "be": "audio/nl/words/oke.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sorry",
+    "text": "sorry",
+    "en": "Sorry",
+    "ru": "Извините, простите",
+    "ipa": "/ˈsɔ.ri/",
+    "soundEn": "SO-ree",
+    "soundRu": "со́-ри",
+    "context": "Самое обычное извинение. Им же просят пропустить: {{sorry, mag ik even langs?|со́-ри мах ик ээ́-вэ лангс|простите, можно пройти?}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "audio": {
+      "nl": "audio/nl/words/sorry.nl.mp3",
+      "be": "audio/nl/words/sorry.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pardon",
+    "text": "pardon",
+    "en": "Excuse me / Pardon?",
+    "ru": "Простите / Что-что?",
+    "ipa": "/pɑr.ˈdɔn/",
+    "soundEn": "par-DON",
+    "soundRu": "пар-до́н",
+    "context": "Чтобы обратиться к незнакомому или пройти мимо. С вопросом {{pardon?|пар-до́н|простите?}} — «не расслышал, повторите».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 20
+    },
+    "audio": {
+      "nl": "audio/nl/words/pardon.nl.mp3",
+      "be": "audio/nl/words/pardon.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "excuseer",
+    "text": "excuseer",
+    "en": "Excuse me",
+    "ru": "Извините",
+    "ipa": "/ˌɛk.sky.ˈzeːr/",
+    "soundEn": "ek-skü-ZAYR",
+    "soundRu": "эк-скю-зээ́р",
+    "context": "Фламандское «извините»: чтобы обратиться к незнакомому, пройти мимо или извиниться. Вежливее — {{excuseer mij|эк-скю-зээ́р мэй|извините меня}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 21
+    },
+    "onlyIn": [
+      "be"
+    ],
+    "audio": {
+      "be": "audio/nl/words/excuseer.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "u-polite",
+    "text": "u",
+    "en": "You (polite)",
+    "ru": "Вы (вежливо)",
+    "ipa": "/y/",
+    "soundEn": "ü",
+    "soundRu": "ю",
+    "context": "Вежливое «вы». Глагол — как для «он»: {{Spreekt u Engels?|спрээкт ю э́нг-элс|вы говорите по-английски?}} Голландцы быстро переходят на «ты», даже с продавцом.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 22
+    },
+    "variants": {
+      "be": {
+        "notes": "Во Фландрии на «вы» говорят дольше и чаще, чем в Нидерландах. Вместо «ты» многие говорят {{gij|хэй|ты, вы}} или {{ge|хэ|ты, вы}}."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/words/u-polite.nl.mp3",
+      "be": "audio/nl/words/u-polite.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "jij-je",
+    "text": "jij / je",
+    "en": "You (informal)",
+    "ru": "Ты",
+    "ipa": "/jɛi jə/",
+    "soundEn": "yey yuh",
+    "soundRu": "ей е",
+    "say": "jij, je",
+    "context": "{{jij|ей|ты}} — с ударением, {{je|е|ты}} — без него, в обычной речи: {{Hoe heet je?|ху хээт е|как тебя зовут?}}.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 23
+    },
+    "audio": {
+      "nl": "audio/nl/words/jij-je.nl.mp3",
+      "be": "audio/nl/words/jij-je.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "welkom",
+    "text": "welkom",
+    "en": "Welcome",
+    "ru": "Добро пожаловать",
+    "ipa": "/ˈʋɛl.kɔm/",
+    "soundEn": "WEL-kom",
+    "soundRu": "вэ́л-ком",
+    "context": "Сердечнее — {{van harte welkom|ван ха́р-тэ вэ́л-ком|добро пожаловать}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 24
+    },
+    "audio": {
+      "nl": "audio/nl/words/welkom.nl.mp3",
+      "be": "audio/nl/words/welkom.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "eet-smakelijk",
+    "text": "eet smakelijk",
+    "en": "Enjoy your meal",
+    "ru": "Приятного аппетита",
+    "ipa": "/ˈeːt ˈsmaː.kə.lək/",
+    "soundEn": "ayt SMAA-kuh-luhk",
+    "soundRu": "ээт смаа́-кэ-лэк",
+    "breakdown": [
+      {
+        "text": "eet",
+        "soundRu": "ээт",
+        "en": "eat",
+        "ru": "ешь, ешьте"
+      },
+      {
+        "text": "smakelijk",
+        "soundRu": "смаа́-кэ-лэк",
+        "en": "tastily",
+        "ru": "вкусно"
+      }
+    ],
+    "context": "Говорят перед едой. Конечное {{-lijk|лэк|окончание прилагательных}} звучит как «лэк».",
+    "categories": [
+      "politeness",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 25
+    },
+    "variants": {
+      "be": {
+        "text": "smakelijk",
+        "ipa": "/ˈsmaː.kə.lək/",
+        "soundEn": "SMAA-kuh-luhk",
+        "soundRu": "смаа́-кэ-лэк",
+        "breakdown": [
+          {
+            "text": "smakelijk",
+            "soundRu": "смаа́-кэ-лэк",
+            "en": "tastily",
+            "ru": "вкусно"
+          }
+        ],
+        "notes": "Во Фландрии обычно говорят коротко: {{smakelijk!|смаа́-кэ-лэк|приятного аппетита!}}."
+      }
+    },
+    "audio": {
+      "nl": "audio/nl/words/eet-smakelijk.nl.mp3",
+      "be": "audio/nl/words/eet-smakelijk.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "proost",
+    "text": "proost",
+    "en": "Cheers",
+    "ru": "Будем здоровы",
+    "ipa": "/proːst/",
+    "soundEn": "prohst",
+    "soundRu": "проост",
+    "context": "Чокаясь. Ещё говорят {{gezondheid|хэ-зо́нт-хэйт|здоровье}} — это же говорят, когда кто-то чихнул.",
+    "categories": [
+      "politeness",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 26
+    },
+    "audio": {
+      "nl": "audio/nl/words/proost.nl.mp3",
+      "be": "audio/nl/words/proost.be.mp3"
+    },
+    "verified": false
+  }
+]

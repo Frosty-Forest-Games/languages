@@ -1,0 +1,833 @@
+[
+  {
+    "id": "vandaag",
+    "text": "vandaag",
+    "en": "Today",
+    "ru": "Сегодня",
+    "ipa": "/vɑn.ˈdaːx/",
+    "soundEn": "van-DAAKH",
+    "soundRu": "ван-даа́х",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/vandaag.nl.mp3",
+      "be": "audio/nl/words/vandaag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "morgen",
+    "text": "morgen",
+    "en": "Tomorrow",
+    "ru": "Завтра",
+    "ipa": "/ˈmɔr.ɣə/",
+    "soundEn": "MOR-khuh",
+    "soundRu": "мо́р-хэ",
+    "context": "Ещё значит «утро». «Завтра утром» — {{morgenochtend|мор-хэн-о́х-тэнт|завтра утром}}. Послезавтра — {{overmorgen|оо́-вэр-мор-хэ|послезавтра}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/morgen.nl.mp3",
+      "be": "audio/nl/words/morgen.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "gisteren",
+    "text": "gisteren",
+    "en": "Yesterday",
+    "ru": "Вчера",
+    "ipa": "/ˈɣɪs.tə.rə/",
+    "soundEn": "KHIS-tuh-ruh",
+    "soundRu": "хи́с-тэ-рэ",
+    "context": "Коротко — {{gister|хи́с-тэр|вчера}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/gisteren.nl.mp3",
+      "be": "audio/nl/words/gisteren.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nu",
+    "text": "nu",
+    "en": "Now",
+    "ru": "Сейчас",
+    "ipa": "/ny/",
+    "soundEn": "nü",
+    "soundRu": "ню",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/nu.nl.mp3",
+      "be": "audio/nl/words/nu.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "later",
+    "text": "later",
+    "en": "Later",
+    "ru": "Позже",
+    "ipa": "/ˈlaː.tər/",
+    "soundEn": "LAA-tuhr",
+    "soundRu": "лаа́-тэр",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/later.nl.mp3",
+      "be": "audio/nl/words/later.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "straks",
+    "text": "straks",
+    "en": "Soon, in a while",
+    "ru": "Скоро, чуть позже",
+    "ipa": "/strɑks/",
+    "soundEn": "straks",
+    "soundRu": "стракс",
+    "context": "{{Tot straks!|тот стракс|до скорого!}} — «увидимся сегодня же».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/straks.nl.mp3",
+      "be": "audio/nl/words/straks.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vroeg",
+    "text": "vroeg",
+    "en": "Early",
+    "ru": "Рано",
+    "ipa": "/vrux/",
+    "soundEn": "vrookh",
+    "soundRu": "врух",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/vroeg.nl.mp3",
+      "be": "audio/nl/words/vroeg.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "laat",
+    "text": "laat",
+    "en": "Late",
+    "ru": "Поздно",
+    "ipa": "/laːt/",
+    "soundEn": "laat",
+    "soundRu": "лаат",
+    "context": "{{Hoe laat is het?|ху лаат ис эт|который час?}} — дословно «как поздно?».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/laat.nl.mp3",
+      "be": "audio/nl/words/laat.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "al",
+    "text": "al",
+    "en": "Already",
+    "ru": "Уже",
+    "ipa": "/ɑl/",
+    "soundEn": "al",
+    "soundRu": "ал",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/al.nl.mp3",
+      "be": "audio/nl/words/al.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nog",
+    "text": "nog",
+    "en": "Still; yet",
+    "ru": "Ещё",
+    "ipa": "/nɔx/",
+    "soundEn": "nokh",
+    "soundRu": "нох",
+    "context": "{{nog niet|нох нит|ещё нет}}, {{nog een keer|нох эн кээр|ещё раз}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/nog.nl.mp3",
+      "be": "audio/nl/words/nog.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "altijd",
+    "text": "altijd",
+    "en": "Always",
+    "ru": "Всегда",
+    "ipa": "/ˈɑl.tɛit/",
+    "soundEn": "AL-teyt",
+    "soundRu": "а́л-тэйт",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/altijd.nl.mp3",
+      "be": "audio/nl/words/altijd.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nooit",
+    "text": "nooit",
+    "en": "Never",
+    "ru": "Никогда",
+    "ipa": "/noːit/",
+    "soundEn": "noyt",
+    "soundRu": "ноойт",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/nooit.nl.mp3",
+      "be": "audio/nl/words/nooit.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "vaak",
+    "text": "vaak",
+    "en": "Often",
+    "ru": "Часто",
+    "ipa": "/vaːk/",
+    "soundEn": "vaak",
+    "soundRu": "ваак",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/vaak.nl.mp3",
+      "be": "audio/nl/words/vaak.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "soms",
+    "text": "soms",
+    "en": "Sometimes",
+    "ru": "Иногда",
+    "ipa": "/sɔms/",
+    "soundEn": "soms",
+    "soundRu": "сомс",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/soms.nl.mp3",
+      "be": "audio/nl/words/soms.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ochtend",
+    "text": "de ochtend",
+    "en": "Morning",
+    "ru": "Утро",
+    "ipa": "/də ˈɔx.tənt/",
+    "soundEn": "duh OKH-tuhnt",
+    "soundRu": "дэ о́х-тэнт",
+    "forms": [
+      {
+        "text": "de ochtenden",
+        "soundRu": "дэ о́х-тэн-дэ",
+        "en": "mornings",
+        "ru": "утра"
+      }
+    ],
+    "context": "Ещё говорят {{de morgen|дэ мо́р-хэ|утро}}. «Утром» — {{’s ochtends|со́х-тэнтс|утром}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/ochtend.nl.mp3",
+      "be": "audio/nl/words/ochtend.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "middag",
+    "text": "de middag",
+    "en": "Afternoon",
+    "ru": "День, вторая половина дня",
+    "ipa": "/də ˈmɪ.dɑx/",
+    "soundEn": "duh MI-dakh",
+    "soundRu": "дэ ми́-дах",
+    "forms": [
+      {
+        "text": "de middagen",
+        "soundRu": "дэ ми́-да-хэ",
+        "en": "afternoons",
+        "ru": "послеобеденные часы"
+      }
+    ],
+    "context": "Время с 12 до 18 часов. Обед — {{de lunch|дэ люнш|обед}}, часто просто бутерброды.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/middag.nl.mp3",
+      "be": "audio/nl/words/middag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "avond",
+    "text": "de avond",
+    "en": "Evening",
+    "ru": "Вечер",
+    "ipa": "/də ˈaː.vɔnt/",
+    "soundEn": "duh AA-vont",
+    "soundRu": "дэ аа́-вонт",
+    "forms": [
+      {
+        "text": "de avonden",
+        "soundRu": "дэ аа́-вон-дэ",
+        "en": "evenings",
+        "ru": "вечера"
+      }
+    ],
+    "context": "«Вечером» — {{’s avonds|саа́-вонтс|вечером}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/avond.nl.mp3",
+      "be": "audio/nl/words/avond.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nacht",
+    "text": "de nacht",
+    "en": "Night",
+    "ru": "Ночь",
+    "ipa": "/də nɑxt/",
+    "soundEn": "duh nakht",
+    "soundRu": "дэ нахт",
+    "forms": [
+      {
+        "text": "de nachten",
+        "soundRu": "дэ на́х-тэ",
+        "en": "nights",
+        "ru": "ночи"
+      }
+    ],
+    "context": "«Ночью» — {{’s nachts|снахтс|ночью}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/nacht.nl.mp3",
+      "be": "audio/nl/words/nacht.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "de-dag",
+    "text": "de dag",
+    "en": "Day",
+    "ru": "День",
+    "ipa": "/də dɑx/",
+    "soundEn": "duh dakh",
+    "soundRu": "дэ дах",
+    "forms": [
+      {
+        "text": "de dagen",
+        "soundRu": "дэ даа́-хэ",
+        "en": "days",
+        "ru": "дни"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/de-dag.nl.mp3",
+      "be": "audio/nl/words/de-dag.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "week",
+    "text": "de week",
+    "en": "Week",
+    "ru": "Неделя",
+    "ipa": "/də ʋeːk/",
+    "soundEn": "duh wayk",
+    "soundRu": "дэ вээк",
+    "forms": [
+      {
+        "text": "de weken",
+        "soundRu": "дэ вээ́-кэ",
+        "en": "weeks",
+        "ru": "недели"
+      }
+    ],
+    "context": "Выходные — {{het weekend|эт вии́-кэнт|выходные}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/week.nl.mp3",
+      "be": "audio/nl/words/week.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "maand",
+    "text": "de maand",
+    "en": "Month",
+    "ru": "Месяц",
+    "ipa": "/də maːnt/",
+    "soundEn": "duh maant",
+    "soundRu": "дэ маант",
+    "forms": [
+      {
+        "text": "de maanden",
+        "soundRu": "дэ маа́н-дэ",
+        "en": "months",
+        "ru": "месяцы"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/maand.nl.mp3",
+      "be": "audio/nl/words/maand.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "jaar",
+    "text": "het jaar",
+    "en": "Year",
+    "ru": "Год",
+    "ipa": "/ət jaːr/",
+    "soundEn": "uht yaar",
+    "soundRu": "эт яар",
+    "forms": [
+      {
+        "text": "de jaren",
+        "soundRu": "дэ я́а-рэ",
+        "en": "years",
+        "ru": "годы"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/jaar.nl.mp3",
+      "be": "audio/nl/words/jaar.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "uur",
+    "text": "het uur",
+    "en": "Hour; o’clock",
+    "ru": "Час",
+    "ipa": "/ət yr/",
+    "soundEn": "uht ür",
+    "soundRu": "эт юр",
+    "forms": [
+      {
+        "text": "de uren",
+        "soundRu": "дэ ю́-рэ",
+        "en": "hours",
+        "ru": "часы"
+      }
+    ],
+    "context": "И «час» как отрезок времени, и на часах: {{drie uur|дри юр|три часа}}. После числа без окончания.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/uur.nl.mp3",
+      "be": "audio/nl/words/uur.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "minuut",
+    "text": "de minuut",
+    "en": "Minute",
+    "ru": "Минута",
+    "ipa": "/də mi.ˈnyt/",
+    "soundEn": "duh mee-NÜT",
+    "soundRu": "дэ ми-ню́т",
+    "forms": [
+      {
+        "text": "de minuten",
+        "soundRu": "дэ ми-ню́-тэ",
+        "en": "minutes",
+        "ru": "минуты"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/minuut.nl.mp3",
+      "be": "audio/nl/words/minuut.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "kwartier",
+    "text": "het kwartier",
+    "en": "Quarter of an hour",
+    "ru": "Четверть часа",
+    "ipa": "/ət kʋɑr.ˈtir/",
+    "soundEn": "uht kwar-TEER",
+    "soundRu": "эт квар-ти́р",
+    "forms": [
+      {
+        "text": "de kwartieren",
+        "soundRu": "дэ квар-ти́-рэ",
+        "en": "quarters of an hour",
+        "ru": "четверти часа"
+      }
+    ],
+    "context": "На часах говорят {{kwart|кварт|четверть}}: {{kwart over drie|кварт оо-вэр дри|четверть четвёртого}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/kwartier.nl.mp3",
+      "be": "audio/nl/words/kwartier.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "half",
+    "text": "half",
+    "en": "Half",
+    "ru": "Половина, пол-",
+    "ipa": "/ɦɑlf/",
+    "soundEn": "half",
+    "soundRu": "халф",
+    "context": "{{een half uur|эн халф юр|полчаса}}. О времени: {{half drie|халф дри|половина третьего}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "nl": "audio/nl/words/half.nl.mp3",
+      "be": "audio/nl/words/half.be.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rule-hoe-laat",
+    "title": "What time is it? It’s three",
+    "rule": "{{Hoe laat is het?|ху лаат ис эт|который час?}} Ответ: {{Het is drie uur|эт ис дри юр|три часа}}. В разговоре считают до двенадцати.",
+    "examples": [
+      {
+        "text": "Hoe laat is het?",
+        "ipa": "/ɦu ˈlaːt ɪs ət/",
+        "soundRu": "ху лаат ис эт",
+        "en": "What time is it?",
+        "ru": "Который час?",
+        "audio": {
+          "nl": "audio/nl/words/hoe-laat-is-het.nl.mp3",
+          "be": "audio/nl/words/hoe-laat-is-het.be.mp3"
+        }
+      },
+      {
+        "text": "Het is drie uur.",
+        "ipa": "/ət ɪs dri ˈyr/",
+        "soundRu": "эт ис дри юр",
+        "en": "It’s three o’clock.",
+        "ru": "Три часа.",
+        "audio": {
+          "nl": "audio/nl/words/het-is-drie-uur.nl.mp3",
+          "be": "audio/nl/words/het-is-drie-uur.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-half",
+    "pattern": "half 3 = 2:30",
+    "title": "Half past two = half drie",
+    "rule": "Как в немецком: {{half drie|халф дри|половина третьего}} — это 2:30, а не 3:30. Считают, как в русском: «половина третьего». Слышите {{half|халф|половина}} — отнимайте час.",
+    "examples": [
+      {
+        "text": "Het is half drie.",
+        "ipa": "/ət ɪs ɦɑlf ˈdri/",
+        "soundRu": "эт ис халф дри",
+        "en": "2:30",
+        "ru": "Половина третьего.",
+        "audio": {
+          "nl": "audio/nl/words/het-is-half-drie.nl.mp3",
+          "be": "audio/nl/words/het-is-half-drie.be.mp3"
+        }
+      },
+      {
+        "text": "Het is half negen.",
+        "ipa": "/ət ɪs ɦɑlf ˈneː.ɣə/",
+        "soundRu": "эт ис халф нээ́-хэ",
+        "en": "8:30",
+        "ru": "Половина девятого.",
+        "audio": {
+          "nl": "audio/nl/words/het-is-half-negen.nl.mp3",
+          "be": "audio/nl/words/het-is-half-negen.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-kwart",
+    "title": "Quarter past and quarter to",
+    "rule": "{{kwart over drie|кварт оо-вэр дри|четверть четвёртого}} — 3:15, {{kwart voor vier|кварт воор вир|без четверти четыре}} — 3:45. До 3:15 и после 3:45 так же с минутами: {{tien over drie|тин оо-вэр дри|десять минут четвёртого}}, {{vijf voor vier|вэйф воор вир|без пяти четыре}}.",
+    "examples": [
+      {
+        "text": "kwart over drie",
+        "ipa": "/kʋɑrt oː.vər ˈdri/",
+        "soundRu": "кварт оо-вэр дри",
+        "en": "3:15",
+        "ru": "Четверть четвёртого",
+        "audio": {
+          "nl": "audio/nl/words/kwart-over-drie.nl.mp3",
+          "be": "audio/nl/words/kwart-over-drie.be.mp3"
+        }
+      },
+      {
+        "text": "kwart voor vier",
+        "ipa": "/kʋɑrt voːr ˈvir/",
+        "soundRu": "кварт воор вир",
+        "en": "3:45",
+        "ru": "Без четверти четыре",
+        "audio": {
+          "nl": "audio/nl/words/kwart-voor-vier.nl.mp3",
+          "be": "audio/nl/words/kwart-voor-vier.be.mp3"
+        }
+      },
+      {
+        "text": "tien over drie",
+        "ipa": "/tin oː.vər ˈdri/",
+        "soundRu": "тин оо-вэр дри",
+        "en": "3:10",
+        "ru": "Десять минут четвёртого",
+        "audio": {
+          "nl": "audio/nl/words/tien-over-drie.nl.mp3",
+          "be": "audio/nl/words/tien-over-drie.be.mp3"
+        }
+      },
+      {
+        "text": "vijf voor vier",
+        "ipa": "/vɛif voːr ˈvir/",
+        "soundRu": "вэйф воор вир",
+        "en": "3:55",
+        "ru": "Без пяти четыре",
+        "audio": {
+          "nl": "audio/nl/words/vijf-voor-vier.nl.mp3",
+          "be": "audio/nl/words/vijf-voor-vier.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-voor-half",
+    "pattern": "vijf voor half 3 = 2:25",
+    "title": "Five to half three = 2:25",
+    "rule": "Самое хитрое: с 20 до 40 минут считают от половины. {{vijf voor half drie|вэйф воор халф дри|без пяти полтретьего}} — «за пять минут до половины третьего», то есть 2:25. {{vijf over half drie|вэйф оо-вэр халф дри|пять минут после полтретьего}} — 2:35. Так же {{tien voor half|тин воор халф|за десять до половины}} (:20) и {{tien over half|тин оо-вэр халф|десять после половины}} (:40).",
+    "examples": [
+      {
+        "text": "vijf voor half drie",
+        "ipa": "/vɛif voːr ɦɑlf ˈdri/",
+        "soundRu": "вэйф воор халф дри",
+        "en": "2:25",
+        "ru": "Двадцать пять минут третьего",
+        "audio": {
+          "nl": "audio/nl/words/vijf-voor-half-drie.nl.mp3",
+          "be": "audio/nl/words/vijf-voor-half-drie.be.mp3"
+        }
+      },
+      {
+        "text": "vijf over half drie",
+        "ipa": "/vɛif oː.vər ɦɑlf ˈdri/",
+        "soundRu": "вэйф оо-вэр халф дри",
+        "en": "2:35",
+        "ru": "Тридцать пять минут третьего",
+        "audio": {
+          "nl": "audio/nl/words/vijf-over-half-drie.nl.mp3",
+          "be": "audio/nl/words/vijf-over-half-drie.be.mp3"
+        }
+      },
+      {
+        "text": "tien voor half drie",
+        "ipa": "/tin voːr ɦɑlf ˈdri/",
+        "soundRu": "тин воор халф дри",
+        "en": "2:20",
+        "ru": "Двадцать минут третьего",
+        "audio": {
+          "nl": "audio/nl/words/tien-voor-half-drie.nl.mp3",
+          "be": "audio/nl/words/tien-voor-half-drie.be.mp3"
+        }
+      },
+      {
+        "text": "tien over half drie",
+        "ipa": "/tin oː.vər ɦɑlf ˈdri/",
+        "soundRu": "тин оо-вэр халф дри",
+        "en": "2:40",
+        "ru": "Без двадцати три",
+        "audio": {
+          "nl": "audio/nl/words/tien-over-half-drie.nl.mp3",
+          "be": "audio/nl/words/tien-over-half-drie.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-24h",
+    "title": "Official times: the 24-hour clock",
+    "rule": "В расписаниях и объявлениях время называют по 24 часам: {{veertien uur dertig|вээ́р-тин юр дэ́р-тэх|14:30}}. Слово {{uur|юр|час}} стоит между часами и минутами.",
+    "examples": [
+      {
+        "text": "veertien uur dertig",
+        "ipa": "/ˈveːr.tin yr ˈdɛr.təx/",
+        "soundRu": "вээ́р-тин юр дэ́р-тэх",
+        "en": "14:30",
+        "ru": "четырнадцать тридцать",
+        "audio": {
+          "nl": "audio/nl/words/veertien-uur-dertig.nl.mp3",
+          "be": "audio/nl/words/veertien-uur-dertig.be.mp3"
+        }
+      },
+      {
+        "text": "negen uur vijftien",
+        "ipa": "/ˈneː.ɣə yr ˈvɛif.tin/",
+        "soundRu": "нээ́-хэ юр вэ́йф-тин",
+        "en": "9:15",
+        "ru": "девять пятнадцать",
+        "audio": {
+          "nl": "audio/nl/words/negen-uur-vijftien.nl.mp3",
+          "be": "audio/nl/words/negen-uur-vijftien.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-om",
+    "title": "At what time? Om…",
+    "rule": "«Во сколько?» — {{Hoe laat?|ху лаат|во сколько?}} Ответ с {{om|ом|в}}: {{om drie uur|ом дри юр|в три часа}}, {{om half acht|ом халф ахт|в половине восьмого}}.",
+    "examples": [
+      {
+        "text": "Hoe laat begint het?",
+        "ipa": "/ɦu ˈlaːt bə.ˈɣɪnt ət/",
+        "soundRu": "ху лаат бэ-хи́нт эт",
+        "en": "What time does it start?",
+        "ru": "Во сколько это начинается?",
+        "audio": {
+          "nl": "audio/nl/words/hoe-laat-begint-het.nl.mp3",
+          "be": "audio/nl/words/hoe-laat-begint-het.be.mp3"
+        }
+      },
+      {
+        "text": "Om drie uur.",
+        "ipa": "/ɔm dri ˈyr/",
+        "soundRu": "ом дри юр",
+        "en": "At three o’clock.",
+        "ru": "В три часа.",
+        "audio": {
+          "nl": "audio/nl/words/om-drie-uur.nl.mp3",
+          "be": "audio/nl/words/om-drie-uur.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-dates",
+    "title": "Dates: vijf mei",
+    "rule": "В датах обычно говорят простое число, не порядковое: {{vijf mei|вэйф мэй|пятое мая}} — «пять мая». «Пятого мая» — {{op vijf mei|оп вэйф мэй|пятого мая}}. Порядковое тоже бывает: {{de vijfde mei|дэ вэ́йф-дэ мэй|пятое мая}}. «Какое сегодня число?» — {{De hoeveelste is het vandaag?|дэ ху-вээ́л-стэ ис эт ван-даа́х|какое сегодня число?}}.",
+    "examples": [
+      {
+        "text": "vijf mei",
+        "ipa": "/vɛif ˈmɛi/",
+        "soundRu": "вэйф мэй",
+        "en": "5 May",
+        "ru": "пятое мая",
+        "audio": {
+          "nl": "audio/nl/words/vijf-mei.nl.mp3",
+          "be": "audio/nl/words/vijf-mei.be.mp3"
+        }
+      },
+      {
+        "text": "op één januari",
+        "ipa": "/ɔp eːn ˌjɑ.ny.ˈaː.ri/",
+        "soundRu": "оп ээн я-ню-аа́-ри",
+        "en": "on 1 January",
+        "ru": "первого января",
+        "audio": {
+          "nl": "audio/nl/words/op-een-januari.nl.mp3",
+          "be": "audio/nl/words/op-een-januari.be.mp3"
+        }
+      },
+      {
+        "text": "De hoeveelste is het vandaag?",
+        "ipa": "/də ɦu.ˈveːl.stə ɪs ət vɑn.ˈdaːx/",
+        "soundRu": "дэ ху-вээ́л-стэ ис эт ван-даа́х",
+        "en": "What’s the date today?",
+        "ru": "Какое сегодня число?",
+        "audio": {
+          "nl": "audio/nl/words/de-hoeveelste-is-het-vandaag.nl.mp3",
+          "be": "audio/nl/words/de-hoeveelste-is-het-vandaag.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
+  }
+]

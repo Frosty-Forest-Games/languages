@@ -1,0 +1,694 @@
+[
+  {
+    "id": "g-ch",
+    "pattern": "g · ch",
+    "title": "G and CH: a throaty “kh”",
+    "ipa": "/ɣ/ /x/",
+    "soundEn": "kh",
+    "soundRu": "х",
+    "rule": "{{g|х}} и {{ch|х}} — главный звук нидерландского: хриплое «х» в глубине горла, как в слове «ах!». Букву {{g|х}} никогда не читают как русское «г»: {{goed|хут|хорошо}} — «хут». Звонкое «г» бывает только в заимствованиях: {{goal|гоол|гол}}. В конце слова звук глухой: {{dag|дах|день}}.",
+    "examples": [
+      {
+        "text": "goed",
+        "ipa": "/ɣut/",
+        "soundRu": "хут",
+        "en": "good",
+        "ru": "хорошо",
+        "audio": {
+          "nl": "audio/nl/reading/goed.nl.mp3",
+          "be": "audio/nl/reading/goed.be.mp3"
+        }
+      },
+      {
+        "text": "gracht",
+        "ipa": "/ɣrɑxt/",
+        "soundRu": "храхт",
+        "en": "canal",
+        "ru": "канал",
+        "audio": {
+          "nl": "audio/nl/reading/gracht.nl.mp3",
+          "be": "audio/nl/reading/gracht.be.mp3"
+        }
+      },
+      {
+        "text": "acht",
+        "ipa": "/ɑxt/",
+        "soundRu": "ахт",
+        "en": "eight",
+        "ru": "восемь",
+        "audio": {
+          "nl": "audio/nl/reading/acht.nl.mp3",
+          "be": "audio/nl/reading/acht.be.mp3"
+        }
+      },
+      {
+        "text": "morgen",
+        "ipa": "/ˈmɔr.ɣə/",
+        "soundRu": "мо́р-хэ",
+        "en": "tomorrow",
+        "ru": "завтра",
+        "audio": {
+          "nl": "audio/nl/reading/morgen.nl.mp3",
+          "be": "audio/nl/reading/morgen.be.mp3"
+        }
+      },
+      {
+        "text": "lachen",
+        "ipa": "/ˈlɑ.xə/",
+        "soundRu": "ла́-хэ",
+        "en": "to laugh",
+        "ru": "смеяться",
+        "audio": {
+          "nl": "audio/nl/reading/lachen.nl.mp3",
+          "be": "audio/nl/reading/lachen.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "g-flanders",
+    "pattern": "g 🇳🇱 · 🇧🇪",
+    "title": "The soft G of Flanders",
+    "ipa": "/ɣ/ · /ɣ̟/",
+    "soundEn": "kh",
+    "soundRu": "х",
+    "rule": "На севере Нидерландов {{g|х}} жёсткое и хриплое. Во Фландрии и на юге Нидерландов оно мягкое: звучит ближе к нёбу, без хрипа, похоже на украинское «г» в слове «гарно». В чтении оба звука записаны «х». Чтобы услышать фламандское произношение, выберите в настройках основным вариантом 🇧🇪 Бельгию.",
+    "examples": [
+      {
+        "text": "goedemorgen",
+        "ipa": "/ˌɣu.də.ˈmɔr.ɣə/",
+        "soundRu": "ху-дэ-мо́р-хэ",
+        "en": "good morning",
+        "ru": "доброе утро",
+        "variants": {
+          "be": {
+            "ipa": "/ˌɣ̟u.də.ˈmɔr.ɣ̟ə/",
+            "soundRu": "ху-дэ-мо́р-хэ"
+          }
+        },
+        "audio": {
+          "nl": "audio/nl/reading/goedemorgen.nl.mp3",
+          "be": "audio/nl/reading/goedemorgen.be.mp3"
+        }
+      },
+      {
+        "text": "gezellig",
+        "ipa": "/ɣə.ˈzɛ.ləx/",
+        "soundRu": "хэ-зэ́-лэх",
+        "en": "cosy",
+        "ru": "уютно, приятно",
+        "variants": {
+          "be": {
+            "ipa": "/ɣ̟ə.ˈzɛ.ləɣ̟/",
+            "soundRu": "хэ-зэ́-лэх"
+          }
+        },
+        "audio": {
+          "nl": "audio/nl/reading/gezellig.nl.mp3",
+          "be": "audio/nl/reading/gezellig.be.mp3"
+        }
+      },
+      {
+        "text": "groot",
+        "ipa": "/ɣroːt/",
+        "soundRu": "хроот",
+        "en": "big",
+        "ru": "большой",
+        "variants": {
+          "be": {
+            "ipa": "/ɣ̟roːt/",
+            "soundRu": "хроот"
+          }
+        },
+        "audio": {
+          "nl": "audio/nl/reading/groot.nl.mp3",
+          "be": "audio/nl/reading/groot.be.mp3"
+        }
+      },
+      {
+        "text": "Brugge",
+        "ipa": "/ˈbrʏ.ɣə/",
+        "soundRu": "брю́-хэ",
+        "en": "Bruges",
+        "ru": "Брюгге",
+        "variants": {
+          "be": {
+            "ipa": "/ˈbrʏ.ɣ̟ə/",
+            "soundRu": "брю́-хэ"
+          }
+        },
+        "audio": {
+          "nl": "audio/nl/reading/brugge.nl.mp3",
+          "be": "audio/nl/reading/brugge.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false,
+    "doubt": "Мягкое {{g|х}} в транскрипции обозначено условно. Слышно ли отличие в бельгийских голосах, проверить на слух."
+  },
+  {
+    "id": "ij-ei",
+    "pattern": "ij · ei",
+    "title": "ij and ei: the same sound",
+    "ipa": "/ɛi/",
+    "soundEn": "ey",
+    "soundRu": "эй",
+    "rule": "{{ij|эй}} и {{ei|эй}} читаются одинаково: «эй», с открытым «э», почти «ай». Чтобы различать их на письме, говорят {{lange ij|ла́-нгэ эй|длинное ij}} и {{korte ei|ко́р-тэ эй|короткое ei}}. {{ij|эй}} считается одной буквой: в начале слова обе пишут большими — {{IJsselmeer|э́й-сэл-мээр|озеро Эйселмер}}.",
+    "examples": [
+      {
+        "text": "wijn",
+        "ipa": "/ʋɛin/",
+        "soundRu": "вэйн",
+        "en": "wine",
+        "ru": "вино",
+        "audio": {
+          "nl": "audio/nl/reading/wijn.nl.mp3",
+          "be": "audio/nl/reading/wijn.be.mp3"
+        }
+      },
+      {
+        "text": "mijn",
+        "ipa": "/mɛin/",
+        "soundRu": "мэйн",
+        "en": "my",
+        "ru": "мой",
+        "audio": {
+          "nl": "audio/nl/reading/mijn.nl.mp3",
+          "be": "audio/nl/reading/mijn.be.mp3"
+        }
+      },
+      {
+        "text": "klein",
+        "ipa": "/klɛin/",
+        "soundRu": "клэйн",
+        "en": "small",
+        "ru": "маленький",
+        "audio": {
+          "nl": "audio/nl/reading/klein.nl.mp3",
+          "be": "audio/nl/reading/klein.be.mp3"
+        }
+      },
+      {
+        "text": "trein",
+        "ipa": "/trɛin/",
+        "soundRu": "трэйн",
+        "en": "train",
+        "ru": "поезд",
+        "audio": {
+          "nl": "audio/nl/reading/trein.nl.mp3",
+          "be": "audio/nl/reading/trein.be.mp3"
+        }
+      },
+      {
+        "text": "ijs",
+        "ipa": "/ɛis/",
+        "soundRu": "эйс",
+        "en": "ice, ice cream",
+        "ru": "лёд, мороженое",
+        "audio": {
+          "nl": "audio/nl/reading/ijs.nl.mp3",
+          "be": "audio/nl/reading/ijs.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "ui",
+    "pattern": "ui",
+    "title": "ui: “öy”",
+    "ipa": "/œy/",
+    "soundEn": "öy",
+    "soundRu": "ёй",
+    "rule": "{{ui|ёй}} — звука нет ни в русском, ни в английском. Скажите «ау», но с губами, округлёнными для «ё»: получится почти «ёй». Не читайте его как «уи».",
+    "examples": [
+      {
+        "text": "huis",
+        "ipa": "/ɦœys/",
+        "soundRu": "хёйс",
+        "en": "house",
+        "ru": "дом",
+        "audio": {
+          "nl": "audio/nl/reading/huis.nl.mp3",
+          "be": "audio/nl/reading/huis.be.mp3"
+        }
+      },
+      {
+        "text": "uit",
+        "ipa": "/œyt/",
+        "soundRu": "ёйт",
+        "en": "out",
+        "ru": "из, вне",
+        "audio": {
+          "nl": "audio/nl/reading/uit.nl.mp3",
+          "be": "audio/nl/reading/uit.be.mp3"
+        }
+      },
+      {
+        "text": "fruit",
+        "ipa": "/frœyt/",
+        "soundRu": "фрёйт",
+        "en": "fruit",
+        "ru": "фрукты",
+        "audio": {
+          "nl": "audio/nl/reading/fruit.nl.mp3",
+          "be": "audio/nl/reading/fruit.be.mp3"
+        }
+      },
+      {
+        "text": "buiten",
+        "ipa": "/ˈbœy.tə/",
+        "soundRu": "бё́й-тэ",
+        "en": "outside",
+        "ru": "снаружи",
+        "audio": {
+          "nl": "audio/nl/reading/buiten.nl.mp3",
+          "be": "audio/nl/reading/buiten.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "oe-ie",
+    "pattern": "oe · ie",
+    "title": "oe = “oo”, ie = “ee”",
+    "ipa": "/u/ · /i/",
+    "soundEn": "oo · ee",
+    "soundRu": "у · и",
+    "rule": "{{oe|у}} читается просто «у», а {{ie|и}} — «и». Читайте по второй букве у {{ie|и}}, как в немецком. Перед {{r|р}} они тянутся: {{bier|бир|пиво}}, {{boer|бур|фермер}}.",
+    "examples": [
+      {
+        "text": "goed",
+        "ipa": "/ɣut/",
+        "soundRu": "хут",
+        "en": "good",
+        "ru": "хорошо",
+        "audio": {
+          "nl": "audio/nl/reading/goed-oe.nl.mp3",
+          "be": "audio/nl/reading/goed-oe.be.mp3"
+        }
+      },
+      {
+        "text": "boek",
+        "ipa": "/buk/",
+        "soundRu": "бук",
+        "en": "book",
+        "ru": "книга",
+        "audio": {
+          "nl": "audio/nl/reading/boek.nl.mp3",
+          "be": "audio/nl/reading/boek.be.mp3"
+        }
+      },
+      {
+        "text": "fiets",
+        "ipa": "/fits/",
+        "soundRu": "фитс",
+        "en": "bicycle",
+        "ru": "велосипед",
+        "audio": {
+          "nl": "audio/nl/reading/fiets.nl.mp3",
+          "be": "audio/nl/reading/fiets.be.mp3"
+        }
+      },
+      {
+        "text": "bier",
+        "ipa": "/bir/",
+        "soundRu": "бир",
+        "en": "beer",
+        "ru": "пиво",
+        "audio": {
+          "nl": "audio/nl/reading/bier.nl.mp3",
+          "be": "audio/nl/reading/bier.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "eu-ou",
+    "pattern": "eu · ou · au",
+    "title": "eu = “ö”, ou and au = “ow”",
+    "ipa": "/øː/ · /ʌu/",
+    "soundEn": "ö · ow",
+    "soundRu": "ё · ау",
+    "rule": "{{eu|ё}} — долгое «ё» без «й» в начале: губы как для «о», язык как для «э». {{ou|ау}} и {{au|ау}} звучат одинаково: «ау». Часто с {{w|в}} на конце: {{blauw|блау|синий}}, {{vrouw|врау|женщина}}.",
+    "examples": [
+      {
+        "text": "deur",
+        "ipa": "/døːr/",
+        "soundRu": "дёр",
+        "en": "door",
+        "ru": "дверь",
+        "audio": {
+          "nl": "audio/nl/reading/deur.nl.mp3",
+          "be": "audio/nl/reading/deur.be.mp3"
+        }
+      },
+      {
+        "text": "neus",
+        "ipa": "/nøːs/",
+        "soundRu": "нёс",
+        "en": "nose",
+        "ru": "нос",
+        "audio": {
+          "nl": "audio/nl/reading/neus.nl.mp3",
+          "be": "audio/nl/reading/neus.be.mp3"
+        }
+      },
+      {
+        "text": "koud",
+        "ipa": "/kʌut/",
+        "soundRu": "каут",
+        "en": "cold",
+        "ru": "холодный",
+        "audio": {
+          "nl": "audio/nl/reading/koud.nl.mp3",
+          "be": "audio/nl/reading/koud.be.mp3"
+        }
+      },
+      {
+        "text": "blauw",
+        "ipa": "/blʌu/",
+        "soundRu": "блау",
+        "en": "blue",
+        "ru": "синий",
+        "audio": {
+          "nl": "audio/nl/reading/blauw.nl.mp3",
+          "be": "audio/nl/reading/blauw.be.mp3"
+        }
+      },
+      {
+        "text": "vrouw",
+        "ipa": "/vrʌu/",
+        "soundRu": "врау",
+        "en": "woman",
+        "ru": "женщина",
+        "audio": {
+          "nl": "audio/nl/reading/vrouw.nl.mp3",
+          "be": "audio/nl/reading/vrouw.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "u-uu",
+    "pattern": "u · uu",
+    "title": "Short u and long uu",
+    "ipa": "/ʏ/ · /y/",
+    "soundEn": "u · ü",
+    "soundRu": "ю",
+    "rule": "Краткое {{u|ю}} в закрытом слоге — короткий звук между «ю» и «ё»: {{bus|бюс|автобус}}. Долгое {{uu|ю}} (и {{u|ю}} в конце слога) — как «ю» в слове «тюль»: губы для «у», язык для «и». Отдельное слово {{u|ю|вы}} — вежливое «вы».",
+    "examples": [
+      {
+        "text": "bus",
+        "ipa": "/bʏs/",
+        "soundRu": "бюс",
+        "en": "bus",
+        "ru": "автобус",
+        "audio": {
+          "nl": "audio/nl/reading/bus.nl.mp3",
+          "be": "audio/nl/reading/bus.be.mp3"
+        }
+      },
+      {
+        "text": "dus",
+        "ipa": "/dʏs/",
+        "soundRu": "дюс",
+        "en": "so",
+        "ru": "итак",
+        "audio": {
+          "nl": "audio/nl/reading/dus.nl.mp3",
+          "be": "audio/nl/reading/dus.be.mp3"
+        }
+      },
+      {
+        "text": "nu",
+        "ipa": "/ny/",
+        "soundRu": "ню",
+        "en": "now",
+        "ru": "сейчас",
+        "audio": {
+          "nl": "audio/nl/reading/nu.nl.mp3",
+          "be": "audio/nl/reading/nu.be.mp3"
+        }
+      },
+      {
+        "text": "uur",
+        "ipa": "/yr/",
+        "soundRu": "юр",
+        "en": "hour",
+        "ru": "час",
+        "audio": {
+          "nl": "audio/nl/reading/uur.nl.mp3",
+          "be": "audio/nl/reading/uur.be.mp3"
+        }
+      },
+      {
+        "text": "minuut",
+        "ipa": "/mi.ˈnyt/",
+        "soundRu": "ми-ню́т",
+        "en": "minute",
+        "ru": "минута",
+        "audio": {
+          "nl": "audio/nl/reading/minuut.nl.mp3",
+          "be": "audio/nl/reading/minuut.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "sch",
+    "pattern": "sch · -isch",
+    "title": "sch = “s-kh”, -isch = “-ees”",
+    "ipa": "/sx/ · /is/",
+    "soundEn": "s-kh · ees",
+    "soundRu": "сх · ис",
+    "rule": "{{sch|сх}} — это «с» + хриплое «х», не «ш»: {{Schiphol|схи́п-хол|аэропорт Схипхол}} — «схи́п-хол». Но в окончании {{-isch|ис|окончание прилагательных}} буквы {{ch|х}} не читаются: {{logisch|лоо́-хис|логично}} — «лоо́-хис». Самое известное трудное слово — {{Scheveningen|схээ́-вэ-ни-нгэ|Схевенинген}}.",
+    "examples": [
+      {
+        "text": "school",
+        "ipa": "/sxoːl/",
+        "soundRu": "схоол",
+        "en": "school",
+        "ru": "школа",
+        "audio": {
+          "nl": "audio/nl/reading/school.nl.mp3",
+          "be": "audio/nl/reading/school.be.mp3"
+        }
+      },
+      {
+        "text": "schoen",
+        "ipa": "/sxun/",
+        "soundRu": "схун",
+        "en": "shoe",
+        "ru": "ботинок",
+        "audio": {
+          "nl": "audio/nl/reading/schoen.nl.mp3",
+          "be": "audio/nl/reading/schoen.be.mp3"
+        }
+      },
+      {
+        "text": "Schiphol",
+        "ipa": "/ˈsxɪp.ɦɔl/",
+        "soundRu": "схи́п-хол",
+        "en": "Schiphol airport",
+        "ru": "аэропорт Схипхол",
+        "audio": {
+          "nl": "audio/nl/reading/schiphol.nl.mp3",
+          "be": "audio/nl/reading/schiphol.be.mp3"
+        }
+      },
+      {
+        "text": "logisch",
+        "ipa": "/ˈloː.ɣis/",
+        "soundRu": "лоо́-хис",
+        "en": "logical",
+        "ru": "логично",
+        "audio": {
+          "nl": "audio/nl/reading/logisch.nl.mp3",
+          "be": "audio/nl/reading/logisch.be.mp3"
+        }
+      },
+      {
+        "text": "Russisch",
+        "ipa": "/ˈrʏ.sis/",
+        "soundRu": "рю́-сис",
+        "en": "Russian",
+        "ru": "русский",
+        "audio": {
+          "nl": "audio/nl/reading/russisch.nl.mp3",
+          "be": "audio/nl/reading/russisch.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "w-v",
+    "pattern": "w · v",
+    "title": "w between v and w; v often like f",
+    "ipa": "/ʋ/ · /v/",
+    "soundEn": "w · v",
+    "soundRu": "в",
+    "rule": "{{w|в}} — мягкое «в»: нижняя губа едва касается зубов, без шума, губы не округляются, как в английском. {{v|в}} в Нидерландах часто звучит почти как «ф»: {{vier|вир|четыре}} — почти «фир». Во Фландрии {{v|в}} звонче.",
+    "examples": [
+      {
+        "text": "water",
+        "ipa": "/ˈʋaː.tər/",
+        "soundRu": "ваа́-тэр",
+        "en": "water",
+        "ru": "вода",
+        "audio": {
+          "nl": "audio/nl/reading/water.nl.mp3",
+          "be": "audio/nl/reading/water.be.mp3"
+        }
+      },
+      {
+        "text": "wat",
+        "ipa": "/ʋɑt/",
+        "soundRu": "ват",
+        "en": "what",
+        "ru": "что",
+        "audio": {
+          "nl": "audio/nl/reading/wat.nl.mp3",
+          "be": "audio/nl/reading/wat.be.mp3"
+        }
+      },
+      {
+        "text": "waar",
+        "ipa": "/ʋaːr/",
+        "soundRu": "ваар",
+        "en": "where",
+        "ru": "где",
+        "audio": {
+          "nl": "audio/nl/reading/waar.nl.mp3",
+          "be": "audio/nl/reading/waar.be.mp3"
+        }
+      },
+      {
+        "text": "vis",
+        "ipa": "/vɪs/",
+        "soundRu": "вис",
+        "en": "fish",
+        "ru": "рыба",
+        "audio": {
+          "nl": "audio/nl/reading/vis.nl.mp3",
+          "be": "audio/nl/reading/vis.be.mp3"
+        }
+      },
+      {
+        "text": "van",
+        "ipa": "/vɑn/",
+        "soundRu": "ван",
+        "en": "of, from",
+        "ru": "из, от",
+        "audio": {
+          "nl": "audio/nl/reading/van.nl.mp3",
+          "be": "audio/nl/reading/van.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "j-tj-sj",
+    "pattern": "j · tj · sj",
+    "title": "j = “y”; tj and sj soften",
+    "ipa": "/j/ · /c/ · /ɕ/",
+    "soundEn": "y · ty · sh",
+    "soundRu": "й · ть · шь",
+    "rule": "{{j|й}} читается «й»: {{ja|яа|да}} — «яа». В сочетаниях {{tj|ть}} и {{sj|шь}} звук смягчается: {{katje|ка́-тье|котёнок}} — «ка́-тье», {{meisje|мэ́й-шье|девочка}} — «мэ́й-шье». Так звучат многие уменьшительные слова.",
+    "examples": [
+      {
+        "text": "ja",
+        "ipa": "/jaː/",
+        "soundRu": "яа",
+        "en": "yes",
+        "ru": "да",
+        "audio": {
+          "nl": "audio/nl/reading/ja.nl.mp3",
+          "be": "audio/nl/reading/ja.be.mp3"
+        }
+      },
+      {
+        "text": "jij",
+        "ipa": "/jɛi/",
+        "soundRu": "ей",
+        "en": "you",
+        "ru": "ты",
+        "audio": {
+          "nl": "audio/nl/reading/jij.nl.mp3",
+          "be": "audio/nl/reading/jij.be.mp3"
+        }
+      },
+      {
+        "text": "katje",
+        "ipa": "/ˈkɑ.cə/",
+        "soundRu": "ка́-тье",
+        "en": "kitten",
+        "ru": "котёнок",
+        "audio": {
+          "nl": "audio/nl/reading/katje.nl.mp3",
+          "be": "audio/nl/reading/katje.be.mp3"
+        }
+      },
+      {
+        "text": "meisje",
+        "ipa": "/ˈmɛi.ɕə/",
+        "soundRu": "мэ́й-шье",
+        "en": "girl",
+        "ru": "девочка",
+        "audio": {
+          "nl": "audio/nl/reading/meisje.nl.mp3",
+          "be": "audio/nl/reading/meisje.be.mp3"
+        }
+      },
+      {
+        "text": "sjaal",
+        "ipa": "/ʃaːl/",
+        "soundRu": "шаал",
+        "en": "scarf",
+        "ru": "шарф",
+        "audio": {
+          "nl": "audio/nl/reading/sjaal.nl.mp3",
+          "be": "audio/nl/reading/sjaal.be.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  }
+]
