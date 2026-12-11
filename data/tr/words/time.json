@@ -1,0 +1,659 @@
+[
+  {
+    "id": "bugun",
+    "text": "bugün",
+    "en": "Today",
+    "ru": "Сегодня",
+    "ipa": "/ˈbu.ɡyn/",
+    "soundEn": "BOO-gün",
+    "soundRu": "бу́-гюн",
+    "breakdown": [
+      {
+        "text": "bu",
+        "soundRu": "бу",
+        "en": "this",
+        "ru": "этот"
+      },
+      {
+        "text": "gün",
+        "soundRu": "гюн",
+        "en": "day",
+        "ru": "день"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/bugun.mp3",
+    "verified": false
+  },
+  {
+    "id": "yarin",
+    "text": "yarın",
+    "en": "Tomorrow",
+    "ru": "Завтра",
+    "ipa": "/ˈja.ɾɯn/",
+    "soundEn": "YA-ruhn",
+    "soundRu": "я́-рын",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/yarin.mp3",
+    "verified": false
+  },
+  {
+    "id": "dun",
+    "text": "dün",
+    "en": "Yesterday",
+    "ru": "Вчера",
+    "ipa": "/dyn/",
+    "soundEn": "dün",
+    "soundRu": "дюн",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/dun.mp3",
+    "verified": false
+  },
+  {
+    "id": "simdi",
+    "text": "şimdi",
+    "en": "Now",
+    "ru": "Сейчас",
+    "ipa": "/ˈʃim.di/",
+    "soundEn": "SHEEM-dee",
+    "soundRu": "ши́м-ди",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/simdi.mp3",
+    "verified": false
+  },
+  {
+    "id": "hemen",
+    "text": "hemen",
+    "en": "Right away",
+    "ru": "Сразу, сейчас же",
+    "ipa": "/ˈhe.men/",
+    "soundEn": "HEH-men",
+    "soundRu": "хэ́-мэн",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/hemen.mp3",
+    "verified": false
+  },
+  {
+    "id": "sonra",
+    "text": "sonra",
+    "en": "Later, after",
+    "ru": "Потом, после",
+    "ipa": "/ˈson.ɾa/",
+    "soundEn": "SON-ra",
+    "soundRu": "со́н-ра",
+    "context": "Ставится после слова: {{yemekten sonra|е-мэк-тэ́н со́н-ра|после еды}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/sonra.mp3",
+    "verified": false
+  },
+  {
+    "id": "once",
+    "text": "önce",
+    "en": "Before, ago",
+    "ru": "Раньше, до, назад",
+    "ipa": "/øn.ˈd͡ʒe/",
+    "soundEn": "ön-JEH",
+    "soundRu": "ён-джэ́",
+    "context": "Ставится после слова: {{iki gün önce|и-ки́ гюн ён-джэ́|два дня назад}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/once.mp3",
+    "verified": false
+  },
+  {
+    "id": "yakinda",
+    "text": "yakında",
+    "en": "Soon",
+    "ru": "Скоро",
+    "ipa": "/ja.kɯn.ˈda/",
+    "soundEn": "ya-kuhn-DA",
+    "soundRu": "я-кын-да́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/yakinda.mp3",
+    "verified": false
+  },
+  {
+    "id": "erken",
+    "text": "erken",
+    "en": "Early",
+    "ru": "Рано",
+    "ipa": "/eɾ.ˈken/",
+    "soundEn": "er-KEN",
+    "soundRu": "эр-кэ́н",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/erken.mp3",
+    "verified": false
+  },
+  {
+    "id": "gec",
+    "text": "geç",
+    "en": "Late",
+    "ru": "Поздно",
+    "ipa": "/ɡet͡ʃ/",
+    "soundEn": "gech",
+    "soundRu": "гэч",
+    "context": "{{Geç kaldım|гэч кал-ды́м|я опоздал}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/gec.mp3",
+    "verified": false
+  },
+  {
+    "id": "hala-still",
+    "text": "hâlâ",
+    "en": "Still",
+    "ru": "Всё ещё",
+    "ipa": "/ˈhaː.laː/",
+    "soundEn": "HAA-laa",
+    "soundRu": "хаа́-ляа",
+    "context": "Без значка {{hala|ха-ла́|тётя}} — это «тётя».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/hala-still.mp3",
+    "verified": false
+  },
+  {
+    "id": "zaten",
+    "text": "zaten",
+    "en": "Already, anyway",
+    "ru": "И так, уже",
+    "ipa": "/ˈza.ten/",
+    "soundEn": "ZA-ten",
+    "soundRu": "за́-тэн",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/zaten.mp3",
+    "verified": false
+  },
+  {
+    "id": "her-zaman",
+    "text": "her zaman",
+    "en": "Always",
+    "ru": "Всегда",
+    "ipa": "/heɾ za.ˈman/",
+    "soundEn": "her za-MAN",
+    "soundRu": "хэр за-ма́н",
+    "breakdown": [
+      {
+        "text": "her",
+        "soundRu": "хэр",
+        "en": "every",
+        "ru": "каждый"
+      },
+      {
+        "text": "zaman",
+        "soundRu": "за-ма́н",
+        "en": "time",
+        "ru": "время"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/her-zaman.mp3",
+    "verified": false
+  },
+  {
+    "id": "bazen",
+    "text": "bazen",
+    "en": "Sometimes",
+    "ru": "Иногда",
+    "ipa": "/ˈba.zen/",
+    "soundEn": "BA-zen",
+    "soundRu": "ба́-зэн",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/bazen.mp3",
+    "verified": false
+  },
+  {
+    "id": "sik-sik",
+    "text": "sık sık",
+    "en": "Often",
+    "ru": "Часто",
+    "ipa": "/sɯk sɯk/",
+    "soundEn": "suhk suhk",
+    "soundRu": "сык сык",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/sik-sik.mp3",
+    "verified": false
+  },
+  {
+    "id": "hic",
+    "text": "hiç",
+    "en": "Never, not at all (with “not”)",
+    "ru": "Совсем, никогда (с отрицанием)",
+    "ipa": "/hit͡ʃ/",
+    "soundEn": "heech",
+    "soundRu": "хич",
+    "context": "{{Hiç gitmedim|хич ги́т-мэ-дим|я ни разу не ходил (не ездил)}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/hic.mp3",
+    "verified": false
+  },
+  {
+    "id": "sabah",
+    "text": "sabah",
+    "en": "Morning",
+    "ru": "Утро, утром",
+    "ipa": "/sa.ˈbah/",
+    "soundEn": "sa-BAH",
+    "soundRu": "са-ба́х",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/sabah.mp3",
+    "verified": false
+  },
+  {
+    "id": "ogle",
+    "text": "öğle",
+    "en": "Noon",
+    "ru": "Полдень",
+    "ipa": "/øː.ˈle/",
+    "soundEn": "öö-LEH",
+    "soundRu": "ёё-лэ́",
+    "context": "{{öğle yemeği|ёё-лэ́ е-мэ-и́|обед}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/ogle.mp3",
+    "verified": false
+  },
+  {
+    "id": "ogleden-sonra",
+    "text": "öğleden sonra",
+    "en": "Afternoon",
+    "ru": "После обеда, днём",
+    "ipa": "/øː.le.ˈden ˈson.ɾa/",
+    "soundEn": "öö-leh-DEN SON-ra",
+    "soundRu": "ёё-лэ-дэ́н со́н-ра",
+    "breakdown": [
+      {
+        "text": "öğleden",
+        "soundRu": "ёё-лэ-дэ́н",
+        "en": "from noon",
+        "ru": "от полудня"
+      },
+      {
+        "text": "sonra",
+        "soundRu": "со́н-ра",
+        "en": "after",
+        "ru": "после"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/ogleden-sonra.mp3",
+    "verified": false
+  },
+  {
+    "id": "aksam",
+    "text": "akşam",
+    "en": "Evening",
+    "ru": "Вечер, вечером",
+    "ipa": "/ak.ˈʃam/",
+    "soundEn": "ak-SHAM",
+    "soundRu": "ак-ша́м",
+    "context": "{{akşam yemeği|ак-ша́м е-мэ-и́|ужин}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/aksam.mp3",
+    "verified": false
+  },
+  {
+    "id": "gece",
+    "text": "gece",
+    "en": "Night",
+    "ru": "Ночь, ночью",
+    "ipa": "/ɡe.ˈd͡ʒe/",
+    "soundEn": "geh-JEH",
+    "soundRu": "гэ-джэ́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/gece.mp3",
+    "verified": false
+  },
+  {
+    "id": "gun",
+    "text": "gün",
+    "en": "Day",
+    "ru": "День",
+    "ipa": "/ɡyn/",
+    "soundEn": "gün",
+    "soundRu": "гюн",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/gun.mp3",
+    "verified": false
+  },
+  {
+    "id": "hafta",
+    "text": "hafta",
+    "en": "Week",
+    "ru": "Неделя",
+    "ipa": "/haf.ˈta/",
+    "soundEn": "haf-TA",
+    "soundRu": "хаф-та́",
+    "context": "{{hafta sonu|хаф-та́ со-ну́|выходные}}, дословно «конец недели».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/hafta.mp3",
+    "verified": false
+  },
+  {
+    "id": "ay",
+    "text": "ay",
+    "en": "Month; moon",
+    "ru": "Месяц; луна",
+    "ipa": "/aj/",
+    "soundEn": "ay",
+    "soundRu": "ай",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/ay.mp3",
+    "verified": false
+  },
+  {
+    "id": "yil",
+    "text": "yıl",
+    "en": "Year",
+    "ru": "Год",
+    "ipa": "/jɯl/",
+    "soundEn": "yuhl",
+    "soundRu": "йыл",
+    "context": "В разговоре так же часто {{sene|сэ-нэ́|год}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/yil.mp3",
+    "verified": false
+  },
+  {
+    "id": "saat",
+    "text": "saat",
+    "en": "Hour; clock; o’clock",
+    "ru": "Час; часы",
+    "ipa": "/sa.ˈat/",
+    "soundEn": "sa-AT",
+    "soundRu": "са-а́т",
+    "context": "И «час», и «часы» на руке, и «который час».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/saat.mp3",
+    "verified": false
+  },
+  {
+    "id": "dakika",
+    "text": "dakika",
+    "en": "Minute",
+    "ru": "Минута",
+    "ipa": "/da.ki.ˈka/",
+    "soundEn": "da-kee-KA",
+    "soundRu": "да-ки-ка́",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/dakika.mp3",
+    "verified": false
+  },
+  {
+    "id": "ceyrek",
+    "text": "çeyrek",
+    "en": "Quarter (of an hour)",
+    "ru": "Четверть (часа)",
+    "ipa": "/t͡ʃej.ˈɾek/",
+    "soundEn": "chey-REK",
+    "soundRu": "чэй-рэ́к",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/ceyrek.mp3",
+    "verified": false
+  },
+  {
+    "id": "bucuk",
+    "text": "buçuk",
+    "en": "And a half (after a number)",
+    "ru": "С половиной",
+    "ipa": "/bu.ˈt͡ʃuk/",
+    "soundEn": "boo-CHOOK",
+    "soundRu": "бу-чу́к",
+    "context": "Только после числа: {{iki buçuk|и-ки́ бу-чу́к|два с половиной}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/bucuk.mp3",
+    "verified": false
+  },
+  {
+    "id": "yarim",
+    "text": "yarım",
+    "en": "Half",
+    "ru": "Половина",
+    "ipa": "/ja.ˈɾɯm/",
+    "soundEn": "ya-RUHM",
+    "soundRu": "я-ры́м",
+    "context": "Сама по себе половина: {{yarım saat|я-ры́м са-а́т|полчаса}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/tr/words/yarim.mp3",
+    "verified": false
+  },
+  {
+    "id": "rule-saat-kac",
+    "title": "What time is it? It’s three",
+    "rule": "{{Saat kaç?|са-а́т кач|который час?}} Ответ: {{Saat üç|са-а́т юч|три часа}}. Обычно считают до двенадцати и, если надо, уточняют: {{sabah|са-ба́х|утра}}, {{akşam|ак-ша́м|вечера}}.",
+    "examples": [
+      {
+        "text": "Saat kaç?",
+        "ipa": "/sa.ˈat kat͡ʃ/",
+        "soundRu": "са-а́т кач",
+        "en": "What time is it?",
+        "ru": "Который час?",
+        "audio": "audio/tr/words/saat-kac.mp3"
+      },
+      {
+        "text": "Saat üç.",
+        "ipa": "/sa.ˈat yt͡ʃ/",
+        "soundRu": "са-а́т юч",
+        "en": "It’s three o’clock.",
+        "ru": "Три часа.",
+        "audio": "audio/tr/words/saat-uc.mp3"
+      },
+      {
+        "text": "Saat on bir.",
+        "ipa": "/sa.ˈat on biɾ/",
+        "soundRu": "са-а́т он бир",
+        "en": "It’s eleven o’clock.",
+        "ru": "Одиннадцать часов.",
+        "audio": "audio/tr/words/saat-on-bir.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-bucuk",
+    "title": "Half past: buçuk",
+    "rule": "Половина — {{buçuk|бу-чу́к|с половиной}} после часа: {{Saat üç buçuk|са-а́т юч бу-чу́к|половина четвёртого}}, дословно «три с половиной». Только 12:30 и 0:30 называют {{yarım|я-ры́м|половина}}: {{Saat yarım|са-а́т я-ры́м|половина первого}}.",
+    "examples": [
+      {
+        "text": "Saat üç buçuk.",
+        "ipa": "/sa.ˈat yt͡ʃ bu.ˈt͡ʃuk/",
+        "soundRu": "са-а́т юч бу-чу́к",
+        "en": "It’s half past three.",
+        "ru": "Половина четвёртого.",
+        "audio": "audio/tr/words/saat-uc-bucuk.mp3"
+      },
+      {
+        "text": "Saat yarım.",
+        "ipa": "/sa.ˈat ja.ˈɾɯm/",
+        "soundRu": "са-а́т я-ры́м",
+        "en": "It’s half past twelve.",
+        "ru": "Половина первого.",
+        "audio": "audio/tr/words/saat-yarim.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-gecivor-var",
+    "title": "Past and to: geçiyor and var",
+    "rule": "«Прошло» — {{geçiyor|гэ-чи́-йор|проходит}}, а час получает окончание {{-ü|ю|винительный падеж}} / {{-i|и|винительный падеж}}: {{Üçü çeyrek geçiyor|ю-чю́ чэй-рэ́к гэ-чи́-йор|четверть четвёртого}}, {{Üçü on geçiyor|ю-чю́ он гэ-чи́-йор|десять минут четвёртого}}. «Без» — {{var|вар|есть}}, а час получает окончание «к»: {{Dörde çeyrek var|дёр-дэ́ чэй-рэ́к вар|без четверти четыре}}, дословно «до четырёх есть четверть». Окончания меняются по гармонии гласных: {{dörde|дёр-дэ́|к четырём}}, {{beşe|бэ-шэ́|к пяти}}, {{altıya|ал-ты-я́|к шести}}.",
+    "examples": [
+      {
+        "text": "Saat üçü çeyrek geçiyor.",
+        "ipa": "/sa.ˈat y.ˈt͡ʃy t͡ʃej.ˈɾek ɡe.ˈt͡ʃi.joɾ/",
+        "soundRu": "са-а́т ю-чю́ чэй-рэ́к гэ-чи́-йор",
+        "en": "3:15",
+        "ru": "Четверть четвёртого.",
+        "audio": "audio/tr/words/saat-ucu-ceyrek-geciyor.mp3"
+      },
+      {
+        "text": "Saat üçü on geçiyor.",
+        "ipa": "/sa.ˈat y.ˈt͡ʃy on ɡe.ˈt͡ʃi.joɾ/",
+        "soundRu": "са-а́т ю-чю́ он гэ-чи́-йор",
+        "en": "3:10",
+        "ru": "Десять минут четвёртого.",
+        "audio": "audio/tr/words/saat-ucu-on-geciyor.mp3"
+      },
+      {
+        "text": "Saat dörde çeyrek var.",
+        "ipa": "/sa.ˈat døɾ.ˈde t͡ʃej.ˈɾek vaɾ/",
+        "soundRu": "са-а́т дёр-дэ́ чэй-рэ́к вар",
+        "en": "3:45",
+        "ru": "Без четверти четыре.",
+        "audio": "audio/tr/words/saat-dorde-ceyrek-var.mp3"
+      },
+      {
+        "text": "Saat dörde on var.",
+        "ipa": "/sa.ˈat døɾ.ˈde on vaɾ/",
+        "soundRu": "са-а́т дёр-дэ́ он вар",
+        "en": "3:50",
+        "ru": "Без десяти четыре.",
+        "audio": "audio/tr/words/saat-dorde-on-var.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-kacta",
+    "title": "At what time? Saat kaçta?",
+    "rule": "«Во сколько?» — {{Saat kaçta?|са-а́т кач-та́|во сколько?}} В ответе час получает окончание «в»: {{-de|дэ|в}} / {{-da|да|в}}, а после глухих согласных {{-te|тэ|в}} / {{-ta|та|в}}: {{saat üçte|са-а́т юч-тэ́|в три часа}}, {{saat dokuzda|са-а́т до-куз-да́|в девять}}, {{saat üç buçukta|са-а́т юч бу-чук-та́|в половине четвёртого}}.",
+    "examples": [
+      {
+        "text": "Saat kaçta?",
+        "ipa": "/sa.ˈat kat͡ʃ.ˈta/",
+        "soundRu": "са-а́т кач-та́",
+        "en": "At what time?",
+        "ru": "Во сколько?",
+        "audio": "audio/tr/words/saat-kacta.mp3"
+      },
+      {
+        "text": "Saat üçte.",
+        "ipa": "/sa.ˈat yt͡ʃ.ˈte/",
+        "soundRu": "са-а́т юч-тэ́",
+        "en": "At three o’clock.",
+        "ru": "В три часа.",
+        "audio": "audio/tr/words/saat-ucte.mp3"
+      },
+      {
+        "text": "Saat dokuzda.",
+        "ipa": "/sa.ˈat do.kuz.ˈda/",
+        "soundRu": "са-а́т до-куз-да́",
+        "en": "At nine o’clock.",
+        "ru": "В девять часов.",
+        "audio": "audio/tr/words/saat-dokuzda.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-dates",
+    "title": "Dates: 1 Mayıs",
+    "rule": "Даты называют обычными, не порядковыми, числами: 1 {{Mayıs|ма́-йыс|мая}} читается {{bir Mayıs|бир ма́-йыс|первое мая}}. В дате месяц и день недели пишут с большой буквы, а просто так — с маленькой. «Какое сегодня число?» — {{Bugün ayın kaçı?|бу́-гюн а-йы́н ка-чы́|какое сегодня число?}}, дословно «сегодня которое месяца?».",
+    "examples": [
+      {
+        "text": "1 Mayıs",
+        "ipa": "/biɾ ˈma.jɯs/",
+        "soundRu": "бир ма́-йыс",
+        "en": "1 May",
+        "ru": "первое мая",
+        "audio": "audio/tr/words/1-mayis.mp3"
+      },
+      {
+        "text": "15 Temmuz",
+        "ipa": "/on beʃ tem.ˈmuz/",
+        "soundRu": "он бэш тэм-му́з",
+        "en": "15 July",
+        "ru": "пятнадцатое июля",
+        "audio": "audio/tr/words/15-temmuz.mp3"
+      },
+      {
+        "text": "29 Ekim",
+        "ipa": "/jiɾ.ˈmi do.ˈkuz e.ˈkim/",
+        "soundRu": "йир-ми́ до-ку́з э-ки́м",
+        "en": "29 October",
+        "ru": "двадцать девятое октября",
+        "audio": "audio/tr/words/29-ekim.mp3"
+      },
+      {
+        "text": "Bugün ayın kaçı?",
+        "ipa": "/ˈbu.ɡyn a.ˈjɯn ka.ˈt͡ʃɯ/",
+        "soundRu": "бу́-гюн а-йы́н ка-чы́",
+        "en": "What’s the date today?",
+        "ru": "Какое сегодня число?",
+        "audio": "audio/tr/words/bugun-ayin-kaci.mp3"
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
+  }
+]

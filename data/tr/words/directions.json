@@ -1,0 +1,301 @@
+[
+  {
+    "id": "sol",
+    "text": "sol",
+    "en": "Left",
+    "ru": "Лево, левый",
+    "ipa": "/sol/",
+    "soundEn": "sol",
+    "soundRu": "сол",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 1
+    },
+    "audio": "audio/tr/words/sol.mp3",
+    "verified": false
+  },
+  {
+    "id": "sag",
+    "text": "sağ",
+    "en": "Right",
+    "ru": "Право, правый",
+    "ipa": "/saː/",
+    "soundEn": "saa",
+    "soundRu": "саа",
+    "context": "Ещё значит «живой, здоровый», отсюда {{sağ ol|саа ол|спасибо}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "audio": "audio/tr/words/sag.mp3",
+    "verified": false
+  },
+  {
+    "id": "sola",
+    "text": "sola",
+    "en": "To the left",
+    "ru": "Налево",
+    "ipa": "/so.ˈla/",
+    "soundEn": "soh-LA",
+    "soundRu": "со-ла́",
+    "context": "Окончание {{-a|а|куда}} значит «куда»: {{Sola dönün|со-ла́ дё́-нюн|поверните налево}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 3
+    },
+    "audio": "audio/tr/words/sola.mp3",
+    "verified": false
+  },
+  {
+    "id": "saga",
+    "text": "sağa",
+    "en": "To the right",
+    "ru": "Направо",
+    "ipa": "/saː/",
+    "soundEn": "saa",
+    "soundRu": "саа",
+    "context": "{{Sağa dönün|саа дё́-нюн|поверните направо}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "audio": "audio/tr/words/saga.mp3",
+    "verified": false,
+    "doubt": "Читается как одно долгое «саа», с ударением на конце? Проверить."
+  },
+  {
+    "id": "duz",
+    "text": "düz",
+    "en": "Straight",
+    "ru": "Прямо",
+    "ipa": "/dyz/",
+    "soundEn": "düz",
+    "soundRu": "дюз",
+    "context": "{{Düz gidin|дюз ги́-дин|идите прямо}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "audio": "audio/tr/words/duz.mp3",
+    "verified": false
+  },
+  {
+    "id": "dumduz",
+    "text": "dümdüz",
+    "en": "Straight on (all the way)",
+    "ru": "Всё время прямо",
+    "ipa": "/ˈdym.dyz/",
+    "soundEn": "DÜM-düz",
+    "soundRu": "дю́м-дюз",
+    "context": "Усиленное {{düz|дюз|прямо}}: «совсем прямо, никуда не сворачивая».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": "audio/tr/words/dumduz.mp3",
+    "verified": false
+  },
+  {
+    "id": "geri",
+    "text": "geri",
+    "en": "Back",
+    "ru": "Назад",
+    "ipa": "/ɡe.ˈɾi/",
+    "soundEn": "geh-REE",
+    "soundRu": "гэ-ри́",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "audio": "audio/tr/words/geri.mp3",
+    "verified": false
+  },
+  {
+    "id": "burada",
+    "text": "burada",
+    "en": "Here",
+    "ru": "Здесь",
+    "ipa": "/ˈbu.ɾa.da/",
+    "soundEn": "BOO-ra-da",
+    "soundRu": "бу́-ра-да",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": "audio/tr/words/burada.mp3",
+    "verified": false
+  },
+  {
+    "id": "surada",
+    "text": "şurada",
+    "en": "There (near)",
+    "ru": "Вон там (рядом)",
+    "ipa": "/ˈʃu.ɾa.da/",
+    "soundEn": "SHOO-ra-da",
+    "soundRu": "шу́-ра-да",
+    "context": "Близко, там, куда показываю. Подальше — {{orada|о́-ра-да|там}}.",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "audio": "audio/tr/words/surada.mp3",
+    "verified": false
+  },
+  {
+    "id": "orada",
+    "text": "orada",
+    "en": "There (far)",
+    "ru": "Там",
+    "ipa": "/ˈo.ɾa.da/",
+    "soundEn": "OH-ra-da",
+    "soundRu": "о́-ра-да",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "audio": "audio/tr/words/orada.mp3",
+    "verified": false
+  },
+  {
+    "id": "yukari",
+    "text": "yukarı",
+    "en": "Up",
+    "ru": "Наверх, вверху",
+    "ipa": "/ˈju.ka.ɾɯ/",
+    "soundEn": "YOO-ka-ruh",
+    "soundRu": "ю́-ка-ры",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "audio": "audio/tr/words/yukari.mp3",
+    "verified": false
+  },
+  {
+    "id": "asagi",
+    "text": "aşağı",
+    "en": "Down",
+    "ru": "Вниз, внизу",
+    "ipa": "/ˈa.ʃa.ɯ/",
+    "soundEn": "A-sha-uh",
+    "soundRu": "а́-ша-ы",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": "audio/tr/words/asagi.mp3",
+    "verified": false
+  },
+  {
+    "id": "yakin",
+    "text": "yakın",
+    "en": "Near",
+    "ru": "Близко",
+    "ipa": "/ja.ˈkɯn/",
+    "soundEn": "ya-KUHN",
+    "soundRu": "я-кы́н",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 13
+    },
+    "audio": "audio/tr/words/yakin.mp3",
+    "verified": false
+  },
+  {
+    "id": "uzak",
+    "text": "uzak",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/u.ˈzak/",
+    "soundEn": "oo-ZAK",
+    "soundRu": "у-за́к",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 14
+    },
+    "audio": "audio/tr/words/uzak.mp3",
+    "verified": false
+  },
+  {
+    "id": "kose",
+    "text": "köşe",
+    "en": "Corner",
+    "ru": "Угол",
+    "ipa": "/kø.ˈʃe/",
+    "soundEn": "kö-SHEH",
+    "soundRu": "кё-шэ́",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 15
+    },
+    "audio": "audio/tr/words/kose.mp3",
+    "verified": false
+  },
+  {
+    "id": "karsi",
+    "text": "karşı",
+    "en": "Opposite",
+    "ru": "Напротив",
+    "ipa": "/kaɾ.ˈʃɯ/",
+    "soundEn": "kar-SHUH",
+    "soundRu": "кар-шы́",
+    "context": "Чаще с окончанием: {{karşıda|кар-шы-да́|напротив}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 16
+    },
+    "audio": "audio/tr/words/karsi.mp3",
+    "verified": false
+  }
+]

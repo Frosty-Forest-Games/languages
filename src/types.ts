@@ -1,6 +1,6 @@
 // Shapes of the config and content files in data/. See docs/00-APP-PLAN.md §4 for the fields.
 
-export type LangCode = 'ka' | 'pl' | 'fr' | 'es' | 'hy' | 'sv' | 'no' | 'da' | 'en';
+export type LangCode = 'ka' | 'pl' | 'fr' | 'es' | 'hy' | 'sv' | 'no' | 'da' | 'tr' | 'en';
 export type SectionId = 'letters' | 'reading' | 'words' | 'phrases';
 export type Mode = 'learn' | 'test' | 'quiz';
 export type Gender = 'm' | 'f' | 'n';

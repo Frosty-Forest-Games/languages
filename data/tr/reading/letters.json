@@ -1,0 +1,434 @@
+[
+  {
+    "id": "c-dj",
+    "pattern": "c",
+    "title": "C: always “dj”",
+    "ipa": "/d͡ʒ/",
+    "soundEn": "j (as in “jam”)",
+    "soundRu": "дж",
+    "rule": "Главная ловушка для тех, кто читает латиницу: {{c|дж}} всегда читается «дж», никогда не «к» и не «ц»: {{Cuma|джу-ма́|пятница}}, {{cep|джэп|карман}}. Это звонкая пара к {{ç|ч}}.",
+    "examples": [
+      {
+        "text": "cami",
+        "ipa": "/d͡ʒa.ˈmi/",
+        "soundRu": "джа-ми́",
+        "en": "mosque",
+        "ru": "мечеть",
+        "audio": "audio/tr/reading/cami.mp3"
+      },
+      {
+        "text": "Cuma",
+        "ipa": "/d͡ʒu.ˈma/",
+        "soundRu": "джу-ма́",
+        "en": "Friday",
+        "ru": "пятница",
+        "audio": "audio/tr/reading/cuma.mp3"
+      },
+      {
+        "text": "cep",
+        "ipa": "/d͡ʒep/",
+        "soundRu": "джэп",
+        "en": "pocket",
+        "ru": "карман",
+        "audio": "audio/tr/reading/cep.mp3"
+      },
+      {
+        "text": "acil",
+        "ipa": "/a.ˈd͡ʒil/",
+        "soundRu": "а-джи́ль",
+        "en": "urgent",
+        "ru": "срочный",
+        "audio": "audio/tr/reading/acil.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "c-cedilla",
+    "pattern": "ç",
+    "title": "Ç: “ch”",
+    "ipa": "/t͡ʃ/",
+    "soundEn": "ch",
+    "soundRu": "ч",
+    "rule": "{{ç|ч}} с хвостиком — это «ч»: {{çay|чай|чай}}, {{üç|юч|три}}. Без хвостика {{c|дж}} — это «дж», так что хвостик важен.",
+    "examples": [
+      {
+        "text": "çay",
+        "ipa": "/t͡ʃaj/",
+        "soundRu": "чай",
+        "en": "tea",
+        "ru": "чай",
+        "audio": "audio/tr/reading/cay.mp3"
+      },
+      {
+        "text": "çok",
+        "ipa": "/t͡ʃok/",
+        "soundRu": "чок",
+        "en": "very, a lot",
+        "ru": "очень, много",
+        "audio": "audio/tr/reading/cok.mp3"
+      },
+      {
+        "text": "üç",
+        "ipa": "/yt͡ʃ/",
+        "soundRu": "юч",
+        "en": "three",
+        "ru": "три",
+        "audio": "audio/tr/reading/uc.mp3"
+      },
+      {
+        "text": "çiçek",
+        "ipa": "/t͡ʃi.ˈt͡ʃek/",
+        "soundRu": "чи-чэ́к",
+        "en": "flower",
+        "ru": "цветок",
+        "audio": "audio/tr/reading/cicek.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "s-cedilla",
+    "pattern": "ş",
+    "title": "Ş: “sh”",
+    "ipa": "/ʃ/",
+    "soundEn": "sh",
+    "soundRu": "ш",
+    "rule": "{{ş|ш}} с хвостиком — это «ш»: {{şimdi|ши́м-ди|сейчас}}, {{beş|бэш|пять}}. Без хвостика {{s|с}} — обычное «с».",
+    "examples": [
+      {
+        "text": "şimdi",
+        "ipa": "/ˈʃim.di/",
+        "soundRu": "ши́м-ди",
+        "en": "now",
+        "ru": "сейчас",
+        "audio": "audio/tr/reading/simdi.mp3"
+      },
+      {
+        "text": "beş",
+        "ipa": "/beʃ/",
+        "soundRu": "бэш",
+        "en": "five",
+        "ru": "пять",
+        "audio": "audio/tr/reading/bes.mp3"
+      },
+      {
+        "text": "şeker",
+        "ipa": "/ʃe.ˈkeɾ/",
+        "soundRu": "шэ-кэ́р",
+        "en": "sugar",
+        "ru": "сахар",
+        "audio": "audio/tr/reading/seker.mp3"
+      },
+      {
+        "text": "şehir",
+        "ipa": "/ʃe.ˈhiɾ/",
+        "soundRu": "шэ-хи́р",
+        "en": "city",
+        "ru": "город",
+        "audio": "audio/tr/reading/sehir.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "soft-g",
+    "pattern": "ğ",
+    "title": "Ğ: the soft g, never “g”",
+    "ipa": "/ː/",
+    "soundEn": "silent: makes the vowel before it long",
+    "soundRu": "не читается",
+    "rule": "{{ğ|не читается}} ({{yumuşak ge|ю-му-ша́к гэ|мягкое г}}) никогда не звучит как «г». После гласной, перед согласной или на конце слова, она удлиняет эту гласную: {{dağ|даа|гора}}, {{öğretmen|ёё-рэт-мэ́н|учитель}}. Между двумя одинаковыми гласными они сливаются в одну долгую: {{ağaç|аач|дерево}}. Между разными гласными её почти не слышно, иногда как лёгкое «й»: {{değil|дэ́-иль|не (является)}}. С этой буквы не начинается ни одно слово. Долгий звук в чтении записан двумя буквами.",
+    "examples": [
+      {
+        "text": "dağ",
+        "ipa": "/daː/",
+        "soundRu": "даа",
+        "en": "mountain",
+        "ru": "гора",
+        "audio": "audio/tr/reading/dag.mp3"
+      },
+      {
+        "text": "ağaç",
+        "ipa": "/aːt͡ʃ/",
+        "soundRu": "аач",
+        "en": "tree",
+        "ru": "дерево",
+        "audio": "audio/tr/reading/agac.mp3"
+      },
+      {
+        "text": "değil",
+        "ipa": "/ˈde.il/",
+        "soundRu": "дэ́-иль",
+        "en": "not",
+        "ru": "не (является)",
+        "audio": "audio/tr/reading/degil.mp3"
+      },
+      {
+        "text": "öğretmen",
+        "ipa": "/øː.ɾet.ˈmen/",
+        "soundRu": "ёё-рэт-мэ́н",
+        "en": "teacher",
+        "ru": "учитель",
+        "audio": "audio/tr/reading/ogretmen.mp3"
+      },
+      {
+        "text": "yağmur",
+        "ipa": "/jaː.ˈmuɾ/",
+        "soundRu": "яа-му́р",
+        "en": "rain",
+        "ru": "дождь",
+        "audio": "audio/tr/reading/yagmur.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false,
+    "doubt": "Между разными гласными ({{değil|дэ́-иль|не}}) многие говорят лёгкое «й»: «дэ-йиль» — проверить, как лучше записать."
+  },
+  {
+    "id": "dotless-i",
+    "pattern": "ı",
+    "title": "I: the dotless i, like “ы”",
+    "ipa": "/ɯ/",
+    "soundEn": "uh (with lips spread)",
+    "soundRu": "ы",
+    "rule": "{{ı|ы}} без точки — это почти русское «ы»: {{kız|кыз|девочка, девушка}}, {{altı|ал-ты́|шесть}}. Заглавная буква тоже без точки: {{I|ы}}.",
+    "examples": [
+      {
+        "text": "kız",
+        "ipa": "/kɯz/",
+        "soundRu": "кыз",
+        "en": "girl",
+        "ru": "девочка, девушка",
+        "audio": "audio/tr/reading/kiz.mp3"
+      },
+      {
+        "text": "altı",
+        "ipa": "/al.ˈtɯ/",
+        "soundRu": "ал-ты́",
+        "en": "six",
+        "ru": "шесть",
+        "audio": "audio/tr/reading/alti.mp3"
+      },
+      {
+        "text": "ılık",
+        "ipa": "/ɯ.ˈlɯk/",
+        "soundRu": "ы-лы́к",
+        "en": "lukewarm",
+        "ru": "тёплый",
+        "audio": "audio/tr/reading/ilik-warm.mp3"
+      },
+      {
+        "text": "kapalı",
+        "ipa": "/ka.pa.ˈlɯ/",
+        "soundRu": "ка-па-лы́",
+        "en": "closed",
+        "ru": "закрыто",
+        "audio": "audio/tr/reading/kapali.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "dots-matter",
+    "pattern": "I ı · İ i",
+    "title": "Dots matter: ı and i",
+    "ipa": "/ɯ/ · /i/",
+    "soundEn": "uh · ee",
+    "soundRu": "ы · и",
+    "rule": "В турецком две разные буквы: {{ı|ы}} без точки и {{i|и}} с точкой. Точка остаётся и в заглавной: {{I|ы}} — это «ы», а {{İ|и}} — это «и». Поэтому {{İstanbul|ис-та́н-бул|Стамбул}} пишут с точкой. Точка меняет смысл: {{kır|кыр|поле, загород}} и {{kir|кир|грязь}}, {{ılık|ы-лы́к|тёплый}} и {{ilik|и-ли́к|костный мозг}}.",
+    "examples": [
+      {
+        "text": "kır",
+        "ipa": "/kɯɾ/",
+        "soundRu": "кыр",
+        "en": "countryside",
+        "ru": "поле, загород",
+        "audio": "audio/tr/reading/kir-countryside.mp3"
+      },
+      {
+        "text": "kir",
+        "ipa": "/kiɾ/",
+        "soundRu": "кир",
+        "en": "dirt",
+        "ru": "грязь",
+        "audio": "audio/tr/reading/kir-dirt.mp3"
+      },
+      {
+        "text": "ılık",
+        "ipa": "/ɯ.ˈlɯk/",
+        "soundRu": "ы-лы́к",
+        "en": "lukewarm",
+        "ru": "тёплый",
+        "audio": "audio/tr/reading/ilik-warm.mp3"
+      },
+      {
+        "text": "ilik",
+        "ipa": "/i.ˈlik/",
+        "soundRu": "и-ли́к",
+        "en": "bone marrow",
+        "ru": "костный мозг",
+        "audio": "audio/tr/reading/ilik-marrow.mp3"
+      },
+      {
+        "text": "İstanbul",
+        "ipa": "/is.ˈtan.bul/",
+        "soundRu": "ис-та́н-бул",
+        "en": "Istanbul",
+        "ru": "Стамбул",
+        "audio": "audio/tr/reading/istanbul.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "o-umlaut",
+    "pattern": "ö",
+    "title": "Ö: like “ё”, without the “y”",
+    "ipa": "/ø/",
+    "soundEn": "ö (an “e” with rounded lips)",
+    "soundRu": "ё",
+    "rule": "{{ö|ё}}: губы округлены, как для «о», а язык — как для «э». Похоже на «ё» в слове «мёд», но в начале слова без «й»: {{ön|ён|перед}} — не «йон». Почти всегда стоит в первом слоге: {{göz|гёз|глаз}}, {{dört|дёрт|четыре}}.",
+    "examples": [
+      {
+        "text": "göz",
+        "ipa": "/ɡøz/",
+        "soundRu": "гёз",
+        "en": "eye",
+        "ru": "глаз",
+        "audio": "audio/tr/reading/goz.mp3"
+      },
+      {
+        "text": "dört",
+        "ipa": "/døɾt/",
+        "soundRu": "дёрт",
+        "en": "four",
+        "ru": "четыре",
+        "audio": "audio/tr/reading/dort.mp3"
+      },
+      {
+        "text": "ön",
+        "ipa": "/øn/",
+        "soundRu": "ён",
+        "en": "front",
+        "ru": "перед",
+        "audio": "audio/tr/reading/on.mp3"
+      },
+      {
+        "text": "gözlük",
+        "ipa": "/ɡøz.ˈlyk/",
+        "soundRu": "гёз-лю́к",
+        "en": "glasses",
+        "ru": "очки",
+        "audio": "audio/tr/reading/gozluk.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "u-umlaut",
+    "pattern": "ü",
+    "title": "Ü: like “ю”, without the “y”",
+    "ipa": "/y/",
+    "soundEn": "ü (an “ee” with rounded lips)",
+    "soundRu": "ю",
+    "rule": "{{ü|ю}}: губы как для «у», язык как для «и», как «ю» в слове «тюль». В начале слова без «й»: {{üç|юч|три}} — не «йуч». {{ütü|ю-тю́|утюг}} — родственник русского «утюг».",
+    "examples": [
+      {
+        "text": "üç",
+        "ipa": "/yt͡ʃ/",
+        "soundRu": "юч",
+        "en": "three",
+        "ru": "три",
+        "audio": "audio/tr/reading/uc.mp3"
+      },
+      {
+        "text": "süt",
+        "ipa": "/syt/",
+        "soundRu": "сют",
+        "en": "milk",
+        "ru": "молоко",
+        "audio": "audio/tr/reading/sut.mp3"
+      },
+      {
+        "text": "gül",
+        "ipa": "/ɡyl/",
+        "soundRu": "гюль",
+        "en": "rose",
+        "ru": "роза",
+        "audio": "audio/tr/reading/gul.mp3"
+      },
+      {
+        "text": "ütü",
+        "ipa": "/y.ˈty/",
+        "soundRu": "ю-тю́",
+        "en": "iron (for clothes)",
+        "ru": "утюг",
+        "audio": "audio/tr/reading/utu.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "j-zh",
+    "pattern": "j",
+    "title": "J: “zh”, in borrowed words",
+    "ipa": "/ʒ/",
+    "soundEn": "zh (as in “measure”)",
+    "soundRu": "ж",
+    "rule": "{{j|ж}} — это «ж». Буква редкая, почти только в словах из французского: {{plaj|плаж|пляж}}, {{garaj|га-ра́ж|гараж}}. Звук «й» пишется буквой {{y|й}}: {{yok|йок|нет}}.",
+    "examples": [
+      {
+        "text": "plaj",
+        "ipa": "/plaʒ/",
+        "soundRu": "плаж",
+        "en": "beach",
+        "ru": "пляж",
+        "audio": "audio/tr/reading/plaj.mp3"
+      },
+      {
+        "text": "garaj",
+        "ipa": "/ɡa.ˈɾaʒ/",
+        "soundRu": "га-ра́ж",
+        "en": "garage",
+        "ru": "гараж",
+        "audio": "audio/tr/reading/garaj.mp3"
+      },
+      {
+        "text": "jandarma",
+        "ipa": "/ʒan.ˈdaɾ.ma/",
+        "soundRu": "жан-да́р-ма",
+        "en": "gendarmerie (rural police)",
+        "ru": "жандармерия",
+        "audio": "audio/tr/reading/jandarma.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  }
+]

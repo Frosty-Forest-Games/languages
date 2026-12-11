@@ -1,0 +1,365 @@
+[
+  {
+    "id": "pazartesi",
+    "text": "pazartesi",
+    "en": "Monday",
+    "ru": "Понедельник",
+    "ipa": "/pa.ˈzaɾ.te.si/",
+    "soundEn": "pa-ZAR-teh-see",
+    "soundRu": "па-за́р-тэ-си",
+    "context": "Дословно «день после базара»: {{pazar|па-за́р|воскресенье; базар}} + {{ertesi|эр-тэ-си́|следующий}}.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/tr/words/pazartesi.mp3",
+    "verified": false
+  },
+  {
+    "id": "sali",
+    "text": "salı",
+    "en": "Tuesday",
+    "ru": "Вторник",
+    "ipa": "/sa.ˈlɯ/",
+    "soundEn": "sa-LUH",
+    "soundRu": "са-лы́",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/tr/words/sali.mp3",
+    "verified": false,
+    "doubt": "Ударение в названиях дней недели — проверить на слух."
+  },
+  {
+    "id": "carsamba",
+    "text": "çarşamba",
+    "en": "Wednesday",
+    "ru": "Среда",
+    "ipa": "/t͡ʃaɾ.ˈʃam.ba/",
+    "soundEn": "char-SHAM-ba",
+    "soundRu": "чар-ша́м-ба",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/tr/words/carsamba.mp3",
+    "verified": false
+  },
+  {
+    "id": "persembe",
+    "text": "perşembe",
+    "en": "Thursday",
+    "ru": "Четверг",
+    "ipa": "/peɾ.ˈʃem.be/",
+    "soundEn": "per-SHEM-beh",
+    "soundRu": "пэр-шэ́м-бэ",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/tr/words/persembe.mp3",
+    "verified": false
+  },
+  {
+    "id": "cuma",
+    "text": "cuma",
+    "en": "Friday",
+    "ru": "Пятница",
+    "ipa": "/d͡ʒu.ˈma/",
+    "soundEn": "joo-MA",
+    "soundRu": "джу-ма́",
+    "context": "День общей пятничной молитвы.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/tr/words/cuma.mp3",
+    "verified": false,
+    "doubt": "Ударение в названиях дней недели — проверить на слух."
+  },
+  {
+    "id": "cumartesi",
+    "text": "cumartesi",
+    "en": "Saturday",
+    "ru": "Суббота",
+    "ipa": "/d͡ʒu.ˈmaɾ.te.si/",
+    "soundEn": "joo-MAR-teh-see",
+    "soundRu": "джу-ма́р-тэ-си",
+    "context": "Дословно «день после пятницы»: {{cuma|джу-ма́|пятница}} + {{ertesi|эр-тэ-си́|следующий}}.",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/tr/words/cumartesi.mp3",
+    "verified": false
+  },
+  {
+    "id": "pazar",
+    "text": "pazar",
+    "en": "Sunday",
+    "ru": "Воскресенье",
+    "ipa": "/pa.ˈzaɾ/",
+    "soundEn": "pa-ZAR",
+    "soundRu": "па-за́р",
+    "context": "Ещё значит «рынок, базар».",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/tr/words/pazar.mp3",
+    "verified": false,
+    "doubt": "Ударение в названиях дней недели — проверить на слух."
+  },
+  {
+    "id": "ocak",
+    "text": "ocak",
+    "en": "January",
+    "ru": "Январь",
+    "ipa": "/o.ˈd͡ʒak/",
+    "soundEn": "oh-JAK",
+    "soundRu": "о-джа́к",
+    "context": "Ещё значит «очаг». В дате с большой буквы: {{1 Ocak|бир о-джа́к|1 января}}.",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/ocak.mp3",
+    "verified": false
+  },
+  {
+    "id": "subat",
+    "text": "şubat",
+    "en": "February",
+    "ru": "Февраль",
+    "ipa": "/ʃu.ˈbat/",
+    "soundEn": "shoo-BAT",
+    "soundRu": "шу-ба́т",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/subat.mp3",
+    "verified": false
+  },
+  {
+    "id": "mart",
+    "text": "mart",
+    "en": "March",
+    "ru": "Март",
+    "ipa": "/maɾt/",
+    "soundEn": "mart",
+    "soundRu": "март",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/mart.mp3",
+    "verified": false
+  },
+  {
+    "id": "nisan",
+    "text": "nisan",
+    "en": "April",
+    "ru": "Апрель",
+    "ipa": "/ni.ˈsan/",
+    "soundEn": "nee-SAN",
+    "soundRu": "ни-са́н",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/nisan.mp3",
+    "verified": false
+  },
+  {
+    "id": "mayis",
+    "text": "mayıs",
+    "en": "May",
+    "ru": "Май",
+    "ipa": "/ˈma.jɯs/",
+    "soundEn": "MA-yuhs",
+    "soundRu": "ма́-йыс",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/mayis.mp3",
+    "verified": false,
+    "doubt": "Ударение — проверить на слух."
+  },
+  {
+    "id": "haziran",
+    "text": "haziran",
+    "en": "June",
+    "ru": "Июнь",
+    "ipa": "/ha.zi.ˈɾan/",
+    "soundEn": "ha-zee-RAN",
+    "soundRu": "ха-зи-ра́н",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/haziran.mp3",
+    "verified": false
+  },
+  {
+    "id": "temmuz",
+    "text": "temmuz",
+    "en": "July",
+    "ru": "Июль",
+    "ipa": "/tem.ˈmuz/",
+    "soundEn": "tem-MOOZ",
+    "soundRu": "тэм-му́з",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/temmuz.mp3",
+    "verified": false
+  },
+  {
+    "id": "agustos",
+    "text": "ağustos",
+    "en": "August",
+    "ru": "Август",
+    "ipa": "/a.us.ˈtos/",
+    "soundEn": "a-oos-TOS",
+    "soundRu": "а-ус-то́с",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/agustos.mp3",
+    "verified": false
+  },
+  {
+    "id": "eylul",
+    "text": "eylül",
+    "en": "September",
+    "ru": "Сентябрь",
+    "ipa": "/ej.ˈlyl/",
+    "soundEn": "ey-LÜL",
+    "soundRu": "эй-лю́ль",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/eylul.mp3",
+    "verified": false
+  },
+  {
+    "id": "ekim",
+    "text": "ekim",
+    "en": "October",
+    "ru": "Октябрь",
+    "ipa": "/e.ˈkim/",
+    "soundEn": "eh-KEEM",
+    "soundRu": "э-ки́м",
+    "context": "Ещё значит «посев».",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/ekim.mp3",
+    "verified": false
+  },
+  {
+    "id": "kasim",
+    "text": "kasım",
+    "en": "November",
+    "ru": "Ноябрь",
+    "ipa": "/ka.ˈsɯm/",
+    "soundEn": "ka-SUHM",
+    "soundRu": "ка-сы́м",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/kasim.mp3",
+    "verified": false
+  },
+  {
+    "id": "aralik",
+    "text": "aralık",
+    "en": "December",
+    "ru": "Декабрь",
+    "ipa": "/a.ɾa.ˈlɯk/",
+    "soundEn": "a-ra-LUHK",
+    "soundRu": "а-ра-лы́к",
+    "context": "Ещё значит «промежуток, щель».",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/tr/words/aralik.mp3",
+    "verified": false
+  },
+  {
+    "id": "ilkbahar",
+    "text": "ilkbahar",
+    "en": "Spring",
+    "ru": "Весна",
+    "ipa": "/ˈilk.ba.haɾ/",
+    "soundEn": "EELK-ba-har",
+    "soundRu": "и́лк-ба-хар",
+    "breakdown": [
+      {
+        "text": "ilk",
+        "soundRu": "илк",
+        "en": "first",
+        "ru": "первый"
+      },
+      {
+        "text": "bahar",
+        "soundRu": "ба-ха́р",
+        "en": "spring",
+        "ru": "весна"
+      }
+    ],
+    "context": "Дословно «первая весна». В сложных словах ударение на первой части.",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/tr/words/ilkbahar.mp3",
+    "verified": false
+  },
+  {
+    "id": "yaz",
+    "text": "yaz",
+    "en": "Summer",
+    "ru": "Лето",
+    "ipa": "/jaz/",
+    "soundEn": "yaz",
+    "soundRu": "яз",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/tr/words/yaz.mp3",
+    "verified": false
+  },
+  {
+    "id": "sonbahar",
+    "text": "sonbahar",
+    "en": "Autumn",
+    "ru": "Осень",
+    "ipa": "/ˈson.ba.haɾ/",
+    "soundEn": "SON-ba-har",
+    "soundRu": "со́н-ба-хар",
+    "breakdown": [
+      {
+        "text": "son",
+        "soundRu": "сон",
+        "en": "last",
+        "ru": "последний"
+      },
+      {
+        "text": "bahar",
+        "soundRu": "ба-ха́р",
+        "en": "spring",
+        "ru": "весна"
+      }
+    ],
+    "context": "Дословно «последняя весна».",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/tr/words/sonbahar.mp3",
+    "verified": false
+  },
+  {
+    "id": "kis",
+    "text": "kış",
+    "en": "Winter",
+    "ru": "Зима",
+    "ipa": "/kɯʃ/",
+    "soundEn": "kuhsh",
+    "soundRu": "кыш",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/tr/words/kis.mp3",
+    "verified": false
+  }
+]

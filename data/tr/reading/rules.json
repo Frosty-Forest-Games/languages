@@ -1,0 +1,246 @@
+[
+  {
+    "id": "vowel-harmony",
+    "pattern": "e i ö ü · a ı o u",
+    "title": "Vowel harmony: why endings change",
+    "rule": "Гласные делятся на передние ({{e|э}}, {{i|и}}, {{ö|ё}}, {{ü|ю}}) и задние ({{a|а}}, {{ı|ы}}, {{o|о}}, {{u|у}}). Окончание подстраивается под последнюю гласную слова. Множественное число: {{evler|эв-лэ́р|дома}}, но {{kitaplar|ки-тап-ла́р|книги}}. «В, на»: {{evde|эв-дэ́|дома, в доме}}, но {{okulda|о-кул-да́|в школе}}. Поэтому одно окончание выглядит по-разному: {{-de|дэ|в}} / {{-da|да|в}}, {{-im|им|мой}} / {{-ım|ым|мой}} / {{-üm|юм|мой}} / {{-um|ум|мой}}. Корень при этом не меняется.",
+    "examples": [
+      {
+        "text": "evler",
+        "ipa": "/ev.ˈleɾ/",
+        "soundRu": "эв-лэ́р",
+        "en": "houses",
+        "ru": "дома",
+        "audio": "audio/tr/reading/evler.mp3"
+      },
+      {
+        "text": "kitaplar",
+        "ipa": "/ki.tap.ˈlaɾ/",
+        "soundRu": "ки-тап-ла́р",
+        "en": "books",
+        "ru": "книги",
+        "audio": "audio/tr/reading/kitaplar.mp3"
+      },
+      {
+        "text": "evde",
+        "ipa": "/ev.ˈde/",
+        "soundRu": "эв-дэ́",
+        "en": "at home",
+        "ru": "дома, в доме",
+        "audio": "audio/tr/reading/evde.mp3"
+      },
+      {
+        "text": "okulda",
+        "ipa": "/o.kul.ˈda/",
+        "soundRu": "о-кул-да́",
+        "en": "at school",
+        "ru": "в школе",
+        "audio": "audio/tr/reading/okulda.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "circumflex",
+    "pattern": "â î û",
+    "title": "The hat: â, î, û",
+    "rule": "Значок «домик» ставят в некоторых заимствованных словах. После {{k|к}}, {{g|г}} и {{l|л}} он смягчает согласную: {{kâr|кяр|прибыль}}, но {{kar|кар|снег}}; {{kâğıt|кя-ы́т|бумага}}. В других словах он означает долгую гласную и тоже различает слова: {{hâlâ|хаа́-ляа|всё ещё}} и {{hala|ха-ла́|тётя (сестра отца)}}. Сегодня значок часто не пишут, так что смотрите по смыслу.",
+    "examples": [
+      {
+        "text": "kâr",
+        "ipa": "/caɾ/",
+        "soundRu": "кяр",
+        "en": "profit",
+        "ru": "прибыль",
+        "audio": "audio/tr/reading/kar-profit.mp3"
+      },
+      {
+        "text": "kar",
+        "ipa": "/kaɾ/",
+        "soundRu": "кар",
+        "en": "snow",
+        "ru": "снег",
+        "audio": "audio/tr/reading/kar-snow.mp3"
+      },
+      {
+        "text": "kâğıt",
+        "ipa": "/ca.ˈɯt/",
+        "soundRu": "кя-ы́т",
+        "en": "paper",
+        "ru": "бумага",
+        "audio": "audio/tr/reading/kagit.mp3"
+      },
+      {
+        "text": "hâlâ",
+        "ipa": "/ˈhaː.laː/",
+        "soundRu": "хаа́-ляа",
+        "en": "still (yet)",
+        "ru": "всё ещё",
+        "audio": "audio/tr/reading/hala-still.mp3"
+      },
+      {
+        "text": "hala",
+        "ipa": "/ha.ˈla/",
+        "soundRu": "ха-ла́",
+        "en": "aunt (father’s sister)",
+        "ru": "тётя (сестра отца)",
+        "audio": "audio/tr/reading/hala-aunt.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "double-consonants",
+    "pattern": "ll · kk · dd",
+    "title": "Double letters are held longer",
+    "rule": "Двойную согласную держат дольше, как в русском «касса»: {{elli|эль-ли́|пятьдесят}} — «эль-ли», не путать с {{eli|э-ли́|его рука}}. Так же {{dikkat|дик-ка́т|внимание}}, {{cadde|джад-дэ́|проспект, улица}}.",
+    "examples": [
+      {
+        "text": "elli",
+        "ipa": "/el.ˈli/",
+        "soundRu": "эль-ли́",
+        "en": "fifty",
+        "ru": "пятьдесят",
+        "audio": "audio/tr/reading/elli.mp3"
+      },
+      {
+        "text": "eli",
+        "ipa": "/e.ˈli/",
+        "soundRu": "э-ли́",
+        "en": "his / her hand",
+        "ru": "его (её) рука",
+        "audio": "audio/tr/reading/eli.mp3"
+      },
+      {
+        "text": "dikkat",
+        "ipa": "/dik.ˈkat/",
+        "soundRu": "дик-ка́т",
+        "en": "attention",
+        "ru": "внимание",
+        "audio": "audio/tr/reading/dikkat.mp3"
+      },
+      {
+        "text": "cadde",
+        "ipa": "/d͡ʒad.ˈde/",
+        "soundRu": "джад-дэ́",
+        "en": "avenue",
+        "ru": "проспект, улица",
+        "audio": "audio/tr/reading/cadde.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "stress",
+    "pattern": "kitap → kitaplar",
+    "title": "Stress: usually the last syllable",
+    "rule": "Обычно ударный — последний слог, и с каждым новым окончанием ударение переезжает дальше: {{kitap|ки-та́п|книга}} → {{kitaplar|ки-тап-ла́р|книги}}. Исключения: названия мест ({{Ankara|а́н-ка-ра|Анкара}}, {{İstanbul|ис-та́н-бул|Стамбул}}), многие наречия ({{şimdi|ши́м-ди|сейчас}}, {{yarın|я́-рын|завтра}}) и окончания, которые ударения не берут. Главное из них — отрицание {{-me|мэ|не}} / {{-ma|ма|не}}: ударение встаёт перед ним. {{geldi|гэль-ди́|пришёл}}, но {{gelmedi|гэ́ль-мэ-ди|не пришёл}}. Вопросительная частица {{mi|ми|ли}} тоже без ударения. Ударный слог в чтении отмечен знаком ´.",
+    "examples": [
+      {
+        "text": "kitap",
+        "ipa": "/ki.ˈtap/",
+        "soundRu": "ки-та́п",
+        "en": "book",
+        "ru": "книга",
+        "audio": "audio/tr/reading/kitap.mp3"
+      },
+      {
+        "text": "kitaplar",
+        "ipa": "/ki.tap.ˈlaɾ/",
+        "soundRu": "ки-тап-ла́р",
+        "en": "books",
+        "ru": "книги",
+        "audio": "audio/tr/reading/kitaplar.mp3"
+      },
+      {
+        "text": "Ankara",
+        "ipa": "/ˈan.ka.ɾa/",
+        "soundRu": "а́н-ка-ра",
+        "en": "Ankara",
+        "ru": "Анкара",
+        "audio": "audio/tr/reading/ankara.mp3"
+      },
+      {
+        "text": "şimdi",
+        "ipa": "/ˈʃim.di/",
+        "soundRu": "ши́м-ди",
+        "en": "now",
+        "ru": "сейчас",
+        "audio": "audio/tr/reading/simdi.mp3"
+      },
+      {
+        "text": "geldi",
+        "ipa": "/ɡel.ˈdi/",
+        "soundRu": "гэль-ди́",
+        "en": "he / she came",
+        "ru": "он (она) пришёл",
+        "audio": "audio/tr/reading/geldi.mp3"
+      },
+      {
+        "text": "gelmedi",
+        "ipa": "/ˈɡel.me.di/",
+        "soundRu": "гэ́ль-мэ-ди",
+        "en": "he / she didn’t come",
+        "ru": "он (она) не пришёл",
+        "audio": "audio/tr/reading/gelmedi.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "long-words",
+    "pattern": "ev·ler·imiz·den",
+    "title": "Long words: split off the endings",
+    "rule": "Турецкий строит слова, приставляя окончания одно за другим, и каждое добавляет смысл. Читайте по кусочкам: {{evlerimizden|эв-лэ-ри-миз-дэ́н|из наших домов}} = {{ev|эв|дом}} + {{-ler|лэр|много}} + {{-imiz|и-ми́з|наш}} + {{-den|дэн|из}}. Шуточный рекорд — {{Afyonkarahisarlılaştıramadıklarımızdanmışsınız|аф-ён-ка-ра-хи-сар-лы-лаш-ты-ра-ма-дык-ла-ры-мыз-дан-мыш-сы-ныз|вы, оказывается, из тех, кого мы не смогли сделать жителями города Афьонкарахисар}}. Так никто не говорит, но читается оно по тем же правилам.",
+    "examples": [
+      {
+        "text": "ev",
+        "ipa": "/ev/",
+        "soundRu": "эв",
+        "en": "house",
+        "ru": "дом",
+        "audio": "audio/tr/reading/ev.mp3"
+      },
+      {
+        "text": "evler",
+        "ipa": "/ev.ˈleɾ/",
+        "soundRu": "эв-лэ́р",
+        "en": "houses",
+        "ru": "дома",
+        "audio": "audio/tr/reading/evler.mp3"
+      },
+      {
+        "text": "evlerimiz",
+        "ipa": "/ev.le.ɾi.ˈmiz/",
+        "soundRu": "эв-лэ-ри-ми́з",
+        "en": "our houses",
+        "ru": "наши дома",
+        "audio": "audio/tr/reading/evlerimiz.mp3"
+      },
+      {
+        "text": "evlerimizden",
+        "ipa": "/ev.le.ɾi.miz.ˈden/",
+        "soundRu": "эв-лэ-ри-миз-дэ́н",
+        "en": "from our houses",
+        "ru": "из наших домов",
+        "audio": "audio/tr/reading/evlerimizden.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  }
+]

@@ -1,0 +1,174 @@
+{
+  "system": "turkish",
+  "units": [
+    {
+      "text": "sıfır",
+      "ipa": "sɯ.ˈfɯɾ",
+      "soundEn": "suh-FUHR",
+      "soundRu": "сы-фы́р",
+      "ru": "ноль"
+    },
+    {
+      "text": "bir",
+      "ipa": "biɾ",
+      "soundEn": "beer",
+      "soundRu": "бир",
+      "ru": "один"
+    },
+    {
+      "text": "iki",
+      "ipa": "i.ˈki",
+      "soundEn": "ee-KEE",
+      "soundRu": "и-ки́",
+      "ru": "два"
+    },
+    {
+      "text": "üç",
+      "ipa": "yt͡ʃ",
+      "soundEn": "üch",
+      "soundRu": "юч",
+      "ru": "три"
+    },
+    {
+      "text": "dört",
+      "ipa": "døɾt",
+      "soundEn": "dört",
+      "soundRu": "дёрт",
+      "ru": "четыре"
+    },
+    {
+      "text": "beş",
+      "ipa": "beʃ",
+      "soundEn": "besh",
+      "soundRu": "бэш",
+      "ru": "пять"
+    },
+    {
+      "text": "altı",
+      "ipa": "al.ˈtɯ",
+      "soundEn": "al-TUH",
+      "soundRu": "ал-ты́",
+      "ru": "шесть"
+    },
+    {
+      "text": "yedi",
+      "ipa": "je.ˈdi",
+      "soundEn": "yeh-DEE",
+      "soundRu": "е-ди́",
+      "ru": "семь"
+    },
+    {
+      "text": "sekiz",
+      "ipa": "se.ˈkiz",
+      "soundEn": "seh-KEEZ",
+      "soundRu": "сэ-ки́з",
+      "ru": "восемь"
+    },
+    {
+      "text": "dokuz",
+      "ipa": "do.ˈkuz",
+      "soundEn": "doh-KOOZ",
+      "soundRu": "до-ку́з",
+      "ru": "девять"
+    }
+  ],
+  "tens": {
+    "10": {
+      "text": "on",
+      "ipa": "on",
+      "soundEn": "on",
+      "soundRu": "он",
+      "ru": "десять"
+    },
+    "20": {
+      "text": "yirmi",
+      "ipa": "jiɾ.ˈmi",
+      "soundEn": "yeer-MEE",
+      "soundRu": "йир-ми́",
+      "ru": "двадцать"
+    },
+    "30": {
+      "text": "otuz",
+      "ipa": "o.ˈtuz",
+      "soundEn": "oh-TOOZ",
+      "soundRu": "о-ту́з",
+      "ru": "тридцать"
+    },
+    "40": {
+      "text": "kırk",
+      "ipa": "kɯɾk",
+      "soundEn": "kuhrk",
+      "soundRu": "кырк",
+      "ru": "сорок"
+    },
+    "50": {
+      "text": "elli",
+      "ipa": "el.ˈli",
+      "soundEn": "el-LEE",
+      "soundRu": "эль-ли́",
+      "ru": "пятьдесят"
+    },
+    "60": {
+      "text": "altmış",
+      "ipa": "alt.ˈmɯʃ",
+      "soundEn": "alt-MUHSH",
+      "soundRu": "алт-мы́ш",
+      "ru": "шестьдесят"
+    },
+    "70": {
+      "text": "yetmiş",
+      "ipa": "jet.ˈmiʃ",
+      "soundEn": "yet-MEESH",
+      "soundRu": "ет-ми́ш",
+      "ru": "семьдесят"
+    },
+    "80": {
+      "text": "seksen",
+      "ipa": "sek.ˈsen",
+      "soundEn": "sek-SEN",
+      "soundRu": "сэк-сэ́н",
+      "ru": "восемьдесят"
+    },
+    "90": {
+      "text": "doksan",
+      "ipa": "dok.ˈsan",
+      "soundEn": "dok-SAN",
+      "soundRu": "док-са́н",
+      "ru": "девяносто"
+    }
+  },
+  "hundred": {
+    "text": "yüz",
+    "ipa": "jyz",
+    "soundEn": "yüz",
+    "soundRu": "юз",
+    "ru": "сто"
+  },
+  "thousand": {
+    "text": "bin",
+    "ipa": "bin",
+    "soundEn": "been",
+    "soundRu": "бин",
+    "ru": "тысяча"
+  },
+  "money": {
+    "sign": "₺",
+    "decimal": ",",
+    "major": {
+      "text": "lira",
+      "ipa": "ˈli.ɾa",
+      "soundEn": "LEE-ra",
+      "soundRu": "ли́-ра",
+      "ru": "лира",
+      "en": "lira"
+    },
+    "minor": {
+      "text": "kuruş",
+      "ipa": "ku.ˈɾuʃ",
+      "soundEn": "koo-ROOSH",
+      "soundRu": "ку-ру́ш",
+      "ru": "куруш (сотая лиры)",
+      "en": "kuruş"
+    }
+  }
+}

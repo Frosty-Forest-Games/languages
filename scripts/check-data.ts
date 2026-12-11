@@ -32,6 +32,7 @@ const FOREIGN: Record<string, RegExp> = {
   sv: /[A-Za-zÀ-ÖØ-öø-ž]+/,
   no: /[A-Za-zÀ-ÖØ-öø-ž]+/,
   da: /[A-Za-zÀ-ÖØ-öø-ž]+/,
+  tr: /[A-Za-zÀ-ÖØ-öø-ž]+/, // ğ ı İ ş are inside À-ž
 };
 const NOTE_FIELDS = ['context', 'rule', 'notes', 'doubt'];
 
@@ -139,6 +140,15 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
   const ids = new Map<string, string>();
   // Number words written on cards ("37" → ოცდაჩვიდმეტი), to compare with what Number practice builds.
   const numberWords: { at: string; n: number; text: string; soundRu: string; variants?: Record<string, { soundRu?: string }> }[] = [];
+  // One audio file says one text: two different texts must not share a path (kâr / kar → kar.mp3).
+  // Capitals may share (Georgian ᲗᲑᲘᲚᲘᲡᲘ / თბილისი sound the same).
+  const audioTexts = new Map<string, { at: string; text: string }>();
+  const sameAudio = (at: string, audio: unknown, text: unknown) => {
+    if (typeof audio !== 'string' || typeof text !== 'string') return;
+    const seen = audioTexts.get(audio);
+    if (!seen) audioTexts.set(audio, { at, text });
+    else if (seen.text.toLowerCase() !== text.toLowerCase()) warn(at, `"${text}" uses the audio file ${audio}, which already says "${seen.text}" (${seen.at})`);
+  };
   const asNumber = (en: unknown) => (typeof en === 'string' && /^\d{1,3}(,\d{3})*$|^\d+$/.test(en) ? Number(en.replace(/,/g, '')) : null);
 
   for (const section of config.sections) {
@@ -183,6 +193,8 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         if (!categories.length && !lf) warn(at, 'is in no category and not in Learn First, so no deck will show it');
 
         checkNotes(at, lang, c);
+        sameAudio(at, c.audio, c.text);
+        for (const e of (c.examples as Record<string, unknown>[] | undefined) ?? []) sameAudio(`${at} example`, e.audio, e.text);
         if (categories.some((x) => x.startsWith('numbers-'))) {
           const n = asNumber(c.en);
           if (n !== null) numberWords.push({ at, n, text: String(c.text), soundRu: String(c.soundRu), variants: c.variants as Record<string, { soundRu?: string }> | undefined });
@@ -336,6 +348,13 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         ['100', p.hundred], ['1000', p.thousand], ['og', p.and], ['1 (krone)', p.money.oneMajor], ['krone', p.money.major.one],
         ['kroner', p.money.major.many], ['øre', p.money.minor],
       ];
+    } else if (parts.system === 'turkish') {
+      const p = parts;
+      pieces = [
+        ...units,
+        ...[10, 20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), p.tens[t]]),
+        ['100', p.hundred], ['1000', p.thousand], ['money major', p.money.major], ['money minor', p.money.minor],
+      ];
     } else if (parts.system === 'armenian') {
       const p = parts;
       pieces = [
@@ -352,7 +371,8 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         ['money major', parts.money.major], ['money minor', parts.money.minor], ['money and', parts.money.and],
       ];
     }
-    if (parts.units.length !== 20) warn(where, `"units" must list 0 to 19 (has ${parts.units.length})`);
+    const unitCount = parts.system === 'turkish' ? 10 : 20;
+    if (parts.units.length !== unitCount) warn(where, `"units" must list 0 to ${unitCount - 1} (has ${parts.units.length})`);
     for (const [name, p] of pieces)
       for (const f of ['text', 'ipa', 'soundEn', 'soundRu', 'ru'] as const) if (!p?.[f]) warn(where, `${name}: missing "${f}"`);
     // The practice deck must say numbers exactly as the cards do.

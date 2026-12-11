@@ -115,3 +115,34 @@ pazar, tavla. Food: kahvaltı, simit, döner, lahmacun, pide, mantı, baklava, l
 
 ## 5. Audio
 Azure tr-TR. Voice test words: ağaç, ılık, kız, değil, dağ, kâğıt, şimdi, Ankara.
+
+---
+
+## Decisions made while building (Phase 15)
+
+- **Readings come from the spelling, by rule,** because Turkish is phonetic: one script turns the
+  text into syllables, stress, `soundRu`, `soundEn` and IPA, so §1 is applied the same way
+  everywhere. Syllables split before a single consonant (ka-pa-lı, el-li). ğ: after a vowel and
+  before a consonant or at the end it makes the vowel long, written twice (dağ "даа", öğretmen
+  "ёё-рэт-мэ́н"); between two equal vowels they merge into one long vowel (ağaç "аач"); between
+  different vowels it is silent (değil "дэ́-иль"). Syllable-final l after a front vowel is «ль»
+  (güzel "гю-зэ́ль"). k, g, l before â are «кя», «гя», «ля» (kâr "кяр").
+- **Stress** is on the last syllable unless a word is on the exception list (place names, many
+  adverbs, -ca / -ce language names, the syllable before the negative -me / -ma and before -yor,
+  unstressed endings such as -la and the copula). The question particle mi is never stressed. The
+  uncertain words were checked against Wiktionary (Dec 2026): salı, pazar, ağustos, neden, önce, daha,
+  abi and hala (aunt) are final; değil, hâlâ, bazen, zaten, sonra and the compounds ilkbahar /
+  sonbahar are stressed on the first syllable. Cards still in doubt say so in `doubt` (affedersiniz,
+  abla, cuma, pazar, salı, mayıs).
+- **No special reading signs**, so the config has no `readingSigns`: long vowels are doubled letters
+  and the stress is ´ / CAPS, as in the other languages.
+- **Reading** has two decks: 🔤 Special letters (c, ç, ş, ğ, ı, "dots matter" I ı / İ i, ö, ü, j) and
+  📏 Reading rules (vowel harmony, the circumflex, double consonants, stress, long words).
+- **Numbers:** a new `"system": "turkish"` builder: every part a separate word, units 0–9 plus tens
+  10–90, no "bir" before yüz and bin. Prices are "X lira Y kuruş" (the noun stays singular), shown as
+  "12,50 ₺" in Number practice.
+- **Suffixes** are shown in the `breakdown` of words built with them (girilmez = gir- + -il- + -mez,
+  ücretsiz = ücret + -siz).
+- **Voice test** (Emel and Ahmet): ılık, dağ, kâğıt, şimdi, Ankara, "Teşekkür ederim", "Hoşça kal"
+  were heard correctly by speech-to-text. ağaç, değil and kız alone were misheard, but "Bu bir ağaç.",
+  "Bu doğru değil." and "Küçük bir kız." were all correct, so the voices pass.

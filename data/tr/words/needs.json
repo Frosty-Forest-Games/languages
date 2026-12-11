@@ -1,0 +1,465 @@
+[
+  {
+    "id": "istiyorum",
+    "text": "istiyorum",
+    "en": "I want",
+    "ru": "Я хочу",
+    "ipa": "/is.ˈti.jo.ɾum/",
+    "soundEn": "ees-TEE-yoh-room",
+    "soundRu": "ис-ти́-йо-рум",
+    "breakdown": [
+      {
+        "text": "iste-",
+        "soundRu": "ис-тэ́",
+        "en": "want",
+        "ru": "хотеть"
+      },
+      {
+        "text": "-iyor",
+        "soundRu": "и-йо́р",
+        "en": "now, -ing",
+        "ru": "сейчас"
+      },
+      {
+        "text": "-um",
+        "soundRu": "ум",
+        "en": "I",
+        "ru": "я"
+      }
+    ],
+    "context": "Из глагола {{istemek|ис-тэ-мэ́к|хотеть}}. Вежливее попросить так: {{… alabilir miyim?|а-ла-би-ли́р ми-йим|можно мне …?}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 1
+    },
+    "audio": "audio/tr/words/istiyorum.mp3",
+    "verified": false
+  },
+  {
+    "id": "istemiyorum",
+    "text": "istemiyorum",
+    "en": "I don’t want",
+    "ru": "Я не хочу",
+    "ipa": "/is.ˈte.mi.jo.ɾum/",
+    "soundEn": "ees-TEH-mee-yoh-room",
+    "soundRu": "ис-тэ́-ми-йо-рум",
+    "breakdown": [
+      {
+        "text": "iste-",
+        "soundRu": "ис-тэ́",
+        "en": "want",
+        "ru": "хотеть"
+      },
+      {
+        "text": "-mi-",
+        "soundRu": "ми",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "-yor",
+        "soundRu": "йор",
+        "en": "now, -ing",
+        "ru": "сейчас"
+      },
+      {
+        "text": "-um",
+        "soundRu": "ум",
+        "en": "I",
+        "ru": "я"
+      }
+    ],
+    "context": "Ударение — перед отрицанием {{-me|мэ|не}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 2
+    },
+    "audio": "audio/tr/words/istemiyorum.mp3",
+    "verified": false
+  },
+  {
+    "id": "alabilir-miyim",
+    "text": "… alabilir miyim?",
+    "en": "Can I have …?",
+    "ru": "Можно мне …?",
+    "ipa": "/a.la.bi.ˈliɾ mi.jim/",
+    "soundEn": "a-la-bee-LEER mee-yeem",
+    "soundRu": "а-ла-би-ли́р ми-йим",
+    "breakdown": [
+      {
+        "text": "al-",
+        "soundRu": "ал",
+        "en": "take",
+        "ru": "брать"
+      },
+      {
+        "text": "-abilir",
+        "soundRu": "а-би-ли́р",
+        "en": "can",
+        "ru": "может"
+      },
+      {
+        "text": "miyim",
+        "soundRu": "ми-йим",
+        "en": "do I? (question + I)",
+        "ru": "ли я"
+      }
+    ],
+    "context": "Самая вежливая просьба в магазине и кафе: {{Bir çay alabilir miyim?|бир чай а-ла-би-ли́р ми-йим|можно мне чаю?}} Дословно «могу ли я взять».",
+    "categories": [
+      "verbs",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 3
+    },
+    "audio": "audio/tr/words/alabilir-miyim.mp3",
+    "verified": false
+  },
+  {
+    "id": "var",
+    "text": "var",
+    "en": "There is; I have",
+    "ru": "Есть, имеется",
+    "ipa": "/vaɾ/",
+    "soundEn": "var",
+    "soundRu": "вар",
+    "context": "Вместо «я имею» говорят «у меня есть»: {{Param var|па-ра́м вар|у меня есть деньги}}, дословно «мои деньги есть». {{Çay var mı?|чай вар мы|чай есть?}} — частый вопрос в кафе и магазине. Противоположность — {{yok|йок|нет, нету}}.",
+    "categories": [
+      "verbs",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 4
+    },
+    "audio": "audio/tr/words/var.mp3",
+    "verified": false
+  },
+  {
+    "id": "lazim",
+    "text": "lazım",
+    "en": "Needed",
+    "ru": "Нужно",
+    "ipa": "/la.ˈzɯm/",
+    "soundEn": "la-ZUHM",
+    "soundRu": "ла-зы́м",
+    "context": "{{Bana su lazım|ба-на́ су ла-зы́м|мне нужна вода}}, дословно «мне вода нужна».",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 5
+    },
+    "audio": "audio/tr/words/lazim.mp3",
+    "verified": false
+  },
+  {
+    "id": "anliyorum",
+    "text": "anlıyorum",
+    "en": "I understand",
+    "ru": "Я понимаю",
+    "ipa": "/an.ˈlɯ.jo.ɾum/",
+    "soundEn": "an-LUH-yoh-room",
+    "soundRu": "ан-лы́-йо-рум",
+    "context": "Из глагола {{anlamak|ан-ла-ма́к|понимать}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 6
+    },
+    "audio": "audio/tr/words/anliyorum.mp3",
+    "verified": false
+  },
+  {
+    "id": "anlamiyorum",
+    "text": "anlamıyorum",
+    "en": "I don’t understand",
+    "ru": "Я не понимаю",
+    "ipa": "/an.ˈla.mɯ.jo.ɾum/",
+    "soundEn": "an-LA-muh-yoh-room",
+    "soundRu": "ан-ла́-мы-йо-рум",
+    "context": "Ударение — перед отрицанием {{-ma|ма|не}}. «Я не понял» — {{anlamadım|ан-ла́-ма-дым|я не понял}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 7
+    },
+    "audio": "audio/tr/words/anlamiyorum.mp3",
+    "verified": false
+  },
+  {
+    "id": "biliyorum",
+    "text": "biliyorum",
+    "en": "I know",
+    "ru": "Я знаю",
+    "ipa": "/bi.ˈli.jo.ɾum/",
+    "soundEn": "bee-LEE-yoh-room",
+    "soundRu": "би-ли́-йо-рум",
+    "context": "Из глагола {{bilmek|биль-мэ́к|знать}}. Языки тоже «знают»: {{Türkçe biliyorum|тю́рк-чэ би-ли́-йо-рум|я знаю турецкий}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 8
+    },
+    "audio": "audio/tr/words/biliyorum.mp3",
+    "verified": false
+  },
+  {
+    "id": "bilmiyorum",
+    "text": "bilmiyorum",
+    "en": "I don’t know",
+    "ru": "Я не знаю",
+    "ipa": "/ˈbil.mi.jo.ɾum/",
+    "soundEn": "BEEL-mee-yoh-room",
+    "soundRu": "би́ль-ми-йо-рум",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 9
+    },
+    "audio": "audio/tr/words/bilmiyorum.mp3",
+    "verified": false
+  },
+  {
+    "id": "konusmak",
+    "text": "konuşmak",
+    "en": "To speak",
+    "ru": "Говорить",
+    "ipa": "/ko.nuʃ.ˈmak/",
+    "soundEn": "koh-noosh-MAK",
+    "soundRu": "ко-нуш-ма́к",
+    "context": "{{Biraz Türkçe konuşuyorum|би́-раз тю́рк-чэ ко-ну-шу́-йо-рум|я немного говорю по-турецки}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 10
+    },
+    "audio": "audio/tr/words/konusmak.mp3",
+    "verified": false
+  },
+  {
+    "id": "odemek",
+    "text": "ödemek",
+    "en": "To pay",
+    "ru": "Платить",
+    "ipa": "/ø.de.ˈmek/",
+    "soundEn": "ö-deh-MEK",
+    "soundRu": "ё-дэ-мэ́к",
+    "context": "{{Kartla ödeyebilir miyim?|ка́рт-ла ё-дэ-е-би-ли́р ми-йим|можно оплатить картой?}}",
+    "categories": [
+      "verbs",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 11
+    },
+    "audio": "audio/tr/words/odemek.mp3",
+    "verified": false
+  },
+  {
+    "id": "yardim",
+    "text": "yardım",
+    "en": "Help",
+    "ru": "Помощь",
+    "ipa": "/jaɾ.ˈdɯm/",
+    "soundEn": "yar-DUHM",
+    "soundRu": "яр-ды́м",
+    "context": "{{Yardım edin!|яр-ды́м э́-дин|помогите!}} Крик о помощи — {{İmdat!|им-да́т|на помощь!}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 12
+    },
+    "audio": "audio/tr/words/yardim.mp3",
+    "verified": false
+  },
+  {
+    "id": "su",
+    "text": "su",
+    "en": "Water",
+    "ru": "Вода",
+    "ipa": "/su/",
+    "soundEn": "soo",
+    "soundRu": "су",
+    "context": "Минеральная вода с газом — {{soda|со́-да|минералка с газом}} или {{maden suyu|ма-дэ́н су-ю́|минеральная вода}}.",
+    "categories": [
+      "food-drinks"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 13
+    },
+    "audio": "audio/tr/words/su.mp3",
+    "verified": false
+  },
+  {
+    "id": "para",
+    "text": "para",
+    "en": "Money",
+    "ru": "Деньги",
+    "ipa": "/pa.ˈɾa/",
+    "soundEn": "pa-RA",
+    "soundRu": "па-ра́",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 14
+    },
+    "audio": "audio/tr/words/para.mp3",
+    "verified": false
+  },
+  {
+    "id": "kart",
+    "text": "kart",
+    "en": "Card",
+    "ru": "Карта",
+    "ipa": "/kaɾt/",
+    "soundEn": "kart",
+    "soundRu": "карт",
+    "context": "Банковскую карту ({{kredi kartı|крэ-ди́ кар-ты́|кредитная карта}}) берут почти везде.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 15
+    },
+    "audio": "audio/tr/words/kart.mp3",
+    "verified": false
+  },
+  {
+    "id": "nakit",
+    "text": "nakit",
+    "en": "Cash",
+    "ru": "Наличные",
+    "ipa": "/na.ˈkit/",
+    "soundEn": "na-KEET",
+    "soundRu": "на-ки́т",
+    "context": "{{Nakit mi, kart mı?|на-ки́т ми карт мы|наличными или картой?}} — частый вопрос на кассе.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 16
+    },
+    "audio": "audio/tr/words/nakit.mp3",
+    "verified": false
+  },
+  {
+    "id": "hesap",
+    "text": "hesap",
+    "en": "The bill",
+    "ru": "Счёт",
+    "ipa": "/he.ˈsap/",
+    "soundEn": "heh-SAP",
+    "soundRu": "хэ-са́п",
+    "context": "{{Hesap, lütfen|хэ-са́п лю́т-фэн|счёт, пожалуйста}}. Ещё значит «счёт» в банке.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 17
+    },
+    "audio": "audio/tr/words/hesap.mp3",
+    "verified": false
+  },
+  {
+    "id": "bilet",
+    "text": "bilet",
+    "en": "Ticket",
+    "ru": "Билет",
+    "ipa": "/bi.ˈlet/",
+    "soundEn": "bee-LET",
+    "soundRu": "би-лэ́т",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 18
+    },
+    "audio": "audio/tr/words/bilet.mp3",
+    "verified": false
+  },
+  {
+    "id": "doktor",
+    "text": "doktor",
+    "en": "Doctor",
+    "ru": "Врач",
+    "ipa": "/dok.ˈtoɾ/",
+    "soundEn": "dok-TOR",
+    "soundRu": "док-то́р",
+    "categories": [
+      "health",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 19
+    },
+    "audio": "audio/tr/words/doktor.mp3",
+    "verified": false
+  },
+  {
+    "id": "polis",
+    "text": "polis",
+    "en": "Police",
+    "ru": "Полиция",
+    "ipa": "/po.ˈlis/",
+    "soundEn": "poh-LEES",
+    "soundRu": "по-ли́с",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 20
+    },
+    "audio": "audio/tr/words/polis.mp3",
+    "verified": false
+  },
+  {
+    "id": "anahtar",
+    "text": "anahtar",
+    "en": "Key",
+    "ru": "Ключ",
+    "ipa": "/a.nah.ˈtaɾ/",
+    "soundEn": "a-nah-TAR",
+    "soundRu": "а-нах-та́р",
+    "categories": [
+      "home"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 21
+    },
+    "audio": "audio/tr/words/anahtar.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,656 @@
+[
+  {
+    "id": "n0",
+    "text": "sıfır",
+    "en": "0",
+    "ru": "Ноль",
+    "ipa": "/sɯ.ˈfɯɾ/",
+    "soundEn": "suh-FUHR",
+    "soundRu": "сы-фы́р",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n0.mp3",
+    "verified": false
+  },
+  {
+    "id": "n1",
+    "text": "bir",
+    "en": "1",
+    "ru": "Один",
+    "ipa": "/biɾ/",
+    "soundEn": "beer",
+    "soundRu": "бир",
+    "context": "Ещё значит «какой-то, один» перед существительным: {{bir çay|бир чай|один чай; чай}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n1.mp3",
+    "verified": false
+  },
+  {
+    "id": "n2",
+    "text": "iki",
+    "en": "2",
+    "ru": "Два",
+    "ipa": "/i.ˈki/",
+    "soundEn": "ee-KEE",
+    "soundRu": "и-ки́",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n2.mp3",
+    "verified": false
+  },
+  {
+    "id": "n3",
+    "text": "üç",
+    "en": "3",
+    "ru": "Три",
+    "ipa": "/yt͡ʃ/",
+    "soundEn": "üch",
+    "soundRu": "юч",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n3.mp3",
+    "verified": false
+  },
+  {
+    "id": "n4",
+    "text": "dört",
+    "en": "4",
+    "ru": "Четыре",
+    "ipa": "/døɾt/",
+    "soundEn": "dört",
+    "soundRu": "дёрт",
+    "context": "Перед окончанием на гласную {{t|т}} переходит в {{d|д}}: {{dördüncü|дёр-дюн-джю́|четвёртый}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n4.mp3",
+    "verified": false
+  },
+  {
+    "id": "n5",
+    "text": "beş",
+    "en": "5",
+    "ru": "Пять",
+    "ipa": "/beʃ/",
+    "soundEn": "besh",
+    "soundRu": "бэш",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n5.mp3",
+    "verified": false
+  },
+  {
+    "id": "n6",
+    "text": "altı",
+    "en": "6",
+    "ru": "Шесть",
+    "ipa": "/al.ˈtɯ/",
+    "soundEn": "al-TUH",
+    "soundRu": "ал-ты́",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n6.mp3",
+    "verified": false
+  },
+  {
+    "id": "n7",
+    "text": "yedi",
+    "en": "7",
+    "ru": "Семь",
+    "ipa": "/je.ˈdi/",
+    "soundEn": "yeh-DEE",
+    "soundRu": "е-ди́",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n7.mp3",
+    "verified": false
+  },
+  {
+    "id": "n8",
+    "text": "sekiz",
+    "en": "8",
+    "ru": "Восемь",
+    "ipa": "/se.ˈkiz/",
+    "soundEn": "seh-KEEZ",
+    "soundRu": "сэ-ки́з",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n8.mp3",
+    "verified": false
+  },
+  {
+    "id": "n9",
+    "text": "dokuz",
+    "en": "9",
+    "ru": "Девять",
+    "ipa": "/do.ˈkuz/",
+    "soundEn": "doh-KOOZ",
+    "soundRu": "до-ку́з",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n9.mp3",
+    "verified": false
+  },
+  {
+    "id": "n10",
+    "text": "on",
+    "en": "10",
+    "ru": "Десять",
+    "ipa": "/on/",
+    "soundEn": "on",
+    "soundRu": "он",
+    "context": "Дальше просто «десять один», «десять два»: {{on bir|он бир|одиннадцать}}, {{on iki|он и-ки́|двенадцать}}.",
+    "categories": [
+      "numbers-tens",
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n10.mp3",
+    "verified": false
+  },
+  {
+    "id": "n11",
+    "text": "on bir",
+    "en": "11",
+    "ru": "Одиннадцать",
+    "ipa": "/on biɾ/",
+    "soundEn": "on beer",
+    "soundRu": "он бир",
+    "context": "Дословно «десять один». Каждая часть числа — отдельное слово.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n11.mp3",
+    "verified": false
+  },
+  {
+    "id": "n12",
+    "text": "on iki",
+    "en": "12",
+    "ru": "Двенадцать",
+    "ipa": "/on i.ˈki/",
+    "soundEn": "on ee-KEE",
+    "soundRu": "он и-ки́",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n12.mp3",
+    "verified": false
+  },
+  {
+    "id": "n13",
+    "text": "on üç",
+    "en": "13",
+    "ru": "Тринадцать",
+    "ipa": "/on yt͡ʃ/",
+    "soundEn": "on üch",
+    "soundRu": "он юч",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n13.mp3",
+    "verified": false
+  },
+  {
+    "id": "n14",
+    "text": "on dört",
+    "en": "14",
+    "ru": "Четырнадцать",
+    "ipa": "/on døɾt/",
+    "soundEn": "on dört",
+    "soundRu": "он дёрт",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n14.mp3",
+    "verified": false
+  },
+  {
+    "id": "n15",
+    "text": "on beş",
+    "en": "15",
+    "ru": "Пятнадцать",
+    "ipa": "/on beʃ/",
+    "soundEn": "on besh",
+    "soundRu": "он бэш",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n15.mp3",
+    "verified": false
+  },
+  {
+    "id": "n16",
+    "text": "on altı",
+    "en": "16",
+    "ru": "Шестнадцать",
+    "ipa": "/on al.ˈtɯ/",
+    "soundEn": "on al-TUH",
+    "soundRu": "он ал-ты́",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n16.mp3",
+    "verified": false
+  },
+  {
+    "id": "n17",
+    "text": "on yedi",
+    "en": "17",
+    "ru": "Семнадцать",
+    "ipa": "/on je.ˈdi/",
+    "soundEn": "on yeh-DEE",
+    "soundRu": "он е-ди́",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n17.mp3",
+    "verified": false
+  },
+  {
+    "id": "n18",
+    "text": "on sekiz",
+    "en": "18",
+    "ru": "Восемнадцать",
+    "ipa": "/on se.ˈkiz/",
+    "soundEn": "on seh-KEEZ",
+    "soundRu": "он сэ-ки́з",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n18.mp3",
+    "verified": false
+  },
+  {
+    "id": "n19",
+    "text": "on dokuz",
+    "en": "19",
+    "ru": "Девятнадцать",
+    "ipa": "/on do.ˈkuz/",
+    "soundEn": "on doh-KOOZ",
+    "soundRu": "он до-ку́з",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n19.mp3",
+    "verified": false
+  },
+  {
+    "id": "n20",
+    "text": "yirmi",
+    "en": "20",
+    "ru": "Двадцать",
+    "ipa": "/jiɾ.ˈmi/",
+    "soundEn": "yeer-MEE",
+    "soundRu": "йир-ми́",
+    "categories": [
+      "numbers-tens",
+      "numbers-0-20"
+    ],
+    "audio": "audio/tr/words/n20.mp3",
+    "verified": false
+  },
+  {
+    "id": "n30",
+    "text": "otuz",
+    "en": "30",
+    "ru": "Тридцать",
+    "ipa": "/o.ˈtuz/",
+    "soundEn": "oh-TOOZ",
+    "soundRu": "о-ту́з",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/tr/words/n30.mp3",
+    "verified": false
+  },
+  {
+    "id": "n40",
+    "text": "kırk",
+    "en": "40",
+    "ru": "Сорок",
+    "ipa": "/kɯɾk/",
+    "soundEn": "kuhrk",
+    "soundRu": "кырк",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/tr/words/n40.mp3",
+    "verified": false
+  },
+  {
+    "id": "n50",
+    "text": "elli",
+    "en": "50",
+    "ru": "Пятьдесят",
+    "ipa": "/el.ˈli/",
+    "soundEn": "el-LEE",
+    "soundRu": "эль-ли́",
+    "context": "Двойное {{l|л}} держат дольше: «эль-ли».",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/tr/words/n50.mp3",
+    "verified": false
+  },
+  {
+    "id": "n60",
+    "text": "altmış",
+    "en": "60",
+    "ru": "Шестьдесят",
+    "ipa": "/alt.ˈmɯʃ/",
+    "soundEn": "alt-MUHSH",
+    "soundRu": "алт-мы́ш",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/tr/words/n60.mp3",
+    "verified": false
+  },
+  {
+    "id": "n70",
+    "text": "yetmiş",
+    "en": "70",
+    "ru": "Семьдесят",
+    "ipa": "/jet.ˈmiʃ/",
+    "soundEn": "yet-MEESH",
+    "soundRu": "ет-ми́ш",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/tr/words/n70.mp3",
+    "verified": false
+  },
+  {
+    "id": "n80",
+    "text": "seksen",
+    "en": "80",
+    "ru": "Восемьдесят",
+    "ipa": "/sek.ˈsen/",
+    "soundEn": "sek-SEN",
+    "soundRu": "сэк-сэ́н",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/tr/words/n80.mp3",
+    "verified": false
+  },
+  {
+    "id": "n90",
+    "text": "doksan",
+    "en": "90",
+    "ru": "Девяносто",
+    "ipa": "/dok.ˈsan/",
+    "soundEn": "dok-SAN",
+    "soundRu": "док-са́н",
+    "categories": [
+      "numbers-tens"
+    ],
+    "audio": "audio/tr/words/n90.mp3",
+    "verified": false
+  },
+  {
+    "id": "n100",
+    "text": "yüz",
+    "en": "100",
+    "ru": "Сто",
+    "ipa": "/jyz/",
+    "soundEn": "yüz",
+    "soundRu": "юз",
+    "context": "Без {{bir|бир|один}}: просто {{yüz|юз|сто}}. Ещё значит «лицо».",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/tr/words/n100.mp3",
+    "verified": false
+  },
+  {
+    "id": "n200",
+    "text": "iki yüz",
+    "en": "200",
+    "ru": "Двести",
+    "ipa": "/i.ˈki jyz/",
+    "soundEn": "ee-KEE yüz",
+    "soundRu": "и-ки́ юз",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/tr/words/n200.mp3",
+    "verified": false
+  },
+  {
+    "id": "n300",
+    "text": "üç yüz",
+    "en": "300",
+    "ru": "Триста",
+    "ipa": "/yt͡ʃ jyz/",
+    "soundEn": "üch yüz",
+    "soundRu": "юч юз",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/tr/words/n300.mp3",
+    "verified": false
+  },
+  {
+    "id": "n400",
+    "text": "dört yüz",
+    "en": "400",
+    "ru": "Четыреста",
+    "ipa": "/døɾt jyz/",
+    "soundEn": "dört yüz",
+    "soundRu": "дёрт юз",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/tr/words/n400.mp3",
+    "verified": false
+  },
+  {
+    "id": "n500",
+    "text": "beş yüz",
+    "en": "500",
+    "ru": "Пятьсот",
+    "ipa": "/beʃ jyz/",
+    "soundEn": "besh yüz",
+    "soundRu": "бэш юз",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/tr/words/n500.mp3",
+    "verified": false
+  },
+  {
+    "id": "n600",
+    "text": "altı yüz",
+    "en": "600",
+    "ru": "Шестьсот",
+    "ipa": "/al.ˈtɯ jyz/",
+    "soundEn": "al-TUH yüz",
+    "soundRu": "ал-ты́ юз",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/tr/words/n600.mp3",
+    "verified": false
+  },
+  {
+    "id": "n700",
+    "text": "yedi yüz",
+    "en": "700",
+    "ru": "Семьсот",
+    "ipa": "/je.ˈdi jyz/",
+    "soundEn": "yeh-DEE yüz",
+    "soundRu": "е-ди́ юз",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/tr/words/n700.mp3",
+    "verified": false
+  },
+  {
+    "id": "n800",
+    "text": "sekiz yüz",
+    "en": "800",
+    "ru": "Восемьсот",
+    "ipa": "/se.ˈkiz jyz/",
+    "soundEn": "seh-KEEZ yüz",
+    "soundRu": "сэ-ки́з юз",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/tr/words/n800.mp3",
+    "verified": false
+  },
+  {
+    "id": "n900",
+    "text": "dokuz yüz",
+    "en": "900",
+    "ru": "Девятьсот",
+    "ipa": "/do.ˈkuz jyz/",
+    "soundEn": "doh-KOOZ yüz",
+    "soundRu": "до-ку́з юз",
+    "categories": [
+      "numbers-hundreds"
+    ],
+    "audio": "audio/tr/words/n900.mp3",
+    "verified": false
+  },
+  {
+    "id": "n1000",
+    "text": "bin",
+    "en": "1000",
+    "ru": "Тысяча",
+    "ipa": "/bin/",
+    "soundEn": "been",
+    "soundRu": "бин",
+    "context": "Без {{bir|бир|один}}: просто {{bin|бин|тысяча}}, но {{iki bin|и-ки́ бин|две тысячи}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/tr/words/n1000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n2000",
+    "text": "iki bin",
+    "en": "2000",
+    "ru": "Две тысячи",
+    "ipa": "/i.ˈki bin/",
+    "soundEn": "ee-KEE been",
+    "soundRu": "и-ки́ бин",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/tr/words/n2000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n5000",
+    "text": "beş bin",
+    "en": "5000",
+    "ru": "Пять тысяч",
+    "ipa": "/beʃ bin/",
+    "soundEn": "besh been",
+    "soundRu": "бэш бин",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/tr/words/n5000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n10000",
+    "text": "on bin",
+    "en": "10000",
+    "ru": "Десять тысяч",
+    "ipa": "/on bin/",
+    "soundEn": "on been",
+    "soundRu": "он бин",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/tr/words/n10000.mp3",
+    "verified": false
+  },
+  {
+    "id": "n100000",
+    "text": "yüz bin",
+    "en": "100000",
+    "ru": "Сто тысяч",
+    "ipa": "/jyz bin/",
+    "soundEn": "yüz been",
+    "soundRu": "юз бин",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/tr/words/n100000.mp3",
+    "verified": false
+  },
+  {
+    "id": "bir-milyon",
+    "text": "bir milyon",
+    "en": "1000000",
+    "ru": "Миллион",
+    "ipa": "/biɾ mil.ˈjon/",
+    "soundEn": "beer meel-YON",
+    "soundRu": "бир миль-йо́н",
+    "breakdown": [
+      {
+        "text": "bir",
+        "soundRu": "бир",
+        "en": "1",
+        "ru": "один"
+      },
+      {
+        "text": "milyon",
+        "soundRu": "миль-йо́н",
+        "en": "million",
+        "ru": "миллион"
+      }
+    ],
+    "context": "А миллион — уже с {{bir|бир|один}}.",
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/tr/words/bir-milyon.mp3",
+    "verified": false
+  },
+  {
+    "id": "bir-milyar",
+    "text": "bir milyar",
+    "en": "1000000000",
+    "ru": "Миллиард",
+    "ipa": "/biɾ mil.ˈjaɾ/",
+    "soundEn": "beer meel-YAR",
+    "soundRu": "бир миль-я́р",
+    "breakdown": [
+      {
+        "text": "bir",
+        "soundRu": "бир",
+        "en": "1",
+        "ru": "один"
+      },
+      {
+        "text": "milyar",
+        "soundRu": "миль-я́р",
+        "en": "billion",
+        "ru": "миллиард"
+      }
+    ],
+    "categories": [
+      "numbers-thousands"
+    ],
+    "audio": "audio/tr/words/bir-milyar.mp3",
+    "verified": false
+  }
+]

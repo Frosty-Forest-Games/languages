@@ -49,6 +49,7 @@ const FLAGS: Record<LangCode, string> = {
   no: '<rect width="20" height="20" fill="#ba0c2f"/><rect x="4.6" width="5" height="20" fill="#fff"/><rect y="7.5" width="20" height="5" fill="#fff"/><rect x="5.85" width="2.5" height="20" fill="#00205b"/><rect y="8.75" width="20" height="2.5" fill="#00205b"/>',
   da: '<rect width="20" height="20" fill="#c8102e"/><rect x="5.4" width="2.8" height="20" fill="#fff"/><rect y="8.6" width="20" height="2.8" fill="#fff"/>',
   sv: '<rect width="20" height="20" fill="#006aa7"/><rect x="5.5" width="3.2" height="20" fill="#fecc02"/><rect y="8.4" width="20" height="3.2" fill="#fecc02"/>',
+  tr: '<rect width="20" height="20" fill="#e30a17"/><circle cx="7.6" cy="10" r="5" fill="#fff"/><circle cx="8.85" cy="10" r="4" fill="#e30a17"/><path d="M10.80 10.00L12.21 9.50L12.25 8.00L13.16 9.19L14.60 8.77L13.75 10.00L14.60 11.23L13.16 10.81L12.25 12.00L12.21 10.50z" fill="#fff"/>',
   hy: '<rect width="20" height="20" fill="#f2a800"/><rect width="20" height="13.4" fill="#0033a0"/><rect width="20" height="6.7" fill="#d90012"/>',
   en: '<rect width="20" height="20" fill="#012169"/><path d="M0 0l20 20M20 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0l20 20M20 0L0 20" stroke="#c8102e" stroke-width="1.5"/><path d="M10 0v20M0 10h20" stroke="#fff" stroke-width="5.5"/><path d="M10 0v20M0 10h20" stroke="#c8102e" stroke-width="3.2"/>',
 };

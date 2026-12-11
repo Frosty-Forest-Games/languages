@@ -1,0 +1,768 @@
+[
+  {
+    "id": "merhaba",
+    "text": "merhaba",
+    "en": "Hello",
+    "ru": "Здравствуйте / Привет",
+    "ipa": "/ˈmeɾ.ha.ba/",
+    "soundEn": "MER-ha-ba",
+    "soundRu": "мэ́р-ха-ба",
+    "context": "Универсальное приветствие: в любое время дня, с любым человеком.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 1
+    },
+    "audio": "audio/tr/words/merhaba.mp3",
+    "verified": false
+  },
+  {
+    "id": "selam",
+    "text": "selam",
+    "en": "Hi",
+    "ru": "Привет",
+    "ipa": "/se.ˈlam/",
+    "soundEn": "seh-LAM",
+    "soundRu": "сэ-ла́м",
+    "context": "Неформально: друзьям, ровесникам, знакомым.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 2
+    },
+    "audio": "audio/tr/words/selam.mp3",
+    "verified": false
+  },
+  {
+    "id": "gunaydin",
+    "text": "günaydın",
+    "en": "Good morning",
+    "ru": "Доброе утро",
+    "ipa": "/ɡy.naj.ˈdɯn/",
+    "soundEn": "gü-nay-DUHN",
+    "soundRu": "гю-най-ды́н",
+    "breakdown": [
+      {
+        "text": "gün",
+        "soundRu": "гюн",
+        "en": "day",
+        "ru": "день"
+      },
+      {
+        "text": "aydın",
+        "soundRu": "ай-ды́н",
+        "en": "bright",
+        "ru": "светлый"
+      }
+    ],
+    "context": "До полудня. Дословно «день светлый».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "audio": "audio/tr/words/gunaydin.mp3",
+    "verified": false
+  },
+  {
+    "id": "iyi-gunler",
+    "text": "iyi günler",
+    "en": "Good day / Have a nice day",
+    "ru": "Добрый день / Хорошего дня",
+    "ipa": "/i.ˈji ɡyn.ˈleɾ/",
+    "soundEn": "ee-YEE gün-LER",
+    "soundRu": "и-йи́ гюн-лэ́р",
+    "breakdown": [
+      {
+        "text": "iyi",
+        "soundRu": "и-йи́",
+        "en": "good",
+        "ru": "хороший"
+      },
+      {
+        "text": "günler",
+        "soundRu": "гюн-лэ́р",
+        "en": "days",
+        "ru": "дни"
+      }
+    ],
+    "context": "Днём и при встрече, и на прощание.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "audio": "audio/tr/words/iyi-gunler.mp3",
+    "verified": false
+  },
+  {
+    "id": "iyi-aksamlar",
+    "text": "iyi akşamlar",
+    "en": "Good evening",
+    "ru": "Добрый вечер",
+    "ipa": "/i.ˈji ak.ʃam.ˈlaɾ/",
+    "soundEn": "ee-YEE ak-sham-LAR",
+    "soundRu": "и-йи́ ак-шам-ла́р",
+    "breakdown": [
+      {
+        "text": "iyi",
+        "soundRu": "и-йи́",
+        "en": "good",
+        "ru": "хороший"
+      },
+      {
+        "text": "akşamlar",
+        "soundRu": "ак-шам-ла́р",
+        "en": "evenings",
+        "ru": "вечера"
+      }
+    ],
+    "context": "Вечером, и при встрече, и на прощание.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "audio": "audio/tr/words/iyi-aksamlar.mp3",
+    "verified": false
+  },
+  {
+    "id": "iyi-geceler",
+    "text": "iyi geceler",
+    "en": "Good night",
+    "ru": "Спокойной ночи",
+    "ipa": "/i.ˈji ɡe.d͡ʒe.ˈleɾ/",
+    "soundEn": "ee-YEE geh-jeh-LER",
+    "soundRu": "и-йи́ гэ-джэ-лэ́р",
+    "breakdown": [
+      {
+        "text": "iyi",
+        "soundRu": "и-йи́",
+        "en": "good",
+        "ru": "хороший"
+      },
+      {
+        "text": "geceler",
+        "soundRu": "гэ-джэ-лэ́р",
+        "en": "nights",
+        "ru": "ночи"
+      }
+    ],
+    "context": "Перед сном или уходя поздно вечером.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "audio": "audio/tr/words/iyi-geceler.mp3",
+    "verified": false
+  },
+  {
+    "id": "hosca-kal",
+    "text": "hoşça kal",
+    "en": "Goodbye (said by the one leaving)",
+    "ru": "До свидания (говорит уходящий)",
+    "ipa": "/ˈhoʃ.t͡ʃa kal/",
+    "soundEn": "HOSH-cha kal",
+    "soundRu": "хо́ш-ча кал",
+    "breakdown": [
+      {
+        "text": "hoşça",
+        "soundRu": "хо́ш-ча",
+        "en": "pleasantly",
+        "ru": "приятно"
+      },
+      {
+        "text": "kal",
+        "soundRu": "кал",
+        "en": "stay",
+        "ru": "оставайся"
+      }
+    ],
+    "context": "Говорит тот, кто уходит. Дословно «оставайся приятно». Нескольким людям или на «вы»: {{hoşça kalın|хо́ш-ча ка́-лын|до свидания (вам)}}. Остающийся отвечает {{güle güle|гю-лэ́ гю-лэ́|счастливо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 7
+    },
+    "audio": "audio/tr/words/hosca-kal.mp3",
+    "verified": false
+  },
+  {
+    "id": "gule-gule",
+    "text": "güle güle",
+    "en": "Goodbye (said by the one staying)",
+    "ru": "Счастливо (говорит остающийся)",
+    "ipa": "/ɡy.ˈle ɡy.ˈle/",
+    "soundEn": "gü-LEH gü-LEH",
+    "soundRu": "гю-лэ́ гю-лэ́",
+    "breakdown": [
+      {
+        "text": "güle",
+        "soundRu": "гю-лэ́",
+        "en": "laughing",
+        "ru": "смеясь"
+      },
+      {
+        "text": "güle",
+        "soundRu": "гю-лэ́",
+        "en": "laughing",
+        "ru": "смеясь"
+      }
+    ],
+    "context": "Говорит тот, кто остаётся, вслед уходящему. Дословно «смеясь, смеясь». Ещё так поздравляют с покупкой: {{Güle güle kullanın|гю-лэ́ гю-лэ́ кул-ла́-нын|носите (пользуйтесь) на здоровье}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 8
+    },
+    "audio": "audio/tr/words/gule-gule.mp3",
+    "verified": false
+  },
+  {
+    "id": "evet",
+    "text": "evet",
+    "en": "Yes",
+    "ru": "Да",
+    "ipa": "/ˈe.vet/",
+    "soundEn": "EH-vet",
+    "soundRu": "э́-вэт",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 9
+    },
+    "audio": "audio/tr/words/evet.mp3",
+    "verified": false
+  },
+  {
+    "id": "hayir",
+    "text": "hayır",
+    "en": "No",
+    "ru": "Нет",
+    "ipa": "/ˈha.jɯɾ/",
+    "soundEn": "HA-yuhr",
+    "soundRu": "ха́-йыр",
+    "context": "Вежливое, чёткое «нет». В разговоре чаще звучит {{yok|йок|нет, нету}}.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "audio": "audio/tr/words/hayir.mp3",
+    "verified": false
+  },
+  {
+    "id": "yok",
+    "text": "yok",
+    "en": "No / There isn’t",
+    "ru": "Нет / Нету",
+    "ipa": "/jok/",
+    "soundEn": "yok",
+    "soundRu": "йок",
+    "context": "«Нет» в смысле «нету, не имеется»: {{Su yok|су йок|воды нет}}. В разговоре и просто «нет». Противоположность — {{var|вар|есть}}.",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "audio": "audio/tr/words/yok.mp3",
+    "verified": false
+  },
+  {
+    "id": "tamam",
+    "text": "tamam",
+    "en": "OK",
+    "ru": "Хорошо, ладно",
+    "ipa": "/ta.ˈmam/",
+    "soundEn": "ta-MAM",
+    "soundRu": "та-ма́м",
+    "context": "Очень частое слово: «согласен», «понял», «договорились».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "audio": "audio/tr/words/tamam.mp3",
+    "verified": false
+  },
+  {
+    "id": "lutfen",
+    "text": "lütfen",
+    "en": "Please",
+    "ru": "Пожалуйста (просьба)",
+    "ipa": "/ˈlyt.fen/",
+    "soundEn": "LÜT-fen",
+    "soundRu": "лю́т-фэн",
+    "context": "Обычно в конце просьбы: {{Bir çay, lütfen|бир чай лю́т-фэн|один чай, пожалуйста}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 13
+    },
+    "audio": "audio/tr/words/lutfen.mp3",
+    "verified": false
+  },
+  {
+    "id": "tesekkur-ederim",
+    "text": "teşekkür ederim",
+    "en": "Thank you",
+    "ru": "Спасибо",
+    "ipa": "/te.ʃek.ˈkyɾ e.de.ˈɾim/",
+    "soundEn": "teh-shek-KÜR eh-deh-REEM",
+    "soundRu": "тэ-шэк-кю́р э-дэ-ри́м",
+    "breakdown": [
+      {
+        "text": "teşekkür",
+        "soundRu": "тэ-шэк-кю́р",
+        "en": "thanks",
+        "ru": "благодарность"
+      },
+      {
+        "text": "ederim",
+        "soundRu": "э-дэ-ри́м",
+        "en": "I do",
+        "ru": "делаю"
+      }
+    ],
+    "context": "Полное, вежливое «спасибо». Дословно «благодарность делаю».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 14
+    },
+    "audio": "audio/tr/words/tesekkur-ederim.mp3",
+    "verified": false
+  },
+  {
+    "id": "tesekkurler",
+    "text": "teşekkürler",
+    "en": "Thanks",
+    "ru": "Спасибо",
+    "ipa": "/te.ʃek.kyɾ.ˈleɾ/",
+    "soundEn": "teh-shek-kür-LER",
+    "soundRu": "тэ-шэк-кюр-лэ́р",
+    "breakdown": [
+      {
+        "text": "teşekkür",
+        "soundRu": "тэ-шэк-кю́р",
+        "en": "thanks",
+        "ru": "благодарность"
+      },
+      {
+        "text": "-ler",
+        "soundRu": "лэр",
+        "en": "(plural)",
+        "ru": "много"
+      }
+    ],
+    "context": "Чуть проще, чем {{teşekkür ederim|тэ-шэк-кю́р э-дэ-ри́м|спасибо}}, годится почти везде.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 15
+    },
+    "audio": "audio/tr/words/tesekkurler.mp3",
+    "verified": false
+  },
+  {
+    "id": "sag-ol",
+    "text": "sağ ol",
+    "en": "Thanks (casual)",
+    "ru": "Спасибо (по-дружески)",
+    "ipa": "/saː ol/",
+    "soundEn": "saa ol",
+    "soundRu": "саа ол",
+    "breakdown": [
+      {
+        "text": "sağ",
+        "soundRu": "саа",
+        "en": "healthy, alive",
+        "ru": "здоровый, живой"
+      },
+      {
+        "text": "ol",
+        "soundRu": "ол",
+        "en": "be",
+        "ru": "будь"
+      }
+    ],
+    "context": "Простое дружеское «спасибо», дословно «будь здоров». Звучит почти как «саол». Нескольким людям или на «вы»: {{sağ olun|саа о́-лун|спасибо (вам)}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
+    },
+    "audio": "audio/tr/words/sag-ol.mp3",
+    "verified": false
+  },
+  {
+    "id": "rica-ederim",
+    "text": "rica ederim",
+    "en": "You’re welcome",
+    "ru": "Пожалуйста (в ответ на «спасибо»)",
+    "ipa": "/ɾi.ˈd͡ʒa e.de.ˈɾim/",
+    "soundEn": "ree-JA eh-deh-REEM",
+    "soundRu": "ри-джа́ э-дэ-ри́м",
+    "breakdown": [
+      {
+        "text": "rica",
+        "soundRu": "ри-джа́",
+        "en": "request",
+        "ru": "просьба"
+      },
+      {
+        "text": "ederim",
+        "soundRu": "э-дэ-ри́м",
+        "en": "I do",
+        "ru": "делаю"
+      }
+    ],
+    "context": "Ответ на «спасибо»: «не за что». Дословно «прошу».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "audio": "audio/tr/words/rica-ederim.mp3",
+    "verified": false
+  },
+  {
+    "id": "buyurun",
+    "text": "buyurun",
+    "en": "Here you are / Come in / Go ahead",
+    "ru": "Пожалуйста (вот, входите, слушаю вас)",
+    "ipa": "/ˈbu.ju.ɾun/",
+    "soundEn": "BOO-yoo-roon",
+    "soundRu": "бу́-ю-рун",
+    "context": "Очень многозначное вежливое слово. Протягивая вещь: «вот, пожалуйста». В дверях: «входите». Продавец или по телефону: «слушаю вас, чем помочь?». Уступая дорогу: «проходите». Часто звучит короче: {{buyrun|бу́й-рун|пожалуйста}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "audio": "audio/tr/words/buyurun.mp3",
+    "verified": false
+  },
+  {
+    "id": "pardon",
+    "text": "pardon",
+    "en": "Excuse me (to get past)",
+    "ru": "Извините (пройти, задел)",
+    "ipa": "/ˈpaɾ.don/",
+    "soundEn": "PAR-don",
+    "soundRu": "па́р-дон",
+    "context": "Мимолётное «извините»: пройти мимо, слегка задеть кого-то.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "audio": "audio/tr/words/pardon.mp3",
+    "verified": false
+  },
+  {
+    "id": "affedersiniz",
+    "text": "affedersiniz",
+    "en": "Excuse me / Sorry",
+    "ru": "Извините",
+    "ipa": "/af.fe.ˈdeɾ.si.niz/",
+    "soundEn": "af-feh-DER-see-neez",
+    "soundRu": "аф-фэ-дэ́р-си-низ",
+    "context": "Чтобы обратиться к незнакомому («простите, можно вас?») или извиниться. Дословно «вы простите». На «ты»: {{affedersin|аф-фэ-дэ́р-син|извини}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 20
+    },
+    "audio": "audio/tr/words/affedersiniz.mp3",
+    "verified": false,
+    "doubt": "Ударение: {{affedersiniz|аф-фэ-дэ́р-си-низ|извините}} на «дэр» или на «фэ»? Проверить."
+  },
+  {
+    "id": "kusura-bakmayin",
+    "text": "kusura bakmayın",
+    "en": "Sorry / Don’t hold it against me",
+    "ru": "Извините, не обессудьте",
+    "ipa": "/ku.su.ˈɾa ˈbak.ma.jɯn/",
+    "soundEn": "koo-soo-RA BAK-ma-yuhn",
+    "soundRu": "ку-су-ра́ ба́к-ма-йын",
+    "breakdown": [
+      {
+        "text": "kusura",
+        "soundRu": "ку-су-ра́",
+        "en": "at the fault",
+        "ru": "на недостаток"
+      },
+      {
+        "text": "bakmayın",
+        "soundRu": "ба́к-ма-йын",
+        "en": "don’t look",
+        "ru": "не смотрите"
+      }
+    ],
+    "context": "Дословно «не смотрите на недостаток». Когда неловко: опоздали, побеспокоили, не можете помочь. На «ты»: {{kusura bakma|ку-су-ра́ ба́к-ма|не обижайся}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 21
+    },
+    "audio": "audio/tr/words/kusura-bakmayin.mp3",
+    "verified": false
+  },
+  {
+    "id": "ozur-dilerim",
+    "text": "özür dilerim",
+    "en": "I apologize",
+    "ru": "Прошу прощения",
+    "ipa": "/ø.ˈzyɾ di.le.ˈɾim/",
+    "soundEn": "ö-ZÜR dee-leh-REEM",
+    "soundRu": "ё-зю́р ди-лэ-ри́м",
+    "breakdown": [
+      {
+        "text": "özür",
+        "soundRu": "ё-зю́р",
+        "en": "apology",
+        "ru": "извинение"
+      },
+      {
+        "text": "dilerim",
+        "soundRu": "ди-лэ-ри́м",
+        "en": "I ask, I wish",
+        "ru": "прошу, желаю"
+      }
+    ],
+    "context": "Настоящее извинение, когда вы виноваты. Дословно «извинения прошу».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 22
+    },
+    "audio": "audio/tr/words/ozur-dilerim.mp3",
+    "verified": false
+  },
+  {
+    "id": "afiyet-olsun",
+    "text": "afiyet olsun",
+    "en": "Enjoy your meal",
+    "ru": "Приятного аппетита",
+    "ipa": "/a.fi.ˈjet ol.ˈsun/",
+    "soundEn": "a-fee-YET ol-SOON",
+    "soundRu": "а-фи-е́т ол-су́н",
+    "breakdown": [
+      {
+        "text": "afiyet",
+        "soundRu": "а-фи-е́т",
+        "en": "good health",
+        "ru": "здоровье"
+      },
+      {
+        "text": "olsun",
+        "soundRu": "ол-су́н",
+        "en": "let it be",
+        "ru": "пусть будет"
+      }
+    ],
+    "context": "Говорят тому, кто ест или будет есть. Так же отвечают на благодарность за еду. Повару или хозяйке после еды говорят {{Elinize sağlık|э-ли-ни-зэ́ саа-лы́к|спасибо, очень вкусно (дословно «здоровья вашим рукам»)}}.",
+    "categories": [
+      "politeness",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 23
+    },
+    "audio": "audio/tr/words/afiyet-olsun.mp3",
+    "verified": false
+  },
+  {
+    "id": "kolay-gelsin",
+    "text": "kolay gelsin",
+    "en": "May your work go easy",
+    "ru": "Лёгкой работы",
+    "ipa": "/ko.ˈlaj ɡel.ˈsin/",
+    "soundEn": "koh-LAY gel-SEEN",
+    "soundRu": "ко-ла́й гэль-си́н",
+    "breakdown": [
+      {
+        "text": "kolay",
+        "soundRu": "ко-ла́й",
+        "en": "easy",
+        "ru": "легко"
+      },
+      {
+        "text": "gelsin",
+        "soundRu": "гэль-си́н",
+        "en": "let it come",
+        "ru": "пусть идёт"
+      }
+    ],
+    "context": "Дословно «пусть легко идёт». Говорят тому, кто работает: продавцу, мастеру, коллеге.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 24
+    },
+    "audio": "audio/tr/words/kolay-gelsin.mp3",
+    "verified": false
+  },
+  {
+    "id": "gecmis-olsun",
+    "text": "geçmiş olsun",
+    "en": "Get well soon / Sorry for your trouble",
+    "ru": "Выздоравливайте / Сочувствую",
+    "ipa": "/ɡet͡ʃ.ˈmiʃ ol.ˈsun/",
+    "soundEn": "gech-MEESH ol-SOON",
+    "soundRu": "гэч-ми́ш ол-су́н",
+    "breakdown": [
+      {
+        "text": "geçmiş",
+        "soundRu": "гэч-ми́ш",
+        "en": "past",
+        "ru": "прошедший"
+      },
+      {
+        "text": "olsun",
+        "soundRu": "ол-су́н",
+        "en": "let it be",
+        "ru": "пусть будет"
+      }
+    ],
+    "context": "Дословно «пусть будет в прошлом». Больному, пострадавшему, тому, у кого неприятность.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 25
+    },
+    "audio": "audio/tr/words/gecmis-olsun.mp3",
+    "verified": false
+  },
+  {
+    "id": "bey",
+    "text": "Bey",
+    "en": "Mr (after the first name)",
+    "ru": "Господин (после имени)",
+    "ipa": "/bej/",
+    "soundEn": "bey",
+    "soundRu": "бэй",
+    "context": "Ставят после имени, а не фамилии: {{Ahmet Bey|ах-мэ́т бэй|господин Ахмет}}. Так вежливо обращаются к мужчине.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 26
+    },
+    "audio": "audio/tr/words/bey.mp3",
+    "verified": false
+  },
+  {
+    "id": "hanim",
+    "text": "Hanım",
+    "en": "Ms (after the first name)",
+    "ru": "Госпожа (после имени)",
+    "ipa": "/ha.ˈnɯm/",
+    "soundEn": "ha-NUHM",
+    "soundRu": "ха-ны́м",
+    "context": "Вежливое обращение к женщине, после имени: {{Ayşe Hanım|ай-шэ́ ха-ны́м|госпожа Айше}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 27
+    },
+    "audio": "audio/tr/words/hanim.mp3",
+    "verified": false
+  },
+  {
+    "id": "abi",
+    "text": "abi",
+    "en": "Big brother (also to a stranger)",
+    "ru": "Старший брат (и к незнакомому)",
+    "ipa": "/a.ˈbi/",
+    "soundEn": "a-BEE",
+    "soundRu": "а-би́",
+    "context": "Так по-дружески зовут мужчину чуть старше себя: продавца, водителя, соседа. Можно после имени: {{Mehmet abi|мэх-мэ́т а-би́|брат Мехмет}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 28
+    },
+    "audio": "audio/tr/words/abi.mp3",
+    "verified": false
+  },
+  {
+    "id": "abla",
+    "text": "abla",
+    "en": "Big sister (also to a stranger)",
+    "ru": "Старшая сестра (и к незнакомой)",
+    "ipa": "/ˈab.la/",
+    "soundEn": "AB-la",
+    "soundRu": "а́б-ла",
+    "context": "Так по-дружески зовут женщину чуть старше себя: продавщицу, соседку.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 29
+    },
+    "audio": "audio/tr/words/abla.mp3",
+    "verified": false,
+    "doubt": "Ударение на первом слоге? Проверить."
+  }
+]

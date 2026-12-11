@@ -1,0 +1,556 @@
+[
+  {
+    "id": "giris",
+    "text": "giriş",
+    "en": "Entrance",
+    "ru": "Вход",
+    "ipa": "/ɡi.ˈɾiʃ/",
+    "soundEn": "gee-REESH",
+    "soundRu": "ги-ри́ш",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 1
+    },
+    "audio": "audio/tr/words/giris.mp3",
+    "verified": false
+  },
+  {
+    "id": "cikis",
+    "text": "çıkış",
+    "en": "Exit",
+    "ru": "Выход",
+    "ipa": "/t͡ʃɯ.ˈkɯʃ/",
+    "soundEn": "chuh-KUHSH",
+    "soundRu": "чы-кы́ш",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 2
+    },
+    "audio": "audio/tr/words/cikis.mp3",
+    "verified": false
+  },
+  {
+    "id": "acil-cikis",
+    "text": "acil çıkış",
+    "en": "Emergency exit",
+    "ru": "Запасный выход",
+    "ipa": "/a.ˈd͡ʒil t͡ʃɯ.ˈkɯʃ/",
+    "soundEn": "a-JEEL chuh-KUHSH",
+    "soundRu": "а-джи́ль чы-кы́ш",
+    "breakdown": [
+      {
+        "text": "acil",
+        "soundRu": "а-джи́ль",
+        "en": "emergency, urgent",
+        "ru": "срочный"
+      },
+      {
+        "text": "çıkış",
+        "soundRu": "чы-кы́ш",
+        "en": "exit",
+        "ru": "выход"
+      }
+    ],
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 3
+    },
+    "audio": "audio/tr/words/acil-cikis.mp3",
+    "verified": false
+  },
+  {
+    "id": "acik",
+    "text": "açık",
+    "en": "Open",
+    "ru": "Открыто",
+    "ipa": "/a.ˈt͡ʃɯk/",
+    "soundEn": "a-CHUHK",
+    "soundRu": "а-чы́к",
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 4
+    },
+    "audio": "audio/tr/words/acik.mp3",
+    "verified": false
+  },
+  {
+    "id": "kapali",
+    "text": "kapalı",
+    "en": "Closed",
+    "ru": "Закрыто",
+    "ipa": "/ka.pa.ˈlɯ/",
+    "soundEn": "ka-pa-LUH",
+    "soundRu": "ка-па-лы́",
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 5
+    },
+    "audio": "audio/tr/words/kapali.mp3",
+    "verified": false
+  },
+  {
+    "id": "itiniz",
+    "text": "itiniz",
+    "en": "Push",
+    "ru": "От себя",
+    "ipa": "/ˈi.ti.niz/",
+    "soundEn": "EE-tee-neez",
+    "soundRu": "и́-ти-низ",
+    "breakdown": [
+      {
+        "text": "it-",
+        "soundRu": "ит",
+        "en": "push",
+        "ru": "толкать"
+      },
+      {
+        "text": "-iniz",
+        "soundRu": "и-ни́з",
+        "en": "(polite: you)",
+        "ru": "(вежливо: вы)"
+      }
+    ],
+    "context": "Дословно «толкайте». Бывает короче: {{it|ит|толкай}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 6
+    },
+    "audio": "audio/tr/words/itiniz.mp3",
+    "verified": false
+  },
+  {
+    "id": "cekiniz",
+    "text": "çekiniz",
+    "en": "Pull",
+    "ru": "К себе",
+    "ipa": "/ˈt͡ʃe.ki.niz/",
+    "soundEn": "CHEH-kee-neez",
+    "soundRu": "чэ́-ки-низ",
+    "breakdown": [
+      {
+        "text": "çek-",
+        "soundRu": "чэк",
+        "en": "pull",
+        "ru": "тянуть"
+      },
+      {
+        "text": "-iniz",
+        "soundRu": "и-ни́з",
+        "en": "(polite: you)",
+        "ru": "(вежливо: вы)"
+      }
+    ],
+    "context": "Дословно «тяните». Бывает короче: {{çek|чэк|тяни}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 7
+    },
+    "audio": "audio/tr/words/cekiniz.mp3",
+    "verified": false
+  },
+  {
+    "id": "tuvalet",
+    "text": "tuvalet",
+    "en": "Toilet",
+    "ru": "Туалет",
+    "ipa": "/tu.va.ˈlet/",
+    "soundEn": "too-va-LET",
+    "soundRu": "ту-ва-лэ́т",
+    "context": "Часто пишут {{WC|вэ-джэ́|туалет}}. Нередко платный, у входа сидит человек с кассой.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 8
+    },
+    "audio": "audio/tr/words/tuvalet.mp3",
+    "verified": false
+  },
+  {
+    "id": "bay",
+    "text": "bay",
+    "en": "Men",
+    "ru": "Мужской (туалет)",
+    "ipa": "/baj/",
+    "soundEn": "bay",
+    "soundRu": "бай",
+    "context": "На двери туалета. Само слово значит «господин».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 9
+    },
+    "audio": "audio/tr/words/bay.mp3",
+    "verified": false
+  },
+  {
+    "id": "bayan",
+    "text": "bayan",
+    "en": "Women",
+    "ru": "Женский (туалет)",
+    "ipa": "/ba.ˈjan/",
+    "soundEn": "ba-YAN",
+    "soundRu": "ба-я́н",
+    "context": "На двери туалета. Само слово значит «дама».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 10
+    },
+    "audio": "audio/tr/words/bayan.mp3",
+    "verified": false
+  },
+  {
+    "id": "eczane",
+    "text": "eczane",
+    "en": "Pharmacy",
+    "ru": "Аптека",
+    "ipa": "/ed͡ʒ.za.ˈne/",
+    "soundEn": "ej-za-NEH",
+    "soundRu": "эдж-за-нэ́",
+    "categories": [
+      "health",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 11
+    },
+    "audio": "audio/tr/words/eczane.mp3",
+    "verified": false
+  },
+  {
+    "id": "nobetci-eczane",
+    "text": "nöbetçi eczane",
+    "en": "Night-duty pharmacy",
+    "ru": "Дежурная аптека",
+    "ipa": "/nø.bet.ˈt͡ʃi ed͡ʒ.za.ˈne/",
+    "soundEn": "nö-bet-CHEE ej-za-NEH",
+    "soundRu": "нё-бэт-чи́ эдж-за-нэ́",
+    "breakdown": [
+      {
+        "text": "nöbetçi",
+        "soundRu": "нё-бэт-чи́",
+        "en": "on duty",
+        "ru": "дежурный"
+      },
+      {
+        "text": "eczane",
+        "soundRu": "эдж-за-нэ́",
+        "en": "pharmacy",
+        "ru": "аптека"
+      }
+    ],
+    "context": "Открыта ночью и в выходные. На дверях закрытой аптеки обычно висит список дежурных аптек поблизости.",
+    "categories": [
+      "health",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 12
+    },
+    "audio": "audio/tr/words/nobetci-eczane.mp3",
+    "verified": false
+  },
+  {
+    "id": "kasa",
+    "text": "kasa",
+    "en": "Checkout, till",
+    "ru": "Касса",
+    "ipa": "/ˈka.sa/",
+    "soundEn": "KA-sa",
+    "soundRu": "ка́-са",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 13
+    },
+    "audio": "audio/tr/words/kasa.mp3",
+    "verified": false
+  },
+  {
+    "id": "durak",
+    "text": "durak",
+    "en": "Stop (bus, tram)",
+    "ru": "Остановка",
+    "ipa": "/du.ˈɾak/",
+    "soundEn": "doo-RAK",
+    "soundRu": "ду-ра́к",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 14
+    },
+    "audio": "audio/tr/words/durak.mp3",
+    "verified": false
+  },
+  {
+    "id": "istasyon",
+    "text": "istasyon",
+    "en": "Station",
+    "ru": "Станция, вокзал",
+    "ipa": "/is.tas.ˈjon/",
+    "soundEn": "ees-tas-YON",
+    "soundRu": "ис-тас-йо́н",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 15
+    },
+    "audio": "audio/tr/words/istasyon.mp3",
+    "verified": false
+  },
+  {
+    "id": "girilmez",
+    "text": "girilmez",
+    "en": "No entry",
+    "ru": "Вход запрещён",
+    "ipa": "/ɡi.ˈɾil.mez/",
+    "soundEn": "gee-REEL-mez",
+    "soundRu": "ги-ри́ль-мэз",
+    "breakdown": [
+      {
+        "text": "gir-",
+        "soundRu": "гир",
+        "en": "enter",
+        "ru": "входить"
+      },
+      {
+        "text": "-il-",
+        "soundRu": "иль",
+        "en": "(is done)",
+        "ru": "(-ся)"
+      },
+      {
+        "text": "-mez",
+        "soundRu": "мэз",
+        "en": "not",
+        "ru": "не"
+      }
+    ],
+    "context": "Дословно «не входится».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 16
+    },
+    "audio": "audio/tr/words/girilmez.mp3",
+    "verified": false
+  },
+  {
+    "id": "yasak",
+    "text": "yasak",
+    "en": "Forbidden",
+    "ru": "Запрещено",
+    "ipa": "/ja.ˈsak/",
+    "soundEn": "ya-SAK",
+    "soundRu": "я-са́к",
+    "context": "На табличках часто с окончанием: {{yasaktır|я-са́к-тыр|запрещено}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 17
+    },
+    "audio": "audio/tr/words/yasak.mp3",
+    "verified": false
+  },
+  {
+    "id": "sigara-icilmez",
+    "text": "sigara içilmez",
+    "en": "No smoking",
+    "ru": "Не курить",
+    "ipa": "/si.ˈɡa.ɾa i.ˈt͡ʃil.mez/",
+    "soundEn": "see-GA-ra ee-CHEEL-mez",
+    "soundRu": "си-га́-ра и-чи́ль-мэз",
+    "breakdown": [
+      {
+        "text": "sigara",
+        "soundRu": "си-га́-ра",
+        "en": "cigarette",
+        "ru": "сигарета"
+      },
+      {
+        "text": "içilmez",
+        "soundRu": "и-чи́ль-мэз",
+        "en": "is not smoked (drunk)",
+        "ru": "не курится (не пьётся)"
+      }
+    ],
+    "context": "Дословно «сигарета не курится».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 18
+    },
+    "audio": "audio/tr/words/sigara-icilmez.mp3",
+    "verified": false
+  },
+  {
+    "id": "dikkat",
+    "text": "dikkat",
+    "en": "Caution",
+    "ru": "Внимание, осторожно",
+    "ipa": "/dik.ˈkat/",
+    "soundEn": "deek-KAT",
+    "soundRu": "дик-ка́т",
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 19
+    },
+    "audio": "audio/tr/words/dikkat.mp3",
+    "verified": false
+  },
+  {
+    "id": "tehlike",
+    "text": "tehlike",
+    "en": "Danger",
+    "ru": "Опасность",
+    "ipa": "/teh.li.ˈke/",
+    "soundEn": "teh-lee-KEH",
+    "soundRu": "тэх-ли-кэ́",
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 20
+    },
+    "audio": "audio/tr/words/tehlike.mp3",
+    "verified": false
+  },
+  {
+    "id": "indirim",
+    "text": "indirim",
+    "en": "Sale, discount",
+    "ru": "Скидка, распродажа",
+    "ipa": "/in.di.ˈɾim/",
+    "soundEn": "een-dee-REEM",
+    "soundRu": "ин-ди-ри́м",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 21
+    },
+    "audio": "audio/tr/words/indirim.mp3",
+    "verified": false
+  },
+  {
+    "id": "ucretsiz",
+    "text": "ücretsiz",
+    "en": "Free (no charge)",
+    "ru": "Бесплатно",
+    "ipa": "/yd͡ʒ.ɾet.ˈsiz/",
+    "soundEn": "üj-ret-SEEZ",
+    "soundRu": "юдж-рэт-си́з",
+    "breakdown": [
+      {
+        "text": "ücret",
+        "soundRu": "юдж-рэ́т",
+        "en": "fee",
+        "ru": "плата"
+      },
+      {
+        "text": "-siz",
+        "soundRu": "сиз",
+        "en": "without",
+        "ru": "без"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 22
+    },
+    "audio": "audio/tr/words/ucretsiz.mp3",
+    "verified": false
+  },
+  {
+    "id": "otopark",
+    "text": "otopark",
+    "en": "Car park",
+    "ru": "Парковка",
+    "ipa": "/o.to.ˈpaɾk/",
+    "soundEn": "oh-toh-PARK",
+    "soundRu": "о-то-па́рк",
+    "categories": [
+      "city",
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 23
+    },
+    "audio": "audio/tr/words/otopark.mp3",
+    "verified": false
+  },
+  {
+    "id": "bozuk",
+    "text": "bozuk",
+    "en": "Out of order",
+    "ru": "Не работает",
+    "ipa": "/bo.ˈzuk/",
+    "soundEn": "boh-ZOOK",
+    "soundRu": "бо-зу́к",
+    "context": "Дословно «сломанный». Ещё так называют мелочь: {{bozuk para|бо-зу́к па-ра́|мелочь, монеты}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 24
+    },
+    "audio": "audio/tr/words/bozuk.mp3",
+    "verified": false
+  }
+]

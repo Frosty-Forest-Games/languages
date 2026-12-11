@@ -500,10 +500,14 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **🇬🇪 Georgian phrases, Session 3 (Dec 2026):** Doctor (23), Emergencies (14), Phone (22), Time (19),
   Culture (14), the new 🧍 Queues category (8), Everyday expressions (45): 57 new phrases. The phrases
   task (`TASK-georgian-phrases.md`) is done.
+- [x] **Phase 15: 🇹🇷 Turkish (Dec 2026).** Reading (9 letter cards, 5 rule cards), Learn First (5 word
+  decks with 116 words, 38 phrases), Numbers (the Turkish number builder, Number practice in lira),
+  Time, 14 time and number phrases, audio (Emel and Ahmet, 732 files). Details: `12-turkish.md`
+  (Decisions made while building).
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
-  🇹🇷 Turkish, 🇩🇪 German, 🇵🇹 Portuguese, 🇳🇱 Dutch.
+  🇹🇷 Turkish (done), then 🇩🇪 German, 🇵🇹 Portuguese, 🇳🇱 Dutch.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.
@@ -587,6 +591,8 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
   Number practice deck for a range by adding a sub-deck `numbers-practice-LO-HI` (e.g.
   `numbers-practice-50-99`) to its own copy of the Numbers category in its config: it asks only
   numbers in that range, without prices.
+- **Turkish numbers** (decided in Phase 15): `"system": "turkish"`: units 0–9 and tens 10–90, every
+  part a separate word, no "bir" before yüz / bin; prices "X lira Y kuruş".
 - **Diagrams** (decided in Phase 10): each part a card can show has `data-part="…"` in the SVG
   (classes: `zone` = a highlight area with no outline, `line` = an outline only, `dot`, `dashed` = a
   hidden part such as the tang). A card's `"diagram": { "deck": "knife", "highlight": "tang" }` shows

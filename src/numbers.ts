@@ -221,7 +221,25 @@ export interface NordicParts {
   };
 }
 
-export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts | SwedishParts | NordicParts;
+/**
+ * Turkish: every part is a separate word, tens before units (yirmi beş); 100 and 1000 take no
+ * "bir" (yüz, bin), 200 = iki yüz. Pieces carry their own stress marks.
+ */
+export interface TurkishParts {
+  system: 'turkish';
+  /** 0 to 9. */
+  units: NumberPiece[];
+  /** 10, 20 … 90. */
+  tens: Record<string, NumberPiece>;
+  /** yüz: 100 alone, 200 = iki yüz. */
+  hundred: NumberPiece;
+  /** bin: 1000 alone, 2000 = iki bin. */
+  thousand: NumberPiece;
+  /** 2,50 ₺ = iki lira elli kuruş; the noun stays singular after a number. */
+  money: { sign: string; decimal: string; major: NumberPiece; minor: NumberPiece };
+}
+
+export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts | SwedishParts | NordicParts | TurkishParts;
 
 /** One piece of a built number, as it is said, with what it stands for. */
 interface Part {
@@ -443,6 +461,27 @@ function nordic(n: number, p: NordicParts): Part[] {
   const k = Math.floor(n / 1000);
   const head: Part[] = k === 1 ? [{ piece: p.thousand, label: '1000' }] : [...nordic(k, p), { piece: p.thousand, label: '× 1000' }];
   return [...head, ...nordicRest(n % 1000, p)];
+}
+
+// ---------- Turkish: separate words, no "bir" before yüz and bin ----------
+
+function turkish(n: number, p: TurkishParts): Part[] {
+  if (!Number.isInteger(n) || n < 0 || n >= 1_000_000) throw new RangeError(`Can't build ${n}`);
+  if (n < 10) return [{ piece: p.units[n], label: String(n) }];
+  if (n < 100) {
+    const t = Math.floor(n / 10) * 10;
+    const r = n % 10;
+    return [{ piece: p.tens[t], label: String(t) }, ...(r ? [{ piece: p.units[r], label: String(r) }] : [])];
+  }
+  const rest = (r: number) => (r ? turkish(r, p) : []);
+  if (n < 1000) {
+    const h = Math.floor(n / 100);
+    const head: Part[] = h === 1 ? [{ piece: p.hundred, label: '100' }] : [...turkish(h, p), { piece: p.hundred, label: '× 100' }];
+    return [...head, ...rest(n % 100)];
+  }
+  const k = Math.floor(n / 1000);
+  const head: Part[] = k === 1 ? [{ piece: p.thousand, label: '1000' }] : [...turkish(k, p), { piece: p.thousand, label: '× 1000' }];
+  return [...head, ...rest(n % 1000)];
 }
 
 // ---------- French: 70 = 60 + 10, 80 = 4 × 20; sounds change with what follows ----------
@@ -700,6 +739,7 @@ export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
   if (parts.system === 'armenian') return assembleArmenian(armenian(n, parts));
   if (parts.system === 'swedish') return assemble(swedish(n, parts), false);
   if (parts.system === 'nordic') return assemble(nordic(n, parts), false);
+  if (parts.system === 'turkish') return assemble(turkish(n, parts), false);
   return assemble(georgian(n, parts), true);
 }
 
@@ -735,6 +775,13 @@ export function buildPrice(major: number, minor: number, parts: NumberParts): Bu
     }
     if (major && minor) list.push({ piece: parts.and, label: parts.and.en ?? '+' });
     if (minor) list.push(...nordic(minor, parts), { piece: m.minor, label: m.minor.en ?? '' });
+    return assemble(list, false);
+  }
+  if (parts.system === 'turkish') {
+    // iki lira elli kuruş; under one lira: elli kuruş
+    const m = parts.money;
+    if (major) list.push(...turkish(major, parts), { piece: m.major, label: m.major.en ?? m.sign });
+    if (minor) list.push(...turkish(minor, parts), { piece: m.minor, label: m.minor.en ?? '' });
     return assemble(list, false);
   }
   if (parts.system === 'french') {

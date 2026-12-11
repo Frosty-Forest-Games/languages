@@ -1,0 +1,1317 @@
+[
+  {
+    "id": "ne-kadar-price",
+    "text": "Ne kadar?",
+    "en": "How much is it?",
+    "ru": "Сколько стоит?",
+    "ipa": "/ne ka.ˈdaɾ/",
+    "soundEn": "neh ka-DAR",
+    "soundRu": "нэ ка-да́р",
+    "breakdown": [
+      {
+        "text": "ne",
+        "soundRu": "нэ",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "kadar",
+        "soundRu": "ка-да́р",
+        "en": "as much as",
+        "ru": "столько, сколько"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 1
+    },
+    "audio": "audio/tr/phrases/ne-kadar-price.mp3",
+    "verified": false
+  },
+  {
+    "id": "bu-kac-lira",
+    "text": "Bu kaç lira?",
+    "en": "How many lira is this?",
+    "ru": "Сколько лир это стоит?",
+    "ipa": "/bu kat͡ʃ ˈli.ɾa/",
+    "soundEn": "boo kach LEE-ra",
+    "soundRu": "бу кач ли́-ра",
+    "breakdown": [
+      {
+        "text": "bu",
+        "soundRu": "бу",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "kaç",
+        "soundRu": "кач",
+        "en": "how many",
+        "ru": "сколько"
+      },
+      {
+        "text": "lira",
+        "soundRu": "ли́-ра",
+        "en": "lira",
+        "ru": "лира"
+      }
+    ],
+    "context": "После {{kaç|кач|сколько}} существительное в единственном числе.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 2
+    },
+    "audio": "audio/tr/phrases/bu-kac-lira.mp3",
+    "verified": false
+  },
+  {
+    "id": "hesap-lutfen",
+    "text": "Hesap, lütfen.",
+    "en": "The bill, please.",
+    "ru": "Счёт, пожалуйста.",
+    "ipa": "/he.ˈsap ˈlyt.fen/",
+    "soundEn": "heh-SAP LÜT-fen",
+    "soundRu": "хэ-са́п лю́т-фэн",
+    "breakdown": [
+      {
+        "text": "hesap",
+        "soundRu": "хэ-са́п",
+        "en": "bill",
+        "ru": "счёт"
+      },
+      {
+        "text": "lütfen",
+        "soundRu": "лю́т-фэн",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 3
+    },
+    "audio": "audio/tr/phrases/hesap-lutfen.mp3",
+    "verified": false
+  },
+  {
+    "id": "anlamadim",
+    "text": "Anlamadım.",
+    "en": "I didn’t understand.",
+    "ru": "Я не понял.",
+    "ipa": "/an.ˈla.ma.dɯm/",
+    "soundEn": "an-LA-ma-duhm",
+    "soundRu": "ан-ла́-ма-дым",
+    "breakdown": [
+      {
+        "text": "anla-",
+        "soundRu": "ан-ла́",
+        "en": "understand",
+        "ru": "понимать"
+      },
+      {
+        "text": "-ma-",
+        "soundRu": "ма",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "-dım",
+        "soundRu": "дым",
+        "en": "I (did)",
+        "ru": "я (сделал)"
+      }
+    ],
+    "context": "В разговоре так говорят чаще, чем {{anlamıyorum|ан-ла́-мы-йо-рум|я не понимаю}}.",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 4
+    },
+    "audio": "audio/tr/phrases/anlamadim.mp3",
+    "verified": false
+  },
+  {
+    "id": "tuvalet-nerede",
+    "text": "Tuvalet nerede?",
+    "en": "Where is the toilet?",
+    "ru": "Где туалет?",
+    "ipa": "/tu.va.ˈlet ˈne.ɾe.de/",
+    "soundEn": "too-va-LET NEH-reh-deh",
+    "soundRu": "ту-ва-лэ́т нэ́-рэ-дэ",
+    "breakdown": [
+      {
+        "text": "tuvalet",
+        "soundRu": "ту-ва-лэ́т",
+        "en": "toilet",
+        "ru": "туалет"
+      },
+      {
+        "text": "nerede",
+        "soundRu": "нэ́-рэ-дэ",
+        "en": "where",
+        "ru": "где"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 5
+    },
+    "audio": "audio/tr/phrases/tuvalet-nerede.mp3",
+    "verified": false
+  },
+  {
+    "id": "nerede-phrase",
+    "text": "… nerede?",
+    "en": "Where is …?",
+    "ru": "Где …?",
+    "ipa": "/ˈne.ɾe.de/",
+    "soundEn": "NEH-reh-deh",
+    "soundRu": "нэ́-рэ-дэ",
+    "breakdown": [
+      {
+        "text": "nerede",
+        "soundRu": "нэ́-рэ-дэ",
+        "en": "where",
+        "ru": "где"
+      }
+    ],
+    "context": "Нужное слово ставят в начало: {{Otogar nerede?|о-то-га́р нэ́-рэ-дэ|где автовокзал?}}, {{Eczane nerede?|эдж-за-нэ́ нэ́-рэ-дэ|где аптека?}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 6
+    },
+    "audio": "audio/tr/phrases/nerede-phrase.mp3",
+    "verified": false
+  },
+  {
+    "id": "ingilizce-biliyor-musunuz",
+    "text": "İngilizce biliyor musunuz?",
+    "en": "Do you speak English?",
+    "ru": "Вы говорите по-английски?",
+    "ipa": "/in.ɡi.ˈliz.d͡ʒe bi.ˈli.joɾ mu.su.nuz/",
+    "soundEn": "een-gee-LEEZ-jeh bee-LEE-yor moo-soo-nooz",
+    "soundRu": "ин-ги-ли́з-джэ би-ли́-йор му-су-нуз",
+    "breakdown": [
+      {
+        "text": "İngilizce",
+        "soundRu": "ин-ги-ли́з-джэ",
+        "en": "English",
+        "ru": "английский"
+      },
+      {
+        "text": "biliyor",
+        "soundRu": "би-ли́-йор",
+        "en": "know",
+        "ru": "знаете"
+      },
+      {
+        "text": "musunuz",
+        "soundRu": "му-су-нуз",
+        "en": "(question) you?",
+        "ru": "ли вы"
+      }
+    ],
+    "context": "Дословно «английский знаете ли?». Языки по-турецки «знают».",
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 7
+    },
+    "audio": "audio/tr/phrases/ingilizce-biliyor-musunuz.mp3",
+    "verified": false
+  },
+  {
+    "id": "rusca-biliyor-musunuz",
+    "text": "Rusça biliyor musunuz?",
+    "en": "Do you speak Russian?",
+    "ru": "Вы говорите по-русски?",
+    "ipa": "/ˈɾus.t͡ʃa bi.ˈli.joɾ mu.su.nuz/",
+    "soundEn": "ROOS-cha bee-LEE-yor moo-soo-nooz",
+    "soundRu": "ру́с-ча би-ли́-йор му-су-нуз",
+    "breakdown": [
+      {
+        "text": "Rusça",
+        "soundRu": "ру́с-ча",
+        "en": "Russian",
+        "ru": "русский"
+      },
+      {
+        "text": "biliyor",
+        "soundRu": "би-ли́-йор",
+        "en": "know",
+        "ru": "знаете"
+      },
+      {
+        "text": "musunuz",
+        "soundRu": "му-су-нуз",
+        "en": "(question) you?",
+        "ru": "ли вы"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 8
+    },
+    "audio": "audio/tr/phrases/rusca-biliyor-musunuz.mp3",
+    "verified": false
+  },
+  {
+    "id": "turkce-bilmiyorum",
+    "text": "Türkçe bilmiyorum.",
+    "en": "I don’t speak Turkish.",
+    "ru": "Я не говорю по-турецки.",
+    "ipa": "/ˈtyɾk.t͡ʃe ˈbil.mi.jo.ɾum/",
+    "soundEn": "TÜRK-cheh BEEL-mee-yoh-room",
+    "soundRu": "тю́рк-чэ би́ль-ми-йо-рум",
+    "breakdown": [
+      {
+        "text": "Türkçe",
+        "soundRu": "тю́рк-чэ",
+        "en": "Turkish",
+        "ru": "турецкий"
+      },
+      {
+        "text": "bilmiyorum",
+        "soundRu": "би́ль-ми-йо-рум",
+        "en": "I don’t know",
+        "ru": "не знаю"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 9
+    },
+    "audio": "audio/tr/phrases/turkce-bilmiyorum.mp3",
+    "verified": false
+  },
+  {
+    "id": "biraz-turkce-konusuyorum",
+    "text": "Biraz Türkçe konuşuyorum.",
+    "en": "I speak a little Turkish.",
+    "ru": "Я немного говорю по-турецки.",
+    "ipa": "/ˈbi.ɾaz ˈtyɾk.t͡ʃe ko.nu.ˈʃu.jo.ɾum/",
+    "soundEn": "BEE-raz TÜRK-cheh koh-noo-SHOO-yoh-room",
+    "soundRu": "би́-раз тю́рк-чэ ко-ну-шу́-йо-рум",
+    "breakdown": [
+      {
+        "text": "biraz",
+        "soundRu": "би́-раз",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "Türkçe",
+        "soundRu": "тю́рк-чэ",
+        "en": "Turkish",
+        "ru": "по-турецки"
+      },
+      {
+        "text": "konuşuyorum",
+        "soundRu": "ко-ну-шу́-йо-рум",
+        "en": "I speak",
+        "ru": "говорю"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 10
+    },
+    "audio": "audio/tr/phrases/biraz-turkce-konusuyorum.mp3",
+    "verified": false
+  },
+  {
+    "id": "daha-yavas-lutfen",
+    "text": "Daha yavaş, lütfen.",
+    "en": "Slower, please.",
+    "ru": "Помедленнее, пожалуйста.",
+    "ipa": "/da.ˈha ja.ˈvaʃ ˈlyt.fen/",
+    "soundEn": "da-HA ya-VASH LÜT-fen",
+    "soundRu": "да-ха́ я-ва́ш лю́т-фэн",
+    "breakdown": [
+      {
+        "text": "daha",
+        "soundRu": "да-ха́",
+        "en": "more",
+        "ru": "более"
+      },
+      {
+        "text": "yavaş",
+        "soundRu": "я-ва́ш",
+        "en": "slow",
+        "ru": "медленно"
+      },
+      {
+        "text": "lütfen",
+        "soundRu": "лю́т-фэн",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 11
+    },
+    "audio": "audio/tr/phrases/daha-yavas-lutfen.mp3",
+    "verified": false
+  },
+  {
+    "id": "tekrar-eder-misiniz",
+    "text": "Tekrar eder misiniz?",
+    "en": "Could you say that again?",
+    "ru": "Не могли бы вы повторить?",
+    "ipa": "/tek.ˈɾaɾ e.ˈdeɾ mi.si.niz/",
+    "soundEn": "tek-RAR eh-DER mee-see-neez",
+    "soundRu": "тэк-ра́р э-дэ́р ми-си-низ",
+    "breakdown": [
+      {
+        "text": "tekrar",
+        "soundRu": "тэк-ра́р",
+        "en": "again, repeat",
+        "ru": "снова"
+      },
+      {
+        "text": "eder",
+        "soundRu": "э-дэ́р",
+        "en": "do",
+        "ru": "делаете"
+      },
+      {
+        "text": "misiniz",
+        "soundRu": "ми-си-низ",
+        "en": "(question) you?",
+        "ru": "ли вы"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 12
+    },
+    "audio": "audio/tr/phrases/tekrar-eder-misiniz.mp3",
+    "verified": false
+  },
+  {
+    "id": "kartla-odeyebilir-miyim",
+    "text": "Kartla ödeyebilir miyim?",
+    "en": "Can I pay by card?",
+    "ru": "Можно оплатить картой?",
+    "ipa": "/ˈkaɾt.la ø.de.je.bi.ˈliɾ mi.jim/",
+    "soundEn": "KART-la ö-deh-yeh-bee-LEER mee-yeem",
+    "soundRu": "ка́рт-ла ё-дэ-е-би-ли́р ми-йим",
+    "breakdown": [
+      {
+        "text": "kartla",
+        "soundRu": "ка́рт-ла",
+        "en": "by card",
+        "ru": "картой"
+      },
+      {
+        "text": "ödeyebilir",
+        "soundRu": "ё-дэ-е-би-ли́р",
+        "en": "can pay",
+        "ru": "может платить"
+      },
+      {
+        "text": "miyim",
+        "soundRu": "ми-йим",
+        "en": "(question) I?",
+        "ru": "ли я"
+      }
+    ],
+    "context": "Окончание {{-la|ла|с, -ом}} значит «чем, с чем» и ударения не берёт.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 13
+    },
+    "audio": "audio/tr/phrases/kartla-odeyebilir-miyim.mp3",
+    "verified": false
+  },
+  {
+    "id": "imdat",
+    "text": "İmdat!",
+    "en": "Help!",
+    "ru": "На помощь!",
+    "ipa": "/im.ˈdat/",
+    "soundEn": "eem-DAT",
+    "soundRu": "им-да́т",
+    "breakdown": [
+      {
+        "text": "imdat",
+        "soundRu": "им-да́т",
+        "en": "help!",
+        "ru": "на помощь"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 14
+    },
+    "audio": "audio/tr/phrases/imdat.mp3",
+    "verified": false
+  },
+  {
+    "id": "polis-cagirin",
+    "text": "Polis çağırın!",
+    "en": "Call the police!",
+    "ru": "Вызовите полицию!",
+    "ipa": "/po.ˈlis t͡ʃa.ˈɯ.ɾɯn/",
+    "soundEn": "poh-LEES cha-UH-ruhn",
+    "soundRu": "по-ли́с ча-ы́-рын",
+    "breakdown": [
+      {
+        "text": "polis",
+        "soundRu": "по-ли́с",
+        "en": "police",
+        "ru": "полиция"
+      },
+      {
+        "text": "çağırın",
+        "soundRu": "ча-ы́-рын",
+        "en": "call",
+        "ru": "вызовите"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 15
+    },
+    "audio": "audio/tr/phrases/polis-cagirin.mp3",
+    "verified": false
+  },
+  {
+    "id": "ambulans-cagirin",
+    "text": "Ambulans çağırın!",
+    "en": "Call an ambulance!",
+    "ru": "Вызовите скорую!",
+    "ipa": "/am.bu.ˈlans t͡ʃa.ˈɯ.ɾɯn/",
+    "soundEn": "am-boo-LANS cha-UH-ruhn",
+    "soundRu": "ам-бу-ла́нс ча-ы́-рын",
+    "breakdown": [
+      {
+        "text": "ambulans",
+        "soundRu": "ам-бу-ла́нс",
+        "en": "ambulance",
+        "ru": "скорая"
+      },
+      {
+        "text": "çağırın",
+        "soundRu": "ча-ы́-рын",
+        "en": "call",
+        "ru": "вызовите"
+      }
+    ],
+    "context": "Единый номер экстренных служб в Турции — 112.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 16
+    },
+    "audio": "audio/tr/phrases/ambulans-cagirin.mp3",
+    "verified": false
+  },
+  {
+    "id": "yardim-edebilir-misiniz",
+    "text": "Yardım edebilir misiniz?",
+    "en": "Can you help me?",
+    "ru": "Вы можете мне помочь?",
+    "ipa": "/jaɾ.ˈdɯm e.de.bi.ˈliɾ mi.si.niz/",
+    "soundEn": "yar-DUHM eh-deh-bee-LEER mee-see-neez",
+    "soundRu": "яр-ды́м э-дэ-би-ли́р ми-си-низ",
+    "breakdown": [
+      {
+        "text": "yardım",
+        "soundRu": "яр-ды́м",
+        "en": "help",
+        "ru": "помощь"
+      },
+      {
+        "text": "edebilir",
+        "soundRu": "э-дэ-би-ли́р",
+        "en": "can do",
+        "ru": "может сделать"
+      },
+      {
+        "text": "misiniz",
+        "soundRu": "ми-си-низ",
+        "en": "(question) you?",
+        "ru": "ли вы"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 17
+    },
+    "audio": "audio/tr/phrases/yardim-edebilir-misiniz.mp3",
+    "verified": false
+  },
+  {
+    "id": "kayboldum",
+    "text": "Kayboldum.",
+    "en": "I’m lost.",
+    "ru": "Я заблудился.",
+    "ipa": "/kaj.bol.ˈdum/",
+    "soundEn": "kay-bol-DOOM",
+    "soundRu": "кай-бол-ду́м",
+    "breakdown": [
+      {
+        "text": "kaybol-",
+        "soundRu": "кай-бо́л",
+        "en": "get lost",
+        "ru": "потеряться"
+      },
+      {
+        "text": "-dum",
+        "soundRu": "дум",
+        "en": "I (did)",
+        "ru": "я (сделал)"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 18
+    },
+    "audio": "audio/tr/phrases/kayboldum.mp3",
+    "verified": false
+  },
+  {
+    "id": "kendimi-iyi-hissetmiyorum",
+    "text": "Kendimi iyi hissetmiyorum.",
+    "en": "I don’t feel well.",
+    "ru": "Я плохо себя чувствую.",
+    "ipa": "/ken.di.ˈmi i.ˈji his.ˈset.mi.jo.ɾum/",
+    "soundEn": "ken-dee-MEE ee-YEE hees-SET-mee-yoh-room",
+    "soundRu": "кэн-ди-ми́ и-йи́ хис-сэ́т-ми-йо-рум",
+    "breakdown": [
+      {
+        "text": "kendimi",
+        "soundRu": "кэн-ди-ми́",
+        "en": "myself",
+        "ru": "себя"
+      },
+      {
+        "text": "iyi",
+        "soundRu": "и-йи́",
+        "en": "well",
+        "ru": "хорошо"
+      },
+      {
+        "text": "hissetmiyorum",
+        "soundRu": "хис-сэ́т-ми-йо-рум",
+        "en": "I don’t feel",
+        "ru": "не чувствую"
+      }
+    ],
+    "categories": [
+      "doctor"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 19
+    },
+    "audio": "audio/tr/phrases/kendimi-iyi-hissetmiyorum.mp3",
+    "verified": false
+  },
+  {
+    "id": "nasilsiniz",
+    "text": "Nasılsınız?",
+    "en": "How are you?",
+    "ru": "Как поживаете?",
+    "ipa": "/ˈna.sɯl.sɯ.nɯz/",
+    "soundEn": "NA-suhl-suh-nuhz",
+    "soundRu": "на́-сыл-сы-ныз",
+    "breakdown": [
+      {
+        "text": "nasıl",
+        "soundRu": "на́-сыл",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "-sınız",
+        "soundRu": "сы-ны́з",
+        "en": "you are",
+        "ru": "вы (есть)"
+      }
+    ],
+    "context": "На «ты» — {{Nasılsın?|на́-сыл-сын|как дела?}}.",
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 20
+    },
+    "audio": "audio/tr/phrases/nasilsiniz.mp3",
+    "verified": false
+  },
+  {
+    "id": "iyiyim-tesekkurler",
+    "text": "İyiyim, teşekkürler.",
+    "en": "I’m fine, thanks.",
+    "ru": "Хорошо, спасибо.",
+    "ipa": "/i.ˈji.jim te.ʃek.kyɾ.ˈleɾ/",
+    "soundEn": "ee-YEE-yeem teh-shek-kür-LER",
+    "soundRu": "и-йи́-йим тэ-шэк-кюр-лэ́р",
+    "breakdown": [
+      {
+        "text": "iyiyim",
+        "soundRu": "и-йи́-йим",
+        "en": "I’m good",
+        "ru": "я в порядке"
+      },
+      {
+        "text": "teşekkürler",
+        "soundRu": "тэ-шэк-кюр-лэ́р",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 21
+    },
+    "audio": "audio/tr/phrases/iyiyim-tesekkurler.mp3",
+    "verified": false
+  },
+  {
+    "id": "adiniz-ne",
+    "text": "Adınız ne?",
+    "en": "What’s your name?",
+    "ru": "Как вас зовут?",
+    "ipa": "/a.dɯ.ˈnɯz ne/",
+    "soundEn": "a-duh-NUHZ neh",
+    "soundRu": "а-ды-ны́з нэ",
+    "breakdown": [
+      {
+        "text": "adınız",
+        "soundRu": "а-ды-ны́з",
+        "en": "your name",
+        "ru": "ваше имя"
+      },
+      {
+        "text": "ne",
+        "soundRu": "нэ",
+        "en": "what",
+        "ru": "что"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 22
+    },
+    "audio": "audio/tr/phrases/adiniz-ne.mp3",
+    "verified": false
+  },
+  {
+    "id": "benim-adim",
+    "text": "Benim adım …",
+    "en": "My name is …",
+    "ru": "Меня зовут …",
+    "ipa": "/be.ˈnim a.ˈdɯm/",
+    "soundEn": "beh-NEEM a-DUHM",
+    "soundRu": "бэ-ни́м а-ды́м",
+    "breakdown": [
+      {
+        "text": "benim",
+        "soundRu": "бэ-ни́м",
+        "en": "my",
+        "ru": "моё"
+      },
+      {
+        "text": "adım",
+        "soundRu": "а-ды́м",
+        "en": "my name",
+        "ru": "имя"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 23
+    },
+    "audio": "audio/tr/phrases/benim-adim.mp3",
+    "verified": false
+  },
+  {
+    "id": "nerelisiniz",
+    "text": "Nerelisiniz?",
+    "en": "Where are you from?",
+    "ru": "Откуда вы?",
+    "ipa": "/ˈne.ɾe.li.si.niz/",
+    "soundEn": "NEH-reh-lee-see-neez",
+    "soundRu": "нэ́-рэ-ли-си-низ",
+    "breakdown": [
+      {
+        "text": "nereli",
+        "soundRu": "нэ́-рэ-ли",
+        "en": "from where",
+        "ru": "откуда родом"
+      },
+      {
+        "text": "-siniz",
+        "soundRu": "си-ни́з",
+        "en": "you are",
+        "ru": "вы (есть)"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 24
+    },
+    "audio": "audio/tr/phrases/nerelisiniz.mp3",
+    "verified": false
+  },
+  {
+    "id": "rusyadan-geldim",
+    "text": "Rusya’dan geldim.",
+    "en": "I’m from Russia.",
+    "ru": "Я из России.",
+    "ipa": "/ˈɾus.ja.dan ɡel.ˈdim/",
+    "soundEn": "ROOS-ya-dan gel-DEEM",
+    "soundRu": "ру́с-я-дан гэль-ди́м",
+    "breakdown": [
+      {
+        "text": "Rusya’dan",
+        "soundRu": "ру́с-я-дан",
+        "en": "from Russia",
+        "ru": "из России"
+      },
+      {
+        "text": "geldim",
+        "soundRu": "гэль-ди́м",
+        "en": "I came",
+        "ru": "я приехал"
+      }
+    ],
+    "context": "Дословно «я приехал из России». Окончание после названия пишут через апостроф.",
+    "categories": [
+      "small-talk"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 25
+    },
+    "audio": "audio/tr/phrases/rusyadan-geldim.mp3",
+    "verified": false
+  },
+  {
+    "id": "menuyu-alabilir-miyim",
+    "text": "Menüyü alabilir miyim?",
+    "en": "Can I have the menu?",
+    "ru": "Можно меню?",
+    "ipa": "/me.ny.ˈjy a.la.bi.ˈliɾ mi.jim/",
+    "soundEn": "meh-nü-YÜ a-la-bee-LEER mee-yeem",
+    "soundRu": "мэ-ню-ю́ а-ла-би-ли́р ми-йим",
+    "breakdown": [
+      {
+        "text": "menüyü",
+        "soundRu": "мэ-ню-ю́",
+        "en": "the menu",
+        "ru": "меню"
+      },
+      {
+        "text": "alabilir",
+        "soundRu": "а-ла-би-ли́р",
+        "en": "can take",
+        "ru": "может взять"
+      },
+      {
+        "text": "miyim",
+        "soundRu": "ми-йим",
+        "en": "(question) I?",
+        "ru": "ли я"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 26
+    },
+    "audio": "audio/tr/phrases/menuyu-alabilir-miyim.mp3",
+    "verified": false
+  },
+  {
+    "id": "bir-cay-lutfen",
+    "text": "Bir çay, lütfen.",
+    "en": "A tea, please.",
+    "ru": "Чай, пожалуйста.",
+    "ipa": "/biɾ t͡ʃaj ˈlyt.fen/",
+    "soundEn": "beer chay LÜT-fen",
+    "soundRu": "бир чай лю́т-фэн",
+    "breakdown": [
+      {
+        "text": "bir",
+        "soundRu": "бир",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "çay",
+        "soundRu": "чай",
+        "en": "tea",
+        "ru": "чай"
+      },
+      {
+        "text": "lütfen",
+        "soundRu": "лю́т-фэн",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "Чай пьют из маленьких стаканчиков-тюльпанов, крепкий, без молока.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 27
+    },
+    "audio": "audio/tr/phrases/bir-cay-lutfen.mp3",
+    "verified": false
+  },
+  {
+    "id": "bir-su-lutfen",
+    "text": "Bir su, lütfen.",
+    "en": "A (bottle of) water, please.",
+    "ru": "Воду, пожалуйста.",
+    "ipa": "/biɾ su ˈlyt.fen/",
+    "soundEn": "beer soo LÜT-fen",
+    "soundRu": "бир су лю́т-фэн",
+    "breakdown": [
+      {
+        "text": "bir",
+        "soundRu": "бир",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "su",
+        "soundRu": "су",
+        "en": "water",
+        "ru": "вода"
+      },
+      {
+        "text": "lütfen",
+        "soundRu": "лю́т-фэн",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 28
+    },
+    "audio": "audio/tr/phrases/bir-su-lutfen.mp3",
+    "verified": false
+  },
+  {
+    "id": "cok-lezzetliydi",
+    "text": "Çok lezzetliydi!",
+    "en": "It was delicious!",
+    "ru": "Было очень вкусно!",
+    "ipa": "/t͡ʃok lez.zet.ˈlij.di/",
+    "soundEn": "chok lez-zet-LEEY-dee",
+    "soundRu": "чок лэз-зэт-ли́й-ди",
+    "breakdown": [
+      {
+        "text": "çok",
+        "soundRu": "чок",
+        "en": "very",
+        "ru": "очень"
+      },
+      {
+        "text": "lezzetliydi",
+        "soundRu": "лэз-зэт-ли́й-ди",
+        "en": "was tasty",
+        "ru": "было вкусно"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 29
+    },
+    "audio": "audio/tr/phrases/cok-lezzetliydi.mp3",
+    "verified": false
+  },
+  {
+    "id": "hayir-tesekkurler",
+    "text": "Hayır, teşekkürler.",
+    "en": "No, thank you.",
+    "ru": "Нет, спасибо.",
+    "ipa": "/ˈha.jɯɾ te.ʃek.kyɾ.ˈleɾ/",
+    "soundEn": "HA-yuhr teh-shek-kür-LER",
+    "soundRu": "ха́-йыр тэ-шэк-кюр-лэ́р",
+    "breakdown": [
+      {
+        "text": "hayır",
+        "soundRu": "ха́-йыр",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "text": "teşekkürler",
+        "soundRu": "тэ-шэк-кюр-лэ́р",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 30
+    },
+    "audio": "audio/tr/phrases/hayir-tesekkurler.mp3",
+    "verified": false
+  },
+  {
+    "id": "bir-dakika-lutfen",
+    "text": "Bir dakika, lütfen.",
+    "en": "One moment, please.",
+    "ru": "Минутку, пожалуйста.",
+    "ipa": "/biɾ da.ki.ˈka ˈlyt.fen/",
+    "soundEn": "beer da-kee-KA LÜT-fen",
+    "soundRu": "бир да-ки-ка́ лю́т-фэн",
+    "breakdown": [
+      {
+        "text": "bir",
+        "soundRu": "бир",
+        "en": "one",
+        "ru": "одна"
+      },
+      {
+        "text": "dakika",
+        "soundRu": "да-ки-ка́",
+        "en": "minute",
+        "ru": "минута"
+      },
+      {
+        "text": "lütfen",
+        "soundRu": "лю́т-фэн",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 31
+    },
+    "audio": "audio/tr/phrases/bir-dakika-lutfen.mp3",
+    "verified": false
+  },
+  {
+    "id": "bunu-aliyorum",
+    "text": "Bunu alıyorum.",
+    "en": "I’ll take this one.",
+    "ru": "Я возьму это.",
+    "ipa": "/bu.ˈnu a.ˈlɯ.jo.ɾum/",
+    "soundEn": "boo-NOO a-LUH-yoh-room",
+    "soundRu": "бу-ну́ а-лы́-йо-рум",
+    "breakdown": [
+      {
+        "text": "bunu",
+        "soundRu": "бу-ну́",
+        "en": "this (one)",
+        "ru": "это"
+      },
+      {
+        "text": "alıyorum",
+        "soundRu": "а-лы́-йо-рум",
+        "en": "I take",
+        "ru": "беру"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 32
+    },
+    "audio": "audio/tr/phrases/bunu-aliyorum.mp3",
+    "verified": false
+  },
+  {
+    "id": "bu-ne",
+    "text": "Bu ne?",
+    "en": "What is this?",
+    "ru": "Что это?",
+    "ipa": "/bu ne/",
+    "soundEn": "boo neh",
+    "soundRu": "бу нэ",
+    "breakdown": [
+      {
+        "text": "bu",
+        "soundRu": "бу",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "ne",
+        "soundRu": "нэ",
+        "en": "what",
+        "ru": "что"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 33
+    },
+    "audio": "audio/tr/phrases/bu-ne.mp3",
+    "verified": false
+  },
+  {
+    "id": "sorun-degil",
+    "text": "Sorun değil.",
+    "en": "No problem.",
+    "ru": "Ничего страшного.",
+    "ipa": "/so.ˈɾun ˈde.il/",
+    "soundEn": "soh-ROON DEH-eel",
+    "soundRu": "со-ру́н дэ́-иль",
+    "breakdown": [
+      {
+        "text": "sorun",
+        "soundRu": "со-ру́н",
+        "en": "problem",
+        "ru": "проблема"
+      },
+      {
+        "text": "değil",
+        "soundRu": "дэ́-иль",
+        "en": "not",
+        "ru": "не"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 34
+    },
+    "audio": "audio/tr/phrases/sorun-degil.mp3",
+    "verified": false
+  },
+  {
+    "id": "sehir-merkezine-nasil-gidebilirim",
+    "text": "Şehir merkezine nasıl gidebilirim?",
+    "en": "How do I get to the city centre?",
+    "ru": "Как добраться до центра города?",
+    "ipa": "/ʃe.ˈhiɾ meɾ.ke.zi.ˈne ˈna.sɯl ɡi.de.bi.li.ˈɾim/",
+    "soundEn": "sheh-HEER mer-keh-zee-NEH NA-suhl gee-deh-bee-lee-REEM",
+    "soundRu": "шэ-хи́р мэр-кэ-зи-нэ́ на́-сыл ги-дэ-би-ли-ри́м",
+    "breakdown": [
+      {
+        "text": "şehir",
+        "soundRu": "шэ-хи́р",
+        "en": "city",
+        "ru": "город"
+      },
+      {
+        "text": "merkezine",
+        "soundRu": "мэр-кэ-зи-нэ́",
+        "en": "to the centre",
+        "ru": "в центр"
+      },
+      {
+        "text": "nasıl",
+        "soundRu": "на́-сыл",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "gidebilirim",
+        "soundRu": "ги-дэ-би-ли-ри́м",
+        "en": "can I go",
+        "ru": "могу пойти"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 35
+    },
+    "audio": "audio/tr/phrases/sehir-merkezine-nasil-gidebilirim.mp3",
+    "verified": false
+  },
+  {
+    "id": "uzak-mi",
+    "text": "Uzak mı?",
+    "en": "Is it far?",
+    "ru": "Это далеко?",
+    "ipa": "/u.ˈzak mɯ/",
+    "soundEn": "oo-ZAK muh",
+    "soundRu": "у-за́к мы",
+    "breakdown": [
+      {
+        "text": "uzak",
+        "soundRu": "у-за́к",
+        "en": "far",
+        "ru": "далеко"
+      },
+      {
+        "text": "mı",
+        "soundRu": "мы",
+        "en": "(question)",
+        "ru": "ли"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 36
+    },
+    "audio": "audio/tr/phrases/uzak-mi.mp3",
+    "verified": false
+  },
+  {
+    "id": "burada-durabilir-misiniz",
+    "text": "Burada durabilir misiniz?",
+    "en": "Can you stop here?",
+    "ru": "Остановите здесь, пожалуйста.",
+    "ipa": "/ˈbu.ɾa.da du.ɾa.bi.ˈliɾ mi.si.niz/",
+    "soundEn": "BOO-ra-da doo-ra-bee-LEER mee-see-neez",
+    "soundRu": "бу́-ра-да ду-ра-би-ли́р ми-си-низ",
+    "breakdown": [
+      {
+        "text": "burada",
+        "soundRu": "бу́-ра-да",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "durabilir",
+        "soundRu": "ду-ра-би-ли́р",
+        "en": "can stop",
+        "ru": "может остановиться"
+      },
+      {
+        "text": "misiniz",
+        "soundRu": "ми-си-низ",
+        "en": "(question) you?",
+        "ru": "ли вы"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 37
+    },
+    "audio": "audio/tr/phrases/burada-durabilir-misiniz.mp3",
+    "verified": false
+  },
+  {
+    "id": "saat-kac",
+    "text": "Saat kaç?",
+    "en": "What time is it?",
+    "ru": "Который час?",
+    "ipa": "/sa.ˈat kat͡ʃ/",
+    "soundEn": "sa-AT kach",
+    "soundRu": "са-а́т кач",
+    "breakdown": [
+      {
+        "text": "saat",
+        "soundRu": "са-а́т",
+        "en": "hour, clock",
+        "ru": "час"
+      },
+      {
+        "text": "kaç",
+        "soundRu": "кач",
+        "en": "how many",
+        "ru": "сколько"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 38
+    },
+    "audio": "audio/tr/phrases/saat-kac.mp3",
+    "verified": false
+  }
+]

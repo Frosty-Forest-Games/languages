@@ -1,0 +1,440 @@
+[
+  {
+    "id": "saat-kacta",
+    "text": "Saat kaçta?",
+    "en": "At what time?",
+    "ru": "Во сколько?",
+    "ipa": "/sa.ˈat kat͡ʃ.ˈta/",
+    "soundEn": "sa-AT kach-TA",
+    "soundRu": "са-а́т кач-та́",
+    "breakdown": [
+      {
+        "text": "saat",
+        "soundRu": "са-а́т",
+        "en": "hour",
+        "ru": "час"
+      },
+      {
+        "text": "kaçta",
+        "soundRu": "кач-та́",
+        "en": "at how many",
+        "ru": "во сколько"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/tr/phrases/saat-kacta.mp3",
+    "verified": false
+  },
+  {
+    "id": "bugun-ayin-kaci",
+    "text": "Bugün ayın kaçı?",
+    "en": "What’s the date today?",
+    "ru": "Какое сегодня число?",
+    "ipa": "/ˈbu.ɡyn a.ˈjɯn ka.ˈt͡ʃɯ/",
+    "soundEn": "BOO-gün a-YUHN ka-CHUH",
+    "soundRu": "бу́-гюн а-йы́н ка-чы́",
+    "breakdown": [
+      {
+        "text": "bugün",
+        "soundRu": "бу́-гюн",
+        "en": "today",
+        "ru": "сегодня"
+      },
+      {
+        "text": "ayın",
+        "soundRu": "а-йы́н",
+        "en": "of the month",
+        "ru": "месяца"
+      },
+      {
+        "text": "kaçı",
+        "soundRu": "ка-чы́",
+        "en": "which number",
+        "ru": "которое"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/tr/phrases/bugun-ayin-kaci.mp3",
+    "verified": false
+  },
+  {
+    "id": "kaca-kadar-aciksiniz",
+    "text": "Kaça kadar açıksınız?",
+    "en": "Until what time are you open?",
+    "ru": "До скольки вы работаете?",
+    "ipa": "/ka.ˈt͡ʃa ka.ˈdaɾ a.ˈt͡ʃɯk.sɯ.nɯz/",
+    "soundEn": "ka-CHA ka-DAR a-CHUHK-suh-nuhz",
+    "soundRu": "ка-ча́ ка-да́р а-чы́к-сы-ныз",
+    "breakdown": [
+      {
+        "text": "kaça kadar",
+        "soundRu": "ка-ча́ ка-да́р",
+        "en": "until what time",
+        "ru": "до скольки"
+      },
+      {
+        "text": "açıksınız",
+        "soundRu": "а-чы́к-сы-ныз",
+        "en": "you are open",
+        "ru": "вы открыты"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/tr/phrases/kaca-kadar-aciksiniz.mp3",
+    "verified": false
+  },
+  {
+    "id": "bes-dakika-sonra",
+    "text": "Beş dakika sonra.",
+    "en": "In five minutes.",
+    "ru": "Через пять минут.",
+    "ipa": "/beʃ da.ki.ˈka ˈson.ɾa/",
+    "soundEn": "besh da-kee-KA SON-ra",
+    "soundRu": "бэш да-ки-ка́ со́н-ра",
+    "breakdown": [
+      {
+        "text": "beş",
+        "soundRu": "бэш",
+        "en": "five",
+        "ru": "пять"
+      },
+      {
+        "text": "dakika",
+        "soundRu": "да-ки-ка́",
+        "en": "minute",
+        "ru": "минута"
+      },
+      {
+        "text": "sonra",
+        "soundRu": "со́н-ра",
+        "en": "after",
+        "ru": "после"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/tr/phrases/bes-dakika-sonra.mp3",
+    "verified": false
+  },
+  {
+    "id": "gec-kalacagim",
+    "text": "Geç kalacağım.",
+    "en": "I’ll be late.",
+    "ru": "Я опоздаю.",
+    "ipa": "/ɡet͡ʃ ka.la.ˈd͡ʒa.ɯm/",
+    "soundEn": "gech ka-la-JA-uhm",
+    "soundRu": "гэч ка-ла-джа́-ым",
+    "breakdown": [
+      {
+        "text": "geç",
+        "soundRu": "гэч",
+        "en": "late",
+        "ru": "поздно"
+      },
+      {
+        "text": "kalacağım",
+        "soundRu": "ка-ла-джа́-ым",
+        "en": "I will stay",
+        "ru": "останусь"
+      }
+    ],
+    "context": "Дословно «поздно останусь».",
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/tr/phrases/gec-kalacagim.mp3",
+    "verified": false
+  },
+  {
+    "id": "vaktim-yok",
+    "text": "Vaktim yok.",
+    "en": "I don’t have time.",
+    "ru": "У меня нет времени.",
+    "ipa": "/vak.ˈtim jok/",
+    "soundEn": "vak-TEEM yok",
+    "soundRu": "вак-ти́м йок",
+    "breakdown": [
+      {
+        "text": "vaktim",
+        "soundRu": "вак-ти́м",
+        "en": "my time",
+        "ru": "моё время"
+      },
+      {
+        "text": "yok",
+        "soundRu": "йок",
+        "en": "there isn’t",
+        "ru": "нет"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/tr/phrases/vaktim-yok.mp3",
+    "verified": false
+  },
+  {
+    "id": "yarin-gorusuruz",
+    "text": "Yarın görüşürüz.",
+    "en": "See you tomorrow.",
+    "ru": "До завтра.",
+    "ipa": "/ˈja.ɾɯn ɡø.ɾy.ʃy.ˈɾyz/",
+    "soundEn": "YA-ruhn gö-rü-shü-RÜZ",
+    "soundRu": "я́-рын гё-рю-шю-рю́з",
+    "breakdown": [
+      {
+        "text": "yarın",
+        "soundRu": "я́-рын",
+        "en": "tomorrow",
+        "ru": "завтра"
+      },
+      {
+        "text": "görüşürüz",
+        "soundRu": "гё-рю-шю-рю́з",
+        "en": "we’ll see each other",
+        "ru": "увидимся"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/tr/phrases/yarin-gorusuruz.mp3",
+    "verified": false
+  },
+  {
+    "id": "saat-uc-bucuk",
+    "text": "Saat üç buçuk.",
+    "en": "It’s half past three.",
+    "ru": "Половина четвёртого.",
+    "ipa": "/sa.ˈat yt͡ʃ bu.ˈt͡ʃuk/",
+    "soundEn": "sa-AT üch boo-CHOOK",
+    "soundRu": "са-а́т юч бу-чу́к",
+    "breakdown": [
+      {
+        "text": "saat",
+        "soundRu": "са-а́т",
+        "en": "hour",
+        "ru": "час"
+      },
+      {
+        "text": "üç",
+        "soundRu": "юч",
+        "en": "three",
+        "ru": "три"
+      },
+      {
+        "text": "buçuk",
+        "soundRu": "бу-чу́к",
+        "en": "and a half",
+        "ru": "с половиной"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/tr/phrases/saat-uc-bucuk.mp3",
+    "verified": false
+  },
+  {
+    "id": "bir-bilet-ne-kadar",
+    "text": "Bir bilet ne kadar?",
+    "en": "How much is a ticket?",
+    "ru": "Сколько стоит билет?",
+    "ipa": "/biɾ bi.ˈlet ne ka.ˈdaɾ/",
+    "soundEn": "beer bee-LET neh ka-DAR",
+    "soundRu": "бир би-лэ́т нэ ка-да́р",
+    "breakdown": [
+      {
+        "text": "bir",
+        "soundRu": "бир",
+        "en": "one",
+        "ru": "один"
+      },
+      {
+        "text": "bilet",
+        "soundRu": "би-лэ́т",
+        "en": "ticket",
+        "ru": "билет"
+      },
+      {
+        "text": "ne kadar",
+        "soundRu": "нэ ка-да́р",
+        "en": "how much",
+        "ru": "сколько"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/tr/phrases/bir-bilet-ne-kadar.mp3",
+    "verified": false
+  },
+  {
+    "id": "iki-bilet-lutfen",
+    "text": "İki bilet, lütfen.",
+    "en": "Two tickets, please.",
+    "ru": "Два билета, пожалуйста.",
+    "ipa": "/i.ˈki bi.ˈlet ˈlyt.fen/",
+    "soundEn": "ee-KEE bee-LET LÜT-fen",
+    "soundRu": "и-ки́ би-лэ́т лю́т-фэн",
+    "breakdown": [
+      {
+        "text": "iki",
+        "soundRu": "и-ки́",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "bilet",
+        "soundRu": "би-лэ́т",
+        "en": "ticket",
+        "ru": "билет"
+      },
+      {
+        "text": "lütfen",
+        "soundRu": "лю́т-фэн",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "После числа — единственное число: {{iki bilet|и-ки́ би-лэ́т|два билета}}, дословно «два билет».",
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/tr/phrases/iki-bilet-lutfen.mp3",
+    "verified": false
+  },
+  {
+    "id": "iki-kisilik-bir-masa-lutfen",
+    "text": "İki kişilik bir masa, lütfen.",
+    "en": "A table for two, please.",
+    "ru": "Столик на двоих, пожалуйста.",
+    "ipa": "/i.ˈki ki.ʃi.ˈlik biɾ ˈma.sa ˈlyt.fen/",
+    "soundEn": "ee-KEE kee-shee-LEEK beer MA-sa LÜT-fen",
+    "soundRu": "и-ки́ ки-ши-ли́к бир ма́-са лю́т-фэн",
+    "breakdown": [
+      {
+        "text": "iki kişilik",
+        "soundRu": "и-ки́ ки-ши-ли́к",
+        "en": "for two people",
+        "ru": "на двоих"
+      },
+      {
+        "text": "bir",
+        "soundRu": "бир",
+        "en": "a",
+        "ru": "один"
+      },
+      {
+        "text": "masa",
+        "soundRu": "ма́-са",
+        "en": "table",
+        "ru": "стол"
+      },
+      {
+        "text": "lütfen",
+        "soundRu": "лю́т-фэн",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "restaurant"
+    ],
+    "audio": "audio/tr/phrases/iki-kisilik-bir-masa-lutfen.mp3",
+    "verified": false
+  },
+  {
+    "id": "hepsi-ne-kadar",
+    "text": "Hepsi ne kadar?",
+    "en": "How much is it all together?",
+    "ru": "Сколько за всё?",
+    "ipa": "/hep.ˈsi ne ka.ˈdaɾ/",
+    "soundEn": "hep-SEE neh ka-DAR",
+    "soundRu": "хэп-си́ нэ ка-да́р",
+    "breakdown": [
+      {
+        "text": "hepsi",
+        "soundRu": "хэп-си́",
+        "en": "all of it",
+        "ru": "всё"
+      },
+      {
+        "text": "ne kadar",
+        "soundRu": "нэ ка-да́р",
+        "en": "how much",
+        "ru": "сколько"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "shopping"
+    ],
+    "audio": "audio/tr/phrases/hepsi-ne-kadar.mp3",
+    "verified": false
+  },
+  {
+    "id": "kac-yasindasiniz",
+    "text": "Kaç yaşındasınız?",
+    "en": "How old are you?",
+    "ru": "Сколько вам лет?",
+    "ipa": "/kat͡ʃ ja.ʃɯn.ˈda.sɯ.nɯz/",
+    "soundEn": "kach ya-shuhn-DA-suh-nuhz",
+    "soundRu": "кач я-шын-да́-сы-ныз",
+    "breakdown": [
+      {
+        "text": "kaç",
+        "soundRu": "кач",
+        "en": "how many",
+        "ru": "сколько"
+      },
+      {
+        "text": "yaşındasınız",
+        "soundRu": "я-шын-да́-сы-ныз",
+        "en": "you are … years old",
+        "ru": "вам лет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/tr/phrases/kac-yasindasiniz.mp3",
+    "verified": false
+  },
+  {
+    "id": "otuz-yasindayim",
+    "text": "Otuz yaşındayım.",
+    "en": "I’m thirty.",
+    "ru": "Мне тридцать лет.",
+    "ipa": "/o.ˈtuz ja.ʃɯn.ˈda.jɯm/",
+    "soundEn": "oh-TOOZ ya-shuhn-DA-yuhm",
+    "soundRu": "о-ту́з я-шын-да́-йым",
+    "breakdown": [
+      {
+        "text": "otuz",
+        "soundRu": "о-ту́з",
+        "en": "thirty",
+        "ru": "тридцать"
+      },
+      {
+        "text": "yaşındayım",
+        "soundRu": "я-шын-да́-йым",
+        "en": "I am … years old",
+        "ru": "мне лет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "audio": "audio/tr/phrases/otuz-yasindayim.mp3",
+    "verified": false
+  }
+]

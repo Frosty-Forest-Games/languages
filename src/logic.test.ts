@@ -14,6 +14,7 @@ import hyNumberParts from '../data/hy/number-parts.json';
 import svNumberParts from '../data/sv/number-parts.json';
 import noNumberParts from '../data/no/number-parts.json';
 import daNumberParts from '../data/da/number-parts.json';
+import trNumberParts from '../data/tr/number-parts.json';
 import { makeQuestion, makeRound, quizOn, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -445,6 +446,32 @@ describe('Swedish numbers', () => {
     expect(buildPrice(0, 50, parts).text).toBe('femtio öre');
     const prices = practiceCards(parts, 'sv', 3).filter((c) => c.id.startsWith('practice-price'));
     for (const c of prices) expect(c.en).toMatch(/^\d+,\d\d kr$/);
+  });
+});
+
+describe('Turkish numbers', () => {
+  const parts = trNumberParts as unknown as NumberParts;
+  const n = (x: number) => buildNumber(x, parts);
+
+  it('says every part as a separate word, with no "bir" before yüz and bin', () => {
+    expect(n(0).text).toBe('sıfır');
+    expect(n(11).text).toBe('on bir');
+    expect(n(25).text).toBe('yirmi beş');
+    expect(n(100).text).toBe('yüz');
+    expect(n(142).text).toBe('yüz kırk iki');
+    expect(n(1000).text).toBe('bin');
+    expect(n(1987).text).toBe('bin dokuz yüz seksen yedi');
+    expect(n(21_500).text).toBe('yirmi bir bin beş yüz');
+    expect(n(25).soundRu).toBe('йир-ми́ бэш');
+    expect(n(25).breakdown.map((b) => b.en)).toEqual(['20', '5']);
+  });
+
+  it('says prices with lira and kuruş, the noun staying singular', () => {
+    expect(buildPrice(1, 0, parts).text).toBe('bir lira');
+    expect(buildPrice(12, 50, parts).text).toBe('on iki lira elli kuruş');
+    expect(buildPrice(0, 50, parts).text).toBe('elli kuruş');
+    const prices = practiceCards(parts, 'tr', 3).filter((c) => c.id.startsWith('practice-price'));
+    for (const c of prices) expect(c.en).toMatch(/^\d+,\d\d ₺$/);
   });
 });
 
