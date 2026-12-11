@@ -1,0 +1,889 @@
+[
+  {
+    "id": "internet-ne-marche-pas",
+    "concept": "the-internet-isnt-working",
+    "text": "Internet ne marche pas",
+    "en": "The internet isn't working",
+    "ru": "Интернет не работает",
+    "ipa": "/ɛ̃.tɛʁ.nɛt nə maʁʃ pa/",
+    "soundEn": "aⁿ-tehr-net nuh mahrsh PAH",
+    "soundRu": "эⁿ-тэр-нэт нё марш па́",
+    "context": "Домашний роутер называют {{la box|ла бо́кс|роутер}}: {{Redémarrez la box|рё-дэ-ма-рэ ла бо́кс|перезагрузите роутер}}.",
+    "breakdown": [
+      {
+        "text": "Internet",
+        "soundRu": "эⁿ-тэр-нэ́т",
+        "en": "the internet",
+        "ru": "интернет"
+      },
+      {
+        "text": "ne marche pas",
+        "soundRu": "нё марш па́",
+        "en": "doesn't work",
+        "ru": "не работает"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je n'ai pas de réseau",
+        "soundEn": "zhuh nay pah duh ray-ZOH",
+        "soundRu": "жё нэ па дё рэ-зо́",
+        "ipa": "/ʒə ne pa də ʁe.zo/",
+        "note": "«нет сети» — на мобильном",
+        "audio": "audio/fr/phrases/internet-ne-marche-pas.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/internet-ne-marche-pas.mp3",
+    "verified": false
+  },
+  {
+    "id": "quel-est-le-mot-de-passe-du-wifi",
+    "concept": "whats-the-wi-fi-password",
+    "text": "Quel est le mot de passe du wifi ?",
+    "en": "What's the Wi-Fi password?",
+    "ru": "Какой пароль от вай-фая?",
+    "ipa": "/kɛ.lɛ lə mo də pas dy wi.fi/",
+    "soundEn": "keh-leh luh moh duh pahs dü wee-FEE",
+    "soundRu": "кэ-лэ лё мо дё пас дю уи-фи́",
+    "breakdown": [
+      {
+        "text": "quel est",
+        "soundRu": "кэ-лэ́",
+        "en": "what is",
+        "ru": "какой"
+      },
+      {
+        "text": "le mot de passe",
+        "soundRu": "лё мо дё па́с",
+        "en": "the password",
+        "ru": "пароль"
+      },
+      {
+        "text": "du wifi",
+        "soundRu": "дю уи-фи́",
+        "en": "of the Wi-Fi",
+        "ru": "от вай-фая"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est quoi, le code wifi ?",
+        "soundEn": "seh KWAH, luh kod wee-FEE",
+        "soundRu": "сэ куа́, лё код уи-фи́",
+        "ipa": "/sɛ kwa lə kɔd wi.fi/",
+        "note": "проще: «какой код от вай-фая?»",
+        "audio": "audio/fr/phrases/quel-est-le-mot-de-passe-du-wifi.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/quel-est-le-mot-de-passe-du-wifi.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-avez-un-chargeur",
+    "concept": "do-you-have-a-charger",
+    "text": "Vous avez un chargeur ?",
+    "en": "Do you have a charger?",
+    "ru": "У вас есть зарядка?",
+    "ipa": "/vu.za.ve ɛ̃ ʃaʁ.ʒœʁ/",
+    "soundEn": "voo-zah-vay aⁿ shahr-ZHUHR",
+    "soundRu": "ву-за-вэ эⁿ шар-жё́р",
+    "breakdown": [
+      {
+        "text": "vous avez",
+        "soundRu": "ву-за-вэ́",
+        "en": "you have",
+        "ru": "у вас есть"
+      },
+      {
+        "text": "un chargeur",
+        "soundRu": "эⁿ шар-жё́р",
+        "en": "a charger",
+        "ru": "зарядка"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Tu as un chargeur ?",
+        "soundEn": "tü ah aⁿ shahr-ZHUHR",
+        "soundRu": "тю а эⁿ шар-жё́р",
+        "ipa": "/ty a ɛ̃ ʃaʁ.ʒœʁ/",
+        "note": "на «ты»",
+        "audio": "audio/fr/phrases/vous-avez-un-chargeur.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/vous-avez-un-chargeur.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-peux-recharger-mon-telephone",
+    "concept": "can-i-charge-my-phone",
+    "text": "Je peux recharger mon téléphone ?",
+    "en": "Can I charge my phone?",
+    "ru": "Можно зарядить телефон?",
+    "ipa": "/ʒə pø ʁə.ʃaʁ.ʒe mɔ̃ te.le.fɔn/",
+    "soundEn": "zhuh puh ruh-shahr-zhay mohⁿ tay-lay-FON",
+    "soundRu": "жё пё рё-шар-жэ моⁿ тэ-лэ-фо́н",
+    "context": "Розетка — {{la prise|ла при́з|розетка}}. Во Франции вилки европейские, переходник не нужен.",
+    "breakdown": [
+      {
+        "text": "je peux",
+        "soundRu": "жё пё́",
+        "en": "can I",
+        "ru": "можно мне"
+      },
+      {
+        "text": "recharger",
+        "soundRu": "рё-шар-жэ́",
+        "en": "charge",
+        "ru": "зарядить"
+      },
+      {
+        "text": "mon téléphone",
+        "soundRu": "моⁿ тэ-лэ-фо́н",
+        "en": "my phone",
+        "ru": "мой телефон"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/je-peux-recharger-mon-telephone.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-nai-plus-de-batterie",
+    "concept": "my-phone-died",
+    "text": "Je n'ai plus de batterie",
+    "en": "My phone has died",
+    "ru": "У меня сел телефон",
+    "ipa": "/ʒə ne ply də ba.tʁi/",
+    "soundEn": "zhuh nay plü duh bah-TREE",
+    "soundRu": "жё нэ плю дё ба-три́",
+    "breakdown": [
+      {
+        "text": "je n'ai plus",
+        "soundRu": "жё нэ плю́",
+        "en": "I no longer have",
+        "ru": "у меня больше нет"
+      },
+      {
+        "text": "de batterie",
+        "soundRu": "дё ба-три́",
+        "en": "battery",
+        "ru": "заряда"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Mon téléphone est mort",
+        "soundEn": "mohⁿ tay-lay-foh-neh MOR",
+        "soundRu": "моⁿ тэ-лэ-фо-нэ мо́р",
+        "ipa": "/mɔ̃ te.le.fɔ.nɛ mɔʁ/",
+        "note": "разг.: «телефон умер»",
+        "audio": "audio/fr/phrases/je-nai-plus-de-batterie.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/je-nai-plus-de-batterie.mp3",
+    "verified": false
+  },
+  {
+    "id": "tu-me-donnes-ton-numero",
+    "concept": "whats-your-number-phrase",
+    "text": "Tu me donnes ton numéro ?",
+    "en": "What's your number? (casual)",
+    "ru": "Какой у тебя номер?",
+    "ipa": "/ty mə dɔn tɔ̃ ny.me.ʁo/",
+    "soundEn": "tü muh don tohⁿ nü-may-ROH",
+    "soundRu": "тю мё дон тоⁿ ню-мэ-ро́",
+    "context": "На «вы» — {{Quel est votre numéro de téléphone ?|кэ-лэ во-трё ню-мэ-ро дё тэ-лэ-фо́н|какой ваш номер телефона?}}",
+    "breakdown": [
+      {
+        "text": "tu me donnes",
+        "soundRu": "тю мё до́н",
+        "en": "you give me",
+        "ru": "ты мне дашь"
+      },
+      {
+        "text": "ton numéro",
+        "soundRu": "тоⁿ ню-мэ-ро́",
+        "en": "your number",
+        "ru": "свой номер"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est quoi, ton numéro ?",
+        "soundEn": "seh KWAH, tohⁿ nü-may-ROH",
+        "soundRu": "сэ куа́, тоⁿ ню-мэ-ро́",
+        "ipa": "/sɛ kwa tɔ̃ ny.me.ʁo/",
+        "note": "«какой у тебя номер?»",
+        "audio": "audio/fr/phrases/tu-me-donnes-ton-numero.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/tu-me-donnes-ton-numero.mp3",
+    "verified": false
+  },
+  {
+    "id": "appelle-moi",
+    "concept": "call-me",
+    "text": "Appelle-moi",
+    "en": "Call me",
+    "ru": "Позвони мне",
+    "ipa": "/a.pɛl.mwa/",
+    "soundEn": "ah-pel-MWAH",
+    "soundRu": "а-пэль-муа́",
+    "context": "Ещё {{passe-moi un coup de fil|пас-муа эⁿ куд фи́ль|звякни мне}} — разг. «звякни мне».",
+    "breakdown": [
+      {
+        "text": "appelle-moi",
+        "soundRu": "а-пэль-муа́",
+        "en": "call me",
+        "ru": "позвони мне"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Appelez-moi",
+        "soundEn": "ah-play-MWAH",
+        "soundRu": "а-плэ-муа́",
+        "ipa": "/a.ple.mwa/",
+        "note": "на «вы»",
+        "audio": "audio/fr/phrases/appelle-moi.also-1.mp3"
+      },
+      {
+        "text": "Tu m'appelles ?",
+        "soundEn": "tü mah-PEL",
+        "soundRu": "тю ма-пэ́ль",
+        "ipa": "/ty ma.pɛl/",
+        "note": "мягче: «позвонишь мне?»",
+        "audio": "audio/fr/phrases/appelle-moi.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/appelle-moi.mp3",
+    "verified": false
+  },
+  {
+    "id": "envoie-moi-un-texto",
+    "concept": "text-me",
+    "text": "Envoie-moi un texto",
+    "en": "Text me",
+    "ru": "Напиши мне",
+    "ipa": "/ɑ̃.vwa.mwa ɛ̃ tɛk.sto/",
+    "soundEn": "ahⁿ-vwah-mwah aⁿ tek-STOH",
+    "soundRu": "аⁿ-вуа-муа эⁿ тэк-сто́",
+    "breakdown": [
+      {
+        "text": "envoie-moi",
+        "soundRu": "аⁿ-вуа-муа́",
+        "en": "send me",
+        "ru": "пришли мне"
+      },
+      {
+        "text": "un texto",
+        "soundRu": "эⁿ тэк-сто́",
+        "en": "a text",
+        "ru": "эсэмэску"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Écris-moi",
+        "soundEn": "ay-kree-MWAH",
+        "soundRu": "э-кри-муа́",
+        "ipa": "/e.kʁi.mwa/",
+        "note": "«напиши мне»",
+        "audio": "audio/fr/phrases/envoie-moi-un-texto.also-1.mp3"
+      },
+      {
+        "text": "Envoyez-moi un message",
+        "soundEn": "ahⁿ-vwah-yay-mwah aⁿ may-SAHZH",
+        "soundRu": "аⁿ-вуа-йэ-муа эⁿ мэ-са́ж",
+        "ipa": "/ɑ̃.vwa.je.mwa ɛ̃ me.saʒ/",
+        "note": "на «вы»",
+        "audio": "audio/fr/phrases/envoie-moi-un-texto.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/envoie-moi-un-texto.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-te-rappelle-plus-tard",
+    "concept": "ill-call-you-later",
+    "text": "Je te rappelle plus tard",
+    "en": "I'll call you later",
+    "ru": "Я перезвоню позже",
+    "ipa": "/ʒə tə ʁa.pɛl ply taʁ/",
+    "soundEn": "zhuh tuh rah-pel plü TAHR",
+    "soundRu": "жё тё ра-пэль плю та́р",
+    "breakdown": [
+      {
+        "text": "je te rappelle",
+        "soundRu": "жё тё ра-пэ́ль",
+        "en": "I call you back",
+        "ru": "я тебе перезвоню"
+      },
+      {
+        "text": "plus tard",
+        "soundRu": "плю та́р",
+        "en": "later",
+        "ru": "позже"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je te rappelle",
+        "soundEn": "zhuh tuh rah-PEL",
+        "soundRu": "жё тё ра-пэ́ль",
+        "ipa": "/ʒə tə ʁa.pɛl/",
+        "note": "коротко",
+        "audio": "audio/fr/phrases/je-te-rappelle-plus-tard.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/je-te-rappelle-plus-tard.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-vous-entends-mal",
+    "concept": "i-cant-hear-you-well",
+    "text": "Je vous entends mal",
+    "en": "I can't hear you well",
+    "ru": "Плохо слышно",
+    "ipa": "/ʒə vu.zɑ̃.tɑ̃ mal/",
+    "soundEn": "zhuh voo-zahⁿ-tahⁿ MAHL",
+    "soundRu": "жё ву-заⁿ-таⁿ ма́ль",
+    "breakdown": [
+      {
+        "text": "je vous entends",
+        "soundRu": "жё ву-заⁿ-та́ⁿ",
+        "en": "I hear you",
+        "ru": "я вас слышу"
+      },
+      {
+        "text": "mal",
+        "soundRu": "маль",
+        "en": "badly",
+        "ru": "плохо"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Ça coupe",
+        "soundEn": "sah KOOP",
+        "soundRu": "са ку́п",
+        "ipa": "/sa kup/",
+        "note": "«связь прерывается»",
+        "audio": "audio/fr/phrases/je-vous-entends-mal.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/je-vous-entends-mal.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-acheter-une-carte-sim",
+    "concept": "where-can-i-buy-a-sim-card",
+    "text": "Où est-ce que je peux acheter une carte SIM ?",
+    "en": "Where can I buy a SIM card?",
+    "ru": "Где купить SIM-карту?",
+    "ipa": "/u ɛs.kə ʒə pø aʃ.te yn kaʁt sim/",
+    "soundEn": "oo es-kuh zhuh puh ahsh-tay ün kahrt SEEM",
+    "soundRu": "у эс-кё жё пё аш-тэ юн карт си́м",
+    "context": "В салонах операторов, в табачных лавках, в супермаркетах; нужен паспорт. Многие подключают дешёвый тариф через интернет — {{un forfait|эⁿ фор-фэ́|тариф}}.",
+    "breakdown": [
+      {
+        "text": "où est-ce que",
+        "soundRu": "у эс-кё́",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "je peux",
+        "soundRu": "жё пё́",
+        "en": "I can",
+        "ru": "я могу"
+      },
+      {
+        "text": "acheter",
+        "soundRu": "аш-тэ́",
+        "en": "buy",
+        "ru": "купить"
+      },
+      {
+        "text": "une carte SIM",
+        "soundRu": "юн карт си́м",
+        "en": "a SIM card",
+        "ru": "SIM-карту"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/ou-acheter-une-carte-sim.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-nai-pas-recu-le-code",
+    "concept": "the-code-hasnt-come",
+    "text": "Je n'ai pas reçu le code",
+    "en": "The code hasn't come",
+    "ru": "Код не пришёл",
+    "ipa": "/ʒə ne pa ʁə.sy lə kɔd/",
+    "soundEn": "zhuh nay pah ruh-sü luh KOD",
+    "soundRu": "жё нэ па рё-сю лё ко́д",
+    "context": "На экране: {{Renvoyer le code|раⁿ-вуа-йэ лё ко́д|отправить код ещё раз}}.",
+    "breakdown": [
+      {
+        "text": "je n'ai pas reçu",
+        "soundRu": "жё нэ па рё-сю́",
+        "en": "I haven't received",
+        "ru": "я не получил"
+      },
+      {
+        "text": "le code",
+        "soundRu": "лё ко́д",
+        "en": "the code",
+        "ru": "код"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Le code n'arrive pas",
+        "soundEn": "luh kod nah-reev PAH",
+        "soundRu": "лё код на-рив па́",
+        "ipa": "/lə kɔd na.ʁiv pa/",
+        "note": "«код не приходит»",
+        "audio": "audio/fr/phrases/je-nai-pas-recu-le-code.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/je-nai-pas-recu-le-code.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-pourriez-me-prendre-en-photo",
+    "concept": "could-you-take-a-photo-of-me",
+    "text": "Vous pourriez me prendre en photo ?",
+    "en": "Could you take a photo of me?",
+    "ru": "Можете меня сфотографировать?",
+    "ipa": "/vu pu.ʁje mə pʁɑ̃.dʁɑ̃ fɔ.to/",
+    "soundEn": "voo poo-ryay muh prahⁿ-drahⁿ foh-TOH",
+    "soundRu": "ву пу-рьэ мё праⁿ-драⁿ фо-то́",
+    "breakdown": [
+      {
+        "text": "vous pourriez",
+        "soundRu": "ву пу-рьэ́",
+        "en": "could you",
+        "ru": "не могли бы вы"
+      },
+      {
+        "text": "me prendre",
+        "soundRu": "мё пра́ⁿдр",
+        "en": "take me",
+        "ru": "меня снять"
+      },
+      {
+        "text": "en photo",
+        "soundRu": "аⁿ фо-то́",
+        "en": "in a photo",
+        "ru": "на фото"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Vous pourriez nous prendre en photo ?",
+        "soundEn": "voo poo-ryay noo prahⁿ-drahⁿ foh-TOH",
+        "soundRu": "ву пу-рьэ ну праⁿ-драⁿ фо-то́",
+        "ipa": "/vu pu.ʁje nu pʁɑ̃.dʁɑ̃ fɔ.to/",
+        "note": "«нас сфотографировать?»",
+        "audio": "audio/fr/phrases/vous-pourriez-me-prendre-en-photo.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/vous-pourriez-me-prendre-en-photo.mp3",
+    "verified": false
+  },
+  {
+    "id": "allo",
+    "concept": "hello-answering-the-phone",
+    "text": "Allô ?",
+    "en": "Hello? (on the phone)",
+    "ru": "Алло?",
+    "ipa": "/a.lo/",
+    "soundEn": "ah-LOH",
+    "soundRu": "а-ло́",
+    "context": "Только для телефона. Ударение на последний слог: «а-ло́».",
+    "breakdown": [
+      {
+        "text": "allô",
+        "soundRu": "а-ло́",
+        "en": "hello (phone)",
+        "ru": "алло"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Allô, oui ?",
+        "soundEn": "ah-LOH, wee",
+        "soundRu": "а-ло́, уи",
+        "ipa": "/a.lo wi/",
+        "note": "«алло, да?»",
+        "audio": "audio/fr/phrases/allo.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/allo.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-mentendez",
+    "concept": "can-you-hear-me",
+    "text": "Vous m'entendez ?",
+    "en": "Can you hear me?",
+    "ru": "Вы меня слышите?",
+    "ipa": "/vu mɑ̃.tɑ̃.de/",
+    "soundEn": "voo mahⁿ-tahⁿ-DAY",
+    "soundRu": "ву маⁿ-таⁿ-дэ́",
+    "breakdown": [
+      {
+        "text": "vous m'entendez",
+        "soundRu": "ву маⁿ-таⁿ-дэ́",
+        "en": "you hear me",
+        "ru": "вы меня слышите"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Tu m'entends ?",
+        "soundEn": "tü mahⁿ-TAHⁿ",
+        "soundRu": "тю маⁿ-та́ⁿ",
+        "ipa": "/ty mɑ̃.tɑ̃/",
+        "note": "на «ты»",
+        "audio": "audio/fr/phrases/vous-mentendez.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/vous-mentendez.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-vous-rappelle",
+    "concept": "ill-call-you-back",
+    "text": "Je vous rappelle",
+    "en": "I'll call you back",
+    "ru": "Я вам перезвоню",
+    "ipa": "/ʒə vu ʁa.pɛl/",
+    "soundEn": "zhuh voo rah-PEL",
+    "soundRu": "жё ву ра-пэ́ль",
+    "context": "Настоящее время вместо будущего — так говорят обычно.",
+    "breakdown": [
+      {
+        "text": "je vous rappelle",
+        "soundRu": "жё ву ра-пэ́ль",
+        "en": "I call you back",
+        "ru": "я вам перезвоню"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je vous rappelle dans cinq minutes",
+        "soundEn": "zhuh voo rah-pel dahⁿ saⁿ mee-NÜT",
+        "soundRu": "жё ву ра-пэль даⁿ сэⁿ ми-ню́т",
+        "ipa": "/ʒə vu ʁa.pɛl dɑ̃ sɛ̃ mi.nyt/",
+        "note": "«перезвоню через пять минут»",
+        "audio": "audio/fr/phrases/je-vous-rappelle.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/je-vous-rappelle.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-ne-peux-pas-parler-maintenant",
+    "concept": "i-cant-talk-now",
+    "text": "Je ne peux pas parler maintenant",
+    "en": "I can't talk now",
+    "ru": "Сейчас не могу говорить",
+    "ipa": "/ʒə nə pø pa paʁ.le mɛ̃t.nɑ̃/",
+    "soundEn": "zhuh nuh puh pah pahr-lay maⁿt-NAHⁿ",
+    "soundRu": "жё нё пё па пар-лэ мэⁿт-на́ⁿ",
+    "breakdown": [
+      {
+        "text": "je ne peux pas",
+        "soundRu": "жё нё пё па́",
+        "en": "I can't",
+        "ru": "я не могу"
+      },
+      {
+        "text": "parler",
+        "soundRu": "пар-лэ́",
+        "en": "talk",
+        "ru": "говорить"
+      },
+      {
+        "text": "maintenant",
+        "soundRu": "мэⁿт-на́ⁿ",
+        "en": "now",
+        "ru": "сейчас"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je suis en réunion, je te rappelle",
+        "soundEn": "zhuh swee-zahⁿ ray-ü-NYOHⁿ, zhuh tuh rah-PEL",
+        "soundRu": "жё сюи-заⁿ рэ-ю-ньо́ⁿ, жё тё ра-пэ́ль",
+        "ipa": "/ʒə sɥi.zɑ̃ ʁe.y.njɔ̃ ʒə tə ʁa.pɛl/",
+        "note": "«я на совещании, перезвоню»",
+        "audio": "audio/fr/phrases/je-ne-peux-pas-parler-maintenant.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/je-ne-peux-pas-parler-maintenant.mp3",
+    "verified": false
+  },
+  {
+    "id": "envoyez-moi-ladresse",
+    "concept": "send-me-the-address",
+    "text": "Envoyez-moi l'adresse",
+    "en": "Send me the address",
+    "ru": "Пришлите мне адрес",
+    "ipa": "/ɑ̃.vwa.je.mwa la.dʁɛs/",
+    "soundEn": "ahⁿ-vwah-yay-mwah lah-DRES",
+    "soundRu": "аⁿ-вуа-йэ-муа ла-дрэ́с",
+    "context": "В адресе есть код подъезда — {{le digicode|лё ди-жи-ко́д|кодовый замок}} — и этаж: спросите их тоже.",
+    "breakdown": [
+      {
+        "text": "envoyez-moi",
+        "soundRu": "аⁿ-вуа-йэ-муа́",
+        "en": "send me",
+        "ru": "пришлите мне"
+      },
+      {
+        "text": "l'adresse",
+        "soundRu": "ла-дрэ́с",
+        "en": "the address",
+        "ru": "адрес"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Tu m'envoies l'adresse ?",
+        "soundEn": "tü mahⁿ-vwah lah-DRES",
+        "soundRu": "тю маⁿ-вуа ла-дрэ́с",
+        "ipa": "/ty mɑ̃.vwa la.dʁɛs/",
+        "note": "на «ты»: «скинешь адрес?»",
+        "audio": "audio/fr/phrases/envoyez-moi-ladresse.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/envoyez-moi-ladresse.mp3",
+    "verified": false
+  },
+  {
+    "id": "ecrivez-moi-sur-whatsapp",
+    "concept": "write-to-me-on-telegram",
+    "text": "Écrivez-moi sur WhatsApp",
+    "en": "Message me on WhatsApp",
+    "ru": "Напишите мне в WhatsApp",
+    "ipa": "/e.kʁi.ve.mwa syʁ wat.sap/",
+    "soundEn": "ay-kree-vay-mwah sür waht-SAHP",
+    "soundRu": "э-кри-вэ-муа сюр уат-са́п",
+    "context": "Во Франции главный мессенджер — {{WhatsApp|уат-са́п|мессенджер}}; {{Telegram|тэ-лэ-гра́м|мессенджер}} есть не у всех.",
+    "breakdown": [
+      {
+        "text": "écrivez-moi",
+        "soundRu": "э-кри-вэ-муа́",
+        "en": "write to me",
+        "ru": "напишите мне"
+      },
+      {
+        "text": "sur WhatsApp",
+        "soundRu": "сюр уат-са́п",
+        "en": "on WhatsApp",
+        "ru": "в WhatsApp"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Écrivez-moi sur Telegram",
+        "soundEn": "ay-kree-vay-mwah sür tay-lay-GRAHM",
+        "soundRu": "э-кри-вэ-муа сюр тэ-лэ-гра́м",
+        "ipa": "/e.kʁi.ve.mwa syʁ te.le.ɡʁam/",
+        "note": "если у собеседника есть {{Telegram|тэ-лэ-гра́м|мессенджер}}",
+        "audio": "audio/fr/phrases/ecrivez-moi-sur-whatsapp.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/ecrivez-moi-sur-whatsapp.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-de-la-part-de-qui",
+    "concept": "whos-calling",
+    "text": "C'est de la part de qui ?",
+    "en": "Who's calling?",
+    "ru": "Кто это? (по телефону)",
+    "ipa": "/sɛ də la paʁ də ki/",
+    "soundEn": "seh duh lah pahr duh KEE",
+    "soundRu": "сэ дё ла пар дё ки́",
+    "context": "Ответ: {{C'est Anna, de la part de Pierre|сэ-та-на́, дё ла пар дё пьэ́р|это Анна, от Пьера}} или просто назовите себя.",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "de la part de",
+        "soundRu": "дё ла пар дё́",
+        "en": "on behalf of",
+        "ru": "от имени"
+      },
+      {
+        "text": "qui",
+        "soundRu": "ки",
+        "en": "whom",
+        "ru": "кого"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Qui est à l'appareil ?",
+        "soundEn": "kee eh-tah lah-pah-REHY",
+        "soundRu": "ки э-та ла-па-рэ́й",
+        "ipa": "/ki ɛ.ta la.pa.ʁɛj/",
+        "note": "«кто у телефона?»",
+        "audio": "audio/fr/phrases/cest-de-la-part-de-qui.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/cest-de-la-part-de-qui.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-vous-etes-trompe-de-numero",
+    "concept": "you-have-the-wrong-number",
+    "text": "Vous vous êtes trompé de numéro",
+    "en": "You have the wrong number",
+    "ru": "Вы ошиблись номером",
+    "ipa": "/vu vu.zɛt tʁɔ̃.pe də ny.me.ʁo/",
+    "soundEn": "voo voo-zet trohⁿ-pay duh nü-may-ROH",
+    "soundRu": "ву ву-зэт троⁿ-пэ дё ню-мэ-ро́",
+    "breakdown": [
+      {
+        "text": "vous vous êtes trompé",
+        "soundRu": "ву ву-зэт троⁿ-пэ́",
+        "en": "you were mistaken",
+        "ru": "вы ошиблись"
+      },
+      {
+        "text": "de numéro",
+        "soundRu": "дё ню-мэ-ро́",
+        "en": "about the number",
+        "ru": "номером"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Vous faites erreur",
+        "soundEn": "voo feh-teh-RUHR",
+        "soundRu": "ву фэ-тэ-рё́р",
+        "ipa": "/vu fɛ.tɛ.ʁœʁ/",
+        "note": "«вы ошибаетесь»",
+        "audio": "audio/fr/phrases/vous-vous-etes-trompe-de-numero.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/vous-vous-etes-trompe-de-numero.mp3",
+    "verified": false
+  },
+  {
+    "id": "votre-code-est",
+    "concept": "your-code-is",
+    "text": "Votre code est…",
+    "en": "Your code is…",
+    "ru": "Ваш код…",
+    "ipa": "/vɔ.tʁə kɔ.dɛ/",
+    "soundEn": "voh-truh koh-DEH",
+    "soundRu": "во-трё ко-дэ́",
+    "context": "Никогда не называйте этот код по телефону, даже «сотруднику банка»: это частый обман.",
+    "breakdown": [
+      {
+        "text": "votre code",
+        "soundRu": "во-трё ко́д",
+        "en": "your code",
+        "ru": "ваш код"
+      },
+      {
+        "text": "est",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "—"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Votre code de vérification est…",
+        "soundEn": "voh-truh kod duh vay-ree-fee-kah-syohⁿ EH",
+        "soundRu": "во-трё код дё вэ-ри-фи-ка-сьоⁿ э́",
+        "ipa": "/vɔ.tʁə kɔd də ve.ʁi.fi.ka.sjɔ̃ ɛ/",
+        "note": "так пишут в эсэмэске",
+        "audio": "audio/fr/phrases/votre-code-est.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "phone"
+    ],
+    "audio": "audio/fr/phrases/votre-code-est.mp3",
+    "verified": false
+  }
+]

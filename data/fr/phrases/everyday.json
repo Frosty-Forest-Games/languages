@@ -1,0 +1,839 @@
+[
+  {
+    "id": "je-suis-fatigue",
+    "concept": "im-tired",
+    "text": "Je suis fatigué",
+    "en": "I'm tired",
+    "ru": "Я устал",
+    "ipa": "/ʒə sɥi fa.ti.ɡe/",
+    "soundEn": "zhuh swee fah-tee-GAY",
+    "soundRu": "жё сюи фа-ти-гэ́",
+    "breakdown": [
+      {
+        "text": "je suis",
+        "soundRu": "жё сюи́",
+        "en": "I am",
+        "ru": "я"
+      },
+      {
+        "text": "fatigué",
+        "soundRu": "фа-ти-гэ́",
+        "en": "tired",
+        "ru": "устал"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je suis fatiguée",
+        "soundEn": "zhuh swee fah-tee-GAY",
+        "soundRu": "жё сюи фа-ти-гэ́",
+        "ipa": "/ʒə sɥi fa.ti.ɡe/",
+        "note": "женщина (звучит так же)",
+        "audio": "audio/fr/phrases/je-suis-fatigue.also-1.mp3"
+      },
+      {
+        "text": "Je suis crevé",
+        "soundEn": "zhuh swee kruh-VAY",
+        "soundRu": "жё сюи крё-вэ́",
+        "ipa": "/ʒə sɥi kʁə.ve/",
+        "note": "разг.: «я без сил»",
+        "audio": "audio/fr/phrases/je-suis-fatigue.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/je-suis-fatigue.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-suis-occupe",
+    "concept": "im-busy",
+    "text": "Je suis occupé",
+    "en": "I'm busy",
+    "ru": "Я занят",
+    "ipa": "/ʒə sɥi.zɔ.ky.pe/",
+    "soundEn": "zhuh swee-zoh-kü-PAY",
+    "soundRu": "жё сюи-зо-кю-пэ́",
+    "context": "Связка: {{suis occupé|сюи-зо-кю-пэ́|занят}} — «сюи-зо-кю-пэ́».",
+    "breakdown": [
+      {
+        "text": "je suis",
+        "soundRu": "жё сюи́",
+        "en": "I am",
+        "ru": "я"
+      },
+      {
+        "text": "occupé",
+        "soundRu": "о-кю-пэ́",
+        "en": "busy",
+        "ru": "занят"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je suis occupée",
+        "soundEn": "zhuh swee-zoh-kü-PAY",
+        "soundRu": "жё сюи-зо-кю-пэ́",
+        "ipa": "/ʒə sɥi.zɔ.ky.pe/",
+        "note": "женщина (звучит так же)",
+        "audio": "audio/fr/phrases/je-suis-occupe.also-1.mp3"
+      },
+      {
+        "text": "J'ai beaucoup de travail",
+        "soundEn": "zhay boh-koo duh trah-VAHY",
+        "soundRu": "жэ бо-ку дё тра-ва́й",
+        "ipa": "/ʒe bo.ku də tʁa.vaj/",
+        "note": "«у меня много работы»",
+        "audio": "audio/fr/phrases/je-suis-occupe.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/je-suis-occupe.mp3",
+    "verified": false
+  },
+  {
+    "id": "cette-place-est-libre",
+    "concept": "is-this-seat-free",
+    "text": "Cette place est libre ?",
+    "en": "Is this seat free?",
+    "ru": "Это место свободно?",
+    "ipa": "/sɛt plas ɛ libʁ/",
+    "soundEn": "set plahs eh LEEBR",
+    "soundRu": "сэт плас э ли́бр",
+    "context": "Ответ: {{Oui, allez-y|уи, а-лэ-зи́|да, садитесь}} или {{Non, c'est pris|ноⁿ, сэ при́|нет, занято}}.",
+    "breakdown": [
+      {
+        "text": "cette place",
+        "soundRu": "сэт пла́с",
+        "en": "this seat",
+        "ru": "это место"
+      },
+      {
+        "text": "est libre",
+        "soundRu": "э ли́бр",
+        "en": "is free",
+        "ru": "свободно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est libre ?",
+        "soundEn": "seh LEEBR",
+        "soundRu": "сэ ли́бр",
+        "ipa": "/sɛ libʁ/",
+        "note": "коротко, показывая на стул",
+        "audio": "audio/fr/phrases/cette-place-est-libre.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/cette-place-est-libre.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-juste",
+    "concept": "is-this-right",
+    "text": "C'est juste ?",
+    "en": "Is this right?",
+    "ru": "Это правильно?",
+    "ipa": "/sɛ ʒyst/",
+    "soundEn": "seh ZHÜST",
+    "soundRu": "сэ жю́ст",
+    "context": "{{juste|жюст|правильный; только}} — и «правильный», и «только»: {{juste un peu|жюс-тэⁿ пё́|совсем немного}}.",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "juste",
+        "soundRu": "жюст",
+        "en": "right, correct",
+        "ru": "правильно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est correct ?",
+        "soundEn": "seh koh-REKT",
+        "soundRu": "сэ ко-рэ́кт",
+        "ipa": "/sɛ kɔ.ʁɛkt/",
+        "note": "«это верно?»",
+        "audio": "audio/fr/phrases/cest-juste.also-1.mp3"
+      },
+      {
+        "text": "C'est bon comme ça ?",
+        "soundEn": "seh bohⁿ kom SAH",
+        "soundRu": "сэ боⁿ ком са́",
+        "ipa": "/sɛ bɔ̃ kɔm sa/",
+        "note": "«так нормально?»",
+        "audio": "audio/fr/phrases/cest-juste.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/cest-juste.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-ne-sais-pas-encore",
+    "concept": "i-dont-know-yet",
+    "text": "Je ne sais pas encore",
+    "en": "I don't know yet",
+    "ru": "Я ещё не знаю",
+    "ipa": "/ʒə nə sɛ pa.zɑ̃.kɔʁ/",
+    "soundEn": "zhuh nuh seh pah-zahⁿ-KOR",
+    "soundRu": "жё нё сэ па-заⁿ-ко́р",
+    "breakdown": [
+      {
+        "text": "je ne sais pas",
+        "soundRu": "жё нё сэ па́",
+        "en": "I don't know",
+        "ru": "я не знаю"
+      },
+      {
+        "text": "encore",
+        "soundRu": "аⁿ-ко́р",
+        "en": "yet",
+        "ru": "ещё"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je sais pas encore",
+        "soundEn": "zhuh seh pah-zahⁿ-KOR",
+        "soundRu": "жё сэ па-заⁿ-ко́р",
+        "ipa": "/ʒə sɛ pa.zɑ̃.kɔʁ/",
+        "note": "разг.: без {{ne|нё}}; в быстрой речи звучит «шэ па»",
+        "audio": "audio/fr/phrases/je-ne-sais-pas-encore.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/je-ne-sais-pas-encore.mp3",
+    "verified": false
+  },
+  {
+    "id": "peut-etre-demain",
+    "concept": "maybe-tomorrow",
+    "text": "Peut-être demain",
+    "en": "Maybe tomorrow",
+    "ru": "Может быть, завтра",
+    "ipa": "/pø.tɛtʁ də.mɛ̃/",
+    "soundEn": "puh-tetr duh-MAⁿ",
+    "soundRu": "пё-тэтр дё-мэ́ⁿ",
+    "breakdown": [
+      {
+        "text": "peut-être",
+        "soundRu": "пё-тэ́тр",
+        "en": "maybe",
+        "ru": "может быть"
+      },
+      {
+        "text": "demain",
+        "soundRu": "дё-мэ́ⁿ",
+        "en": "tomorrow",
+        "ru": "завтра"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/peut-etre-demain.mp3",
+    "verified": false
+  },
+  {
+    "id": "vraiment",
+    "concept": "really",
+    "text": "Vraiment ?",
+    "en": "Really?",
+    "ru": "Правда?",
+    "ipa": "/vʁɛ.mɑ̃/",
+    "soundEn": "vreh-MAHⁿ",
+    "soundRu": "врэ-ма́ⁿ",
+    "breakdown": [
+      {
+        "text": "vraiment",
+        "soundRu": "врэ-ма́ⁿ",
+        "en": "really",
+        "ru": "правда"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est vrai ?",
+        "soundEn": "seh VREH",
+        "soundRu": "сэ врэ́",
+        "ipa": "/sɛ vʁɛ/",
+        "note": "«это правда?»",
+        "audio": "audio/fr/phrases/vraiment.also-1.mp3"
+      },
+      {
+        "text": "Ah bon ?",
+        "soundEn": "ah BOHⁿ",
+        "soundRu": "а бо́ⁿ",
+        "ipa": "/a bɔ̃/",
+        "note": "очень по-французски: «да ну?», «вот как?»",
+        "audio": "audio/fr/phrases/vraiment.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/vraiment.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-pense-que-oui",
+    "concept": "i-think-so",
+    "text": "Je pense que oui",
+    "en": "I think so",
+    "ru": "Думаю, да",
+    "ipa": "/ʒə pɑ̃s kə wi/",
+    "soundEn": "zhuh pahⁿs kuh WEE",
+    "soundRu": "жё паⁿс кё уи́",
+    "context": "Перед {{oui|уи|да}} гласная не выпадает: {{que oui|кё уи́|что да}} — «кё уи».",
+    "breakdown": [
+      {
+        "text": "je pense",
+        "soundRu": "жё па́ⁿс",
+        "en": "I think",
+        "ru": "я думаю"
+      },
+      {
+        "text": "que oui",
+        "soundRu": "кё уи́",
+        "en": "that yes",
+        "ru": "что да"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je crois",
+        "soundEn": "zhuh KRWAH",
+        "soundRu": "жё круа́",
+        "ipa": "/ʒə kʁwa/",
+        "note": "«думаю, да», коротко",
+        "audio": "audio/fr/phrases/je-pense-que-oui.also-1.mp3"
+      },
+      {
+        "text": "Je pense que non",
+        "soundEn": "zhuh pahⁿs kuh NOHⁿ",
+        "soundRu": "жё паⁿс кё но́ⁿ",
+        "ipa": "/ʒə pɑ̃s kə nɔ̃/",
+        "note": "«думаю, нет»",
+        "audio": "audio/fr/phrases/je-pense-que-oui.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/je-pense-que-oui.mp3",
+    "verified": false
+  },
+  {
+    "id": "ca-mest-egal",
+    "concept": "it-doesnt-matter",
+    "text": "Ça m'est égal",
+    "en": "It doesn't matter (to me)",
+    "ru": "Мне всё равно",
+    "ipa": "/sa mɛ.te.ɡal/",
+    "soundEn": "sah meh-tay-GAHL",
+    "soundRu": "са мэ-тэ-га́ль",
+    "context": "{{Ça m'est égal|са мэ-тэ-га́ль|мне всё равно}} может звучать равнодушно; вежливее — {{Comme vous voulez|ком ву ву-лэ́|как хотите}}.",
+    "breakdown": [
+      {
+        "text": "ça",
+        "soundRu": "са",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "m'est égal",
+        "soundRu": "мэ-тэ-га́ль",
+        "en": "is equal to me",
+        "ru": "мне всё равно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Peu importe",
+        "soundEn": "puh aⁿ-PORT",
+        "soundRu": "пё эⁿ-по́рт",
+        "ipa": "/pø ɛ̃.pɔʁt/",
+        "note": "«неважно»",
+        "audio": "audio/fr/phrases/ca-mest-egal.also-1.mp3"
+      },
+      {
+        "text": "Comme vous voulez",
+        "soundEn": "kom voo voo-LAY",
+        "soundRu": "ком ву ву-лэ́",
+        "ipa": "/kɔm vu vu.le/",
+        "note": "вежливо: «как хотите»",
+        "audio": "audio/fr/phrases/ca-mest-egal.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/ca-mest-egal.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-y-va",
+    "concept": "lets-go",
+    "text": "On y va",
+    "en": "Let's go",
+    "ru": "Пойдём",
+    "ipa": "/ɔ̃.ni.va/",
+    "soundEn": "ohⁿ-nee-VAH",
+    "soundRu": "оⁿ-ни-ва́",
+    "breakdown": [
+      {
+        "text": "on",
+        "soundRu": "оⁿ",
+        "en": "we",
+        "ru": "мы"
+      },
+      {
+        "text": "y",
+        "soundRu": "и",
+        "en": "there",
+        "ru": "туда"
+      },
+      {
+        "text": "va",
+        "soundRu": "ва",
+        "en": "go",
+        "ru": "идём"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Allons-y",
+        "soundEn": "ah-lohⁿ-ZEE",
+        "soundRu": "а-лоⁿ-зи́",
+        "ipa": "/a.lɔ̃.zi/",
+        "note": "«пойдёмте», чуть книжнее",
+        "audio": "audio/fr/phrases/on-y-va.also-1.mp3"
+      },
+      {
+        "text": "On y va ?",
+        "soundEn": "ohⁿ-nee-VAH",
+        "soundRu": "оⁿ-ни-ва́",
+        "ipa": "/ɔ̃.ni.va/",
+        "note": "с вопросом: «пойдём?»",
+        "audio": "audio/fr/phrases/on-y-va.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/on-y-va.mp3",
+    "verified": false
+  },
+  {
+    "id": "entrez",
+    "concept": "come-in",
+    "text": "Entrez",
+    "en": "Come in",
+    "ru": "Входите",
+    "ipa": "/ɑ̃.tʁe/",
+    "soundEn": "ahⁿ-TRAY",
+    "soundRu": "аⁿ-трэ́",
+    "context": "Обувь в гостях во Франции обычно не снимают, если хозяева не попросят.",
+    "breakdown": [
+      {
+        "text": "entrez",
+        "soundRu": "аⁿ-трэ́",
+        "en": "come in",
+        "ru": "входите"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Entrez, je vous en prie",
+        "soundEn": "ahⁿ-TRAY, zhuh voo-zahⁿ PREE",
+        "soundRu": "аⁿ-трэ́, жё ву-заⁿ при́",
+        "ipa": "/ɑ̃.tʁe ʒə vu.zɑ̃ pʁi/",
+        "note": "«проходите, прошу»",
+        "audio": "audio/fr/phrases/entrez.also-1.mp3"
+      },
+      {
+        "text": "Entre !",
+        "soundEn": "ahⁿtr",
+        "soundRu": "аⁿтр",
+        "ipa": "/ɑ̃tʁ/",
+        "note": "на «ты»",
+        "audio": "audio/fr/phrases/entrez.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/entrez.mp3",
+    "verified": false
+  },
+  {
+    "id": "ne-vous-inquietez-pas",
+    "concept": "dont-worry",
+    "text": "Ne vous inquiétez pas",
+    "en": "Don't worry",
+    "ru": "Не волнуйтесь",
+    "ipa": "/nə vu.zɛ̃.kje.te pa/",
+    "soundEn": "nuh voo-zaⁿ-kyay-tay PAH",
+    "soundRu": "нё ву-зэⁿ-кьэ-тэ па́",
+    "breakdown": [
+      {
+        "text": "ne… pas",
+        "soundRu": "нё па́",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "vous inquiétez",
+        "soundRu": "ву-зэⁿ-кьэ-тэ́",
+        "en": "you worry",
+        "ru": "вы волнуетесь"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Ne t'inquiète pas",
+        "soundEn": "nuh taⁿ-kyet PAH",
+        "soundRu": "нё тэⁿ-кьэт па́",
+        "ipa": "/nə tɛ̃.kjɛt pa/",
+        "note": "на «ты»",
+        "audio": "audio/fr/phrases/ne-vous-inquietez-pas.also-1.mp3"
+      },
+      {
+        "text": "T'inquiète !",
+        "soundEn": "taⁿ-KYET",
+        "soundRu": "тэⁿ-кьэ́т",
+        "ipa": "/tɛ̃.kjɛt/",
+        "note": "разг.: «не парься!»",
+        "audio": "audio/fr/phrases/ne-vous-inquietez-pas.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/ne-vous-inquietez-pas.mp3",
+    "verified": false
+  },
+  {
+    "id": "tout-va-bien",
+    "concept": "everythings-fine",
+    "text": "Tout va bien",
+    "en": "Everything's fine",
+    "ru": "Всё хорошо",
+    "ipa": "/tu va bjɛ̃/",
+    "soundEn": "too vah BYAⁿ",
+    "soundRu": "ту ва бьэ́ⁿ",
+    "breakdown": [
+      {
+        "text": "tout",
+        "soundRu": "ту",
+        "en": "everything",
+        "ru": "всё"
+      },
+      {
+        "text": "va bien",
+        "soundRu": "ва бьэ́ⁿ",
+        "en": "goes well",
+        "ru": "хорошо"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Ça va",
+        "soundEn": "sah VAH",
+        "soundRu": "са ва́",
+        "ipa": "/sa va/",
+        "note": "«нормально»",
+        "audio": "audio/fr/phrases/tout-va-bien.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/tout-va-bien.mp3",
+    "verified": false
+  },
+  {
+    "id": "super",
+    "concept": "great",
+    "text": "Super !",
+    "en": "Great!",
+    "ru": "Отлично!",
+    "ipa": "/sy.pɛʁ/",
+    "soundEn": "sü-PEHR",
+    "soundRu": "сю-пэ́р",
+    "context": "Ударение на последний слог: «сю-пэ́р».",
+    "breakdown": [
+      {
+        "text": "super",
+        "soundRu": "сю-пэ́р",
+        "en": "great",
+        "ru": "отлично"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Génial !",
+        "soundEn": "zhay-NYAHL",
+        "soundRu": "жэ-нья́ль",
+        "ipa": "/ʒe.njal/",
+        "note": "«классно!»",
+        "audio": "audio/fr/phrases/super.also-1.mp3"
+      },
+      {
+        "text": "Parfait !",
+        "soundEn": "pahr-FEH",
+        "soundRu": "пар-фэ́",
+        "ipa": "/paʁ.fɛ/",
+        "note": "«отлично, договорились»",
+        "audio": "audio/fr/phrases/super.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/super.mp3",
+    "verified": false
+  },
+  {
+    "id": "cest-dommage",
+    "concept": "what-a-pity",
+    "text": "C'est dommage",
+    "en": "What a pity",
+    "ru": "Как жаль",
+    "ipa": "/sɛ dɔ.maʒ/",
+    "soundEn": "seh doh-MAHZH",
+    "soundRu": "сэ до-ма́ж",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "dommage",
+        "soundRu": "до-ма́ж",
+        "en": "a pity",
+        "ru": "жаль"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Dommage !",
+        "soundEn": "doh-MAHZH",
+        "soundRu": "до-ма́ж",
+        "ipa": "/dɔ.maʒ/",
+        "note": "коротко: «жаль!»",
+        "audio": "audio/fr/phrases/cest-dommage.also-1.mp3"
+      },
+      {
+        "text": "Quel dommage !",
+        "soundEn": "kel doh-MAHZH",
+        "soundRu": "кэль до-ма́ж",
+        "ipa": "/kɛl dɔ.maʒ/",
+        "note": "«какая жалость!»",
+        "audio": "audio/fr/phrases/cest-dommage.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/cest-dommage.mp3",
+    "verified": false
+  },
+  {
+    "id": "serieux",
+    "concept": "seriously",
+    "text": "Sérieux ?",
+    "en": "Seriously?",
+    "ru": "Серьёзно?",
+    "ipa": "/se.ʁjø/",
+    "soundEn": "say-RYUH",
+    "soundRu": "сэ-рьё́",
+    "breakdown": [
+      {
+        "text": "sérieux",
+        "soundRu": "сэ-рьё́",
+        "en": "serious",
+        "ru": "серьёзно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Sans blague ?",
+        "soundEn": "sahⁿ BLAHG",
+        "soundRu": "саⁿ бла́г",
+        "ipa": "/sɑ̃ blaɡ/",
+        "note": "«без шуток?»",
+        "audio": "audio/fr/phrases/serieux.also-1.mp3"
+      },
+      {
+        "text": "Tu rigoles ?",
+        "soundEn": "tü ree-GOL",
+        "soundRu": "тю ри-го́ль",
+        "ipa": "/ty ʁi.ɡɔl/",
+        "note": "на «ты»: «шутишь?»",
+        "audio": "audio/fr/phrases/serieux.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/serieux.mp3",
+    "verified": false
+  },
+  {
+    "id": "si-dieu-le-veut",
+    "concept": "god-willing",
+    "text": "Si Dieu le veut",
+    "en": "God willing",
+    "ru": "Дай Бог",
+    "ipa": "/si djø lə vø/",
+    "soundEn": "see dyuh luh VUH",
+    "soundRu": "си дьё лё вё́",
+    "context": "Звучит торжественно и религиозно; в обычной речи французы говорят {{J'espère|жэс-пэ́р|надеюсь}} или {{Si tout va bien|си ту ва бьэ́ⁿ|если всё будет хорошо}}.",
+    "breakdown": [
+      {
+        "text": "si",
+        "soundRu": "си",
+        "en": "if",
+        "ru": "если"
+      },
+      {
+        "text": "Dieu",
+        "soundRu": "дьё",
+        "en": "God",
+        "ru": "Бог"
+      },
+      {
+        "text": "le veut",
+        "soundRu": "лё вё́",
+        "en": "wants it",
+        "ru": "захочет"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "J'espère",
+        "soundEn": "zhes-PEHR",
+        "soundRu": "жэс-пэ́р",
+        "ipa": "/ʒɛs.pɛʁ/",
+        "note": "«надеюсь» — так скажут чаще всего",
+        "audio": "audio/fr/phrases/si-dieu-le-veut.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/si-dieu-le-veut.mp3",
+    "verified": false
+  },
+  {
+    "id": "allez",
+    "concept": "come-on",
+    "text": "Allez !",
+    "en": "Come on!",
+    "ru": "Давай!",
+    "ipa": "/a.le/",
+    "soundEn": "ah-LAY",
+    "soundRu": "а-лэ́",
+    "context": "И подбадривание, и «ну всё, пока»: {{Allez, à demain !|а-лэ́, а дё-мэ́ⁿ|ну, до завтра!}}",
+    "breakdown": [
+      {
+        "text": "allez",
+        "soundRu": "а-лэ́",
+        "en": "go",
+        "ru": "давай"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Vas-y !",
+        "soundEn": "vah-ZEE",
+        "soundRu": "ва-зи́",
+        "ipa": "/va.zi/",
+        "note": "на «ты»: «давай, вперёд!»",
+        "audio": "audio/fr/phrases/allez.also-1.mp3"
+      },
+      {
+        "text": "Allez, allez !",
+        "soundEn": "ah-LAY, ah-LAY",
+        "soundRu": "а-лэ́, а-лэ́",
+        "ipa": "/a.le a.le/",
+        "note": "болельщики на матче",
+        "audio": "audio/fr/phrases/allez.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/allez.mp3",
+    "verified": false
+  },
+  {
+    "id": "quoi-de-neuf",
+    "concept": "whats-up",
+    "text": "Quoi de neuf ?",
+    "en": "What's new?",
+    "ru": "Что нового?",
+    "ipa": "/kwa də nœf/",
+    "soundEn": "kwah duh NUHF",
+    "soundRu": "куа дё нё́ф",
+    "context": "Ответ: {{Rien de spécial|рьэⁿ дё спэ-сья́ль|ничего особенного}}.",
+    "breakdown": [
+      {
+        "text": "quoi",
+        "soundRu": "куа",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "de neuf",
+        "soundRu": "дё нё́ф",
+        "en": "new",
+        "ru": "нового"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Ça roule ?",
+        "soundEn": "sah ROOL",
+        "soundRu": "са ру́ль",
+        "ipa": "/sa ʁul/",
+        "note": "разг.: «как оно?»",
+        "audio": "audio/fr/phrases/quoi-de-neuf.also-1.mp3"
+      },
+      {
+        "text": "Ça va ?",
+        "soundEn": "sah VAH",
+        "soundRu": "са ва́",
+        "ipa": "/sa va/",
+        "note": "«как дела?» — самое частое",
+        "audio": "audio/fr/phrases/quoi-de-neuf.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/fr/phrases/quoi-de-neuf.mp3",
+    "verified": false
+  }
+]
