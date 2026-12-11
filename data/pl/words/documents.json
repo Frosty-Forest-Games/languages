@@ -454,5 +454,294 @@
     ],
     "audio": "audio/pl/words/ambasada.mp3",
     "verified": false
+  },
+  {
+    "id": "karta-pobytu",
+    "concept": "residence-permit",
+    "text": "karta pobytu",
+    "gender": "f",
+    "en": "Residence card",
+    "ru": "Карта побыту (вид на жительство)",
+    "ipa": "/ˈkarta pɔˈbɨtu/",
+    "soundEn": "KAHR-tah poh-BIH-too",
+    "soundRu": "ка́р-та по-бы́-ту",
+    "context": "Пластиковая карта иностранца. Само разрешение — {{zezwolenie na pobyt|зэз-во-ле́-нье на по́-быт|разрешение на пребывание}}; его выдаёт {{urząd wojewódzki|у́-жонт во-е-ву́ц-ки|воеводское управление}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/karta-pobytu.mp3",
+    "verified": false
+  },
+  {
+    "id": "zezwolenie-na-pobyt-czasowy",
+    "concept": "temporary-residence-permit",
+    "text": "zezwolenie na pobyt czasowy",
+    "gender": "n",
+    "en": "Temporary residence permit",
+    "ru": "Разрешение на временное пребывание (ВНЖ)",
+    "ipa": "/zɛzvɔˈlɛɲɛ na ˈpɔbɨt t͡ʂaˈsɔvɨ/",
+    "soundEn": "zez-voh-LEH-nyeh nah POH-bit chah-SOH-vih",
+    "soundRu": "зэз-во-ле́-нье на по́-быт ча-со́-вы",
+    "context": "Даётся на срок до трёх лет. Коротко говорят {{pobyt czasowy|по́-быт ча-со́-вы|временное пребывание}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/zezwolenie-na-pobyt-czasowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "zezwolenie-na-pobyt-staly",
+    "concept": "permanent-residence-permit",
+    "text": "zezwolenie na pobyt stały",
+    "gender": "n",
+    "en": "Permanent residence permit",
+    "ru": "Разрешение на постоянное пребывание (ПМЖ)",
+    "ipa": "/zɛzvɔˈlɛɲɛ na ˈpɔbɨt ˈstawɨ/",
+    "soundEn": "zez-voh-LEH-nyeh nah POH-bit STAH-wih",
+    "soundRu": "зэз-во-ле́-нье на по́-быт ста́-у̯ы",
+    "context": "Бессрочное. Коротко — {{pobyt stały|по́-быт ста́-у̯ы|постоянное пребывание}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/zezwolenie-na-pobyt-staly.mp3",
+    "verified": false
+  },
+  {
+    "id": "akt-urodzenia",
+    "concept": "birth-certificate",
+    "text": "akt urodzenia",
+    "gender": "m",
+    "en": "Birth certificate",
+    "ru": "Свидетельство о рождении",
+    "ipa": "/akt urɔˈd͡zɛɲa/",
+    "soundEn": "ahkt oo-roh-DZEH-nyah",
+    "soundRu": "акт у-ро-дзэ́-ня",
+    "context": "В офисе обычно просят {{odpis aktu urodzenia|о́т-пис а́к-ту у-ро-дзэ́-ня|выписка из актовой записи о рождении}} из {{urząd stanu cywilnego|у́-жонт ста́-ну цы-вил-нэ́-го|ЗАГС}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/akt-urodzenia.mp3",
+    "verified": false
+  },
+  {
+    "id": "notariusz",
+    "concept": "notary",
+    "text": "notariusz",
+    "gender": "m",
+    "en": "Notary",
+    "ru": "Нотариус",
+    "ipa": "/nɔˈtarjuʂ/",
+    "soundEn": "noh-TAH-ryoosh",
+    "soundRu": "но-та́-рьюш",
+    "context": "Контора нотариуса — {{kancelaria notarialna|кан-цэ-ла́-рья но-та-рья́л-на|нотариальная контора}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/notariusz.mp3",
+    "verified": false
+  },
+  {
+    "id": "poswiadczony-notarialnie",
+    "concept": "notarized",
+    "text": "poświadczony notarialnie",
+    "en": "Notarized",
+    "ru": "Нотариально заверенный",
+    "ipa": "/pɔɕfjatˈt͡ʂɔnɨ nɔtaˈrjalɲɛ/",
+    "soundEn": "pohsh-fyaht-CHOH-nih noh-tah-RYAHL-nyeh",
+    "soundRu": "пось-фьят-чо́-ны но-та-рья́л-нье",
+    "context": "{{kopia poświadczona notarialnie|ко́-пья пось-фьят-чо́-на но-та-рья́л-нье|нотариально заверенная копия}}. Перевод заверяет {{tłumacz przysięgły|ту̯у́-мач пшы-сье́н-гу̯ы|присяжный переводчик}}, а не нотариус.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/poswiadczony-notarialnie.mp3",
+    "verified": false
+  },
+  {
+    "id": "apostille",
+    "concept": "apostille",
+    "text": "apostille",
+    "gender": "f",
+    "en": "Apostille",
+    "ru": "Апостиль",
+    "ipa": "/apɔsˈtil/",
+    "soundEn": "ah-pos-TEEL",
+    "soundRu": "а-пос-ти́л",
+    "context": "Не склоняется.",
+    "categories": [
+      "documents"
+    ],
+    "say": "apostil",
+    "audio": "audio/pl/words/apostille.mp3",
+    "verified": false,
+    "doubt": "Произношение бывает разное: чаще «апостиль», иногда на французский лад «апостий»."
+  },
+  {
+    "id": "oplata-skarbowa",
+    "concept": "state-fee",
+    "text": "opłata skarbowa",
+    "gender": "f",
+    "en": "Stamp duty (state fee)",
+    "ru": "Гербовый сбор (госпошлина)",
+    "ipa": "/ɔˈpwata skarˈbɔva/",
+    "soundEn": "oh-PWAH-tah skahr-BOH-vah",
+    "soundRu": "о-пу̯а́-та скар-бо́-ва",
+    "context": "Квитанцию об оплате прикладывают к {{wniosek|внё́-сэк|заявление}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/oplata-skarbowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "decyzja",
+    "concept": "decision",
+    "text": "decyzja",
+    "gender": "f",
+    "en": "Decision",
+    "ru": "Решение",
+    "ipa": "/dɛˈt͡sɨzja/",
+    "soundEn": "deh-TSIH-zyah",
+    "soundRu": "дэ-цы́-зья",
+    "context": "{{decyzja pozytywna|дэ-цы́-зья по-зы-ты́в-на|положительное решение}}, {{decyzja negatywna|дэ-цы́-зья нэ-га-ты́в-на|отрицательное решение}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/decyzja.mp3",
+    "verified": false
+  },
+  {
+    "id": "zatwierdzony",
+    "concept": "approved",
+    "text": "zatwierdzony",
+    "en": "Approved",
+    "ru": "Утверждённый, одобренный",
+    "ipa": "/zatfjɛrˈd͡zɔnɨ/",
+    "soundEn": "zaht-fyer-DZOH-nih",
+    "soundRu": "зат-фьер-дзо́-ны",
+    "context": "Про заявление чаще пишут {{decyzja pozytywna|дэ-цы́-зья по-зы-ты́в-на|положительное решение}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/zatwierdzony.mp3",
+    "verified": false
+  },
+  {
+    "id": "odmowa",
+    "concept": "refusal",
+    "text": "odmowa",
+    "gender": "f",
+    "en": "Refusal",
+    "ru": "Отказ",
+    "ipa": "/ɔdˈmɔva/",
+    "soundEn": "ohd-MOH-vah",
+    "soundRu": "од-мо́-ва",
+    "context": "В письме — {{decyzja odmowna|дэ-цы́-зья од-мо́в-на|решение об отказе}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/odmowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "przedluzenie",
+    "concept": "extension",
+    "text": "przedłużenie",
+    "gender": "n",
+    "en": "Extension",
+    "ru": "Продление",
+    "ipa": "/pʂɛdwuˈʐɛɲɛ/",
+    "soundEn": "psheh-dwoo-ZHEH-nyeh",
+    "soundRu": "пшэ-ду̯у-жэ́-нье",
+    "context": "{{przedłużenie wizy|пшэ-ду̯у-жэ́-нье ви́-зы|продление визы}}. Вид на жительство не продлевают: подают новый {{wniosek|внё́-сэк|заявление}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/przedluzenie.mp3",
+    "verified": false
+  },
+  {
+    "id": "urzednik",
+    "concept": "operator",
+    "text": "urzędnik",
+    "gender": "m",
+    "en": "Clerk, official (at the desk)",
+    "ru": "Служащий, чиновник (в окошке)",
+    "ipa": "/uˈʐɛndɲik/",
+    "soundEn": "oo-ZHEN-dnyeek",
+    "soundRu": "у-жэ́н-дник",
+    "context": "Женщина — {{urzędniczka|у-жэн-дни́ч-ка|служащая}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/urzednik.mp3",
+    "verified": false
+  },
+  {
+    "id": "stan-cywilny",
+    "concept": "marital-status",
+    "text": "stan cywilny",
+    "gender": "m",
+    "en": "Marital status",
+    "ru": "Семейное положение",
+    "ipa": "/stan t͡sɨˈvilnɨ/",
+    "soundEn": "stahn tsih-VEEL-nih",
+    "soundRu": "стан цы-ви́л-ны",
+    "context": "В анкете: {{kawaler|ка-ва́-лер|холостой}}, {{panna|па́н-на|незамужняя}}, {{żonaty|жо-на́-ты|женатый}}, {{zamężna|за-мэ́нж-на|замужняя}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/stan-cywilny.mp3",
+    "verified": false
+  },
+  {
+    "id": "urzad-skarbowy",
+    "concept": "revenue-service",
+    "text": "urząd skarbowy",
+    "gender": "m",
+    "en": "Tax office",
+    "ru": "Налоговая",
+    "ipa": "/ˈuʐɔnt skarˈbɔvɨ/",
+    "soundEn": "OO-zhohnt skahr-BOH-vih",
+    "soundRu": "у́-жонт скар-бо́-вы",
+    "context": "Разговорно — {{skarbówka|скар-бу́ф-ка|налоговая}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/urzad-skarbowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "imie-ojca",
+    "concept": "fathers-name",
+    "text": "imię ojca",
+    "gender": "n",
+    "en": "Father's first name",
+    "ru": "Имя отца",
+    "ipa": "/ˈimjɛ ˈɔjt͡sa/",
+    "soundEn": "EE-myeh OY-tsah",
+    "soundRu": "и́-мье о́й-ца",
+    "context": "Отчества в Польше нет, но некоторые анкеты спрашивают {{imię ojca|и́-мье о́й-ца|имя отца}} и {{imię matki|и́-мье ма́т-ки|имя матери}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/imie-ojca.mp3",
+    "verified": false
+  },
+  {
+    "id": "pesel",
+    "concept": "personal-number",
+    "text": "PESEL",
+    "gender": "m",
+    "en": "PESEL (personal ID number)",
+    "ru": "PESEL (личный номер)",
+    "ipa": "/ˈpɛsɛl/",
+    "soundEn": "PEH-sel",
+    "soundRu": "пэ́-сэл",
+    "context": "11 цифр, нужен почти везде: врач, банк, работа. Иностранцу его дают в {{urząd gminy|у́-жонт гми́-ны|управление гмины}}, часто вместе с {{zameldowanie|за-мэл-до-ва́-нье|регистрация по месту жительства}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/pesel.mp3",
+    "verified": false
   }
 ]
