@@ -137,7 +137,17 @@ concept count per category.
 `npm run missing-concepts -- --lang <code>` (master plan §11 "Concept backbone").
 
 **Then per language, 4 sessions:**
-**Done:** 🇵🇱 Polish Session A (Dec 2026).
+**Done:** 🇵🇱 Polish Session A, 🇵🇱 Polish Session B (Dec 2026).
+
+Notes from 🇵🇱 Polish Session B, for the other languages:
+- **Link the old cards first.** Most cards built before Step 0 have no `concept`, so `missing-concepts`
+  undercounts them ("by meaning" is rough). Session B linked them by hand, then wrote only what was missing.
+- **Small talk** is a phrase-only category in Georgian, so Session B writes the Small talk *phrases*;
+  Session D does the other phrase categories. **City** (in neither list) is done in Session B with
+  Transport; **Places** goes to Session C.
+- **Learn First check** covers the Learn First *phrases* too.
+- "Only here" items that belong to a Session B category (Żabka, kasownik, bar mleczny, paragon…) are done
+  in Session B as part of localizing; Session C adds the rest.
 1. **Session A:** run `missing-concepts`, show the table (what the language has vs Georgian),
    then the **verb system** for this language (§3.2: config, tables) + ~20 verbs + the "How verbs work" deck
 2. **Session B:** categories, first half: Learn First check, Small talk, Shop / Supermarket, Restaurant

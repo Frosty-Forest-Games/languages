@@ -529,7 +529,10 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   casual "Also said" versions and audio (added to all 12). **🇵🇱 Polish Session A:** the verb tables
   (Present, Past with man / woman forms, Future; the perfective partner in the notes), 29 verb cards
   (20 new, 9 Learn First verbs converted) and the 📘 "How Polish verbs work" deck (6 cards), with audio.
-  Details: `02-polish.md` §6.
+  Details: `02-polish.md` §6. **🇵🇱 Polish Session B:** the existing Polish cards linked to their
+  concepts, Learn First completed, and ~280 new cards (Describing and Connecting words, City, Shopping,
+  Supermarket and labels, Restaurant with "Reading a Polish menu", Transport, Read it in the wild,
+  International words, Small talk phrases), localized to Poland, with audio. Details: `02-polish.md` §7.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.

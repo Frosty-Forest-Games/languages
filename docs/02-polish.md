@@ -223,3 +223,38 @@ Built on the shared verb system (master plan §16). Decisions:
   (6 rule cards) in `words/verbs-how.json`.
 - Session C adds the remaining ~20 verbs (find, say is covered by mówię / powiedzieć, sit, stand, call,
   ask, answer, learn, sell, bring, begin, finish, cook, wash, wear, forget, remember, think…).
+
+---
+
+## 7. Fill-in Session B (Dec 2026)
+
+- **Concepts:** the Polish cards made before the concept backbone were linked by hand to their Georgian
+  concept ids (≈250 cards), so `npm run missing-concepts -- --lang pl` is now accurate.
+- **Learn First check:** words added to Learn First: dziękuję bardzo, nic nie szkodzi, proszę bardzo,
+  miło mi, no ("yeah": a trap for Russian speakers), trochę, dużo, więcej, teraz, później, ulica,
+  centrum, przejście dla pieszych, przed, cena, taksówka, można, jestem głodny / głodna, chce mi się
+  pić, przerwa, zakaz palenia, metro. Phrases: Jak się pan ma?, Jak to się mówi po polsku?, Nie mówię
+  dobrze po polsku, Nie chcę tego, Proszę mi to napisać, Tak, poproszę.
+- **New word files:** `describing.json` (adjectives in the masculine form, with the feminine and
+  neuter forms in the note), `connecting.json`, `city.json`, `shopping.json`, `supermarket.json`,
+  `restaurant.json`, `menu.json` (📜 "Reading a Polish menu": menu sections and Polish dishes; the
+  existing national dishes also appear there), `transport.json`, `in-the-wild.json`,
+  `international.json`. Phrases: `phrases/small-talk.json`.
+- **New categories** in the config, as in Georgian: 🔗 Connecting words, 🔤 International words,
+  🛒 Supermarket and labels, 🪧 Read it in the wild, and the menu sub-deck of ☕ Restaurant.
+- **Localized, not translated:** Georgian marshrutka, Tbilisi metro stations, tone bakery and Georgian
+  dishes were replaced by Polish things: tramwaj, kasownik (validate the ticket!), bilet normalny /
+  ulgowy / czasowy, przystanek na żądanie, peron vs tor, mandat, Żabka, sklep monopolowy, całodobowy,
+  rynek, osiedle, paragon vs faktura, deko (10 g at the counter), kaucja (bottle deposit, since Oct 2025),
+  bar mleczny, pierogi ruskie, zapiekanka, surówka, kebab.
+- **International words** focus on the surprises for a Russian speaker: stress (banan, telefon, hotel,
+  teatr, muzeum, klinika), spelling (dżinsy, keczup, menedżer, sweter), pronunciation (parking and
+  kemping end in «нк», weekend = «уикенд»), and "international" words Polish doesn't use (lotnisko,
+  zdjęcie, wycieczka, pomysł, piłka nożna).
+- **Readings:** made by rule with the helper of Session A; "ri / ti / di" + vowel in loanwords is one
+  syllable (galeria = га-ле́-рья), and the "au" glide is written у̯ (autobus = ау̯-то́-бус, restauracja,
+  kaucja).
+- **Skipped on purpose** (Polish uses one word where Georgian has two, or there's no real equivalent):
+  south (= południe, already the "noon" card, which now says both), forgive me and sorry (both
+  przepraszam), good morning (Poles say dzień dobry), not (nie), like (jak), while, lane, block (of a
+  building), trying on, calling a taxi.
