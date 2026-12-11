@@ -1,0 +1,258 @@
+[
+  {
+    "id": "parce-que",
+    "concept": "because",
+    "text": "parce que",
+    "en": "Because",
+    "ru": "Потому что",
+    "ipa": "/paʁs.kə/",
+    "soundEn": "pahrs-KUH",
+    "soundRu": "парс-кё́",
+    "context": "Перед гласной — {{parce qu'|парс-к|потому что}}: {{parce qu'il pleut|парс-киль плё́|потому что идёт дождь}}. Вопрос «почему?» — {{pourquoi ?|пур-куа́|почему?}}",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/parce-que.mp3",
+    "verified": false
+  },
+  {
+    "id": "donc",
+    "concept": "so",
+    "text": "donc",
+    "en": "So, therefore",
+    "ru": "Поэтому, значит",
+    "ipa": "/dɔ̃k/",
+    "soundEn": "dohⁿk",
+    "soundRu": "доⁿк",
+    "context": "В разговоре чаще {{alors|а-ло́р|итак, тогда, ну}}: {{Alors, on y va ?|а-ло́р, оⁿ-ни ва́|ну что, пойдём?}} «Вот почему» — {{c'est pour ça que|сэ пур са кё́|вот поэтому}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/donc.mp3",
+    "verified": false
+  },
+  {
+    "id": "si",
+    "concept": "if",
+    "text": "si",
+    "en": "If",
+    "ru": "Если",
+    "ipa": "/si/",
+    "soundEn": "see",
+    "soundRu": "си",
+    "context": "{{si|си|если}} + {{il|иль|он}} = {{s'il|силь|если он}}: {{s'il vous plaît|силь ву плэ́|пожалуйста (букв. «если вам угодно»)}}. Ещё {{si|си|да (в ответ на отрицание)}}: «Ты не идёшь?» — «Иду!»",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/si.mp3",
+    "verified": false
+  },
+  {
+    "id": "moi-aussi",
+    "concept": "me-too",
+    "text": "moi aussi",
+    "en": "Me too",
+    "ru": "Я тоже",
+    "ipa": "/mwa o.si/",
+    "soundEn": "mwah oh-SEE",
+    "soundRu": "муа о-си́",
+    "context": "«Я тоже нет» — {{moi non plus|муа ноⁿ плю́|я тоже нет}}: {{Je n'aime pas ça. — Moi non plus.|жё нэм па са́, муа ноⁿ плю́|я это не люблю. — Я тоже.}}",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/moi-aussi.mp3",
+    "verified": false
+  },
+  {
+    "id": "seulement",
+    "concept": "only",
+    "text": "seulement",
+    "en": "Only",
+    "ru": "Только",
+    "ipa": "/sœl.mɑ̃/",
+    "soundEn": "suhl-MAHⁿ",
+    "soundRu": "сёль-ма́ⁿ",
+    "context": "В разговоре часто {{ne… que|нё кё́|только}}: {{Je n'ai que dix euros|жё нэ кё ди-зё-ро́|у меня только десять евро}}. «Единственный» — {{seul|сёль|один, единственный}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/seulement.mp3",
+    "verified": false
+  },
+  {
+    "id": "pas-encore",
+    "concept": "not-yet",
+    "text": "pas encore",
+    "en": "Not yet",
+    "ru": "Ещё нет",
+    "ipa": "/pa.zɑ̃.kɔʁ/",
+    "soundEn": "pah-zahⁿ-KOR",
+    "soundRu": "па-заⁿ-ко́р",
+    "context": "Со связкой «з» в аккуратной речи; в быстрой речи — {{pas encore|па аⁿ-ко́р|ещё нет}} без связки. {{Je n'ai pas encore mangé|жё нэ па-заⁿ-кор маⁿ-жэ́|я ещё не ел}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/pas-encore.mp3",
+    "verified": false
+  },
+  {
+    "id": "peut-etre",
+    "concept": "maybe",
+    "text": "peut-être",
+    "en": "Maybe",
+    "ru": "Может быть",
+    "ipa": "/pø.tɛtʁ/",
+    "soundEn": "puh-TETR",
+    "soundRu": "пё-тэ́тр",
+    "context": "Буквально «может быть». В разговоре — ещё {{ça se peut|са сё пё́|может быть, возможно}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/peut-etre.mp3",
+    "verified": false
+  },
+  {
+    "id": "probablement",
+    "concept": "probably",
+    "text": "probablement",
+    "en": "Probably",
+    "ru": "Наверное, вероятно",
+    "ipa": "/pʁɔ.ba.blə.mɑ̃/",
+    "soundEn": "proh-bah-bluh-MAHⁿ",
+    "soundRu": "про-ба-блё-ма́ⁿ",
+    "context": "Короче в разговоре: {{sans doute|саⁿ ду́т|наверное}} — осторожно, это значит «вероятно», а не «без сомнения».",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/probablement.mp3",
+    "verified": false
+  },
+  {
+    "id": "bien-sur",
+    "concept": "of-course",
+    "text": "bien sûr",
+    "en": "Of course",
+    "ru": "Конечно",
+    "ipa": "/bjɛ̃ syʁ/",
+    "soundEn": "byaⁿ SÜR",
+    "soundRu": "бьэⁿ сю́р",
+    "context": "Ещё: {{évidemment|э-ви-да-ма́ⁿ|разумеется}}, {{bien entendu|бьэⁿ-наⁿ-таⁿ-дю́|разумеется}}. Ответ на просьбу: {{Bien sûr !|бьэⁿ сю́р|конечно!}}",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/bien-sur.mp3",
+    "verified": false
+  },
+  {
+    "id": "par-exemple",
+    "concept": "for-example",
+    "text": "par exemple",
+    "en": "For example",
+    "ru": "Например",
+    "ipa": "/pa.ʁɛɡ.zɑ̃pl/",
+    "soundEn": "pah-reg-ZAHⁿPL",
+    "soundRu": "па-рэг-за́ⁿпль",
+    "context": "Буква {{x|икс}} здесь звучит как «гз». Сокращение на письме — {{p. ex.|пар эг-за́ⁿпль|например}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/par-exemple.mp3",
+    "verified": false
+  },
+  {
+    "id": "apres",
+    "concept": "after",
+    "text": "après",
+    "en": "After, afterwards",
+    "ru": "После, потом",
+    "ipa": "/a.pʁɛ/",
+    "soundEn": "ah-PREH",
+    "soundRu": "а-прэ́",
+    "context": "{{après le dîner|а-прэ лё ди-нэ́|после ужина}}; «потом» в рассказе — {{ensuite|аⁿ-сюи́т|затем}}. {{À tout à l'heure|а ту-та лё́р|до скорого (сегодня же)}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/apres.mp3",
+    "verified": false
+  },
+  {
+    "id": "pendant-que",
+    "concept": "while",
+    "text": "pendant que",
+    "en": "While",
+    "ru": "Пока (в то время как)",
+    "ipa": "/pɑ̃.dɑ̃ kə/",
+    "soundEn": "pahⁿ-dahⁿ KUH",
+    "soundRu": "паⁿ-даⁿ кё́",
+    "context": "{{pendant que je travaille|паⁿ-даⁿ кё жё тра-ва́й|пока я работаю}}. «В течение» — {{pendant|паⁿ-да́ⁿ|в течение, во время}}: {{pendant les vacances|паⁿ-даⁿ лэ ва-ка́ⁿс|во время отпуска}}. «До того как» — {{avant de|а-ваⁿ дё́|перед тем как}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/pendant-que.mp3",
+    "verified": false
+  },
+  {
+    "id": "pourtant",
+    "concept": "although",
+    "text": "pourtant",
+    "en": "However, yet",
+    "ru": "Однако, всё же",
+    "ipa": "/puʁ.tɑ̃/",
+    "soundEn": "poor-TAHⁿ",
+    "soundRu": "пур-та́ⁿ",
+    "context": "«Хотя» в разговоре — {{même si|мэм си́|хотя, даже если}}: {{même s'il pleut|мэм силь плё́|даже если будет дождь}}. Книжное «хотя» — {{bien que|бьэⁿ кё́|хотя}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/pourtant.mp3",
+    "verified": false
+  },
+  {
+    "id": "comme",
+    "concept": "like",
+    "text": "comme",
+    "en": "Like, as",
+    "ru": "Как (в сравнении)",
+    "ipa": "/kɔm/",
+    "soundEn": "kom",
+    "soundRu": "ком",
+    "context": "{{comme ça|ком са́|вот так, таким образом}}, {{comme toi|ком туа́|как ты}}. Ещё «так как»: {{Comme il pleut…|ко-миль плё́|так как идёт дождь…}}",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/comme.mp3",
+    "verified": false
+  },
+  {
+    "id": "presque",
+    "concept": "almost",
+    "text": "presque",
+    "en": "Almost",
+    "ru": "Почти",
+    "ipa": "/pʁɛsk/",
+    "soundEn": "presk",
+    "soundRu": "прэск",
+    "context": "{{C'est presque fini|сэ прэск фи-ни́|почти готово}}. {{Presque rien|прэск рьэ́ⁿ|почти ничего}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/presque.mp3",
+    "verified": false
+  },
+  {
+    "id": "exactement",
+    "concept": "exactly",
+    "text": "exactement",
+    "en": "Exactly",
+    "ru": "Точно, именно",
+    "ipa": "/ɛɡ.zak.tə.mɑ̃/",
+    "soundEn": "eg-zahk-tuh-MAHⁿ",
+    "soundRu": "эг-зак-тё-ма́ⁿ",
+    "context": "В разговоре: {{C'est ça !|сэ са́|именно так!}}, {{Tout à fait|ту-та фэ́|совершенно верно}}. Точное время — {{à trois heures pile|а труа-зёр пи́ль|ровно в три}}.",
+    "categories": [
+      "connecting"
+    ],
+    "audio": "audio/fr/words/exactement.mp3",
+    "verified": false
+  }
+]

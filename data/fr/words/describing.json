@@ -1,0 +1,604 @@
+[
+  {
+    "id": "grand",
+    "concept": "big",
+    "text": "grand",
+    "en": "Big; tall (person)",
+    "ru": "Большой; высокий (о человеке)",
+    "ipa": "/ɡʁɑ̃/",
+    "soundEn": "grahⁿ",
+    "soundRu": "граⁿ",
+    "context": "Ж. р.: {{grande|граⁿд|большая}} — на конце слышно «д». Перед гласной связка: {{un grand appartement|эⁿ граⁿ-та-пар-тё-ма́ⁿ|большая квартира}}. «Толстый, крупный» — {{gros|гро|толстый, крупный}}.",
+    "categories": [
+      "adjectives",
+      "clothes"
+    ],
+    "audio": "audio/fr/words/grand.mp3",
+    "verified": false
+  },
+  {
+    "id": "petit",
+    "concept": "small",
+    "text": "petit",
+    "en": "Small, little; short (person)",
+    "ru": "Маленький; низкий (о человеке)",
+    "ipa": "/pə.ti/",
+    "soundEn": "puh-TEE",
+    "soundRu": "пё-ти́",
+    "context": "Ж. р.: {{petite|пё-ти́т|маленькая}}. Часто звучит ласково: {{un petit café|эⁿ пти ка-фэ́|кофейку}}, {{mon petit|моⁿ пё-ти́|малыш}}.",
+    "categories": [
+      "adjectives",
+      "clothes"
+    ],
+    "audio": "audio/fr/words/petit.mp3",
+    "verified": false
+  },
+  {
+    "id": "mauvais",
+    "concept": "bad",
+    "text": "mauvais",
+    "en": "Bad",
+    "ru": "Плохой",
+    "ipa": "/mo.vɛ/",
+    "soundEn": "moh-VEH",
+    "soundRu": "мо-вэ́",
+    "context": "Ж. р.: {{mauvaise|мо-вэ́з|плохая}}. В разговоре чаще {{pas bon|па бо́ⁿ|нехороший, невкусный}}. «Плохо» (наречие) — {{mal|маль|плохо}}: {{Je me sens mal|жё мё саⁿ ма́ль|мне плохо}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/mauvais.mp3",
+    "verified": false
+  },
+  {
+    "id": "nouveau",
+    "concept": "new",
+    "text": "nouveau",
+    "en": "New",
+    "ru": "Новый",
+    "ipa": "/nu.vo/",
+    "soundEn": "noo-VOH",
+    "soundRu": "ну-во́",
+    "context": "Ж. р.: {{nouvelle|ну-вэ́ль|новая}}; м. р. перед гласной — {{nouvel|ну-вэ́ль|новый}}: {{le nouvel an|лё ну-вэ-ла́ⁿ|Новый год}}. Совсем новый, неношеный — {{neuf|нёф|новый, только что купленный}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/nouveau.mp3",
+    "verified": false
+  },
+  {
+    "id": "vieux",
+    "concept": "old",
+    "text": "vieux",
+    "en": "Old (thing, person)",
+    "ru": "Старый",
+    "ipa": "/vjø/",
+    "soundEn": "vyuh",
+    "soundRu": "вьё",
+    "context": "Ж. р.: {{vieille|вьэй|старая}}; м. р. перед гласной — {{vieil|вьэй|старый}}: {{un vieil ami|эⁿ вьэ-я-ми́|старый друг}}. Старинный — {{ancien|аⁿ-сьэ́ⁿ|старинный; бывший}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/vieux.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeune",
+    "concept": "young",
+    "text": "jeune",
+    "en": "Young",
+    "ru": "Молодой",
+    "ipa": "/ʒœn/",
+    "soundEn": "zhuhn",
+    "soundRu": "жён",
+    "context": "Одинаково в м. и ж. р. Молодёжь — {{les jeunes|лэ жё́н|молодые люди}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/jeune.mp3",
+    "verified": false
+  },
+  {
+    "id": "age-elderly",
+    "concept": "old-person-elderly",
+    "text": "âgé",
+    "en": "Elderly, old (person)",
+    "ru": "Пожилой",
+    "ipa": "/a.ʒe/",
+    "soundEn": "ah-ZHAY",
+    "soundRu": "а-жэ́",
+    "context": "Ж. р.: {{âgée|а-жэ́|пожилая}} — звучит так же. Вежливо: {{une personne âgée|юн пэр-со-на-жэ́|пожилой человек}}. Сказать о человеке {{vieux|вьё|старый}} — грубовато.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/age-elderly.mp3",
+    "verified": false
+  },
+  {
+    "id": "chaud",
+    "concept": "hot",
+    "text": "chaud",
+    "en": "Hot, warm",
+    "ru": "Горячий, жаркий, тёплый",
+    "ipa": "/ʃo/",
+    "soundEn": "shoh",
+    "soundRu": "шо",
+    "context": "Ж. р.: {{chaude|шод|горячая}}. {{Il fait chaud|иль фэ шо́|жарко (о погоде)}}, {{J'ai chaud|жэ шо́|мне жарко}}. Отдельного слова «тёплый» нет: о погоде — {{il fait doux|иль фэ ду́|тепло, мягкая погода}}, о воде — {{tiède|тьэд|тёплая, чуть тёплая}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/chaud.mp3",
+    "verified": false
+  },
+  {
+    "id": "froid",
+    "concept": "cold",
+    "text": "froid",
+    "en": "Cold",
+    "ru": "Холодный",
+    "ipa": "/fʁwa/",
+    "soundEn": "frwah",
+    "soundRu": "фруа",
+    "context": "Ж. р.: {{froide|фруад|холодная}}. {{Il fait froid|иль фэ фруа́|холодно (о погоде)}}, {{J'ai froid|жэ фруа́|мне холодно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/froid.mp3",
+    "verified": false
+  },
+  {
+    "id": "frais",
+    "concept": "cool",
+    "text": "frais",
+    "en": "Cool; fresh",
+    "ru": "Прохладный; свежий",
+    "ipa": "/fʁɛ/",
+    "soundEn": "freh",
+    "soundRu": "фрэ",
+    "context": "Ж. р.: {{fraîche|фрэш|прохладная; свежая}}. {{Il fait frais|иль фэ фрэ́|прохладно}}, {{du pain frais|дю пэⁿ фрэ́|свежий хлеб}}, {{une bière fraîche|юн бьэр фрэ́ш|холодное пиво}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/frais.mp3",
+    "verified": false
+  },
+  {
+    "id": "pas-cher",
+    "concept": "cheap",
+    "text": "pas cher",
+    "en": "Cheap (lit. not expensive)",
+    "ru": "Дешёвый",
+    "ipa": "/pa ʃɛʁ/",
+    "soundEn": "pah SHEHR",
+    "soundRu": "па шэ́р",
+    "context": "Так и говорят: {{C'est pas cher|сэ па шэ́р|это недорого}}. Книжное слово — {{bon marché|боⁿ мар-шэ́|дешёвый}} (не изменяется). {{Moins cher|муэⁿ шэ́р|дешевле}}.",
+    "categories": [
+      "adjectives",
+      "shopping"
+    ],
+    "audio": "audio/fr/words/pas-cher.mp3",
+    "verified": false
+  },
+  {
+    "id": "cher",
+    "concept": "expensive",
+    "text": "cher",
+    "en": "Expensive; dear",
+    "ru": "Дорогой",
+    "ipa": "/ʃɛʁ/",
+    "soundEn": "shehr",
+    "soundRu": "шэр",
+    "context": "Ж. р.: {{chère|шэр|дорогая}} — звучит так же. {{C'est trop cher|сэ тро шэ́р|слишком дорого}}. В письмах {{Cher Pierre|шэр пьэ́р|дорогой Пьер}}.",
+    "categories": [
+      "adjectives",
+      "shopping"
+    ],
+    "audio": "audio/fr/words/cher.mp3",
+    "verified": false
+  },
+  {
+    "id": "rapide",
+    "concept": "fast",
+    "text": "rapide",
+    "en": "Fast, quick",
+    "ru": "Быстрый",
+    "ipa": "/ʁa.pid/",
+    "soundEn": "rah-PEED",
+    "soundRu": "ра-пи́д",
+    "context": "Одинаково в м. и ж. р. «Быстро» — {{vite|вит|быстро}}: {{Vite !|вит|быстрее!}}",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/rapide.mp3",
+    "verified": false
+  },
+  {
+    "id": "nt",
+    "concept": "slow",
+    "text": "lent",
+    "en": "Slow",
+    "ru": "Медленный",
+    "ipa": "/lɑ̃/",
+    "soundEn": "lahⁿ",
+    "soundRu": "лаⁿ",
+    "context": "Ж. р.: {{lente|лаⁿт|медленная}}. «Медленно» — {{lentement|лаⁿт-ма́ⁿ|медленно}}: {{Plus lentement, s'il vous plaît|плю лаⁿт-ма́ⁿ, силь ву плэ́|помедленнее, пожалуйста}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/nt.mp3",
+    "verified": false
+  },
+  {
+    "id": "facile",
+    "concept": "easy",
+    "text": "facile",
+    "en": "Easy",
+    "ru": "Лёгкий, простой",
+    "ipa": "/fa.sil/",
+    "soundEn": "fah-SEEL",
+    "soundRu": "фа-си́ль",
+    "context": "Одинаково в м. и ж. р. {{C'est facile|сэ фа-си́ль|это легко}}. Просто, несложно — ещё {{simple|сэⁿпль|простой}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/facile.mp3",
+    "verified": false
+  },
+  {
+    "id": "difficile",
+    "concept": "difficult",
+    "text": "difficile",
+    "en": "Difficult",
+    "ru": "Трудный",
+    "ipa": "/di.fi.sil/",
+    "soundEn": "dee-fee-SEEL",
+    "soundRu": "ди-фи-си́ль",
+    "context": "Одинаково в м. и ж. р. В разговоре и {{dur|дюр|тяжело, трудно}}: {{C'est dur !|сэ дю́р|тяжело!}}",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/difficile.mp3",
+    "verified": false
+  },
+  {
+    "id": "vide",
+    "concept": "empty",
+    "text": "vide",
+    "en": "Empty",
+    "ru": "Пустой",
+    "ipa": "/vid/",
+    "soundEn": "veed",
+    "soundRu": "вид",
+    "context": "Одинаково в м. и ж. р. Противоположное — {{plein|плэⁿ|полный}} (ж. р. {{pleine|плэн|полная}}).",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/vide.mp3",
+    "verified": false
+  },
+  {
+    "id": "propre",
+    "concept": "clean",
+    "text": "propre",
+    "en": "Clean",
+    "ru": "Чистый",
+    "ipa": "/pʁɔpʁ/",
+    "soundEn": "propr",
+    "soundRu": "пропр",
+    "context": "Одинаково в м. и ж. р. Перед существительным значит «собственный»: {{ma propre voiture|ма про-прё вуа-тю́р|моя собственная машина}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/propre.mp3",
+    "verified": false
+  },
+  {
+    "id": "sale",
+    "concept": "dirty",
+    "text": "sale",
+    "en": "Dirty",
+    "ru": "Грязный",
+    "ipa": "/sal/",
+    "soundEn": "sahl",
+    "soundRu": "саль",
+    "context": "Одинаково в м. и ж. р. Звучит так же, как {{la salle|ла са́ль|зал}}. Перед существительным — «противный»: {{un sale temps|эⁿ саль та́ⁿ|мерзкая погода}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/sale.mp3",
+    "verified": false
+  },
+  {
+    "id": "long",
+    "concept": "long",
+    "text": "long",
+    "en": "Long",
+    "ru": "Длинный",
+    "ipa": "/lɔ̃/",
+    "soundEn": "lohⁿ",
+    "soundRu": "лоⁿ",
+    "context": "Ж. р.: {{longue|лоⁿг|длинная}}. «Долго» — {{longtemps|лоⁿ-та́ⁿ|долго}}.",
+    "categories": [
+      "adjectives",
+      "clothes"
+    ],
+    "audio": "audio/fr/words/long.mp3",
+    "verified": false
+  },
+  {
+    "id": "court",
+    "concept": "short",
+    "text": "court",
+    "en": "Short (length)",
+    "ru": "Короткий",
+    "ipa": "/kuʁ/",
+    "soundEn": "koor",
+    "soundRu": "кур",
+    "context": "Ж. р.: {{courte|курт|короткая}}. О человеке «низкий» — {{petit|пё-ти́|маленький, невысокий}}.",
+    "categories": [
+      "adjectives",
+      "clothes"
+    ],
+    "audio": "audio/fr/words/court.mp3",
+    "verified": false
+  },
+  {
+    "id": "haut",
+    "concept": "tall",
+    "text": "haut",
+    "en": "High, tall (building)",
+    "ru": "Высокий",
+    "ipa": "/o/",
+    "soundEn": "oh",
+    "soundRu": "о",
+    "context": "Ж. р.: {{haute|от|высокая}}. Буква {{h|аш}} не читается, но связки нет: {{le haut|лё о́|верх}}. О человеке — {{grand|граⁿ|высокий}}. {{En haut|аⁿ о́|наверху}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/haut.mp3",
+    "verified": false
+  },
+  {
+    "id": "bas",
+    "concept": "short-height-low",
+    "text": "bas",
+    "en": "Low",
+    "ru": "Низкий",
+    "ipa": "/ba/",
+    "soundEn": "bah",
+    "soundRu": "ба",
+    "context": "Ж. р.: {{basse|бас|низкая}}. {{En bas|аⁿ ба́|внизу}}. О человеке «невысокий» — {{petit|пё-ти́|маленький}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/bas.mp3",
+    "verified": false
+  },
+  {
+    "id": "lourd",
+    "concept": "heavy",
+    "text": "lourd",
+    "en": "Heavy",
+    "ru": "Тяжёлый",
+    "ipa": "/luʁ/",
+    "soundEn": "loor",
+    "soundRu": "лур",
+    "context": "Ж. р.: {{lourde|лурд|тяжёлая}}. Противоположное — {{léger|лэ-жэ́|лёгкий}} (ж. р. {{légère|лэ-жэ́р|лёгкая}}). {{Il fait lourd|иль фэ лу́р|душно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/lourd.mp3",
+    "verified": false
+  },
+  {
+    "id": "correct",
+    "concept": "right",
+    "text": "correct",
+    "en": "Right, correct",
+    "ru": "Правильный, верный",
+    "ipa": "/kɔ.ʁɛkt/",
+    "soundEn": "koh-REKT",
+    "soundRu": "ко-рэ́кт",
+    "context": "Ж. р.: {{correcte|ко-рэ́кт|правильная}} — звучит так же. В разговоре: {{C'est ça|сэ са́|верно, так и есть}}, {{C'est juste|сэ жю́ст|правильно}}. «Вы правы» — {{Vous avez raison|ву-за-вэ рэ-зо́ⁿ|вы правы}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/correct.mp3",
+    "verified": false
+  },
+  {
+    "id": "faux",
+    "concept": "wrong",
+    "text": "faux",
+    "en": "Wrong, false",
+    "ru": "Неправильный, ложный",
+    "ipa": "/fo/",
+    "soundEn": "foh",
+    "soundRu": "фо",
+    "context": "Ж. р.: {{fausse|фос|неправильная, фальшивая}}. {{C'est faux|сэ фо́|это неправда, неверно}}. «Вы ошибаетесь» — {{Vous avez tort|ву-за-вэ то́р|вы неправы}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/faux.mp3",
+    "verified": false
+  },
+  {
+    "id": "delicieux",
+    "concept": "tasty",
+    "text": "délicieux",
+    "en": "Delicious, tasty",
+    "ru": "Вкусный",
+    "ipa": "/de.li.sjø/",
+    "soundEn": "day-lee-SYUH",
+    "soundRu": "дэ-ли-сьё́",
+    "context": "Ж. р.: {{délicieuse|дэ-ли-сьё́з|вкусная}}. Проще всего: {{C'est bon !|сэ бо́ⁿ|вкусно!}} Очень вкусно — {{C'est très bon|сэ трэ бо́ⁿ|очень вкусно}}.",
+    "categories": [
+      "adjectives",
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/delicieux.mp3",
+    "verified": false
+  },
+  {
+    "id": "beau",
+    "concept": "beautiful",
+    "text": "beau",
+    "en": "Beautiful, handsome",
+    "ru": "Красивый",
+    "ipa": "/bo/",
+    "soundEn": "boh",
+    "soundRu": "бо",
+    "context": "Ж. р.: {{belle|бэль|красивая}}; м. р. перед гласной — {{bel|бэль|красивый}}: {{un bel homme|эⁿ бэ-ло́м|красивый мужчина}}. Милый, симпатичный — {{joli|жо-ли́|хорошенький}}. {{Il fait beau|иль фэ бо́|хорошая погода}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/beau.mp3",
+    "verified": false
+  },
+  {
+    "id": "interessant",
+    "concept": "interesting",
+    "text": "intéressant",
+    "en": "Interesting",
+    "ru": "Интересный",
+    "ipa": "/ɛ̃.te.ʁɛ.sɑ̃/",
+    "soundEn": "aⁿ-tay-reh-SAHⁿ",
+    "soundRu": "эⁿ-тэ-рэ-са́ⁿ",
+    "context": "Ж. р.: {{intéressante|эⁿ-тэ-рэ-са́ⁿт|интересная}}. О цене — «выгодный»: {{un prix intéressant|эⁿ при эⁿ-тэ-рэ-са́ⁿ|хорошая цена}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/interessant.mp3",
+    "verified": false
+  },
+  {
+    "id": "ennuyeux",
+    "concept": "boring",
+    "text": "ennuyeux",
+    "en": "Boring",
+    "ru": "Скучный",
+    "ipa": "/ɑ̃.nɥi.jø/",
+    "soundEn": "ahⁿ-nwee-YUH",
+    "soundRu": "аⁿ-нюи-йё́",
+    "context": "Ж. р.: {{ennuyeuse|аⁿ-нюи-йё́з|скучная}}. В разговоре — {{C'est nul|сэ ню́ль|отстой, ерунда}}. «Мне скучно» — {{Je m'ennuie|жё маⁿ-нюи́|мне скучно}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/ennuyeux.mp3",
+    "verified": false
+  },
+  {
+    "id": "fatigue",
+    "concept": "tired",
+    "text": "fatigué",
+    "en": "Tired",
+    "ru": "Усталый",
+    "ipa": "/fa.ti.ɡe/",
+    "soundEn": "fah-tee-GAY",
+    "soundRu": "фа-ти-гэ́",
+    "context": "Ж. р.: {{fatiguée|фа-ти-гэ́|усталая}} — звучит так же. {{Je suis fatigué|жё сюи фа-ти-гэ́|я устал}}.",
+    "categories": [
+      "adjectives",
+      "feelings"
+    ],
+    "audio": "audio/fr/words/fatigue.mp3",
+    "verified": false
+  },
+  {
+    "id": "pret",
+    "concept": "ready",
+    "text": "prêt",
+    "en": "Ready",
+    "ru": "Готов",
+    "ipa": "/pʁɛ/",
+    "soundEn": "preh",
+    "soundRu": "прэ",
+    "context": "Ж. р.: {{prête|прэт|готова}}. {{Je suis prêt|жё сюи прэ́|я готов}}, {{C'est prêt|сэ прэ́|готово}}. Не путать с {{près|прэ|близко}} — звучит так же.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/pret.mp3",
+    "verified": false
+  },
+  {
+    "id": "important",
+    "concept": "important",
+    "text": "important",
+    "en": "Important",
+    "ru": "Важный",
+    "ipa": "/ɛ̃.pɔʁ.tɑ̃/",
+    "soundEn": "aⁿ-por-TAHⁿ",
+    "soundRu": "эⁿ-пор-та́ⁿ",
+    "context": "Ж. р.: {{importante|эⁿ-пор-та́ⁿт|важная}}. {{C'est important|сэ-тэⁿ-пор-та́ⁿ|это важно}} — со связкой «т».",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/important.mp3",
+    "verified": false
+  },
+  {
+    "id": "possible",
+    "concept": "possible",
+    "text": "possible",
+    "en": "Possible",
+    "ru": "Возможный",
+    "ipa": "/pɔ.sibl/",
+    "soundEn": "poh-SEEBL",
+    "soundRu": "по-си́бль",
+    "context": "Одинаково в м. и ж. р. {{C'est possible ?|сэ по-си́бль|можно? это возможно?}} — так часто вежливо просят. {{Si possible|си по-си́бль|по возможности}}.",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/possible.mp3",
+    "verified": false
+  },
+  {
+    "id": "impossible",
+    "concept": "impossible",
+    "text": "impossible",
+    "en": "Impossible",
+    "ru": "Невозможный",
+    "ipa": "/ɛ̃.pɔ.sibl/",
+    "soundEn": "aⁿ-poh-SEEBL",
+    "soundRu": "эⁿ-по-си́бль",
+    "context": "Одинаково в м. и ж. р. {{C'est impossible|сэ-тэⁿ-по-си́бль|это невозможно}} — со связкой «т».",
+    "categories": [
+      "adjectives"
+    ],
+    "audio": "audio/fr/words/impossible.mp3",
+    "verified": false
+  },
+  {
+    "id": "piquant",
+    "concept": "spicy",
+    "text": "piquant",
+    "en": "Spicy (hot)",
+    "ru": "Острый (о еде)",
+    "ipa": "/pi.kɑ̃/",
+    "soundEn": "pee-KAHⁿ",
+    "soundRu": "пи-ка́ⁿ",
+    "context": "Ж. р.: {{piquante|пи-ка́ⁿт|острая}}. {{Ça pique ?|са пи́к|это острое?}} Французская кухня почти не острая; {{épicé|э-пи-сэ́|пряный, со специями}} — не всегда «жгучий».",
+    "categories": [
+      "adjectives",
+      "restaurant"
+    ],
+    "audio": "audio/fr/words/piquant.mp3",
+    "verified": false
+  },
+  {
+    "id": "sucre-sweet",
+    "concept": "sweet",
+    "text": "sucré",
+    "en": "Sweet",
+    "ru": "Сладкий",
+    "ipa": "/sy.kʁe/",
+    "soundEn": "sü-KRAY",
+    "soundRu": "сю-крэ́",
+    "context": "Ж. р.: {{sucrée|сю-крэ́|сладкая}} — звучит так же. Солёный — {{salé|са-лэ́|солёный}}. О человеке «милый» — {{doux|ду|мягкий, нежный}}.",
+    "categories": [
+      "adjectives",
+      "food-basics"
+    ],
+    "audio": "audio/fr/words/sucre-sweet.mp3",
+    "verified": false
+  }
+]
