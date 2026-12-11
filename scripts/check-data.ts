@@ -74,6 +74,51 @@ function diagramParts(lang: string, deck: string): Set<string> | null {
   return diagramCache.get(key)!;
 }
 
+// ---------- Verbs: the 📖 Forms panel (plan §16) ----------
+interface Conjugation {
+  persons?: { id: string; en?: string; ru?: string }[];
+  pronouns?: Record<string, Record<string, { text?: string; soundRu?: string }>>;
+  tenses?: { id: string; name?: string; ru?: string; more?: boolean }[];
+  tags?: Record<string, { name?: string; ru?: string }>;
+}
+
+function checkConjugationConfig(lang: string, conj: Conjugation | undefined): void {
+  if (!conj) return;
+  const at = `${lang}/config.json conjugation`;
+  const persons = (conj.persons ?? []).map((p) => p.id);
+  if (!persons.length) warn(at, 'needs "persons"');
+  for (const p of conj.persons ?? []) if (!p.en || !p.ru) warn(at, `person "${p.id}" needs "en" and "ru"`);
+  if (!conj.pronouns?.default) warn(at, 'needs a "default" pronoun set');
+  for (const [set, list] of Object.entries(conj.pronouns ?? {}))
+    for (const p of persons) if (!list[p]?.text || !list[p]?.soundRu) warn(at, `pronoun set "${set}" needs "${p}" with "text" and "soundRu"`);
+  if (!conj.tenses?.length) warn(at, 'needs "tenses"');
+  for (const t of conj.tenses ?? []) if (!t.id || !t.name || !t.ru) warn(at, 'every tense needs "id", "name" and "ru"');
+}
+
+function checkVerb(at: string, lang: string, c: Record<string, unknown>, conj: Conjugation | undefined): void {
+  if (c.type !== 'verb') return void warn(at, '"tenses" belong on verb cards: add "type": "verb"');
+  if (!conj) return void warn(at, 'is a verb, but the config has no "conjugation"');
+  const noun = c.noun as Record<string, unknown> | undefined;
+  if (noun && (!noun.text || !noun.soundRu || !noun.en || !noun.ru)) warn(at, 'noun needs "text", "soundRu", "en" and "ru"');
+  if (c.verbTag !== undefined && !conj.tags?.[String(c.verbTag)]) warn(at, `unknown verbTag "${c.verbTag}"`);
+  const tenses = c.tenses as Record<string, { forms?: Record<string, Record<string, unknown>>; pronouns?: string; note?: string }> | undefined;
+  if (!tenses || !Object.keys(tenses).length) return void warn(at, 'a verb needs "tenses"');
+  const known = new Set((conj.tenses ?? []).map((t) => t.id));
+  const persons = (conj.persons ?? []).map((p) => p.id);
+  for (const [id, t] of Object.entries(tenses)) {
+    const where = `${at} ${id}`;
+    if (!known.has(id)) warn(where, `unknown tense: add "${id}" to the config's conjugation tenses`);
+    if (t.pronouns !== undefined && !conj.pronouns?.[t.pronouns]) warn(where, `unknown pronoun set "${t.pronouns}"`);
+    checkNote(where, lang, t.note, 'note');
+    for (const p of Object.keys(t.forms ?? {})) if (!persons.includes(p)) warn(where, `unknown person "${p}"`);
+    for (const p of persons) {
+      const f = t.forms?.[p];
+      if (!f) warn(where, `no form for "${p}"`);
+      else for (const k of ['text', 'soundEn', 'soundRu', 'en', 'ru']) if (!f[k]) warn(where, `${p}: missing "${k}"`);
+    }
+  }
+}
+
 let total = 0;
 let unverified = 0;
 /** 🔗 Sister languages: group → concept → language → where the card is. */
@@ -83,7 +128,9 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
   const config = JSON.parse(readFileSync(join(ROOT, lang, 'config.json'), 'utf8')) as {
     code: string; cardKind: string; sections: Section[]; variants?: { code: string }[];
     voices?: Record<string, unknown>; regionVoices?: Record<string, unknown>; sisters?: string;
+    conjugation?: Conjugation;
   };
+  checkConjugationConfig(lang, config.conjugation);
   if (config.code !== lang) warn(`${lang}/config.json`, `code "${config.code}" doesn't match the folder name`);
   const variantCodes = new Set((config.variants ?? []).map((v) => v.code));
   // English regions: the accents in "voices" plus the extra voices in "regionVoices".
@@ -166,6 +213,7 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
           }
           for (const e of ('letter' in c ? (c.examples as Record<string, unknown>[] | undefined) ?? [] : []))
             if (!e.soundRu) warn(at, `example "${e.text}" needs "soundRu" (how to read it)`);
+          if (c.type !== undefined || c.tenses !== undefined) checkVerb(at, lang, c, config.conjugation);
           const ex = c.example as Record<string, unknown> | undefined;
           if (ex && typeof ex === 'object' && !ex.soundRu) warn(at, 'example needs "soundRu" (how to read it)');
         }

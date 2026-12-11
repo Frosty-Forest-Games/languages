@@ -8,6 +8,8 @@ import { audioButton, play } from './audio';
 import { audioSource, audioUrl, configs, sistersOf } from '../data';
 import { flag } from './icons';
 import { diagramView } from '../diagrams';
+import { isVerb } from '../verbs';
+import { verbHero } from './verbs';
 import { buzz, h, sheet, toast, type Child } from './dom';
 
 export interface CardCtx {
@@ -252,6 +254,7 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
       h('div', { class: 'headword' }, target(card, w.text, 'target big'), genderBadge(w.gender)),
       pron(w.ipa, w.soundEn, w.soundRu),
       h('div', { class: 'meaning' }, h('div', { class: 'en' }, w.en), h('div', { class: 'ru', lang: 'ru' }, w.ru)),
+      isVerb(card) && verbHero(card, ctx.config.conjugation, rich),
       wordAudioFor(card, v, ctx).standard && audioNote(ctx)),
     sisterRow(card),
     rich(w.notes, card.lang, 'note center'),

@@ -20,9 +20,40 @@
         { "id": "directions", "name": "Directions", "icon": "🧭" },
         { "id": "little-words", "name": "Question words and little words", "icon": "❓" },
         { "id": "needs", "name": "Essential verbs and needs", "icon": "🙋" }
-      ] } },
+      ] },
+      "categories": [
+        { "id": "verbs", "name": "Verbs", "icon": "🏃", "subdecks": [
+          { "id": "verbs-how", "name": "How Georgian verbs work", "icon": "📘" }
+        ] }
+      ] },
     { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
       "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] } }
   ],
+  "conjugation": {
+    "persons": [
+      { "id": "1sg", "en": "I", "ru": "я" }, { "id": "2sg", "en": "you", "ru": "ты" }, { "id": "3sg", "en": "he, she", "ru": "он, она" },
+      { "id": "1pl", "en": "we", "ru": "мы" }, { "id": "2pl", "en": "you (all)", "ru": "вы" }, { "id": "3pl", "en": "they", "ru": "они" }
+    ],
+    "pronouns": {
+      "default": { "1sg": { "text": "მე", "soundRu": "мэ" }, "2sg": { "text": "შენ", "soundRu": "шэн" }, "3sg": { "text": "ის", "soundRu": "ис" }, "1pl": { "text": "ჩვენ", "soundRu": "чвэн" }, "2pl": { "text": "თქვენ", "soundRu": "тквэн" }, "3pl": { "text": "ისინი", "soundRu": "и́-си-ни" } },
+      "dat": { "1sg": { "text": "მე", "soundRu": "мэ" }, "2sg": { "text": "შენ", "soundRu": "шэн" }, "3sg": { "text": "მას", "soundRu": "мас" }, "1pl": { "text": "ჩვენ", "soundRu": "чвэн" }, "2pl": { "text": "თქვენ", "soundRu": "тквэн" }, "3pl": { "text": "მათ", "soundRu": "мат" } },
+      "erg": { "1sg": { "text": "მე", "soundRu": "мэ" }, "2sg": { "text": "შენ", "soundRu": "шэн" }, "3sg": { "text": "მან", "soundRu": "ман" }, "1pl": { "text": "ჩვენ", "soundRu": "чвэн" }, "2pl": { "text": "თქვენ", "soundRu": "тквэн" }, "3pl": { "text": "მათ", "soundRu": "мат" } }
+    },
+    "tenses": [
+      { "id": "present", "name": "Present", "ru": "Настоящее" },
+      { "id": "future", "name": "Future", "ru": "Будущее" },
+      { "id": "past", "name": "Past", "ru": "Прошедшее" },
+      { "id": "imperfect", "name": "Imperfect", "ru": "Имперфект (делал, бывало)", "more": true },
+      { "id": "perfect", "name": "Perfect", "ru": "Перфект (оказывается, сделал)", "more": true },
+      { "id": "conditional", "name": "Conditional", "ru": "Условное (сделал бы)", "more": true },
+      { "id": "optative", "name": "Optative", "ru": "Желательное (чтобы сделал)", "more": true },
+      { "id": "imperative", "name": "Imperative", "ru": "Повелительное (сделай!)", "more": true }
+    ],
+    "tags": {
+      "regular": { "name": "regular", "ru": "Обычный глагол: формы строятся по правилам." },
+      "irregular": { "name": "irregular", "ru": "Неправильный глагол: основа меняется, формы надо запомнить." },
+      "upside-down": { "name": "upside-down", "ru": "«Перевёрнутый» глагол: буквально «мне хочется», «у меня есть»." }
+    }
+  },
   "voices": { "default": { "female": "ka-GE-EkaNeural", "male": "ka-GE-GiorgiNeural" } }
 }

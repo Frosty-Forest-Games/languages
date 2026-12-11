@@ -102,6 +102,50 @@ export interface LangConfig {
    * on cards that share a `concept`.
    */
   sisters?: string;
+  /** Verb tables (the 📖 Forms panel): persons, pronouns and tense names. Only languages with verb cards. */
+  conjugation?: ConjugationConfig;
+}
+
+// ---------- Verbs: the 📖 Forms panel (docs/00-APP-PLAN.md §16) ----------
+
+/** A word in a table label, with how to read it. */
+export interface ReadWord {
+  text: string;
+  soundRu: string;
+}
+
+export interface ConjugationConfig {
+  /** The table rows, in order: an id ("1sg") and its English and Russian label ("I" / "я"). */
+  persons: { id: string; en: string; ru: string }[];
+  /**
+   * Pronoun sets, person id → pronoun. "default" is used unless a tense names another set
+   * (Georgian "dat" for upside-down verbs: მას; "erg" for the past of most verbs: მან).
+   */
+  pronouns: Record<string, Record<string, ReadWord>>;
+  /**
+   * Every tense the language can show, in order. The ones without `more` are the tabs; the ones
+   * with `more` sit under "More tenses ▾". A tense appears only on verbs that have its forms.
+   */
+  tenses: { id: string; name: string; ru: string; more?: boolean }[];
+  /** The small tag on a verb card ("regular", "upside-down"…): its label and a Russian explanation. */
+  tags?: Record<string, { name: string; ru: string }>;
+}
+
+/** One cell of a verb table: "ვწერ · I write · я пишу". */
+export interface VerbForm {
+  text: string;
+  soundEn: string;
+  soundRu: string;
+  ipa?: string;
+  en: string;
+  ru: string;
+}
+
+/** One tense of a verb: a form per person, an optional pronoun set, and one Russian line about the pattern. */
+export interface VerbTense {
+  forms: Record<string, VerbForm>;
+  pronouns?: string;
+  note?: string;
 }
 
 // ---------- Cards (data/<lang>/<section>/*.json, each file is an array of cards) ----------
@@ -153,6 +197,14 @@ interface CardCommon {
 }
 
 export interface RawWordCard extends CardCommon, Partial<WordFields> {
+  /** "verb": the card shows the verbal noun, a tag and the 📖 Forms button. */
+  type?: 'verb';
+  /** Verbs: the dictionary form (Georgian has no infinitive: the verbal noun წერა "writing"). */
+  noun?: ReadWord & { soundEn?: string; en: string; ru: string };
+  /** Verbs: a key of the config's conjugation.tags ("regular", "irregular", "upside-down"). */
+  verbTag?: string;
+  /** Verbs: tense id (from the config) → its forms. Audio for a form: audio/<lang>/verbs/<card id>/<tense>-<person>.mp3 */
+  tenses?: Record<string, VerbTense>;
   learnFirst?: { deck: string; order: number };
   audio?: AudioRef;
   /** Spanish: per-variant fields. Missing fields fall back to the shared ones above. */

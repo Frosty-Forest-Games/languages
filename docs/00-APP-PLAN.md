@@ -468,6 +468,10 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   `11-danish.md` (Decisions made while building).
 - [x] **🔗 Sister languages (§13)** for Swedish, Norwegian and Danish: 252 shared concepts, the 🔗 row
   with audio on word and phrase cards, check-data rules, a checklist step (§15 step 8).
+- [x] **🇬🇪 Bigger Georgian, Session 1 (Dec 2026):** the verb system (§16: verb cards, the 📖 Forms
+  panel), 22 verb cards (8 converted, 14 new) and the 📘 "How Georgian verbs work" deck (7 rule cards).
+  The plan for the next sessions is `TASK-georgian-expansion.md`. New languages are paused until the
+  owner says so.
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
@@ -720,4 +724,37 @@ all nine languages in Dec 2026.
 8. Languages with sister languages (§13): a linked number card shows 🔗 with every sister language,
    and the row goes when the sisters are switched off in My languages. Link the new language's
    cards with `concept` (check-data warns about a concept no sister has).
+
+---
+
+## 16. Verbs and the 📖 Forms panel (Dec 2026, built for Georgian)
+
+Shared code (`src/verbs.ts`, `src/ui/verbs.ts`), driven by data, so any language can use it for its
+own conjugation tables.
+
+- **A verb card** is a word card with `"type": "verb"`. Its `text` is the "I" form of the present
+  (Georgian ვაკეთებ), shown big as usual, with `en` / `ru` ("I do / я делаю"). Under it, small: the
+  dictionary form in `noun` (`text`, `soundRu`, `soundEn`, `en`, `ru`; Georgian has no infinitive,
+  so this is the verbal noun კეთება), a tag (`verbTag`) and the **📖 Forms** button. Star, Pack,
+  Archive, audio, Test and Quiz treat it like any word card.
+- **`tenses`** on the card: tense id → `{ "forms": { "1sg": {…}, … "3pl": {…} }, "note": "…",
+  "pronouns": "erg" }`. Each form has `text`, `soundEn`, `soundRu`, `en`, `ru` (and may have `ipa`).
+  `note` is one Russian line under the table (a note: foreign words as `{{word|reading|meaning}}`).
+  `pronouns` names a pronoun set from the config when the tense needs other pronouns (Georgian: მას
+  for upside-down verbs, მან in the past). (The task file suggested `forms` / `formsNote`, but `forms`
+  was already the Swedish noun forms, so the verb data is `tenses`.)
+- **The config's `conjugation`:** `persons` (row ids with English and Russian labels), `pronouns`
+  (sets, `default` required), `tenses` (id, English `name`, Russian `ru`; `"more": true` puts a tense
+  under "More tenses ▾") and `tags` (the verb tags with their name). A new tense needs only data: add
+  it to the config and to the cards. More tenses the card doesn't have yet are listed as "coming later".
+- **The 📖 Forms panel** is a bottom sheet: tabs for the main tenses, a row per person (pronoun with its
+  reading, the form, its readings and meaning) and the note. ✕, a tap outside, Escape or a swipe down
+  closes it (every sheet in the app now closes this way).
+- **Audio for a form** is found by its path, `audio/<lang>/verbs/<card id>/<tense>-<person>.mp3`. A row
+  plays when tapped once its file exists, and shows 🔊 then; until then it has no sound. (The audio
+  script will make these files in a later session.)
+- **Rule cards inside a word category** (Georgian 📘 "How Georgian verbs work") use the Reading card
+  format (`title`, `rule`, `examples` with audio) and sit in a sub-deck of the category.
+- `npm run check-data` checks the config's `conjugation` and every verb: known tenses, persons,
+  pronoun sets and tags, all five fields on every form, and the notes.
 

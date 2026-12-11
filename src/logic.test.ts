@@ -20,6 +20,7 @@ import { parseRich, plainRich } from './rich';
 import { cardLines, noteText, reportText, reviewText } from './review';
 import type { Card, WordCard } from './types';
 import { isVisible, mainVariantFor, resolveWord, shownVariantsFor } from './variants';
+import { isVerb, verbFormAudio, verbTables } from './verbs';
 
 const all = () => true;
 
@@ -520,6 +521,58 @@ describe('number practice ranges', () => {
       const v = Number(c.en);
       expect(v >= 50 && v <= 99).toBe(true);
     }
+  });
+});
+
+describe('📖 verb forms', () => {
+  it('builds a tab per main tense, a row per person, with the pronoun set the tense asks for', async () => {
+    const ka = await loadLanguage('ka');
+    const conj = configs.ka.conjugation!;
+    const give = ka.byId.get('v-give') as WordCard;
+    expect(isVerb(give)).toBe(true);
+    const t = verbTables(give, conj);
+    expect(t.main.map((x) => x.id)).toEqual(['present', 'future', 'past']);
+    expect(t.more).toEqual([]);
+    expect(t.later).toContain('Imperfect');
+    const past = t.main[2];
+    expect(past.rows.map((r) => r.person)).toEqual(['1sg', '2sg', '3sg', '1pl', '2pl', '3pl']);
+    expect(past.rows[2].pronoun?.text).toBe('მან'); // past of a transitive verb: ergative "he"
+    expect(t.main[0].rows[2].pronoun?.text).toBe('ის');
+    expect((verbTables(ka.byId.get('minda') as WordCard, conj)).main[0].rows[2].pronoun?.text).toBe('მას');
+    expect(past.rows[0].audio).toBe('audio/ka/verbs/v-give/past-1sg.mp3');
+    expect(verbFormAudio(give, 'future', '3pl')).toBe('audio/ka/verbs/v-give/future-3pl.mp3');
+  });
+
+  it('puts a tense marked "more" under More tenses once a verb has it (no code change needed)', async () => {
+    const ka = await loadLanguage('ka');
+    const conj = configs.ka.conjugation!;
+    const give = ka.byId.get('v-give') as WordCard;
+    const withImperfect = { ...give, tenses: { ...give.tenses, imperfect: { forms: give.tenses!.present.forms } } } as WordCard;
+    const t = verbTables(withImperfect, conj);
+    expect(t.more.map((x) => x.id)).toEqual(['imperfect']);
+    expect(t.later).not.toContain('Imperfect');
+  });
+
+  it('keeps the converted verbs in Learn First with their ids, and has the 20 verbs of batch 1', async () => {
+    const ka = await loadLanguage('ka');
+    const words = ka.sections.words!;
+    const verbs = words.cards.filter((c) => c.kind === 'word' && isVerb(c));
+    expect(verbs.length).toBe(22);
+    for (const id of ['minda', 'makvs', 'mesmis', 'vitsi', 'vlaparakob', 'gadavikhdi']) expect(isVerb(ka.byId.get(id) as WordCard), id).toBe(true);
+    expect(learnFirstCards(words, all, 'needs').map((c) => c.id)).toContain('minda');
+    const how = getDeck(ka, 'words', 'cat.verbs-how', all)!;
+    expect(how.cards.length).toBeGreaterThanOrEqual(6);
+    expect(how.cards.every((c) => c.kind === 'reading')).toBe(true);
+    expect(getMenu(ka, 'words', 'cat.verbs', all)!.items.map((i) => i.key)).toEqual(['cat.verbs', 'cat.verbs-how']);
+  });
+
+  it('quizzes verb cards like other words', async () => {
+    const ka = await loadLanguage('ka');
+    const deck = getDeck(ka, 'words', 'cat.verbs', all)!;
+    const env: QuizEnv = { pool: deck.cards, wider: ka.sections.words!.cards, enabled: () => true, variants: null, variantInfo: {}, audio: () => undefined, rng: seededRandom(7) };
+    const round = makeRound(deck.cards, env, 40);
+    expect(round.length).toBeGreaterThan(20);
+    for (const q of round) expect(new Set(q.options.map((o) => o.label)).size).toBe(q.options.length);
   });
 });
 

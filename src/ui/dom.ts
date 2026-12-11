@@ -67,21 +67,52 @@ export function toast(message: string, action?: { label: string; run: () => void
   toastTimer = window.setTimeout(() => el.remove(), ms);
 }
 
-/** A sheet that slides up from the bottom. Returns a function that closes it. */
-export function sheet(title: string, body: Node, onClose?: () => void): () => void {
+/**
+ * A sheet that slides up from the bottom. ✕, a tap outside, Escape or a swipe down closes it.
+ * Returns a function that closes it.
+ */
+export function sheet(title: string, body: Node, onClose?: () => void, cls = ''): () => void {
+  let closed = false;
   const close = () => {
+    if (closed) return;
+    closed = true;
     backdrop.remove();
+    document.removeEventListener('keydown', onKey);
     onClose?.();
   };
-  const backdrop = h(
-    'div',
-    { class: 'sheet-backdrop', onclick: (e: Event) => e.target === backdrop && close() },
-    h('div', { class: 'sheet', role: 'dialog', 'aria-label': title },
-      h('div', { class: 'sheet-grabber', 'aria-hidden': 'true' }),
-      h('div', { class: 'sheet-head' }, h('h2', null, title), h('button', { class: 'icon-btn', 'aria-label': 'Close', onclick: close }, icon('close', 22))),
-      body,
-    ),
+  const onKey = (e: KeyboardEvent) => e.key === 'Escape' && close();
+  const panel = h('div', { class: `sheet ${cls}`.trim(), role: 'dialog', 'aria-label': title },
+    h('div', { class: 'sheet-grabber', 'aria-hidden': 'true' }),
+    h('div', { class: 'sheet-head' }, h('h2', null, title), h('button', { class: 'icon-btn', 'aria-label': 'Close', onclick: close }, icon('close', 22))),
+    body,
   );
+  const backdrop = h('div', { class: 'sheet-backdrop', onclick: (e: Event) => e.target === backdrop && close() }, panel);
+  swipeDownToClose(panel, close);
+  document.addEventListener('keydown', onKey);
   document.body.appendChild(backdrop);
   return close;
+}
+
+/** Drag the sheet down from its top (when it isn't scrolled) to close it. */
+function swipeDownToClose(panel: HTMLElement, close: () => void): void {
+  let y0: number | null = null;
+  let dy = 0;
+  panel.addEventListener('touchstart', (e) => {
+    y0 = panel.scrollTop <= 0 ? e.touches[0].clientY : null;
+    dy = 0;
+  }, { passive: true });
+  panel.addEventListener('touchmove', (e) => {
+    if (y0 === null) return;
+    dy = e.touches[0].clientY - y0;
+    if (dy < 0) { y0 = null; panel.style.transform = ''; return; }
+    panel.style.transition = 'none';
+    panel.style.transform = `translateY(${dy}px)`;
+  }, { passive: true });
+  panel.addEventListener('touchend', () => {
+    if (y0 === null) return;
+    y0 = null;
+    panel.style.transition = 'transform 160ms ease-out';
+    if (dy > 90) close();
+    else panel.style.transform = '';
+  });
 }

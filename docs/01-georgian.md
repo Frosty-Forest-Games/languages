@@ -147,7 +147,7 @@ with example words and audio. These use the Reading card format (master plan §4
 3. **Directions:** left, right, straight ahead, back, up, down, here, there, near, far
 4. **Question words and little words:** what, where, when, how much, who, why, this, that, I, you, and, but, not
 5. **Essential verbs and needs:** want, have, need, give, understand, speak, pay, can, plus
-   water, money, card, cash, the bill
+   water, money, card, cash, the bill. The verbs here are full verb cards (📖 Forms), also in 🏃 Verbs.
 
 ### Numbers
 Georgian counts in **twenties** (vigesimal):
@@ -168,8 +168,41 @@ Georgian counts in **twenties** (vigesimal):
 
 ### Grammar notes for `context`
 - No grammatical gender, no articles.
-- Verbs are complex. Give the most useful form (for example "I want" მინდა) and explain in context.
+- Verbs are complex: see "🏃 Verbs" below. Phrase-like forms (Help me დამეხმარეთ, Give me
+  მომეცით, Wait მოიცადეთ, May I? შეიძლება) stay ordinary word cards and are explained in context.
 - Cases show up as word endings (for example -ში "in", -ზე "on"). Mention these when they are useful.
+
+### 🏃 Verbs (Session 1 of `TASK-georgian-expansion.md`, Dec 2026)
+The shared verb system is described in the plan, §16. Georgian specifics:
+- **Big on the card:** the "I" form of the present (ვაკეთებ). **Small under it:** the verbal noun
+  (კეთება "to do"), because Georgian has no infinitive. **Tag:** `regular`, `irregular` or
+  `upside-down` (indirect verbs: მინდა "I want" = "to me it is wanted"). Present them as a normal
+  "I want", with a note.
+- **📖 Forms:** Present, Future, Past (the aorist), 6 persons: მე / შენ / ის / ჩვენ / თქვენ / ისინი.
+  The pronoun row follows the case the verb takes: upside-down verbs use მას / მათ ("dat"); the past
+  of transitive and most "-ობ" verbs uses მან / მათ ("erg"); ვიცი "I know" uses მან also in the present.
+  "More tenses" (imperfect, perfect, conditional, optative, imperative) are named in the config and
+  come later. The past of "have" (მქონდა, მყავდა) and of "want" (მინდოდა) is the imperfect form,
+  which is what people say for "had / wanted"; the doubts say so.
+- **Ids:** the 8 old verb cards kept their ids (minda, mchirdeba, makvs, mesmis, vitsi,
+  vlaparakob, shemidzlia, gadavikhdi). `gadavikhdi` now shows the present ვიხდი "I pay"; the future
+  გადავიხდი "I'll pay" is in its table and its context. New verbs have ids `v-<english>`
+  (`v-be`, `v-have-person`, …), in `data/ka/words/verbs.json`.
+- **Batch 1 (20 verbs, done):** be ვარ, have a thing მაქვს, have a person / animal მყავს, want მინდა,
+  go მივდივარ, come მოვდივარ, do ვაკეთებ, give ვაძლევ, take ვიღებ, eat ვჭამ, drink ვსვამ, see
+  ვხედავ, say ვამბობ, know ვიცი, understand მესმის, speak ვლაპარაკობ, buy ვყიდულობ, pay ვიხდი, live
+  ვცხოვრობ, work ვმუშაობ. Plus the 2 older ones: need მჭირდება, can შემიძლია. "Understand" takes
+  its future and past from გაგება (გავიგებ, გავიგე); "go" takes them from წა- (წავალ, წავედი).
+  Give: the forms are "give to him / her" (with ს); "give me" is the separate card მომეცით.
+- **📘 How Georgian verbs work** (`verbs-how`, a sub-deck of Verbs, 7 rule cards in Reading-card
+  format, in `data/ka/words/verbs-how.json`): the verbal noun · person markers ვ- / -თ · future
+  prefixes · upside-down verbs · მაქვს vs მყავს · three tenses side by side (with the past subject
+  ending: კაცი წერს → კაცმა დაწერა, mentioned only here) · going and coming (მი- / მო- / წა-).
+- **Audio:** the main form of each verb card and every rule-card example
+  (`audio/ka/grammar/`). The table rows get audio in Session 8.
+- **Readings** of verb forms are made by rule from the letters (the table in §1), stress on the
+  first syllable, so every verb card's `doubt` asks to check the stress and the forms.
+- **Batches 2 and 3** (Sessions 5 and 8): the lists are in `TASK-georgian-expansion.md` §1.
 
 ### 🎭 Culture category
 Supra, tamada, toasts (გაუმარჯოს!), holidays (Giorgoba, Easter, New Year), saints, churches,
