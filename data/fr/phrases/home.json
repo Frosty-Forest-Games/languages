@@ -1,0 +1,810 @@
+[
+  {
+    "id": "il-ny-a-plus-delectricite",
+    "concept": "theres-no-electricity",
+    "text": "Il n'y a plus d'électricité",
+    "en": "There's no electricity",
+    "ru": "Света нет",
+    "ipa": "/il nja ply de.lɛk.tʁi.si.te/",
+    "soundEn": "eel nyah plü day-lek-tree-see-TAY",
+    "soundRu": "иль нья плю дэ-лэк-три-си-тэ́",
+    "context": "Сначала проверьте щиток — {{le disjoncteur|лё дис-жоⁿк-тё́р|автомат, щиток}}: часто его просто выбило.",
+    "breakdown": [
+      {
+        "text": "il n'y a plus",
+        "soundRu": "иль нья плю́",
+        "en": "there is no more",
+        "ru": "больше нет"
+      },
+      {
+        "text": "d'électricité",
+        "soundRu": "дэ-лэк-три-си-тэ́",
+        "en": "electricity",
+        "ru": "электричества"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Il n'y a plus de courant",
+        "soundEn": "eel nyah plü duh koo-RAHⁿ",
+        "soundRu": "иль нья плю дё ку-ра́ⁿ",
+        "ipa": "/il nja ply də ku.ʁɑ̃/",
+        "note": "«нет тока»",
+        "audio": "audio/fr/phrases/il-ny-a-plus-delectricite.also-1.mp3"
+      },
+      {
+        "text": "Les plombs ont sauté",
+        "soundEn": "lay plohⁿ ohⁿ soh-TAY",
+        "soundRu": "лэ плоⁿ оⁿ со-тэ́",
+        "ipa": "/le plɔ̃ ɔ̃ so.te/",
+        "note": "«пробки выбило»",
+        "audio": "audio/fr/phrases/il-ny-a-plus-delectricite.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/il-ny-a-plus-delectricite.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-ny-a-pas-deau-chaude",
+    "concept": "theres-no-hot-water",
+    "text": "Il n'y a pas d'eau chaude",
+    "en": "There's no hot water",
+    "ru": "Нет горячей воды",
+    "ipa": "/il nja pa do ʃod/",
+    "soundEn": "eel nyah pah doh SHOHD",
+    "soundRu": "иль нья па до шо́д",
+    "context": "Горячую воду в квартире обычно греет свой бак — {{le ballon d'eau chaude|лё ба-лоⁿ до шо́д|бойлер}}; если его выключить, вода остынет.",
+    "breakdown": [
+      {
+        "text": "il n'y a pas",
+        "soundRu": "иль нья па́",
+        "en": "there isn't",
+        "ru": "нет"
+      },
+      {
+        "text": "d'eau chaude",
+        "soundRu": "до шо́д",
+        "en": "hot water",
+        "ru": "горячей воды"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/il-ny-a-pas-deau-chaude.mp3",
+    "verified": false
+  },
+  {
+    "id": "robinet-fuit",
+    "concept": "the-tap-is-leaking",
+    "text": "Le robinet fuit",
+    "en": "The tap is leaking",
+    "ru": "Кран течёт",
+    "ipa": "/lə ʁɔ.bi.nɛ fɥi/",
+    "soundEn": "luh roh-bee-neh FWEE",
+    "soundRu": "лё ро-би-нэ фюи́",
+    "breakdown": [
+      {
+        "text": "le robinet",
+        "soundRu": "лё ро-би-нэ́",
+        "en": "the tap",
+        "ru": "кран"
+      },
+      {
+        "text": "fuit",
+        "soundRu": "фюи",
+        "en": "leaks",
+        "ru": "течёт"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Il y a une fuite",
+        "soundEn": "ee-lee-yah ün FWEET",
+        "soundRu": "и-ли-я юн фюи́т",
+        "ipa": "/i.li.ja yn fɥit/",
+        "note": "«есть протечка»",
+        "audio": "audio/fr/phrases/robinet-fuit.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/robinet-fuit.mp3",
+    "verified": false
+  },
+  {
+    "id": "chauffage-ne-marche-pas",
+    "concept": "the-heating-doesnt-work",
+    "text": "Le chauffage ne marche pas",
+    "en": "The heating doesn't work",
+    "ru": "Отопление не работает",
+    "ipa": "/lə ʃo.faʒ nə maʁʃ pa/",
+    "soundEn": "luh shoh-fahzh nuh mahrsh PAH",
+    "soundRu": "лё шо-фаж нё марш па́",
+    "context": "{{marcher|мар-шэ́|ходить; работать}} — и «ходить», и «работать» о технике.",
+    "breakdown": [
+      {
+        "text": "le chauffage",
+        "soundRu": "лё шо-фа́ж",
+        "en": "the heating",
+        "ru": "отопление"
+      },
+      {
+        "text": "ne marche pas",
+        "soundRu": "нё марш па́",
+        "en": "doesn't work",
+        "ru": "не работает"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Le chauffage ne fonctionne pas",
+        "soundEn": "luh shoh-fahzh nuh fohⁿk-syon PAH",
+        "soundRu": "лё шо-фаж нё фоⁿк-сьон па́",
+        "ipa": "/lə ʃo.faʒ nə fɔ̃k.sjɔn pa/",
+        "note": "то же, официальнее",
+        "audio": "audio/fr/phrases/chauffage-ne-marche-pas.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/chauffage-ne-marche-pas.mp3",
+    "verified": false
+  },
+  {
+    "id": "frigo-est-en-panne",
+    "concept": "the-fridge-broke",
+    "text": "Le frigo est en panne",
+    "en": "The fridge is broken",
+    "ru": "Холодильник сломался",
+    "ipa": "/lə fʁi.ɡo ɛ.tɑ̃ pan/",
+    "soundEn": "luh free-goh eh-tahⁿ PAHN",
+    "soundRu": "лё фри-го э-таⁿ па́н",
+    "context": "{{en panne|аⁿ па́н|сломан (о технике)}} говорят о машинах, лифтах, технике. Сломанная вещь — {{cassé|ка-сэ́|разбитый, сломанный}}.",
+    "breakdown": [
+      {
+        "text": "le frigo",
+        "soundRu": "лё фри-го́",
+        "en": "the fridge",
+        "ru": "холодильник"
+      },
+      {
+        "text": "est en panne",
+        "soundRu": "э-таⁿ па́н",
+        "en": "is broken down",
+        "ru": "сломан"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/frigo-est-en-panne.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-besoin-dun-plombier",
+    "concept": "i-need-a-plumber",
+    "text": "J'ai besoin d'un plombier",
+    "en": "I need a plumber",
+    "ru": "Мне нужен сантехник",
+    "ipa": "/ʒe bə.zwɛ̃ dɛ̃ plɔ̃.bje/",
+    "soundEn": "zhay buh-zwaⁿ daⁿ plohⁿ-BYAY",
+    "soundRu": "жэ бё-зуэⁿ дэⁿ плоⁿ-бьэ́",
+    "context": "Осторожно с «аварийными» мастерами из рекламы: сначала просите смету — {{un devis|эⁿ дё-ви́|смета}}. В съёмной квартире сначала звоните хозяину или агентству.",
+    "breakdown": [
+      {
+        "text": "j'ai besoin",
+        "soundRu": "жэ бё-зуэ́ⁿ",
+        "en": "I need",
+        "ru": "мне нужен"
+      },
+      {
+        "text": "d'un plombier",
+        "soundRu": "дэⁿ плоⁿ-бьэ́",
+        "en": "a plumber",
+        "ru": "сантехник"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/jai-besoin-dun-plombier.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-perdu-ma-cle",
+    "concept": "ive-lost-my-key",
+    "text": "J'ai perdu ma clé",
+    "en": "I've lost my key",
+    "ru": "Я потерял ключ",
+    "ipa": "/ʒe pɛʁ.dy ma kle/",
+    "soundEn": "zhay pehr-dü mah KLAY",
+    "soundRu": "жэ пэр-дю ма клэ́",
+    "context": "Слесарь по замкам — {{le serrurier|лё сэ-рю-рьэ́|слесарь по замкам}}: тоже сначала узнайте цену.",
+    "breakdown": [
+      {
+        "text": "j'ai perdu",
+        "soundRu": "жэ пэр-дю́",
+        "en": "I lost",
+        "ru": "я потерял"
+      },
+      {
+        "text": "ma clé",
+        "soundRu": "ма клэ́",
+        "en": "my key",
+        "ru": "мой ключ"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je suis enfermé dehors",
+        "soundEn": "zhuh swee-zahⁿ-fehr-may duh-OR",
+        "soundRu": "жё сюи-заⁿ-фэр-мэ дё-о́р",
+        "ipa": "/ʒə sɥi.zɑ̃.fɛʁ.me də.ɔʁ/",
+        "note": "«захлопнул дверь, не могу войти»",
+        "audio": "audio/fr/phrases/jai-perdu-ma-cle.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/jai-perdu-ma-cle.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-loue-un-appartement",
+    "concept": "im-renting-an-apartment",
+    "text": "Je loue un appartement",
+    "en": "I'm renting an apartment",
+    "ru": "Я снимаю квартиру",
+    "ipa": "/ʒə lu ɛ̃.na.paʁ.tə.mɑ̃/",
+    "soundEn": "zhuh loo aⁿ-nah-pahr-tuh-MAHⁿ",
+    "soundRu": "жё лу эⁿ-на-пар-тё-ма́ⁿ",
+    "context": "{{louer|луэ|снимать; сдавать}} — и «снимать», и «сдавать». Хозяин — {{le propriétaire|лё про-при-йэ-тэ́р|владелец}}.",
+    "breakdown": [
+      {
+        "text": "je loue",
+        "soundRu": "жё лу́",
+        "en": "I rent",
+        "ru": "я снимаю"
+      },
+      {
+        "text": "un appartement",
+        "soundRu": "эⁿ-на-пар-тё-ма́ⁿ",
+        "en": "an apartment",
+        "ru": "квартиру"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Je suis locataire",
+        "soundEn": "zhuh swee loh-kah-TEHR",
+        "soundRu": "жё сюи ло-ка-тэ́р",
+        "ipa": "/ʒə sɥi lɔ.ka.tɛʁ/",
+        "note": "«я квартиросъёмщик»",
+        "audio": "audio/fr/phrases/je-loue-un-appartement.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/je-loue-un-appartement.mp3",
+    "verified": false
+  },
+  {
+    "id": "loyer-est-de-combien",
+    "concept": "how-much-is-the-rent",
+    "text": "Le loyer est de combien ?",
+    "en": "How much is the rent?",
+    "ru": "Сколько стоит аренда?",
+    "ipa": "/lə lwa.je ɛ də kɔ̃.bjɛ̃/",
+    "soundEn": "luh lwah-yay eh duh kohⁿ-BYAⁿ",
+    "soundRu": "лё луа-йэ э дё коⁿ-бьэ́ⁿ",
+    "breakdown": [
+      {
+        "text": "le loyer",
+        "soundRu": "лё луа-йэ́",
+        "en": "the rent",
+        "ru": "квартплата"
+      },
+      {
+        "text": "est de combien",
+        "soundRu": "э дё коⁿ-бьэ́ⁿ",
+        "en": "is how much",
+        "ru": "сколько"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est combien, le loyer ?",
+        "soundEn": "seh kohⁿ-BYAⁿ, luh lwah-YAY",
+        "soundRu": "сэ коⁿ-бьэ́ⁿ, лё луа-йэ́",
+        "ipa": "/sɛ kɔ̃.bjɛ̃ lə lwa.je/",
+        "note": "проще",
+        "audio": "audio/fr/phrases/loyer-est-de-combien.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/loyer-est-de-combien.mp3",
+    "verified": false
+  },
+  {
+    "id": "s-charges-sont-comprises",
+    "concept": "are-utilities-included",
+    "text": "Les charges sont comprises ?",
+    "en": "Are utilities included?",
+    "ru": "Коммуналка включена?",
+    "ipa": "/le ʃaʁʒ sɔ̃ kɔ̃.pʁiz/",
+    "soundEn": "lay shahrzh sohⁿ kohⁿ-PREEZ",
+    "soundRu": "лэ шарж соⁿ коⁿ-при́з",
+    "context": "В объявлениях: {{CC|сэ-сэ́|с коммуналкой}} — «с коммуналкой», {{HC|аш-сэ́|без коммуналки}} — без неё. Электричество обычно оплачивают отдельно.",
+    "breakdown": [
+      {
+        "text": "les charges",
+        "soundRu": "лэ ша́рж",
+        "en": "the service charges",
+        "ru": "коммунальные платежи"
+      },
+      {
+        "text": "sont comprises",
+        "soundRu": "соⁿ коⁿ-при́з",
+        "en": "are included",
+        "ru": "включены"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/s-charges-sont-comprises.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-dois-payer-quand",
+    "concept": "when-do-i-have-to-pay",
+    "text": "Je dois payer quand ?",
+    "en": "When do I have to pay?",
+    "ru": "Когда мне нужно заплатить?",
+    "ipa": "/ʒə dwa pe.je kɑ̃/",
+    "soundEn": "zhuh dwah pay-yay KAHⁿ",
+    "soundRu": "жё дуа пэ-йэ ка́ⁿ",
+    "context": "Аренду обычно платят переводом в начале месяца.",
+    "breakdown": [
+      {
+        "text": "je dois",
+        "soundRu": "жё дуа́",
+        "en": "I must",
+        "ru": "я должен"
+      },
+      {
+        "text": "payer",
+        "soundRu": "пэ-йэ́",
+        "en": "pay",
+        "ru": "заплатить"
+      },
+      {
+        "text": "quand",
+        "soundRu": "каⁿ",
+        "en": "when",
+        "ru": "когда"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Quand est-ce que je dois payer ?",
+        "soundEn": "kahⁿ-tes-kuh zhuh dwah pay-YAY",
+        "soundRu": "каⁿ-тэс-кё жё дуа пэ-йэ́",
+        "ipa": "/kɑ̃.tɛs.kə ʒə dwa pe.je/",
+        "note": "полнее",
+        "audio": "audio/fr/phrases/je-dois-payer-quand.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/je-dois-payer-quand.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-ny-a-pas-de-gaz",
+    "concept": "theres-no-gas",
+    "text": "Il n'y a pas de gaz",
+    "en": "There's no gas",
+    "ru": "Нет газа",
+    "ipa": "/il nja pa də ɡaz/",
+    "soundEn": "eel nyah pah duh GAHZ",
+    "soundRu": "иль нья па дё га́з",
+    "context": "Если пахнет газом — {{Ça sent le gaz|са саⁿ лё га́з|пахнет газом}} — не включайте свет, выйдите и звоните пожарным: {{le 18|лё ди-зюи́т|номер пожарных}} или {{le 112|лё саⁿ-ду́з|единый номер экстренных служб}}.",
+    "breakdown": [
+      {
+        "text": "il n'y a pas",
+        "soundRu": "иль нья па́",
+        "en": "there isn't",
+        "ru": "нет"
+      },
+      {
+        "text": "de gaz",
+        "soundRu": "дё га́з",
+        "en": "gas",
+        "ru": "газа"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/il-ny-a-pas-de-gaz.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-y-a-de-leau-qui-coule-du-plafond",
+    "concept": "water-is-leaking-from-the-ceiling",
+    "text": "Il y a de l'eau qui coule du plafond",
+    "en": "Water is leaking from the ceiling",
+    "ru": "С потолка течёт вода",
+    "ipa": "/i.li.ja də lo ki kul dy pla.fɔ̃/",
+    "soundEn": "ee-lee-yah duh loh kee kool dü plah-FOHⁿ",
+    "soundRu": "и-ли-я дё ло ки куль дю пла-фо́ⁿ",
+    "context": "Это {{un dégât des eaux|эⁿ дэ-га дэ-зо́|залив, ущерб от воды}}: идите к соседу сверху и вместе заполните бланк для страховки — {{le constat amiable|лё коⁿс-та-та-мья́бль|совместный акт}}.",
+    "breakdown": [
+      {
+        "text": "il y a",
+        "soundRu": "и-ли-я́",
+        "en": "there is",
+        "ru": "есть"
+      },
+      {
+        "text": "de l'eau",
+        "soundRu": "дё ло́",
+        "en": "water",
+        "ru": "вода"
+      },
+      {
+        "text": "qui coule",
+        "soundRu": "ки ку́ль",
+        "en": "which runs",
+        "ru": "которая течёт"
+      },
+      {
+        "text": "du plafond",
+        "soundRu": "дю пла-фо́ⁿ",
+        "en": "from the ceiling",
+        "ru": "с потолка"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/il-y-a-de-leau-qui-coule-du-plafond.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-pouvez-envoyer-un-electricien",
+    "concept": "please-send-an-electrician",
+    "text": "Vous pouvez envoyer un électricien, s'il vous plaît ?",
+    "en": "Please send an electrician",
+    "ru": "Пришлите электрика, пожалуйста",
+    "ipa": "/vu pu.ve ɑ̃.vwa.je ɛ̃.ne.lɛk.tʁi.sjɛ̃ sil vu plɛ/",
+    "soundEn": "voo poo-vay ahⁿ-vwah-yay aⁿ-nay-lek-tree-SYAⁿ, seel voo PLEH",
+    "soundRu": "ву пу-вэ аⁿ-вуа-йэ эⁿ-нэ-лэк-три-сьэ́ⁿ, силь ву плэ́",
+    "breakdown": [
+      {
+        "text": "vous pouvez",
+        "soundRu": "ву пу-вэ́",
+        "en": "can you",
+        "ru": "вы можете"
+      },
+      {
+        "text": "envoyer",
+        "soundRu": "аⁿ-вуа-йэ́",
+        "en": "send",
+        "ru": "прислать"
+      },
+      {
+        "text": "un électricien",
+        "soundRu": "эⁿ-нэ-лэк-три-сьэ́ⁿ",
+        "en": "an electrician",
+        "ru": "электрика"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/vous-pouvez-envoyer-un-electricien.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-pouvez-passer-quand",
+    "concept": "when-can-you-come",
+    "text": "Vous pouvez passer quand ?",
+    "en": "When can you come?",
+    "ru": "Когда вы можете прийти?",
+    "ipa": "/vu pu.ve pa.se kɑ̃/",
+    "soundEn": "voo poo-vay pah-say KAHⁿ",
+    "soundRu": "ву пу-вэ па-сэ ка́ⁿ",
+    "breakdown": [
+      {
+        "text": "vous pouvez",
+        "soundRu": "ву пу-вэ́",
+        "en": "can you",
+        "ru": "вы можете"
+      },
+      {
+        "text": "passer",
+        "soundRu": "па-сэ́",
+        "en": "come by",
+        "ru": "зайти"
+      },
+      {
+        "text": "quand",
+        "soundRu": "каⁿ",
+        "en": "when",
+        "ru": "когда"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Quand est-ce que vous pouvez venir ?",
+        "soundEn": "kahⁿ-tes-kuh voo poo-vay vuh-NEER",
+        "soundRu": "каⁿ-тэс-кё ву пу-вэ вё-ни́р",
+        "ipa": "/kɑ̃.tɛs.kə vu pu.ve və.niʁ/",
+        "note": "полнее: «когда вы можете прийти?»",
+        "audio": "audio/fr/phrases/vous-pouvez-passer-quand.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/vous-pouvez-passer-quand.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-allez-me-rendre-le-depot-de-garantie",
+    "concept": "will-you-give-back-the-deposit",
+    "text": "Vous allez me rendre le dépôt de garantie ?",
+    "en": "Will you give back the deposit?",
+    "ru": "Вы вернёте депозит?",
+    "ipa": "/vu.za.le mə ʁɑ̃.dʁə lə de.po də ɡa.ʁɑ̃.ti/",
+    "soundEn": "voo-zah-lay muh rahⁿ-druh luh day-poh duh gah-rahⁿ-TEE",
+    "soundRu": "ву-за-лэ мё раⁿ-дрё лё дэ-по дё га-раⁿ-ти́",
+    "context": "По закону залог возвращают за месяц, если при выезде {{l'état des lieux|лэ-та дэ льё́|акт состояния квартиры}} совпадает с актом при въезде, и за два месяца — если нет.",
+    "breakdown": [
+      {
+        "text": "vous allez",
+        "soundRu": "ву-за-лэ́",
+        "en": "you will",
+        "ru": "вы"
+      },
+      {
+        "text": "me rendre",
+        "soundRu": "мё ра́ⁿдр",
+        "en": "give back to me",
+        "ru": "мне вернёте"
+      },
+      {
+        "text": "le dépôt de garantie",
+        "soundRu": "лё дэ-по дё га-раⁿ-ти́",
+        "en": "the deposit",
+        "ru": "залог"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Et la caution ?",
+        "soundEn": "ay lah koh-SYOHⁿ",
+        "soundRu": "э ла ко-сьо́ⁿ",
+        "ipa": "/e la ko.sjɔ̃/",
+        "note": "разг.: «а залог?»",
+        "audio": "audio/fr/phrases/vous-allez-me-rendre-le-depot-de-garantie.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/vous-allez-me-rendre-le-depot-de-garantie.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-est-ce-que-je-paie-les-factures",
+    "concept": "where-do-i-pay-the-bills",
+    "text": "Où est-ce que je paie les factures ?",
+    "en": "Where do I pay the bills?",
+    "ru": "Где оплатить счета?",
+    "ipa": "/u ɛs.kə ʒə pɛ le fak.tyʁ/",
+    "soundEn": "oo es-kuh zhuh peh lay fahk-TÜR",
+    "soundRu": "у эс-кё жё пэ лэ фак-тю́р",
+    "context": "Обычно счета списываются со счёта сами — {{le prélèvement automatique|лё прэ-лэв-маⁿ-то-то-ма-ти́к|автоплатёж}}: для этого компании нужен ваш {{RIB|риб|банковские реквизиты}}.",
+    "breakdown": [
+      {
+        "text": "où est-ce que",
+        "soundRu": "у эс-кё́",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "je paie",
+        "soundRu": "жё пэ́",
+        "en": "I pay",
+        "ru": "я плачу"
+      },
+      {
+        "text": "les factures",
+        "soundRu": "лэ фак-тю́р",
+        "en": "the bills",
+        "ru": "счета"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/ou-est-ce-que-je-paie-les-factures.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-voudrais-prolonger-le-bail",
+    "concept": "id-like-to-extend-the-contract",
+    "text": "Je voudrais prolonger le bail",
+    "en": "I'd like to extend the lease",
+    "ru": "Я хочу продлить договор аренды",
+    "ipa": "/ʒə vu.dʁɛ pʁɔ.lɔ̃.ʒe lə baj/",
+    "soundEn": "zhuh voo-dreh proh-lohⁿ-zhay luh BAHY",
+    "soundRu": "жё ву-дрэ про-лоⁿ-жэ лё ба́й",
+    "context": "Договор на квартиру без мебели (3 года) или с мебелью (1 год) обычно продлевается сам, если никто не возражает.",
+    "breakdown": [
+      {
+        "text": "je voudrais",
+        "soundRu": "жё ву-дрэ́",
+        "en": "I would like",
+        "ru": "я хотел бы"
+      },
+      {
+        "text": "prolonger",
+        "soundRu": "про-лоⁿ-жэ́",
+        "en": "extend",
+        "ru": "продлить"
+      },
+      {
+        "text": "le bail",
+        "soundRu": "лё ба́й",
+        "en": "the lease",
+        "ru": "договор аренды"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/je-voudrais-prolonger-le-bail.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-demenage-le-premier-mars",
+    "concept": "im-moving-out-on-1-march",
+    "text": "Je déménage le premier mars",
+    "en": "I'm moving out on 1 March",
+    "ru": "Первого марта я съезжаю",
+    "ipa": "/ʒə de.me.naʒ lə pʁə.mje maʁs/",
+    "soundEn": "zhuh day-may-nahzh luh pruh-myay MAHRS",
+    "soundRu": "жё дэ-мэ-наж лё прё-мьэ ма́рс",
+    "context": "Хозяина предупреждают письмом заранее — {{le préavis|лё прэ-а-ви́|уведомление о выезде}}: за месяц (с мебелью или в больших городах) или за три месяца. Первое число — {{le premier|лё прё-мьэ́|первое}}, остальные — просто числа: {{le deux mars|лё дё ма́рс|второго марта}}.",
+    "breakdown": [
+      {
+        "text": "je déménage",
+        "soundRu": "жё дэ-мэ-на́ж",
+        "en": "I'm moving",
+        "ru": "я переезжаю"
+      },
+      {
+        "text": "le premier mars",
+        "soundRu": "лё прё-мьэ ма́рс",
+        "en": "on the first of March",
+        "ru": "первого марта"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/je-demenage-le-premier-mars.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-passerai-demain",
+    "concept": "ill-come-tomorrow",
+    "text": "Je passerai demain",
+    "en": "I'll come by tomorrow",
+    "ru": "Я приду завтра",
+    "ipa": "/ʒə pas.ʁe də.mɛ̃/",
+    "soundEn": "zhuh pahs-ray duh-MAⁿ",
+    "soundRu": "жё пас-рэ дё-мэ́ⁿ",
+    "context": "Мастера часто называют полдня, а не час: {{dans la matinée|даⁿ ла ма-ти-нэ́|до обеда}}, {{dans l'après-midi|даⁿ ла-прэ-ми-ди́|после обеда}}.",
+    "breakdown": [
+      {
+        "text": "je passerai",
+        "soundRu": "жё пас-рэ́",
+        "en": "I will come by",
+        "ru": "я зайду"
+      },
+      {
+        "text": "demain",
+        "soundRu": "дё-мэ́ⁿ",
+        "en": "tomorrow",
+        "ru": "завтра"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Je passe demain dans la matinée",
+        "soundEn": "zhuh pahs duh-maⁿ dahⁿ lah mah-tee-NAY",
+        "soundRu": "жё пас дё-мэⁿ даⁿ ла ма-ти-нэ́",
+        "ipa": "/ʒə pas də.mɛ̃ dɑ̃ la ma.ti.ne/",
+        "note": "«зайду завтра утром» — точнее не скажут",
+        "audio": "audio/fr/phrases/je-passerai-demain.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/je-passerai-demain.mp3",
+    "verified": false
+  },
+  {
+    "id": "qui-est-ce",
+    "concept": "who-is-it",
+    "text": "Qui est-ce ?",
+    "en": "Who is it?",
+    "ru": "Кто там?",
+    "ipa": "/ki ɛs/",
+    "soundEn": "kee ES",
+    "soundRu": "ки э́с",
+    "context": "Ответ: {{C'est le plombier|сэ лё плоⁿ-бьэ́|это сантехник}}, {{C'est votre voisin|сэ во-трё вуа-зэ́ⁿ|это ваш сосед}}.",
+    "breakdown": [
+      {
+        "text": "qui",
+        "soundRu": "ки",
+        "en": "who",
+        "ru": "кто"
+      },
+      {
+        "text": "est-ce",
+        "soundRu": "эс",
+        "en": "is it",
+        "ru": "это"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "C'est qui ?",
+        "soundEn": "seh KEE",
+        "soundRu": "сэ ки́",
+        "ipa": "/sɛ ki/",
+        "note": "разг.",
+        "audio": "audio/fr/phrases/qui-est-ce.also-1.mp3"
+      },
+      {
+        "text": "Oui ?",
+        "soundEn": "wee",
+        "soundRu": "уи",
+        "ipa": "/wi/",
+        "note": "в домофон: «да?»",
+        "audio": "audio/fr/phrases/qui-est-ce.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/fr/phrases/qui-est-ce.mp3",
+    "verified": false
+  }
+]

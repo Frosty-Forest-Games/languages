@@ -1,0 +1,572 @@
+[
+  {
+    "id": "il-y-a-un-distributeur-pres-dici",
+    "concept": "wheres-an-atm",
+    "text": "Il y a un distributeur près d'ici ?",
+    "en": "Is there an ATM near here?",
+    "ru": "Где тут банкомат?",
+    "ipa": "/i.li.ja ɛ̃ dis.tʁi.by.tœʁ pʁɛ di.si/",
+    "soundEn": "ee-lee-yah aⁿ dees-tree-bü-tuhr preh dee-SEE",
+    "soundRu": "и-ли-я эⁿ дис-три-бю-тёр прэ ди-си́",
+    "context": "Ещё говорят {{un DAB|эⁿ да́б|банкомат (сокр.)}}. Банкоматы банков обычно без комиссии; отдельные «уличные» банкоматы могут брать плату.",
+    "breakdown": [
+      {
+        "text": "il y a",
+        "soundRu": "и-ли-я́",
+        "en": "there is",
+        "ru": "есть"
+      },
+      {
+        "text": "un distributeur",
+        "soundRu": "эⁿ дис-три-бю-тё́р",
+        "en": "an ATM",
+        "ru": "банкомат"
+      },
+      {
+        "text": "près d'ici",
+        "soundRu": "прэ ди-си́",
+        "en": "near here",
+        "ru": "рядом"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Où est-ce qu'il y a un distributeur ?",
+        "soundEn": "oo es-kee-lee-yah aⁿ dees-tree-bü-TUHR",
+        "soundRu": "у эс-ки-ли-я эⁿ дис-три-бю-тё́р",
+        "ipa": "/u ɛs.ki.li.ja ɛ̃ dis.tʁi.by.tœʁ/",
+        "note": "«где есть банкомат?»",
+        "audio": "audio/fr/phrases/il-y-a-un-distributeur-pres-dici.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/il-y-a-un-distributeur-pres-dici.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-voudrais-ouvrir-un-compte",
+    "concept": "i-want-to-open-an-account",
+    "text": "Je voudrais ouvrir un compte",
+    "en": "I'd like to open an account",
+    "ru": "Я хочу открыть счёт",
+    "ipa": "/ʒə vu.dʁɛ u.vʁi.ʁɛ̃ kɔ̃t/",
+    "soundEn": "zhuh voo-dreh oo-vree-raⁿ KOHⁿT",
+    "soundRu": "жё ву-дрэ у-ври-рэⁿ ко́ⁿт",
+    "context": "Нужны паспорт и подтверждение адреса — {{un justificatif de domicile|эⁿ жюс-ти-фи-ка-тиф дё до-ми-си́ль|документ о месте жительства}}. Если все банки отказали, Банк Франции обязан назначить вам банк: это {{le droit au compte|лё друа о ко́ⁿт|право на счёт}}.",
+    "breakdown": [
+      {
+        "text": "je voudrais",
+        "soundRu": "жё ву-дрэ́",
+        "en": "I would like",
+        "ru": "я хотел бы"
+      },
+      {
+        "text": "ouvrir",
+        "soundRu": "у-ври́р",
+        "en": "open",
+        "ru": "открыть"
+      },
+      {
+        "text": "un compte",
+        "soundRu": "эⁿ ко́ⁿт",
+        "en": "an account",
+        "ru": "счёт"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/je-voudrais-ouvrir-un-compte.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-voudrais-changer-des-dollars",
+    "concept": "i-want-to-change-dollars",
+    "text": "Je voudrais changer des dollars",
+    "en": "I'd like to change dollars",
+    "ru": "Я хочу поменять доллары",
+    "ipa": "/ʒə vu.dʁɛ ʃɑ̃.ʒe de dɔ.laʁ/",
+    "soundEn": "zhuh voo-dreh shahⁿ-zhay day doh-LAHR",
+    "soundRu": "жё ву-дрэ шаⁿ-жэ дэ до-ла́р",
+    "context": "Обычные банки наличные почти не меняют; ищите {{un bureau de change|эⁿ бю-ро дё ша́ⁿж|обменный пункт}}. В аэропортах курс хуже.",
+    "breakdown": [
+      {
+        "text": "je voudrais",
+        "soundRu": "жё ву-дрэ́",
+        "en": "I would like",
+        "ru": "я хотел бы"
+      },
+      {
+        "text": "changer",
+        "soundRu": "шаⁿ-жэ́",
+        "en": "change",
+        "ru": "поменять"
+      },
+      {
+        "text": "des dollars",
+        "soundRu": "дэ до-ла́р",
+        "en": "dollars",
+        "ru": "доллары"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/je-voudrais-changer-des-dollars.mp3",
+    "verified": false
+  },
+  {
+    "id": "quel-est-le-taux-de-change-aujourdhui",
+    "concept": "whats-the-rate-today",
+    "text": "Quel est le taux de change aujourd'hui ?",
+    "en": "What's the rate today?",
+    "ru": "Какой сегодня курс?",
+    "ipa": "/kɛ.lɛ lə to də ʃɑ̃ʒ o.ʒuʁ.dɥi/",
+    "soundEn": "keh-leh luh toh duh shahⁿzh oh-zhoor-DWEE",
+    "soundRu": "кэ-лэ лё то дё шаⁿж о-жур-дюи́",
+    "context": "{{x|икс}} в {{taux|то|ставка, курс}} не читается.",
+    "breakdown": [
+      {
+        "text": "quel est",
+        "soundRu": "кэ-лэ́",
+        "en": "what is",
+        "ru": "какой"
+      },
+      {
+        "text": "le taux de change",
+        "soundRu": "лё то дё ша́ⁿж",
+        "en": "the exchange rate",
+        "ru": "курс обмена"
+      },
+      {
+        "text": "aujourd'hui",
+        "soundRu": "о-жур-дюи́",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/quel-est-le-taux-de-change-aujourdhui.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-y-a-des-frais",
+    "concept": "how-much-is-the-commission",
+    "text": "Il y a des frais ?",
+    "en": "Are there any fees?",
+    "ru": "Есть комиссия?",
+    "ipa": "/i.li.ja de fʁɛ/",
+    "soundEn": "ee-lee-yah day FREH",
+    "soundRu": "и-ли-я дэ фрэ́",
+    "breakdown": [
+      {
+        "text": "il y a",
+        "soundRu": "и-ли-я́",
+        "en": "there are",
+        "ru": "есть"
+      },
+      {
+        "text": "des frais",
+        "soundRu": "дэ фрэ́",
+        "en": "fees",
+        "ru": "сборы, комиссия"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "La commission est de combien ?",
+        "soundEn": "lah koh-mee-syohⁿ eh duh kohⁿ-BYAⁿ",
+        "soundRu": "ла ко-ми-сьоⁿ э дё коⁿ-бьэ́ⁿ",
+        "ipa": "/la kɔ.mi.sjɔ̃ ɛ də kɔ̃.bjɛ̃/",
+        "note": "«сколько комиссия?»",
+        "audio": "audio/fr/phrases/il-y-a-des-frais.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/il-y-a-des-frais.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-perdu-ma-carte",
+    "concept": "i-lost-my-card",
+    "text": "J'ai perdu ma carte",
+    "en": "I've lost my card",
+    "ru": "Я потерял карту",
+    "ipa": "/ʒe pɛʁ.dy ma kaʁt/",
+    "soundEn": "zhay pehr-dü mah KAHRT",
+    "soundRu": "жэ пэр-дю ма ка́рт",
+    "context": "Карту сразу блокируют — {{faire opposition|фэ-ро-по-зи-сьо́ⁿ|заблокировать карту}} — в приложении банка или по телефону с сайта банка.",
+    "breakdown": [
+      {
+        "text": "j'ai perdu",
+        "soundRu": "жэ пэр-дю́",
+        "en": "I lost",
+        "ru": "я потерял"
+      },
+      {
+        "text": "ma carte",
+        "soundRu": "ма ка́рт",
+        "en": "my card",
+        "ru": "мою карту"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "On m'a volé ma carte",
+        "soundEn": "ohⁿ mah voh-lay mah KAHRT",
+        "soundRu": "оⁿ ма во-лэ ма ка́рт",
+        "ipa": "/ɔ̃ ma vɔ.le ma kaʁt/",
+        "note": "«у меня украли карту»",
+        "audio": "audio/fr/phrases/jai-perdu-ma-carte.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/jai-perdu-ma-carte.mp3",
+    "verified": false
+  },
+  {
+    "id": "distributeur-a-avale-ma-carte",
+    "concept": "the-atm-didnt-give-my-card-back",
+    "text": "Le distributeur a avalé ma carte",
+    "en": "The ATM swallowed my card",
+    "ru": "Банкомат не вернул карту",
+    "ipa": "/lə dis.tʁi.by.tœʁ a a.va.le ma kaʁt/",
+    "soundEn": "luh dees-tree-bü-tuhr ah ah-vah-lay mah KAHRT",
+    "soundRu": "лё дис-три-бю-тёр а а-ва-лэ ма ка́рт",
+    "context": "Так и говорят: «банкомат проглотил». Карту отдают в отделении банка, которому принадлежит банкомат, с паспортом.",
+    "breakdown": [
+      {
+        "text": "le distributeur",
+        "soundRu": "лё дис-три-бю-тё́р",
+        "en": "the ATM",
+        "ru": "банкомат"
+      },
+      {
+        "text": "a avalé",
+        "soundRu": "а а-ва-лэ́",
+        "en": "swallowed",
+        "ru": "проглотил"
+      },
+      {
+        "text": "ma carte",
+        "soundRu": "ма ка́рт",
+        "en": "my card",
+        "ru": "мою карту"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/distributeur-a-avale-ma-carte.mp3",
+    "verified": false
+  },
+  {
+    "id": "recu-sil-vous-plait",
+    "concept": "a-receipt-please",
+    "text": "Un reçu, s'il vous plaît",
+    "en": "A receipt, please",
+    "ru": "Квитанцию, пожалуйста",
+    "ipa": "/ɛ̃ ʁə.sy sil vu plɛ/",
+    "soundEn": "aⁿ ruh-SÜ, seel voo PLEH",
+    "soundRu": "эⁿ рё-сю́, силь ву плэ́",
+    "context": "В банке и в офисах — {{un reçu|эⁿ рё-сю́|квитанция}} или {{un justificatif|эⁿ жюс-ти-фи-ка-ти́ф|подтверждающий документ}}; в магазине — {{le ticket|лё ти-кэ́|чек}}.",
+    "breakdown": [
+      {
+        "text": "un reçu",
+        "soundRu": "эⁿ рё-сю́",
+        "en": "a receipt",
+        "ru": "квитанция"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/recu-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-voudrais-retirer-de-largent",
+    "concept": "i-want-to-withdraw-money",
+    "text": "Je voudrais retirer de l'argent",
+    "en": "I'd like to withdraw money",
+    "ru": "Я хочу снять деньги",
+    "ipa": "/ʒə vu.dʁɛ ʁə.ti.ʁe də laʁ.ʒɑ̃/",
+    "soundEn": "zhuh voo-dreh ruh-tee-ray duh lahr-ZHAHⁿ",
+    "soundRu": "жё ву-дрэ рё-ти-рэ дё лар-жа́ⁿ",
+    "context": "{{l'argent|лар-жа́ⁿ|деньги; серебро}} — и «деньги», и «серебро». На экране банкомата: {{Retrait|рё-трэ́|снятие}}.",
+    "breakdown": [
+      {
+        "text": "je voudrais",
+        "soundRu": "жё ву-дрэ́",
+        "en": "I would like",
+        "ru": "я хотел бы"
+      },
+      {
+        "text": "retirer",
+        "soundRu": "рё-ти-рэ́",
+        "en": "withdraw",
+        "ru": "снять"
+      },
+      {
+        "text": "de l'argent",
+        "soundRu": "дё лар-жа́ⁿ",
+        "en": "money",
+        "ru": "деньги"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/je-voudrais-retirer-de-largent.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-voudrais-faire-un-virement",
+    "concept": "i-want-to-transfer-money",
+    "text": "Je voudrais faire un virement",
+    "en": "I'd like to make a transfer",
+    "ru": "Я хочу перевести деньги",
+    "ipa": "/ʒə vu.dʁɛ fɛ.ʁɛ̃ viʁ.mɑ̃/",
+    "soundEn": "zhuh voo-dreh feh-raⁿ veer-MAHⁿ",
+    "soundRu": "жё ву-дрэ фэ-рэⁿ вир-ма́ⁿ",
+    "context": "Для перевода нужен {{l'IBAN|ли-ба́ⁿ|номер счёта IBAN}} получателя — он есть в его {{RIB|риб|банковские реквизиты}}. Мгновенный перевод — {{un virement instantané|эⁿ вир-маⁿ-тэⁿс-таⁿ-та-нэ́|мгновенный перевод}}.",
+    "breakdown": [
+      {
+        "text": "je voudrais",
+        "soundRu": "жё ву-дрэ́",
+        "en": "I would like",
+        "ru": "я хотел бы"
+      },
+      {
+        "text": "faire",
+        "soundRu": "фэр",
+        "en": "make",
+        "ru": "сделать"
+      },
+      {
+        "text": "un virement",
+        "soundRu": "эⁿ вир-ма́ⁿ",
+        "en": "a transfer",
+        "ru": "перевод"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/je-voudrais-faire-un-virement.mp3",
+    "verified": false
+  },
+  {
+    "id": "ma-carte-est-bloquee",
+    "concept": "my-card-is-blocked",
+    "text": "Ma carte est bloquée",
+    "en": "My card is blocked",
+    "ru": "Моя карта заблокирована",
+    "ipa": "/ma kaʁ.tɛ blɔ.ke/",
+    "soundEn": "mah kahr-teh bloh-KAY",
+    "soundRu": "ма кар-тэ бло-кэ́",
+    "context": "После трёх неверных ПИН-кодов карта блокируется — {{J'ai fait trois erreurs de code|жэ фэ труа-зэ-рёр дё ко́д|я трижды ошибся с кодом}}.",
+    "breakdown": [
+      {
+        "text": "ma carte",
+        "soundRu": "ма ка́рт",
+        "en": "my card",
+        "ru": "моя карта"
+      },
+      {
+        "text": "est bloquée",
+        "soundRu": "э бло-кэ́",
+        "en": "is blocked",
+        "ru": "заблокирована"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/ma-carte-est-bloquee.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-peux-payer-par-virement",
+    "concept": "can-i-pay-by-transfer",
+    "text": "Je peux payer par virement ?",
+    "en": "Can I pay by transfer?",
+    "ru": "Можно переводом?",
+    "ipa": "/ʒə pø pe.je paʁ viʁ.mɑ̃/",
+    "soundEn": "zhuh puh pay-yay pahr veer-MAHⁿ",
+    "soundRu": "жё пё пэ-йэ пар вир-ма́ⁿ",
+    "context": "Между друзьями переводят через приложение банка; удобна система {{Wero|уэ-ро́|европейская система переводов по номеру телефона}} — по номеру телефона.",
+    "breakdown": [
+      {
+        "text": "je peux",
+        "soundRu": "жё пё́",
+        "en": "can I",
+        "ru": "можно мне"
+      },
+      {
+        "text": "payer",
+        "soundRu": "пэ-йэ́",
+        "en": "pay",
+        "ru": "заплатить"
+      },
+      {
+        "text": "par virement",
+        "soundRu": "пар вир-ма́ⁿ",
+        "en": "by transfer",
+        "ru": "переводом"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Vous acceptez les virements ?",
+        "soundEn": "voo-zahk-sep-tay lay veer-MAHⁿ",
+        "soundRu": "ву-зак-сэп-тэ лэ вир-ма́ⁿ",
+        "ipa": "/vu.zak.sɛp.te le viʁ.mɑ̃/",
+        "note": "«вы принимаете переводы?»",
+        "audio": "audio/fr/phrases/je-peux-payer-par-virement.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/je-peux-payer-par-virement.mp3",
+    "verified": false,
+    "doubt": "{{Wero|уэ-ро́|система переводов}} заменяет прежнюю систему {{Paylib|пэ-ли́б|прежняя система переводов}} с 2024–2025 г.; проверить, что название не изменилось."
+  },
+  {
+    "id": "prenez-un-ticket",
+    "concept": "take-a-number",
+    "text": "Prenez un ticket",
+    "en": "Take a number",
+    "ru": "Возьмите номерок",
+    "ipa": "/pʁə.ne ɛ̃ ti.kɛ/",
+    "soundEn": "pruh-nay aⁿ tee-KEH",
+    "soundRu": "прё-нэ эⁿ ти-кэ́",
+    "context": "Талоны бывают на почте, в префектуре, в {{la CAF|ла ка́ф|касса семейных пособий}}; в банках чаще просто ждут или записываются.",
+    "breakdown": [
+      {
+        "text": "prenez",
+        "soundRu": "прё-нэ́",
+        "en": "take",
+        "ru": "возьмите"
+      },
+      {
+        "text": "un ticket",
+        "soundRu": "эⁿ ти-кэ́",
+        "en": "a ticket",
+        "ru": "талон"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Prenez un numéro",
+        "soundEn": "pruh-nay aⁿ nü-may-ROH",
+        "soundRu": "прё-нэ эⁿ ню-мэ-ро́",
+        "ipa": "/pʁə.ne ɛ̃ ny.me.ʁo/",
+        "note": "«возьмите номер»",
+        "audio": "audio/fr/phrases/prenez-un-ticket.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/prenez-un-ticket.mp3",
+    "verified": false
+  },
+  {
+    "id": "votre-passeport-sil-vous-plait",
+    "concept": "your-passport-please",
+    "text": "Votre passeport, s'il vous plaît",
+    "en": "Your passport, please",
+    "ru": "Паспорт, пожалуйста",
+    "ipa": "/vɔ.tʁə pas.pɔʁ sil vu plɛ/",
+    "soundEn": "voh-truh pahs-POR, seel voo PLEH",
+    "soundRu": "во-трё пас-по́р, силь ву плэ́",
+    "breakdown": [
+      {
+        "text": "votre passeport",
+        "soundRu": "во-трё пас-по́р",
+        "en": "your passport",
+        "ru": "ваш паспорт"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Une pièce d'identité, s'il vous plaît",
+        "soundEn": "ün pyes dee-dahⁿ-tee-TAY, seel voo PLEH",
+        "soundRu": "юн пьэс ди-даⁿ-ти-тэ́, силь ву плэ́",
+        "ipa": "/yn pjɛs di.dɑ̃.ti.te sil vu plɛ/",
+        "note": "«удостоверение личности, пожалуйста» — подойдёт и вид на жительство",
+        "audio": "audio/fr/phrases/votre-passeport-sil-vous-plait.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/votre-passeport-sil-vous-plait.mp3",
+    "verified": false
+  },
+  {
+    "id": "signez-ici",
+    "concept": "sign-here",
+    "text": "Signez ici",
+    "en": "Sign here",
+    "ru": "Подпишите здесь",
+    "ipa": "/si.ɲe i.si/",
+    "soundEn": "see-nyay ee-SEE",
+    "soundRu": "си-ньэ и-си́",
+    "context": "Иногда просят приписать от руки {{Lu et approuvé|лю э а-пру-вэ́|прочитано и одобрено}} перед подписью.",
+    "breakdown": [
+      {
+        "text": "signez",
+        "soundRu": "си-ньэ́",
+        "en": "sign",
+        "ru": "подпишите"
+      },
+      {
+        "text": "ici",
+        "soundRu": "и-си́",
+        "en": "here",
+        "ru": "здесь"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Une signature ici, s'il vous plaît",
+        "soundEn": "ün see-nyah-tü-ree-SEE, seel voo PLEH",
+        "soundRu": "юн си-ньа-тю-ри-си́, силь ву плэ́",
+        "ipa": "/yn si.ɲa.ty.ʁi.si sil vu plɛ/",
+        "note": "«подпись здесь, пожалуйста»",
+        "audio": "audio/fr/phrases/signez-ici.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/fr/phrases/signez-ici.mp3",
+    "verified": false
+  }
+]
