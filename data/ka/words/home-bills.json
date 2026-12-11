@@ -1,0 +1,597 @@
+[
+  {
+    "id": "bina",
+    "text": "ბინა",
+    "en": "Apartment, flat",
+    "ru": "Квартира",
+    "ipa": "/binɑ/",
+    "soundEn": "BEE-nah",
+    "soundRu": "би́-на",
+    "context": "В адресе: {{ბინა 5|би́-на 5|квартира 5}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/bina.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "otakhi",
+    "text": "ოთახი",
+    "en": "Room",
+    "ru": "Комната",
+    "ipa": "/ɔtʰɑχi/",
+    "soundEn": "OH-tah-khee",
+    "soundRu": "о́-та-хи",
+    "context": "{{ოროთახიანი ბინა|о́-ро-та-хи-а-ни би́-на|двухкомнатная квартира}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/otakhi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sadzinebeli",
+    "text": "საძინებელი",
+    "en": "Bedroom",
+    "ru": "Спальня",
+    "ipa": "/sɑd͡zinɛbɛli/",
+    "soundEn": "SAH-dzee-neh-beh-lee",
+    "soundRu": "са́-дзи-нэ-бэ-ли",
+    "context": "От {{ძილი|дзи́-ли|сон}} — «сон».",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/sadzinebeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "misaghebi-otakhi",
+    "text": "მისაღები ოთახი",
+    "en": "Living room",
+    "ru": "Гостиная",
+    "ipa": "/misɑɣɛbi ɔtʰɑχi/",
+    "soundEn": "MEE-sah-gheh-bee OH-tah-khee",
+    "soundRu": "ми́-са-гхэ-би о́-та-хи",
+    "context": "{{მისაღები|ми́-са-гхэ-би|для приёма}} — «для приёма гостей».",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/misaghebi-otakhi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "samzareulo",
+    "text": "სამზარეულო",
+    "en": "Kitchen",
+    "ru": "Кухня",
+    "ipa": "/sɑmzɑrɛulɔ/",
+    "soundEn": "SAHM-zah-reh-oo-loh",
+    "soundRu": "са́м-за-рэ-у-ло",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/samzareulo.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "abazana",
+    "text": "აბაზანა",
+    "en": "Bathroom; bath",
+    "ru": "Ванная",
+    "ipa": "/ɑbɑzɑnɑ/",
+    "soundEn": "AH-bah-zah-nah",
+    "soundRu": "а́-ба-за-на",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/abazana.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "aivani",
+    "text": "აივანი",
+    "en": "Balcony",
+    "ru": "Балкон",
+    "ipa": "/ɑivɑni/",
+    "soundEn": "AH-ee-vah-nee",
+    "soundRu": "а́-и-ва-ни",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/aivani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gasaghebi",
+    "text": "გასაღები",
+    "en": "Key",
+    "ru": "Ключ",
+    "ipa": "/ɡɑsɑɣɛbi/",
+    "soundEn": "GAH-sah-gheh-bee",
+    "soundRu": "га́-са-гхэ-би",
+    "context": "{{გასაღები დამეკარგა|га́-са-гхэ-би да́-мэ-к'ар-га|я потерял ключ}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/gasaghebi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kari",
+    "text": "კარი",
+    "en": "Door",
+    "ru": "Дверь",
+    "ipa": "/kʼɑri/",
+    "soundEn": "K'AH-ree",
+    "soundRu": "к'а́-ри",
+    "context": "{{კ|к'}} — щелчковый «к'». Сравните: {{ქარი|ка́-ри|ветер}} — «ветер».",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/kari.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "panjara",
+    "text": "ფანჯარა",
+    "en": "Window",
+    "ru": "Окно",
+    "ipa": "/pʰɑnd͡ʒɑrɑ/",
+    "soundEn": "PAHN-jah-rah",
+    "soundRu": "па́н-джа-ра",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/panjara.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sartuli",
+    "text": "სართული",
+    "en": "Floor, storey",
+    "ru": "Этаж",
+    "ipa": "/sɑrtʰuli/",
+    "soundEn": "SAHR-too-lee",
+    "soundRu": "са́р-ту-ли",
+    "context": "{{მესამე სართული|мэ́-са-мэ са́р-ту-ли|третий этаж}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/sartuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "lipti",
+    "text": "ლიფტი",
+    "en": "Lift, elevator",
+    "ru": "Лифт",
+    "ipa": "/lipʰtʼi/",
+    "soundEn": "LEEP-t'ee",
+    "soundRu": "ли́п-т'и",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/lipti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sadarbazo",
+    "text": "სადარბაზო",
+    "en": "Entrance (of a building), stairwell",
+    "ru": "Подъезд",
+    "ipa": "/sɑdɑrbɑzɔ/",
+    "soundEn": "SAH-dahr-bah-zoh",
+    "soundRu": "са́-дар-ба-зо",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/sadarbazo.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kibe",
+    "text": "კიბე",
+    "en": "Stairs; ladder",
+    "ru": "Лестница",
+    "ipa": "/kʼibɛ/",
+    "soundEn": "K'EE-beh",
+    "soundRu": "к'и́-бэ",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/kibe.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mepatrone",
+    "text": "მეპატრონე",
+    "en": "Landlord, owner",
+    "ru": "Хозяин, владелец",
+    "ipa": "/mɛpʼɑtʼrɔnɛ/",
+    "soundEn": "MEH-p'aht'-roh-neh",
+    "soundRu": "мэ́-п'ат'-ро-нэ",
+    "context": "По договору хозяин — {{გამქირავებელი|га́м-ки-ра-вэ-бэ-ли|арендодатель}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/mepatrone.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khelshekruleba",
+    "text": "ხელშეკრულება",
+    "en": "Contract, agreement",
+    "ru": "Договор",
+    "ipa": "/χɛlʃɛkʼrulɛbɑ/",
+    "soundEn": "KHEHL-shehk'-roo-leh-bah",
+    "soundRu": "хэ́л-шэк'-ру-лэ-ба",
+    "context": "{{ქირის ხელშეკრულება|ки́-рис хэ́л-шэк'-ру-лэ-ба|договор аренды}}.",
+    "categories": [
+      "documents",
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/khelshekruleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "damkiravebeli",
+    "text": "დამქირავებელი",
+    "en": "Tenant",
+    "ru": "Арендатор, съёмщик",
+    "ipa": "/dɑmkʰirɑvɛbɛli/",
+    "soundEn": "DAHM-kee-rah-veh-beh-lee",
+    "soundRu": "да́м-ки-ра-вэ-бэ-ли",
+    "context": "Не путать: {{გამქირავებელი|га́м-ки-ра-вэ-бэ-ли|арендодатель}} — тот, кто сдаёт.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/damkiravebeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kira",
+    "text": "ქირა",
+    "en": "Rent",
+    "ru": "Аренда, квартплата",
+    "ipa": "/kʰirɑ/",
+    "soundEn": "KEE-rah",
+    "soundRu": "ки́-ра",
+    "context": "{{ქირა რამდენია?|ки́-ра ра́м-дэ-ни-а?|сколько аренда?}} «Снимать» — {{ქირაობა|ки́-ра-о-ба|аренда}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/kira.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "depoziti",
+    "text": "დეპოზიტი",
+    "en": "Deposit (for renting)",
+    "ru": "Залог, депозит",
+    "ipa": "/dɛpʼɔzitʼi/",
+    "soundEn": "DEH-p'oh-zee-t'ee",
+    "soundRu": "дэ́-п'о-зи-т'и",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/depoziti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "komunaluri-gadasakhadi",
+    "text": "კომუნალური გადასახადი",
+    "en": "Utility bill",
+    "ru": "Коммунальный платёж",
+    "ipa": "/kʼɔmunɑluri ɡɑdɑsɑχɑdi/",
+    "soundEn": "K'OH-moo-nah-loo-ree GAH-dah-sah-khah-dee",
+    "soundRu": "к'о́-му-на-лу-ри га́-да-са-ха-ди",
+    "context": "В разговоре — {{კომუნალურები|к'о́-му-на-лу-рэ-би|коммуналка}}. {{გადასახადი|га́-да-са-ха-ди|платёж; налог}} — «платёж, налог».",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/komunaluri-gadasakhadi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "deni",
+    "text": "დენი",
+    "en": "Electricity",
+    "ru": "Электричество, ток",
+    "ipa": "/dɛni/",
+    "soundEn": "DEH-nee",
+    "soundRu": "дэ́-ни",
+    "context": "Когда «свет отключили», говорят {{შუქი წავიდა|шу́-ки ц'а́-ви-да|свет отключили}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/deni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shuki",
+    "text": "შუქი",
+    "en": "Light; power (electricity)",
+    "ru": "Свет",
+    "ipa": "/ʃukʰi/",
+    "soundEn": "SHOO-kee",
+    "soundRu": "шу́-ки",
+    "context": "{{შუქი წავიდა|шу́-ки ц'а́-ви-да|свет отключили}}. {{შუქი არ არის|шу́-ки ар а́-рис|света нет}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/shuki.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gazi",
+    "text": "გაზი",
+    "en": "Gas",
+    "ru": "Газ",
+    "ipa": "/ɡɑzi/",
+    "soundEn": "GAH-zee",
+    "soundRu": "га́-зи",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/gazi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tskheli-tsqali",
+    "text": "ცხელი წყალი",
+    "en": "Hot water",
+    "ru": "Горячая вода",
+    "ipa": "/t͡sʰχɛli t͡sʼqʼɑli/",
+    "soundEn": "TSKHEH-lee TS'Q'AH-lee",
+    "soundRu": "цхэ́-ли ц'къа́-ли",
+    "context": "{{ცხელი წყალი არ არის|цхэ́-ли ц'къа́-ли ар а́-рис|нет горячей воды}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/tskheli-tsqali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gatboba",
+    "text": "გათბობა",
+    "en": "Heating",
+    "ru": "Отопление",
+    "ipa": "/ɡɑtʰbɔbɑ/",
+    "soundEn": "GAHT-boh-bah",
+    "soundRu": "га́т-бо-ба",
+    "context": "От {{თბილი|тби́-ли|тёплый}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/gatboba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "boileri",
+    "text": "ბოილერი",
+    "en": "Water heater (boiler)",
+    "ru": "Бойлер, водонагреватель",
+    "ipa": "/bɔilɛri/",
+    "soundEn": "BOH-ee-leh-ree",
+    "soundRu": "бо́-и-лэ-ри",
+    "context": "Во многих квартирах горячая вода — от своего бойлера.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/boileri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "konditsioneri",
+    "text": "კონდიციონერი",
+    "en": "Air conditioner",
+    "ru": "Кондиционер",
+    "ipa": "/kʼɔndit͡sʰiɔnɛri/",
+    "soundEn": "K'OHN-dee-tsee-oh-neh-ree",
+    "soundRu": "к'о́н-ди-ци-о-нэ-ри",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/konditsioneri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "interneti",
+    "text": "ინტერნეტი",
+    "en": "Internet",
+    "ru": "Интернет",
+    "ipa": "/intʼɛrnɛtʼi/",
+    "soundEn": "EEN-t'ehr-neh-t'ee",
+    "soundRu": "и́н-т'эр-нэ-т'и",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/interneti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mritskhveli",
+    "text": "მრიცხველი",
+    "en": "Meter (electricity, gas, water)",
+    "ru": "Счётчик",
+    "ipa": "/mrit͡sʰχvɛli/",
+    "soundEn": "MREETS-khveh-lee",
+    "soundRu": "мри́ц-хвэ-ли",
+    "context": "От {{რიცხვი|ри́ц-хви|число}} — «число».",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/mritskhveli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "terminali",
+    "text": "ტერმინალი",
+    "en": "Payment terminal (\"pay box\")",
+    "ru": "Платёжный терминал",
+    "ipa": "/tʼɛrminɑli/",
+    "soundEn": "T'EHR-mee-nah-lee",
+    "soundRu": "т'э́р-ми-на-ли",
+    "context": "Жёлтые и синие автоматы на улицах и в магазинах: через них платят за свет, газ, телефон, штрафы.",
+    "categories": [
+      "home-bills",
+      "bank"
+    ],
+    "audio": "audio/ka/words/terminali.mp3",
+    "verified": false,
+    "doubt": "Проверить, как их зовут в разговоре: {{ტერმინალი|т'э́р-ми-на-ли|терминал}} или по названию компании. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mezobeli",
+    "text": "მეზობელი",
+    "en": "Neighbour",
+    "ru": "Сосед",
+    "ipa": "/mɛzɔbɛli/",
+    "soundEn": "MEH-zoh-beh-lee",
+    "soundRu": "мэ́-зо-бэ-ли",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/mezobeli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "amkhanagoba",
+    "text": "ამხანაგობა",
+    "en": "Homeowners' association",
+    "ru": "Товарищество жильцов (ТСЖ)",
+    "ipa": "/ɑmχɑnɑɡɔbɑ/",
+    "soundEn": "AHM-khah-nah-goh-bah",
+    "soundRu": "а́м-ха-на-го-ба",
+    "context": "Решает дела дома: лифт, подъезд, крыша. Его глава — {{თავმჯდომარე|та́в-мдждо-ма-рэ|председатель}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/amkhanagoba.mp3",
+    "verified": false,
+    "doubt": "Полное название — {{ბინათმესაკუთრეთა ამხანაგობა|би́-нат-мэ-са-к'ут-рэ-та а́м-ха-на-го-ба|товарищество собственников жилья}}; проверить. Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gapuchebuli",
+    "text": "გაფუჭებული",
+    "en": "Broken",
+    "ru": "Сломанный",
+    "ipa": "/ɡɑpʰut͡ʃʼɛbuli/",
+    "soundEn": "GAH-poo-ch'eh-boo-lee",
+    "soundRu": "га́-пу-ч'э-бу-ли",
+    "context": "{{გაფუჭდა|га́-пуч'-да|сломалось}} — «сломалось».",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/gapuchebuli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "zhonavs",
+    "text": "ჟონავს",
+    "en": "It's leaking",
+    "ru": "Протекает",
+    "ipa": "/ʒɔnɑvs/",
+    "soundEn": "ZHOH-nahvs",
+    "soundRu": "жо́-навс",
+    "context": "{{ონკანი ჟონავს|о́н-к'а-ни жо́-навс|кран течёт}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/zhonavs.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "santeknikosi",
+    "text": "სანტექნიკოსი",
+    "en": "Plumber",
+    "ru": "Сантехник",
+    "ipa": "/sɑntʼɛkʰnikʼɔsi/",
+    "soundEn": "SAHN-t'ehk-nee-k'oh-see",
+    "soundRu": "са́н-т'эк-ни-к'о-си",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/santeknikosi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "elektrikosi",
+    "text": "ელექტრიკოსი",
+    "en": "Electrician",
+    "ru": "Электрик",
+    "ipa": "/ɛlɛkʰtʼrikʼɔsi/",
+    "soundEn": "EH-lehk-t'ree-k'oh-see",
+    "soundRu": "э́-лэк-т'ри-к'о-си",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/elektrikosi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "remonti",
+    "text": "რემონტი",
+    "en": "Repairs, renovation",
+    "ru": "Ремонт",
+    "ipa": "/rɛmɔntʼi/",
+    "soundEn": "REH-mohn-t'ee",
+    "soundRu": "рэ́-мон-т'и",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/remonti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "nagavi",
+    "text": "ნაგავი",
+    "en": "Rubbish, trash",
+    "ru": "Мусор",
+    "ipa": "/nɑɡɑvi/",
+    "soundEn": "NAH-gah-vee",
+    "soundRu": "на́-га-ви",
+    "context": "{{ნაგვის ურნა|на́г-вис у́р-на|мусорный бак}}.",
+    "categories": [
+      "home-bills"
+    ],
+    "audio": "audio/ka/words/nagavi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

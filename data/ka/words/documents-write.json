@@ -1,0 +1,190 @@
+[
+  {
+    "id": "write-your-name",
+    "title": "Your name in Georgian letters",
+    "rule": "Русские имена пишут буква за буквой, как слышно. Заглавных букв нет. «я» → {{ია|и́-а}}, «ю» → {{იუ|и́-у}}, «ё» → {{იო|и́-о}}, «ы» и «й» → {{ი|и}}, «ь» не пишут. «к», «п», «т» в русских именах пишут щелчковыми {{კ|к'}}, {{პ|п'}}, {{ტ|т'}}; «ч» → {{ჩ|ч}}, «ц» → {{ც|ц}}, «х» → {{ხ|х}}, «ж» → {{ჟ|ж}}, «щ» → {{შჩ|шч}}. Фамилия на согласный получает {{-ი|-и}}: Иванов → {{ივანოვი|и́-ва-но-ви|Иванов}}.",
+    "examples": [
+      {
+        "text": "ელენა",
+        "ipa": "/ɛlɛnɑ/",
+        "soundRu": "э́-лэ-на",
+        "en": "Elena",
+        "ru": "Елена",
+        "audio": "audio/ka/documents/elena.mp3"
+      },
+      {
+        "text": "სერგეი",
+        "ipa": "/sɛrɡɛi/",
+        "soundRu": "сэ́р-гэ-и",
+        "en": "Sergey",
+        "ru": "Сергей",
+        "audio": "audio/ka/documents/sergei.mp3"
+      },
+      {
+        "text": "მარია",
+        "ipa": "/mɑriɑ/",
+        "soundRu": "ма́-ри-а",
+        "en": "Maria",
+        "ru": "Мария",
+        "audio": "audio/ka/documents/maria.mp3"
+      },
+      {
+        "text": "იულია",
+        "ipa": "/iuliɑ/",
+        "soundRu": "и́-у-ли-а",
+        "en": "Yulia",
+        "ru": "Юлия",
+        "audio": "audio/ka/documents/iulia.mp3"
+      },
+      {
+        "text": "დმიტრი",
+        "ipa": "/dmitʼri/",
+        "soundRu": "дми́т'-ри",
+        "en": "Dmitry",
+        "ru": "Дмитрий",
+        "audio": "audio/ka/documents/dmitri.mp3"
+      },
+      {
+        "text": "ივანოვი",
+        "ipa": "/ivɑnɔvi/",
+        "soundRu": "и́-ва-но-ви",
+        "en": "Ivanov",
+        "ru": "Иванов",
+        "audio": "audio/ka/documents/ivanovi.mp3"
+      }
+    ],
+    "categories": [
+      "documents-write"
+    ],
+    "verified": false,
+    "doubt": "Написание {{სერგეი|сэ́р-гэ-и|Сергей}} и {{დმიტრი|дми́т'-ри|Дмитрий}} — в документах встречаются варианты; проверить, как пишет Дом юстиции. Ударение в грузинском слабое; в чтении примеров оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "write-an-address",
+    "title": "A Georgian address",
+    "rule": "Адрес пишут от крупного к мелкому: город, улица или проспект с номером дома, квартира. Название улицы стоит в родительном падеже: «улица Барнова» — {{ბარნოვის ქუჩა|ба́р-но-вис ку́-ча|улица Барнова}}. Пример: {{თბილისი, რუსთაველის გამზირი 12, ბინა 5|тби́-ли-си, ру́с-та-вэ-лис га́м-зи-ри 12, би́-на 5|Тбилиси, проспект Руставели 12, кв. 5}}. Сокращение {{ქ.|к.}} значит и «город», и «улица».",
+    "examples": [
+      {
+        "text": "თბილისი",
+        "ipa": "/tʰbilisi/",
+        "soundRu": "тби́-ли-си",
+        "en": "Tbilisi",
+        "ru": "Тбилиси",
+        "audio": "audio/ka/documents/tbilisi.mp3"
+      },
+      {
+        "text": "რუსთაველის გამზირი",
+        "ipa": "/rustʰɑvɛlis ɡɑmziri/",
+        "soundRu": "ру́с-та-вэ-лис га́м-зи-ри",
+        "en": "Rustaveli Avenue",
+        "ru": "проспект Руставели",
+        "audio": "audio/ka/documents/rustavelis-gamziri.mp3"
+      },
+      {
+        "text": "ბარნოვის ქუჩა",
+        "ipa": "/bɑrnɔvis kʰut͡ʃʰɑ/",
+        "soundRu": "ба́р-но-вис ку́-ча",
+        "en": "Barnov Street",
+        "ru": "улица Барнова",
+        "audio": "audio/ka/documents/barnovis-kucha.mp3"
+      },
+      {
+        "text": "ბინა",
+        "ipa": "/binɑ/",
+        "soundRu": "би́-на",
+        "en": "apartment",
+        "ru": "квартира",
+        "audio": "audio/ka/words/bina.mp3"
+      },
+      {
+        "text": "სართული",
+        "ipa": "/sɑrtʰuli/",
+        "soundRu": "са́р-ту-ли",
+        "en": "floor",
+        "ru": "этаж",
+        "audio": "audio/ka/words/sartuli.mp3"
+      },
+      {
+        "text": "სადარბაზო",
+        "ipa": "/sɑdɑrbɑzɔ/",
+        "soundRu": "са́-дар-ба-зо",
+        "en": "entrance (stairwell)",
+        "ru": "подъезд",
+        "audio": "audio/ka/words/sadarbazo.mp3"
+      }
+    ],
+    "categories": [
+      "documents-write"
+    ],
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примеров оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "write-a-form",
+    "title": "Filling in a form",
+    "rule": "Обычные графы анкеты: имя, фамилия, имя отца, дата рождения (день, месяц, год), личный номер, адрес, телефон, подпись. Пишите разборчиво, без заглавных букв; цифры — обычные.",
+    "examples": [
+      {
+        "text": "სახელი",
+        "ipa": "/sɑχɛli/",
+        "soundRu": "са́-хэ-ли",
+        "en": "first name",
+        "ru": "имя",
+        "audio": "audio/ka/words/sakheli.mp3"
+      },
+      {
+        "text": "გვარი",
+        "ipa": "/ɡvɑri/",
+        "soundRu": "гва́-ри",
+        "en": "surname",
+        "ru": "фамилия",
+        "audio": "audio/ka/words/gvari.mp3"
+      },
+      {
+        "text": "მამის სახელი",
+        "ipa": "/mɑmis sɑχɛli/",
+        "soundRu": "ма́-мис са́-хэ-ли",
+        "en": "father's name",
+        "ru": "имя отца",
+        "audio": "audio/ka/words/mamis-sakheli.mp3"
+      },
+      {
+        "text": "დაბადების თარიღი",
+        "ipa": "/dɑbɑdɛbis tʰɑriɣi/",
+        "soundRu": "да́-ба-дэ-бис та́-ри-гхи",
+        "en": "date of birth",
+        "ru": "дата рождения",
+        "audio": "audio/ka/words/dabadebis-tarighi.mp3"
+      },
+      {
+        "text": "პირადი ნომერი",
+        "ipa": "/pʼirɑdi nɔmɛri/",
+        "soundRu": "п'и́-ра-ди но́-мэ-ри",
+        "en": "personal number",
+        "ru": "личный номер",
+        "audio": "audio/ka/words/piradi-nomeri.mp3"
+      },
+      {
+        "text": "ტელეფონი",
+        "ipa": "/tʼɛlɛpʰɔni/",
+        "soundRu": "т'э́-лэ-по-ни",
+        "en": "telephone",
+        "ru": "телефон",
+        "audio": "audio/ka/documents/teleponi.mp3"
+      },
+      {
+        "text": "ხელმოწერა",
+        "ipa": "/χɛlmɔt͡sʼɛrɑ/",
+        "soundRu": "хэ́л-мо-ц'э-ра",
+        "en": "signature",
+        "ru": "подпись",
+        "audio": "audio/ka/words/khelmotsera.mp3"
+      }
+    ],
+    "categories": [
+      "documents-write"
+    ],
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в чтении примеров оно поставлено на первый слог — проверить."
+  }
+]

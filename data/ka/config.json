@@ -25,10 +25,19 @@
         { "id": "verbs", "name": "Verbs", "icon": "🏃", "subdecks": [
           { "id": "verbs-how", "name": "How Georgian verbs work", "icon": "📘" }
         ] },
-        { "id": "connecting", "name": "Connecting words", "icon": "🔗", "after": "little-words" }
+        { "id": "connecting", "name": "Connecting words", "icon": "🔗", "after": "little-words" },
+        { "id": "bank", "name": "Bank and money", "icon": "🏦", "after": "shopping" },
+        { "id": "documents", "name": "Documents and Public Service Hall", "icon": "🏛", "after": "places", "subdecks": [
+          { "id": "documents-write", "name": "Write it in Georgian", "icon": "✍️" }
+        ] },
+        { "id": "home-bills", "name": "Home and bills", "icon": "🔑", "after": "home" }
       ] },
     { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
-      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] } }
+      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] },
+      "categories": [
+        { "id": "bank", "name": "Bank and money", "icon": "🏦", "after": "shopping" },
+        { "id": "documents", "name": "Documents and offices", "icon": "🏛", "after": "hotel" }
+      ] }
   ],
   "conjugation": {
     "persons": [

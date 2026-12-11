@@ -474,6 +474,8 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   owner says so.
 - [x] **🇬🇪 Bigger Georgian, Session 2 (Dec 2026):** placements fixed, the card-count table
   (`01-georgian.md`), 🎨 Describing words (50) and 🔗 Connecting words (30), 13 phrases.
+- [x] **🇬🇪 Bigger Georgian, Session 3 (Dec 2026):** 🏛 Documents and Public Service Hall (49, with
+  ✍️ Write it in Georgian), 🏦 Bank and money (31), 🔑 Home and bills (40), 30 phrases.
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then

@@ -208,8 +208,7 @@ The shared verb system is described in the plan, §16. Georgian specifics:
 Counted the way the app counts (a card in two sub-decks counts once). "Start" is the state before
 Session 2; "Session" is the session of the task file that fills the category. New categories still
 to come: 🔤 International words, 🪧 Read it in the wild, 🛒 Supermarket and labels (Session 4),
-🏛 Documents and Public Service Hall, 🏦 Bank and money, 🏠 Home and bills (Session 3), 💬 Small talk
-words (Session 5).
+💬 Small talk words (Session 5).
 
 | Section | Category | Start (before Session 2) | Now | Target | Session |
 |---|---|---|---|---|---|
@@ -221,7 +220,7 @@ words (Session 5).
 | Words | 🔤 Little words | 27 | 27 | — | — |
 | Words | 🍽 Food and drink | 68 | 68 | — | — |
 | Words | ☕ Restaurant and café | 1 | 5 | 40 (+ menu sub-deck) | 5 |
-| Words | 🛒 Shopping and money | 13 | 14 | 30 | 6 |
+| Words | 🛒 Shopping and money | 13 | 12 | 30 | 6 |
 | Words | 🚕 Transport | 5 | 5 | 35 | 6 |
 | Words | 🏙 City and directions | 22 | 22 | 30 | 6 |
 | Words | 🏛 Places | 1 | 0 | 30 | 6 |
@@ -239,18 +238,23 @@ words (Session 5).
 | Words | 🚨 Emergencies and safety | 4 | 4 | 20 | 6 |
 | Words | 🎭 Culture | 1 | 1 | 30 | 6 |
 | Words | 🔗 Connecting words | 0 | 30 | 30 | 2 |
+| Words | 🏦 Bank and money | 0 | 31 | 30 | 3 |
+| Words | 🏛 Documents and Public Service Hall | 0 | 49 | 40 | 3 |
+| Words | 🔑 Home and bills | 0 | 40 | 40 | 3 |
 | Phrases | 🔢 Numbers | 7 | 7 | — | — |
 | Phrases | 🕐 Time | 13 | 13 | — | — |
-| Phrases | 👋 Small talk | 7 | 10 | 10–15+ | 5 |
-| Phrases | ☕ Restaurant | 6 | 8 | — | — |
-| Phrases | 🛒 Shopping | 5 | 8 | — | — |
+| Phrases | 👋 Small talk | 7 | 10 | 10–15 phrases | 5 |
+| Phrases | ☕ Restaurant | 6 | 8 | 10–15 phrases | 5 |
+| Phrases | 🛒 Shopping | 5 | 9 | — | — |
 | Phrases | 🚕 Transport and taxi | 4 | 4 | — | — |
-| Phrases | 🏨 Hotel and renting | 0 | 0 | — | — |
+| Phrases | 🏨 Hotel and renting | 0 | 11 | 10–15 phrases | 3 |
 | Phrases | 💊 Doctor and pharmacy | 1 | 1 | — | — |
 | Phrases | 🚨 Emergencies | 4 | 4 | — | — |
 | Phrases | 📱 Phone and messages | 0 | 0 | — | — |
 | Phrases | 🎭 Culture | 0 | 0 | — | — |
 | Phrases | 💬 Everyday expressions and reactions | 15 | 25 | — | — |
+| Phrases | 🏦 Bank and money | 0 | 10 | 10–15 phrases | 3 |
+| Phrases | 🏛 Documents and offices | 0 | 11 | 10–15 phrases | 3 |
 
 ### Session 2 (Dec 2026): placements, 🎨 Describing words, 🔗 Connecting words
 - **Placements fixed:** Toilet ტუალეტი moved from Places to 🏠 Home (it stays in Learn First → Signs),
@@ -273,6 +277,35 @@ words (Session 5).
   cheaper one?, Is it spicy?, It's hot / cold today, It's very beautiful, I'm tired, I'm busy, Is
   this seat free?, Is it free (of charge)?, Is this right?, I don't know yet, Maybe tomorrow
   ("It's delicious" already existed).
+
+### Session 3 (Dec 2026): 🏛 Documents, 🏦 Bank and money, 🔑 Home and bills
+- **New Georgian categories** (config, placed with `"after"`): 🏦 Bank and money after Shopping,
+  🏛 Documents and Public Service Hall after Places, 🔑 Home and bills after 🏠 Home and household.
+  Home and bills has a 🔑 icon so it isn't confused with the older 🏠 Home and household (Session 7).
+  Phrases: new 🏦 Bank and money and 🏛 Documents and offices categories; home and renting phrases
+  go into the shared 🏨 Hotel and renting.
+- **🏛 Documents (49):** 45 words (`words/documents.json`): Public Service Hall იუსტიციის სახლი,
+  compatriot status, residence permit (temporary / permanent), citizenship, application, form,
+  passport, ID card, birth certificate, copy, notary, notarized, translation, apostille, signature,
+  fee and state fee, receipt, deadline, decision, approved, refusal, extension, booking, queue,
+  operator, registration, address, the form fields (first name, surname, father's name, date and
+  place of birth, personal number, sex, marital status), valid / expired, stamp, certificate ცნობა,
+  Revenue Service. Plus **✍️ Write it in Georgian** (`documents-write`, 3 rule cards): your name in
+  Georgian letters (how Russian letters are written, surnames get -ი), a Georgian address, filling in
+  a form. "Public Service Hall" and "House of Justice" are one card; "citizenship" and "nationality"
+  too. **Skipped:** "window / desk number" (not sure what the screens in the Hall say).
+- **🏦 Bank and money (31):** 19 new words (`words/bank.json`), including the ATM screen words
+  (insert card, enter PIN, take your card, amount, confirm, cancel), plus existing cards added:
+  bill / account ანგარიში (its English is now "The bill; bank account"), card, cash, money, lari,
+  tetri, receipt, queue, operator, payment terminal; ATM and Currency exchange moved here from Shopping.
+- **🔑 Home and bills (40):** 37 new words (`words/home-bills.json`), plus water, toilet and contract.
+  "Pay box" is ტერმინალი (a doubt asks what people call it). Building manager is the homeowners'
+  association ამხანაგობა and its chairman.
+- **Phrases (30, `phrases/offices.json`):** 11 home and renting (no electricity, no hot water, the tap
+  is leaking, the heating doesn't work, I lost my key, how much is the rent, are utilities included…),
+  10 bank (where's an ATM, open an account, change dollars, today's rate, the ATM kept my card…),
+  11 documents (what documents are needed, I have an appointment, is it my turn, where do I sign, when
+  will it be ready, does the translation need a notary, help me fill in the form…).
 
 ### 🎭 Culture category
 Supra, tamada, toasts (გაუმარჯოს!), holidays (Giorgoba, Easter, New Year), saints, churches,
