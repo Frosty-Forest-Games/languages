@@ -1,0 +1,414 @@
+[
+  {
+    "id": "gazi-ar-aris",
+    "text": "გაზი არ არის",
+    "en": "There’s no gas",
+    "ru": "Нет газа",
+    "ipa": "/ɡɑzi ɑr ɑris/",
+    "soundEn": "GAH-zee ahr AH-rees",
+    "soundRu": "га́-зи ар а́-рис",
+    "breakdown": [
+      {
+        "text": "გაზი",
+        "soundRu": "га́-зи",
+        "en": "gas",
+        "ru": "газ"
+      },
+      {
+        "text": "არ",
+        "soundRu": "ар",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/ka/phrases/gazi-ar-aris.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "cheridan-tsqali-zhonavs",
+    "text": "ჭერიდან წყალი ჟონავს",
+    "en": "Water is leaking from the ceiling",
+    "ru": "С потолка течёт вода",
+    "ipa": "/t͡ʃʼɛridɑn t͡sʼqʼɑli ʒɔnɑvs/",
+    "soundEn": "CH'EH-ree-dahn TS'Q'AH-lee ZHOH-nahvs",
+    "soundRu": "ч'э́-ри-дан ц'къа́-ли жо́-навс",
+    "breakdown": [
+      {
+        "text": "ჭერიდან",
+        "soundRu": "ч'э́-ри-дан",
+        "en": "from the ceiling",
+        "ru": "с потолка"
+      },
+      {
+        "text": "წყალი",
+        "soundRu": "ц'къа́-ли",
+        "en": "water",
+        "ru": "вода"
+      },
+      {
+        "text": "ჟონავს",
+        "soundRu": "жо́-навс",
+        "en": "is leaking",
+        "ru": "течёт"
+      }
+    ],
+    "context": "Сообщить соседям сверху: {{მეზობელი|мэ́-зо-бэ-ли|сосед}}.",
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/ka/phrases/cheridan-tsqali-zhonavs.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "elektrikosi-gamogzavnet-tu-sheidzleba",
+    "text": "ელექტრიკოსი გამოგზავნეთ, თუ შეიძლება",
+    "en": "Please send an electrician",
+    "ru": "Пришлите электрика, пожалуйста",
+    "ipa": "/ɛlɛkʰtʼrikʼɔsi ɡɑmɔɡzɑvnɛtʰ tʰu ʃɛid͡zlɛbɑ/",
+    "soundEn": "EH-lehk-t'ree-k'oh-see GAH-mohg-zahv-neht too SHEH-eedz-leh-bah",
+    "soundRu": "э́-лэк-т'ри-к'о-си га́-мог-зав-нэт ту шэ́-идз-лэ-ба",
+    "breakdown": [
+      {
+        "text": "ელექტრიკოსი",
+        "soundRu": "э́-лэк-т'ри-к'о-си",
+        "en": "electrician",
+        "ru": "электрик"
+      },
+      {
+        "text": "გამოგზავნეთ",
+        "soundRu": "га́-мог-зав-нэт",
+        "en": "send (here, polite)",
+        "ru": "пришлите"
+      },
+      {
+        "text": "თუ შეიძლება",
+        "soundRu": "ту шэ́-идз-лэ-ба",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "Сантехник — {{სანტექნიკოსი|са́н-т'эк-ни-к'о-си|сантехник}}: {{სანტექნიკოსი გამოგზავნეთ|са́н-т'эк-ни-к'о-си га́-мог-зав-нэт|пришлите сантехника}}.",
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/ka/phrases/elektrikosi-gamogzavnet-tu-sheidzleba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rodis-shegidzliat-mosvla",
+    "text": "როდის შეგიძლიათ მოსვლა?",
+    "en": "When can you come?",
+    "ru": "Когда вы можете прийти?",
+    "ipa": "/rɔdis ʃɛɡid͡zliɑtʰ mɔsvlɑ/",
+    "soundEn": "ROH-dees SHEH-geedz-lee-aht MOHS-vlah",
+    "soundRu": "ро́-дис шэ́-гидз-ли-ат мо́с-вла",
+    "breakdown": [
+      {
+        "text": "როდის",
+        "soundRu": "ро́-дис",
+        "en": "when",
+        "ru": "когда"
+      },
+      {
+        "text": "შეგიძლიათ",
+        "soundRu": "шэ́-гидз-ли-ат",
+        "en": "you can (polite)",
+        "ru": "вы можете"
+      },
+      {
+        "text": "მოსვლა",
+        "soundRu": "мо́с-вла",
+        "en": "coming",
+        "ru": "прийти"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "როდის მოხვალთ?",
+        "soundEn": "ROH-dees MOHKH-vahlt",
+        "soundRu": "ро́-дис мо́х-валт",
+        "ipa": "/rɔdis mɔχvɑltʰ/",
+        "note": "проще: «когда придёте?»",
+        "audio": "audio/ka/phrases/rodis-shegidzliat-mosvla.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/ka/phrases/rodis-shegidzliat-mosvla.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "depozits-damibrunebt",
+    "text": "დეპოზიტს დამიბრუნებთ?",
+    "en": "Will you give back the deposit?",
+    "ru": "Вы вернёте депозит?",
+    "ipa": "/dɛpʼɔzitʼs dɑmibrunɛbtʰ/",
+    "soundEn": "DEH-p'oh-zeet's DAH-meeb-roo-nehbt",
+    "soundRu": "дэ́-п'о-зит'с да́-миб-ру-нэбт",
+    "breakdown": [
+      {
+        "text": "დეპოზიტს",
+        "soundRu": "дэ́-п'о-зит'с",
+        "en": "the deposit",
+        "ru": "депозит"
+      },
+      {
+        "text": "დამიბრუნებთ",
+        "soundRu": "да́-миб-ру-нэбт",
+        "en": "you will return to me (polite)",
+        "ru": "вы мне вернёте"
+      }
+    ],
+    "context": "Лучше спросить до подписания договора.",
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/ka/phrases/depozits-damibrunebt.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "komunalurebi-sad-gadavikhado",
+    "text": "კომუნალურები სად გადავიხადო?",
+    "en": "Where do I pay the bills?",
+    "ru": "Где оплатить коммуналку?",
+    "ipa": "/kʼɔmunɑlurɛbi sɑd ɡɑdɑviχɑdɔ/",
+    "soundEn": "K'OH-moo-nah-loo-reh-bee sahd GAH-dah-vee-khah-doh",
+    "soundRu": "к'о́-му-на-лу-рэ-би сад га́-да-ви-ха-до",
+    "breakdown": [
+      {
+        "text": "კომუნალურები",
+        "soundRu": "к'о́-му-на-лу-рэ-би",
+        "en": "utility bills",
+        "ru": "коммунальные"
+      },
+      {
+        "text": "სად",
+        "soundRu": "сад",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "გადავიხადო",
+        "soundRu": "га́-да-ви-ха-до",
+        "en": "should I pay",
+        "ru": "мне оплатить"
+      }
+    ],
+    "context": "Обычно — в терминале или в приложении банка.",
+    "categories": [
+      "hotel",
+      "bank"
+    ],
+    "audio": "audio/ka/phrases/komunalurebi-sad-gadavikhado.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khelshekrulebis-gagrdzeleba-minda",
+    "text": "ხელშეკრულების გაგრძელება მინდა",
+    "en": "I’d like to extend the contract",
+    "ru": "Я хочу продлить договор",
+    "ipa": "/χɛlʃɛkʼrulɛbis ɡɑɡrd͡zɛlɛbɑ mindɑ/",
+    "soundEn": "KHEHL-shehk'-roo-leh-bees GAHG-rdzeh-leh-bah MEEN-dah",
+    "soundRu": "хэ́л-шэк'-ру-лэ-бис га́г-рдзэ-лэ-ба ми́н-да",
+    "breakdown": [
+      {
+        "text": "ხელშეკრულების",
+        "soundRu": "хэ́л-шэк'-ру-лэ-бис",
+        "en": "of the contract",
+        "ru": "договора"
+      },
+      {
+        "text": "გაგრძელება",
+        "soundRu": "га́г-рдзэ-лэ-ба",
+        "en": "extending",
+        "ru": "продление"
+      },
+      {
+        "text": "მინდა",
+        "soundRu": "ми́н-да",
+        "en": "I want",
+        "ru": "я хочу"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/ka/phrases/khelshekrulebis-gagrdzeleba-minda.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pirvel-marts-binas-vtoveb",
+    "text": "პირველ მარტს ბინას ვტოვებ",
+    "en": "I’m moving out on 1 March",
+    "ru": "Первого марта я съезжаю",
+    "ipa": "/pʼirvɛl mɑrtʼs binɑs vtʼɔvɛb/",
+    "soundEn": "P'EER-vehl mahrt's BEE-nahs VT'OH-vehb",
+    "soundRu": "п'и́р-вэл март'с би́-нас вт'о́-вэб",
+    "breakdown": [
+      {
+        "text": "პირველ",
+        "soundRu": "п'и́р-вэл",
+        "en": "first",
+        "ru": "первого"
+      },
+      {
+        "text": "მარტს",
+        "soundRu": "март'с",
+        "en": "March",
+        "ru": "марта"
+      },
+      {
+        "text": "ბინას",
+        "soundRu": "би́-нас",
+        "en": "the flat",
+        "ru": "квартиру"
+      },
+      {
+        "text": "ვტოვებ",
+        "soundRu": "вт'о́-вэб",
+        "en": "I leave",
+        "ru": "я оставляю"
+      }
+    ],
+    "context": "Подставьте дату: {{ათ აპრილს|ат а́п'-рилс|десятого апреля}}. Дословно «оставляю квартиру».",
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/ka/phrases/pirvel-marts-binas-vtoveb.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "khval-moval",
+    "text": "ხვალ მოვალ",
+    "en": "I’ll come tomorrow",
+    "ru": "Я приду завтра",
+    "ipa": "/χvɑl mɔvɑl/",
+    "soundEn": "khvahl MOH-vahl",
+    "soundRu": "хвал мо́-вал",
+    "breakdown": [
+      {
+        "text": "ხვალ",
+        "soundRu": "хвал",
+        "en": "tomorrow",
+        "ru": "завтра"
+      },
+      {
+        "text": "მოვალ",
+        "soundRu": "мо́-вал",
+        "en": "I will come",
+        "ru": "я приду"
+      }
+    ],
+    "context": "Так ответит мастер или хозяин квартиры.",
+    "heard": true,
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/ka/phrases/khval-moval.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "vin-aris",
+    "text": "ვინ არის?",
+    "en": "Who is it?",
+    "ru": "Кто там?",
+    "ipa": "/vin ɑris/",
+    "soundEn": "veen AH-rees",
+    "soundRu": "вин а́-рис",
+    "breakdown": [
+      {
+        "text": "ვინ",
+        "soundRu": "вин",
+        "en": "who",
+        "ru": "кто"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "context": "Из-за двери или по домофону. Ответ: {{მე ვარ|мэ вар|это я}}.",
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "ვინაა?",
+        "soundEn": "VEE-nah-ah",
+        "soundRu": "ви́-на-а",
+        "ipa": "/vinɑɑ/",
+        "note": "разговорно",
+        "audio": "audio/ka/phrases/vin-aris.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "hotel"
+    ],
+    "audio": "audio/ka/phrases/vin-aris.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "terminalit-an-aplikatsiit-gadaikhadet",
+    "text": "ტერმინალით ან აპლიკაციით გადაიხადეთ",
+    "en": "Pay through the terminal or the app",
+    "ru": "Оплатите через терминал или приложение",
+    "ipa": "/tʼɛrminɑlitʰ ɑn ɑpʼlikʼɑt͡sʰiitʰ ɡɑdɑiχɑdɛtʰ/",
+    "soundEn": "T'EHR-mee-nah-leet ahn AHP'-lee-k'ah-tsee-eet GAH-dah-ee-khah-deht",
+    "soundRu": "т'э́р-ми-на-лит ан а́п'-ли-к'а-ци-ит га́-да-и-ха-дэт",
+    "breakdown": [
+      {
+        "text": "ტერმინალით",
+        "soundRu": "т'э́р-ми-на-лит",
+        "en": "by terminal",
+        "ru": "через терминал"
+      },
+      {
+        "text": "ან",
+        "soundRu": "ан",
+        "en": "or",
+        "ru": "или"
+      },
+      {
+        "text": "აპლიკაციით",
+        "soundRu": "а́п'-ли-к'а-ци-ит",
+        "en": "by app",
+        "ru": "через приложение"
+      },
+      {
+        "text": "გადაიხადეთ",
+        "soundRu": "га́-да-и-ха-дэт",
+        "en": "pay (polite)",
+        "ru": "заплатите"
+      }
+    ],
+    "context": "{{ტერმინალი|т'э́р-ми-на-ли|терминал}} — жёлтые и синие автоматы для оплаты на улицах и в магазинах.",
+    "heard": true,
+    "categories": [
+      "hotel",
+      "bank"
+    ],
+    "audio": "audio/ka/phrases/terminalit-an-aplikatsiit-gadaikhadet.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

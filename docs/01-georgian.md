@@ -484,14 +484,14 @@ problem, Help!) are not repeated as phrases.
 |---|---|---|---|
 | ⭐ Learn First (phrases) | 43 | 47 | 1 |
 | 👋 Small talk | 34 | 44 | 1 |
-| 🛒 Shopping | 20 | 34 | 1 |
+| 🛒 Shopping | 20 | 35 | 1 |
 | 🛒 Supermarket | 14 | 29 | 1 |
 | ☕ Restaurant | 18 | 27 | 1 |
-| 🏦 Bank and money | 11 | 15 | 2 |
-| 💬 Everyday expressions and reactions | 25 | 29 | 3 |
-| 🚕 Transport and taxi | 12 | 12 | 2 |
-| 🏨 Hotel and renting (🏠 Home, landlord) | 11 | 11 | 2 |
-| 🏛 Documents and offices | 11 | 11 | 2 |
+| 🏦 Bank and money | 11 | 29 | 2 |
+| 💬 Everyday expressions and reactions | 25 | 31 | 3 |
+| 🚕 Transport and taxi | 12 | 23 | 2 |
+| 🏠 Home, landlord and repairs (id `hotel`) | 11 | 23 | 2 |
+| 🏛 Documents and offices | 11 | 33 | 2 |
 | 💊 Doctor and pharmacy | 14 | 14 | 3 |
 | 🚨 Emergencies | 10 | 10 | 3 |
 | 📱 Phone and messages | 13 | 13 | 3 |
@@ -518,6 +518,26 @@ problem, Help!) are not repeated as phrases.
   pay separately, 👂 what would you like (also გისმენთ, რა მოგიტანოთ?), 👂 anything to drink, 👂 enjoy
   your meal (გემრიელად მიირთვით), 👂 is everything OK. "Also said" on a table for two (ორი ვართ), the
   menu, nothing spicy, is service included.
+**Session 2 (Dec 2026):** `phrases/phrases2-transport.json`, `phrases2-home.json`, `phrases2-bank.json`,
+`phrases2-documents.json`. The Georgian phrase category `hotel` ("Hotel and renting") is renamed
+**🏠 Home, landlord and repairs** in the config (same id), since it holds the renting and repair phrases.
+- **🚕 Transport (+11):** take me to the airport (a slot: -ში / -ზე), does this marshrutka go to Vake (doubt:
+  which districts take -ში or -ზე), which bus goes to Vake, where is the metro, where do I get off, I'm
+  getting off (ჩამოვდივარ), wait here, where do I top up my metro card, 👂 where to (also საით?), 👂 get in
+  (ჩაჯექით, also დაბრძანდით), 👂 we've arrived. "Also said" on stop here (აქ გამიჩერეთ) and next stop.
+- **🏠 Home (+11):** no gas, water leaking from the ceiling, send an electrician, when can you come, will you
+  give back the deposit, where do I pay the bills, extend the contract, I'm moving out on 1 March (a slot),
+  👂 I'll come tomorrow, 👂 who is it?, 👂 pay through the terminal or the app. "Also said" on the fridge broke
+  and no electricity (დენი არ არის); "the internet isn't working" added to this category.
+- **🏦 Bank (+7):** withdraw money, transfer money, my card is blocked, pay by transfer, 👂 take a number
+  (doubt), 👂 your passport please, 👂 sign here; "Enter your PIN" (a word card) is marked 👂.
+- **🏛 Documents (+18 and a Reading card):** compatriot status (doubt on the official name), citizenship,
+  where do I get a queue number, which window (doubt: the hall may call it an operator or a desk), the fee,
+  where do I pay, how do I find out the decision, can I extend it, here is my passport, explain more simply,
+  can I speak Russian, 👂 wait for your number, 👂 fill in this form, 👂 you need a copy / a translation, 👂 come
+  back in five days, 👂 not ready yet, 👂 ready, you can pick it up. **📩 SMS about your documents**
+  (`sms-public-service-hall`, a Reading card): the key words and four typical lines; doubt: typical
+  wording, not copied from real messages.
 - Not done (optional in the task): a 👂 quiz question with a random variant (quizzes come last), and
   tapping a breakdown word to open its card.
 

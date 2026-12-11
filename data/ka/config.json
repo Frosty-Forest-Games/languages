@@ -41,6 +41,7 @@
     { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
       "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] },
       "categories": [
+        { "id": "hotel", "name": "Home, landlord and repairs", "icon": "🏠" },
         { "id": "supermarket", "name": "Supermarket", "icon": "🛒", "after": "shopping" },
         { "id": "bank", "name": "Bank and money", "icon": "🏦", "after": "shopping" },
         { "id": "documents", "name": "Documents and offices", "icon": "🏛", "after": "hotel" }

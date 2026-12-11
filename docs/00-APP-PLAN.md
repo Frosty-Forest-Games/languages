@@ -495,6 +495,8 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **🇬🇪 Georgian phrases, Session 1 (Dec 2026, `TASK-georgian-phrases.md`):** the 👂 `heard` tag and
   the "Also said" block (`alsoSaid`, §4.1, shared code, with audio), 35 new phrases (Learn First, Small
   talk, Shop and supermarket, Restaurant) and "Also said" variants on 24 existing cards.
+- [x] **🇬🇪 Georgian phrases, Session 2 (Dec 2026):** Transport (23), 🏠 Home, landlord and repairs (23),
+  Bank (29), Documents (33, with a 📩 SMS Reading card): 47 new phrases.
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
