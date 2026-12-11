@@ -1,0 +1,271 @@
+[
+  {
+    "id": "venstre",
+    "text": "venstre",
+    "en": "Left",
+    "ru": "Налево, левый",
+    "ipa": "/ˈvɛn.stʁɐ/",
+    "soundEn": "VEN-stra",
+    "soundRu": "вэ́н-стра",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 1
+    },
+    "audio": "audio/da/words/venstre.mp3",
+    "verified": false
+  },
+  {
+    "id": "hojre",
+    "text": "højre",
+    "en": "Right",
+    "ru": "Направо, правый",
+    "ipa": "/ˈhʌj.ʁɐ/",
+    "soundEn": "HOY-ra",
+    "soundRu": "хо́й-ра",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "audio": "audio/da/words/hojre.mp3",
+    "verified": false
+  },
+  {
+    "id": "ligeud",
+    "text": "ligeud",
+    "en": "Straight ahead",
+    "ru": "Прямо",
+    "ipa": "/li.əˈuðˀ/",
+    "soundEn": "li-e-OOTHˀ",
+    "soundRu": "ли-э-у́ðˀ",
+    "stod": true,
+    "context": "{{g|—}} между гласными не читается.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 3
+    },
+    "audio": "audio/da/words/ligeud.mp3",
+    "verified": false
+  },
+  {
+    "id": "tilbage",
+    "text": "tilbage",
+    "en": "Back",
+    "ru": "Назад",
+    "ipa": "/teˈbæː.jə/",
+    "soundEn": "te-BEH-ye",
+    "soundRu": "тэ-бээ́-е",
+    "context": "{{g|й}} между гласными звучит как «й».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "audio": "audio/da/words/tilbage.mp3",
+    "verified": false
+  },
+  {
+    "id": "her",
+    "text": "her",
+    "en": "Here",
+    "ru": "Здесь",
+    "ipa": "/hɛɐ̯ˀ/",
+    "soundEn": "heaˀ",
+    "soundRu": "хэаˀ",
+    "stod": true,
+    "context": "{{r|—}} после гласной почти не слышно, гласная тянется к «а».",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "audio": "audio/da/words/her.mp3",
+    "verified": false
+  },
+  {
+    "id": "der",
+    "text": "der",
+    "en": "There",
+    "ru": "Там",
+    "ipa": "/dɛɐ̯ˀ/",
+    "soundEn": "deaˀ",
+    "soundRu": "дэаˀ",
+    "stod": true,
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": "audio/da/words/der.mp3",
+    "verified": false
+  },
+  {
+    "id": "op",
+    "text": "op",
+    "en": "Up",
+    "ru": "Вверх",
+    "ipa": "/ʌp/",
+    "soundEn": "op",
+    "soundRu": "оп",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "audio": "audio/da/words/op.mp3",
+    "verified": false
+  },
+  {
+    "id": "ned",
+    "text": "ned",
+    "en": "Down",
+    "ru": "Вниз",
+    "ipa": "/neðˀ/",
+    "soundEn": "nethˀ",
+    "soundRu": "нэðˀ",
+    "stod": true,
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": "audio/da/words/ned.mp3",
+    "verified": false
+  },
+  {
+    "id": "taet-pa",
+    "text": "tæt på",
+    "en": "Near, close by",
+    "ru": "Близко, рядом",
+    "ipa": "/ˈtɛt ˈpɔˀ/",
+    "soundEn": "tet poˀ",
+    "soundRu": "тэт поˀ",
+    "stod": true,
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "audio": "audio/da/words/taet-pa.mp3",
+    "verified": false
+  },
+  {
+    "id": "langt-vaek",
+    "text": "langt væk",
+    "en": "Far away",
+    "ru": "Далеко",
+    "ipa": "/ˈlɑŋˀt ˈvɛk/",
+    "soundEn": "langˀt vek",
+    "soundRu": "лангˀт вэк",
+    "stod": true,
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "audio": "audio/da/words/langt-vaek.mp3",
+    "verified": false
+  },
+  {
+    "id": "gade",
+    "text": "gade",
+    "en": "Street",
+    "ru": "Улица",
+    "ipa": "/ˈɡæː.ðə/",
+    "soundEn": "GEH-the",
+    "soundRu": "гээ́-ðэ",
+    "forms": [
+      {
+        "text": "en gade",
+        "soundRu": "эн гээ́-ðэ",
+        "en": "a street",
+        "ru": "улица"
+      },
+      {
+        "text": "gaden",
+        "soundRu": "гээ́-ðэн",
+        "en": "the street",
+        "ru": "эта улица"
+      },
+      {
+        "text": "gader",
+        "soundRu": "гээ́-ðа",
+        "en": "streets",
+        "ru": "улицы"
+      }
+    ],
+    "context": "{{d|ð}} между гласными — мягкое {{ð|ð}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "audio": "audio/da/words/gade.mp3",
+    "verified": false
+  },
+  {
+    "id": "hjorne",
+    "text": "hjørne",
+    "en": "Corner",
+    "ru": "Угол",
+    "ipa": "/ˈjœɐ̯.nə/",
+    "soundEn": "YUA-ne",
+    "soundRu": "ё́а-нэ",
+    "forms": [
+      {
+        "text": "et hjørne",
+        "soundRu": "эт ё́а-нэ",
+        "en": "a corner",
+        "ru": "угол"
+      },
+      {
+        "text": "hjørnet",
+        "soundRu": "ё́а-нэð",
+        "en": "the corner",
+        "ru": "этот угол"
+      },
+      {
+        "text": "hjørner",
+        "soundRu": "ё́а-на",
+        "en": "corners",
+        "ru": "углы"
+      }
+    ],
+    "context": "{{hj|й}}: буква {{h|—}} не читается.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": "audio/da/words/hjorne.mp3",
+    "verified": false
+  }
+]

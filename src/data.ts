@@ -1,7 +1,7 @@
 // Loads language configs and card files from data/, and finds audio files in audio/.
 import type { Card, CategoryDef, LangCode, LangConfig, SectionConfig, SectionId } from './types';
 import sharedCategories from '../data/_shared/categories.json';
-import { PRACTICE_DECK, practiceCards, type NumberParts } from './numbers';
+import { isPracticeDeck, practiceCards, practiceRange, type NumberParts } from './numbers';
 import { getGeneral, getLangChoice, getLangSettings } from './storage';
 import { loadDiagrams } from './diagrams';
 
@@ -14,7 +14,7 @@ const numberPartFiles = import.meta.glob<NumberParts>('../data/*/number-parts.js
 // Every MP3 in audio/ becomes a URL. A card whose audio file is missing simply has no audio button.
 const audioFiles = import.meta.glob<string>('../audio/**/*.mp3', { eager: true, query: '?url', import: 'default' });
 
-export const LANG_ORDER: LangCode[] = ['ka', 'pl', 'fr', 'es', 'hy', 'sv', 'en'];
+export const LANG_ORDER: LangCode[] = ['ka', 'pl', 'fr', 'es', 'hy', 'sv', 'no', 'da', 'en'];
 
 export const configs = Object.fromEntries(
   Object.values(configFiles).map((c) => [c.code, c]),
@@ -24,8 +24,8 @@ export interface SectionData {
   config: SectionConfig;
   categories: CategoryDef[];
   cards: Card[];
-  /** Number practice: makes a set of number cards for a seed. Only when the language has number pieces. */
-  practice?: (seed: number) => Card[];
+  /** Number practice: makes a set of number cards for a seed and practice deck. Only when the language has number pieces. */
+  practice?: (seed: number, deckId: string) => Card[];
 }
 
 export interface LangData {
@@ -58,12 +58,12 @@ export function buildLangData(config: LangConfig, files: { section: SectionId; c
   const sections: LangData['sections'] = {};
   for (const s of config.sections) {
     const categories = mergeCategories(s);
-    const practice = categories.some((c) => c.subdecks?.some((d) => d.id === PRACTICE_DECK));
+    const practice = categories.some((c) => c.subdecks?.some((d) => isPracticeDeck(d.id)));
     sections[s.id] = {
       config: s,
       categories,
       cards: [],
-      practice: practice && numberParts ? (seed) => practiceCards(numberParts, config.code, seed) : undefined,
+      practice: practice && numberParts ? (seed, deckId) => practiceCards(numberParts, config.code, seed, 40, practiceRange(deckId) ?? null) : undefined,
     };
   }
 

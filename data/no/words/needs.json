@@ -1,0 +1,467 @@
+[
+  {
+    "id": "jeg-vil-ha",
+    "text": "jeg vil ha",
+    "en": "I want (to have)",
+    "ru": "Я хочу",
+    "ipa": "/jæɪ ʋɪl ˈhɑː/",
+    "soundEn": "yai vil haa",
+    "soundRu": "яй вил хаа",
+    "context": "Прямо, но не грубо. Мягче: {{kan jeg få…?|кан яй фоо|можно мне…?}}",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 1
+    },
+    "audio": "audio/no/words/jeg-vil-ha.mp3",
+    "verified": false
+  },
+  {
+    "id": "kan-jeg-fa",
+    "text": "kan jeg få …?",
+    "say": "kan jeg få",
+    "en": "Can I have …?",
+    "ru": "Можно мне…?",
+    "ipa": "/kɑn jæɪ ˈfoː/",
+    "soundEn": "kan yai foh",
+    "soundRu": "кан яй фоо",
+    "context": "Главная вежливая просьба в кафе и магазине. Вместо «пожалуйста» — «спасибо» в конце.",
+    "categories": [
+      "verbs",
+      "restaurant",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 2
+    },
+    "audio": "audio/no/words/kan-jeg-fa.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeg-har",
+    "text": "jeg har",
+    "en": "I have",
+    "ru": "У меня есть",
+    "ipa": "/jæɪ ˈhɑːr/",
+    "soundEn": "yai haar",
+    "soundRu": "яй хаар",
+    "context": "Глагол не меняется по лицам: «я», «ты», «мы» — везде одна форма.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 3
+    },
+    "audio": "audio/no/words/jeg-har.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeg-trenger",
+    "text": "jeg trenger",
+    "en": "I need",
+    "ru": "Мне нужно",
+    "ipa": "/jæɪ ˈtrɛŋ.ər/",
+    "soundEn": "yai TRENG-er",
+    "soundRu": "яй трэ́нг-эр",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 4
+    },
+    "audio": "audio/no/words/jeg-trenger.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeg-forstar",
+    "text": "jeg forstår",
+    "en": "I understand",
+    "ru": "Я понимаю",
+    "ipa": "/jæɪ fɔˈʂtoːr/",
+    "soundEn": "yai fo-SHTOHR",
+    "soundRu": "яй фо-штоо́р",
+    "context": "{{rs|ш}} звучит как «ш»: «фо-штоо́р».",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 5
+    },
+    "audio": "audio/no/words/jeg-forstar.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeg-forstar-ikke",
+    "text": "jeg forstår ikke",
+    "en": "I don't understand",
+    "ru": "Я не понимаю",
+    "ipa": "/jæɪ fɔˈʂtoːr ˈɪ.kə/",
+    "soundEn": "yai fo-SHTOHR I-ke",
+    "soundRu": "яй фо-штоо́р и́-кэ",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 6
+    },
+    "audio": "audio/no/words/jeg-forstar-ikke.mp3",
+    "verified": false
+  },
+  {
+    "id": "snakke",
+    "text": "snakke",
+    "en": "To speak, to talk",
+    "ru": "Говорить",
+    "ipa": "/ˈsnɑ.kə/",
+    "soundEn": "SNA-ke",
+    "soundRu": "сна́-кэ",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 7
+    },
+    "audio": "audio/no/words/snakke.mp3",
+    "verified": false
+  },
+  {
+    "id": "betale",
+    "text": "betale",
+    "en": "To pay",
+    "ru": "Платить",
+    "ipa": "/beˈtɑː.lə/",
+    "soundEn": "be-TAA-le",
+    "soundRu": "бэ-таа́-лэ",
+    "categories": [
+      "verbs",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 8
+    },
+    "audio": "audio/no/words/betale.mp3",
+    "verified": false
+  },
+  {
+    "id": "kan",
+    "text": "kan",
+    "en": "Can",
+    "ru": "Могу, можно",
+    "ipa": "/kɑn/",
+    "soundEn": "kan",
+    "soundRu": "кан",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 9
+    },
+    "audio": "audio/no/words/kan.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeg-vet",
+    "text": "jeg vet",
+    "en": "I know",
+    "ru": "Я знаю",
+    "ipa": "/jæɪ ˈʋeːt/",
+    "soundEn": "yai veht",
+    "soundRu": "яй вээт",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 10
+    },
+    "audio": "audio/no/words/jeg-vet.mp3",
+    "verified": false
+  },
+  {
+    "id": "hjelp",
+    "text": "hjelp!",
+    "en": "Help!",
+    "ru": "Помогите!",
+    "ipa": "/jɛlp/",
+    "soundEn": "yelp",
+    "soundRu": "елп",
+    "context": "{{hj|й}}: {{h|—}} не читается. Скорая и пожарные: 113 и 110, полиция: 112.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 11
+    },
+    "audio": "audio/no/words/hjelp.mp3",
+    "verified": false
+  },
+  {
+    "id": "vann",
+    "text": "vann",
+    "en": "Water",
+    "ru": "Вода",
+    "ipa": "/ʋɑn/",
+    "soundEn": "van",
+    "soundRu": "ван",
+    "forms": [
+      {
+        "text": "et vann",
+        "soundRu": "эт ван",
+        "en": "water (an amount)",
+        "ru": "вода"
+      },
+      {
+        "text": "vannet",
+        "soundRu": "ва́-нэ",
+        "en": "the water",
+        "ru": "эта вода"
+      }
+    ],
+    "context": "Воду из-под крана в Норвегии пьют спокойно.",
+    "categories": [
+      "food-drinks"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 12
+    },
+    "audio": "audio/no/words/vann.mp3",
+    "verified": false
+  },
+  {
+    "id": "penger",
+    "text": "penger",
+    "en": "Money",
+    "ru": "Деньги",
+    "ipa": "/ˈpɛŋ.ər/",
+    "soundEn": "PENG-er",
+    "soundRu": "пэ́нг-эр",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 13
+    },
+    "audio": "audio/no/words/penger.mp3",
+    "verified": false
+  },
+  {
+    "id": "kort",
+    "text": "kort",
+    "en": "Card",
+    "ru": "Карта (банковская)",
+    "ipa": "/kʊʈ/",
+    "soundEn": "koot",
+    "soundRu": "кут",
+    "forms": [
+      {
+        "text": "et kort",
+        "soundRu": "эт кут",
+        "en": "a card",
+        "ru": "карта"
+      },
+      {
+        "text": "kortet",
+        "soundRu": "ку́-тэ",
+        "en": "the card",
+        "ru": "эта карта"
+      },
+      {
+        "text": "kort",
+        "soundRu": "кут",
+        "en": "cards",
+        "ru": "карты"
+      }
+    ],
+    "context": "Норвегия почти без наличных: карта принимается везде. {{rt|т}} сливаются в одно «т».",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 14
+    },
+    "audio": "audio/no/words/kort.mp3",
+    "verified": false
+  },
+  {
+    "id": "kontanter",
+    "text": "kontanter",
+    "en": "Cash",
+    "ru": "Наличные",
+    "ipa": "/kʊnˈtɑn.tər/",
+    "soundEn": "koon-TAN-ter",
+    "soundRu": "кун-та́н-тэр",
+    "context": "Наличные берут не везде.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 15
+    },
+    "audio": "audio/no/words/kontanter.mp3",
+    "verified": false
+  },
+  {
+    "id": "regningen",
+    "text": "regningen",
+    "en": "The bill",
+    "ru": "Счёт",
+    "ipa": "/ˈræɪ.nɪŋ.ən/",
+    "soundEn": "RAI-ning-en",
+    "soundRu": "рэ́й-нинг-эн",
+    "context": "{{eg|эй}} перед {{n|н}} звучит «эй»: {{regning|рэ́й-нинг|счёт}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 16
+    },
+    "audio": "audio/no/words/regningen.mp3",
+    "verified": false
+  },
+  {
+    "id": "billett",
+    "text": "billett",
+    "en": "Ticket",
+    "ru": "Билет",
+    "ipa": "/bɪˈlɛt/",
+    "soundEn": "bi-LET",
+    "soundRu": "би-лэ́т",
+    "forms": [
+      {
+        "text": "en billett",
+        "soundRu": "эн би-лэ́т",
+        "en": "a ticket",
+        "ru": "билет"
+      },
+      {
+        "text": "billetten",
+        "soundRu": "би-лэ́-тэн",
+        "en": "the ticket",
+        "ru": "этот билет"
+      },
+      {
+        "text": "billetter",
+        "soundRu": "би-лэ́-тэр",
+        "en": "tickets",
+        "ru": "билеты"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 17
+    },
+    "audio": "audio/no/words/billett.mp3",
+    "verified": false
+  },
+  {
+    "id": "mat",
+    "text": "mat",
+    "en": "Food",
+    "ru": "Еда",
+    "ipa": "/mɑːt/",
+    "soundEn": "maat",
+    "soundRu": "маат",
+    "categories": [
+      "food-basics"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 18
+    },
+    "audio": "audio/no/words/mat.mp3",
+    "verified": false
+  },
+  {
+    "id": "lege",
+    "text": "lege",
+    "en": "Doctor",
+    "ru": "Врач",
+    "ipa": "/ˈleː.ɡə/",
+    "soundEn": "LEH-ge",
+    "soundRu": "лээ́-гэ",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 19
+    },
+    "audio": "audio/no/words/lege.mp3",
+    "verified": false
+  },
+  {
+    "id": "politi",
+    "text": "politi",
+    "en": "Police",
+    "ru": "Полиция",
+    "ipa": "/pʊ.lɪˈtiː/",
+    "soundEn": "poo-li-TEE",
+    "soundRu": "пу-ли-тии́",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 20
+    },
+    "audio": "audio/no/words/politi.mp3",
+    "verified": false
+  },
+  {
+    "id": "nokkel",
+    "text": "nøkkel",
+    "en": "Key",
+    "ru": "Ключ",
+    "ipa": "/ˈnœ.kəl/",
+    "soundEn": "NU-kel",
+    "soundRu": "нё́-кэл",
+    "forms": [
+      {
+        "text": "en nøkkel",
+        "soundRu": "эн нё́-кэл",
+        "en": "a key",
+        "ru": "ключ"
+      },
+      {
+        "text": "nøkkelen",
+        "soundRu": "нё́-кэ-лэн",
+        "en": "the key",
+        "ru": "этот ключ"
+      },
+      {
+        "text": "nøkler",
+        "soundRu": "нё́-клэр",
+        "en": "keys",
+        "ru": "ключи"
+      }
+    ],
+    "categories": [
+      "home"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 21
+    },
+    "audio": "audio/no/words/nokkel.mp3",
+    "verified": false
+  }
+]

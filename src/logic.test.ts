@@ -4,13 +4,15 @@ import { getDeck, getMenu, getPackDeck, learnFirstCards } from './decks';
 import { STARRED, createPack, deletePack, inAnyPack, nextPackName, removeFromPack, renamePack, resolveIds, toggleId, togglePackCard } from './packs';
 import type { LangCode } from './types';
 import { formsOf, glyphFor, letterForms } from './letters';
-import { buildNumber, buildPrice, formula, frenchFormula, pluralForm, practiceCards, stressRu, type NumberParts } from './numbers';
+import { buildNumber, buildPrice, formula, frenchFormula, isPracticeDeck, pluralForm, practiceCards, practiceRange, stressRu, type NumberParts } from './numbers';
 import kaNumberParts from '../data/ka/number-parts.json';
 import plNumberParts from '../data/pl/number-parts.json';
 import frNumberParts from '../data/fr/number-parts.json';
 import esNumberParts from '../data/es/number-parts.json';
 import hyNumberParts from '../data/hy/number-parts.json';
 import svNumberParts from '../data/sv/number-parts.json';
+import noNumberParts from '../data/no/number-parts.json';
+import daNumberParts from '../data/da/number-parts.json';
 import { makeQuestion, makeRound, quizOn, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -432,6 +434,91 @@ describe('Swedish numbers', () => {
     expect(buildPrice(0, 50, parts).text).toBe('femtio öre');
     const prices = practiceCards(parts, 'sv', 3).filter((c) => c.id.startsWith('practice-price'));
     for (const c of prices) expect(c.en).toMatch(/^\d+,\d\d kr$/);
+  });
+});
+
+describe('Norwegian numbers', () => {
+  const parts = noNumberParts as unknown as NumberParts;
+  const n = (x: number) => buildNumber(x, parts);
+
+  it('glues tens and units, and puts "og" before the last part under a hundred', () => {
+    expect(n(0).text).toBe('null');
+    expect(n(7).text).toBe('sju');
+    expect(n(21).text).toBe('tjueen');
+    expect(n(40).text).toBe('førti');
+    expect(n(100).text).toBe('hundre');
+    expect(n(105).text).toBe('hundre og fem');
+    expect(n(125).text).toBe('hundre og tjuefem');
+    expect(n(200).text).toBe('to hundre');
+    expect(n(1000).text).toBe('tusen');
+    expect(n(1200).text).toBe('tusen to hundre');
+    expect(n(2005).text).toBe('to tusen og fem');
+    expect(n(1987).text).toBe('tusen ni hundre og åttisju');
+    expect(n(21_000).text).toBe('tjueen tusen');
+    expect(n(32).soundRu).toBe('трэ́-ти-туу');
+  });
+
+  it('says prices with krone / kroner and øre', () => {
+    expect(buildPrice(1, 0, parts).text).toBe('en krone');
+    expect(buildPrice(2, 50, parts).text).toBe('to kroner og femti øre');
+    expect(buildPrice(0, 50, parts).text).toBe('femti øre');
+    const prices = practiceCards(parts, 'no', 3).filter((c) => c.id.startsWith('practice-price'));
+    for (const c of prices) expect(c.en).toMatch(/^\d+,\d\d kr$/);
+  });
+});
+
+describe('Danish numbers', () => {
+  const parts = daNumberParts as unknown as NumberParts;
+  const n = (x: number) => buildNumber(x, parts);
+
+  it('puts the unit first with "og", and counts 50–90 in twenties', () => {
+    expect(n(21).text).toBe('enogtyve');
+    expect(n(50).text).toBe('halvtreds');
+    expect(n(73).text).toBe('treoghalvfjerds');
+    expect(n(99).text).toBe('nioghalvfems');
+    expect(n(100).text).toBe('hundrede');
+    expect(n(125).text).toBe('hundrede og femogtyve');
+    expect(n(2005).text).toBe('to tusind og fem');
+    expect(n(1987).text).toBe('tusind ni hundrede og syvogfirs');
+    expect(n(73).soundRu).toContain('ˀ');
+  });
+
+  it('says prices with krone / kroner and øre', () => {
+    expect(buildPrice(1, 0, parts).text).toBe('en krone');
+    expect(buildPrice(2, 50, parts).text).toBe('to kroner og halvtreds øre');
+  });
+
+  it('has a 50–99 practice deck that only asks numbers from 50 to 99', async () => {
+    const da = await loadLanguage('da');
+    const menu = getMenu(da, 'words', 'cat.numbers', all)!;
+    expect(menu.items.find((i) => i.key === 'cat.numbers-practice')?.cards).toHaveLength(40);
+    const item = menu.items.find((i) => i.key === 'cat.numbers-practice-50-99')!;
+    expect(item.cards.length).toBeGreaterThan(10);
+    const deck = getDeck(da, 'words', 'cat.numbers-practice-50-99', all)!;
+    expect(deck.generate).toBeTypeOf('function');
+    for (const c of [...item.cards, ...deck.generate!(7)]) {
+      const v = Number((c as WordCard).en);
+      expect(v >= 50 && v <= 99).toBe(true);
+    }
+  });
+});
+
+describe('number practice ranges', () => {
+  it('reads a range from the deck id', () => {
+    expect(practiceRange('numbers-practice')).toBeNull();
+    expect(practiceRange('numbers-practice-50-99')).toEqual([50, 99]);
+    expect(practiceRange('numbers-tens')).toBeUndefined();
+    expect(isPracticeDeck('numbers-practice-50-99')).toBe(true);
+    expect(isPracticeDeck('numbers-0-20')).toBe(false);
+  });
+  it('keeps a ranged deck to numbers inside the range', () => {
+    const cards = practiceCards(noNumberParts as unknown as NumberParts, 'no', 5, 40, [50, 99]);
+    expect(cards.length).toBeGreaterThan(10);
+    for (const c of cards) {
+      expect(c.id.startsWith('practice-price')).toBe(false);
+      const v = Number(c.en);
+      expect(v >= 50 && v <= 99).toBe(true);
+    }
   });
 });
 

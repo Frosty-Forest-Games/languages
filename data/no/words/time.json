@@ -1,0 +1,476 @@
+[
+  {
+    "id": "i-dag",
+    "text": "i dag",
+    "en": "Today",
+    "ru": "Сегодня",
+    "ipa": "/i ˈdɑːɡ/",
+    "soundEn": "i daag",
+    "soundRu": "и дааг",
+    "context": "Пишут и слитно: {{idag|и-даа́г|сегодня}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/i-dag.mp3",
+    "verified": false
+  },
+  {
+    "id": "i-morgen",
+    "text": "i morgen",
+    "en": "Tomorrow",
+    "ru": "Завтра",
+    "ipa": "/i ˈmɔːɳ/",
+    "soundEn": "i mohn",
+    "soundRu": "и моон",
+    "context": "{{morgen|моон|утро}} звучит одним слогом.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/i-morgen.mp3",
+    "verified": false
+  },
+  {
+    "id": "i-gar",
+    "text": "i går",
+    "en": "Yesterday",
+    "ru": "Вчера",
+    "ipa": "/i ˈɡoːr/",
+    "soundEn": "i gohr",
+    "soundRu": "и гоор",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/i-gar.mp3",
+    "verified": false
+  },
+  {
+    "id": "na",
+    "text": "nå",
+    "en": "Now",
+    "ru": "Сейчас",
+    "ipa": "/noː/",
+    "soundEn": "noh",
+    "soundRu": "ноо",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/na.mp3",
+    "verified": false
+  },
+  {
+    "id": "senere",
+    "text": "senere",
+    "en": "Later",
+    "ru": "Позже",
+    "ipa": "/ˈseː.nə.rə/",
+    "soundEn": "SEH-ne-re",
+    "soundRu": "сээ́-нэ-рэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/senere.mp3",
+    "verified": false
+  },
+  {
+    "id": "snart",
+    "text": "snart",
+    "en": "Soon",
+    "ru": "Скоро",
+    "ipa": "/snɑːʈ/",
+    "soundEn": "snaat",
+    "soundRu": "снаат",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/snart.mp3",
+    "verified": false
+  },
+  {
+    "id": "tidlig",
+    "text": "tidlig",
+    "en": "Early",
+    "ru": "Рано",
+    "ipa": "/ˈtiː.li/",
+    "soundEn": "TEE-li",
+    "soundRu": "тии́-ли",
+    "context": "В {{-lig|-ли}} буква {{g|—}} не читается.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/tidlig.mp3",
+    "verified": false
+  },
+  {
+    "id": "sent",
+    "text": "sent",
+    "en": "Late",
+    "ru": "Поздно",
+    "ipa": "/seːnt/",
+    "soundEn": "sehnt",
+    "soundRu": "сээнт",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/sent.mp3",
+    "verified": false
+  },
+  {
+    "id": "allerede",
+    "text": "allerede",
+    "en": "Already",
+    "ru": "Уже",
+    "ipa": "/ɑ.ləˈreː.də/",
+    "soundEn": "a-le-REH-de",
+    "soundRu": "а-лэ-рээ́-дэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/allerede.mp3",
+    "verified": false
+  },
+  {
+    "id": "fortsatt",
+    "text": "fortsatt",
+    "en": "Still",
+    "ru": "Всё ещё",
+    "ipa": "/ˈfʊʈ.sɑt/",
+    "soundEn": "FOOT-sat",
+    "soundRu": "фу́т-сат",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/fortsatt.mp3",
+    "verified": false
+  },
+  {
+    "id": "alltid",
+    "text": "alltid",
+    "en": "Always",
+    "ru": "Всегда",
+    "ipa": "/ˈɑl.tiː/",
+    "soundEn": "AL-tee",
+    "soundRu": "а́л-тии",
+    "context": "Конечная {{d|—}} не читается.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/alltid.mp3",
+    "verified": false
+  },
+  {
+    "id": "aldri",
+    "text": "aldri",
+    "en": "Never",
+    "ru": "Никогда",
+    "ipa": "/ˈɑl.drɪ/",
+    "soundEn": "AL-dri",
+    "soundRu": "а́л-дри",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/aldri.mp3",
+    "verified": false
+  },
+  {
+    "id": "ofte",
+    "text": "ofte",
+    "en": "Often",
+    "ru": "Часто",
+    "ipa": "/ˈɔf.tə/",
+    "soundEn": "OF-te",
+    "soundRu": "о́ф-тэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/ofte.mp3",
+    "verified": false
+  },
+  {
+    "id": "noen-ganger",
+    "text": "noen ganger",
+    "en": "Sometimes",
+    "ru": "Иногда",
+    "ipa": "/ˈnuː.ən ˈɡɑŋ.ər/",
+    "soundEn": "NOO-en GANG-er",
+    "soundRu": "нуу́-эн га́нг-эр",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/noen-ganger.mp3",
+    "verified": false
+  },
+  {
+    "id": "morgen",
+    "text": "morgen",
+    "en": "Morning",
+    "ru": "Утро",
+    "ipa": "/ˈmɔːɳ/",
+    "soundEn": "mohn",
+    "soundRu": "моон",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/morgen.mp3",
+    "verified": false
+  },
+  {
+    "id": "ettermiddag",
+    "text": "ettermiddag",
+    "en": "Afternoon",
+    "ru": "День, после обеда",
+    "ipa": "/ˈɛ.tər.mɪ.dɑːɡ/",
+    "soundEn": "E-ter-mi-daag",
+    "soundRu": "э́-тэр-ми-дааг",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/ettermiddag.mp3",
+    "verified": false
+  },
+  {
+    "id": "kveld",
+    "text": "kveld",
+    "en": "Evening",
+    "ru": "Вечер",
+    "ipa": "/kʋɛl/",
+    "soundEn": "kvel",
+    "soundRu": "квэл",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/kveld.mp3",
+    "verified": false
+  },
+  {
+    "id": "natt",
+    "text": "natt",
+    "en": "Night",
+    "ru": "Ночь",
+    "ipa": "/nɑt/",
+    "soundEn": "nat",
+    "soundRu": "нат",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/natt.mp3",
+    "verified": false
+  },
+  {
+    "id": "dag",
+    "text": "dag",
+    "en": "Day",
+    "ru": "День",
+    "ipa": "/dɑːɡ/",
+    "soundEn": "daag",
+    "soundRu": "дааг",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/dag.mp3",
+    "verified": false
+  },
+  {
+    "id": "uke",
+    "text": "uke",
+    "en": "Week",
+    "ru": "Неделя",
+    "ipa": "/ˈʉː.kə/",
+    "soundEn": "OO-ke",
+    "soundRu": "юю́-кэ",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/uke.mp3",
+    "verified": false
+  },
+  {
+    "id": "maned",
+    "text": "måned",
+    "en": "Month",
+    "ru": "Месяц",
+    "ipa": "/ˈmoː.nət/",
+    "soundEn": "MOH-net",
+    "soundRu": "моо́-нэт",
+    "context": "Конечная {{d|т}} звучит как «т».",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/maned.mp3",
+    "verified": false
+  },
+  {
+    "id": "ar",
+    "text": "år",
+    "en": "Year",
+    "ru": "Год",
+    "ipa": "/oːr/",
+    "soundEn": "ohr",
+    "soundRu": "оор",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/ar.mp3",
+    "verified": false
+  },
+  {
+    "id": "time",
+    "text": "time",
+    "en": "Hour",
+    "ru": "Час",
+    "ipa": "/ˈtiː.mə/",
+    "soundEn": "TEE-me",
+    "soundRu": "тии́-мэ",
+    "context": "Не путать с английским: {{time|тии́-мэ|час}} — это «час», а «время» — {{tid|тии|время}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/time.mp3",
+    "verified": false
+  },
+  {
+    "id": "minutt",
+    "text": "minutt",
+    "en": "Minute",
+    "ru": "Минута",
+    "ipa": "/mɪˈnʉt/",
+    "soundEn": "mi-NUT",
+    "soundRu": "ми-ню́т",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/minutt.mp3",
+    "verified": false
+  },
+  {
+    "id": "kvarter",
+    "text": "kvarter",
+    "en": "A quarter of an hour",
+    "ru": "Четверть часа",
+    "ipa": "/kʋɑˈʈeːr/",
+    "soundEn": "kva-TEHR",
+    "soundRu": "ква-тээ́р",
+    "categories": [
+      "time-words"
+    ],
+    "audio": "audio/no/words/kvarter.mp3",
+    "verified": false
+  },
+  {
+    "id": "rule-what-time",
+    "title": "What time is it? It's three",
+    "rule": "Спрашивают {{Hva er klokka?|ва эр кло́-ка|Который час?}} Отвечают {{Klokka er tre.|кло́-ка эр трээ|Три часа.}} Официально пишут {{klokken|кло́-кэн|часы}}; в речи чаще {{klokka|кло́-ка|часы}}.",
+    "examples": [
+      {
+        "text": "Hva er klokka?",
+        "ipa": "/ʋɑ ær ˈklɔ.kɑ/",
+        "soundRu": "ва эр кло́-ка",
+        "en": "What time is it?",
+        "ru": "Который час?",
+        "audio": "audio/no/words/hva-er-klokka-rule.mp3"
+      },
+      {
+        "text": "Klokka er tre.",
+        "ipa": "/ˈklɔ.kɑ ær ˈtreː/",
+        "soundRu": "кло́-ка эр трээ",
+        "en": "It's three o'clock.",
+        "ru": "Три часа.",
+        "audio": "audio/no/words/klokka-er-tre-rule.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-halv",
+    "pattern": "halv",
+    "title": "Half past: halv + the next hour",
+    "rule": "Как в русском «половина третьего»: {{halv tre|хал трээ|половина третьего}} — это 2:30, а не 3:30. В {{halv|хал|половина}} буква {{v|—}} не читается.",
+    "examples": [
+      {
+        "text": "halv tre",
+        "ipa": "/hɑl ˈtreː/",
+        "soundRu": "хал трээ",
+        "en": "2:30",
+        "ru": "половина третьего",
+        "audio": "audio/no/words/halv-tre-rule.mp3"
+      },
+      {
+        "text": "halv ni",
+        "ipa": "/hɑl ˈniː/",
+        "soundRu": "хал нии",
+        "en": "8:30",
+        "ru": "половина девятого",
+        "audio": "audio/no/words/halv-ni-rule.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-over-pa",
+    "pattern": "over / på",
+    "title": "Past and to: over and på",
+    "rule": "{{over|оо́-вэр|после}} — «после», {{på|поо|до, без}} — «без»: {{kvart over to|кват оо́-вэр туу|четверть третьего}} = 2:15, {{kvart på tre|кват поо трээ|без четверти три}} = 2:45. Минуты считают и от половины: {{fem på halv tre|фэм поо хал трээ|без пяти полтретьего}} = 2:25.",
+    "examples": [
+      {
+        "text": "kvart over to",
+        "ipa": "/kʋɑʈ ˈoː.ʋər ˈtuː/",
+        "soundRu": "кват оо́-вэр туу",
+        "en": "2:15",
+        "ru": "четверть третьего",
+        "audio": "audio/no/words/kvart-over-to-rule.mp3"
+      },
+      {
+        "text": "kvart på tre",
+        "ipa": "/kʋɑʈ poː ˈtreː/",
+        "soundRu": "кват поо трээ",
+        "en": "2:45",
+        "ru": "без четверти три",
+        "audio": "audio/no/words/kvart-pa-tre-rule.mp3"
+      },
+      {
+        "text": "fem på halv tre",
+        "ipa": "/fɛm poː hɑl ˈtreː/",
+        "soundRu": "фэм поо хал трээ",
+        "en": "2:25",
+        "ru": "без пяти полтретьего",
+        "audio": "audio/no/words/fem-pa-halv-tre-rule.mp3"
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-dates",
+    "title": "Dates: syttende mai",
+    "rule": "Число — порядковое, с точкой: {{17. mai|сю́-тэ-нэ май|семнадцатое мая}} — День конституции, главный праздник страны. Месяцы пишутся с маленькой буквы.",
+    "examples": [
+      {
+        "text": "syttende mai",
+        "ipa": "/ˈsʏ.tə.nə ˈmɑɪ/",
+        "soundRu": "сю́-тэ-нэ май",
+        "en": "17 May",
+        "ru": "семнадцатое мая",
+        "audio": "audio/no/words/syttende-mai-rule.mp3"
+      },
+      {
+        "text": "første januar",
+        "ipa": "/ˈfœʂ.tə jɑ.nʉˈɑːr/",
+        "soundRu": "фё́ш-тэ я-ню-аа́р",
+        "en": "1 January",
+        "ru": "первое января",
+        "audio": "audio/no/words/forste-januar-rule.mp3"
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
+  }
+]

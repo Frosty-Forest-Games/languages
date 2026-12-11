@@ -1,0 +1,424 @@
+[
+  {
+    "id": "forste",
+    "text": "første",
+    "en": "1st",
+    "ru": "Первый",
+    "ipa": "/ˈfœɐ̯.stə/",
+    "soundEn": "FUA-ste",
+    "soundRu": "фё́а-стэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/forste.mp3",
+    "verified": false,
+    "context": "В датах пишут цифру с точкой и {{den|дэн|артикль}} перед ней: {{den 1. maj|дэн фё́а-стэ май|первое мая}}."
+  },
+  {
+    "id": "anden",
+    "text": "anden",
+    "en": "2nd",
+    "ru": "Второй",
+    "ipa": "/ˈæ.nən/",
+    "soundEn": "E-nen",
+    "soundRu": "э́-нэн",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/anden.mp3",
+    "verified": false,
+    "context": "{{d|—}} после {{n|н}} не читается."
+  },
+  {
+    "id": "tredje",
+    "text": "tredje",
+    "en": "3rd",
+    "ru": "Третий",
+    "ipa": "/ˈtʁɛð.jə/",
+    "soundEn": "TRETH-ye",
+    "soundRu": "трэ́ð-е",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/tredje.mp3",
+    "verified": false
+  },
+  {
+    "id": "fjerde",
+    "text": "fjerde",
+    "en": "4th",
+    "ru": "Четвёртый",
+    "ipa": "/ˈfjɑː.ɐ/",
+    "soundEn": "FYAA-a",
+    "soundRu": "фьяа́-а",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/fjerde.mp3",
+    "verified": false,
+    "context": "{{d|—}} не читается: «фья́а-а»."
+  },
+  {
+    "id": "femte",
+    "text": "femte",
+    "en": "5th",
+    "ru": "Пятый",
+    "ipa": "/ˈfɛm.tə/",
+    "soundEn": "FEM-te",
+    "soundRu": "фэ́м-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/femte.mp3",
+    "verified": false
+  },
+  {
+    "id": "sjette",
+    "text": "sjette",
+    "en": "6th",
+    "ru": "Шестой",
+    "ipa": "/ˈʃɛː.tə/",
+    "soundEn": "SHEH-te",
+    "soundRu": "шээ́-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/sjette.mp3",
+    "verified": false
+  },
+  {
+    "id": "syvende",
+    "text": "syvende",
+    "en": "7th",
+    "ru": "Седьмой",
+    "ipa": "/ˈsyː.və.nə/",
+    "soundEn": "SÜÜ-ve-ne",
+    "soundRu": "сюю́-вэ-нэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/syvende.mp3",
+    "verified": false
+  },
+  {
+    "id": "ottende",
+    "text": "ottende",
+    "en": "8th",
+    "ru": "Восьмой",
+    "ipa": "/ˈʌ.tə.nə/",
+    "soundEn": "O-te-ne",
+    "soundRu": "о́-тэ-нэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/ottende.mp3",
+    "verified": false
+  },
+  {
+    "id": "niende",
+    "text": "niende",
+    "en": "9th",
+    "ru": "Девятый",
+    "ipa": "/ˈniː.ə.nə/",
+    "soundEn": "NEE-e-ne",
+    "soundRu": "нии́-э-нэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/niende.mp3",
+    "verified": false
+  },
+  {
+    "id": "tiende",
+    "text": "tiende",
+    "en": "10th",
+    "ru": "Десятый",
+    "ipa": "/ˈtiː.ə.nə/",
+    "soundEn": "TEE-e-ne",
+    "soundRu": "тии́-э-нэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/tiende.mp3",
+    "verified": false
+  },
+  {
+    "id": "tyvende",
+    "text": "tyvende",
+    "en": "20th",
+    "ru": "Двадцатый",
+    "ipa": "/ˈtyː.və.nə/",
+    "soundEn": "TÜÜ-ve-ne",
+    "soundRu": "тюю́-вэ-нэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/tyvende.mp3",
+    "verified": false
+  },
+  {
+    "id": "sidste",
+    "text": "sidste",
+    "en": "Last",
+    "ru": "Последний",
+    "ipa": "/ˈsi.stə/",
+    "soundEn": "SI-ste",
+    "soundRu": "си́-стэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/da/words/sidste.mp3",
+    "verified": false
+  },
+  {
+    "id": "rule-units-first",
+    "pattern": "og",
+    "title": "Units first, then “og”, then tens",
+    "rule": "Как в немецком: сначала единицы, потом {{og|о|и}}, потом десятки, и всё одним словом: {{femogtyve|фэмˀ-о-тюю́-вэ|двадцать пять}} = «пять-и-двадцать». Будьте внимательны, когда записываете номер телефона или цену.",
+    "examples": [
+      {
+        "text": "enogtyve",
+        "ipa": "/eːˀn.ʌ.ˈtyː.və/",
+        "soundRu": "ээˀн-о-тюю́-вэ",
+        "en": "21",
+        "ru": "двадцать один",
+        "audio": "audio/da/words/enogtyve-rule.mp3"
+      },
+      {
+        "text": "femogtredive",
+        "ipa": "/fɛmˀ.ʌ.ˈtʁɑð.və/",
+        "soundRu": "фэмˀ-о-тра́ð-вэ",
+        "en": "35",
+        "ru": "тридцать пять",
+        "audio": "audio/da/words/femogtredive-rule.mp3"
+      },
+      {
+        "text": "toogfyrre",
+        "ipa": "/toˀ.ʌ.ˈfœː.ɐ/",
+        "soundRu": "тоˀ-о-фёё́-а",
+        "en": "42",
+        "ru": "сорок два",
+        "audio": "audio/da/words/toogfyrre-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Ударение в составных числах вроде {{femogtyve|фэмˀ-о-тюю́-вэ|двадцать пять}} проверить у носителя: в приложении знак ударения стоит на десятках, а единицы несут стёд."
+  },
+  {
+    "id": "rule-twenties",
+    "pattern": "halvtreds tres halvfjerds firs halvfems",
+    "title": "50 to 90: counting in twenties",
+    "rule": "Десятки от 50 до 90 — это старый счёт двадцатками. {{tres|трэс|шестьдесят}} = 3 × 20, {{firs|фиаˀс|восемьдесят}} = 4 × 20. {{halv|хэл|половина}} работает как русское «полтора»: «полтора» — это «половина второго», то есть 1,5, а «половина третьей» — 2,5. Поэтому {{halvtreds|хэл-трэ́с|пятьдесят}} = 2,5 × 20, {{halvfjerds|хэл-фье́ас|семьдесят}} = 3,5 × 20, {{halvfems|хэл-фэ́мˀс|девяносто}} = 4,5 × 20. Сами датчане об этом не думают: просто запоминают слова.",
+    "examples": [
+      {
+        "text": "halvtreds",
+        "ipa": "/hælˈtʁɛs/",
+        "soundRu": "хэл-трэ́с",
+        "en": "50",
+        "ru": "пятьдесят",
+        "audio": "audio/da/words/halvtreds-rule.mp3"
+      },
+      {
+        "text": "tres",
+        "ipa": "/tʁɛs/",
+        "soundRu": "трэс",
+        "en": "60",
+        "ru": "шестьдесят",
+        "audio": "audio/da/words/tres-rule.mp3"
+      },
+      {
+        "text": "halvfjerds",
+        "ipa": "/hælˈfjɛɐ̯s/",
+        "soundRu": "хэл-фье́ас",
+        "en": "70",
+        "ru": "семьдесят",
+        "audio": "audio/da/words/halvfjerds-rule.mp3"
+      },
+      {
+        "text": "firs",
+        "ipa": "/fiɐ̯ˀs/",
+        "soundRu": "фиаˀс",
+        "en": "80",
+        "ru": "восемьдесят",
+        "audio": "audio/da/words/firs-rule.mp3"
+      },
+      {
+        "text": "halvfems",
+        "ipa": "/hælˈfɛmˀs/",
+        "soundRu": "хэл-фэ́мˀс",
+        "en": "90",
+        "ru": "девяносто",
+        "audio": "audio/da/words/halvfems-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-73",
+    "title": "Putting it together: 73",
+    "rule": "73 = «три-и-семьдесят»: {{tre|трэˀ|три}} + {{og|о|и}} + {{halvfjerds|хэл-фье́ас|семьдесят}} = {{treoghalvfjerds|трэˀ-о-хэл-фье́ас|семьдесят три}}. Для тренировки есть отдельная колода с числами от 50 до 99.",
+    "examples": [
+      {
+        "text": "treoghalvfjerds",
+        "ipa": "/tʁæˀ.ʌ.hæl.ˈfjɛɐ̯s/",
+        "soundRu": "трэˀ-о-хэл-фье́ас",
+        "en": "73",
+        "ru": "семьдесят три",
+        "audio": "audio/da/words/treoghalvfjerds-rule.mp3"
+      },
+      {
+        "text": "femogtres",
+        "ipa": "/fɛmˀ.ʌ.tʁɛs/",
+        "soundRu": "фэмˀ-о-трэс",
+        "en": "65",
+        "ru": "шестьдесят пять",
+        "audio": "audio/da/words/femogtres-rule.mp3"
+      },
+      {
+        "text": "nioghalvfems",
+        "ipa": "/niˀ.ʌ.hæl.ˈfɛmˀs/",
+        "soundRu": "ниˀ-о-хэл-фэ́мˀс",
+        "en": "99",
+        "ru": "девяносто девять",
+        "audio": "audio/da/words/nioghalvfems-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-og",
+    "pattern": "og",
+    "title": "“og” before the last part",
+    "rule": "Сотни и тысячи пишутся отдельными словами, а перед последней частью меньше ста ставят {{og|о|и}}: {{hundrede og fem|ху́н-ра-ðэ о фэмˀ|сто пять}}.",
+    "examples": [
+      {
+        "text": "hundrede og fem",
+        "ipa": "/ˈhun.ʁɐ.ðə ʌ ˈfɛmˀ/",
+        "soundRu": "ху́н-ра-ðэ о фэмˀ",
+        "en": "105",
+        "ru": "сто пять",
+        "audio": "audio/da/words/hundrede-og-fem-rule.mp3"
+      },
+      {
+        "text": "to hundrede og halvtreds",
+        "ipa": "/toˀ ˈhun.ʁɐ.ðə ʌ hælˈtʁɛs/",
+        "soundRu": "тоˀ ху́н-ра-ðэ о хэл-трэ́с",
+        "en": "250",
+        "ru": "двести пятьдесят",
+        "audio": "audio/da/words/to-hundrede-og-halvtreds-rule.mp3"
+      },
+      {
+        "text": "tusind og tyve",
+        "ipa": "/ˈtuːˀ.sən ʌ ˈtyː.və/",
+        "soundRu": "туу́ˀ-сэн о тюю́-вэ",
+        "en": "1020",
+        "ru": "тысяча двадцать",
+        "audio": "audio/da/words/tusind-og-tyve-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-en-et",
+    "pattern": "en / et",
+    "title": "One: en or et",
+    "rule": "«Один» согласуется с родом слова: {{en bil|эн бииˀл|одна машина}}, {{et hus|эт хууˀс|один дом}} (средний род). При счёте говорят {{en|ээˀн|один}}.",
+    "examples": [
+      {
+        "text": "en bil",
+        "ipa": "/en ˈbiːˀl/",
+        "soundRu": "эн бииˀл",
+        "en": "one car",
+        "ru": "одна машина",
+        "audio": "audio/da/words/en-bil-rule.mp3"
+      },
+      {
+        "text": "et hus",
+        "ipa": "/et ˈhuːˀs/",
+        "soundRu": "эт хууˀс",
+        "en": "one house",
+        "ru": "один дом",
+        "audio": "audio/da/words/et-hus-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-years",
+    "title": "Years: in hundreds",
+    "rule": "Годы до 2000 говорят сотнями: 1987 — {{nitten hundrede og syvogfirs|нэ́-тэн ху́н-ра-ðэ о сюуˀ-о-фиаˀс|тысяча девятьсот восемьдесят семь}}. После 2000 — как обычное число: {{to tusind og fireogtyve|тоˀ туу́ˀ-сэн о фии́-а-о-тюю́-вэ|две тысячи двадцать четыре}}.",
+    "examples": [
+      {
+        "text": "nitten hundrede og syvogfirs",
+        "ipa": "/ˈne.tən ˈhun.ʁɐ.ðə ʌ sywˀ.ʌ.fiɐ̯ˀs/",
+        "soundRu": "нэ́-тэн ху́н-ра-ðэ о сюуˀ-о-фиаˀс",
+        "en": "the year 1987",
+        "ru": "1987 год",
+        "audio": "audio/da/words/nitten-hundrede-og-syvogfirs-rule.mp3"
+      },
+      {
+        "text": "to tusind og fireogtyve",
+        "ipa": "/toˀ ˈtuːˀ.sən ʌ ˈfiː.ɐ.ʌ.ˈtyː.və/",
+        "soundRu": "тоˀ туу́ˀ-сэн о фии́-а-о-тюю́-вэ",
+        "en": "the year 2024",
+        "ru": "2024 год",
+        "audio": "audio/da/words/to-tusind-og-fireogtyve-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-prices",
+    "pattern": "kr",
+    "title": "Prices: kroner",
+    "rule": "Цена: {{tyve kroner|тюю́-вэ кроо́-на|двадцать крон}}, но {{en krone|ээˀн кроо́-нэ|одна крона}}. Сотая часть — {{øre|ёё́-а|эре}}; из монет в эре осталась только 50. В магазине «19,95» часто говорят коротко: {{nitten femoghalvfems|нэ́-тэн фэмˀ-о-хэл-фэ́мˀс|девятнадцать девяносто пять}}.",
+    "examples": [
+      {
+        "text": "en krone",
+        "ipa": "/eːˀn ˈkʁoː.nə/",
+        "soundRu": "ээˀн кроо́-нэ",
+        "en": "1 kr",
+        "ru": "одна крона",
+        "audio": "audio/da/words/en-krone-rule.mp3"
+      },
+      {
+        "text": "tyve kroner",
+        "ipa": "/ˈtyː.və ˈkʁoː.nɐ/",
+        "soundRu": "тюю́-вэ кроо́-на",
+        "en": "20 kr",
+        "ru": "двадцать крон",
+        "audio": "audio/da/words/tyve-kroner-rule.mp3"
+      },
+      {
+        "text": "nitten femoghalvfems",
+        "ipa": "/ˈne.tən fɛmˀ.ʌ.hæl.ˈfɛmˀs/",
+        "soundRu": "нэ́-тэн фэмˀ-о-хэл-фэ́мˀс",
+        "en": "19,95 kr",
+        "ru": "девятнадцать девяносто пять",
+        "audio": "audio/da/words/nitten-femoghalvfems-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  }
+]

@@ -1,0 +1,205 @@
+[
+  {
+    "id": "ae",
+    "pattern": "æ",
+    "title": "Æ: an open “e”",
+    "ipa": "/ɛː/ / /ɛ/",
+    "soundEn": "eh / e",
+    "soundRu": "ээ / э",
+    "rule": "{{æ|ээ}} — открытое «э». Долгий звук в чтении записан двумя буквами.",
+    "examples": [
+      {
+        "text": "æble",
+        "ipa": "/ˈɛː.blə/",
+        "soundRu": "ээ́-блэ",
+        "en": "apple",
+        "ru": "яблоко",
+        "audio": "audio/da/reading/aeble.mp3"
+      },
+      {
+        "text": "æg",
+        "ipa": "/ɛːˀɡ/",
+        "soundRu": "ээˀг",
+        "en": "egg",
+        "ru": "яйцо",
+        "audio": "audio/da/reading/aeg.mp3"
+      },
+      {
+        "text": "læse",
+        "ipa": "/ˈlɛː.sə/",
+        "soundRu": "лээ́-сэ",
+        "en": "to read",
+        "ru": "читать",
+        "audio": "audio/da/reading/laese.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "o-slash",
+    "pattern": "ø",
+    "title": "Ø: “e” with rounded lips",
+    "ipa": "/ø/ / /œ/",
+    "soundEn": "u / u",
+    "soundRu": "ё / ё",
+    "rule": "{{ø|ё}} — как «э», но с губами трубочкой. В чтении — «ё» без «й» в начале: {{øl|ёл|пиво}} — «ёл». Перед {{j|й}} звучит «о»: {{øje|о́й-э|глаз}}.",
+    "examples": [
+      {
+        "text": "øl",
+        "ipa": "/øl/",
+        "soundRu": "ёл",
+        "en": "beer",
+        "ru": "пиво",
+        "audio": "audio/da/reading/ol.mp3"
+      },
+      {
+        "text": "søster",
+        "ipa": "/ˈsøs.tɐ/",
+        "soundRu": "сё́с-та",
+        "en": "sister",
+        "ru": "сестра",
+        "audio": "audio/da/reading/soster.mp3"
+      },
+      {
+        "text": "rød",
+        "ipa": "/ʁœðˀ/",
+        "soundRu": "рёðˀ",
+        "en": "red",
+        "ru": "красный",
+        "audio": "audio/da/reading/rod.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "a-ring",
+    "pattern": "å",
+    "title": "Å: an open “o”",
+    "ipa": "/ɔː/ / /ɔ/",
+    "soundEn": "oh / o",
+    "soundRu": "оо / о",
+    "rule": "{{å|о}} — открытое «о», а не «а». В старых названиях вместо {{å|о}} пишут {{aa|о}}: {{Aalborg|о́л-бооˀ|Ольборг (город)}}.",
+    "examples": [
+      {
+        "text": "på",
+        "ipa": "/pɔˀ/",
+        "soundRu": "поˀ",
+        "en": "on",
+        "ru": "на",
+        "audio": "audio/da/reading/pa.mp3"
+      },
+      {
+        "text": "år",
+        "ipa": "/ɔːˀ/",
+        "soundRu": "ооˀ",
+        "en": "year",
+        "ru": "год",
+        "audio": "audio/da/reading/ar.mp3"
+      },
+      {
+        "text": "åben",
+        "ipa": "/ˈɔː.bən/",
+        "soundRu": "оо́-бэн",
+        "en": "open",
+        "ru": "открытый",
+        "audio": "audio/da/reading/aben-r.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "y",
+    "pattern": "y",
+    "title": "Y: “ee” with rounded lips",
+    "ipa": "/yː/ / /y/",
+    "soundEn": "üü / ü",
+    "soundRu": "юю / ю",
+    "rule": "{{y|ю}} — «и» с губами трубочкой. В чтении — «ю». Иногда звучит как {{ø|ё}}: {{sytten|сё́-тэн|семнадцать}}.",
+    "examples": [
+      {
+        "text": "by",
+        "ipa": "/byˀ/",
+        "soundRu": "бюˀ",
+        "en": "town, city",
+        "ru": "город",
+        "audio": "audio/da/reading/by.mp3"
+      },
+      {
+        "text": "lys",
+        "ipa": "/lyːˀs/",
+        "soundRu": "лююˀс",
+        "en": "light",
+        "ru": "свет",
+        "audio": "audio/da/reading/lys.mp3"
+      },
+      {
+        "text": "syv",
+        "ipa": "/sywˀ/",
+        "soundRu": "сюуˀ",
+        "en": "seven",
+        "ru": "семь",
+        "audio": "audio/da/reading/syv.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "a",
+    "pattern": "a",
+    "title": "A: often an “e”",
+    "ipa": "/æ/ / /ɑ/",
+    "soundEn": "e / a",
+    "soundRu": "э / а",
+    "rule": "В датском около 20 гласных звуков, а букв всего девять, поэтому одна буква читается по-разному. {{a|э}} чаще всего звучит близко к «э»: {{mad|мэð|еда}}. Рядом с {{r|р}} и перед {{k|к}}, {{ng|нг}} — «а»: {{tak|так|спасибо}}. Как читать, видно по чтению каждого слова.",
+    "examples": [
+      {
+        "text": "mad",
+        "ipa": "/mæð/",
+        "soundRu": "мэð",
+        "en": "food",
+        "ru": "еда",
+        "audio": "audio/da/reading/mad-a.mp3"
+      },
+      {
+        "text": "kat",
+        "ipa": "/kæt/",
+        "soundRu": "кэт",
+        "en": "cat",
+        "ru": "кошка",
+        "audio": "audio/da/reading/kat.mp3"
+      },
+      {
+        "text": "tak",
+        "ipa": "/tɑk/",
+        "soundRu": "так",
+        "en": "thanks",
+        "ru": "спасибо",
+        "audio": "audio/da/reading/tak-a.mp3"
+      },
+      {
+        "text": "far",
+        "ipa": "/fɑːˀ/",
+        "soundRu": "фааˀ",
+        "en": "father",
+        "ru": "отец",
+        "audio": "audio/da/reading/far.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  }
+]

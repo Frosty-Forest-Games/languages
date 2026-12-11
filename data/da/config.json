@@ -1,0 +1,64 @@
+{
+  "code": "da",
+  "name": "Danish",
+  "nativeName": "dansk",
+  "flag": "🇩🇰",
+  "motif": "æ",
+  "accent": { "light": "#c8102e", "dark": "#ff9aa2" },
+  "textScale": 1,
+  "cardKind": "standard",
+  "quiz": false,
+  "sections": [
+    {
+      "id": "reading",
+      "name": "Reading",
+      "icon": "🗣",
+      "layout": "reading",
+      "categories": [
+        { "id": "letters", "name": "Special letters", "icon": "🔤" },
+        { "id": "sounds", "name": "Letters that change their sound", "icon": "🔀" },
+        { "id": "rules", "name": "Reading rules", "icon": "📏" },
+        { "id": "expect", "name": "Expect this: written vs spoken", "icon": "👂" }
+      ]
+    },
+    {
+      "id": "words",
+      "name": "Words",
+      "icon": "📖",
+      "layout": "standard",
+      "sharedCategories": "words",
+      "categories": [
+        { "id": "numbers", "name": "Numbers", "icon": "🔢", "pinned": true, "subdecks": [
+          { "id": "numbers-0-20", "name": "0–20" },
+          { "id": "numbers-tens", "name": "Tens" },
+          { "id": "numbers-hundreds", "name": "Hundreds" },
+          { "id": "numbers-thousands", "name": "Thousands" },
+          { "id": "numbers-ordinals", "name": "Ordinals" },
+          { "id": "numbers-rules", "name": "Rules: building any number" },
+          { "id": "numbers-practice", "name": "Number practice" },
+          { "id": "numbers-practice-50-99", "name": "Practice: 50–99" }
+        ] }
+      ],
+      "learnFirst": {
+        "title": "Learn first",
+        "subtitle": "Essential survival words",
+        "decks": [
+          { "id": "politeness", "name": "Politeness and basics", "icon": "👋" },
+          { "id": "signs", "name": "Signs", "icon": "🪧" },
+          { "id": "directions", "name": "Directions", "icon": "🧭" },
+          { "id": "little-words", "name": "Question words and little words", "icon": "❓" },
+          { "id": "needs", "name": "Essential verbs and needs", "icon": "🙋" }
+        ]
+      }
+    },
+    {
+      "id": "phrases",
+      "name": "Phrases",
+      "icon": "💬",
+      "layout": "standard",
+      "sharedCategories": "phrases",
+      "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] }
+    }
+  ],
+  "voices": { "default": { "female": "da-DK-ChristelNeural", "male": "da-DK-JeppeNeural" } }
+}

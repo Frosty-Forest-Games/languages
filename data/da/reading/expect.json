@@ -1,0 +1,226 @@
+[
+  {
+    "id": "expect-meget",
+    "pattern": "meget",
+    "title": "meget sounds like “MY-eth”",
+    "ipa": "/ˈmɑj.əð/",
+    "soundEn": "MAI-eth",
+    "soundRu": "ма́й-эð",
+    "rule": "{{g|й}} звучит как «й», а {{t|ð}} на конце — как мягкое {{ð|ð}}. В быстрой речи — просто {{meget|мааð|очень}}.",
+    "examples": [
+      {
+        "text": "meget",
+        "ipa": "/ˈmɑj.əð/",
+        "soundRu": "ма́й-эð",
+        "en": "very; much",
+        "ru": "очень; много",
+        "audio": "audio/da/reading/expect-meget.mp3"
+      },
+      {
+        "text": "Det er meget godt.",
+        "ipa": "/de ɐ ˈmɑj.əð ˈɡʌt/",
+        "soundRu": "дэ а ма́й-эð гот",
+        "en": "It is very good.",
+        "ru": "Это очень хорошо.",
+        "audio": "audio/da/reading/expect-meget-sentence.mp3"
+      }
+    ],
+    "categories": [
+      "expect"
+    ],
+    "verified": false
+  },
+  {
+    "id": "expect-tage",
+    "pattern": "tage",
+    "title": "tage sounds like “tay”",
+    "ipa": "/tæːˀ/",
+    "soundEn": "tehˀ",
+    "soundRu": "тээˀ",
+    "rule": "{{g|—}} и конечная {{e|—}} не читаются: всё слово — один слог. {{tager|тээ́ˀ-а|берёт}} — «тээ́ˀ-а».",
+    "examples": [
+      {
+        "text": "tage",
+        "ipa": "/tæːˀ/",
+        "soundRu": "тээˀ",
+        "en": "to take",
+        "ru": "брать",
+        "audio": "audio/da/reading/expect-tage.mp3"
+      },
+      {
+        "text": "Jeg tager bussen.",
+        "ipa": "/jɑ ˈtæːˀ.ɐ ˈbu.sən/",
+        "soundRu": "я тээ́ˀ-а бу́-сэн",
+        "en": "I'm taking the bus.",
+        "ru": "Я еду на автобусе.",
+        "audio": "audio/da/reading/expect-tage-sentence.mp3"
+      }
+    ],
+    "categories": [
+      "expect"
+    ],
+    "verified": false
+  },
+  {
+    "id": "expect-mig",
+    "pattern": "mig / dig / sig",
+    "title": "mig / dig / sig sounds like “my, dye, sigh”",
+    "ipa": "/mɑj/ / /dɑj/ / /sɑj/",
+    "soundEn": "mai / dai / sai",
+    "soundRu": "май / дай / сай",
+    "rule": "Пишется {{i|и}} и {{g|г}}, а звучит «ай»: {{mig|май|меня}} — «май».",
+    "examples": [
+      {
+        "text": "mig / dig / sig",
+        "ipa": "/mɑj/ / /dɑj/ / /sɑj/",
+        "soundRu": "май / дай / сай",
+        "en": "me / you / oneself",
+        "ru": "меня / тебя / себя",
+        "audio": "audio/da/reading/expect-mig.mp3"
+      }
+    ],
+    "categories": [
+      "expect"
+    ],
+    "verified": false
+  },
+  {
+    "id": "expect-sige",
+    "pattern": "sige",
+    "title": "sige sounds like “SEE-eh”",
+    "ipa": "/ˈsiː.ə/",
+    "soundEn": "SEE-e",
+    "soundRu": "сии́-э",
+    "rule": "{{g|—}} между гласными пропадает. Прошедшее время {{sagde|сээ|сказал}} — просто «сээ».",
+    "examples": [
+      {
+        "text": "sige",
+        "ipa": "/ˈsiː.ə/",
+        "soundRu": "сии́-э",
+        "en": "to say",
+        "ru": "сказать, говорить",
+        "audio": "audio/da/reading/expect-sige.mp3"
+      },
+      {
+        "text": "Hvad sagde du?",
+        "ipa": "/væ ˈsæː du/",
+        "soundRu": "вэ сээ ду",
+        "en": "What did you say?",
+        "ru": "Что ты сказал?",
+        "audio": "audio/da/reading/expect-sige-sentence.mp3"
+      }
+    ],
+    "categories": [
+      "expect"
+    ],
+    "verified": false
+  },
+  {
+    "id": "expect-have",
+    "pattern": "have",
+    "title": "have sounds like “hay”",
+    "ipa": "/hæːˀ/",
+    "soundEn": "hehˀ",
+    "soundRu": "хээˀ",
+    "rule": "{{v|—}} и конечная {{e|—}} в речи не читаются. {{har|хааˀ|имею, имеет}} — «хааˀ».",
+    "examples": [
+      {
+        "text": "have",
+        "ipa": "/hæːˀ/",
+        "soundRu": "хээˀ",
+        "en": "to have",
+        "ru": "иметь",
+        "audio": "audio/da/reading/expect-have.mp3"
+      },
+      {
+        "text": "Jeg vil gerne have en kaffe.",
+        "ipa": "/jɑ ve ˈɡæɐ̯.nə hæːˀ en ˈkæ.fə/",
+        "soundRu": "я вэ гэ́а-нэ хээˀ эн кэ́-фэ",
+        "en": "I'd like a coffee.",
+        "ru": "Я бы хотел кофе.",
+        "audio": "audio/da/reading/expect-have-sentence.mp3"
+      }
+    ],
+    "categories": [
+      "expect"
+    ],
+    "verified": false
+  },
+  {
+    "id": "expect-kobenhavn",
+    "pattern": "København",
+    "title": "København sounds like “kø-ben-HOWN”",
+    "ipa": "/kø.bənˈhɑwˀn/",
+    "soundEn": "ku-ben-HAWˀN",
+    "soundRu": "кё-бэн-ха́уˀн",
+    "rule": "{{v|у}} звучит «у»: «кё-бэн-ха́уˀн». В быстрой речи — «кёп-хаун».",
+    "examples": [
+      {
+        "text": "København",
+        "ipa": "/kø.bənˈhɑwˀn/",
+        "soundRu": "кё-бэн-ха́уˀн",
+        "en": "Copenhagen",
+        "ru": "Копенгаген",
+        "audio": "audio/da/reading/expect-kobenhavn.mp3"
+      }
+    ],
+    "categories": [
+      "expect"
+    ],
+    "verified": false
+  },
+  {
+    "id": "expect-tog",
+    "pattern": "tog",
+    "title": "tog sounds like “tow”",
+    "ipa": "/tɔwˀ/",
+    "soundEn": "towˀ",
+    "soundRu": "тоуˀ",
+    "rule": "{{g|у}} после {{o|о}} звучит «у»: «тоуˀ». Так же {{bog|боуˀ|книга}}.",
+    "examples": [
+      {
+        "text": "tog",
+        "ipa": "/tɔwˀ/",
+        "soundRu": "тоуˀ",
+        "en": "train",
+        "ru": "поезд",
+        "audio": "audio/da/reading/expect-tog.mp3"
+      },
+      {
+        "text": "Toget er sent.",
+        "ipa": "/ˈtɔwˀ.əð ɐ ˈseːˀnt/",
+        "soundRu": "то́уˀ-эð а сээˀнт",
+        "en": "The train is late.",
+        "ru": "Поезд опаздывает.",
+        "audio": "audio/da/reading/expect-tog-sentence.mp3"
+      }
+    ],
+    "categories": [
+      "expect"
+    ],
+    "verified": false
+  },
+  {
+    "id": "expect-ogsa",
+    "pattern": "også",
+    "title": "også sounds like “O-se”",
+    "ipa": "/ˈʌ.sə/",
+    "soundEn": "O-se",
+    "soundRu": "о́-сэ",
+    "rule": "{{g|—}} не читается, а {{å|э}} на конце звучит как слабое «э».",
+    "examples": [
+      {
+        "text": "også",
+        "ipa": "/ˈʌ.sə/",
+        "soundRu": "о́-сэ",
+        "en": "also, too",
+        "ru": "тоже",
+        "audio": "audio/da/reading/expect-ogsa.mp3"
+      }
+    ],
+    "categories": [
+      "expect"
+    ],
+    "verified": false
+  }
+]

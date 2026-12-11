@@ -6,6 +6,18 @@ import { seededRandom } from './random.ts'; // .ts: also run by scripts/check-da
 
 export const PRACTICE_DECK = 'numbers-practice';
 
+/**
+ * A practice sub-deck: "numbers-practice" (everyday numbers and prices), or "numbers-practice-50-99"
+ * for a range only (Danish: the tens that count in twenties). Returns the range, or null for the plain deck.
+ */
+export function practiceRange(deckId: string): [number, number] | null | undefined {
+  if (deckId === PRACTICE_DECK) return null;
+  const m = deckId.match(/^numbers-practice-(\d+)-(\d+)$/);
+  return m ? [Number(m[1]), Number(m[2])] : undefined;
+}
+
+export const isPracticeDeck = (deckId: string) => practiceRange(deckId) !== undefined;
+
 export interface NumberPiece {
   text: string;
   ipa: string;
@@ -179,7 +191,37 @@ export interface SwedishParts {
   };
 }
 
-export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts | SwedishParts;
+/**
+ * Norwegian and Danish: a number under 100 is one word (Norwegian tjuefem, tens first; Danish
+ * femogtyve, units first with "og"); hundreds and thousands are separate words, with "og" before
+ * the last part under 100 (hundre og tjue, to tusen og fem). Pieces carry their own stress marks.
+ */
+export interface NordicParts {
+  system: 'nordic';
+  /** Danish: the unit comes first, joined by "og" (5 + og + 20 = femogtyve). */
+  unitsFirst?: boolean;
+  /** 0 to 19. */
+  units: NumberPiece[];
+  /** 20, 30 … 90. */
+  tens: Record<string, NumberPiece>;
+  /** hundre / hundrede: 100 alone, 200 = to hundre. */
+  hundred: NumberPiece;
+  /** tusen / tusind: 1000 alone, 2000 = to tusen. */
+  thousand: NumberPiece;
+  /** og: before the last part (hundre og fem), and inside Danish 21–99. */
+  and: NumberPiece;
+  /** 2,50 kr = to kroner og femti øre (1 = én krone). */
+  money: {
+    sign: string;
+    decimal: string;
+    major: { one: NumberPiece; many: NumberPiece };
+    /** The word for 1 before krone (a common-gender word): en / én. */
+    oneMajor: NumberPiece;
+    minor: NumberPiece;
+  };
+}
+
+export type NumberParts = GeorgianParts | PolishParts | FrenchParts | SpanishParts | ArmenianParts | SwedishParts | NordicParts;
 
 /** One piece of a built number, as it is said, with what it stands for. */
 interface Part {
@@ -367,6 +409,40 @@ function swedish(n: number, p: SwedishParts): Part[] {
   if (!Number.isInteger(n) || n < 0 || n >= 1_000_000) throw new RangeError(`Can't build ${n}`);
   const parts = swedishPieces(n, p);
   return parts.map((part, i) => ({ ...part, glued: i < parts.length - 1 }));
+}
+
+// ---------- Norwegian and Danish ----------
+
+/** 0–99 as one word: tjue|fem (Norwegian), fem|og|tyve (Danish). */
+function nordicSmall(n: number, p: NordicParts): Part[] {
+  if (n < 20) return [{ piece: p.units[n], label: String(n) }];
+  const t = Math.floor(n / 10) * 10;
+  const r = n % 10;
+  const tens: Part = { piece: p.tens[t], label: String(t) };
+  if (!r) return [tens];
+  const unit: Part = { piece: p.units[r], label: String(r) };
+  const list = p.unitsFirst ? [unit, { piece: p.and, label: '+' }, tens] : [tens, unit];
+  return list.map((part, i) => ({ ...part, glued: i < list.length - 1 }));
+}
+
+/** "og" and the last part under 100, when something big came before it. */
+function nordicRest(r: number, p: NordicParts): Part[] {
+  if (!r) return [];
+  if (r < 100) return [{ piece: p.and, label: p.and.en ?? '+' }, ...nordicSmall(r, p)];
+  return nordic(r, p);
+}
+
+function nordic(n: number, p: NordicParts): Part[] {
+  if (!Number.isInteger(n) || n < 0 || n >= 1_000_000) throw new RangeError(`Can't build ${n}`);
+  if (n < 100) return nordicSmall(n, p);
+  if (n < 1000) {
+    const h = Math.floor(n / 100);
+    const head: Part[] = h === 1 ? [{ piece: p.hundred, label: '100' }] : [...nordicSmall(h, p), { piece: p.hundred, label: '× 100' }];
+    return [...head, ...nordicRest(n % 100, p)];
+  }
+  const k = Math.floor(n / 1000);
+  const head: Part[] = k === 1 ? [{ piece: p.thousand, label: '1000' }] : [...nordic(k, p), { piece: p.thousand, label: '× 1000' }];
+  return [...head, ...nordicRest(n % 1000, p)];
 }
 
 // ---------- French: 70 = 60 + 10, 80 = 4 × 20; sounds change with what follows ----------
@@ -623,6 +699,7 @@ export function buildNumber(n: number, parts: NumberParts): BuiltNumber {
   if (parts.system === 'polish') return assemble(polish(n, parts), false);
   if (parts.system === 'armenian') return assembleArmenian(armenian(n, parts));
   if (parts.system === 'swedish') return assemble(swedish(n, parts), false);
+  if (parts.system === 'nordic') return assemble(nordic(n, parts), false);
   return assemble(georgian(n, parts), true);
 }
 
@@ -647,6 +724,17 @@ export function buildPrice(major: number, minor: number, parts: NumberParts): Bu
     }
     if (major && minor) list.push({ piece: m.and, label: m.and.en ?? '+' });
     if (minor) list.push(...swedish(minor, parts), { piece: m.minor, label: m.minor.en ?? '' });
+    return assemble(list, false);
+  }
+  if (parts.system === 'nordic') {
+    // to kroner og femti øre; 1: én krone; under one krone: femti øre
+    const m = parts.money;
+    if (major) {
+      const word = major === 1 ? m.major.one : m.major.many;
+      list.push(...(major === 1 ? [{ piece: m.oneMajor, label: '1' }] : nordic(major, parts)), { piece: word, label: word.en ?? m.sign });
+    }
+    if (major && minor) list.push({ piece: parts.and, label: parts.and.en ?? '+' });
+    if (minor) list.push(...nordic(minor, parts), { piece: m.minor, label: m.minor.en ?? '' });
     return assemble(list, false);
   }
   if (parts.system === 'french') {
@@ -734,10 +822,11 @@ function practiceCard(lang: LangCode, id: string, label: string, built: BuiltNum
  * A set of random numbers and prices to practise with, the same for the same seed. Mostly
  * everyday sizes: a few under 20, many 21–99 (where the twenties matter), hundreds, years, prices.
  */
-export function practiceCards(parts: NumberParts, lang: LangCode, seed: number, count = 40): WordCard[] {
+export function practiceCards(parts: NumberParts, lang: LangCode, seed: number, count = 40, range: [number, number] | null = null): WordCard[] {
   const rng = seededRandom(seed);
   const int = (lo: number, hi: number) => lo + Math.floor(rng() * (hi - lo + 1));
-  const kinds: [weight: number, make: () => number | [number, number]][] = [
+  if (range) count = Math.min(count, range[1] - range[0] + 1);
+  const kinds: [weight: number, make: () => number | [number, number]][] = range ? [[1, () => int(range[0], range[1])]] : [
     [3, () => int(0, 20)],
     [11, () => int(21, 99)],
     [7, () => int(100, 999)],

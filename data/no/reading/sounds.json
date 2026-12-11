@@ -1,0 +1,278 @@
+[
+  {
+    "id": "kj-sound",
+    "pattern": "kj tj k+i/y",
+    "title": "The kj-sound: a soft “h”",
+    "ipa": "/ç/",
+    "soundEn": "hy",
+    "soundRu": "хь",
+    "rule": "{{kj|хь}}, {{tj|хь}} и {{k|к}} перед {{i|и}}, {{y|ю}}, {{ei|эй}}, {{øy|ёй}} — мягкое «хь», как в русском «хитрый». Это не «ш»: язык у нижних зубов.",
+    "examples": [
+      {
+        "text": "kjøre",
+        "ipa": "/ˈçøː.rə/",
+        "soundRu": "хёё́-рэ",
+        "en": "to drive",
+        "ru": "ехать, водить",
+        "audio": "audio/no/reading/kjore.mp3"
+      },
+      {
+        "text": "kino",
+        "ipa": "/ˈçiː.nʊ/",
+        "soundRu": "хии́-ну",
+        "en": "cinema",
+        "ru": "кино",
+        "audio": "audio/no/reading/kino.mp3"
+      },
+      {
+        "text": "kylling",
+        "ipa": "/ˈçʏ.lɪŋ/",
+        "soundRu": "хю́-линг",
+        "en": "chicken",
+        "ru": "курица",
+        "audio": "audio/no/reading/kylling.mp3"
+      },
+      {
+        "text": "tjue",
+        "ipa": "/ˈçʉː.ə/",
+        "soundRu": "хюю́-э",
+        "en": "twenty",
+        "ru": "двадцать",
+        "audio": "audio/no/reading/tjue-r.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false,
+    "doubt": "Многие молодые носители произносят этот звук как «ш»: {{kjøre|шёё́-рэ|ехать}}. Это нормально; в приложении — стандартное «хь»."
+  },
+  {
+    "id": "sj-sound",
+    "pattern": "sj skj sk+i/y",
+    "title": "The sj-sound: “sh”",
+    "ipa": "/ʂ/",
+    "soundEn": "sh",
+    "soundRu": "ш",
+    "rule": "{{sj|ш}}, {{skj|ш}} и {{sk|ск}} перед {{i|и}}, {{y|ю}}, {{ei|эй}}, {{øy|ёй}} — «ш». Перед другими гласными {{sk|ск}} читается как пишется: {{skole|скуу́-лэ|школа}}.",
+    "examples": [
+      {
+        "text": "sjø",
+        "ipa": "/ʂøː/",
+        "soundRu": "шёё",
+        "en": "sea",
+        "ru": "море",
+        "audio": "audio/no/reading/sjo.mp3"
+      },
+      {
+        "text": "skje",
+        "ipa": "/ʂeː/",
+        "soundRu": "шээ",
+        "en": "spoon",
+        "ru": "ложка",
+        "audio": "audio/no/reading/skje.mp3"
+      },
+      {
+        "text": "ski",
+        "ipa": "/ʂiː/",
+        "soundRu": "шии",
+        "en": "ski",
+        "ru": "лыжи",
+        "audio": "audio/no/reading/ski.mp3"
+      },
+      {
+        "text": "skjorte",
+        "ipa": "/ˈʂuʈ.ə/",
+        "soundRu": "шу́т-э",
+        "en": "shirt",
+        "ru": "рубашка",
+        "audio": "audio/no/reading/skjorte.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "retroflex",
+    "pattern": "rt rd rn rl rs",
+    "title": "R melts into the next letter",
+    "ipa": "/ʈ/ / /ɖ/ / /ɳ/ / /ɭ/ / /ʂ/",
+    "soundEn": "t / d / n / l / sh",
+    "soundRu": "т / д / н / л / ш",
+    "rule": "В восточной Норвегии {{r|р}} сливается со следующей согласной: {{rt|т}}, {{rd|д}}, {{rn|н}}, {{rl|л}} звучат как «т», «д», «н», «л» с языком, загнутым назад, а {{rs|ш}} — как «ш». Это бывает и на стыке слов: {{har sett|ха шэт|видел}}. В Бергене и на юго-западе {{r|р}} горловое, и слияния нет.",
+    "examples": [
+      {
+        "text": "kort",
+        "ipa": "/kɔʈ/",
+        "soundRu": "кот",
+        "en": "card; short",
+        "ru": "карта; короткий",
+        "audio": "audio/no/reading/kort.mp3"
+      },
+      {
+        "text": "barn",
+        "ipa": "/bɑːɳ/",
+        "soundRu": "баан",
+        "en": "child",
+        "ru": "ребёнок",
+        "audio": "audio/no/reading/barn.mp3"
+      },
+      {
+        "text": "ferdig",
+        "ipa": "/ˈfæː.ɖi/",
+        "soundRu": "фээ́-ди",
+        "en": "finished, ready",
+        "ru": "готово",
+        "audio": "audio/no/reading/ferdig.mp3"
+      },
+      {
+        "text": "Karl",
+        "ipa": "/kɑːɭ/",
+        "soundRu": "каал",
+        "en": "Karl (name)",
+        "ru": "Карл",
+        "audio": "audio/no/reading/karl.mp3"
+      },
+      {
+        "text": "norsk",
+        "ipa": "/nɔʂk/",
+        "soundRu": "ношк",
+        "en": "Norwegian",
+        "ru": "норвежский",
+        "audio": "audio/no/reading/norsk.mp3"
+      },
+      {
+        "text": "har sett",
+        "ipa": "/hɑ ˈʂet/",
+        "soundRu": "ха шэт",
+        "en": "have seen",
+        "ru": "видел",
+        "audio": "audio/no/reading/har-sett.mp3"
+      }
+    ],
+    "exceptions": [
+      "В {{bord|буур|стол}} и {{ord|уур|слово}} {{d|—}} просто не читается."
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "j-sound",
+    "pattern": "g+i/y gj hj lj",
+    "title": "Letters that sound like “y”",
+    "ipa": "/j/",
+    "soundEn": "y",
+    "soundRu": "й",
+    "rule": "«Й» в норвежском пишется по-разному: {{j|й}}, {{g|г}} перед {{i|и}} и {{y|ю}}, а в начале слова — {{gj|й}}, {{hj|й}}, {{lj|й}}. Буквы {{h|—}} и {{l|—}} тут не читаются.",
+    "examples": [
+      {
+        "text": "ja",
+        "ipa": "/jɑː/",
+        "soundRu": "яа",
+        "en": "yes",
+        "ru": "да",
+        "audio": "audio/no/reading/ja.mp3"
+      },
+      {
+        "text": "gi",
+        "ipa": "/jiː/",
+        "soundRu": "йии",
+        "en": "to give",
+        "ru": "давать",
+        "audio": "audio/no/reading/gi.mp3"
+      },
+      {
+        "text": "gjøre",
+        "ipa": "/ˈjøː.rə/",
+        "soundRu": "ёё́-рэ",
+        "en": "to do",
+        "ru": "делать",
+        "audio": "audio/no/reading/gjore.mp3"
+      },
+      {
+        "text": "hjem",
+        "ipa": "/jɛm/",
+        "soundRu": "ем",
+        "en": "home",
+        "ru": "дом, домой",
+        "audio": "audio/no/reading/hjem.mp3"
+      },
+      {
+        "text": "hjelp",
+        "ipa": "/jɛlp/",
+        "soundRu": "елп",
+        "en": "help",
+        "ru": "помощь",
+        "audio": "audio/no/reading/hjelp.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "silent",
+    "pattern": "d hv- -ig",
+    "title": "Silent letters",
+    "rule": "Не читаются: {{d|—}} на конце после гласной, {{n|н}} или {{l|л}} ({{god|гуу|хороший}}, {{land|лан|страна}}); {{h|—}} в {{hv|в}} ({{hva|ваа|что}}); {{g|—}} в окончаниях {{-ig|-и}} и {{-lig|-ли}} ({{viktig|ви́к-ти|важный}}); {{t|—}} в {{det|дээ|это}} и в окончании {{-et|-э}} ({{huset|хюю́-сэ|дом (этот)}}).",
+    "examples": [
+      {
+        "text": "god",
+        "ipa": "/ɡuː/",
+        "soundRu": "гуу",
+        "en": "good",
+        "ru": "хороший",
+        "audio": "audio/no/reading/god.mp3"
+      },
+      {
+        "text": "med",
+        "ipa": "/meː/",
+        "soundRu": "мээ",
+        "en": "with",
+        "ru": "с",
+        "audio": "audio/no/reading/med.mp3"
+      },
+      {
+        "text": "land",
+        "ipa": "/lɑn/",
+        "soundRu": "лан",
+        "en": "country",
+        "ru": "страна",
+        "audio": "audio/no/reading/land.mp3"
+      },
+      {
+        "text": "hva",
+        "ipa": "/ʋɑː/",
+        "soundRu": "ваа",
+        "en": "what",
+        "ru": "что",
+        "audio": "audio/no/reading/hva.mp3"
+      },
+      {
+        "text": "viktig",
+        "ipa": "/ˈʋɪk.ti/",
+        "soundRu": "ви́к-ти",
+        "en": "important",
+        "ru": "важный",
+        "audio": "audio/no/reading/viktig.mp3"
+      },
+      {
+        "text": "huset",
+        "ipa": "/ˈhʉː.sə/",
+        "soundRu": "хюю́-сэ",
+        "en": "the house",
+        "ru": "дом (этот)",
+        "audio": "audio/no/reading/huset.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  }
+]

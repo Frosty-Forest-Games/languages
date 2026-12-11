@@ -1,0 +1,458 @@
+[
+  {
+    "id": "forste",
+    "text": "første",
+    "en": "1st",
+    "ru": "Первый",
+    "ipa": "/ˈfœʂ.tə/",
+    "soundEn": "FUSH-te",
+    "soundRu": "фё́ш-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/forste.mp3",
+    "verified": false,
+    "context": "{{rs|ш}} звучит как «ш». В датах пишут цифру с точкой: {{1. mai|фё́ш-тэ май|первое мая}}."
+  },
+  {
+    "id": "andre",
+    "text": "andre",
+    "en": "2nd",
+    "ru": "Второй",
+    "ipa": "/ˈɑn.drə/",
+    "soundEn": "AN-dre",
+    "soundRu": "а́н-дрэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/andre.mp3",
+    "verified": false
+  },
+  {
+    "id": "tredje",
+    "text": "tredje",
+    "en": "3rd",
+    "ru": "Третий",
+    "ipa": "/ˈtreː.djə/",
+    "soundEn": "TREH-dye",
+    "soundRu": "трээ́-де",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/tredje.mp3",
+    "verified": false
+  },
+  {
+    "id": "fjerde",
+    "text": "fjerde",
+    "en": "4th",
+    "ru": "Четвёртый",
+    "ipa": "/ˈfjæː.rə/",
+    "soundEn": "FYAE-re",
+    "soundRu": "фяэ́-рэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/fjerde.mp3",
+    "verified": false,
+    "context": "{{d|—}} не читается: «фьяа́-рэ»."
+  },
+  {
+    "id": "femte",
+    "text": "femte",
+    "en": "5th",
+    "ru": "Пятый",
+    "ipa": "/ˈfɛm.tə/",
+    "soundEn": "FEM-te",
+    "soundRu": "фэ́м-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/femte.mp3",
+    "verified": false
+  },
+  {
+    "id": "sjette",
+    "text": "sjette",
+    "en": "6th",
+    "ru": "Шестой",
+    "ipa": "/ˈʂɛ.tə/",
+    "soundEn": "SHE-te",
+    "soundRu": "шэ́-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/sjette.mp3",
+    "verified": false
+  },
+  {
+    "id": "sjuende",
+    "text": "sjuende",
+    "en": "7th",
+    "ru": "Седьмой",
+    "ipa": "/ˈʂʉː.ə.nə/",
+    "soundEn": "SHOO-e-ne",
+    "soundRu": "шюю́-э-нэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/sjuende.mp3",
+    "verified": false,
+    "context": "В порядковых {{nd|н}} читается как «н»: {{sjuende|шюю́-э-нэ|седьмой}}."
+  },
+  {
+    "id": "attende",
+    "text": "åttende",
+    "en": "8th",
+    "ru": "Восьмой",
+    "ipa": "/ˈɔ.tə.nə/",
+    "soundEn": "O-te-ne",
+    "soundRu": "о́-тэ-нэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/attende.mp3",
+    "verified": false
+  },
+  {
+    "id": "niende",
+    "text": "niende",
+    "en": "9th",
+    "ru": "Девятый",
+    "ipa": "/ˈniː.ə.nə/",
+    "soundEn": "NEE-e-ne",
+    "soundRu": "нии́-э-нэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/niende.mp3",
+    "verified": false
+  },
+  {
+    "id": "tiende",
+    "text": "tiende",
+    "en": "10th",
+    "ru": "Десятый",
+    "ipa": "/ˈtiː.ə.nə/",
+    "soundEn": "TEE-e-ne",
+    "soundRu": "тии́-э-нэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/tiende.mp3",
+    "verified": false
+  },
+  {
+    "id": "ellevte",
+    "text": "ellevte",
+    "en": "11th",
+    "ru": "Одиннадцатый",
+    "ipa": "/ˈɛlf.tə/",
+    "soundEn": "ELF-te",
+    "soundRu": "э́лф-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/ellevte.mp3",
+    "verified": false
+  },
+  {
+    "id": "tolvte",
+    "text": "tolvte",
+    "en": "12th",
+    "ru": "Двенадцатый",
+    "ipa": "/ˈtɔl.tə/",
+    "soundEn": "TOL-te",
+    "soundRu": "то́л-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/tolvte.mp3",
+    "verified": false
+  },
+  {
+    "id": "tjuende",
+    "text": "tjuende",
+    "en": "20th",
+    "ru": "Двадцатый",
+    "ipa": "/ˈçʉː.ə.nə/",
+    "soundEn": "HYOO-e-ne",
+    "soundRu": "хюю́-э-нэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/tjuende.mp3",
+    "verified": false
+  },
+  {
+    "id": "hundrede",
+    "text": "hundrede",
+    "en": "100th",
+    "ru": "Сотый",
+    "ipa": "/ˈhʉn.drə.də/",
+    "soundEn": "HUN-dre-de",
+    "soundRu": "хю́н-дрэ-дэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/hundrede.mp3",
+    "verified": false
+  },
+  {
+    "id": "siste",
+    "text": "siste",
+    "en": "Last",
+    "ru": "Последний",
+    "ipa": "/ˈsɪs.tə/",
+    "soundEn": "SIS-te",
+    "soundRu": "си́с-тэ",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": "audio/no/words/siste.mp3",
+    "verified": false
+  },
+  {
+    "id": "rule-tens-units",
+    "title": "Tens first, all in one word",
+    "rule": "Как в русском: сначала десятки, потом единицы, и всё одним словом: {{tjuefem|хюю́-э-фэм|двадцать пять}}. {{tjue|хюю́-э|двадцать}} начинается с мягкого «хь».",
+    "examples": [
+      {
+        "text": "tjueen",
+        "ipa": "/ˈçʉː.ə.eːn/",
+        "soundRu": "хюю́-э-ээн",
+        "en": "21",
+        "ru": "двадцать один",
+        "audio": "audio/no/words/tjueen-rule.mp3"
+      },
+      {
+        "text": "trettifem",
+        "ipa": "/ˈtrɛ.tɪ.fɛm/",
+        "soundRu": "трэ́-ти-фэм",
+        "en": "35",
+        "ru": "тридцать пять",
+        "audio": "audio/no/words/trettifem-rule.mp3"
+      },
+      {
+        "text": "førtito",
+        "ipa": "/ˈfœ.ʈɪ.tuː/",
+        "soundRu": "фё́-ти-туу",
+        "en": "42",
+        "ru": "сорок два",
+        "audio": "audio/no/words/fortito-rule.mp3"
+      },
+      {
+        "text": "nittini",
+        "ipa": "/ˈnɪ.tɪ.niː/",
+        "soundRu": "ни́-ти-нии",
+        "en": "99",
+        "ru": "девяносто девять",
+        "audio": "audio/no/words/nittini-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-old-system",
+    "pattern": "enogtjue",
+    "title": "The old way: units first",
+    "rule": "До 1951 года считали «наоборот», как в немецком и датском: {{enogtjue|ээ́н-о-хюю-э|двадцать один}} = «один-и-двадцать». Так до сих пор говорят многие люди старшего поколения. Старые десятки: {{tyve|тюю́-вэ|двадцать}}, {{tredve|трэ́д-вэ|тридцать}}. Учите новый счёт, но узнавайте старый.",
+    "examples": [
+      {
+        "text": "enogtjue",
+        "ipa": "/ˈeːn.ɔ.çʉː.ə/",
+        "soundRu": "ээ́н-о-хюю-э",
+        "en": "21 (old)",
+        "ru": "двадцать один (старое)",
+        "audio": "audio/no/words/enogtjue-rule.mp3"
+      },
+      {
+        "text": "femogtretti",
+        "ipa": "/ˈfɛm.ɔ.trɛ.tɪ/",
+        "soundRu": "фэ́м-о-трэ-ти",
+        "en": "35 (old)",
+        "ru": "тридцать пять (старое)",
+        "audio": "audio/no/words/femogtretti-rule.mp3"
+      },
+      {
+        "text": "tyve",
+        "ipa": "/ˈtyː.ʋə/",
+        "soundRu": "тюю́-вэ",
+        "en": "20 (old)",
+        "ru": "двадцать (старое)",
+        "audio": "audio/no/words/tyve-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Насколько часто сегодня слышен старый счёт — оценить с носителем."
+  },
+  {
+    "id": "rule-og",
+    "pattern": "og",
+    "title": "“og” before the last part",
+    "rule": "Сотни и тысячи пишутся отдельными словами, а перед последней частью меньше ста ставят {{og|о|и}} (читается «о»): {{hundre og fem|хю́н-дрэ о фэм|сто пять}}. Без {{og|о|и}} — только круглые: {{tusen to hundre|тюю́-сэн туу хю́н-дрэ|тысяча двести}}.",
+    "examples": [
+      {
+        "text": "hundre og fem",
+        "ipa": "/ˈhʉn.drə ɔ ˈfɛm/",
+        "soundRu": "хю́н-дрэ о фэм",
+        "en": "105",
+        "ru": "сто пять",
+        "audio": "audio/no/words/hundre-og-fem-rule.mp3"
+      },
+      {
+        "text": "to hundre og femti",
+        "ipa": "/tuː ˈhʉn.drə ɔ ˈfɛm.tɪ/",
+        "soundRu": "туу хю́н-дрэ о фэ́м-ти",
+        "en": "250",
+        "ru": "двести пятьдесят",
+        "audio": "audio/no/words/to-hundre-og-femti-rule.mp3"
+      },
+      {
+        "text": "tusen og tjue",
+        "ipa": "/ˈtʉː.sən ɔ ˈçʉː.ə/",
+        "soundRu": "тюю́-сэн о хюю́-э",
+        "en": "1020",
+        "ru": "тысяча двадцать",
+        "audio": "audio/no/words/tusen-og-tjue-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-en-ett",
+    "pattern": "en / ei / ett",
+    "title": "One: en, ei or ett",
+    "rule": "«Один» согласуется с родом слова: {{en bil|ээн биил|одна машина}}, {{ei bok|эй буук|одна книга}} (женский род), {{ett hus|эт хююс|один дом}} (средний). При счёте говорят {{en|ээн|один}}.",
+    "examples": [
+      {
+        "text": "en bil",
+        "ipa": "/eːn ˈbiːl/",
+        "soundRu": "ээн биил",
+        "en": "one car",
+        "ru": "одна машина",
+        "audio": "audio/no/words/en-bil-rule.mp3"
+      },
+      {
+        "text": "ei bok",
+        "ipa": "/æɪ ˈbuːk/",
+        "soundRu": "эй буук",
+        "en": "one book",
+        "ru": "одна книга",
+        "audio": "audio/no/words/ei-bok-rule.mp3"
+      },
+      {
+        "text": "ett hus",
+        "ipa": "/ɛt ˈhʉːs/",
+        "soundRu": "эт хююс",
+        "en": "one house",
+        "ru": "один дом",
+        "audio": "audio/no/words/ett-hus-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-sju-syv",
+    "pattern": "sju / syv",
+    "title": "Seven: sju or syv",
+    "rule": "Для 7 есть два слова: {{sju|шюю|семь}} (чаще) и {{syv|сююв|семь}}. Оба правильные; в приложении — {{sju|шюю|семь}}. Так же {{sytti|сю́-ти|семьдесят}} и {{sytten|сю́-тэн|семнадцать}} — с {{y|ю}}.",
+    "examples": [
+      {
+        "text": "sju",
+        "ipa": "/ʂʉː/",
+        "soundRu": "шюю",
+        "en": "7",
+        "ru": "семь",
+        "audio": "audio/no/words/sju-rule.mp3"
+      },
+      {
+        "text": "syv",
+        "ipa": "/syːʋ/",
+        "soundRu": "сююв",
+        "en": "7 (the other word)",
+        "ru": "семь (второе слово)",
+        "audio": "audio/no/words/syv-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-years",
+    "title": "Years: in hundreds",
+    "rule": "Годы до 2000 говорят сотнями: 1987 — {{nitten åttisju|ни́-тэн о́-ти-шюю|девятнадцать восемьдесят семь}}. После 2000 — как обычное число: {{to tusen og tjuefire|туу тюю́-сэн о хюю́-э-фии-рэ|две тысячи двадцать четыре}}.",
+    "examples": [
+      {
+        "text": "nitten åttisju",
+        "ipa": "/ˈnɪ.tən ˈɔ.tɪ.ʂʉː/",
+        "soundRu": "ни́-тэн о́-ти-шюю",
+        "en": "the year 1987",
+        "ru": "1987 год",
+        "audio": "audio/no/words/nitten-attisju-rule.mp3"
+      },
+      {
+        "text": "to tusen og tjuefire",
+        "ipa": "/tuː ˈtʉː.sən ɔ ˈçʉː.ə.fiː.rə/",
+        "soundRu": "туу тюю́-сэн о хюю́-э-фии-рэ",
+        "en": "the year 2024",
+        "ru": "2024 год",
+        "audio": "audio/no/words/to-tusen-og-tjuefire-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-prices",
+    "pattern": "kr",
+    "title": "Prices: kroner",
+    "rule": "Цена: {{tjue kroner|хюю́-э круу́-нэр|двадцать крон}}, но {{en krone|ээн круу́-нэ|одна крона}}. Сотая часть — {{øre|ёё́-рэ|эре}}; монет в эре нет с 2012 года, но в ценах они остались. В магазине «49,90» часто говорят коротко: {{førtini nitti|фё́-ти-нии ни́-ти|сорок девять девяносто}}.",
+    "examples": [
+      {
+        "text": "en krone",
+        "ipa": "/eːn ˈkruː.nə/",
+        "soundRu": "ээн круу́-нэ",
+        "en": "1 kr",
+        "ru": "одна крона",
+        "audio": "audio/no/words/en-krone-rule.mp3"
+      },
+      {
+        "text": "tjue kroner",
+        "ipa": "/ˈçʉː.ə ˈkruː.nər/",
+        "soundRu": "хюю́-э круу́-нэр",
+        "en": "20 kr",
+        "ru": "двадцать крон",
+        "audio": "audio/no/words/tjue-kroner-rule.mp3"
+      },
+      {
+        "text": "førtini nitti",
+        "ipa": "/ˈfœ.ʈɪ.niː ˈnɪ.tɪ/",
+        "soundRu": "фё́-ти-нии ни́-ти",
+        "en": "49,90 kr",
+        "ru": "сорок девять девяносто",
+        "audio": "audio/no/words/fortini-nitti-rule.mp3"
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  }
+]

@@ -30,6 +30,8 @@ const FOREIGN: Record<string, RegExp> = {
   es: /[A-Za-zÀ-ÖØ-öø-ž]+/,
   hy: /[\u0531-\u0587\uFB13-\uFB17]+/,
   sv: /[A-Za-zÀ-ÖØ-öø-ž]+/,
+  no: /[A-Za-zÀ-ÖØ-öø-ž]+/,
+  da: /[A-Za-zÀ-ÖØ-öø-ž]+/,
 };
 const NOTE_FIELDS = ['context', 'rule', 'notes', 'doubt'];
 
@@ -144,6 +146,8 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
           for (const f of (c.forms as Record<string, unknown>[] | undefined) ?? [])
             if (!f.text || !f.soundRu || !f.en || !f.ru) warn(at, `form "${f.text}" needs "text", "soundRu", "en" and "ru"`);
           if (c.accent !== undefined && c.accent !== 1 && c.accent !== 2) warn(at, 'accent must be 1 or 2');
+          if (c.stod !== undefined && c.stod !== true) warn(at, 'stod must be true (or left out)');
+          if (c.stod && !String(c.soundRu ?? '').includes('ˀ')) warn(at, 'a word with stød shows ˀ in its readings');
           for (const e of ('letter' in c ? (c.examples as Record<string, unknown>[] | undefined) ?? [] : []))
             if (!e.soundRu) warn(at, `example "${e.text}" needs "soundRu" (how to read it)`);
           const ex = c.example as Record<string, unknown> | undefined;
@@ -248,6 +252,14 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
         ...[20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), p.tens[t]]),
         ['100', p.hundred], ['1000', p.thousand], ['en (krona)', p.money.oneMajor], ['krona', p.money.major.one], ['kronor', p.money.major.many],
         ['öre', p.money.minor], ['och', p.money.and],
+      ];
+    } else if (parts.system === 'nordic') {
+      const p = parts;
+      pieces = [
+        ...units,
+        ...[20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), p.tens[t]]),
+        ['100', p.hundred], ['1000', p.thousand], ['og', p.and], ['1 (krone)', p.money.oneMajor], ['krone', p.money.major.one],
+        ['kroner', p.money.major.many], ['øre', p.money.minor],
       ];
     } else if (parts.system === 'armenian') {
       const p = parts;

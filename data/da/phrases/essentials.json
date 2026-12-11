@@ -1,0 +1,1499 @@
+[
+  {
+    "id": "hvad-koster-det",
+    "text": "Hvad koster det?",
+    "en": "How much is it?",
+    "ru": "Сколько это стоит?",
+    "ipa": "/væ ˈkʌs.tɐ de/",
+    "soundEn": "ve KOS-ta de",
+    "soundRu": "вэ ко́с-та дэ",
+    "breakdown": [
+      {
+        "text": "Hvad",
+        "soundRu": "вэ",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "koster",
+        "soundRu": "ко́с-та",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "det",
+        "soundRu": "дэ",
+        "en": "it",
+        "ru": "это"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/da/phrases/hvad-koster-det.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 1
+    }
+  },
+  {
+    "id": "jeg-forstar-ikke-ph",
+    "text": "Jeg forstår ikke.",
+    "en": "I don't understand.",
+    "ru": "Я не понимаю.",
+    "ipa": "/jɑ fʌˈstɔːˀ ˈe.kə/",
+    "soundEn": "ya fo-STOHˀ E-ke",
+    "soundRu": "я фо-стоо́ˀ э́-кэ",
+    "breakdown": [
+      {
+        "text": "Jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "forstår",
+        "soundRu": "фо-стоо́ˀ",
+        "en": "understand",
+        "ru": "понимаю"
+      },
+      {
+        "text": "ikke",
+        "soundRu": "э́-кэ",
+        "en": "not",
+        "ru": "не"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/jeg-forstar-ikke-ph.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 2
+    }
+  },
+  {
+    "id": "kan-jeg-fa-regningen",
+    "text": "Kan jeg få regningen?",
+    "en": "Can I have the bill?",
+    "ru": "Можно счёт?",
+    "ipa": "/kæn jɑ fɔˀ ˈʁɑj.neŋ.ən/",
+    "soundEn": "ken ya foˀ RAI-neng-en",
+    "soundRu": "кэн я фоˀ ра́й-нэнг-эн",
+    "breakdown": [
+      {
+        "text": "Kan",
+        "soundRu": "кэн",
+        "en": "can",
+        "ru": "могу, можешь"
+      },
+      {
+        "text": "jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "få",
+        "soundRu": "фоˀ",
+        "en": "get",
+        "ru": "получить"
+      },
+      {
+        "text": "regningen",
+        "soundRu": "ра́й-нэнг-эн",
+        "en": "the bill",
+        "ru": "счёт"
+      }
+    ],
+    "context": "{{Kan jeg få…?|кэн я фоˀ|можно мне…?}} — универсальная вежливая просьба: дословно «могу я получить…?». Вместо «пожалуйста» в конце говорят {{tak|так|спасибо}}.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/da/phrases/kan-jeg-fa-regningen.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 3
+    }
+  },
+  {
+    "id": "hvor-er",
+    "text": "Hvor er …?",
+    "en": "Where is …?",
+    "ru": "Где …?",
+    "ipa": "/vɔː ɐ/",
+    "soundEn": "voh a",
+    "soundRu": "воо а",
+    "breakdown": [
+      {
+        "text": "Hvor",
+        "soundRu": "воо",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "er",
+        "soundRu": "а",
+        "en": "is",
+        "ru": "есть, находится"
+      }
+    ],
+    "context": "{{er|а|есть}} в речи звучит как лёгкое «а».",
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/da/phrases/hvor-er.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 4
+    }
+  },
+  {
+    "id": "hvor-er-toilettet",
+    "text": "Hvor er toilettet?",
+    "en": "Where is the toilet?",
+    "ru": "Где туалет?",
+    "ipa": "/vɔː ɐ to.aˈlɛ.təð/",
+    "soundEn": "voh a to-a-LE-teth",
+    "soundRu": "воо а то-а-лэ́-тэð",
+    "breakdown": [
+      {
+        "text": "Hvor",
+        "soundRu": "воо",
+        "en": "where",
+        "ru": "где"
+      },
+      {
+        "text": "er",
+        "soundRu": "а",
+        "en": "is",
+        "ru": "есть, находится"
+      },
+      {
+        "text": "toilettet",
+        "soundRu": "то-а-лэ́-тэð",
+        "en": "the toilet",
+        "ru": "туалет"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/hvor-er-toilettet.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 5
+    }
+  },
+  {
+    "id": "taler-du-engelsk",
+    "text": "Taler du engelsk?",
+    "en": "Do you speak English?",
+    "ru": "Вы говорите по-английски?",
+    "ipa": "/ˈtæː.lɐ du ˈɛŋˀ.əlsk/",
+    "soundEn": "TEH-la doo ENGˀ-elsk",
+    "soundRu": "тээ́-ла ду э́нгˀ-элск",
+    "breakdown": [
+      {
+        "text": "Taler",
+        "soundRu": "тээ́-ла",
+        "en": "speak",
+        "ru": "говоришь"
+      },
+      {
+        "text": "du",
+        "soundRu": "ду",
+        "en": "you",
+        "ru": "ты"
+      },
+      {
+        "text": "engelsk",
+        "soundRu": "э́нгˀ-элск",
+        "en": "English",
+        "ru": "английский"
+      }
+    ],
+    "context": "По-английски в Дании говорят почти все.",
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/taler-du-engelsk.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 6
+    }
+  },
+  {
+    "id": "taler-du-russisk",
+    "text": "Taler du russisk?",
+    "en": "Do you speak Russian?",
+    "ru": "Вы говорите по-русски?",
+    "ipa": "/ˈtæː.lɐ du ˈʁu.sisk/",
+    "soundEn": "TEH-la doo ROO-sisk",
+    "soundRu": "тээ́-ла ду ру́-сиск",
+    "breakdown": [
+      {
+        "text": "Taler",
+        "soundRu": "тээ́-ла",
+        "en": "speak",
+        "ru": "говоришь"
+      },
+      {
+        "text": "du",
+        "soundRu": "ду",
+        "en": "you",
+        "ru": "ты"
+      },
+      {
+        "text": "russisk",
+        "soundRu": "ру́-сиск",
+        "en": "Russian",
+        "ru": "русский"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/taler-du-russisk.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 7
+    }
+  },
+  {
+    "id": "langsommere-tak",
+    "text": "Langsommere, tak.",
+    "en": "Slower, please.",
+    "ru": "Помедленнее, пожалуйста.",
+    "ipa": "/ˈlɑŋ.sʌ.mɐ.ɐ ˈtɑk/",
+    "soundEn": "LANG-so-ma-a tak",
+    "soundRu": "ла́нг-со-ма-а так",
+    "breakdown": [
+      {
+        "text": "Langsommere",
+        "soundRu": "ла́нг-со-ма-а",
+        "en": "slower",
+        "ru": "медленнее"
+      },
+      {
+        "text": "tak",
+        "soundRu": "так",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "context": "Полностью: {{Kan du tale langsommere?|кэн ду тээ́-лэ ла́нг-со-ма-а|Можешь говорить медленнее?}}",
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/langsommere-tak.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 8
+    }
+  },
+  {
+    "id": "kan-du-gentage-det",
+    "text": "Kan du gentage det?",
+    "en": "Can you repeat that?",
+    "ru": "Можете повторить?",
+    "ipa": "/kæn du ˈɡɛn.tæːˀ de/",
+    "soundEn": "ken doo GEN-tehˀ de",
+    "soundRu": "кэн ду гэ́н-тээˀ дэ",
+    "breakdown": [
+      {
+        "text": "Kan",
+        "soundRu": "кэн",
+        "en": "can",
+        "ru": "могу, можешь"
+      },
+      {
+        "text": "du",
+        "soundRu": "ду",
+        "en": "you",
+        "ru": "ты"
+      },
+      {
+        "text": "gentage",
+        "soundRu": "гэ́н-тээˀ",
+        "en": "repeat",
+        "ru": "повторить"
+      },
+      {
+        "text": "det",
+        "soundRu": "дэ",
+        "en": "it",
+        "ru": "это"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/kan-du-gentage-det.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 9
+    }
+  },
+  {
+    "id": "betale-med-kort",
+    "text": "Kan jeg betale med kort?",
+    "en": "Can I pay by card?",
+    "ru": "Можно заплатить картой?",
+    "ipa": "/kæn jɑ beˈtæːˀ.lə með ˈkɔːt/",
+    "soundEn": "ken ya be-TEHˀ-le meth koht",
+    "soundRu": "кэн я бэ-тээ́ˀ-лэ мэð коот",
+    "breakdown": [
+      {
+        "text": "Kan",
+        "soundRu": "кэн",
+        "en": "can",
+        "ru": "могу, можешь"
+      },
+      {
+        "text": "jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "betale",
+        "soundRu": "бэ-тээ́ˀ-лэ",
+        "en": "pay",
+        "ru": "заплатить"
+      },
+      {
+        "text": "med",
+        "soundRu": "мэð",
+        "en": "with",
+        "ru": "с"
+      },
+      {
+        "text": "kort",
+        "soundRu": "коот",
+        "en": "card",
+        "ru": "карта"
+      }
+    ],
+    "context": "Почти всегда ответ — да: Дания почти не пользуется наличными.",
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/da/phrases/betale-med-kort.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 10
+    }
+  },
+  {
+    "id": "taler-ikke-dansk",
+    "text": "Jeg taler ikke dansk.",
+    "en": "I don't speak Danish.",
+    "ru": "Я не говорю по-датски.",
+    "ipa": "/jɑ ˈtæː.lɐ ˈe.kə ˈdænˀsk/",
+    "soundEn": "ya TEH-la E-ke denˀsk",
+    "soundRu": "я тээ́-ла э́-кэ дэнˀск",
+    "breakdown": [
+      {
+        "text": "Jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "taler",
+        "soundRu": "тээ́-ла",
+        "en": "speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "ikke",
+        "soundRu": "э́-кэ",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "dansk",
+        "soundRu": "дэнˀск",
+        "en": "Danish",
+        "ru": "датский"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/taler-ikke-dansk.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 11
+    }
+  },
+  {
+    "id": "taler-lidt-dansk",
+    "text": "Jeg taler lidt dansk.",
+    "en": "I speak a little Danish.",
+    "ru": "Я немного говорю по-датски.",
+    "ipa": "/jɑ ˈtæː.lɐ ˈlet ˈdænˀsk/",
+    "soundEn": "ya TEH-la let denˀsk",
+    "soundRu": "я тээ́-ла лэт дэнˀск",
+    "breakdown": [
+      {
+        "text": "Jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "taler",
+        "soundRu": "тээ́-ла",
+        "en": "speak",
+        "ru": "говорю"
+      },
+      {
+        "text": "lidt",
+        "soundRu": "лэт",
+        "en": "a little",
+        "ru": "немного"
+      },
+      {
+        "text": "dansk",
+        "soundRu": "дэнˀск",
+        "en": "Danish",
+        "ru": "датский"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/da/phrases/taler-lidt-dansk.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 12
+    }
+  },
+  {
+    "id": "godt-tak",
+    "text": "Godt, tak.",
+    "en": "Fine, thanks.",
+    "ru": "Хорошо, спасибо.",
+    "ipa": "/ˈɡʌt ˈtɑk/",
+    "soundEn": "got tak",
+    "soundRu": "гот так",
+    "breakdown": [
+      {
+        "text": "Godt",
+        "soundRu": "гот",
+        "en": "good, fine",
+        "ru": "хорошо"
+      },
+      {
+        "text": "tak",
+        "soundRu": "так",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "context": "Ответ на {{Hvordan går det?|во-дэ́н гооˀ дэ|Как дела?}}",
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/da/phrases/godt-tak.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 13
+    }
+  },
+  {
+    "id": "hvad-hedder-du",
+    "text": "Hvad hedder du?",
+    "en": "What's your name?",
+    "ru": "Как тебя зовут?",
+    "ipa": "/væ ˈheð.ɐ du/",
+    "soundEn": "ve HETH-a doo",
+    "soundRu": "вэ хэ́ð-а ду",
+    "breakdown": [
+      {
+        "text": "Hvad",
+        "soundRu": "вэ",
+        "en": "what",
+        "ru": "как, что"
+      },
+      {
+        "text": "hedder",
+        "soundRu": "хэ́ð-а",
+        "en": "are called",
+        "ru": "зовёшься"
+      },
+      {
+        "text": "du",
+        "soundRu": "ду",
+        "en": "you",
+        "ru": "ты"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/da/phrases/hvad-hedder-du.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 14
+    }
+  },
+  {
+    "id": "jeg-hedder",
+    "text": "Jeg hedder …",
+    "en": "My name is …",
+    "ru": "Меня зовут …",
+    "ipa": "/jɑ ˈheð.ɐ/",
+    "soundEn": "ya HETH-a",
+    "soundRu": "я хэ́ð-а",
+    "breakdown": [
+      {
+        "text": "Jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "hedder",
+        "soundRu": "хэ́ð-а",
+        "en": "am called",
+        "ru": "зовусь"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/da/phrases/jeg-hedder.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 15
+    }
+  },
+  {
+    "id": "hvor-kommer-du-fra",
+    "text": "Hvor kommer du fra?",
+    "en": "Where are you from?",
+    "ru": "Откуда ты?",
+    "ipa": "/vɔː ˈkʌ.mɐ du ˈfʁɑˀ/",
+    "soundEn": "voh KO-ma doo fraˀ",
+    "soundRu": "воо ко́-ма ду фраˀ",
+    "breakdown": [
+      {
+        "text": "Hvor",
+        "soundRu": "воо",
+        "en": "where",
+        "ru": "где, куда"
+      },
+      {
+        "text": "kommer",
+        "soundRu": "ко́-ма",
+        "en": "come",
+        "ru": "приходишь"
+      },
+      {
+        "text": "du",
+        "soundRu": "ду",
+        "en": "you",
+        "ru": "ты"
+      },
+      {
+        "text": "fra",
+        "soundRu": "фраˀ",
+        "en": "from",
+        "ru": "из, от"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/da/phrases/hvor-kommer-du-fra.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 16
+    }
+  },
+  {
+    "id": "fra-rusland",
+    "text": "Jeg kommer fra Rusland.",
+    "en": "I'm from Russia.",
+    "ru": "Я из России.",
+    "ipa": "/jɑ ˈkʌ.mɐ fʁɑ ˈʁus.lænˀ/",
+    "soundEn": "ya KO-ma fra ROOS-lenˀ",
+    "soundRu": "я ко́-ма фра ру́с-лэнˀ",
+    "breakdown": [
+      {
+        "text": "Jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "kommer",
+        "soundRu": "ко́-ма",
+        "en": "come",
+        "ru": "прихожу"
+      },
+      {
+        "text": "fra",
+        "soundRu": "фра",
+        "en": "from",
+        "ru": "из"
+      },
+      {
+        "text": "Rusland",
+        "soundRu": "ру́с-лэнˀ",
+        "en": "Russia",
+        "ru": "Россия"
+      }
+    ],
+    "categories": [
+      "small-talk"
+    ],
+    "audio": "audio/da/phrases/fra-rusland.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 17
+    }
+  },
+  {
+    "id": "kan-jeg-fa-menuen",
+    "text": "Kan jeg få menuen?",
+    "en": "Can I have the menu?",
+    "ru": "Можно меню?",
+    "ipa": "/kæn jɑ fɔˀ meˈnyː.ən/",
+    "soundEn": "ken ya foˀ me-NÜÜ-en",
+    "soundRu": "кэн я фоˀ мэ-нюю́-эн",
+    "breakdown": [
+      {
+        "text": "Kan",
+        "soundRu": "кэн",
+        "en": "can",
+        "ru": "могу, можешь"
+      },
+      {
+        "text": "jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "få",
+        "soundRu": "фоˀ",
+        "en": "get",
+        "ru": "получить"
+      },
+      {
+        "text": "menuen",
+        "soundRu": "мэ-нюю́-эн",
+        "en": "the menu",
+        "ru": "меню"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/da/phrases/kan-jeg-fa-menuen.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 18
+    }
+  },
+  {
+    "id": "en-kaffe-tak",
+    "text": "En kaffe, tak.",
+    "en": "A coffee, please.",
+    "ru": "Кофе, пожалуйста.",
+    "ipa": "/en ˈkæ.fə ˈtɑk/",
+    "soundEn": "en KE-fe tak",
+    "soundRu": "эн кэ́-фэ так",
+    "breakdown": [
+      {
+        "text": "En",
+        "soundRu": "эн",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "kaffe",
+        "soundRu": "кэ́-фэ",
+        "en": "coffee",
+        "ru": "кофе"
+      },
+      {
+        "text": "tak",
+        "soundRu": "так",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/da/phrases/en-kaffe-tak.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 19
+    }
+  },
+  {
+    "id": "et-glas-vand",
+    "text": "Et glas vand, tak.",
+    "en": "A glass of water, please.",
+    "ru": "Стакан воды, пожалуйста.",
+    "ipa": "/et ˈɡlæs ˈvænˀ ˈtɑk/",
+    "soundEn": "et gles venˀ tak",
+    "soundRu": "эт глэс вэнˀ так",
+    "breakdown": [
+      {
+        "text": "Et",
+        "soundRu": "эт",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "glas",
+        "soundRu": "глэс",
+        "en": "glass",
+        "ru": "стакан"
+      },
+      {
+        "text": "vand",
+        "soundRu": "вэнˀ",
+        "en": "water",
+        "ru": "вода"
+      },
+      {
+        "text": "tak",
+        "soundRu": "так",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "context": "Дословно «стакан вода»: без предлога и без окончания.",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/da/phrases/et-glas-vand.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 20
+    }
+  },
+  {
+    "id": "det-smagte-godt",
+    "text": "Det smagte godt!",
+    "en": "That tasted good!",
+    "ru": "Было вкусно!",
+    "ipa": "/de ˈsmɑːk.tə ˈɡʌt/",
+    "soundEn": "de SMAAK-te got",
+    "soundRu": "дэ смаа́к-тэ гот",
+    "breakdown": [
+      {
+        "text": "Det",
+        "soundRu": "дэ",
+        "en": "it, that",
+        "ru": "это"
+      },
+      {
+        "text": "smagte",
+        "soundRu": "смаа́к-тэ",
+        "en": "tasted",
+        "ru": "на вкус было"
+      },
+      {
+        "text": "godt",
+        "soundRu": "гот",
+        "en": "good",
+        "ru": "хорошо, вкусно"
+      }
+    ],
+    "context": "В конце обеда в гостях обязательно говорят {{Tak for mad!|так фо мэð|Спасибо за еду!}}",
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/da/phrases/det-smagte-godt.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 21
+    }
+  },
+  {
+    "id": "nej-tak",
+    "text": "Nej tak.",
+    "en": "No, thank you.",
+    "ru": "Нет, спасибо.",
+    "ipa": "/nɑj ˈtɑk/",
+    "soundEn": "nai tak",
+    "soundRu": "най так",
+    "breakdown": [
+      {
+        "text": "Nej",
+        "soundRu": "най",
+        "en": "no",
+        "ru": "нет"
+      },
+      {
+        "text": "tak",
+        "soundRu": "так",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/nej-tak.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 22
+    }
+  },
+  {
+    "id": "et-ojeblik",
+    "text": "Et øjeblik.",
+    "en": "Just a moment.",
+    "ru": "Одну минуту.",
+    "ipa": "/et ˈʌj.ə.blek/",
+    "soundEn": "et OY-e-blek",
+    "soundRu": "эт о́й-э-блэк",
+    "breakdown": [
+      {
+        "text": "Et",
+        "soundRu": "эт",
+        "en": "a, one",
+        "ru": "один"
+      },
+      {
+        "text": "øjeblik",
+        "soundRu": "о́й-э-блэк",
+        "en": "moment",
+        "ru": "мгновение"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/et-ojeblik.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 23
+    }
+  },
+  {
+    "id": "den-her-tak",
+    "text": "Den her, tak.",
+    "en": "This one, please.",
+    "ru": "Вот этот, пожалуйста.",
+    "ipa": "/dɛn ˈhɛɐ̯ˀ ˈtɑk/",
+    "soundEn": "den heaˀ tak",
+    "soundRu": "дэн хэаˀ так",
+    "breakdown": [
+      {
+        "text": "Den",
+        "soundRu": "дэн",
+        "en": "this",
+        "ru": "этот"
+      },
+      {
+        "text": "her",
+        "soundRu": "хэаˀ",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "tak",
+        "soundRu": "так",
+        "en": "thanks",
+        "ru": "спасибо"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "audio": "audio/da/phrases/den-her-tak.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 24
+    }
+  },
+  {
+    "id": "hvad-er-det",
+    "text": "Hvad er det?",
+    "en": "What is it?",
+    "ru": "Что это?",
+    "ipa": "/væ ɐ ˈde/",
+    "soundEn": "ve a de",
+    "soundRu": "вэ а дэ",
+    "breakdown": [
+      {
+        "text": "Hvad",
+        "soundRu": "вэ",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "er",
+        "soundRu": "а",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "det",
+        "soundRu": "дэ",
+        "en": "it",
+        "ru": "это"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/hvad-er-det.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 25
+    }
+  },
+  {
+    "id": "jeg-ved-det-ikke",
+    "text": "Jeg ved det ikke.",
+    "en": "I don't know.",
+    "ru": "Я не знаю.",
+    "ipa": "/jɑ ˈveðˀ de ˈe.kə/",
+    "soundEn": "ya vethˀ de E-ke",
+    "soundRu": "я вэðˀ дэ э́-кэ",
+    "breakdown": [
+      {
+        "text": "Jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "ved",
+        "soundRu": "вэðˀ",
+        "en": "know",
+        "ru": "знаю"
+      },
+      {
+        "text": "det",
+        "soundRu": "дэ",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "ikke",
+        "soundRu": "э́-кэ",
+        "en": "not",
+        "ru": "не"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/jeg-ved-det-ikke.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 26
+    }
+  },
+  {
+    "id": "det-gor-ikke-noget",
+    "text": "Det gør ikke noget.",
+    "en": "It doesn't matter.",
+    "ru": "Ничего страшного.",
+    "ipa": "/de ˈɡœɐ̯ ˈe.kə ˈnoː.əð/",
+    "soundEn": "de gua E-ke NOH-eth",
+    "soundRu": "дэ гёа э́-кэ ноо́-эð",
+    "breakdown": [
+      {
+        "text": "Det",
+        "soundRu": "дэ",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "gør",
+        "soundRu": "гёа",
+        "en": "does",
+        "ru": "делает"
+      },
+      {
+        "text": "ikke",
+        "soundRu": "э́-кэ",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "noget",
+        "soundRu": "ноо́-эð",
+        "en": "anything",
+        "ru": "ничего"
+      }
+    ],
+    "context": "Ответ на извинение.",
+    "categories": [
+      "everyday"
+    ],
+    "audio": "audio/da/phrases/det-gor-ikke-noget.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 27
+    }
+  },
+  {
+    "id": "hvordan-kommer-jeg-til-centrum",
+    "text": "Hvordan kommer jeg til centrum?",
+    "en": "How do I get to the centre?",
+    "ru": "Как пройти в центр?",
+    "ipa": "/vɔˈdæn ˈkʌ.mɐ jɑ te ˈsɛn.tʁɔm/",
+    "soundEn": "vo-DEN KO-ma ya te SEN-trom",
+    "soundRu": "во-дэ́н ко́-ма я тэ сэ́н-тром",
+    "breakdown": [
+      {
+        "text": "Hvordan",
+        "soundRu": "во-дэ́н",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "kommer",
+        "soundRu": "ко́-ма",
+        "en": "come, get",
+        "ru": "попадаю"
+      },
+      {
+        "text": "jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "til",
+        "soundRu": "тэ",
+        "en": "to",
+        "ru": "в, к"
+      },
+      {
+        "text": "centrum",
+        "soundRu": "сэ́н-тром",
+        "en": "centre",
+        "ru": "центр"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/da/phrases/hvordan-kommer-jeg-til-centrum.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 28
+    }
+  },
+  {
+    "id": "er-det-langt-vaek",
+    "text": "Er det langt væk?",
+    "en": "Is it far?",
+    "ru": "Это далеко?",
+    "ipa": "/ɐ de ˈlɑŋˀt ˈvɛk/",
+    "soundEn": "a de langˀt vek",
+    "soundRu": "а дэ лангˀт вэк",
+    "breakdown": [
+      {
+        "text": "Er",
+        "soundRu": "а",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "det",
+        "soundRu": "дэ",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "langt",
+        "soundRu": "лангˀт",
+        "en": "far",
+        "ru": "далеко"
+      },
+      {
+        "text": "væk",
+        "soundRu": "вэк",
+        "en": "away",
+        "ru": "прочь"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/da/phrases/er-det-langt-vaek.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 29
+    }
+  },
+  {
+    "id": "kan-du-stoppe-her",
+    "text": "Kan du stoppe her?",
+    "en": "Can you stop here?",
+    "ru": "Можете остановить здесь?",
+    "ipa": "/kæn du ˈstʌ.pə ˈhɛɐ̯ˀ/",
+    "soundEn": "ken doo STO-pe heaˀ",
+    "soundRu": "кэн ду сто́-пэ хэаˀ",
+    "breakdown": [
+      {
+        "text": "Kan",
+        "soundRu": "кэн",
+        "en": "can",
+        "ru": "могу, можешь"
+      },
+      {
+        "text": "du",
+        "soundRu": "ду",
+        "en": "you",
+        "ru": "ты"
+      },
+      {
+        "text": "stoppe",
+        "soundRu": "сто́-пэ",
+        "en": "stop",
+        "ru": "остановить"
+      },
+      {
+        "text": "her",
+        "soundRu": "хэаˀ",
+        "en": "here",
+        "ru": "здесь"
+      }
+    ],
+    "categories": [
+      "transport"
+    ],
+    "audio": "audio/da/phrases/kan-du-stoppe-her.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 30
+    }
+  },
+  {
+    "id": "kan-du-hjaelpe-mig",
+    "text": "Kan du hjælpe mig?",
+    "en": "Can you help me?",
+    "ru": "Можете мне помочь?",
+    "ipa": "/kæn du ˈjɛl.pə mɑj/",
+    "soundEn": "ken doo YEL-pe mai",
+    "soundRu": "кэн ду е́л-пэ май",
+    "breakdown": [
+      {
+        "text": "Kan",
+        "soundRu": "кэн",
+        "en": "can",
+        "ru": "могу, можешь"
+      },
+      {
+        "text": "du",
+        "soundRu": "ду",
+        "en": "you",
+        "ru": "ты"
+      },
+      {
+        "text": "hjælpe",
+        "soundRu": "е́л-пэ",
+        "en": "help",
+        "ru": "помочь"
+      },
+      {
+        "text": "mig",
+        "soundRu": "май",
+        "en": "me",
+        "ru": "мне"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/da/phrases/kan-du-hjaelpe-mig.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 31
+    }
+  },
+  {
+    "id": "hjaelp-ph",
+    "text": "Hjælp!",
+    "en": "Help!",
+    "ru": "Помогите!",
+    "ipa": "/ˈjɛlˀp/",
+    "soundEn": "yelˀp",
+    "soundRu": "елˀп",
+    "breakdown": [
+      {
+        "text": "Hjælp",
+        "soundRu": "елˀп",
+        "en": "help",
+        "ru": "помощь"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/da/phrases/hjaelp-ph.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 32
+    }
+  },
+  {
+    "id": "ring-efter-en-ambulance",
+    "text": "Ring efter en ambulance!",
+    "en": "Call an ambulance!",
+    "ru": "Вызовите скорую!",
+    "ipa": "/ʁɛŋˀ ˈɛf.tɐ en ɑm.buˈlɑŋ.sə/",
+    "soundEn": "rengˀ EF-ta en am-boo-LANG-se",
+    "soundRu": "рэнгˀ э́ф-та эн ам-бу-ла́нг-сэ",
+    "breakdown": [
+      {
+        "text": "Ring",
+        "soundRu": "рэнгˀ",
+        "en": "call",
+        "ru": "звони"
+      },
+      {
+        "text": "efter",
+        "soundRu": "э́ф-та",
+        "en": "after, for",
+        "ru": "за"
+      },
+      {
+        "text": "en",
+        "soundRu": "эн",
+        "en": "an",
+        "ru": "одну"
+      },
+      {
+        "text": "ambulance",
+        "soundRu": "ам-бу-ла́нг-сэ",
+        "en": "ambulance",
+        "ru": "скорая"
+      }
+    ],
+    "context": "Единый номер экстренных служб в Дании — 112.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/da/phrases/ring-efter-en-ambulance.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 33
+    }
+  },
+  {
+    "id": "ring-efter-politiet",
+    "text": "Ring efter politiet!",
+    "en": "Call the police!",
+    "ru": "Вызовите полицию!",
+    "ipa": "/ʁɛŋˀ ˈɛf.tɐ po.liˈtiːˀ.əð/",
+    "soundEn": "rengˀ EF-ta po-li-TEEˀ-eth",
+    "soundRu": "рэнгˀ э́ф-та по-ли-тии́ˀ-эð",
+    "breakdown": [
+      {
+        "text": "Ring",
+        "soundRu": "рэнгˀ",
+        "en": "call",
+        "ru": "звони"
+      },
+      {
+        "text": "efter",
+        "soundRu": "э́ф-та",
+        "en": "after, for",
+        "ru": "за"
+      },
+      {
+        "text": "politiet",
+        "soundRu": "по-ли-тии́ˀ-эð",
+        "en": "the police",
+        "ru": "полиция"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/da/phrases/ring-efter-politiet.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 34
+    }
+  },
+  {
+    "id": "jeg-er-faret-vild",
+    "text": "Jeg er faret vild.",
+    "en": "I'm lost.",
+    "ru": "Я заблудился.",
+    "ipa": "/jɑ ɐ ˈfɑː.ɐð ˈvilˀ/",
+    "soundEn": "ya a FAA-ath vilˀ",
+    "soundRu": "я а фаа́-аð вилˀ",
+    "breakdown": [
+      {
+        "text": "Jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "er",
+        "soundRu": "а",
+        "en": "am",
+        "ru": "есть"
+      },
+      {
+        "text": "faret",
+        "soundRu": "фаа́-аð",
+        "en": "gone",
+        "ru": "поехал"
+      },
+      {
+        "text": "vild",
+        "soundRu": "вилˀ",
+        "en": "astray",
+        "ru": "не туда"
+      }
+    ],
+    "context": "Одинаково для мужчины и женщины.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/da/phrases/jeg-er-faret-vild.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 35
+    }
+  },
+  {
+    "id": "jeg-har-det-ikke-godt",
+    "text": "Jeg har det ikke godt.",
+    "en": "I don't feel well.",
+    "ru": "Мне плохо.",
+    "ipa": "/jɑ hɑ de ˈe.kə ˈɡʌt/",
+    "soundEn": "ya ha de E-ke got",
+    "soundRu": "я ха дэ э́-кэ гот",
+    "breakdown": [
+      {
+        "text": "Jeg",
+        "soundRu": "я",
+        "en": "I",
+        "ru": "я"
+      },
+      {
+        "text": "har",
+        "soundRu": "ха",
+        "en": "have",
+        "ru": "имею"
+      },
+      {
+        "text": "det",
+        "soundRu": "дэ",
+        "en": "it",
+        "ru": "это"
+      },
+      {
+        "text": "ikke",
+        "soundRu": "э́-кэ",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "godt",
+        "soundRu": "гот",
+        "en": "good",
+        "ru": "хорошо"
+      }
+    ],
+    "context": "Дословно «я имею это не хорошо».",
+    "categories": [
+      "doctor"
+    ],
+    "audio": "audio/da/phrases/jeg-har-det-ikke-godt.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 36
+    }
+  },
+  {
+    "id": "hvad-er-klokken",
+    "text": "Hvad er klokken?",
+    "en": "What time is it?",
+    "ru": "Который час?",
+    "ipa": "/væ ɐ ˈklʌ.kən/",
+    "soundEn": "ve a KLO-ken",
+    "soundRu": "вэ а кло́-кэн",
+    "breakdown": [
+      {
+        "text": "Hvad",
+        "soundRu": "вэ",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "er",
+        "soundRu": "а",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "klokken",
+        "soundRu": "кло́-кэн",
+        "en": "the clock",
+        "ru": "часы"
+      }
+    ],
+    "context": "Дословно «что есть часы?».",
+    "categories": [
+      "time"
+    ],
+    "audio": "audio/da/phrases/hvad-er-klokken.mp3",
+    "verified": false,
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 37
+    }
+  }
+]

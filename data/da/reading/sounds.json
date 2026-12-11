@@ -1,0 +1,294 @@
+[
+  {
+    "id": "soft-d",
+    "pattern": "d",
+    "title": "The soft d",
+    "ipa": "/ð/",
+    "soundEn": "th",
+    "soundRu": "ð",
+    "rule": "После гласной {{d|ð}} — очень мягкий звук: кончик языка у нижних зубов, почти «л». В русском такого нет; в чтении он записан знаком {{ð|ð}}. Знаменитая фраза для проверки: {{rødgrød med fløde|рё́ð-грёðˀ мэð флёё́-ðэ|ягодный кисель со сливками}} — в ней пять таких звуков.",
+    "examples": [
+      {
+        "text": "mad",
+        "ipa": "/mæð/",
+        "soundRu": "мэð",
+        "en": "food",
+        "ru": "еда",
+        "audio": "audio/da/reading/mad.mp3"
+      },
+      {
+        "text": "gade",
+        "ipa": "/ˈɡæː.ðə/",
+        "soundRu": "гээ́-ðэ",
+        "en": "street",
+        "ru": "улица",
+        "audio": "audio/da/reading/gade.mp3"
+      },
+      {
+        "text": "rød",
+        "ipa": "/ʁœðˀ/",
+        "soundRu": "рёðˀ",
+        "en": "red",
+        "ru": "красный",
+        "audio": "audio/da/reading/rod-d.mp3"
+      },
+      {
+        "text": "rødgrød med fløde",
+        "ipa": "/ˈʁœð.ɡʁœðˀ með ˈfløː.ðə/",
+        "soundRu": "рё́ð-грёðˀ мэð флёё́-ðэ",
+        "en": "red berry pudding with cream",
+        "ru": "ягодный кисель со сливками",
+        "audio": "audio/da/reading/rodgrod.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "silent",
+    "pattern": "d h e g",
+    "title": "Silent letters",
+    "rule": "Не читаются: {{d|—}} после {{l|л}}, {{n|н}}, {{r|р}} ({{holde|хо́-лэ|держать}}, {{kende|кэ́-нэ|знать}}); {{h|—}} в {{hv|в}} и {{hj|й}} ({{hvad|вэð|что}}, {{hjem|емˀ|дом}}); {{g|—}} в окончании {{-ig|-и}} ({{billig|би́-ли|дешёвый}}). Конечная {{e|э}} звучит очень слабо.",
+    "examples": [
+      {
+        "text": "holde",
+        "ipa": "/ˈhʌ.lə/",
+        "soundRu": "хо́-лэ",
+        "en": "to hold",
+        "ru": "держать",
+        "audio": "audio/da/reading/holde.mp3"
+      },
+      {
+        "text": "kende",
+        "ipa": "/ˈkɛ.nə/",
+        "soundRu": "кэ́-нэ",
+        "en": "to know (a person)",
+        "ru": "знать (кого-то)",
+        "audio": "audio/da/reading/kende.mp3"
+      },
+      {
+        "text": "bord",
+        "ipa": "/boɐ̯ˀ/",
+        "soundRu": "боаˀ",
+        "en": "table",
+        "ru": "стол",
+        "audio": "audio/da/reading/bord.mp3"
+      },
+      {
+        "text": "hvad",
+        "ipa": "/væð/",
+        "soundRu": "вэð",
+        "en": "what",
+        "ru": "что",
+        "audio": "audio/da/reading/hvad.mp3"
+      },
+      {
+        "text": "hjem",
+        "ipa": "/jɛmˀ/",
+        "soundRu": "емˀ",
+        "en": "home",
+        "ru": "дом, домой",
+        "audio": "audio/da/reading/hjem.mp3"
+      },
+      {
+        "text": "billig",
+        "ipa": "/ˈbi.li/",
+        "soundRu": "би́-ли",
+        "en": "cheap",
+        "ru": "дешёвый",
+        "audio": "audio/da/reading/billig.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "g-v",
+    "pattern": "g v",
+    "title": "G and V after vowels",
+    "rule": "После гласной {{g|й}} и {{v|у}} часто превращаются в «й» или «у», а то и пропадают: {{dag|дэˀ|день}} — «дэˀ», {{bog|боуˀ|книга}} — «боуˀ», {{hav|хау|море}} — «хау».",
+    "examples": [
+      {
+        "text": "dag",
+        "ipa": "/dæˀ/",
+        "soundRu": "дэˀ",
+        "en": "day",
+        "ru": "день",
+        "audio": "audio/da/reading/dag.mp3"
+      },
+      {
+        "text": "bog",
+        "ipa": "/bɔwˀ/",
+        "soundRu": "боуˀ",
+        "en": "book",
+        "ru": "книга",
+        "audio": "audio/da/reading/bog.mp3"
+      },
+      {
+        "text": "pige",
+        "ipa": "/ˈpiː.ə/",
+        "soundRu": "пии́-э",
+        "en": "girl",
+        "ru": "девочка",
+        "audio": "audio/da/reading/pige.mp3"
+      },
+      {
+        "text": "mig",
+        "ipa": "/mɑj/",
+        "soundRu": "май",
+        "en": "me",
+        "ru": "меня",
+        "audio": "audio/da/reading/mig.mp3"
+      },
+      {
+        "text": "hav",
+        "ipa": "/hɑw/",
+        "soundRu": "хау",
+        "en": "sea",
+        "ru": "море",
+        "audio": "audio/da/reading/hav.mp3"
+      },
+      {
+        "text": "sove",
+        "ipa": "/ˈsɔw.ə/",
+        "soundRu": "со́у-э",
+        "en": "to sleep",
+        "ru": "спать",
+        "audio": "audio/da/reading/sove.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "r",
+    "pattern": "r",
+    "title": "The R: throaty, or almost gone",
+    "ipa": "/ʁ/ / /ɐ/",
+    "soundEn": "r / a",
+    "soundRu": "р / а",
+    "rule": "В начале слова и после согласной {{r|р}} — горловое, как во французском: язык не дрожит. После гласной {{r|—}} почти пропадает и превращается в лёгкое «а»: {{mor|моаˀ|мама}} — «моаˀ». Окончание {{-er|-а}} тоже звучит как «а»: {{venner|вэ́-на|друзья}}.",
+    "examples": [
+      {
+        "text": "rejse",
+        "ipa": "/ˈʁɑj.sə/",
+        "soundRu": "ра́й-сэ",
+        "en": "to travel",
+        "ru": "путешествовать",
+        "audio": "audio/da/reading/rejse.mp3"
+      },
+      {
+        "text": "ring",
+        "ipa": "/ʁɛŋˀ/",
+        "soundRu": "рэнгˀ",
+        "en": "ring",
+        "ru": "кольцо",
+        "audio": "audio/da/reading/ring.mp3"
+      },
+      {
+        "text": "mor",
+        "ipa": "/moɐ̯ˀ/",
+        "soundRu": "моаˀ",
+        "en": "mother",
+        "ru": "мама",
+        "audio": "audio/da/reading/mor.mp3"
+      },
+      {
+        "text": "far",
+        "ipa": "/fɑːˀ/",
+        "soundRu": "фааˀ",
+        "en": "father",
+        "ru": "отец",
+        "audio": "audio/da/reading/far-r.mp3"
+      },
+      {
+        "text": "venner",
+        "ipa": "/ˈvɛ.nɐ/",
+        "soundRu": "вэ́-на",
+        "en": "friends",
+        "ru": "друзья",
+        "audio": "audio/da/reading/venner.mp3"
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false
+  },
+  {
+    "id": "stod",
+    "pattern": "ˀ",
+    "title": "Stød: the catch in the throat",
+    "ipa": "/ˀ/",
+    "soundEn": "ˀ",
+    "soundRu": "ˀ",
+    "rule": "{{stød|стёðˀ|толчок}} — короткая «запинка» в горле на гласной или на {{l|л}}, {{m|м}}, {{n|н}}, как пауза в русском «не-а», только мягче. В чтении она отмечена знаком ˀ. Иногда только она различает слова: {{hun|хун|она}} и {{hund|хунˀ|собака}}, {{man|мэн|человек вообще}} и {{mand|мэнˀ|мужчина}}. Голос в примерах читает слова внутри коротких фраз.",
+    "examples": [
+      {
+        "text": "hun",
+        "ipa": "/hun/",
+        "soundRu": "хун",
+        "en": "she",
+        "ru": "она",
+        "audio": "audio/da/reading/hun.mp3",
+        "say": "Hun er her."
+      },
+      {
+        "text": "hund",
+        "ipa": "/hunˀ/",
+        "soundRu": "хунˀ",
+        "en": "dog",
+        "ru": "собака",
+        "audio": "audio/da/reading/hund.mp3",
+        "say": "Hun har en hund."
+      },
+      {
+        "text": "man",
+        "ipa": "/mæn/",
+        "soundRu": "мэн",
+        "en": "one, you (in general)",
+        "ru": "человек вообще (безличное)",
+        "audio": "audio/da/reading/man.mp3",
+        "say": "Man siger det."
+      },
+      {
+        "text": "mand",
+        "ipa": "/mænˀ/",
+        "soundRu": "мэнˀ",
+        "en": "man",
+        "ru": "мужчина",
+        "audio": "audio/da/reading/mand.mp3",
+        "say": "Han er en god mand."
+      },
+      {
+        "text": "læser",
+        "ipa": "/ˈlɛː.sɐ/",
+        "soundRu": "лээ́-са",
+        "en": "reader",
+        "ru": "читатель",
+        "audio": "audio/da/reading/laeser-noun.mp3",
+        "say": "Han er en god læser."
+      },
+      {
+        "text": "læser",
+        "ipa": "/ˈlɛːˀ.sɐ/",
+        "soundRu": "лээ́ˀ-са",
+        "en": "reads",
+        "ru": "читает",
+        "audio": "audio/da/reading/laeser-verb.mp3",
+        "say": "Hun læser en bog."
+      }
+    ],
+    "categories": [
+      "sounds"
+    ],
+    "verified": false,
+    "doubt": "Стёд в примерах проверить на слух. Есть ли он в {{læser|лээ́ˀ-са|читает}} — у разных носителей по-разному."
+  }
+]

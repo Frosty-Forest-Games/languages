@@ -1,0 +1,262 @@
+[
+  {
+    "id": "venstre",
+    "text": "venstre",
+    "en": "Left",
+    "ru": "Налево, левый",
+    "ipa": "/ˈʋɛn.strə/",
+    "soundEn": "VEN-stre",
+    "soundRu": "вэ́н-стрэ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 1
+    },
+    "audio": "audio/no/words/venstre.mp3",
+    "verified": false
+  },
+  {
+    "id": "hoyre",
+    "text": "høyre",
+    "en": "Right",
+    "ru": "Направо, правый",
+    "ipa": "/ˈhœʏ.rə/",
+    "soundEn": "HOY-re",
+    "soundRu": "хё́й-рэ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "audio": "audio/no/words/hoyre.mp3",
+    "verified": false
+  },
+  {
+    "id": "rett-fram",
+    "text": "rett fram",
+    "en": "Straight ahead",
+    "ru": "Прямо",
+    "ipa": "/rɛt ˈfrɑm/",
+    "soundEn": "ret fram",
+    "soundRu": "рэт фрам",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 3
+    },
+    "audio": "audio/no/words/rett-fram.mp3",
+    "verified": false
+  },
+  {
+    "id": "tilbake",
+    "text": "tilbake",
+    "en": "Back",
+    "ru": "Назад",
+    "ipa": "/tɪlˈbɑː.kə/",
+    "soundEn": "til-BAA-ke",
+    "soundRu": "тил-баа́-кэ",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "audio": "audio/no/words/tilbake.mp3",
+    "verified": false
+  },
+  {
+    "id": "her",
+    "text": "her",
+    "en": "Here",
+    "ru": "Здесь",
+    "ipa": "/hæːr/",
+    "soundEn": "haer",
+    "soundRu": "хээр",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "audio": "audio/no/words/her.mp3",
+    "verified": false
+  },
+  {
+    "id": "der",
+    "text": "der",
+    "en": "There",
+    "ru": "Там",
+    "ipa": "/dæːr/",
+    "soundEn": "daer",
+    "soundRu": "дээр",
+    "categories": [
+      "city",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": "audio/no/words/der.mp3",
+    "verified": false
+  },
+  {
+    "id": "opp",
+    "text": "opp",
+    "en": "Up",
+    "ru": "Вверх",
+    "ipa": "/ɔp/",
+    "soundEn": "op",
+    "soundRu": "оп",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "audio": "audio/no/words/opp.mp3",
+    "verified": false
+  },
+  {
+    "id": "ned",
+    "text": "ned",
+    "en": "Down",
+    "ru": "Вниз",
+    "ipa": "/neː/",
+    "soundEn": "neh",
+    "soundRu": "нээ",
+    "context": "Конечная {{d|—}} не читается.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "audio": "audio/no/words/ned.mp3",
+    "verified": false
+  },
+  {
+    "id": "naer",
+    "text": "nær",
+    "en": "Near, close by",
+    "ru": "Близко, рядом",
+    "ipa": "/næːr/",
+    "soundEn": "naer",
+    "soundRu": "нээр",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "audio": "audio/no/words/naer.mp3",
+    "verified": false
+  },
+  {
+    "id": "langt",
+    "text": "langt",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/lɑŋt/",
+    "soundEn": "langt",
+    "soundRu": "лангт",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "audio": "audio/no/words/langt.mp3",
+    "verified": false
+  },
+  {
+    "id": "gate",
+    "text": "gate",
+    "en": "Street",
+    "ru": "Улица",
+    "ipa": "/ˈɡɑː.tə/",
+    "soundEn": "GAA-te",
+    "soundRu": "гаа́-тэ",
+    "forms": [
+      {
+        "text": "en gate / ei gate",
+        "soundRu": "эн гаа́-тэ / эй гаа́-тэ",
+        "en": "a street",
+        "ru": "улица"
+      },
+      {
+        "text": "gata / gaten",
+        "soundRu": "гаа́-та / гаа́-тэн",
+        "en": "the street",
+        "ru": "эта улица"
+      },
+      {
+        "text": "gater",
+        "soundRu": "гаа́-тэр",
+        "en": "streets",
+        "ru": "улицы"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "audio": "audio/no/words/gate.mp3",
+    "verified": false
+  },
+  {
+    "id": "hjorne",
+    "text": "hjørne",
+    "en": "Corner",
+    "ru": "Угол",
+    "ipa": "/ˈjœː.ɳə/",
+    "soundEn": "YUR-ne",
+    "soundRu": "ёё́-нэ",
+    "forms": [
+      {
+        "text": "et hjørne",
+        "soundRu": "эт ёё́-нэ",
+        "en": "a corner",
+        "ru": "угол"
+      },
+      {
+        "text": "hjørnet",
+        "soundRu": "ёё́н-э",
+        "en": "the corner",
+        "ru": "этот угол"
+      },
+      {
+        "text": "hjørner",
+        "soundRu": "ёё́-нэр",
+        "en": "corners",
+        "ru": "углы"
+      }
+    ],
+    "context": "{{hj|й}}: буква {{h|—}} не читается.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": "audio/no/words/hjorne.mp3",
+    "verified": false
+  }
+]

@@ -1,0 +1,327 @@
+[
+  {
+    "id": "mandag",
+    "text": "mandag",
+    "en": "Monday",
+    "ru": "Понедельник",
+    "ipa": "/ˈmɑn.dɑ/",
+    "soundEn": "MAN-da",
+    "soundRu": "ма́н-да",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/no/words/mandag.mp3",
+    "verified": false,
+    "context": "Дни недели и месяцы пишутся с маленькой буквы. {{-dag|да|день}} в днях недели звучит «-да»."
+  },
+  {
+    "id": "tirsdag",
+    "text": "tirsdag",
+    "en": "Tuesday",
+    "ru": "Вторник",
+    "ipa": "/ˈtiːʂ.dɑ/",
+    "soundEn": "TEESH-da",
+    "soundRu": "тии́ш-да",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/no/words/tirsdag.mp3",
+    "verified": false,
+    "context": "{{rs|ш}} звучит как «ш»: «тии́ш-да»."
+  },
+  {
+    "id": "onsdag",
+    "text": "onsdag",
+    "en": "Wednesday",
+    "ru": "Среда",
+    "ipa": "/ˈʊns.dɑ/",
+    "soundEn": "OONS-da",
+    "soundRu": "у́нс-да",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/no/words/onsdag.mp3",
+    "verified": false
+  },
+  {
+    "id": "torsdag",
+    "text": "torsdag",
+    "en": "Thursday",
+    "ru": "Четверг",
+    "ipa": "/ˈtoːʂ.dɑ/",
+    "soundEn": "TOHSH-da",
+    "soundRu": "тоо́ш-да",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/no/words/torsdag.mp3",
+    "verified": false
+  },
+  {
+    "id": "fredag",
+    "text": "fredag",
+    "en": "Friday",
+    "ru": "Пятница",
+    "ipa": "/ˈfreː.dɑ/",
+    "soundEn": "FREH-da",
+    "soundRu": "фрээ́-да",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/no/words/fredag.mp3",
+    "verified": false
+  },
+  {
+    "id": "lordag",
+    "text": "lørdag",
+    "en": "Saturday",
+    "ru": "Суббота",
+    "ipa": "/ˈlœː.ɖɑ/",
+    "soundEn": "LUR-da",
+    "soundRu": "лёё́-да",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/no/words/lordag.mp3",
+    "verified": false,
+    "context": "{{rd|д}} сливаются в одно «д», язык загнут назад."
+  },
+  {
+    "id": "sondag",
+    "text": "søndag",
+    "en": "Sunday",
+    "ru": "Воскресенье",
+    "ipa": "/ˈsœn.dɑ/",
+    "soundEn": "SUN-da",
+    "soundRu": "сё́н-да",
+    "categories": [
+      "time-days"
+    ],
+    "audio": "audio/no/words/sondag.mp3",
+    "verified": false
+  },
+  {
+    "id": "januar",
+    "text": "januar",
+    "en": "January",
+    "ru": "Январь",
+    "ipa": "/jɑ.nʉˈɑːr/",
+    "soundEn": "ya-nu-AAR",
+    "soundRu": "я-ню-аа́р",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/januar.mp3",
+    "verified": false
+  },
+  {
+    "id": "februar",
+    "text": "februar",
+    "en": "February",
+    "ru": "Февраль",
+    "ipa": "/feb.rʉˈɑːr/",
+    "soundEn": "feb-ru-AAR",
+    "soundRu": "фэб-рю-аа́р",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/februar.mp3",
+    "verified": false
+  },
+  {
+    "id": "mars",
+    "text": "mars",
+    "en": "March",
+    "ru": "Март",
+    "ipa": "/mɑʂ/",
+    "soundEn": "mash",
+    "soundRu": "маш",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/mars.mp3",
+    "verified": false
+  },
+  {
+    "id": "april",
+    "text": "april",
+    "en": "April",
+    "ru": "Апрель",
+    "ipa": "/ɑˈpriːl/",
+    "soundEn": "a-PREEL",
+    "soundRu": "а-прии́л",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/april.mp3",
+    "verified": false
+  },
+  {
+    "id": "mai",
+    "text": "mai",
+    "en": "May",
+    "ru": "Май",
+    "ipa": "/mɑɪ/",
+    "soundEn": "mai",
+    "soundRu": "май",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/mai.mp3",
+    "verified": false
+  },
+  {
+    "id": "juni",
+    "text": "juni",
+    "en": "June",
+    "ru": "Июнь",
+    "ipa": "/ˈjʉː.nɪ/",
+    "soundEn": "YOO-ni",
+    "soundRu": "юю́-ни",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/juni.mp3",
+    "verified": false
+  },
+  {
+    "id": "juli",
+    "text": "juli",
+    "en": "July",
+    "ru": "Июль",
+    "ipa": "/ˈjʉː.lɪ/",
+    "soundEn": "YOO-li",
+    "soundRu": "юю́-ли",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/juli.mp3",
+    "verified": false
+  },
+  {
+    "id": "august",
+    "text": "august",
+    "en": "August",
+    "ru": "Август",
+    "ipa": "/æʉˈɡʉst/",
+    "soundEn": "ow-GUST",
+    "soundRu": "эу-гю́ст",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/august.mp3",
+    "verified": false
+  },
+  {
+    "id": "september",
+    "text": "september",
+    "en": "September",
+    "ru": "Сентябрь",
+    "ipa": "/sɛpˈtɛm.bər/",
+    "soundEn": "sep-TEM-ber",
+    "soundRu": "сэп-тэ́м-бэр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/september.mp3",
+    "verified": false
+  },
+  {
+    "id": "oktober",
+    "text": "oktober",
+    "en": "October",
+    "ru": "Октябрь",
+    "ipa": "/ɔkˈtuː.bər/",
+    "soundEn": "ok-TOO-ber",
+    "soundRu": "ок-туу́-бэр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/oktober.mp3",
+    "verified": false
+  },
+  {
+    "id": "november",
+    "text": "november",
+    "en": "November",
+    "ru": "Ноябрь",
+    "ipa": "/nʊˈʋɛm.bər/",
+    "soundEn": "noo-VEM-ber",
+    "soundRu": "ну-вэ́м-бэр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/november.mp3",
+    "verified": false
+  },
+  {
+    "id": "desember",
+    "text": "desember",
+    "en": "December",
+    "ru": "Декабрь",
+    "ipa": "/deˈsɛm.bər/",
+    "soundEn": "de-SEM-ber",
+    "soundRu": "дэ-сэ́м-бэр",
+    "categories": [
+      "time-months"
+    ],
+    "audio": "audio/no/words/desember.mp3",
+    "verified": false
+  },
+  {
+    "id": "var-season",
+    "text": "vår",
+    "en": "Spring",
+    "ru": "Весна",
+    "ipa": "/voːr/",
+    "soundEn": "vohr",
+    "soundRu": "воор",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/no/words/var-season.mp3",
+    "verified": false
+  },
+  {
+    "id": "sommer",
+    "text": "sommer",
+    "en": "Summer",
+    "ru": "Лето",
+    "ipa": "/ˈsɔ.mər/",
+    "soundEn": "SO-mer",
+    "soundRu": "со́-мэр",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/no/words/sommer.mp3",
+    "verified": false
+  },
+  {
+    "id": "host",
+    "text": "høst",
+    "en": "Autumn",
+    "ru": "Осень",
+    "ipa": "/hœst/",
+    "soundEn": "hust",
+    "soundRu": "хёст",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/no/words/host.mp3",
+    "verified": false
+  },
+  {
+    "id": "vinter",
+    "text": "vinter",
+    "en": "Winter",
+    "ru": "Зима",
+    "ipa": "/ˈʋɪn.tər/",
+    "soundEn": "VIN-ter",
+    "soundRu": "ви́н-тэр",
+    "categories": [
+      "time-seasons"
+    ],
+    "audio": "audio/no/words/vinter.mp3",
+    "verified": false
+  }
+]

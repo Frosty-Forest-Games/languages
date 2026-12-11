@@ -1,0 +1,600 @@
+[
+  {
+    "id": "inngang",
+    "text": "inngang",
+    "en": "Entrance",
+    "ru": "Вход",
+    "ipa": "/ˈɪn.ɡɑŋ/",
+    "soundEn": "IN-gang",
+    "soundRu": "и́н-ганг",
+    "forms": [
+      {
+        "text": "en inngang",
+        "soundRu": "эн и́н-ганг",
+        "en": "an entrance",
+        "ru": "вход"
+      },
+      {
+        "text": "inngangen",
+        "soundRu": "и́н-ганг-эн",
+        "en": "the entrance",
+        "ru": "этот вход"
+      },
+      {
+        "text": "innganger",
+        "soundRu": "и́н-ганг-эр",
+        "en": "entrances",
+        "ru": "входы"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 1
+    },
+    "audio": "audio/no/words/inngang.mp3",
+    "verified": false
+  },
+  {
+    "id": "utgang",
+    "text": "utgang",
+    "en": "Exit",
+    "ru": "Выход",
+    "ipa": "/ˈʉːt.ɡɑŋ/",
+    "soundEn": "OOT-gang",
+    "soundRu": "юю́т-ганг",
+    "forms": [
+      {
+        "text": "en utgang",
+        "soundRu": "эн юю́т-ганг",
+        "en": "an exit",
+        "ru": "выход"
+      },
+      {
+        "text": "utgangen",
+        "soundRu": "юю́т-ганг-эн",
+        "en": "the exit",
+        "ru": "этот выход"
+      },
+      {
+        "text": "utganger",
+        "soundRu": "юю́т-ганг-эр",
+        "en": "exits",
+        "ru": "выходы"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 2
+    },
+    "audio": "audio/no/words/utgang.mp3",
+    "verified": false
+  },
+  {
+    "id": "nodutgang",
+    "text": "nødutgang",
+    "en": "Emergency exit",
+    "ru": "Аварийный выход",
+    "ipa": "/ˈnøːd.ʉːt.ɡɑŋ/",
+    "soundEn": "NURD-oot-gang",
+    "soundRu": "нёё́д-юют-ганг",
+    "context": "{{nød|нёёд|беда, нужда}} + {{utgang|юю́т-ганг|выход}}.",
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 3
+    },
+    "audio": "audio/no/words/nodutgang.mp3",
+    "verified": false
+  },
+  {
+    "id": "apent",
+    "text": "åpent",
+    "en": "Open",
+    "ru": "Открыто",
+    "ipa": "/ˈoː.pənt/",
+    "soundEn": "OH-pent",
+    "soundRu": "оо́-пэнт",
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 4
+    },
+    "audio": "audio/no/words/apent.mp3",
+    "verified": false
+  },
+  {
+    "id": "stengt",
+    "text": "stengt",
+    "en": "Closed",
+    "ru": "Закрыто",
+    "ipa": "/stɛŋt/",
+    "soundEn": "stengt",
+    "soundRu": "стэнгт",
+    "categories": [
+      "city",
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 5
+    },
+    "audio": "audio/no/words/stengt.mp3",
+    "verified": false
+  },
+  {
+    "id": "skyv",
+    "text": "skyv",
+    "en": "Push",
+    "ru": "От себя (толкать)",
+    "ipa": "/ʃyːʋ/",
+    "soundEn": "shüüv",
+    "soundRu": "шююв",
+    "context": "{{sk|ш}} перед {{y|ю}} читается «ш».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 6
+    },
+    "audio": "audio/no/words/skyv.mp3",
+    "verified": false
+  },
+  {
+    "id": "trekk",
+    "text": "trekk",
+    "en": "Pull",
+    "ru": "На себя (тянуть)",
+    "ipa": "/trɛk/",
+    "soundEn": "trek",
+    "soundRu": "трэк",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 7
+    },
+    "audio": "audio/no/words/trekk.mp3",
+    "verified": false
+  },
+  {
+    "id": "toalett",
+    "text": "toalett",
+    "en": "Toilet",
+    "ru": "Туалет",
+    "ipa": "/tʊ.ɑˈlɛt/",
+    "soundEn": "too-a-LET",
+    "soundRu": "ту-а-лэ́т",
+    "forms": [
+      {
+        "text": "et toalett",
+        "soundRu": "эт ту-а-лэ́т",
+        "en": "a toilet",
+        "ru": "туалет"
+      },
+      {
+        "text": "toalettet",
+        "soundRu": "ту-а-лэ́-тэ",
+        "en": "the toilet",
+        "ru": "этот туалет"
+      },
+      {
+        "text": "toaletter",
+        "soundRu": "ту-а-лэ́-тэр",
+        "en": "toilets",
+        "ru": "туалеты"
+      }
+    ],
+    "context": "На дверях часто {{WC|вээ́-сээ|туалет}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 8
+    },
+    "audio": "audio/no/words/toalett.mp3",
+    "verified": false
+  },
+  {
+    "id": "herrer",
+    "text": "herrer",
+    "en": "Men's (toilet)",
+    "ru": "Мужской (туалет)",
+    "ipa": "/ˈhæ.rər/",
+    "soundEn": "HAE-rer",
+    "soundRu": "хэ́-рэр",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 9
+    },
+    "audio": "audio/no/words/herrer.mp3",
+    "verified": false
+  },
+  {
+    "id": "damer",
+    "text": "damer",
+    "en": "Women's (toilet)",
+    "ru": "Женский (туалет)",
+    "ipa": "/ˈdɑː.mər/",
+    "soundEn": "DAA-mer",
+    "soundRu": "даа́-мэр",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 10
+    },
+    "audio": "audio/no/words/damer.mp3",
+    "verified": false
+  },
+  {
+    "id": "apotek",
+    "text": "apotek",
+    "en": "Pharmacy",
+    "ru": "Аптека",
+    "ipa": "/ɑ.pʊˈteːk/",
+    "soundEn": "a-poo-TEHK",
+    "soundRu": "а-пу-тээ́к",
+    "forms": [
+      {
+        "text": "et apotek",
+        "soundRu": "эт а-пу-тээ́к",
+        "en": "a pharmacy",
+        "ru": "аптека"
+      },
+      {
+        "text": "apoteket",
+        "soundRu": "а-пу-тээ́-кэ",
+        "en": "the pharmacy",
+        "ru": "эта аптека"
+      },
+      {
+        "text": "apotek",
+        "soundRu": "а-пу-тээ́к",
+        "en": "pharmacies",
+        "ru": "аптеки"
+      }
+    ],
+    "categories": [
+      "city",
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 11
+    },
+    "audio": "audio/no/words/apotek.mp3",
+    "verified": false
+  },
+  {
+    "id": "kasse",
+    "text": "kasse",
+    "en": "Cash desk, checkout",
+    "ru": "Касса",
+    "ipa": "/ˈkɑ.sə/",
+    "soundEn": "KA-se",
+    "soundRu": "ка́-сэ",
+    "forms": [
+      {
+        "text": "en kasse / ei kasse",
+        "soundRu": "эн ка́-сэ / эй ка́-сэ",
+        "en": "a cash desk",
+        "ru": "касса"
+      },
+      {
+        "text": "kassa / kassen",
+        "soundRu": "ка́-са / ка́-сэн",
+        "en": "the cash desk",
+        "ru": "эта касса"
+      },
+      {
+        "text": "kasser",
+        "soundRu": "ка́-сэр",
+        "en": "cash desks",
+        "ru": "кассы"
+      }
+    ],
+    "context": "Женский род: можно {{ei kasse|эй ка́-сэ|касса}} / {{kassa|ка́-са|эта касса}} или {{en kasse|ээн ка́-сэ|касса}} / {{kassen|ка́-сэн|эта касса}}: в Осло чаще первое.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 12
+    },
+    "audio": "audio/no/words/kasse.mp3",
+    "verified": false
+  },
+  {
+    "id": "stasjon",
+    "text": "stasjon",
+    "en": "Station",
+    "ru": "Станция, вокзал",
+    "ipa": "/stɑˈʂuːn/",
+    "soundEn": "sta-SHOON",
+    "soundRu": "ста-шуу́н",
+    "forms": [
+      {
+        "text": "en stasjon",
+        "soundRu": "эн ста-шуу́н",
+        "en": "a station",
+        "ru": "станция"
+      },
+      {
+        "text": "stasjonen",
+        "soundRu": "ста-шуу́-нэн",
+        "en": "the station",
+        "ru": "эта станция"
+      },
+      {
+        "text": "stasjoner",
+        "soundRu": "ста-шуу́-нэр",
+        "en": "stations",
+        "ru": "станции"
+      }
+    ],
+    "context": "{{sj|ш}} читается «ш».",
+    "categories": [
+      "city",
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 13
+    },
+    "audio": "audio/no/words/stasjon.mp3",
+    "verified": false
+  },
+  {
+    "id": "spor",
+    "text": "spor",
+    "en": "Track, platform",
+    "ru": "Путь (на вокзале)",
+    "ipa": "/spuːr/",
+    "soundEn": "spoor",
+    "soundRu": "спуур",
+    "forms": [
+      {
+        "text": "et spor",
+        "soundRu": "эт спуур",
+        "en": "a track",
+        "ru": "путь"
+      },
+      {
+        "text": "sporet",
+        "soundRu": "спуу́-рэ",
+        "en": "the track",
+        "ru": "этот путь"
+      },
+      {
+        "text": "spor",
+        "soundRu": "спуур",
+        "en": "tracks",
+        "ru": "пути"
+      }
+    ],
+    "context": "На табло — номер пути, с которого уходит поезд.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 14
+    },
+    "audio": "audio/no/words/spor.mp3",
+    "verified": false
+  },
+  {
+    "id": "holdeplass",
+    "text": "holdeplass",
+    "en": "Bus or tram stop",
+    "ru": "Остановка",
+    "ipa": "/ˈhɔ.lə.plɑs/",
+    "soundEn": "HO-le-plas",
+    "soundRu": "хо́-лэ-плас",
+    "forms": [
+      {
+        "text": "en holdeplass",
+        "soundRu": "эн хо́-лэ-плас",
+        "en": "a stop",
+        "ru": "остановка"
+      },
+      {
+        "text": "holdeplassen",
+        "soundRu": "хо́-лэ-пла-сэн",
+        "en": "the stop",
+        "ru": "эта остановка"
+      },
+      {
+        "text": "holdeplasser",
+        "soundRu": "хо́-лэ-пла-сэр",
+        "en": "stops",
+        "ru": "остановки"
+      }
+    ],
+    "context": "{{ld|л}} читается как одно «л»: {{holde|хо́-лэ|держать, останавливаться}}.",
+    "categories": [
+      "city",
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 15
+    },
+    "audio": "audio/no/words/holdeplass.mp3",
+    "verified": false
+  },
+  {
+    "id": "forbudt",
+    "text": "forbudt",
+    "en": "Prohibited",
+    "ru": "Запрещено",
+    "ipa": "/fɔrˈbʉt/",
+    "soundEn": "for-BUT",
+    "soundRu": "фор-бю́т",
+    "context": "Конечные {{dt|т}} звучат как одно «т».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 16
+    },
+    "audio": "audio/no/words/forbudt.mp3",
+    "verified": false
+  },
+  {
+    "id": "innkjoring-forbudt",
+    "text": "innkjøring forbudt",
+    "en": "No entry (for vehicles)",
+    "ru": "Въезд запрещён",
+    "ipa": "/ˈɪn.çøː.rɪŋ fɔrˈbʉt/",
+    "soundEn": "IN-hyur-ring for-BUT",
+    "soundRu": "и́н-хёё-ринг фор-бю́т",
+    "context": "{{kj|хь}} читается мягким «хь»: {{kjøre|хёё́-рэ|ехать}}.",
+    "categories": [
+      "city",
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 17
+    },
+    "audio": "audio/no/words/innkjoring-forbudt.mp3",
+    "verified": false
+  },
+  {
+    "id": "royking-forbudt",
+    "text": "røyking forbudt",
+    "en": "No smoking",
+    "ru": "Курить запрещено",
+    "ipa": "/ˈrœʏ.kɪŋ fɔrˈbʉt/",
+    "soundEn": "ROY-king for-BUT",
+    "soundRu": "рё́й-кинг фор-бю́т",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 18
+    },
+    "audio": "audio/no/words/royking-forbudt.mp3",
+    "verified": false
+  },
+  {
+    "id": "fare",
+    "text": "fare",
+    "en": "Danger",
+    "ru": "Опасно",
+    "ipa": "/ˈfɑː.rə/",
+    "soundEn": "FAA-re",
+    "soundRu": "фаа́-рэ",
+    "forms": [
+      {
+        "text": "en fare",
+        "soundRu": "эн фаа́-рэ",
+        "en": "a danger",
+        "ru": "опасность"
+      },
+      {
+        "text": "faren",
+        "soundRu": "фаа́-рэн",
+        "en": "the danger",
+        "ru": "эта опасность"
+      },
+      {
+        "text": "farer",
+        "soundRu": "фаа́-рэр",
+        "en": "dangers",
+        "ru": "опасности"
+      }
+    ],
+    "categories": [
+      "city",
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 19
+    },
+    "audio": "audio/no/words/fare.mp3",
+    "verified": false
+  },
+  {
+    "id": "salg",
+    "text": "salg",
+    "en": "Sale",
+    "ru": "Распродажа",
+    "ipa": "/sɑlɡ/",
+    "soundEn": "salg",
+    "soundRu": "салг",
+    "forms": [
+      {
+        "text": "et salg",
+        "soundRu": "эт салг",
+        "en": "a sale",
+        "ru": "распродажа"
+      },
+      {
+        "text": "salget",
+        "soundRu": "са́л-гэ",
+        "en": "the sale",
+        "ru": "эта распродажа"
+      },
+      {
+        "text": "salg",
+        "soundRu": "салг",
+        "en": "sales",
+        "ru": "распродажи"
+      }
+    ],
+    "context": "Ещё на витринах: {{tilbud|ти́л-бююд|спецпредложение}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 20
+    },
+    "audio": "audio/no/words/salg.mp3",
+    "verified": false,
+    "doubt": "Произношение {{salg|салг|распродажа}} с «г» на конце (так в Осло) проверить у носителя."
+  },
+  {
+    "id": "vinmonopolet",
+    "text": "Vinmonopolet",
+    "en": "The state liquor store",
+    "ru": "Госмагазин алкоголя",
+    "ipa": "/ˈviːn.mʊ.nʊ.ˌpuː.lə/",
+    "soundEn": "VEEN-moo-noo-poo-le",
+    "soundRu": "вии́н-му-ну-пуу-лэ",
+    "context": "Вино и крепкие напитки в Норвегии продаёт только госсеть {{Vinmonopolet|вии́н-му-ну-пуу-лэ|винная монополия}}, в разговоре {{polet|пуу́-лэ|«поле»}}. Пиво — в обычных магазинах.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 21
+    },
+    "audio": "audio/no/words/vinmonopolet.mp3",
+    "verified": false
+  }
+]

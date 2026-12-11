@@ -1,0 +1,37 @@
+[
+  {
+    "id": "swallowed",
+    "title": "Swallowed endings in real speech",
+    "rule": "В живой речи датчане глотают концы слов. {{Hvad siger du?|вэ сии́-а ду|Что ты говоришь?}} звучит как «вэ сии-а ду»: {{d|—}} в {{hvad|вэ|что}} пропадает, {{g|—}} в {{siger|сии́-а|говоришь}} тоже. Не пугайтесь: сначала слушайте целые фразы, а не отдельные слова.",
+    "examples": [
+      {
+        "text": "Hvad siger du?",
+        "ipa": "/væ ˈsiː.ɐ du/",
+        "soundRu": "вэ сии́-а ду",
+        "en": "What are you saying?",
+        "ru": "Что ты говоришь?",
+        "audio": "audio/da/reading/hvad-siger-du.mp3"
+      },
+      {
+        "text": "Hvad hedder du?",
+        "ipa": "/væ ˈheð.ɐ du/",
+        "soundRu": "вэ хэ́ð-а ду",
+        "en": "What's your name?",
+        "ru": "Как тебя зовут?",
+        "audio": "audio/da/reading/hvad-hedder-du-r.mp3"
+      },
+      {
+        "text": "Det ved jeg ikke.",
+        "ipa": "/de veðˀ jɑ ˈe.kə/",
+        "soundRu": "дэ вэðˀ я э́-кэ",
+        "en": "I don't know.",
+        "ru": "Я не знаю.",
+        "audio": "audio/da/reading/det-ved-jeg-ikke.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  }
+]

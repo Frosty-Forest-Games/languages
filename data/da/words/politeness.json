@@ -1,0 +1,403 @@
+[
+  {
+    "id": "hej",
+    "text": "hej",
+    "en": "Hi / Hello",
+    "ru": "Привет / Здравствуйте",
+    "ipa": "/hɑj/",
+    "soundEn": "hai",
+    "soundRu": "хай",
+    "context": "Годится для всех: друзей, продавца, начальника. Датчане на «ты» почти со всеми: {{du|ду|ты}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 1
+    },
+    "audio": "audio/da/words/hej.mp3",
+    "verified": false
+  },
+  {
+    "id": "hej-hej",
+    "text": "hej hej",
+    "en": "Bye! (casual)",
+    "ru": "Пока!",
+    "ipa": "/hɑj ˈhɑj/",
+    "soundEn": "hai hai",
+    "soundRu": "хай хай",
+    "context": "Двойное «привет» — это «пока». Самое частое прощание.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 2
+    },
+    "audio": "audio/da/words/hej-hej.mp3",
+    "verified": false,
+    "say": "hej hej"
+  },
+  {
+    "id": "farvel",
+    "text": "farvel",
+    "en": "Goodbye",
+    "ru": "До свидания",
+    "ipa": "/fɑˈvɛlˀ/",
+    "soundEn": "fa-VELˀ",
+    "soundRu": "фа-вэ́лˀ",
+    "stod": true,
+    "context": "Чуть официальнее, чем {{hej hej|хай хай|пока}}. {{r|—}} после гласной почти не слышно.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "audio": "audio/da/words/farvel.mp3",
+    "verified": false
+  },
+  {
+    "id": "vi-ses",
+    "text": "vi ses",
+    "en": "See you",
+    "ru": "Увидимся",
+    "ipa": "/vi ˈseːˀs/",
+    "soundEn": "vi sehˀs",
+    "soundRu": "ви сээˀс",
+    "stod": true,
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "audio": "audio/da/words/vi-ses.mp3",
+    "verified": false
+  },
+  {
+    "id": "godmorgen",
+    "text": "godmorgen",
+    "en": "Good morning",
+    "ru": "Доброе утро",
+    "ipa": "/ɡoˈmɔːn/",
+    "soundEn": "go-MOHN",
+    "soundRu": "го-моо́н",
+    "context": "Пишется слитно. {{d|—}} и {{r|—}} не читаются, {{g|—}} в {{morgen|моон|утро}} тоже.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "audio": "audio/da/words/godmorgen.mp3",
+    "verified": false
+  },
+  {
+    "id": "goddag",
+    "text": "goddag",
+    "en": "Good day, hello (formal)",
+    "ru": "Добрый день",
+    "ipa": "/ɡoˈdæˀ/",
+    "soundEn": "go-DEˀ",
+    "soundRu": "го-дэ́ˀ",
+    "stod": true,
+    "context": "Звучит официально. Конечная {{g|—}} не читается: {{dag|дэˀ|день}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "audio": "audio/da/words/goddag.mp3",
+    "verified": false
+  },
+  {
+    "id": "godnat",
+    "text": "godnat",
+    "en": "Good night",
+    "ru": "Спокойной ночи",
+    "ipa": "/ɡoˈnɑt/",
+    "soundEn": "go-NAT",
+    "soundRu": "го-на́т",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 7
+    },
+    "audio": "audio/da/words/godnat.mp3",
+    "verified": false
+  },
+  {
+    "id": "tak",
+    "text": "tak",
+    "en": "Thank you",
+    "ru": "Спасибо",
+    "ipa": "/tɑk/",
+    "soundEn": "tak",
+    "soundRu": "так",
+    "context": "Обычного слова «пожалуйста» в просьбах нет: {{vær så venlig|вэа со вэнли|будьте так добры}} звучит редко и очень официально. Вместо него говорят {{tak|так|спасибо}} в конце или начинают с {{kan jeg få…?|кэн я фоˀ|можно мне…?}}",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 8
+    },
+    "audio": "audio/da/words/tak.mp3",
+    "verified": false
+  },
+  {
+    "id": "mange-tak",
+    "text": "mange tak",
+    "en": "Thanks a lot",
+    "ru": "Большое спасибо",
+    "ipa": "/ˈmɑ.ŋə ˈtɑk/",
+    "soundEn": "MA-nge tak",
+    "soundRu": "ма́-нгэ так",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 9
+    },
+    "audio": "audio/da/words/mange-tak.mp3",
+    "verified": false
+  },
+  {
+    "id": "tusind-tak",
+    "text": "tusind tak",
+    "en": "Thank you very much",
+    "ru": "Огромное спасибо",
+    "ipa": "/ˈtuːˀ.sən ˈtɑk/",
+    "soundEn": "TOOˀ-sen tak",
+    "soundRu": "туу́ˀ-сэн так",
+    "stod": true,
+    "context": "Дословно «тысяча спасибо». {{d|—}} после {{n|н}} не читается.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "audio": "audio/da/words/tusind-tak.mp3",
+    "verified": false
+  },
+  {
+    "id": "selv-tak",
+    "text": "selv tak",
+    "en": "You're welcome (reply to thanks)",
+    "ru": "Не за что",
+    "ipa": "/ˈsɛl ˈtɑk/",
+    "soundEn": "sel tak",
+    "soundRu": "сэл так",
+    "context": "Дословно «сам спасибо». Ответ на {{tak|так|спасибо}}. Ещё говорят {{det var så lidt|дэ ва со лэт|не за что}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "audio": "audio/da/words/selv-tak.mp3",
+    "verified": false
+  },
+  {
+    "id": "ja",
+    "text": "ja",
+    "en": "Yes",
+    "ru": "Да",
+    "ipa": "/jæ/",
+    "soundEn": "yeh",
+    "soundRu": "я",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "audio": "audio/da/words/ja.mp3",
+    "verified": false
+  },
+  {
+    "id": "nej",
+    "text": "nej",
+    "en": "No",
+    "ru": "Нет",
+    "ipa": "/nɑj/",
+    "soundEn": "nai",
+    "soundRu": "най",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 13
+    },
+    "audio": "audio/da/words/nej.mp3",
+    "verified": false
+  },
+  {
+    "id": "jo",
+    "text": "jo",
+    "en": "Yes (to a negative question)",
+    "ru": "Да (в ответ на вопрос с «не»)",
+    "ipa": "/joˀ/",
+    "soundEn": "yoˀ",
+    "soundRu": "ёˀ",
+    "stod": true,
+    "context": "На вопрос с «не» отвечают {{jo|ёˀ|да (возражая)}}, а не {{ja|я|да}}: «Ты не голоден?» — {{Jo!|ёˀ|Да, голоден!}}",
+    "categories": [
+      "politeness",
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 14
+    },
+    "audio": "audio/da/words/jo.mp3",
+    "verified": false
+  },
+  {
+    "id": "okay",
+    "text": "okay",
+    "en": "OK",
+    "ru": "Хорошо / Ладно",
+    "ipa": "/oˈkɛj/",
+    "soundEn": "o-KEY",
+    "soundRu": "о-кэ́й",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 15
+    },
+    "audio": "audio/da/words/okay.mp3",
+    "verified": false
+  },
+  {
+    "id": "undskyld",
+    "text": "undskyld",
+    "en": "Excuse me / Sorry",
+    "ru": "Извините / Простите",
+    "ipa": "/ˈɔn.skylˀ/",
+    "soundEn": "ON-skülˀ",
+    "soundRu": "о́н-скюлˀ",
+    "stod": true,
+    "context": "И чтобы привлечь внимание, и чтобы извиниться. С вопросом — «что-что?»: {{Undskyld?|о́н-скюлˀ|Простите, что?}} {{d|—}} не читается.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
+    },
+    "audio": "audio/da/words/undskyld.mp3",
+    "verified": false
+  },
+  {
+    "id": "pardon",
+    "text": "pardon",
+    "en": "Excuse me (to get past)",
+    "ru": "Разрешите пройти",
+    "ipa": "/pɑˈdɔŋ/",
+    "soundEn": "pa-DONG",
+    "soundRu": "па-до́нг",
+    "context": "Когда нужно пройти мимо кого-то. Звучит как французское слово, с «нг» на конце.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "audio": "audio/da/words/pardon.mp3",
+    "verified": false
+  },
+  {
+    "id": "vaersgo",
+    "text": "værsgo",
+    "en": "Here you are / Help yourself",
+    "ru": "Пожалуйста (вот, берите)",
+    "ipa": "/ˈvɛɐ̯s.ɡo/",
+    "soundEn": "VEAS-go",
+    "soundRu": "вэ́ас-го",
+    "context": "Говорят, когда что-то дают или приглашают к столу. Ответ на {{tak|так|спасибо}} — нет, для этого {{selv tak|сэл так|не за что}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "audio": "audio/da/words/vaersgo.mp3",
+    "verified": false
+  },
+  {
+    "id": "tak-for-mad",
+    "text": "tak for mad",
+    "en": "Thanks for the meal",
+    "ru": "Спасибо за еду",
+    "ipa": "/ˈtɑk fʌ ˈmæð/",
+    "soundEn": "tak fo meth",
+    "soundRu": "так фо мэð",
+    "context": "Говорят хозяевам после еды, это обязательно. {{d|ð}} в {{mad|мэð|еда}} — мягкое «д», почти «л» (в чтении — {{ð|ð}}).",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "audio": "audio/da/words/tak-for-mad.mp3",
+    "verified": false
+  },
+  {
+    "id": "tak-for-sidst",
+    "text": "tak for sidst",
+    "en": "Thanks for last time",
+    "ru": "Спасибо за прошлую встречу",
+    "ipa": "/ˈtɑk fʌ ˈsest/",
+    "soundEn": "tak fo sest",
+    "soundRu": "так фо сэст",
+    "context": "Говорят при новой встрече с тем, у кого были в гостях или с кем провели время.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 20
+    },
+    "audio": "audio/da/words/tak-for-sidst.mp3",
+    "verified": false
+  },
+  {
+    "id": "velkommen",
+    "text": "velkommen",
+    "en": "Welcome",
+    "ru": "Добро пожаловать",
+    "ipa": "/ˈvɛl.kʌmˀ.ən/",
+    "soundEn": "VEL-komˀ-en",
+    "soundRu": "вэ́л-комˀ-эн",
+    "stod": true,
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 21
+    },
+    "audio": "audio/da/words/velkommen.mp3",
+    "verified": false
+  }
+]

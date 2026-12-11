@@ -1,0 +1,431 @@
+[
+  {
+    "id": "hva",
+    "text": "hva",
+    "en": "What",
+    "ru": "Что",
+    "ipa": "/ʋɑː/",
+    "soundEn": "vaa",
+    "soundRu": "ваа",
+    "context": "В {{hv|в}} буква {{h|—}} не читается.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 1
+    },
+    "audio": "audio/no/words/hva.mp3",
+    "verified": false
+  },
+  {
+    "id": "hvor",
+    "text": "hvor",
+    "en": "Where",
+    "ru": "Где, куда",
+    "ipa": "/ʋuːr/",
+    "soundEn": "voor",
+    "soundRu": "вуур",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 2
+    },
+    "audio": "audio/no/words/hvor.mp3",
+    "verified": false
+  },
+  {
+    "id": "nar",
+    "text": "når",
+    "en": "When",
+    "ru": "Когда",
+    "ipa": "/noːr/",
+    "soundEn": "nohr",
+    "soundRu": "ноор",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 3
+    },
+    "audio": "audio/no/words/nar.mp3",
+    "verified": false
+  },
+  {
+    "id": "hvordan",
+    "text": "hvordan",
+    "en": "How",
+    "ru": "Как",
+    "ipa": "/ˈʋuː.ɖɑn/",
+    "soundEn": "VOO-dan",
+    "soundRu": "вуу́-дан",
+    "context": "{{rd|д}} сливаются в одно «д», язык загнут назад.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 4
+    },
+    "audio": "audio/no/words/hvordan.mp3",
+    "verified": false
+  },
+  {
+    "id": "hvor-mye",
+    "text": "hvor mye",
+    "en": "How much",
+    "ru": "Сколько",
+    "ipa": "/ʋuːr ˈmyː.ə/",
+    "soundEn": "voor MÜÜ-e",
+    "soundRu": "вуур мюю́-э",
+    "context": "Для счётного — {{hvor mange|вуур ма́нг-э|сколько (штук)}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 5
+    },
+    "audio": "audio/no/words/hvor-mye.mp3",
+    "verified": false
+  },
+  {
+    "id": "hvem",
+    "text": "hvem",
+    "en": "Who",
+    "ru": "Кто",
+    "ipa": "/ʋɛm/",
+    "soundEn": "vem",
+    "soundRu": "вэм",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 6
+    },
+    "audio": "audio/no/words/hvem.mp3",
+    "verified": false
+  },
+  {
+    "id": "hvorfor",
+    "text": "hvorfor",
+    "en": "Why",
+    "ru": "Почему",
+    "ipa": "/ˈʋʊr.fɔr/",
+    "soundEn": "VOOR-for",
+    "soundRu": "ву́р-фор",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 7
+    },
+    "audio": "audio/no/words/hvorfor.mp3",
+    "verified": false
+  },
+  {
+    "id": "hvilken",
+    "text": "hvilken",
+    "en": "Which",
+    "ru": "Какой, который",
+    "ipa": "/ˈʋɪl.kən/",
+    "soundEn": "VIL-ken",
+    "soundRu": "ви́л-кэн",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 8
+    },
+    "audio": "audio/no/words/hvilken.mp3",
+    "verified": false
+  },
+  {
+    "id": "dette",
+    "text": "dette",
+    "en": "This",
+    "ru": "Это (здесь)",
+    "ipa": "/ˈdɛ.tə/",
+    "soundEn": "DE-te",
+    "soundRu": "дэ́-тэ",
+    "context": "«Вот это»: {{dette|дэ́-тэ|это}}; про предмет: {{denne|дэ́-нэ|этот}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 9
+    },
+    "audio": "audio/no/words/dette.mp3",
+    "verified": false
+  },
+  {
+    "id": "det",
+    "text": "det",
+    "en": "It / That",
+    "ru": "Это, оно",
+    "ipa": "/deː/",
+    "soundEn": "deh",
+    "soundRu": "дээ",
+    "context": "Конечная {{t|—}} не читается: «дэ».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 10
+    },
+    "audio": "audio/no/words/det.mp3",
+    "verified": false
+  },
+  {
+    "id": "jeg",
+    "text": "jeg",
+    "en": "I",
+    "ru": "Я",
+    "ipa": "/jæɪ/",
+    "soundEn": "yai",
+    "soundRu": "яй",
+    "context": "Читается «яй». В диалектах — {{eg|ээг|я (на западе)}} или «и».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 11
+    },
+    "audio": "audio/no/words/jeg.mp3",
+    "verified": false
+  },
+  {
+    "id": "du",
+    "text": "du",
+    "en": "You",
+    "ru": "Ты",
+    "ipa": "/dʉː/",
+    "soundEn": "doo",
+    "soundRu": "дюю",
+    "context": "Обращение ко всем, даже к незнакомым и к начальнику.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 12
+    },
+    "audio": "audio/no/words/du.mp3",
+    "verified": false
+  },
+  {
+    "id": "han-hun",
+    "text": "han / hun",
+    "say": "han, hun",
+    "en": "He / She",
+    "ru": "Он / Она",
+    "ipa": "/hɑn/ / /hʉn/",
+    "soundEn": "han / hun",
+    "soundRu": "хан / хюн",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 13
+    },
+    "audio": "audio/no/words/han-hun.mp3",
+    "verified": false
+  },
+  {
+    "id": "vi",
+    "text": "vi",
+    "en": "We",
+    "ru": "Мы",
+    "ipa": "/viː/",
+    "soundEn": "vee",
+    "soundRu": "вии",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 14
+    },
+    "audio": "audio/no/words/vi.mp3",
+    "verified": false
+  },
+  {
+    "id": "de",
+    "text": "de",
+    "en": "They",
+    "ru": "Они",
+    "ipa": "/diː/",
+    "soundEn": "dee",
+    "soundRu": "дии",
+    "context": "В речи часто звучит «дом», как {{dem|дом|их, им}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 15
+    },
+    "audio": "audio/no/words/de.mp3",
+    "verified": false,
+    "doubt": "Разговорное {{dom|дом|они (разг.)}} вместо {{de|дии|они}} — особенность Осло; проверить, как читает голос."
+  },
+  {
+    "id": "og",
+    "text": "og",
+    "en": "And",
+    "ru": "И",
+    "ipa": "/ɔ/",
+    "soundEn": "o",
+    "soundRu": "о",
+    "context": "Читается коротко «о»: {{g|—}} не читается.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 16
+    },
+    "audio": "audio/no/words/og.mp3",
+    "verified": false
+  },
+  {
+    "id": "men",
+    "text": "men",
+    "en": "But",
+    "ru": "Но",
+    "ipa": "/mɛn/",
+    "soundEn": "men",
+    "soundRu": "мэн",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 17
+    },
+    "audio": "audio/no/words/men.mp3",
+    "verified": false
+  },
+  {
+    "id": "eller",
+    "text": "eller",
+    "en": "Or",
+    "ru": "Или",
+    "ipa": "/ˈɛ.lər/",
+    "soundEn": "E-ler",
+    "soundRu": "э́-лэр",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 18
+    },
+    "audio": "audio/no/words/eller.mp3",
+    "verified": false
+  },
+  {
+    "id": "ikke",
+    "text": "ikke",
+    "en": "Not",
+    "ru": "Не",
+    "ipa": "/ˈɪ.kə/",
+    "soundEn": "I-ke",
+    "soundRu": "и́-кэ",
+    "context": "Ставится после глагола: {{jeg forstår ikke|яй фо-штоо́р и́-кэ|я не понимаю}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 19
+    },
+    "audio": "audio/no/words/ikke.mp3",
+    "verified": false
+  },
+  {
+    "id": "ogsa",
+    "text": "også",
+    "en": "Also, too",
+    "ru": "Тоже, также",
+    "ipa": "/ˈɔ.sɔ/",
+    "soundEn": "O-so",
+    "soundRu": "о́-со",
+    "context": "{{g|—}} не читается: «о́-со».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 20
+    },
+    "audio": "audio/no/words/ogsa.mp3",
+    "verified": false
+  },
+  {
+    "id": "mye",
+    "text": "mye",
+    "en": "Much, a lot",
+    "ru": "Много",
+    "ipa": "/ˈmyː.ə/",
+    "soundEn": "MÜÜ-e",
+    "soundRu": "мюю́-э",
+    "context": "«Очень» — {{veldig|вэ́л-ди|очень}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 21
+    },
+    "audio": "audio/no/words/mye.mp3",
+    "verified": false
+  },
+  {
+    "id": "bare",
+    "text": "bare",
+    "en": "Only, just",
+    "ru": "Только, просто",
+    "ipa": "/ˈbɑː.rə/",
+    "soundEn": "BAA-re",
+    "soundRu": "баа́-рэ",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 22
+    },
+    "audio": "audio/no/words/bare.mp3",
+    "verified": false
+  },
+  {
+    "id": "det-er",
+    "text": "det er",
+    "en": "It is / There is",
+    "ru": "Это / Есть",
+    "ipa": "/de ˈæːr/",
+    "soundEn": "de aer",
+    "soundRu": "дэ ээр",
+    "context": "{{Det er kaldt.|дэ эр калт|Холодно.}} Для «имеется» говорят и {{det finnes|дэ фи́-нэс|существует}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 23
+    },
+    "audio": "audio/no/words/det-er.mp3",
+    "verified": false
+  }
+]

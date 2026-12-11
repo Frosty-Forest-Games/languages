@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ae",
+    "pattern": "æ",
+    "title": "Æ: an open “e”",
+    "ipa": "/æː/ / /æ/",
+    "soundEn": "ae / ae",
+    "soundRu": "ээ / э",
+    "rule": "{{æ|ээ}} — открытое «э», почти «а». В чтении записано «ээ» (долгий) или «э». Так же звучит {{e|э}} перед {{r|р}}: {{er|ээр|есть, является}}, {{her|хээр|здесь}}.",
+    "examples": [
+      {
+        "text": "være",
+        "ipa": "/ˈʋæː.rə/",
+        "soundRu": "вээ́-рэ",
+        "en": "to be",
+        "ru": "быть",
+        "audio": "audio/no/reading/vaere.mp3"
+      },
+      {
+        "text": "lære",
+        "ipa": "/ˈlæː.rə/",
+        "soundRu": "лээ́-рэ",
+        "en": "to learn",
+        "ru": "учить, учиться",
+        "audio": "audio/no/reading/laere.mp3"
+      },
+      {
+        "text": "er",
+        "ipa": "/æːr/",
+        "soundRu": "ээр",
+        "en": "is, am, are",
+        "ru": "есть, является",
+        "audio": "audio/no/reading/er.mp3"
+      },
+      {
+        "text": "her",
+        "ipa": "/hæːr/",
+        "soundRu": "хээр",
+        "en": "here",
+        "ru": "здесь",
+        "audio": "audio/no/reading/her.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "o-slash",
+    "pattern": "ø",
+    "title": "Ø: “e” with rounded lips",
+    "ipa": "/øː/ / /œ/",
+    "soundEn": "ur / u",
+    "soundRu": "ёё / ё",
+    "rule": "{{ø|ёё}} — как «э», но с губами трубочкой. В чтении — «ё» без «й» в начале: {{øl|ёёл|пиво}} — «ёёл».",
+    "examples": [
+      {
+        "text": "øl",
+        "ipa": "/øːl/",
+        "soundRu": "ёёл",
+        "en": "beer",
+        "ru": "пиво",
+        "audio": "audio/no/reading/ol.mp3"
+      },
+      {
+        "text": "smør",
+        "ipa": "/smøːr/",
+        "soundRu": "смёёр",
+        "en": "butter",
+        "ru": "сливочное масло",
+        "audio": "audio/no/reading/smor.mp3"
+      },
+      {
+        "text": "søster",
+        "ipa": "/ˈsœs.tər/",
+        "soundRu": "сё́с-тэр",
+        "en": "sister",
+        "ru": "сестра",
+        "audio": "audio/no/reading/soster.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "a-ring",
+    "pattern": "å",
+    "title": "Å: an “o” sound",
+    "ipa": "/oː/ / /ɔ/",
+    "soundEn": "oh / o",
+    "soundRu": "оо / о",
+    "rule": "{{å|оо}} — это «о», а не «а». Долгий — вытянутое «оо» с круглыми губами: {{år|оор|год}}. Краткий — обычное «о»: {{åtte|о́-тэ|восемь}}. В старых названиях вместо {{å|оо}} пишут {{aa|оо}}: {{Aalesund|оо́-лэ-сюн|Олесунн (город)}}.",
+    "examples": [
+      {
+        "text": "år",
+        "ipa": "/oːr/",
+        "soundRu": "оор",
+        "en": "year",
+        "ru": "год",
+        "audio": "audio/no/reading/ar.mp3"
+      },
+      {
+        "text": "gå",
+        "ipa": "/ɡoː/",
+        "soundRu": "гоо",
+        "en": "to go, to walk",
+        "ru": "идти",
+        "audio": "audio/no/reading/ga.mp3"
+      },
+      {
+        "text": "åtte",
+        "ipa": "/ˈɔ.tə/",
+        "soundRu": "о́-тэ",
+        "en": "eight",
+        "ru": "восемь",
+        "audio": "audio/no/reading/atte.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "u",
+    "pattern": "u",
+    "title": "U: a rounded “ee”",
+    "ipa": "/ʉː/ / /ʉ/",
+    "soundEn": "oo / u",
+    "soundRu": "юю / ю",
+    "rule": "{{u|юю}} почти никогда не читается как русское «у». Это «ю» с очень круглыми губами (язык вперёд): {{hus|хююс|дом}} — «хююс». Русское «у» в норвежском пишется буквой {{o|уу}}.",
+    "examples": [
+      {
+        "text": "hus",
+        "ipa": "/hʉːs/",
+        "soundRu": "хююс",
+        "en": "house",
+        "ru": "дом",
+        "audio": "audio/no/reading/hus.mp3"
+      },
+      {
+        "text": "du",
+        "ipa": "/dʉː/",
+        "soundRu": "дюю",
+        "en": "you",
+        "ru": "ты",
+        "audio": "audio/no/reading/du.mp3"
+      },
+      {
+        "text": "buss",
+        "ipa": "/bʉs/",
+        "soundRu": "бюс",
+        "en": "bus",
+        "ru": "автобус",
+        "audio": "audio/no/reading/buss.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "o",
+    "pattern": "o",
+    "title": "O: often an “oo”",
+    "ipa": "/uː/ / /ɔ/",
+    "soundEn": "oo / o",
+    "soundRu": "уу / о",
+    "rule": "{{o|уу}} часто читается «у»: {{bok|буук|книга}} — «буук». Но во многих словах, особенно перед двумя согласными, — «о»: {{komme|ко́-мэ|приходить}}. Как читать, видно по чтению каждого слова.",
+    "examples": [
+      {
+        "text": "bok",
+        "ipa": "/buːk/",
+        "soundRu": "буук",
+        "en": "book",
+        "ru": "книга",
+        "audio": "audio/no/reading/bok.mp3"
+      },
+      {
+        "text": "sol",
+        "ipa": "/suːl/",
+        "soundRu": "суул",
+        "en": "sun",
+        "ru": "солнце",
+        "audio": "audio/no/reading/sol.mp3"
+      },
+      {
+        "text": "komme",
+        "ipa": "/ˈkɔ.mə/",
+        "soundRu": "ко́-мэ",
+        "en": "to come",
+        "ru": "приходить",
+        "audio": "audio/no/reading/komme.mp3"
+      }
+    ],
+    "exceptions": [
+      "{{og|о|и}} — «о», {{sove|соо́-вэ|спать}} — «со́о-вэ»."
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "y",
+    "pattern": "y",
+    "title": "Y: “ee” with rounded lips",
+    "ipa": "/yː/ / /ʏ/",
+    "soundEn": "üü / ü",
+    "soundRu": "юю / ю",
+    "rule": "{{y|юю}} — «и» с губами трубочкой. В чтении — «ю». Губы для {{y|юю}} сжаты сильнее, чем для {{u|юю}}.",
+    "examples": [
+      {
+        "text": "by",
+        "ipa": "/byː/",
+        "soundRu": "бюю",
+        "en": "town, city",
+        "ru": "город",
+        "audio": "audio/no/reading/by.mp3"
+      },
+      {
+        "text": "fly",
+        "ipa": "/flyː/",
+        "soundRu": "флюю",
+        "en": "plane; to fly",
+        "ru": "самолёт; летать",
+        "audio": "audio/no/reading/fly.mp3"
+      },
+      {
+        "text": "lys",
+        "ipa": "/lyːs/",
+        "soundRu": "лююс",
+        "en": "light",
+        "ru": "свет",
+        "audio": "audio/no/reading/lys.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "diphthongs",
+    "pattern": "ei øy au",
+    "title": "Diphthongs: ei, øy, au",
+    "ipa": "/æɪ/ / /œʏ/ / /æʉ/",
+    "soundEn": "ai / oy / ow",
+    "soundRu": "эй / ёй / эу",
+    "rule": "Три сочетания читаются одним слогом: {{ei|эй}} — «эй» ({{hei|хэй|привет}}), {{øy|ёй}} — «ёй», {{au|эу}} — «эу» (не «ау»!).",
+    "examples": [
+      {
+        "text": "hei",
+        "ipa": "/hæɪ/",
+        "soundRu": "хэй",
+        "en": "hi",
+        "ru": "привет",
+        "audio": "audio/no/reading/hei.mp3"
+      },
+      {
+        "text": "vei",
+        "ipa": "/ʋæɪ/",
+        "soundRu": "вэй",
+        "en": "road, way",
+        "ru": "дорога",
+        "audio": "audio/no/reading/vei.mp3"
+      },
+      {
+        "text": "øy",
+        "ipa": "/œʏ/",
+        "soundRu": "ёй",
+        "en": "island",
+        "ru": "остров",
+        "audio": "audio/no/reading/oy.mp3"
+      },
+      {
+        "text": "høy",
+        "ipa": "/hœʏ/",
+        "soundRu": "хёй",
+        "en": "tall, high",
+        "ru": "высокий",
+        "audio": "audio/no/reading/hoy.mp3"
+      },
+      {
+        "text": "sau",
+        "ipa": "/sæʉ/",
+        "soundRu": "сэу",
+        "en": "sheep",
+        "ru": "овца",
+        "audio": "audio/no/reading/sau.mp3"
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  }
+]

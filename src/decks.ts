@@ -7,7 +7,7 @@
 // 📌 Packs are decks of the whole language, not of one section: see getPackDeck.
 import type { Card, CategoryDef, SectionId, SubdeckDef } from './types';
 import type { LangData, SectionData } from './data';
-import { PRACTICE_DECK } from './numbers';
+import { isPracticeDeck } from './numbers';
 import { STARRED, resolveIds } from './packs';
 import type { Pack } from './storage';
 
@@ -60,7 +60,7 @@ export function categoryCards(section: SectionData, cat: CategoryDef, visible: V
 }
 
 function subdeckCards(section: SectionData, id: string, visible: Visible): Card[] {
-  if (id === PRACTICE_DECK && section.practice) return section.practice(1);
+  if (isPracticeDeck(id) && section.practice) return section.practice(1, id);
   return section.cards.filter((c) => visible(c) && c.categories.includes(id));
 }
 
@@ -139,7 +139,8 @@ export function getDeck(data: LangData, sectionId: SectionId, key: string, visib
     const found = findCategory(section, key.slice(4));
     if (!found) return null;
     const { cat, sub } = found;
-    const generate = sub?.id === PRACTICE_DECK ? section.practice : undefined;
+    const practice = section.practice;
+    const generate = sub && isPracticeDeck(sub.id) && practice ? (seed: number) => practice(seed, sub.id) : undefined;
     return {
       key,
       title: sub ? `${cat.name}: ${sub.name}` : cat.name,

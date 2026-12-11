@@ -1,0 +1,263 @@
+{
+  "system": "nordic",
+  "unitsFirst": true,
+  "units": [
+    {
+      "text": "nul",
+      "ipa": "nɔl",
+      "soundEn": "nol",
+      "soundRu": "нол",
+      "ru": "ноль"
+    },
+    {
+      "text": "en",
+      "ipa": "eːˀn",
+      "soundEn": "ehˀn",
+      "soundRu": "ээˀн",
+      "ru": "один"
+    },
+    {
+      "text": "to",
+      "ipa": "toˀ",
+      "soundEn": "toˀ",
+      "soundRu": "тоˀ",
+      "ru": "два"
+    },
+    {
+      "text": "tre",
+      "ipa": "tʁæˀ",
+      "soundEn": "treˀ",
+      "soundRu": "трэˀ",
+      "ru": "три"
+    },
+    {
+      "text": "fire",
+      "ipa": "ˈfiː.ɐ",
+      "soundEn": "FEE-a",
+      "soundRu": "фии́-а",
+      "ru": "четыре"
+    },
+    {
+      "text": "fem",
+      "ipa": "fɛmˀ",
+      "soundEn": "femˀ",
+      "soundRu": "фэмˀ",
+      "ru": "пять"
+    },
+    {
+      "text": "seks",
+      "ipa": "sɛks",
+      "soundEn": "seks",
+      "soundRu": "сэкс",
+      "ru": "шесть"
+    },
+    {
+      "text": "syv",
+      "ipa": "sywˀ",
+      "soundEn": "süwˀ",
+      "soundRu": "сюуˀ",
+      "ru": "семь"
+    },
+    {
+      "text": "otte",
+      "ipa": "ˈoː.tə",
+      "soundEn": "OH-te",
+      "soundRu": "оо́-тэ",
+      "ru": "восемь"
+    },
+    {
+      "text": "ni",
+      "ipa": "niˀ",
+      "soundEn": "niˀ",
+      "soundRu": "ниˀ",
+      "ru": "девять"
+    },
+    {
+      "text": "ti",
+      "ipa": "tiˀ",
+      "soundEn": "tiˀ",
+      "soundRu": "тиˀ",
+      "ru": "десять"
+    },
+    {
+      "text": "elleve",
+      "ipa": "ˈɛl.və",
+      "soundEn": "EL-ve",
+      "soundRu": "э́л-вэ",
+      "ru": "одиннадцать"
+    },
+    {
+      "text": "tolv",
+      "ipa": "tʌlˀ",
+      "soundEn": "tolˀ",
+      "soundRu": "толˀ",
+      "ru": "двенадцать"
+    },
+    {
+      "text": "tretten",
+      "ipa": "ˈtʁɑ.tən",
+      "soundEn": "TRA-ten",
+      "soundRu": "тра́-тэн",
+      "ru": "тринадцать"
+    },
+    {
+      "text": "fjorten",
+      "ipa": "ˈfjoɐ̯.tən",
+      "soundEn": "FYOA-ten",
+      "soundRu": "фьё́а-тэн",
+      "ru": "четырнадцать"
+    },
+    {
+      "text": "femten",
+      "ipa": "ˈfɛm.tən",
+      "soundEn": "FEM-ten",
+      "soundRu": "фэ́м-тэн",
+      "ru": "пятнадцать"
+    },
+    {
+      "text": "seksten",
+      "ipa": "ˈsɑj.stən",
+      "soundEn": "SAI-sten",
+      "soundRu": "са́й-стэн",
+      "ru": "шестнадцать"
+    },
+    {
+      "text": "sytten",
+      "ipa": "ˈsø.tən",
+      "soundEn": "SU-ten",
+      "soundRu": "сё́-тэн",
+      "ru": "семнадцать"
+    },
+    {
+      "text": "atten",
+      "ipa": "ˈæ.tən",
+      "soundEn": "E-ten",
+      "soundRu": "э́-тэн",
+      "ru": "восемнадцать"
+    },
+    {
+      "text": "nitten",
+      "ipa": "ˈne.tən",
+      "soundEn": "NE-ten",
+      "soundRu": "нэ́-тэн",
+      "ru": "девятнадцать"
+    }
+  ],
+  "tens": {
+    "20": {
+      "text": "tyve",
+      "ipa": "ˈtyː.və",
+      "soundEn": "TÜÜ-ve",
+      "soundRu": "тюю́-вэ",
+      "ru": "двадцать"
+    },
+    "30": {
+      "text": "tredive",
+      "ipa": "ˈtʁɑð.və",
+      "soundEn": "TRATH-ve",
+      "soundRu": "тра́ð-вэ",
+      "ru": "тридцать"
+    },
+    "40": {
+      "text": "fyrre",
+      "ipa": "ˈfœː.ɐ",
+      "soundEn": "FUR-a",
+      "soundRu": "фёё́-а",
+      "ru": "сорок"
+    },
+    "50": {
+      "text": "halvtreds",
+      "ipa": "hælˈtʁɛs",
+      "soundEn": "hel-TRES",
+      "soundRu": "хэл-трэ́с",
+      "ru": "пятьдесят"
+    },
+    "60": {
+      "text": "tres",
+      "ipa": "tʁɛs",
+      "soundEn": "tres",
+      "soundRu": "трэс",
+      "ru": "шестьдесят"
+    },
+    "70": {
+      "text": "halvfjerds",
+      "ipa": "hælˈfjɛɐ̯s",
+      "soundEn": "hel-FYEAS",
+      "soundRu": "хэл-фье́ас",
+      "ru": "семьдесят"
+    },
+    "80": {
+      "text": "firs",
+      "ipa": "fiɐ̯ˀs",
+      "soundEn": "fiaˀs",
+      "soundRu": "фиаˀс",
+      "ru": "восемьдесят"
+    },
+    "90": {
+      "text": "halvfems",
+      "ipa": "hælˈfɛmˀs",
+      "soundEn": "hel-FEMˀS",
+      "soundRu": "хэл-фэ́мˀс",
+      "ru": "девяносто"
+    }
+  },
+  "hundred": {
+    "text": "hundrede",
+    "ipa": "ˈhun.ʁɐ.ðə",
+    "soundEn": "HOON-ra-the",
+    "soundRu": "ху́н-ра-ðэ",
+    "ru": "сто"
+  },
+  "thousand": {
+    "text": "tusind",
+    "ipa": "ˈtuːˀ.sən",
+    "soundEn": "TOOˀ-sen",
+    "soundRu": "туу́ˀ-сэн",
+    "ru": "тысяча"
+  },
+  "and": {
+    "text": "og",
+    "ipa": "ʌ",
+    "soundEn": "o",
+    "soundRu": "о",
+    "ru": "и",
+    "en": "and"
+  },
+  "money": {
+    "sign": "kr",
+    "decimal": ",",
+    "major": {
+      "one": {
+        "text": "krone",
+        "ipa": "ˈkʁoː.nə",
+        "soundEn": "KROH-ne",
+        "soundRu": "кроо́-нэ",
+        "ru": "крона",
+        "en": "krone"
+      },
+      "many": {
+        "text": "kroner",
+        "ipa": "ˈkʁoː.nɐ",
+        "soundEn": "KROH-na",
+        "soundRu": "кроо́-на",
+        "ru": "кроны, крон",
+        "en": "kroner"
+      }
+    },
+    "oneMajor": {
+      "text": "en",
+      "ipa": "eːˀn",
+      "soundEn": "ehˀn",
+      "soundRu": "ээˀн",
+      "ru": "одна (крона)"
+    },
+    "minor": {
+      "text": "øre",
+      "ipa": "ˈøː.ɐ",
+      "soundEn": "UR-a",
+      "soundRu": "ёё́-а",
+      "ru": "эре (сотая кроны)",
+      "en": "øre"
+    }
+  }
+}

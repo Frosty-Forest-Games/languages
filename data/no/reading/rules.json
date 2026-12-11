@@ -1,0 +1,197 @@
+[
+  {
+    "id": "long-short",
+    "title": "Long and short vowels",
+    "rule": "Гласная перед двумя согласными — короткая, перед одной — долгая. Долгая гласная в чтении записана двумя буквами. Длина различает слова: {{tak|таак|крыша, потолок}} и {{takk|так|спасибо}}.",
+    "examples": [
+      {
+        "text": "tak",
+        "ipa": "/tɑːk/",
+        "soundRu": "таак",
+        "en": "roof, ceiling",
+        "ru": "крыша, потолок",
+        "audio": "audio/no/reading/tak.mp3"
+      },
+      {
+        "text": "takk",
+        "ipa": "/tɑk/",
+        "soundRu": "так",
+        "en": "thanks",
+        "ru": "спасибо",
+        "audio": "audio/no/reading/takk.mp3"
+      },
+      {
+        "text": "hat",
+        "ipa": "/hɑːt/",
+        "soundRu": "хаат",
+        "en": "hate",
+        "ru": "ненависть",
+        "audio": "audio/no/reading/hat.mp3"
+      },
+      {
+        "text": "hatt",
+        "ipa": "/hɑt/",
+        "soundRu": "хат",
+        "en": "hat",
+        "ru": "шляпа",
+        "audio": "audio/no/reading/hatt.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "pitch-accent",
+    "pattern": "♪",
+    "title": "The Norwegian melody",
+    "rule": "Во многих словах из двух слогов голос сначала опускается, потом поднимается: это «второй тон», в чтении он отмечен знаком ♪. Иногда только тон различает слова: {{bønder|бё́-нэр|крестьяне}} и {{bønner|бё́-нэр♪|бобы}}. Ошибка в тоне редко мешает понять, но норвежскую «песенку» узнают именно по ней. В разных диалектах мелодия разная.",
+    "examples": [
+      {
+        "text": "bønder",
+        "ipa": "/ˈbœ.nər/",
+        "soundRu": "бё́-нэр",
+        "en": "farmers",
+        "ru": "крестьяне",
+        "audio": "audio/no/reading/bonder.mp3",
+        "say": "Bønder dyrker korn."
+      },
+      {
+        "text": "bønner",
+        "ipa": "/ˈbœ.nər/",
+        "soundRu": "бё́-нэр♪",
+        "en": "beans",
+        "ru": "бобы",
+        "audio": "audio/no/reading/bonner.mp3",
+        "say": "Jeg spiser bønner."
+      },
+      {
+        "text": "tanken",
+        "ipa": "/ˈtɑŋ.kən/",
+        "soundRu": "та́нг-кэн",
+        "en": "the tank",
+        "ru": "бак, цистерна",
+        "audio": "audio/no/reading/tanken-tank.mp3",
+        "say": "Tanken er full."
+      },
+      {
+        "text": "tanken",
+        "ipa": "/ˈtɑŋ.kən/",
+        "soundRu": "та́нг-кэн♪",
+        "en": "the thought",
+        "ru": "мысль",
+        "audio": "audio/no/reading/tanken-thought.mp3",
+        "say": "Tanken er god."
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false,
+    "doubt": "Тон в примерах проверить на слух: различает ли голос {{bønder|бё́-нэр|крестьяне}} и {{bønner|бё́-нэр♪|бобы}}. Голос читает их внутри коротких фраз."
+  },
+  {
+    "id": "irregular",
+    "title": "Common words not read as written",
+    "rule": "Несколько очень частых слов читаются не по правилам: {{jeg|яй|я}} — «яй», {{meg|мэй|меня}}, {{deg|дэй|тебя}}, {{seg|сэй|себя}} — «май», «дай», «сай». {{det|дээ|это}} — «дээ», {{og|о|и}} — «о». {{de|дии|они}} — «дии», {{dem|дэм|их}} — «дэм»; в разговорной речи Осло оба часто звучат «дом». В диалектах «я» звучит по-разному: «яй», «эг», «и».",
+    "examples": [
+      {
+        "text": "jeg",
+        "ipa": "/jæɪ/",
+        "soundRu": "яй",
+        "en": "I",
+        "ru": "я",
+        "audio": "audio/no/reading/jeg.mp3"
+      },
+      {
+        "text": "meg",
+        "ipa": "/mæɪ/",
+        "soundRu": "мэй",
+        "en": "me",
+        "ru": "меня",
+        "audio": "audio/no/reading/meg.mp3"
+      },
+      {
+        "text": "det",
+        "ipa": "/deː/",
+        "soundRu": "дээ",
+        "en": "it, that",
+        "ru": "это",
+        "audio": "audio/no/reading/det.mp3"
+      },
+      {
+        "text": "og",
+        "ipa": "/ɔ/",
+        "soundRu": "о",
+        "en": "and",
+        "ru": "и",
+        "audio": "audio/no/reading/og.mp3"
+      },
+      {
+        "text": "de",
+        "ipa": "/diː/",
+        "soundRu": "дии",
+        "en": "they",
+        "ru": "они",
+        "audio": "audio/no/reading/de.mp3"
+      },
+      {
+        "text": "dem",
+        "ipa": "/dɛm/",
+        "soundRu": "дэм",
+        "en": "them",
+        "ru": "их",
+        "audio": "audio/no/reading/dem.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false,
+    "doubt": "В плане для {{de|дии|они}} и {{dem|дэм|их}} указано «дом». Это разговорный вариант Осло; в приложении — стандартное «дии» / «дэм», а «дом» упомянуто в правиле. Проверить с носителем."
+  },
+  {
+    "id": "bokmal-nynorsk",
+    "title": "Bokmål and Nynorsk on signs",
+    "rule": "В Норвегии две письменные нормы. Приложение учит {{bokmål|буу́к-моол|букмол}} (так пишут почти все). Но на западе на вывесках, в расписаниях и в документах часто {{nynorsk|нюю́-ношк|нюнорск}}. Несколько частых пар: {{ikke|и́-кэ|не}} → {{ikkje|и́-хе|не}}, {{jeg|яй|я}} → {{eg|ээг|я}}, {{hva|ваа|что}} → {{kva|кваа|что}}, {{hvor|вур|где}} → {{kvar|кваар|где}}.",
+    "examples": [
+      {
+        "text": "ikkje",
+        "ipa": "/ˈɪ.çə/",
+        "soundRu": "и́-хе",
+        "en": "not (Nynorsk)",
+        "ru": "не (нюнорск)",
+        "audio": "audio/no/reading/ikkje.mp3"
+      },
+      {
+        "text": "eg",
+        "ipa": "/eːɡ/",
+        "soundRu": "ээг",
+        "en": "I (Nynorsk)",
+        "ru": "я (нюнорск)",
+        "audio": "audio/no/reading/eg.mp3"
+      },
+      {
+        "text": "kva",
+        "ipa": "/kʋɑː/",
+        "soundRu": "кваа",
+        "en": "what (Nynorsk)",
+        "ru": "что (нюнорск)",
+        "audio": "audio/no/reading/kva.mp3"
+      },
+      {
+        "text": "kvar",
+        "ipa": "/kʋɑːr/",
+        "soundRu": "кваар",
+        "en": "where (Nynorsk)",
+        "ru": "где (нюнорск)",
+        "audio": "audio/no/reading/kvar.mp3"
+      }
+    ],
+    "categories": [
+      "rules"
+    ],
+    "verified": false
+  }
+]
