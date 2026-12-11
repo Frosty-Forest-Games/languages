@@ -1,0 +1,347 @@
+[
+  {
+    "id": "cest-urgent",
+    "concept": "its-urgent",
+    "text": "C'est urgent",
+    "en": "It's urgent",
+    "ru": "Это срочно",
+    "ipa": "/sɛ.tyʁ.ʒɑ̃/",
+    "soundEn": "seh-tür-ZHAHⁿ",
+    "soundRu": "сэ-тюр-жа́ⁿ",
+    "breakdown": [
+      {
+        "text": "c'est",
+        "soundRu": "сэ",
+        "en": "it is",
+        "ru": "это"
+      },
+      {
+        "text": "urgent",
+        "soundRu": "юр-жа́ⁿ",
+        "en": "urgent",
+        "ru": "срочно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "C'est très urgent !",
+        "soundEn": "seh treh-zür-ZHAHⁿ",
+        "soundRu": "сэ трэ-зюр-жа́ⁿ",
+        "ipa": "/sɛ tʁɛ.zyʁ.ʒɑ̃/",
+        "note": "«очень срочно!»",
+        "audio": "audio/fr/phrases/cest-urgent.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/phrases/cest-urgent.mp3",
+    "verified": false
+  },
+  {
+    "id": "au-feu",
+    "concept": "fire-phrase",
+    "text": "Au feu !",
+    "en": "Fire!",
+    "ru": "Пожар!",
+    "ipa": "/o fø/",
+    "soundEn": "oh FUH",
+    "soundRu": "о фё́",
+    "context": "Пожарные — {{le 18|лё ди-зюи́т|номер пожарных}}, единый номер — {{le 112|лё саⁿ-ду́з|единый номер экстренных служб}}. Пожарные во Франции приезжают и на несчастные случаи.",
+    "breakdown": [
+      {
+        "text": "au feu",
+        "soundRu": "о фё́",
+        "en": "to the fire",
+        "ru": "пожар (букв. «к огню»)"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/phrases/au-feu.mp3",
+    "verified": false
+  },
+  {
+    "id": "quest-ce-qui-sest-passe",
+    "concept": "what-happened",
+    "text": "Qu'est-ce qui s'est passé ?",
+    "en": "What happened?",
+    "ru": "Что случилось?",
+    "ipa": "/kɛs.ki sɛ pa.se/",
+    "soundEn": "kes-kee seh pah-SAY",
+    "soundRu": "кэс-ки сэ па-сэ́",
+    "breakdown": [
+      {
+        "text": "qu'est-ce qui",
+        "soundRu": "кэс-ки́",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "s'est passé",
+        "soundRu": "сэ па-сэ́",
+        "en": "happened",
+        "ru": "случилось"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Qu'est-ce qui se passe ?",
+        "soundEn": "kes-kee suh PAHS",
+        "soundRu": "кэс-ки сё па́с",
+        "ipa": "/kɛs.ki sə pas/",
+        "note": "«что происходит?»",
+        "audio": "audio/fr/phrases/quest-ce-qui-sest-passe.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/phrases/quest-ce-qui-sest-passe.mp3",
+    "verified": false
+  },
+  {
+    "id": "calmez-vous",
+    "concept": "calm-down",
+    "text": "Calmez-vous",
+    "en": "Calm down",
+    "ru": "Успокойтесь",
+    "ipa": "/kal.me.vu/",
+    "soundEn": "kahl-may-VOO",
+    "soundRu": "каль-мэ-ву́",
+    "breakdown": [
+      {
+        "text": "calmez-vous",
+        "soundRu": "каль-мэ-ву́",
+        "en": "calm yourself",
+        "ru": "успокойтесь"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Restez calme",
+        "soundEn": "res-tay KAHLM",
+        "soundRu": "рэс-тэ ка́льм",
+        "ipa": "/ʁɛs.te kalm/",
+        "note": "«сохраняйте спокойствие»",
+        "audio": "audio/fr/phrases/calmez-vous.also-1.mp3"
+      },
+      {
+        "text": "Ne vous inquiétez pas",
+        "soundEn": "nuh voo-zaⁿ-kyay-tay PAH",
+        "soundRu": "нё ву-зэⁿ-кьэ-тэ па́",
+        "ipa": "/nə vu.zɛ̃.kje.te pa/",
+        "note": "«не волнуйтесь»",
+        "audio": "audio/fr/phrases/calmez-vous.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/phrases/calmez-vous.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-besoin-dun-medecin",
+    "concept": "i-need-a-doctor",
+    "text": "J'ai besoin d'un médecin",
+    "en": "I need a doctor",
+    "ru": "Мне нужен врач",
+    "ipa": "/ʒe bə.zwɛ̃ dɛ̃ med.sɛ̃/",
+    "soundEn": "zhay buh-zwaⁿ daⁿ mayd-SAⁿ",
+    "soundRu": "жэ бё-зуэⁿ дэⁿ мэд-сэ́ⁿ",
+    "context": "Скорая помощь — {{le 15|лё кэ́ⁿз|номер скорой помощи}} ({{le SAMU|лё са-мю́|скорая помощь}}). Врач на дом ночью — {{SOS Médecins|эс-о-эс мэд-сэ́ⁿ|служба вызова врача на дом}}.",
+    "breakdown": [
+      {
+        "text": "j'ai besoin",
+        "soundRu": "жэ бё-зуэ́ⁿ",
+        "en": "I need",
+        "ru": "мне нужен"
+      },
+      {
+        "text": "d'un médecin",
+        "soundRu": "дэⁿ мэд-сэ́ⁿ",
+        "en": "a doctor",
+        "ru": "врач"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/phrases/jai-besoin-dun-medecin.mp3",
+    "verified": false
+  },
+  {
+    "id": "ou-est-lhopital",
+    "concept": "where-is-the-hospital",
+    "text": "Où est l'hôpital ?",
+    "en": "Where is the hospital?",
+    "ru": "Где больница?",
+    "ipa": "/u ɛ lo.pi.tal/",
+    "soundEn": "oo eh loh-pee-TAHL",
+    "soundRu": "у э ло-пи-та́ль",
+    "context": "Приёмный покой — {{les urgences|лэ-зюр-жа́ⁿс|отделение неотложной помощи}}; там долго ждут, если случай не срочный.",
+    "breakdown": [
+      {
+        "text": "où est",
+        "soundRu": "у э́",
+        "en": "where is",
+        "ru": "где"
+      },
+      {
+        "text": "l'hôpital",
+        "soundRu": "ло-пи-та́ль",
+        "en": "the hospital",
+        "ru": "больница"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Où sont les urgences ?",
+        "soundEn": "oo sohⁿ lay-zür-ZHAHⁿS",
+        "soundRu": "у соⁿ лэ-зюр-жа́ⁿс",
+        "ipa": "/u sɔ̃ le.zyʁ.ʒɑ̃s/",
+        "note": "«где приёмный покой?»",
+        "audio": "audio/fr/phrases/ou-est-lhopital.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/phrases/ou-est-lhopital.mp3",
+    "verified": false
+  },
+  {
+    "id": "appelez-une-ambulance",
+    "concept": "call-an-ambulance",
+    "text": "Appelez une ambulance !",
+    "en": "Call an ambulance!",
+    "ru": "Вызовите скорую!",
+    "ipa": "/a.ple yn ɑ̃.by.lɑ̃s/",
+    "soundEn": "ah-play ün ahⁿ-bü-LAHⁿS",
+    "soundRu": "а-плэ юн аⁿ-бю-ла́ⁿс",
+    "context": "Номер скорой — {{le 15|лё кэ́ⁿз|номер скорой помощи}}; с любого телефона работает и {{le 112|лё саⁿ-ду́з|единый номер экстренных служб}}.",
+    "breakdown": [
+      {
+        "text": "appelez",
+        "soundRu": "а-плэ́",
+        "en": "call",
+        "ru": "вызовите"
+      },
+      {
+        "text": "une ambulance",
+        "soundRu": "юн аⁿ-бю-ла́ⁿс",
+        "en": "an ambulance",
+        "ru": "скорую"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Appelez le SAMU !",
+        "soundEn": "ah-play luh sah-MÜ",
+        "soundRu": "а-плэ лё са-мю́",
+        "ipa": "/a.ple lə sa.my/",
+        "note": "«вызовите скорую!» — по названию службы",
+        "audio": "audio/fr/phrases/appelez-une-ambulance.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/phrases/appelez-une-ambulance.mp3",
+    "verified": false
+  },
+  {
+    "id": "on-ma-vole-mon-telephone",
+    "concept": "my-phone-was-stolen",
+    "text": "On m'a volé mon téléphone",
+    "en": "My phone was stolen",
+    "ru": "У меня украли телефон",
+    "ipa": "/ɔ̃ ma vɔ.le mɔ̃ te.le.fɔn/",
+    "soundEn": "ohⁿ mah voh-lay mohⁿ tay-lay-FON",
+    "soundRu": "оⁿ ма во-лэ моⁿ тэ-лэ-фо́н",
+    "context": "Заявление о краже — {{porter plainte|пор-тэ плэ́ⁿт|подать заявление}} — в полиции; его можно начать онлайн — {{la pré-plainte en ligne|ла прэ-плэⁿ-таⁿ ли́нь|предварительное заявление онлайн}}.",
+    "breakdown": [
+      {
+        "text": "on m'a volé",
+        "soundRu": "оⁿ ма во-лэ́",
+        "en": "someone stole from me",
+        "ru": "у меня украли"
+      },
+      {
+        "text": "mon téléphone",
+        "soundRu": "моⁿ тэ-лэ-фо́н",
+        "en": "my phone",
+        "ru": "мой телефон"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/phrases/on-ma-vole-mon-telephone.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-perdu-mon-sac",
+    "concept": "i-lost-my-bag",
+    "text": "J'ai perdu mon sac",
+    "en": "I lost my bag",
+    "ru": "Я потерял сумку",
+    "ipa": "/ʒe pɛʁ.dy mɔ̃ sak/",
+    "soundEn": "zhay pehr-dü mohⁿ SAHK",
+    "soundRu": "жэ пэр-дю моⁿ са́к",
+    "context": "Бюро находок — {{les objets trouvés|лэ-зоб-жэ тру-вэ́|бюро находок}}: в Париже одно на весь город, на вокзалах и в аэропортах — свои.",
+    "breakdown": [
+      {
+        "text": "j'ai perdu",
+        "soundRu": "жэ пэр-дю́",
+        "en": "I lost",
+        "ru": "я потерял"
+      },
+      {
+        "text": "mon sac",
+        "soundRu": "моⁿ са́к",
+        "en": "my bag",
+        "ru": "мою сумку"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/phrases/jai-perdu-mon-sac.mp3",
+    "verified": false
+  },
+  {
+    "id": "il-y-a-eu-un-accident",
+    "concept": "theres-been-an-accident",
+    "text": "Il y a eu un accident",
+    "en": "There's been an accident",
+    "ru": "Произошла авария",
+    "ipa": "/i.li.ja y ɛ̃.nak.si.dɑ̃/",
+    "soundEn": "ee-lee-yah ü aⁿ-nahk-see-DAHⁿ",
+    "soundRu": "и-ли-я ю эⁿ-нак-си-да́ⁿ",
+    "context": "После мелкой аварии водители вместе заполняют бланк — {{le constat amiable|лё коⁿс-та-та-мья́бль|совместный акт о ДТП}}; полицию вызывают, если есть раненые.",
+    "breakdown": [
+      {
+        "text": "il y a eu",
+        "soundRu": "и-ли-я ю́",
+        "en": "there has been",
+        "ru": "произошла"
+      },
+      {
+        "text": "un accident",
+        "soundRu": "эⁿ-нак-си-да́ⁿ",
+        "en": "an accident",
+        "ru": "авария"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/fr/phrases/il-y-a-eu-un-accident.mp3",
+    "verified": false
+  }
+]
