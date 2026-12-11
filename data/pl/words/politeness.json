@@ -376,6 +376,7 @@
   },
   {
     "id": "smacznego",
+    "concept": "enjoy-your-meal",
     "text": "smacznego",
     "en": "Enjoy your meal",
     "ru": "Приятного аппетита",
@@ -384,7 +385,8 @@
     "soundRu": "смач-нэ́-го",
     "context": "Говорят перед едой — и официант, и друг за столом. Ответ: {{dziękuję, nawzajem|джен-ку́-е, на-вза́-ем|спасибо, и вам}}.",
     "categories": [
-      "politeness"
+      "politeness",
+      "restaurant"
     ],
     "learnFirst": {
       "deck": "politeness",

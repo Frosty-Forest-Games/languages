@@ -1,0 +1,751 @@
+[
+  {
+    "id": "czy-to-jest-ostre",
+    "concept": "is-it-spicy",
+    "text": "Czy to jest ostre?",
+    "en": "Is it spicy?",
+    "ru": "Это острое?",
+    "ipa": "/t͡ʂɨ tɔ jɛst ˈɔstrɛ/",
+    "soundEn": "chih toh yest OHS-treh",
+    "soundRu": "чы то ест о́с-трэ",
+    "context": "Польская кухня почти не острая. В кебабе спросят про соус: {{łagodny|у̯а-го́д-ны|мягкий}}, {{ostry|о́с-тры|острый}} или {{mieszany|мье-ша́-ны|смешанный}}.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "to",
+        "soundRu": "то",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "ostre",
+        "soundRu": "о́с-трэ",
+        "en": "spicy",
+        "ru": "острое"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Ostre?",
+        "soundEn": "OHS-treh",
+        "soundRu": "о́с-трэ",
+        "ipa": "/ˈɔstrɛ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/czy-to-jest-ostre.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/czy-to-jest-ostre.mp3",
+    "verified": false
+  },
+  {
+    "id": "co-jest-w-tym-daniu",
+    "concept": "whats-in-this-dish",
+    "text": "Co jest w tym daniu?",
+    "en": "What's in this dish?",
+    "ru": "Что в этом блюде?",
+    "ipa": "/t͡sɔ jɛst ftɨm ˈdaɲu/",
+    "soundEn": "tsoh yest ftim DAH-nyoo",
+    "soundRu": "цо ест фтым да́-ню",
+    "breakdown": [
+      {
+        "text": "co",
+        "soundRu": "цо",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "w tym",
+        "soundRu": "фтым",
+        "en": "in this",
+        "ru": "в этом"
+      },
+      {
+        "text": "daniu",
+        "soundRu": "да́-ню",
+        "en": "dish",
+        "ru": "блюде"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Z czego to jest?",
+        "soundEn": "SCHEH-goh toh yest",
+        "soundRu": "счэ́-го то ест",
+        "ipa": "/ˈst͡ʂɛɡɔ tɔ jɛst/",
+        "note": "«из чего это?»",
+        "audio": "audio/pl/phrases/co-jest-w-tym-daniu.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/co-jest-w-tym-daniu.mp3",
+    "verified": false
+  },
+  {
+    "id": "wode-niegazowana-prosze",
+    "concept": "still-water-please",
+    "text": "Wodę niegazowaną, proszę",
+    "en": "Still water, please",
+    "ru": "Воду без газа, пожалуйста",
+    "ipa": "/ˈvɔdɛ ɲɛɡazɔˈvanɔ̃ ˈprɔʂɛ/",
+    "soundEn": "VOH-deh nyeh-gah-zoh-VAH-non PROH-sheh",
+    "soundRu": "во́-дэ нье-га-зо-ва́-нон про́-шэ",
+    "context": "В меню: {{woda niegazowana|во́-да нье-га-зо-ва́-на|вода без газа}} и {{woda gazowana|во́-да га-зо-ва́-на|вода с газом}}.",
+    "breakdown": [
+      {
+        "text": "wodę",
+        "soundRu": "во́-дэ",
+        "en": "water",
+        "ru": "воду"
+      },
+      {
+        "text": "niegazowaną",
+        "soundRu": "нье-га-зо-ва́-нон",
+        "en": "still",
+        "ru": "негазированную"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Niegazowaną, proszę",
+        "soundEn": "nyeh-gah-zoh-VAH-non PROH-sheh",
+        "soundRu": "нье-га-зо-ва́-нон про́-шэ",
+        "ipa": "/ɲɛɡazɔˈvanɔ̃ ˈprɔʂɛ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/wode-niegazowana-prosze.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/wode-niegazowana-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "wode-gazowana-prosze",
+    "concept": "sparkling-water-please",
+    "text": "Wodę gazowaną, proszę",
+    "en": "Sparkling water, please",
+    "ru": "Воду с газом, пожалуйста",
+    "ipa": "/ˈvɔdɛ ɡazɔˈvanɔ̃ ˈprɔʂɛ/",
+    "soundEn": "VOH-deh gah-zoh-VAH-non PROH-sheh",
+    "soundRu": "во́-дэ га-зо-ва́-нон про́-шэ",
+    "breakdown": [
+      {
+        "text": "wodę",
+        "soundRu": "во́-дэ",
+        "en": "water",
+        "ru": "воду"
+      },
+      {
+        "text": "gazowaną",
+        "soundRu": "га-зо-ва́-нон",
+        "en": "sparkling",
+        "ru": "газированную"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Gazowaną, proszę",
+        "soundEn": "gah-zoh-VAH-non PROH-sheh",
+        "soundRu": "га-зо-ва́-нон про́-шэ",
+        "ipa": "/ɡazɔˈvanɔ̃ ˈprɔʂɛ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/wode-gazowana-prosze.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/wode-gazowana-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-mozemy-zaplacic-osobno",
+    "concept": "can-we-pay-separately",
+    "text": "Czy możemy zapłacić osobno?",
+    "en": "Can we pay separately?",
+    "ru": "Можно заплатить отдельно?",
+    "ipa": "/t͡ʂɨ mɔˈʐɛmɨ zaˈpwat͡ɕit͡ɕ ɔˈsɔbnɔ/",
+    "soundEn": "chih moh-ZHEH-mih zah-PWAH-cheech oh-SOHB-noh",
+    "soundRu": "чы мо-жэ́-мы за-пу̯а́-чичь о-со́б-но",
+    "context": "Официант может спросить сам: {{Razem czy osobno|ра́-зэм чы о-со́б-но|вместе или отдельно}}.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "możemy",
+        "soundRu": "мо-жэ́-мы",
+        "en": "we can",
+        "ru": "можем"
+      },
+      {
+        "text": "zapłacić",
+        "soundRu": "за-пу̯а́-чичь",
+        "en": "to pay",
+        "ru": "заплатить"
+      },
+      {
+        "text": "osobno",
+        "soundRu": "о-со́б-но",
+        "en": "separately",
+        "ru": "отдельно"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Osobno, proszę",
+        "soundEn": "oh-SOHB-noh PROH-sheh",
+        "soundRu": "о-со́б-но про́-шэ",
+        "ipa": "/ɔˈsɔbnɔ ˈprɔʂɛ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/czy-mozemy-zaplacic-osobno.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/czy-mozemy-zaplacic-osobno.mp3",
+    "verified": false
+  },
+  {
+    "id": "co-podac",
+    "concept": "what-would-you-like",
+    "text": "Co podać?",
+    "en": "What would you like?",
+    "ru": "Что желаете?",
+    "ipa": "/t͡sɔ ˈpɔdat͡ɕ/",
+    "soundEn": "tsoh POH-dahch",
+    "soundRu": "цо по́-дачь",
+    "context": "Так спрашивают и в кафе, и за прилавком.",
+    "breakdown": [
+      {
+        "text": "co",
+        "soundRu": "цо",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "podać",
+        "soundRu": "по́-дачь",
+        "en": "to serve, to give",
+        "ru": "подать"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Co dla pana?",
+        "soundEn": "tsoh dlah PAH-nah",
+        "soundRu": "цо дла па́-на",
+        "ipa": "/t͡sɔ dla ˈpana/",
+        "note": "мужчине: «что для вас?»",
+        "audio": "audio/pl/phrases/co-podac.also-1.mp3"
+      },
+      {
+        "text": "Co dla pani?",
+        "soundEn": "tsoh dlah PAH-nyee",
+        "soundRu": "цо дла па́-ни",
+        "ipa": "/t͡sɔ dla ˈpaɲi/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/co-podac.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant",
+      "shopping"
+    ],
+    "audio": "audio/pl/phrases/co-podac.mp3",
+    "verified": false
+  },
+  {
+    "id": "cos-do-picia",
+    "concept": "anything-to-drink",
+    "text": "Coś do picia?",
+    "en": "Anything to drink?",
+    "ru": "Что будете пить?",
+    "ipa": "/t͡sɔɕ dɔ ˈpit͡ɕa/",
+    "soundEn": "tsohsh doh PEE-chah",
+    "soundRu": "цось до пи́-ча",
+    "breakdown": [
+      {
+        "text": "coś",
+        "soundRu": "цось",
+        "en": "something",
+        "ru": "что-нибудь"
+      },
+      {
+        "text": "do picia",
+        "soundRu": "до пи́-ча",
+        "en": "to drink",
+        "ru": "для питья"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Co do picia?",
+        "soundEn": "tsoh doh PEE-chah",
+        "soundRu": "цо до пи́-ча",
+        "ipa": "/t͡sɔ dɔ ˈpit͡ɕa/",
+        "note": "«что пить?»",
+        "audio": "audio/pl/phrases/cos-do-picia.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/cos-do-picia.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-wszystko-w-porzadku",
+    "concept": "is-everything-ok",
+    "text": "Czy wszystko w porządku?",
+    "en": "Is everything OK?",
+    "ru": "Всё в порядке?",
+    "ipa": "/t͡ʂɨ ˈfʂɨstkɔ fpɔˈʐɔntku/",
+    "soundEn": "chih FSHIST-koh fpoh-ZHOHNT-koo",
+    "soundRu": "чы фшы́ст-ко фпо-жо́нт-ку",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "wszystko",
+        "soundRu": "фшы́ст-ко",
+        "en": "everything",
+        "ru": "всё"
+      },
+      {
+        "text": "w porządku",
+        "soundRu": "фпо-жо́нт-ку",
+        "en": "in order",
+        "ru": "в порядке"
+      }
+    ],
+    "heard": true,
+    "alsoSaid": [
+      {
+        "text": "Smakowało?",
+        "soundEn": "smah-koh-VAH-woh",
+        "soundRu": "сма-ко-ва́-у̯о",
+        "ipa": "/smakɔˈvawɔ/",
+        "note": "после еды: «понравилось?»",
+        "audio": "audio/pl/phrases/czy-wszystko-w-porzadku.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/czy-wszystko-w-porzadku.mp3",
+    "verified": false
+  },
+  {
+    "id": "co-pan-poleca",
+    "concept": "what-do-you-recommend",
+    "text": "Co pan poleca?",
+    "en": "What do you recommend? (to a man)",
+    "ru": "Что посоветуете? (мужчине)",
+    "ipa": "/t͡sɔ pan pɔˈlɛt͡sa/",
+    "soundEn": "tsoh pahn poh-LEH-tsah",
+    "soundRu": "цо пан по-ле́-ца",
+    "breakdown": [
+      {
+        "text": "co",
+        "soundRu": "цо",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "pan",
+        "soundRu": "пан",
+        "en": "you (to a man)",
+        "ru": "вы (мужчине)"
+      },
+      {
+        "text": "poleca",
+        "soundRu": "по-ле́-ца",
+        "en": "recommends",
+        "ru": "рекомендует"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Co pani poleca?",
+        "soundEn": "tsoh PAH-nyee poh-LEH-tsah",
+        "soundRu": "цо па́-ни по-ле́-ца",
+        "ipa": "/t͡sɔ ˈpaɲi pɔˈlɛt͡sa/",
+        "note": "женщине",
+        "audio": "audio/pl/phrases/co-pan-poleca.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/co-pan-poleca.mp3",
+    "verified": false
+  },
+  {
+    "id": "dla-mnie-nic-ostrego",
+    "concept": "nothing-spicy-for-me",
+    "text": "Dla mnie nic ostrego",
+    "en": "Nothing spicy for me",
+    "ru": "Мне ничего острого",
+    "ipa": "/dla mɲɛ ɲit͡s ɔsˈtrɛɡɔ/",
+    "soundEn": "dlah mnyeh nyeets ohs-TREH-goh",
+    "soundRu": "дла мнье ниц ос-трэ́-го",
+    "breakdown": [
+      {
+        "text": "dla mnie",
+        "soundRu": "дла мнье",
+        "en": "for me",
+        "ru": "для меня"
+      },
+      {
+        "text": "nic",
+        "soundRu": "ниц",
+        "en": "nothing",
+        "ru": "ничего"
+      },
+      {
+        "text": "ostrego",
+        "soundRu": "ос-трэ́-го",
+        "en": "spicy",
+        "ru": "острого"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/dla-mnie-nic-ostrego.mp3",
+    "verified": false
+  },
+  {
+    "id": "bez-miesa-prosze",
+    "concept": "without-meat-please",
+    "text": "Bez mięsa, proszę",
+    "en": "Without meat, please",
+    "ru": "Без мяса, пожалуйста",
+    "ipa": "/bɛs ˈmjɛ̃sa ˈprɔʂɛ/",
+    "soundEn": "bes MYEN-sah PROH-sheh",
+    "soundRu": "бэс мье́н-са про́-шэ",
+    "breakdown": [
+      {
+        "text": "bez",
+        "soundRu": "бэс",
+        "en": "without",
+        "ru": "без"
+      },
+      {
+        "text": "mięsa",
+        "soundRu": "мье́н-са",
+        "en": "meat",
+        "ru": "мяса"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/bez-miesa-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "jestem-wegetarianinem-jestem-wegetarianka",
+    "concept": "im-vegetarian",
+    "text": "Jestem wegetarianinem / Jestem wegetarianką",
+    "en": "I'm vegetarian (man / woman)",
+    "ru": "Я вегетарианец / вегетарианка",
+    "ipa": "/ˈjɛstɛm vɛɡɛtarjaˈɲinɛm ‖ ˈjɛstɛm vɛɡɛtaˈrjankɔ̃/",
+    "soundEn": "YES-tem veh-geh-tah-ryah-NYEE-nem / YES-tem veh-geh-tah-RYAHN-kon",
+    "soundRu": "е́с-тэм вэ-гэ-та-рья-ни́-нэм / е́с-тэм вэ-гэ-та-рья́н-кон",
+    "context": "После {{jestem|е́с-тэм|я есть}} — творительный падеж. В меню значок «вегетарианское» — {{wegetariańskie|вэ-гэ-та-рья́нь-ске|вегетарианское}}.",
+    "breakdown": [
+      {
+        "text": "jestem",
+        "soundRu": "е́с-тэм",
+        "en": "I am",
+        "ru": "я есть"
+      },
+      {
+        "text": "wegetarianinem",
+        "soundRu": "вэ-гэ-та-рья-ни́-нэм",
+        "en": "a vegetarian (man)",
+        "ru": "вегетарианцем"
+      },
+      {
+        "text": "wegetarianką",
+        "soundRu": "вэ-гэ-та-рья́н-кон",
+        "en": "a vegetarian (woman)",
+        "ru": "вегетарианкой"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/jestem-wegetarianinem-jestem-wegetarianka.mp3",
+    "verified": false
+  },
+  {
+    "id": "na-wynos-prosze",
+    "concept": "to-take-away-please",
+    "text": "Na wynos, proszę",
+    "en": "To take away, please",
+    "ru": "С собой, пожалуйста",
+    "ipa": "/na ˈvɨnɔs ˈprɔʂɛ/",
+    "soundEn": "nah VIH-nohs PROH-sheh",
+    "soundRu": "на вы́-нос про́-шэ",
+    "context": "Вас спросят: {{Na miejscu czy na wynos|на мье́й-сцу чы на вы́-нос|здесь или с собой}}.",
+    "breakdown": [
+      {
+        "text": "na wynos",
+        "soundRu": "на вы́-нос",
+        "en": "to take away",
+        "ru": "на вынос"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/na-wynos-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "lampke-czerwonego-wina-prosze",
+    "concept": "a-glass-of-red-wine-please",
+    "text": "Lampkę czerwonego wina, proszę",
+    "en": "A glass of red wine, please",
+    "ru": "Бокал красного вина, пожалуйста",
+    "ipa": "/ˈlampkɛ t͡ʂɛrvɔˈnɛɡɔ ˈvina ˈprɔʂɛ/",
+    "soundEn": "LAHMP-keh cher-voh-NEH-goh VEE-nah PROH-sheh",
+    "soundRu": "ла́мп-кэ чэр-во-нэ́-го ви́-на про́-шэ",
+    "context": "Белое — {{białe wino|бья́-у̯э ви́-но|белое вино}}. Бокал вина в кафе обычно называют {{lampka wina|ла́мп-ка ви́-на|бокал вина}}.",
+    "breakdown": [
+      {
+        "text": "lampkę",
+        "soundRu": "ла́мп-кэ",
+        "en": "a glass (of wine)",
+        "ru": "бокал"
+      },
+      {
+        "text": "czerwonego",
+        "soundRu": "чэр-во-нэ́-го",
+        "en": "red",
+        "ru": "красного"
+      },
+      {
+        "text": "wina",
+        "soundRu": "ви́-на",
+        "en": "wine",
+        "ru": "вина"
+      },
+      {
+        "text": "proszę",
+        "soundRu": "про́-шэ",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Kieliszek czerwonego wina, proszę",
+        "soundEn": "kyeh-LEE-shek cher-voh-NEH-goh VEE-nah PROH-sheh",
+        "soundRu": "ке-ли́-шэк чэр-во-нэ́-го ви́-на про́-шэ",
+        "ipa": "/kjɛˈliʂɛk t͡ʂɛrvɔˈnɛɡɔ ˈvina ˈprɔʂɛ/",
+        "note": "{{kieliszek|ке-ли́-шэк|бокал, рюмка}} — тоже «бокал»",
+        "audio": "audio/pl/phrases/lampke-czerwonego-wina-prosze.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/lampke-czerwonego-wina-prosze.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-moge-prosic-o-rachunek",
+    "concept": "bring-the-bill-please",
+    "text": "Czy mogę prosić o rachunek?",
+    "en": "Can I have the bill, please?",
+    "ru": "Можно счёт, пожалуйста?",
+    "ipa": "/t͡ʂɨ ˈmɔɡɛ ˈprɔɕit͡ɕ ɔ raˈxunɛk/",
+    "soundEn": "chih MOH-geh PROH-sheech oh rah-KHOO-nek",
+    "soundRu": "чы мо́-гэ про́-сичь о ра-ху́-нэк",
+    "context": "Официант сам счёт обычно не несёт: его просят.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "mogę",
+        "soundRu": "мо́-гэ",
+        "en": "I can",
+        "ru": "могу"
+      },
+      {
+        "text": "prosić o",
+        "soundRu": "про́-сичь о",
+        "en": "to ask for",
+        "ru": "просить"
+      },
+      {
+        "text": "rachunek",
+        "soundRu": "ра-ху́-нэк",
+        "en": "the bill",
+        "ru": "счёт"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Rachunek, proszę",
+        "soundEn": "rah-KHOO-nek PROH-sheh",
+        "soundRu": "ра-ху́-нэк про́-шэ",
+        "ipa": "/raˈxunɛk ˈprɔʂɛ/",
+        "note": "коротко",
+        "audio": "audio/pl/phrases/czy-moge-prosic-o-rachunek.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/czy-moge-prosic-o-rachunek.mp3",
+    "verified": false
+  },
+  {
+    "id": "czy-serwis-jest-wliczony",
+    "concept": "is-service-included",
+    "text": "Czy serwis jest wliczony?",
+    "en": "Is service included?",
+    "ru": "Обслуживание включено?",
+    "ipa": "/t͡ʂɨ ˈsɛrvis jɛst vliˈt͡ʂɔnɨ/",
+    "soundEn": "chih SER-vees yest vlee-CHOH-nih",
+    "soundRu": "чы сэ́р-вис ест вли-чо́-ны",
+    "context": "Чаевые — около 10%, не обязательны. Для большой компании {{serwis|сэ́р-вис|обслуживание}} иногда уже в счёте.",
+    "breakdown": [
+      {
+        "text": "czy",
+        "soundRu": "чы",
+        "en": "(question word)",
+        "ru": "ли (вопрос)"
+      },
+      {
+        "text": "serwis",
+        "soundRu": "сэ́р-вис",
+        "en": "service",
+        "ru": "обслуживание"
+      },
+      {
+        "text": "jest",
+        "soundRu": "ест",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "wliczony",
+        "soundRu": "вли-чо́-ны",
+        "en": "included",
+        "ru": "включено"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "audio": "audio/pl/phrases/czy-serwis-jest-wliczony.mp3",
+    "verified": false
+  },
+  {
+    "id": "bylo-pyszne",
+    "concept": "it-was-very-tasty",
+    "text": "Było pyszne!",
+    "en": "It was delicious!",
+    "ru": "Было очень вкусно!",
+    "ipa": "/ˈbɨwɔ ˈpɨʂnɛ/",
+    "soundEn": "BIH-woh PISH-neh",
+    "soundRu": "бы́-у̯о пы́ш-нэ",
+    "breakdown": [
+      {
+        "text": "było",
+        "soundRu": "бы́-у̯о",
+        "en": "it was",
+        "ru": "было"
+      },
+      {
+        "text": "pyszne",
+        "soundRu": "пы́ш-нэ",
+        "en": "delicious",
+        "ru": "очень вкусное"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Było bardzo smaczne",
+        "soundEn": "BIH-woh BAHR-dzoh SMAHCH-neh",
+        "soundRu": "бы́-у̯о ба́р-дзо сма́ч-нэ",
+        "ipa": "/ˈbɨwɔ ˈbard͡zɔ ˈsmat͡ʂnɛ/",
+        "note": "«было очень вкусно»: спокойнее",
+        "audio": "audio/pl/phrases/bylo-pyszne.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "restaurant",
+      "culture"
+    ],
+    "audio": "audio/pl/phrases/bylo-pyszne.mp3",
+    "verified": false
+  }
+]
