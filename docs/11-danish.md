@@ -122,6 +122,9 @@ hund, man / mand, meget, København, halvfjerds. Human recordings are most valua
   a light «а» ("моаˀ", "вэ́-на"). The letter a is «э» in most words (mad «мэð», kat «кэт») and «а»
   next to r and before k / ng (tak, far), as the Reading card explains.
 - **English readings:** ej / aj are "ai" (hej "hai", jeg "yai"), not "ay".
+- **j + æ is «е» in Russian readings** (ja «е», januar «е́-ну-ааˀ»), the same as j + э elsewhere
+  (hjælp «елп»): the Danish æ sounds close to э. (It was «я» at first, copied from the Norwegian
+  rule, where æ is more open; the owner caught it on "ja", Dec 2026.) jeg stays «я»: it is /jɑ/.
 - **`"stod": true`** is set on every word card whose reading has ˀ; check-data checks that the two
   agree.
 - **Reading has a fourth category, 👂 Expect this: written vs spoken** (meget, tage, mig / dig /
