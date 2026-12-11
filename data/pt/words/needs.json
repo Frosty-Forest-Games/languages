@@ -1,0 +1,740 @@
+[
+  {
+    "id": "quero",
+    "text": "quero",
+    "en": "I want",
+    "ru": "Я хочу",
+    "ipa": "/ˈkɛ.ɾu/",
+    "soundEn": "KEH-roo",
+    "soundRu": "кэ́-ру",
+    "context": "Прямо, но в магазине нормально. Вежливее — {{queria|кэ-ри́-а|я хотел бы}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 1
+    },
+    "audio": {
+      "br": "audio/pt/words/quero.br.mp3",
+      "pt": "audio/pt/words/quero.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "queria",
+    "text": "queria",
+    "en": "I would like",
+    "ru": "Я бы хотел(а)",
+    "ipa": "/ke.ˈɾi.ɐ/",
+    "soundEn": "keh-REE-uh",
+    "soundRu": "кэ-ри́-а",
+    "context": "Вежливая форма, так заказывают: {{Queria um café|кэ-ри́-а уⁿ ка-фэ́|мне кофе, пожалуйста}}. В Бразилии ещё {{gostaria|гос-та-ри́-а|хотел бы}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 2
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/kɨ.ˈɾi.ɐ/",
+        "soundEn": "kuh-REE-uh",
+        "soundRu": "кы-ри́-а"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/queria.br.mp3",
+      "pt": "audio/pt/words/queria.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tenho",
+    "text": "tenho",
+    "en": "I have",
+    "ru": "У меня есть",
+    "ipa": "/ˈtẽ.ɲu/",
+    "soundEn": "TEHⁿ-nyoo",
+    "soundRu": "тэ́ⁿ-ню",
+    "context": "Не имею — {{não tenho|наⁿу тэ́ⁿ-ню|у меня нет}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 3
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈtɐ.ɲu/",
+        "soundEn": "TUH-nyoo",
+        "soundRu": "та́-ню"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/tenho.br.mp3",
+      "pt": "audio/pt/words/tenho.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "preciso-de",
+    "text": "preciso de",
+    "en": "I need",
+    "ru": "Мне нужно",
+    "ipa": "/pɾe.ˈsi.zu d͡ʒi/",
+    "soundEn": "preh-SEE-zoo jee",
+    "soundRu": "прэ-си́-зу джи",
+    "breakdown": [
+      {
+        "text": "preciso",
+        "soundRu": "прэ-си́-зу",
+        "en": "I need",
+        "ru": "нуждаюсь"
+      },
+      {
+        "text": "de",
+        "soundRu": "джи",
+        "en": "of",
+        "ru": "в"
+      }
+    ],
+    "context": "Перед глаголом — без {{de|джи}}: {{preciso ir|прэ-си́-зу их|мне надо идти}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 4
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/pɾɨ.ˈsi.zu dɨ/",
+        "soundEn": "pruh-SEE-zoo duh",
+        "soundRu": "пры-си́-зу ды",
+        "breakdown": [
+          {
+            "text": "preciso",
+            "soundRu": "пры-си́-зу",
+            "en": "I need",
+            "ru": "нуждаюсь"
+          },
+          {
+            "text": "de",
+            "soundRu": "ды",
+            "en": "of",
+            "ru": "в"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/preciso-de.br.mp3",
+      "pt": "audio/pt/words/preciso-de.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "entendo",
+    "text": "entendo",
+    "en": "I understand",
+    "ru": "Я понимаю",
+    "ipa": "/ẽ.ˈtẽ.du/",
+    "soundEn": "ehⁿ-TEHⁿ-doo",
+    "soundRu": "эⁿ-тэ́ⁿ-ду",
+    "context": "В Португалии понимают и {{entendo|эⁿ-тэ́ⁿ-ду|понимаю}}, но чаще говорят {{percebo|пыр-сэ́-бу|понимаю}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 5
+    },
+    "variants": {
+      "pt": {
+        "text": "percebo",
+        "ipa": "/pɨɾ.ˈse.bu/",
+        "soundEn": "puhr-SEH-boo",
+        "soundRu": "пыр-сэ́-бу"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/entendo.br.mp3",
+      "pt": "audio/pt/words/entendo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nao-entendo",
+    "text": "não entendo",
+    "en": "I don’t understand",
+    "ru": "Не понимаю",
+    "ipa": "/ˈnɐ̃w̃ ẽ.ˈtẽ.du/",
+    "soundEn": "nowⁿ ehⁿ-TEHⁿ-doo",
+    "soundRu": "наⁿу эⁿ-тэ́ⁿ-ду",
+    "breakdown": [
+      {
+        "text": "não",
+        "soundRu": "наⁿу",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "entendo",
+        "soundRu": "эⁿ-тэ́ⁿ-ду",
+        "en": "I understand",
+        "ru": "понимаю"
+      }
+    ],
+    "context": "Выручит вопрос {{Pode repetir?|по́-джи хэ-пэ-чи́х|можете повторить?}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 6
+    },
+    "variants": {
+      "pt": {
+        "text": "não percebo",
+        "ipa": "/ˈnɐ̃w̃ pɨɾ.ˈse.bu/",
+        "soundEn": "nowⁿ puhr-SEH-boo",
+        "soundRu": "наⁿу пыр-сэ́-бу",
+        "breakdown": [
+          {
+            "text": "não",
+            "soundRu": "наⁿу",
+            "en": "not",
+            "ru": "не"
+          },
+          {
+            "text": "percebo",
+            "soundRu": "пыр-сэ́-бу",
+            "en": "I understand",
+            "ru": "понимаю"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/nao-entendo.br.mp3",
+      "pt": "audio/pt/words/nao-entendo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nao-sei",
+    "text": "não sei",
+    "en": "I don’t know",
+    "ru": "Не знаю",
+    "ipa": "/ˈnɐ̃w̃ ˈsej/",
+    "soundEn": "nowⁿ say",
+    "soundRu": "наⁿу сэй",
+    "breakdown": [
+      {
+        "text": "não",
+        "soundRu": "наⁿу",
+        "en": "not",
+        "ru": "не"
+      },
+      {
+        "text": "sei",
+        "soundRu": "сэй",
+        "en": "I know",
+        "ru": "знаю"
+      }
+    ],
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 7
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈnɐ̃w̃ ˈsɐj/",
+        "soundEn": "nowⁿ sai",
+        "soundRu": "наⁿу сай",
+        "breakdown": [
+          {
+            "text": "não",
+            "soundRu": "наⁿу",
+            "en": "not",
+            "ru": "не"
+          },
+          {
+            "text": "sei",
+            "soundRu": "сай",
+            "en": "I know",
+            "ru": "знаю"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/nao-sei.br.mp3",
+      "pt": "audio/pt/words/nao-sei.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "falo",
+    "text": "falo",
+    "en": "I speak",
+    "ru": "Я говорю",
+    "ipa": "/ˈfa.lu/",
+    "soundEn": "FAH-loo",
+    "soundRu": "фа́-лу",
+    "context": "{{Falo um pouco de português|фа́-лу уⁿ по́у-ку джи пох-ту-гэ́с|я немного говорю по-португальски}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 8
+    },
+    "audio": {
+      "br": "audio/pt/words/falo.br.mp3",
+      "pt": "audio/pt/words/falo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "pagar",
+    "text": "pagar",
+    "en": "To pay",
+    "ru": "Платить",
+    "ipa": "/pa.ˈɡah/",
+    "soundEn": "pah-GAHH",
+    "soundRu": "па-га́х",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 9
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/pɐ.ˈɡaɾ/",
+        "soundEn": "puh-GAHR",
+        "soundRu": "па-га́р"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/pagar.br.mp3",
+      "pt": "audio/pt/words/pagar.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "posso",
+    "text": "posso",
+    "en": "I can / May I?",
+    "ru": "Я могу / Можно?",
+    "ipa": "/ˈpɔ.su/",
+    "soundEn": "PAW-soo",
+    "soundRu": "по́-су",
+    "context": "Самый простой способ спросить разрешения: {{Posso?|по́-су|можно?}}.",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 10
+    },
+    "audio": {
+      "br": "audio/pt/words/posso.br.mp3",
+      "pt": "audio/pt/words/posso.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "agua",
+    "text": "a água",
+    "en": "Water",
+    "ru": "Вода",
+    "gender": "f",
+    "ipa": "/a ˈa.ɡwɐ/",
+    "soundEn": "ah AH-gwuh",
+    "soundRu": "а а́-гуа",
+    "context": "Без газа — {{sem gás|сэⁿй гайс|без газа}}, с газом — {{com gás|коⁿ гайс|с газом}}.",
+    "categories": [
+      "food-drinks",
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 11
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ˈa.ɡwɐ/",
+        "soundEn": "uh AH-gwuh",
+        "soundRu": "а а́-гуа"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/agua.br.mp3",
+      "pt": "audio/pt/words/agua.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dinheiro",
+    "text": "o dinheiro",
+    "en": "Money",
+    "ru": "Деньги",
+    "gender": "m",
+    "ipa": "/u d͡ʒi.ˈɲej.ɾu/",
+    "soundEn": "oo jee-NYAY-roo",
+    "soundRu": "у джи-не́й-ру",
+    "context": "Наличными — {{em dinheiro|эⁿй джи-не́й-ру|наличными}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 12
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/u di.ˈɲɐj.ɾu/",
+        "soundEn": "oo dee-NYAI-roo",
+        "soundRu": "у ди-ня́й-ру"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/dinheiro.br.mp3",
+      "pt": "audio/pt/words/dinheiro.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cartao",
+    "text": "o cartão",
+    "en": "Card",
+    "ru": "Карта",
+    "gender": "m",
+    "ipa": "/u kah.ˈtɐ̃w̃/",
+    "soundEn": "oo kahh-TOWⁿ",
+    "soundRu": "у ках-та́ⁿу",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 13
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/u kɐɾ.ˈtɐ̃w̃/",
+        "soundEn": "oo kuhr-TOWⁿ",
+        "soundRu": "у кар-та́ⁿу"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/cartao.br.mp3",
+      "pt": "audio/pt/words/cartao.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "conta",
+    "text": "a conta",
+    "en": "The bill",
+    "ru": "Счёт",
+    "gender": "f",
+    "ipa": "/a ˈkõ.tɐ/",
+    "soundEn": "ah KOHⁿ-tuh",
+    "soundRu": "а ко́ⁿ-та",
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 14
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ˈkõ.tɐ/",
+        "soundEn": "uh KOHⁿ-tuh",
+        "soundRu": "а ко́ⁿ-та"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/conta.br.mp3",
+      "pt": "audio/pt/words/conta.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "passagem",
+    "text": "a passagem",
+    "en": "Ticket",
+    "ru": "Билет",
+    "gender": "f",
+    "ipa": "/a pa.ˈsa.ʒẽj̃/",
+    "soundEn": "ah pah-SAH-zhayⁿ",
+    "soundRu": "а па-са́-жэⁿй",
+    "context": "В Бразилии билет на автобус, поезд или самолёт — {{a passagem|а па-са́-жэⁿй|билет}}, в кино — {{o ingresso|у иⁿ-грэ́-су|билет (в кино, на концерт)}}. В Португалии — {{o bilhete|у би-ле́т|билет}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 15
+    },
+    "variants": {
+      "pt": {
+        "text": "o bilhete",
+        "gender": "m",
+        "ipa": "/u bi.ˈʎe.tɨ/",
+        "soundEn": "oo bee-LYEHT",
+        "soundRu": "у би-ле́т"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/passagem.br.mp3",
+      "pt": "audio/pt/words/passagem.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ajuda",
+    "text": "a ajuda",
+    "en": "Help",
+    "ru": "Помощь",
+    "gender": "f",
+    "ipa": "/a a.ˈʒu.dɐ/",
+    "soundEn": "ah ah-ZHOO-duh",
+    "soundRu": "а а-жу́-да",
+    "context": "Крик о помощи — {{Socorro!|со-ко́-ху|помогите!}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 16
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ɐ.ˈʒu.dɐ/",
+        "soundEn": "uh uh-ZHOO-duh",
+        "soundRu": "а а-жу́-да"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ajuda.br.mp3",
+      "pt": "audio/pt/words/ajuda.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "comer",
+    "text": "comer",
+    "en": "To eat",
+    "ru": "Есть (кушать)",
+    "ipa": "/ko.ˈmeh/",
+    "soundEn": "koh-MEHH",
+    "soundRu": "ко-мэ́х",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 17
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ku.ˈmeɾ/",
+        "soundEn": "koo-MEHR",
+        "soundRu": "ку-мэ́р"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/comer.br.mp3",
+      "pt": "audio/pt/words/comer.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "beber",
+    "text": "beber",
+    "en": "To drink",
+    "ru": "Пить",
+    "ipa": "/be.ˈbeh/",
+    "soundEn": "beh-BEHH",
+    "soundRu": "бэ-бэ́х",
+    "categories": [
+      "verbs"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 18
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/bɨ.ˈbeɾ/",
+        "soundEn": "buh-BEHR",
+        "soundRu": "бы-бэ́р"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/beber.br.mp3",
+      "pt": "audio/pt/words/beber.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "medico",
+    "text": "o médico",
+    "en": "Doctor",
+    "ru": "Врач",
+    "gender": "m",
+    "ipa": "/u ˈmɛ.d͡ʒi.ku/",
+    "soundEn": "oo MEH-jee-koo",
+    "soundRu": "у мэ́-джи-ку",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 19
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/u ˈmɛ.di.ku/",
+        "soundEn": "oo MEH-dee-koo",
+        "soundRu": "у мэ́-ди-ку"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/medico.br.mp3",
+      "pt": "audio/pt/words/medico.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "policia",
+    "text": "a polícia",
+    "en": "Police",
+    "ru": "Полиция",
+    "gender": "f",
+    "ipa": "/a po.ˈli.sjɐ/",
+    "soundEn": "ah poh-LEE-syuh",
+    "soundRu": "а по-ли́-ся",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 20
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ pu.ˈli.sjɐ/",
+        "soundEn": "uh poo-LEE-syuh",
+        "soundRu": "а пу-ли́-ся"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/policia.br.mp3",
+      "pt": "audio/pt/words/policia.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hotel",
+    "text": "o hotel",
+    "en": "Hotel",
+    "ru": "Гостиница",
+    "gender": "m",
+    "ipa": "/u o.ˈtɛw/",
+    "soundEn": "oo oh-TEHW",
+    "soundRu": "у о-тэ́у",
+    "context": "{{H|а-га́}} в начале слова не читается.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 21
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/u ɔ.ˈtɛɫ/",
+        "soundEn": "oo aw-TEHL",
+        "soundRu": "у о-тэ́л"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/hotel.br.mp3",
+      "pt": "audio/pt/words/hotel.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "celular",
+    "text": "o celular",
+    "en": "Mobile phone",
+    "ru": "Мобильный телефон",
+    "gender": "m",
+    "ipa": "/u se.lu.ˈlah/",
+    "soundEn": "oo seh-loo-LAHH",
+    "soundRu": "у сэ-лу-ла́х",
+    "context": "В Бразилии — {{o celular|у сэ-лу-ла́х|мобильный}}, в Португалии — {{o telemóvel|у ты-лы-мо́-вэл|мобильный}}.",
+    "categories": [
+      "tech"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 22
+    },
+    "variants": {
+      "pt": {
+        "text": "o telemóvel",
+        "ipa": "/u tɨ.lɨ.ˈmɔ.vɛɫ/",
+        "soundEn": "oo tuh-luh-MAW-vehl",
+        "soundRu": "у ты-лы-мо́-вэл"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/celular.br.mp3",
+      "pt": "audio/pt/words/celular.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "chave",
+    "text": "a chave",
+    "en": "Key",
+    "ru": "Ключ",
+    "gender": "f",
+    "ipa": "/a ˈʃa.vi/",
+    "soundEn": "ah SHAH-vee",
+    "soundRu": "а ша́-ви",
+    "categories": [
+      "home"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 23
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ˈʃa.vɨ/",
+        "soundEn": "uh shahv",
+        "soundRu": "а шав"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/chave.br.mp3",
+      "pt": "audio/pt/words/chave.pt.mp3"
+    },
+    "verified": false
+  }
+]

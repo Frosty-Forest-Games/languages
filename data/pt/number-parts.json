@@ -1,0 +1,813 @@
+{
+  "about": "Pieces the Number practice deck builds Portuguese numbers from (src/numbers.ts). Every piece has its sound in both variants (br, pt), with the stress marked, as on the number cards, and its Portugal spelling where it differs (catorze, dezasseis, dezassete, dezanove). Parts are separate words joined by \"e\"; cem is exactly 100, cento is 100 in 101–199. Prices: reais and centavos (R$ 2,50) in Brazil, euros and cêntimos (2,50 €) in Portugal. `npm run check-data` checks that numbers built from these pieces match the number cards in both variants.",
+  "system": "portuguese",
+  "verified": false,
+  "units": [
+    {
+      "text": "zero",
+      "ru": "ноль",
+      "sounds": {
+        "br": {
+          "ipa": "ˈzɛ.ɾu",
+          "soundEn": "ZEH-roo",
+          "soundRu": "зэ́-ру"
+        },
+        "pt": {
+          "ipa": "ˈzɛ.ɾu",
+          "soundEn": "ZEH-roo",
+          "soundRu": "зэ́-ру"
+        }
+      }
+    },
+    {
+      "text": "um",
+      "ru": "один",
+      "sounds": {
+        "br": {
+          "ipa": "ˈũ",
+          "soundEn": "ooⁿ",
+          "soundRu": "уⁿ"
+        },
+        "pt": {
+          "ipa": "ˈũ",
+          "soundEn": "ooⁿ",
+          "soundRu": "уⁿ"
+        }
+      }
+    },
+    {
+      "text": "dois",
+      "ru": "два",
+      "sounds": {
+        "br": {
+          "ipa": "ˈdojs",
+          "soundEn": "doys",
+          "soundRu": "дойс"
+        },
+        "pt": {
+          "ipa": "ˈdojʃ",
+          "soundEn": "doysh",
+          "soundRu": "дойш"
+        }
+      }
+    },
+    {
+      "text": "três",
+      "ru": "три",
+      "sounds": {
+        "br": {
+          "ipa": "ˈtɾejs",
+          "soundEn": "trays",
+          "soundRu": "трэйс"
+        },
+        "pt": {
+          "ipa": "ˈtɾeʃ",
+          "soundEn": "trehsh",
+          "soundRu": "трэш"
+        }
+      }
+    },
+    {
+      "text": "quatro",
+      "ru": "четыре",
+      "sounds": {
+        "br": {
+          "ipa": "ˈkwa.tɾu",
+          "soundEn": "KWAH-troo",
+          "soundRu": "куа́-тру"
+        },
+        "pt": {
+          "ipa": "ˈkwa.tɾu",
+          "soundEn": "KWAH-troo",
+          "soundRu": "куа́-тру"
+        }
+      }
+    },
+    {
+      "text": "cinco",
+      "ru": "пять",
+      "sounds": {
+        "br": {
+          "ipa": "ˈsĩ.ku",
+          "soundEn": "SEEⁿ-koo",
+          "soundRu": "си́ⁿ-ку"
+        },
+        "pt": {
+          "ipa": "ˈsĩ.ku",
+          "soundEn": "SEEⁿ-koo",
+          "soundRu": "си́ⁿ-ку"
+        }
+      }
+    },
+    {
+      "text": "seis",
+      "ru": "шесть",
+      "sounds": {
+        "br": {
+          "ipa": "ˈsejs",
+          "soundEn": "says",
+          "soundRu": "сэйс"
+        },
+        "pt": {
+          "ipa": "ˈsɐjʃ",
+          "soundEn": "saish",
+          "soundRu": "сайш"
+        }
+      }
+    },
+    {
+      "text": "sete",
+      "ru": "семь",
+      "sounds": {
+        "br": {
+          "ipa": "ˈsɛ.t͡ʃi",
+          "soundEn": "SEH-chee",
+          "soundRu": "сэ́-чи"
+        },
+        "pt": {
+          "ipa": "ˈsɛ.tɨ",
+          "soundEn": "seht",
+          "soundRu": "сэт"
+        }
+      }
+    },
+    {
+      "text": "oito",
+      "ru": "восемь",
+      "sounds": {
+        "br": {
+          "ipa": "ˈoj.tu",
+          "soundEn": "OY-too",
+          "soundRu": "о́й-ту"
+        },
+        "pt": {
+          "ipa": "ˈoj.tu",
+          "soundEn": "OY-too",
+          "soundRu": "о́й-ту"
+        }
+      }
+    },
+    {
+      "text": "nove",
+      "ru": "девять",
+      "sounds": {
+        "br": {
+          "ipa": "ˈnɔ.vi",
+          "soundEn": "NAW-vee",
+          "soundRu": "но́-ви"
+        },
+        "pt": {
+          "ipa": "ˈnɔ.vɨ",
+          "soundEn": "nawv",
+          "soundRu": "нов"
+        }
+      }
+    },
+    {
+      "text": "dez",
+      "ru": "десять",
+      "sounds": {
+        "br": {
+          "ipa": "ˈdɛjs",
+          "soundEn": "days",
+          "soundRu": "дэйс"
+        },
+        "pt": {
+          "ipa": "ˈdɛʃ",
+          "soundEn": "dehsh",
+          "soundRu": "дэш"
+        }
+      }
+    },
+    {
+      "text": "onze",
+      "ru": "одиннадцать",
+      "sounds": {
+        "br": {
+          "ipa": "ˈõ.zi",
+          "soundEn": "OHⁿ-zee",
+          "soundRu": "о́ⁿ-зи"
+        },
+        "pt": {
+          "ipa": "ˈõ.zɨ",
+          "soundEn": "ohⁿz",
+          "soundRu": "оⁿз"
+        }
+      }
+    },
+    {
+      "text": "doze",
+      "ru": "двенадцать",
+      "sounds": {
+        "br": {
+          "ipa": "ˈdo.zi",
+          "soundEn": "DOH-zee",
+          "soundRu": "до́-зи"
+        },
+        "pt": {
+          "ipa": "ˈdo.zɨ",
+          "soundEn": "dohz",
+          "soundRu": "доз"
+        }
+      }
+    },
+    {
+      "text": "treze",
+      "ru": "тринадцать",
+      "sounds": {
+        "br": {
+          "ipa": "ˈtɾe.zi",
+          "soundEn": "TREH-zee",
+          "soundRu": "трэ́-зи"
+        },
+        "pt": {
+          "ipa": "ˈtɾe.zɨ",
+          "soundEn": "trehz",
+          "soundRu": "трэз"
+        }
+      }
+    },
+    {
+      "text": "quatorze",
+      "ru": "четырнадцать",
+      "sounds": {
+        "br": {
+          "ipa": "ka.ˈtoh.zi",
+          "soundEn": "kah-TOHH-zee",
+          "soundRu": "ка-то́х-зи"
+        },
+        "pt": {
+          "ipa": "kɐ.ˈtoɾ.zɨ",
+          "soundEn": "kuh-TOHRZ",
+          "soundRu": "ка-то́рз",
+          "text": "catorze"
+        }
+      }
+    },
+    {
+      "text": "quinze",
+      "ru": "пятнадцать",
+      "sounds": {
+        "br": {
+          "ipa": "ˈkĩ.zi",
+          "soundEn": "KEEⁿ-zee",
+          "soundRu": "ки́ⁿ-зи"
+        },
+        "pt": {
+          "ipa": "ˈkĩ.zɨ",
+          "soundEn": "keeⁿz",
+          "soundRu": "киⁿз"
+        }
+      }
+    },
+    {
+      "text": "dezesseis",
+      "ru": "шестнадцать",
+      "sounds": {
+        "br": {
+          "ipa": "de.ze.ˈsejs",
+          "soundEn": "deh-zeh-SAYS",
+          "soundRu": "дэ-зэ-сэ́йс"
+        },
+        "pt": {
+          "ipa": "dɨ.zɐ.ˈsɐjʃ",
+          "soundEn": "duh-zuh-SAISH",
+          "soundRu": "ды-за-са́йш",
+          "text": "dezasseis"
+        }
+      }
+    },
+    {
+      "text": "dezessete",
+      "ru": "семнадцать",
+      "sounds": {
+        "br": {
+          "ipa": "de.ze.ˈsɛ.t͡ʃi",
+          "soundEn": "deh-zeh-SEH-chee",
+          "soundRu": "дэ-зэ-сэ́-чи"
+        },
+        "pt": {
+          "ipa": "dɨ.zɐ.ˈsɛ.tɨ",
+          "soundEn": "duh-zuh-SEHT",
+          "soundRu": "ды-за-сэ́т",
+          "text": "dezassete"
+        }
+      }
+    },
+    {
+      "text": "dezoito",
+      "ru": "восемнадцать",
+      "sounds": {
+        "br": {
+          "ipa": "de.ˈzoj.tu",
+          "soundEn": "deh-ZOY-too",
+          "soundRu": "дэ-зо́й-ту"
+        },
+        "pt": {
+          "ipa": "dɨ.ˈzoj.tu",
+          "soundEn": "duh-ZOY-too",
+          "soundRu": "ды-зо́й-ту"
+        }
+      }
+    },
+    {
+      "text": "dezenove",
+      "ru": "девятнадцать",
+      "sounds": {
+        "br": {
+          "ipa": "de.ze.ˈnɔ.vi",
+          "soundEn": "deh-zeh-NAW-vee",
+          "soundRu": "дэ-зэ-но́-ви"
+        },
+        "pt": {
+          "ipa": "dɨ.zɐ.ˈnɔ.vɨ",
+          "soundEn": "duh-zuh-NAWV",
+          "soundRu": "ды-за-но́в",
+          "text": "dezanove"
+        }
+      }
+    }
+  ],
+  "tens": {
+    "20": {
+      "text": "vinte",
+      "ru": "двадцать",
+      "sounds": {
+        "br": {
+          "ipa": "ˈvĩ.t͡ʃi",
+          "soundEn": "VEEⁿ-chee",
+          "soundRu": "ви́ⁿ-чи"
+        },
+        "pt": {
+          "ipa": "ˈvĩ.tɨ",
+          "soundEn": "veeⁿt",
+          "soundRu": "виⁿт"
+        }
+      }
+    },
+    "30": {
+      "text": "trinta",
+      "ru": "тридцать",
+      "sounds": {
+        "br": {
+          "ipa": "ˈtɾĩ.tɐ",
+          "soundEn": "TREEⁿ-tuh",
+          "soundRu": "три́ⁿ-та"
+        },
+        "pt": {
+          "ipa": "ˈtɾĩ.tɐ",
+          "soundEn": "TREEⁿ-tuh",
+          "soundRu": "три́ⁿ-та"
+        }
+      }
+    },
+    "40": {
+      "text": "quarenta",
+      "ru": "сорок",
+      "sounds": {
+        "br": {
+          "ipa": "kwa.ˈɾẽ.tɐ",
+          "soundEn": "kwah-REHⁿ-tuh",
+          "soundRu": "куа-рэ́ⁿ-та"
+        },
+        "pt": {
+          "ipa": "kwɐ.ˈɾẽ.tɐ",
+          "soundEn": "kwuh-REHⁿ-tuh",
+          "soundRu": "куа-рэ́ⁿ-та"
+        }
+      }
+    },
+    "50": {
+      "text": "cinquenta",
+      "ru": "пятьдесят",
+      "sounds": {
+        "br": {
+          "ipa": "sĩ.ˈkwẽ.tɐ",
+          "soundEn": "seeⁿ-KWEHⁿ-tuh",
+          "soundRu": "сиⁿ-куэ́ⁿ-та"
+        },
+        "pt": {
+          "ipa": "sĩ.ˈkwẽ.tɐ",
+          "soundEn": "seeⁿ-KWEHⁿ-tuh",
+          "soundRu": "сиⁿ-куэ́ⁿ-та"
+        }
+      }
+    },
+    "60": {
+      "text": "sessenta",
+      "ru": "шестьдесят",
+      "sounds": {
+        "br": {
+          "ipa": "se.ˈsẽ.tɐ",
+          "soundEn": "seh-SEHⁿ-tuh",
+          "soundRu": "сэ-сэ́ⁿ-та"
+        },
+        "pt": {
+          "ipa": "sɨ.ˈsẽ.tɐ",
+          "soundEn": "suh-SEHⁿ-tuh",
+          "soundRu": "сы-сэ́ⁿ-та"
+        }
+      }
+    },
+    "70": {
+      "text": "setenta",
+      "ru": "семьдесят",
+      "sounds": {
+        "br": {
+          "ipa": "se.ˈtẽ.tɐ",
+          "soundEn": "seh-TEHⁿ-tuh",
+          "soundRu": "сэ-тэ́ⁿ-та"
+        },
+        "pt": {
+          "ipa": "sɨ.ˈtẽ.tɐ",
+          "soundEn": "suh-TEHⁿ-tuh",
+          "soundRu": "сы-тэ́ⁿ-та"
+        }
+      }
+    },
+    "80": {
+      "text": "oitenta",
+      "ru": "восемьдесят",
+      "sounds": {
+        "br": {
+          "ipa": "oj.ˈtẽ.tɐ",
+          "soundEn": "oy-TEHⁿ-tuh",
+          "soundRu": "ой-тэ́ⁿ-та"
+        },
+        "pt": {
+          "ipa": "oj.ˈtẽ.tɐ",
+          "soundEn": "oy-TEHⁿ-tuh",
+          "soundRu": "ой-тэ́ⁿ-та"
+        }
+      }
+    },
+    "90": {
+      "text": "noventa",
+      "ru": "девяносто",
+      "sounds": {
+        "br": {
+          "ipa": "no.ˈvẽ.tɐ",
+          "soundEn": "noh-VEHⁿ-tuh",
+          "soundRu": "но-вэ́ⁿ-та"
+        },
+        "pt": {
+          "ipa": "nu.ˈvẽ.tɐ",
+          "soundEn": "noo-VEHⁿ-tuh",
+          "soundRu": "ну-вэ́ⁿ-та"
+        }
+      }
+    }
+  },
+  "and": {
+    "text": "e",
+    "ru": "и",
+    "en": "+",
+    "sounds": {
+      "br": {
+        "ipa": "i",
+        "soundEn": "ee",
+        "soundRu": "и"
+      },
+      "pt": {
+        "ipa": "i",
+        "soundEn": "ee",
+        "soundRu": "и"
+      }
+    }
+  },
+  "hundred": {
+    "text": "cem",
+    "ru": "сто",
+    "sounds": {
+      "br": {
+        "ipa": "ˈsẽj̃",
+        "soundEn": "sayⁿ",
+        "soundRu": "сэⁿй"
+      },
+      "pt": {
+        "ipa": "ˈsɐ̃j̃",
+        "soundEn": "saiⁿ",
+        "soundRu": "саⁿй"
+      }
+    }
+  },
+  "hundreds": {
+    "100": {
+      "text": "cento",
+      "ru": "сто (в 101–199)",
+      "sounds": {
+        "br": {
+          "ipa": "ˈsẽ.tu",
+          "soundEn": "SEHⁿ-too",
+          "soundRu": "сэ́ⁿ-ту"
+        },
+        "pt": {
+          "ipa": "ˈsẽ.tu",
+          "soundEn": "SEHⁿ-too",
+          "soundRu": "сэ́ⁿ-ту"
+        }
+      }
+    },
+    "200": {
+      "text": "duzentos",
+      "ru": "двести",
+      "sounds": {
+        "br": {
+          "ipa": "du.ˈzẽ.tus",
+          "soundEn": "doo-ZEHⁿ-toos",
+          "soundRu": "ду-зэ́ⁿ-тус"
+        },
+        "pt": {
+          "ipa": "du.ˈzẽ.tuʃ",
+          "soundEn": "doo-ZEHⁿ-toosh",
+          "soundRu": "ду-зэ́ⁿ-туш"
+        }
+      }
+    },
+    "300": {
+      "text": "trezentos",
+      "ru": "триста",
+      "sounds": {
+        "br": {
+          "ipa": "tɾe.ˈzẽ.tus",
+          "soundEn": "treh-ZEHⁿ-toos",
+          "soundRu": "трэ-зэ́ⁿ-тус"
+        },
+        "pt": {
+          "ipa": "tɾɨ.ˈzẽ.tuʃ",
+          "soundEn": "truh-ZEHⁿ-toosh",
+          "soundRu": "тры-зэ́ⁿ-туш"
+        }
+      }
+    },
+    "400": {
+      "text": "quatrocentos",
+      "ru": "четыреста",
+      "sounds": {
+        "br": {
+          "ipa": "kwa.tɾu.ˈsẽ.tus",
+          "soundEn": "kwah-troo-SEHⁿ-toos",
+          "soundRu": "куа-тру-сэ́ⁿ-тус"
+        },
+        "pt": {
+          "ipa": "kwa.tɾu.ˈsẽ.tuʃ",
+          "soundEn": "kwah-troo-SEHⁿ-toosh",
+          "soundRu": "куа-тру-сэ́ⁿ-туш"
+        }
+      }
+    },
+    "500": {
+      "text": "quinhentos",
+      "ru": "пятьсот",
+      "sounds": {
+        "br": {
+          "ipa": "ki.ˈɲẽ.tus",
+          "soundEn": "kee-NYEHⁿ-toos",
+          "soundRu": "ки-не́ⁿ-тус"
+        },
+        "pt": {
+          "ipa": "ki.ˈɲẽ.tuʃ",
+          "soundEn": "kee-NYEHⁿ-toosh",
+          "soundRu": "ки-не́ⁿ-туш"
+        }
+      }
+    },
+    "600": {
+      "text": "seiscentos",
+      "ru": "шестьсот",
+      "sounds": {
+        "br": {
+          "ipa": "sej.ˈsẽ.tus",
+          "soundEn": "say-SEHⁿ-toos",
+          "soundRu": "сэй-сэ́ⁿ-тус"
+        },
+        "pt": {
+          "ipa": "sɐjʃ.ˈsẽ.tuʃ",
+          "soundEn": "saish-SEHⁿ-toosh",
+          "soundRu": "сайш-сэ́ⁿ-туш"
+        }
+      }
+    },
+    "700": {
+      "text": "setecentos",
+      "ru": "семьсот",
+      "sounds": {
+        "br": {
+          "ipa": "sɛ.t͡ʃi.ˈsẽ.tus",
+          "soundEn": "seh-chee-SEHⁿ-toos",
+          "soundRu": "сэ-чи-сэ́ⁿ-тус"
+        },
+        "pt": {
+          "ipa": "sɛ.tɨ.ˈsẽ.tuʃ",
+          "soundEn": "seh-tuh-SEHⁿ-toosh",
+          "soundRu": "сэ-ты-сэ́ⁿ-туш"
+        }
+      }
+    },
+    "800": {
+      "text": "oitocentos",
+      "ru": "восемьсот",
+      "sounds": {
+        "br": {
+          "ipa": "oj.tu.ˈsẽ.tus",
+          "soundEn": "oy-too-SEHⁿ-toos",
+          "soundRu": "ой-ту-сэ́ⁿ-тус"
+        },
+        "pt": {
+          "ipa": "oj.tu.ˈsẽ.tuʃ",
+          "soundEn": "oy-too-SEHⁿ-toosh",
+          "soundRu": "ой-ту-сэ́ⁿ-туш"
+        }
+      }
+    },
+    "900": {
+      "text": "novecentos",
+      "ru": "девятьсот",
+      "sounds": {
+        "br": {
+          "ipa": "nɔ.vi.ˈsẽ.tus",
+          "soundEn": "naw-vee-SEHⁿ-toos",
+          "soundRu": "но-ви-сэ́ⁿ-тус"
+        },
+        "pt": {
+          "ipa": "nɔ.vɨ.ˈsẽ.tuʃ",
+          "soundEn": "naw-vuh-SEHⁿ-toosh",
+          "soundRu": "но-вы-сэ́ⁿ-туш"
+        }
+      }
+    }
+  },
+  "thousand": {
+    "text": "mil",
+    "ru": "тысяча",
+    "sounds": {
+      "br": {
+        "ipa": "ˈmiw",
+        "soundEn": "meew",
+        "soundRu": "миу"
+      },
+      "pt": {
+        "ipa": "ˈmiɫ",
+        "soundEn": "meel",
+        "soundRu": "мил"
+      }
+    }
+  },
+  "money": {
+    "br": {
+      "sign": "R$ ",
+      "signBefore": true,
+      "decimal": ",",
+      "group": ".",
+      "major": {
+        "one": {
+          "text": "real",
+          "ru": "реал",
+          "en": "real",
+          "sounds": {
+            "br": {
+              "ipa": "he.ˈaw",
+              "soundEn": "heh-OW",
+              "soundRu": "хэ-а́у"
+            },
+            "pt": {
+              "ipa": "ʁi.ˈaɫ",
+              "soundEn": "ree-AHL",
+              "soundRu": "ри-а́л"
+            }
+          }
+        },
+        "many": {
+          "text": "reais",
+          "ru": "реалов",
+          "en": "reais",
+          "sounds": {
+            "br": {
+              "ipa": "he.ˈajs",
+              "soundEn": "heh-AIS",
+              "soundRu": "хэ-а́йс"
+            },
+            "pt": {
+              "ipa": "ʁi.ˈajʃ",
+              "soundEn": "ree-AISH",
+              "soundRu": "ри-а́йш"
+            }
+          }
+        }
+      },
+      "minor": {
+        "one": {
+          "text": "centavo",
+          "ru": "сентаво",
+          "en": "centavo",
+          "sounds": {
+            "br": {
+              "ipa": "sẽ.ˈta.vu",
+              "soundEn": "sehⁿ-TAH-voo",
+              "soundRu": "сэⁿ-та́-ву"
+            },
+            "pt": {
+              "ipa": "sẽ.ˈta.vu",
+              "soundEn": "sehⁿ-TAH-voo",
+              "soundRu": "сэⁿ-та́-ву"
+            }
+          }
+        },
+        "many": {
+          "text": "centavos",
+          "ru": "сентаво",
+          "en": "centavos",
+          "sounds": {
+            "br": {
+              "ipa": "sẽ.ˈta.vus",
+              "soundEn": "sehⁿ-TAH-voos",
+              "soundRu": "сэⁿ-та́-вус"
+            },
+            "pt": {
+              "ipa": "sẽ.ˈta.vuʃ",
+              "soundEn": "sehⁿ-TAH-voosh",
+              "soundRu": "сэⁿ-та́-вуш"
+            }
+          }
+        }
+      }
+    },
+    "pt": {
+      "sign": "€",
+      "decimal": ",",
+      "group": ".",
+      "major": {
+        "one": {
+          "text": "euro",
+          "ru": "евро",
+          "en": "euro",
+          "sounds": {
+            "br": {
+              "ipa": "ˈew.ɾu",
+              "soundEn": "EHW-roo",
+              "soundRu": "э́у-ру"
+            },
+            "pt": {
+              "ipa": "ˈew.ɾu",
+              "soundEn": "EHW-roo",
+              "soundRu": "э́у-ру"
+            }
+          }
+        },
+        "many": {
+          "text": "euros",
+          "ru": "евро",
+          "en": "euros",
+          "sounds": {
+            "br": {
+              "ipa": "ˈew.ɾus",
+              "soundEn": "EHW-roos",
+              "soundRu": "э́у-рус"
+            },
+            "pt": {
+              "ipa": "ˈew.ɾuʃ",
+              "soundEn": "EHW-roosh",
+              "soundRu": "э́у-руш"
+            }
+          }
+        }
+      },
+      "minor": {
+        "one": {
+          "text": "cêntimo",
+          "ru": "цент",
+          "en": "cent",
+          "sounds": {
+            "br": {
+              "ipa": "ˈsẽ.t͡ʃi.mu",
+              "soundEn": "SEHⁿ-chee-moo",
+              "soundRu": "сэ́ⁿ-чи-му"
+            },
+            "pt": {
+              "ipa": "ˈsẽ.ti.mu",
+              "soundEn": "SEHⁿ-tee-moo",
+              "soundRu": "сэ́ⁿ-ти-му"
+            }
+          }
+        },
+        "many": {
+          "text": "cêntimos",
+          "ru": "центов",
+          "en": "cents",
+          "sounds": {
+            "br": {
+              "ipa": "ˈsẽ.t͡ʃi.mus",
+              "soundEn": "SEHⁿ-chee-moos",
+              "soundRu": "сэ́ⁿ-чи-мус"
+            },
+            "pt": {
+              "ipa": "ˈsẽ.ti.muʃ",
+              "soundEn": "SEHⁿ-tee-moosh",
+              "soundRu": "сэ́ⁿ-ти-муш"
+            }
+          }
+        }
+      }
+    }
+  }
+}

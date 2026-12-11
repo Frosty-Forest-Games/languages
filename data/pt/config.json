@@ -1,0 +1,129 @@
+{
+  "code": "pt",
+  "name": "Portuguese",
+  "nativeName": "português",
+  "flag": "🇵🇹",
+  "motif": "ã",
+  "accent": {
+    "light": "#2f7d32",
+    "dark": "#8fd694"
+  },
+  "textScale": 1,
+  "cardKind": "standard",
+  "quiz": false,
+  "audioStandard": "br",
+  "audioVariants": [],
+  "readingSigns": {
+    "ⁿ": "Носовой гласный: гласная звучит «в нос», а «н» не произносится. «аⁿу» — это «ау», сказанное в нос: {{não|наⁿу|нет}}."
+  },
+  "sections": [
+    {
+      "id": "reading",
+      "name": "Reading",
+      "icon": "🗣",
+      "layout": "reading",
+      "categories": [
+        {
+          "id": "letters",
+          "name": "Letters and sounds",
+          "icon": "🔤"
+        },
+        {
+          "id": "stress",
+          "name": "Stress and accent marks",
+          "icon": "✒️"
+        },
+        {
+          "id": "variants",
+          "name": "Brazil and Portugal",
+          "icon": "🌍"
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "name": "Words",
+      "icon": "📖",
+      "layout": "standard",
+      "sharedCategories": "words",
+      "learnFirst": {
+        "title": "Learn first",
+        "subtitle": "Essential survival words",
+        "decks": [
+          {
+            "id": "politeness",
+            "name": "Politeness and basics",
+            "icon": "👋"
+          },
+          {
+            "id": "signs",
+            "name": "Signs",
+            "icon": "🪧"
+          },
+          {
+            "id": "directions",
+            "name": "Directions",
+            "icon": "🧭"
+          },
+          {
+            "id": "little-words",
+            "name": "Question words and little words",
+            "icon": "❓"
+          },
+          {
+            "id": "needs",
+            "name": "Essential verbs and needs",
+            "icon": "🙋"
+          }
+        ]
+      }
+    },
+    {
+      "id": "phrases",
+      "name": "Phrases",
+      "icon": "💬",
+      "layout": "standard",
+      "sharedCategories": "phrases",
+      "learnFirst": {
+        "title": "Learn first",
+        "subtitle": "Essential survival phrases",
+        "decks": []
+      }
+    }
+  ],
+  "voices": {
+    "default": {
+      "female": "pt-BR-FranciscaNeural",
+      "male": "pt-BR-AntonioNeural"
+    }
+  },
+  "variants": [
+    {
+      "code": "br",
+      "name": "Brazil",
+      "flag": "🇧🇷",
+      "regions": "Brazil",
+      "voices": {
+        "female": "pt-BR-FranciscaNeural",
+        "male": "pt-BR-AntonioNeural"
+      }
+    },
+    {
+      "code": "pt",
+      "name": "Portugal",
+      "flag": "🇵🇹",
+      "regions": "Portugal; Angola, Mozambique and the other African countries are close to it",
+      "voices": {
+        "female": "pt-PT-RaquelNeural",
+        "male": "pt-PT-DuarteNeural"
+      }
+    }
+  ],
+  "defaultVariants": {
+    "show": [
+      "br",
+      "pt"
+    ],
+    "main": "br"
+  }
+}

@@ -1,0 +1,917 @@
+[
+  {
+    "id": "a-que-horas",
+    "text": "A que horas?",
+    "en": "At what time?",
+    "ru": "Во сколько?",
+    "ipa": "/a ki ˈɔ.ɾɐs/",
+    "soundEn": "ah kee AW-ruhs",
+    "soundRu": "а ки о́-рас",
+    "breakdown": [
+      {
+        "text": "a",
+        "soundRu": "а",
+        "en": "at",
+        "ru": "в"
+      },
+      {
+        "text": "que",
+        "soundRu": "ки",
+        "en": "what",
+        "ru": "какие"
+      },
+      {
+        "text": "horas",
+        "soundRu": "о́-рас",
+        "en": "hours",
+        "ru": "часы"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ kɨ ˈɔ.ɾɐʃ/",
+        "soundEn": "uh kuh AW-ruhsh",
+        "soundRu": "а кы о́-раш",
+        "breakdown": [
+          {
+            "text": "a",
+            "soundRu": "а",
+            "en": "at",
+            "ru": "в"
+          },
+          {
+            "text": "que",
+            "soundRu": "кы",
+            "en": "what",
+            "ru": "какие"
+          },
+          {
+            "text": "horas",
+            "soundRu": "о́-раш",
+            "en": "hours",
+            "ru": "часы"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/a-que-horas.br.mp3",
+      "pt": "audio/pt/phrases/a-que-horas.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "que-dia-e-hoje",
+    "text": "Que dia é hoje?",
+    "en": "What’s the date today?",
+    "ru": "Какое сегодня число?",
+    "ipa": "/ki ˈd͡ʒi.ɐ ˈɛ ˈo.ʒi/",
+    "soundEn": "kee JEE-uh eh OH-zhee",
+    "soundRu": "ки джи́-а э о́-жи",
+    "breakdown": [
+      {
+        "text": "que",
+        "soundRu": "ки",
+        "en": "what",
+        "ru": "какие"
+      },
+      {
+        "text": "dia",
+        "soundRu": "джи́-а",
+        "en": "day",
+        "ru": "день"
+      },
+      {
+        "text": "é",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      },
+      {
+        "text": "hoje",
+        "soundRu": "о́-жи",
+        "en": "today",
+        "ru": "сегодня"
+      }
+    ],
+    "context": "И «какое число», и «какой день недели». Ответ: {{Hoje é dia cinco|о́-жи э джи́-а си́ⁿ-ку|сегодня пятое}}.",
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/kɨ ˈdi.ɐ ˈɛ ˈo.ʒɨ/",
+        "soundEn": "kuh DEE-uh eh ohzh",
+        "soundRu": "кы ди́-а э ож",
+        "breakdown": [
+          {
+            "text": "que",
+            "soundRu": "кы",
+            "en": "what",
+            "ru": "какие"
+          },
+          {
+            "text": "dia",
+            "soundRu": "ди́-а",
+            "en": "day",
+            "ru": "день"
+          },
+          {
+            "text": "é",
+            "soundRu": "э",
+            "en": "is",
+            "ru": "есть"
+          },
+          {
+            "text": "hoje",
+            "soundRu": "ож",
+            "en": "today",
+            "ru": "сегодня"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/que-dia-e-hoje.br.mp3",
+      "pt": "audio/pt/phrases/que-dia-e-hoje.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ate-que-horas-esta-aberto",
+    "text": "Até que horas está aberto?",
+    "en": "Until what time are you open?",
+    "ru": "До скольки вы работаете?",
+    "ipa": "/a.ˈtɛ ki ˈɔ.ɾɐs is.ˈta a.ˈbɛh.tu/",
+    "soundEn": "ah-TEH kee AW-ruhs ees-TAH ah-BEHH-too",
+    "soundRu": "а-тэ́ ки о́-рас ис-та́ а-бэ́х-ту",
+    "breakdown": [
+      {
+        "text": "até",
+        "soundRu": "а-тэ́",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "que",
+        "soundRu": "ки",
+        "en": "what",
+        "ru": "какие"
+      },
+      {
+        "text": "horas",
+        "soundRu": "о́-рас",
+        "en": "hours",
+        "ru": "часы"
+      },
+      {
+        "text": "está",
+        "soundRu": "ис-та́",
+        "en": "are (you)",
+        "ru": "поживаете"
+      },
+      {
+        "text": "aberto",
+        "soundRu": "а-бэ́х-ту",
+        "en": "open",
+        "ru": "открыто"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈtɛ kɨ ˈɔ.ɾɐʃ ɨʃ.ˈta ɐ.ˈbɛɾ.tu/",
+        "soundEn": "uh-TEH kuh AW-ruhsh uhsh-TAH uh-BEHR-too",
+        "soundRu": "а-тэ́ кы о́-раш ыш-та́ а-бэ́р-ту",
+        "breakdown": [
+          {
+            "text": "até",
+            "soundRu": "а-тэ́",
+            "en": "until",
+            "ru": "до"
+          },
+          {
+            "text": "que",
+            "soundRu": "кы",
+            "en": "what",
+            "ru": "какие"
+          },
+          {
+            "text": "horas",
+            "soundRu": "о́-раш",
+            "en": "hours",
+            "ru": "часы"
+          },
+          {
+            "text": "está",
+            "soundRu": "ыш-та́",
+            "en": "are (you)",
+            "ru": "поживаете"
+          },
+          {
+            "text": "aberto",
+            "soundRu": "а-бэ́р-ту",
+            "en": "open",
+            "ru": "открыто"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/ate-que-horas-esta-aberto.br.mp3",
+      "pt": "audio/pt/phrases/ate-que-horas-esta-aberto.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "daqui-a-cinco-minutos",
+    "text": "Daqui a cinco minutos.",
+    "en": "In five minutes.",
+    "ru": "Через пять минут.",
+    "ipa": "/da.ˈki a ˈsĩ.ku mi.ˈnu.tus/",
+    "soundEn": "dah-KEE ah SEEⁿ-koo mee-NOO-toos",
+    "soundRu": "да-ки́ а си́ⁿ-ку ми-ну́-тус",
+    "breakdown": [
+      {
+        "text": "daqui a",
+        "soundRu": "да-ки́ а",
+        "en": "from now, in",
+        "ru": "через"
+      },
+      {
+        "text": "cinco",
+        "soundRu": "си́ⁿ-ку",
+        "en": "five",
+        "ru": "пять"
+      },
+      {
+        "text": "minutos",
+        "soundRu": "ми-ну́-тус",
+        "en": "minutes",
+        "ru": "минут"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/dɐ.ˈki ɐ ˈsĩ.ku mi.ˈnu.tuʃ/",
+        "soundEn": "duh-KEE uh SEEⁿ-koo mee-NOO-toosh",
+        "soundRu": "да-ки́ а си́ⁿ-ку ми-ну́-туш",
+        "breakdown": [
+          {
+            "text": "daqui a",
+            "soundRu": "да-ки́ а",
+            "en": "from now, in",
+            "ru": "через"
+          },
+          {
+            "text": "cinco",
+            "soundRu": "си́ⁿ-ку",
+            "en": "five",
+            "ru": "пять"
+          },
+          {
+            "text": "minutos",
+            "soundRu": "ми-ну́-туш",
+            "en": "minutes",
+            "ru": "минут"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/daqui-a-cinco-minutos.br.mp3",
+      "pt": "audio/pt/phrases/daqui-a-cinco-minutos.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "estou-atrasado",
+    "text": "Estou atrasado.",
+    "en": "I’m late.",
+    "ru": "Я опаздываю.",
+    "ipa": "/is.ˈto a.tɾa.ˈza.du/",
+    "soundEn": "ees-TOH ah-trah-ZAH-doo",
+    "soundRu": "ис-то́ а-тра-за́-ду",
+    "breakdown": [
+      {
+        "text": "estou",
+        "soundRu": "ис-то́",
+        "en": "I am",
+        "ru": "я (сейчас)"
+      },
+      {
+        "text": "atrasado",
+        "soundRu": "а-тра-за́-ду",
+        "en": "late",
+        "ru": "опаздывающий"
+      }
+    ],
+    "context": "Женщина скажет {{Estou atrasada|ис-то́ а-тра-за́-да|я опаздываю}}.",
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɨʃ.ˈto ɐ.tɾɐ.ˈza.du/",
+        "soundEn": "uhsh-TOH uh-truh-ZAH-doo",
+        "soundRu": "ыш-то́ а-тра-за́-ду",
+        "breakdown": [
+          {
+            "text": "estou",
+            "soundRu": "ыш-то́",
+            "en": "I am",
+            "ru": "я (сейчас)"
+          },
+          {
+            "text": "atrasado",
+            "soundRu": "а-тра-за́-ду",
+            "en": "late",
+            "ru": "опаздывающий"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/estou-atrasado.br.mp3",
+      "pt": "audio/pt/phrases/estou-atrasado.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nao-tenho-tempo",
+    "text": "Não tenho tempo.",
+    "en": "I don’t have time.",
+    "ru": "У меня нет времени.",
+    "ipa": "/ˈnɐ̃w̃ ˈtẽ.ɲu ˈtẽ.pu/",
+    "soundEn": "nowⁿ TEHⁿ-nyoo TEHⁿ-poo",
+    "soundRu": "наⁿу тэ́ⁿ-ню тэ́ⁿ-пу",
+    "breakdown": [
+      {
+        "text": "não",
+        "soundRu": "наⁿу",
+        "en": "not, no",
+        "ru": "не, нет"
+      },
+      {
+        "text": "tenho",
+        "soundRu": "тэ́ⁿ-ню",
+        "en": "I have",
+        "ru": "у меня есть"
+      },
+      {
+        "text": "tempo",
+        "soundRu": "тэ́ⁿ-пу",
+        "en": "time",
+        "ru": "время"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈnɐ̃w̃ ˈtɐ.ɲu ˈtẽ.pu/",
+        "soundEn": "nowⁿ TUH-nyoo TEHⁿ-poo",
+        "soundRu": "наⁿу та́-ню тэ́ⁿ-пу",
+        "breakdown": [
+          {
+            "text": "não",
+            "soundRu": "наⁿу",
+            "en": "not, no",
+            "ru": "не, нет"
+          },
+          {
+            "text": "tenho",
+            "soundRu": "та́-ню",
+            "en": "I have",
+            "ru": "у меня есть"
+          },
+          {
+            "text": "tempo",
+            "soundRu": "тэ́ⁿ-пу",
+            "en": "time",
+            "ru": "время"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/nao-tenho-tempo.br.mp3",
+      "pt": "audio/pt/phrases/nao-tenho-tempo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ate-amanha",
+    "text": "Até amanhã!",
+    "en": "See you tomorrow!",
+    "ru": "До завтра!",
+    "ipa": "/a.ˈtɛ a.ma.ˈɲɐ̃/",
+    "soundEn": "ah-TEH ah-mah-NYAHⁿ",
+    "soundRu": "а-тэ́ а-ма-ня́ⁿ",
+    "breakdown": [
+      {
+        "text": "até",
+        "soundRu": "а-тэ́",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "amanhã",
+        "soundRu": "а-ма-ня́ⁿ",
+        "en": "tomorrow",
+        "ru": "завтра"
+      }
+    ],
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈtɛ ɐ.mɐ.ˈɲɐ̃/",
+        "soundEn": "uh-TEH uh-muh-NYAHⁿ",
+        "soundRu": "а-тэ́ а-ма-ня́ⁿ"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/ate-amanha.br.mp3",
+      "pt": "audio/pt/phrases/ate-amanha.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sao-duas-e-meia",
+    "text": "São duas e meia.",
+    "en": "It’s half past two.",
+    "ru": "Половина третьего.",
+    "ipa": "/ˈsɐ̃w̃ ˈdu.ɐs i ˈmej.ɐ/",
+    "soundEn": "sowⁿ DOO-uhs ee MAY-uh",
+    "soundRu": "саⁿу ду́-ас и мэ́й-а",
+    "breakdown": [
+      {
+        "text": "são",
+        "soundRu": "саⁿу",
+        "en": "are",
+        "ru": "есть"
+      },
+      {
+        "text": "duas",
+        "soundRu": "ду́-ас",
+        "en": "two",
+        "ru": "две"
+      },
+      {
+        "text": "e",
+        "soundRu": "и",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "meia",
+        "soundRu": "мэ́й-а",
+        "en": "half",
+        "ru": "половина"
+      }
+    ],
+    "context": "Дословно «два и половина»: 2:30.",
+    "categories": [
+      "time"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈsɐ̃w̃ ˈdu.ɐʃ i ˈmɐj.ɐ/",
+        "soundEn": "sowⁿ DOO-uhsh ee MAI-uh",
+        "soundRu": "саⁿу ду́-аш и ма́й-а",
+        "breakdown": [
+          {
+            "text": "são",
+            "soundRu": "саⁿу",
+            "en": "are",
+            "ru": "есть"
+          },
+          {
+            "text": "duas",
+            "soundRu": "ду́-аш",
+            "en": "two",
+            "ru": "две"
+          },
+          {
+            "text": "e",
+            "soundRu": "и",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "meia",
+            "soundRu": "ма́й-а",
+            "en": "half",
+            "ru": "половина"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/sao-duas-e-meia.br.mp3",
+      "pt": "audio/pt/phrases/sao-duas-e-meia.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quanto-custa-a-passagem",
+    "text": "Quanto custa a passagem?",
+    "en": "How much is a ticket?",
+    "ru": "Сколько стоит билет?",
+    "ipa": "/ˈkwɐ̃.tu ˈkus.tɐ a pa.ˈsa.ʒẽj̃/",
+    "soundEn": "KWAHⁿ-too KOOS-tuh ah pah-SAH-zhayⁿ",
+    "soundRu": "куа́ⁿ-ту ку́с-та а па-са́-жэⁿй",
+    "breakdown": [
+      {
+        "text": "quanto",
+        "soundRu": "куа́ⁿ-ту",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "custa",
+        "soundRu": "ку́с-та",
+        "en": "costs",
+        "ru": "стоит"
+      },
+      {
+        "text": "a passagem",
+        "soundRu": "а па-са́-жэⁿй",
+        "en": "the ticket",
+        "ru": "билет"
+      }
+    ],
+    "categories": [
+      "numbers"
+    ],
+    "variants": {
+      "pt": {
+        "text": "Quanto custa o bilhete?",
+        "ipa": "/ˈkwɐ̃.tu ˈkuʃ.tɐ u bi.ˈʎe.tɨ/",
+        "soundEn": "KWAHⁿ-too KOOSH-tuh oo bee-LYEHT",
+        "soundRu": "куа́ⁿ-ту ку́ш-та у би-ле́т",
+        "breakdown": [
+          {
+            "text": "quanto",
+            "soundRu": "куа́ⁿ-ту",
+            "en": "how much",
+            "ru": "сколько"
+          },
+          {
+            "text": "custa",
+            "soundRu": "ку́ш-та",
+            "en": "costs",
+            "ru": "стоит"
+          },
+          {
+            "text": "o bilhete",
+            "soundRu": "у би-ле́т",
+            "en": "the ticket",
+            "ru": "билет"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/quanto-custa-a-passagem.br.mp3",
+      "pt": "audio/pt/phrases/quanto-custa-a-passagem.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "duas-passagens-por-favor",
+    "text": "Duas passagens, por favor.",
+    "en": "Two tickets, please.",
+    "ru": "Два билета, пожалуйста.",
+    "ipa": "/ˈdu.ɐs pa.ˈsa.ʒẽj̃s poh fa.ˈvoh/",
+    "soundEn": "DOO-uhs pah-SAH-zhayⁿs pohh fah-VOHH",
+    "soundRu": "ду́-ас па-са́-жэⁿйс пох фа-во́х",
+    "breakdown": [
+      {
+        "text": "duas",
+        "soundRu": "ду́-ас",
+        "en": "two",
+        "ru": "две"
+      },
+      {
+        "text": "passagens",
+        "soundRu": "па-са́-жэⁿйс",
+        "en": "tickets",
+        "ru": "билета"
+      },
+      {
+        "text": "por favor",
+        "soundRu": "пох фа-во́х",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "context": "Слово для билета в Бразилии женского рода, поэтому {{duas|ду́-ас|две}}. В Португалии билет мужского рода: {{Dois bilhetes|дойш би-ле́-тыш|два билета}}.",
+    "categories": [
+      "numbers"
+    ],
+    "variants": {
+      "pt": {
+        "text": "Dois bilhetes, por favor.",
+        "ipa": "/ˈdojʃ bi.ˈʎe.tɨʃ puɾ fɐ.ˈvoɾ/",
+        "soundEn": "doysh bee-LYEH-tuhsh poor fuh-VOHR",
+        "soundRu": "дойш би-ле́-тыш пур фа-во́р",
+        "breakdown": [
+          {
+            "text": "dois",
+            "soundRu": "дойш",
+            "en": "two",
+            "ru": "два"
+          },
+          {
+            "text": "bilhetes",
+            "soundRu": "би-ле́-тыш",
+            "en": "tickets",
+            "ru": "билета"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пур фа-во́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/duas-passagens-por-favor.br.mp3",
+      "pt": "audio/pt/phrases/duas-passagens-por-favor.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "uma-mesa-para-dois-por-favor",
+    "text": "Uma mesa para dois, por favor.",
+    "en": "A table for two, please.",
+    "ru": "Столик на двоих, пожалуйста.",
+    "ipa": "/ˈu.mɐ ˈme.zɐ ˈpa.ɾɐ ˈdojs poh fa.ˈvoh/",
+    "soundEn": "OO-muh MEH-zuh PAH-ruh doys pohh fah-VOHH",
+    "soundRu": "у́-ма мэ́-за па́-ра дойс пох фа-во́х",
+    "breakdown": [
+      {
+        "text": "uma",
+        "soundRu": "у́-ма",
+        "en": "a, one",
+        "ru": "одну"
+      },
+      {
+        "text": "mesa",
+        "soundRu": "мэ́-за",
+        "en": "table",
+        "ru": "столик"
+      },
+      {
+        "text": "para",
+        "soundRu": "па́-ра",
+        "en": "for",
+        "ru": "на"
+      },
+      {
+        "text": "dois",
+        "soundRu": "дойс",
+        "en": "two",
+        "ru": "два"
+      },
+      {
+        "text": "por favor",
+        "soundRu": "пох фа-во́х",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "numbers",
+      "restaurant"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈu.mɐ ˈme.zɐ ˈpɐ.ɾɐ ˈdojʃ puɾ fɐ.ˈvoɾ/",
+        "soundEn": "OO-muh MEH-zuh PUH-ruh doysh poor fuh-VOHR",
+        "soundRu": "у́-ма мэ́-за па́-ра дойш пур фа-во́р",
+        "breakdown": [
+          {
+            "text": "uma",
+            "soundRu": "у́-ма",
+            "en": "a, one",
+            "ru": "одну"
+          },
+          {
+            "text": "mesa",
+            "soundRu": "мэ́-за",
+            "en": "table",
+            "ru": "столик"
+          },
+          {
+            "text": "para",
+            "soundRu": "па́-ра",
+            "en": "for",
+            "ru": "на"
+          },
+          {
+            "text": "dois",
+            "soundRu": "дойш",
+            "en": "two",
+            "ru": "два"
+          },
+          {
+            "text": "por favor",
+            "soundRu": "пур фа-во́р",
+            "en": "please",
+            "ru": "пожалуйста"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/uma-mesa-para-dois-por-favor.br.mp3",
+      "pt": "audio/pt/phrases/uma-mesa-para-dois-por-favor.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quantos-anos-voce-tem",
+    "text": "Quantos anos você tem?",
+    "en": "How old are you?",
+    "ru": "Сколько вам лет?",
+    "ipa": "/ˈkwɐ̃.tus ˈɐ.nus vo.ˈse ˈtẽj̃/",
+    "soundEn": "KWAHⁿ-toos UH-noos voh-SEH tayⁿ",
+    "soundRu": "куа́ⁿ-тус а́-нус во-сэ́ тэⁿй",
+    "breakdown": [
+      {
+        "text": "quantos",
+        "soundRu": "куа́ⁿ-тус",
+        "en": "how many",
+        "ru": "сколько"
+      },
+      {
+        "text": "anos",
+        "soundRu": "а́-нус",
+        "en": "years",
+        "ru": "лет"
+      },
+      {
+        "text": "você",
+        "soundRu": "во-сэ́",
+        "en": "you",
+        "ru": "вы"
+      },
+      {
+        "text": "tem",
+        "soundRu": "тэⁿй",
+        "en": "have",
+        "ru": "имеете"
+      }
+    ],
+    "context": "Дословно «сколько лет вы имеете?».",
+    "categories": [
+      "numbers"
+    ],
+    "variants": {
+      "pt": {
+        "text": "Quantos anos tem?",
+        "ipa": "/ˈkwɐ̃.tuʃ ˈɐ.nuʃ ˈtɐ̃j̃/",
+        "soundEn": "KWAHⁿ-toosh UH-noosh taiⁿ",
+        "soundRu": "куа́ⁿ-туш а́-нуш таⁿй",
+        "breakdown": [
+          {
+            "text": "quantos",
+            "soundRu": "куа́ⁿ-туш",
+            "en": "how many",
+            "ru": "сколько"
+          },
+          {
+            "text": "anos",
+            "soundRu": "а́-нуш",
+            "en": "years",
+            "ru": "лет"
+          },
+          {
+            "text": "tem",
+            "soundRu": "таⁿй",
+            "en": "have",
+            "ru": "имеете"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/quantos-anos-voce-tem.br.mp3",
+      "pt": "audio/pt/phrases/quantos-anos-voce-tem.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tenho-trinta-anos",
+    "text": "Tenho trinta anos.",
+    "en": "I’m thirty.",
+    "ru": "Мне тридцать лет.",
+    "ipa": "/ˈtẽ.ɲu ˈtɾĩ.tɐ ˈɐ.nus/",
+    "soundEn": "TEHⁿ-nyoo TREEⁿ-tuh UH-noos",
+    "soundRu": "тэ́ⁿ-ню три́ⁿ-та а́-нус",
+    "breakdown": [
+      {
+        "text": "tenho",
+        "soundRu": "тэ́ⁿ-ню",
+        "en": "I have",
+        "ru": "у меня есть"
+      },
+      {
+        "text": "trinta",
+        "soundRu": "три́ⁿ-та",
+        "en": "thirty",
+        "ru": "тридцать"
+      },
+      {
+        "text": "anos",
+        "soundRu": "а́-нус",
+        "en": "years",
+        "ru": "лет"
+      }
+    ],
+    "context": "Дословно «имею тридцать лет».",
+    "categories": [
+      "numbers"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈtɐ.ɲu ˈtɾĩ.tɐ ˈɐ.nuʃ/",
+        "soundEn": "TUH-nyoo TREEⁿ-tuh UH-noosh",
+        "soundRu": "та́-ню три́ⁿ-та а́-нуш",
+        "breakdown": [
+          {
+            "text": "tenho",
+            "soundRu": "та́-ню",
+            "en": "I have",
+            "ru": "у меня есть"
+          },
+          {
+            "text": "trinta",
+            "soundRu": "три́ⁿ-та",
+            "en": "thirty",
+            "ru": "тридцать"
+          },
+          {
+            "text": "anos",
+            "soundRu": "а́-нуш",
+            "en": "years",
+            "ru": "лет"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/phrases/tenho-trinta-anos.br.mp3",
+      "pt": "audio/pt/phrases/tenho-trinta-anos.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quanto-e",
+    "text": "Quanto é?",
+    "en": "How much is it (in total)?",
+    "ru": "Сколько с меня?",
+    "ipa": "/ˈkwɐ̃.tu ˈɛ/",
+    "soundEn": "KWAHⁿ-too eh",
+    "soundRu": "куа́ⁿ-ту э",
+    "breakdown": [
+      {
+        "text": "quanto",
+        "soundRu": "куа́ⁿ-ту",
+        "en": "how much",
+        "ru": "сколько"
+      },
+      {
+        "text": "é",
+        "soundRu": "э",
+        "en": "is",
+        "ru": "есть"
+      }
+    ],
+    "context": "На кассе, чтобы узнать общую сумму.",
+    "categories": [
+      "numbers",
+      "shopping"
+    ],
+    "audio": {
+      "br": "audio/pt/phrases/quanto-e.br.mp3",
+      "pt": "audio/pt/phrases/quanto-e.pt.mp3"
+    },
+    "verified": false
+  }
+]

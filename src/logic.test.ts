@@ -16,6 +16,7 @@ import noNumberParts from '../data/no/number-parts.json';
 import daNumberParts from '../data/da/number-parts.json';
 import trNumberParts from '../data/tr/number-parts.json';
 import deNumberParts from '../data/de/number-parts.json';
+import ptNumberParts from '../data/pt/number-parts.json';
 import { makeQuestion, makeRound, quizOn, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
@@ -500,6 +501,36 @@ describe('German numbers', () => {
     expect(buildPrice(0, 50, parts).text).toBe('fünfzig Cent');
     const prices = practiceCards(parts, 'de', 3).filter((c) => c.id.startsWith('practice-price'));
     for (const c of prices) expect(c.en).toMatch(/^\d+,\d\d €$/);
+  });
+});
+
+describe('Portuguese numbers', () => {
+  const parts = ptNumberParts as unknown as NumberParts;
+  const n = (x: number, v = 'br') => buildNumber(x, parts).variants![v].text;
+
+  it('joins the parts with "e", and spells 14, 16, 17 and 19 the Portugal way there', () => {
+    expect(n(21)).toBe('vinte e um');
+    expect(n(100)).toBe('cem');
+    expect(n(103)).toBe('cento e três');
+    expect(n(1000)).toBe('mil');
+    expect(n(1500)).toBe('mil e quinhentos');
+    expect(n(1230)).toBe('mil duzentos e trinta');
+    expect(n(2025)).toBe('dois mil e vinte e cinco');
+    expect(n(16)).toBe('dezesseis');
+    expect(n(16, 'pt')).toBe('dezasseis');
+    expect(n(14, 'pt')).toBe('catorze');
+    expect(n(17_019, 'pt')).toBe('dezassete mil e dezanove');
+    expect(buildNumber(16, parts).variants!.pt.breakdown[0].text).toBe('dezasseis');
+  });
+
+  it('says prices in reais in Brazil and euros in Portugal', () => {
+    const p = buildPrice(2, 50, parts).variants!;
+    expect(p.br.text).toBe('dois reais e cinquenta centavos');
+    expect(p.br.label).toBe('R$ 2,50');
+    expect(p.pt.text).toBe('dois euros e cinquenta cêntimos');
+    expect(p.pt.label).toBe('2,50 €');
+    expect(buildPrice(1, 0, parts).variants!.br.text).toBe('um real');
+    expect(buildPrice(0, 1, parts).variants!.pt.text).toBe('um cêntimo');
   });
 });
 

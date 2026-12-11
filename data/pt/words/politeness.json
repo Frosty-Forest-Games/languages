@@ -1,0 +1,931 @@
+[
+  {
+    "id": "ola",
+    "text": "olá",
+    "en": "Hello",
+    "ru": "Здравствуйте / Привет",
+    "ipa": "/o.ˈla/",
+    "soundEn": "oh-LAH",
+    "soundRu": "о-ла́",
+    "context": "Подходит всегда и везде. В Бразилии с друзьями — {{oi|ой|привет}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 1
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɔ.ˈla/",
+        "soundEn": "aw-LAH",
+        "soundRu": "о-ла́"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ola.br.mp3",
+      "pt": "audio/pt/words/ola.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "oi",
+    "text": "oi",
+    "en": "Hi",
+    "ru": "Привет",
+    "ipa": "/ˈoj/",
+    "soundEn": "oy",
+    "soundRu": "ой",
+    "context": "Самое частое приветствие в Бразилии. В Португалии тоже говорят, но реже, чем {{olá|о-ла́|привет}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 2
+    },
+    "audio": {
+      "br": "audio/pt/words/oi.br.mp3",
+      "pt": "audio/pt/words/oi.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bom-dia",
+    "text": "bom dia",
+    "en": "Good morning",
+    "ru": "Доброе утро",
+    "ipa": "/bõ ˈd͡ʒi.ɐ/",
+    "soundEn": "bohⁿ JEE-uh",
+    "soundRu": "боⁿ джи́-а",
+    "breakdown": [
+      {
+        "text": "bom",
+        "soundRu": "боⁿ",
+        "en": "good",
+        "ru": "добрый"
+      },
+      {
+        "text": "dia",
+        "soundRu": "джи́-а",
+        "en": "day",
+        "ru": "день"
+      }
+    ],
+    "context": "До обеда. Дословно «добрый день»: {{o dia|у джи́-а|день}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 3
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/bõ ˈdi.ɐ/",
+        "soundEn": "bohⁿ DEE-uh",
+        "soundRu": "боⁿ ди́-а",
+        "breakdown": [
+          {
+            "text": "bom",
+            "soundRu": "боⁿ",
+            "en": "good",
+            "ru": "добрый"
+          },
+          {
+            "text": "dia",
+            "soundRu": "ди́-а",
+            "en": "day",
+            "ru": "день"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/bom-dia.br.mp3",
+      "pt": "audio/pt/words/bom-dia.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "boa-tarde",
+    "text": "boa tarde",
+    "en": "Good afternoon",
+    "ru": "Добрый день",
+    "ipa": "/ˈbo.ɐ ˈtah.d͡ʒi/",
+    "soundEn": "BOH-uh TAHH-jee",
+    "soundRu": "бо́-а та́х-джи",
+    "breakdown": [
+      {
+        "text": "boa",
+        "soundRu": "бо́-а",
+        "en": "good",
+        "ru": "добрая"
+      },
+      {
+        "text": "tarde",
+        "soundRu": "та́х-джи",
+        "en": "afternoon",
+        "ru": "время после полудня"
+      }
+    ],
+    "context": "После обеда и до темноты.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 4
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈbo.ɐ ˈtaɾ.dɨ/",
+        "soundEn": "BOH-uh tahrd",
+        "soundRu": "бо́-а тард",
+        "breakdown": [
+          {
+            "text": "boa",
+            "soundRu": "бо́-а",
+            "en": "good",
+            "ru": "добрая"
+          },
+          {
+            "text": "tarde",
+            "soundRu": "тард",
+            "en": "afternoon",
+            "ru": "время после полудня"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/boa-tarde.br.mp3",
+      "pt": "audio/pt/words/boa-tarde.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "boa-noite",
+    "text": "boa noite",
+    "en": "Good evening / Good night",
+    "ru": "Добрый вечер / Спокойной ночи",
+    "ipa": "/ˈbo.ɐ ˈnoj.t͡ʃi/",
+    "soundEn": "BOH-uh NOY-chee",
+    "soundRu": "бо́-а но́й-чи",
+    "breakdown": [
+      {
+        "text": "boa",
+        "soundRu": "бо́-а",
+        "en": "good",
+        "ru": "добрая"
+      },
+      {
+        "text": "noite",
+        "soundRu": "но́й-чи",
+        "en": "night",
+        "ru": "ночь"
+      }
+    ],
+    "context": "И при встрече вечером, и на прощание.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 5
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈbo.ɐ ˈnoj.tɨ/",
+        "soundEn": "BOH-uh noyt",
+        "soundRu": "бо́-а нойт",
+        "breakdown": [
+          {
+            "text": "boa",
+            "soundRu": "бо́-а",
+            "en": "good",
+            "ru": "добрая"
+          },
+          {
+            "text": "noite",
+            "soundRu": "нойт",
+            "en": "night",
+            "ru": "ночь"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/boa-noite.br.mp3",
+      "pt": "audio/pt/words/boa-noite.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tchau",
+    "text": "tchau",
+    "en": "Bye",
+    "ru": "Пока",
+    "ipa": "/ˈt͡ʃaw/",
+    "soundEn": "chow",
+    "soundRu": "чау",
+    "context": "От итальянского «чао». Обычное «пока» в обеих странах.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 6
+    },
+    "audio": {
+      "br": "audio/pt/words/tchau.br.mp3",
+      "pt": "audio/pt/words/tchau.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ate-logo",
+    "text": "até logo",
+    "en": "See you later",
+    "ru": "До встречи",
+    "ipa": "/a.ˈtɛ ˈlɔ.ɡu/",
+    "soundEn": "ah-TEH LAW-goo",
+    "soundRu": "а-тэ́ ло́-гу",
+    "breakdown": [
+      {
+        "text": "até",
+        "soundRu": "а-тэ́",
+        "en": "until",
+        "ru": "до"
+      },
+      {
+        "text": "logo",
+        "soundRu": "ло́-гу",
+        "en": "soon",
+        "ru": "скоро"
+      }
+    ],
+    "context": "Завтра — {{até amanhã|а-тэ́ а-ма-ня́ⁿ|до завтра}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 7
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈtɛ ˈlɔ.ɡu/",
+        "soundEn": "uh-TEH LAW-goo",
+        "soundRu": "а-тэ́ ло́-гу"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ate-logo.br.mp3",
+      "pt": "audio/pt/words/ate-logo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "adeus",
+    "text": "adeus",
+    "en": "Goodbye (farewell)",
+    "ru": "Прощайте / До свидания",
+    "ipa": "/a.ˈdews/",
+    "soundEn": "ah-DEHWS",
+    "soundRu": "а-дэ́ус",
+    "context": "В Бразилии звучит как «прощай навсегда». В Португалии это обычное вежливое «до свидания».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 8
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈdewʃ/",
+        "soundEn": "uh-DEHWSH",
+        "soundRu": "а-дэ́уш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/adeus.br.mp3",
+      "pt": "audio/pt/words/adeus.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sim",
+    "text": "sim",
+    "en": "Yes",
+    "ru": "Да",
+    "ipa": "/ˈsĩ/",
+    "soundEn": "seeⁿ",
+    "soundRu": "сиⁿ",
+    "context": "Часто отвечают не «да», а глаголом из вопроса: {{Fala inglês?|фа́-ла иⁿ-глэ́йс|говорите по-английски?}} — {{Falo.|фа́-лу|говорю}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 9
+    },
+    "audio": {
+      "br": "audio/pt/words/sim.br.mp3",
+      "pt": "audio/pt/words/sim.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nao",
+    "text": "não",
+    "en": "No",
+    "ru": "Нет",
+    "ipa": "/ˈnɐ̃w̃/",
+    "soundEn": "nowⁿ",
+    "soundRu": "наⁿу",
+    "context": "Звучит в нос, «наⁿу». Ставится перед глаголом: {{não sei|наⁿу сэй|не знаю}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 10
+    },
+    "audio": {
+      "br": "audio/pt/words/nao.br.mp3",
+      "pt": "audio/pt/words/nao.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ta-bom",
+    "text": "tá bom",
+    "en": "OK",
+    "ru": "Хорошо / Ладно",
+    "ipa": "/ˈta ˈbõ/",
+    "soundEn": "tah bohⁿ",
+    "soundRu": "та боⁿ",
+    "breakdown": [
+      {
+        "text": "tá",
+        "soundRu": "та",
+        "en": "is (short for está)",
+        "ru": "есть (короткая форма)"
+      },
+      {
+        "text": "bom",
+        "soundRu": "боⁿ",
+        "en": "good",
+        "ru": "хорошо"
+      }
+    ],
+    "context": "В Бразилии — {{tá bom|та боⁿ|ладно}} или просто {{tá|та|ок}}. В Португалии — {{está bem|ыш-та́ баⁿй|ладно}} или {{pronto|про́ⁿ-ту|всё, готово}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 11
+    },
+    "variants": {
+      "pt": {
+        "text": "está bem",
+        "ipa": "/ɨʃ.ˈta ˈbɐ̃j̃/",
+        "soundEn": "uhsh-TAH baiⁿ",
+        "soundRu": "ыш-та́ баⁿй",
+        "breakdown": [
+          {
+            "text": "está",
+            "soundRu": "ыш-та́",
+            "en": "is",
+            "ru": "есть"
+          },
+          {
+            "text": "bem",
+            "soundRu": "баⁿй",
+            "en": "well",
+            "ru": "хорошо"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ta-bom.br.mp3",
+      "pt": "audio/pt/words/ta-bom.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "obrigado",
+    "text": "obrigado",
+    "en": "Thank you (said by a man)",
+    "ru": "Спасибо (говорит мужчина)",
+    "ipa": "/o.bɾi.ˈɡa.du/",
+    "soundEn": "oh-bree-GAH-doo",
+    "soundRu": "о-бри-га́-ду",
+    "context": "Окончание зависит от того, кто благодарит: мужчина говорит {{obrigado|о-бри-га́-ду|спасибо}}, женщина — {{obrigada|о-бри-га́-да|спасибо}}. Дословно «обязан». Большое спасибо — {{muito obrigado|му́ⁿй-ту о-бри-га́-ду|большое спасибо}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 12
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɔ.bɾi.ˈɡa.du/",
+        "soundEn": "aw-bree-GAH-doo",
+        "soundRu": "о-бри-га́-ду"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/obrigado.br.mp3",
+      "pt": "audio/pt/words/obrigado.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "obrigada",
+    "text": "obrigada",
+    "en": "Thank you (said by a woman)",
+    "ru": "Спасибо (говорит женщина)",
+    "ipa": "/o.bɾi.ˈɡa.dɐ/",
+    "soundEn": "oh-bree-GAH-duh",
+    "soundRu": "о-бри-га́-да",
+    "context": "Так благодарит женщина, неважно кого.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 13
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɔ.bɾi.ˈɡa.dɐ/",
+        "soundEn": "aw-bree-GAH-duh",
+        "soundRu": "о-бри-га́-да"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/obrigada.br.mp3",
+      "pt": "audio/pt/words/obrigada.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "por-favor",
+    "text": "por favor",
+    "en": "Please",
+    "ru": "Пожалуйста",
+    "ipa": "/poh fa.ˈvoh/",
+    "soundEn": "pohh fah-VOHH",
+    "soundRu": "пох фа-во́х",
+    "breakdown": [
+      {
+        "text": "por",
+        "soundRu": "пох",
+        "en": "for",
+        "ru": "за"
+      },
+      {
+        "text": "favor",
+        "soundRu": "фа-во́х",
+        "en": "favour",
+        "ru": "одолжение"
+      }
+    ],
+    "context": "Только «пожалуйста» в просьбе. В ответ на «спасибо» говорят {{de nada|джи на́-да|не за что}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 14
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/puɾ fɐ.ˈvoɾ/",
+        "soundEn": "poor fuh-VOHR",
+        "soundRu": "пур фа-во́р",
+        "breakdown": [
+          {
+            "text": "por",
+            "soundRu": "пур",
+            "en": "for",
+            "ru": "за"
+          },
+          {
+            "text": "favor",
+            "soundRu": "фа-во́р",
+            "en": "favour",
+            "ru": "одолжение"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/por-favor.br.mp3",
+      "pt": "audio/pt/words/por-favor.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "de-nada",
+    "text": "de nada",
+    "en": "You’re welcome",
+    "ru": "Не за что",
+    "ipa": "/d͡ʒi ˈna.dɐ/",
+    "soundEn": "jee NAH-duh",
+    "soundRu": "джи на́-да",
+    "breakdown": [
+      {
+        "text": "de",
+        "soundRu": "джи",
+        "en": "of",
+        "ru": "из"
+      },
+      {
+        "text": "nada",
+        "soundRu": "на́-да",
+        "en": "nothing",
+        "ru": "ничего"
+      }
+    ],
+    "context": "Ответ на «спасибо». Дословно «из ничего».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 15
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/dɨ ˈna.dɐ/",
+        "soundEn": "duh NAH-duh",
+        "soundRu": "ды на́-да",
+        "breakdown": [
+          {
+            "text": "de",
+            "soundRu": "ды",
+            "en": "of",
+            "ru": "из"
+          },
+          {
+            "text": "nada",
+            "soundRu": "на́-да",
+            "en": "nothing",
+            "ru": "ничего"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/de-nada.br.mp3",
+      "pt": "audio/pt/words/de-nada.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "com-licenca",
+    "text": "com licença",
+    "en": "Excuse me (to get past)",
+    "ru": "Разрешите (пройти)",
+    "ipa": "/kõ li.ˈsẽ.sɐ/",
+    "soundEn": "kohⁿ lee-SEHⁿ-suh",
+    "soundRu": "коⁿ ли-сэ́ⁿ-са",
+    "breakdown": [
+      {
+        "text": "com",
+        "soundRu": "коⁿ",
+        "en": "with",
+        "ru": "с"
+      },
+      {
+        "text": "licença",
+        "soundRu": "ли-сэ́ⁿ-са",
+        "en": "permission",
+        "ru": "разрешение"
+      }
+    ],
+    "context": "Чтобы пройти мимо, войти или выйти из-за стола. Дословно «с разрешения».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 16
+    },
+    "audio": {
+      "br": "audio/pt/words/com-licenca.br.mp3",
+      "pt": "audio/pt/words/com-licenca.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "desculpe",
+    "text": "desculpe",
+    "en": "Sorry / Excuse me",
+    "ru": "Извините",
+    "ipa": "/d͡ʒis.ˈkuw.pi/",
+    "soundEn": "jees-KOO-pee",
+    "soundRu": "джис-ку́-пи",
+    "context": "Извиниться или обратиться к незнакомому. На «ты» — {{desculpa|джис-ку́-па|извини}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 17
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/dɨʃ.ˈkuɫ.pɨ/",
+        "soundEn": "duhsh-KOOLP",
+        "soundRu": "дыш-ку́лп"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/desculpe.br.mp3",
+      "pt": "audio/pt/words/desculpe.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "perdao",
+    "text": "perdão",
+    "en": "Pardon / I’m sorry",
+    "ru": "Простите",
+    "ipa": "/peh.ˈdɐ̃w̃/",
+    "soundEn": "pehh-DOWⁿ",
+    "soundRu": "пэх-да́ⁿу",
+    "context": "Сильнее, чем {{desculpe|джис-ку́-пи|извините}}. Так же переспрашивают: {{Perdão?|пэх-да́ⁿу|простите, что?}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 18
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/pɨɾ.ˈdɐ̃w̃/",
+        "soundEn": "puhr-DOWⁿ",
+        "soundRu": "пыр-да́ⁿу"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/perdao.br.mp3",
+      "pt": "audio/pt/words/perdao.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tudo-bem",
+    "text": "tudo bem?",
+    "en": "How are you? / All good?",
+    "ru": "Как дела? / Всё хорошо?",
+    "ipa": "/ˈtu.du ˈbẽj̃/",
+    "soundEn": "TOO-doo bayⁿ",
+    "soundRu": "ту́-ду бэⁿй",
+    "breakdown": [
+      {
+        "text": "tudo",
+        "soundRu": "ту́-ду",
+        "en": "everything",
+        "ru": "всё"
+      },
+      {
+        "text": "bem",
+        "soundRu": "бэⁿй",
+        "en": "well",
+        "ru": "хорошо"
+      }
+    ],
+    "context": "И вопрос, и ответ: {{Tudo bem?|ту́-ду бэⁿй|как дела?}} — {{Tudo bem!|ту́-ду бэⁿй|всё хорошо!}}. В Бразилии звучит на каждом шагу.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 19
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈtu.du ˈbɐ̃j̃/",
+        "soundEn": "TOO-doo baiⁿ",
+        "soundRu": "ту́-ду баⁿй",
+        "breakdown": [
+          {
+            "text": "tudo",
+            "soundRu": "ту́-ду",
+            "en": "everything",
+            "ru": "всё"
+          },
+          {
+            "text": "bem",
+            "soundRu": "баⁿй",
+            "en": "well",
+            "ru": "хорошо"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/tudo-bem.br.mp3",
+      "pt": "audio/pt/words/tudo-bem.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bem-vindo",
+    "text": "bem-vindo",
+    "en": "Welcome",
+    "ru": "Добро пожаловать",
+    "ipa": "/bẽj̃.ˈvĩ.du/",
+    "soundEn": "bayⁿ-VEEⁿ-doo",
+    "soundRu": "бэⁿй-ви́ⁿ-ду",
+    "context": "Женщине — {{bem-vinda|бэⁿй-ви́ⁿ-да|добро пожаловать}}, нескольким людям — {{bem-vindos|бэⁿй-ви́ⁿ-дус|добро пожаловать}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 20
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/bɐ̃j̃.ˈvĩ.du/",
+        "soundEn": "baiⁿ-VEEⁿ-doo",
+        "soundRu": "баⁿй-ви́ⁿ-ду"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/bem-vindo.br.mp3",
+      "pt": "audio/pt/words/bem-vindo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "bom-apetite",
+    "text": "bom apetite",
+    "en": "Enjoy your meal",
+    "ru": "Приятного аппетита",
+    "ipa": "/bõ a.pe.ˈt͡ʃi.t͡ʃi/",
+    "soundEn": "bohⁿ ah-peh-CHEE-chee",
+    "soundRu": "боⁿ а-пэ-чи́-чи",
+    "breakdown": [
+      {
+        "text": "bom",
+        "soundRu": "боⁿ",
+        "en": "good",
+        "ru": "хороший"
+      },
+      {
+        "text": "apetite",
+        "soundRu": "а-пэ-чи́-чи",
+        "en": "appetite",
+        "ru": "аппетит"
+      }
+    ],
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 21
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/bõ ɐ.pɨ.ˈti.tɨ/",
+        "soundEn": "bohⁿ uh-puh-TEET",
+        "soundRu": "боⁿ а-пы-ти́т",
+        "breakdown": [
+          {
+            "text": "bom",
+            "soundRu": "боⁿ",
+            "en": "good",
+            "ru": "хороший"
+          },
+          {
+            "text": "apetite",
+            "soundRu": "а-пы-ти́т",
+            "en": "appetite",
+            "ru": "аппетит"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/bom-apetite.br.mp3",
+      "pt": "audio/pt/words/bom-apetite.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "saude",
+    "text": "saúde!",
+    "en": "Cheers! / Bless you!",
+    "ru": "Будем здоровы! / Будьте здоровы!",
+    "ipa": "/sa.ˈu.d͡ʒi/",
+    "soundEn": "sah-OO-jee",
+    "soundRu": "са-у́-джи",
+    "context": "Тост, и пожелание, когда кто-то чихнул. Дословно «здоровье».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 22
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/sɐ.ˈu.dɨ/",
+        "soundEn": "suh-OOD",
+        "soundRu": "са-у́д"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/saude.br.mp3",
+      "pt": "audio/pt/words/saude.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "voce",
+    "text": "você",
+    "en": "you",
+    "ru": "ты / вы",
+    "ipa": "/vo.ˈse/",
+    "soundEn": "voh-SEH",
+    "soundRu": "во-сэ́",
+    "context": "В Бразилии — обычное «ты» и «вы» для всех. В Португалии {{você|во-сэ́|вы}} звучит холодно: с друзьями говорят {{tu|ту|ты}}, с незнакомыми — {{o senhor|у сы-ньо́р|вы (мужчине)}}, {{a senhora|а сы-ньо́-ра|вы (женщине)}} или вовсе без местоимения.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 23
+    },
+    "audio": {
+      "br": "audio/pt/words/voce.br.mp3",
+      "pt": "audio/pt/words/voce.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tu",
+    "text": "tu",
+    "en": "you (informal)",
+    "ru": "ты",
+    "ipa": "/ˈtu/",
+    "soundEn": "too",
+    "soundRu": "ту",
+    "context": "В Португалии — с друзьями и семьёй. В Бразилии {{tu|ту|ты}} слышно на юге и на северо-востоке, но чаще говорят {{você|во-сэ́|ты}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 24
+    },
+    "audio": {
+      "br": "audio/pt/words/tu.br.mp3",
+      "pt": "audio/pt/words/tu.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "senhor",
+    "text": "o senhor",
+    "en": "you (polite, to a man) / sir",
+    "ru": "Вы (мужчине) / господин",
+    "gender": "m",
+    "ipa": "/u se.ˈɲoh/",
+    "soundEn": "oo seh-NYOHH",
+    "soundRu": "у сэ-ньо́х",
+    "context": "Вежливое «вы» пожилым и незнакомым. Женщине — {{a senhora|а сэ-ньо́-ра|вы (женщине)}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 25
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/u sɨ.ˈɲoɾ/",
+        "soundEn": "oo suh-NYOHR",
+        "soundRu": "у сы-ньо́р"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/senhor.br.mp3",
+      "pt": "audio/pt/words/senhor.pt.mp3"
+    },
+    "verified": false
+  }
+]

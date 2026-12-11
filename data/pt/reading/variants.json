@@ -1,0 +1,290 @@
+[
+  {
+    "id": "br-pt-sound",
+    "pattern": "🇧🇷 · 🇵🇹",
+    "title": "Brazil and Portugal: one language, two sounds",
+    "rule": "Пишут почти одинаково, а звучит по-разному. Бразильская речь певучая и открытая: все гласные слышны, {{ti|чи}} и {{di|джи}} — «чи», «джи». В Португалии безударные гласные «проглатывают», {{s|ш}} на конце слога — «ш», и речь звучит как поток согласных. Португальский Анголы, Мозамбика и других африканских стран по написанию и звучанию ближе к Португалии. На карточках есть оба варианта; основной выберите в настройках. Звук пока только бразильский.",
+    "examples": [
+      {
+        "text": "cidade",
+        "ipa": "/si.ˈda.d͡ʒi/",
+        "soundRu": "си-да́-джи",
+        "en": "city",
+        "ru": "город",
+        "variants": {
+          "pt": {
+            "ipa": "/si.ˈda.dɨ/",
+            "soundRu": "си-да́д"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/cidade.br.mp3",
+          "pt": "audio/pt/reading/cidade.pt.mp3"
+        }
+      },
+      {
+        "text": "tarde",
+        "ipa": "/ˈtah.d͡ʒi/",
+        "soundRu": "та́х-джи",
+        "en": "afternoon; late",
+        "ru": "день; поздно",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtaɾ.dɨ/",
+            "soundRu": "тард"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/tarde.br.mp3",
+          "pt": "audio/pt/reading/tarde.pt.mp3"
+        }
+      },
+      {
+        "text": "leite",
+        "ipa": "/ˈlej.t͡ʃi/",
+        "soundRu": "лэ́й-чи",
+        "en": "milk",
+        "ru": "молоко",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈlɐj.tɨ/",
+            "soundRu": "лайт"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/leite.br.mp3",
+          "pt": "audio/pt/reading/leite.pt.mp3"
+        }
+      },
+      {
+        "text": "mesmo",
+        "ipa": "/ˈmez.mu/",
+        "soundRu": "мэ́з-му",
+        "en": "same",
+        "ru": "тот же",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈmeʒ.mu/",
+            "soundRu": "мэ́ж-му"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/mesmo.br.mp3",
+          "pt": "audio/pt/reading/mesmo.pt.mp3"
+        }
+      },
+      {
+        "text": "três",
+        "ipa": "/ˈtɾejs/",
+        "soundRu": "трэйс",
+        "en": "three",
+        "ru": "три",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtɾeʃ/",
+            "soundRu": "трэш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/tres.br.mp3",
+          "pt": "audio/pt/reading/tres.pt.mp3"
+        }
+      },
+      {
+        "text": "Rio",
+        "ipa": "/ˈhi.u/",
+        "soundRu": "хи́-у",
+        "en": "Rio",
+        "ru": "Рио",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈʁi.u/",
+            "soundRu": "ри́-у"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/rio.br.mp3",
+          "pt": "audio/pt/reading/rio.pt.mp3"
+        }
+      },
+      {
+        "text": "carro",
+        "ipa": "/ˈka.hu/",
+        "soundRu": "ка́-ху",
+        "en": "car",
+        "ru": "машина",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈka.ʁu/",
+            "soundRu": "ка́-ру"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/carro.br.mp3",
+          "pt": "audio/pt/reading/carro.pt.mp3"
+        }
+      },
+      {
+        "text": "porta",
+        "ipa": "/ˈpɔh.tɐ/",
+        "soundRu": "по́х-та",
+        "en": "door",
+        "ru": "дверь",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈpɔɾ.tɐ/",
+            "soundRu": "по́р-та"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/porta.br.mp3",
+          "pt": "audio/pt/reading/porta.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false
+  },
+  {
+    "id": "pt-reduction",
+    "pattern": "e · o · a",
+    "title": "Portugal: the swallowed vowels",
+    "ipa": "/ɨ/ · /u/ · /ɐ/ (🇵🇹)",
+    "soundEn": "uh · oo · uh",
+    "soundRu": "ы · у · а",
+    "rule": "В Португалии безударные гласные сокращаются: {{e|ы}} звучит как короткое «ы» или пропадает совсем, {{o|у}} — «у», {{a|а}} — короткое неясное «а». Поэтому {{telefone|ты-лы-фо́н|телефон}} звучит как «тлфон». В Бразилии те же слова звучат полностью: {{telefone|тэ-лэ-фо́-ни|телефон}} — «тэ-лэ-фо́-ни».",
+    "examples": [
+      {
+        "text": "telefone",
+        "ipa": "/te.le.ˈfo.ni/",
+        "soundRu": "тэ-лэ-фо́-ни",
+        "en": "telephone",
+        "ru": "телефон",
+        "variants": {
+          "pt": {
+            "ipa": "/tɨ.lɨ.ˈfɔ.nɨ/",
+            "soundRu": "ты-лы-фо́н"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/telefone.br.mp3",
+          "pt": "audio/pt/reading/telefone.pt.mp3"
+        }
+      },
+      {
+        "text": "pequeno",
+        "ipa": "/pe.ˈke.nu/",
+        "soundRu": "пэ-кэ́-ну",
+        "en": "small",
+        "ru": "маленький",
+        "variants": {
+          "pt": {
+            "ipa": "/pɨ.ˈke.nu/",
+            "soundRu": "пы-кэ́-ну"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/pequeno.br.mp3",
+          "pt": "audio/pt/reading/pequeno.pt.mp3"
+        }
+      },
+      {
+        "text": "obrigado",
+        "ipa": "/o.bɾi.ˈɡa.du/",
+        "soundRu": "о-бри-га́-ду",
+        "en": "thank you",
+        "ru": "спасибо",
+        "variants": {
+          "pt": {
+            "ipa": "/ɔ.bɾi.ˈɡa.du/",
+            "soundRu": "о-бри-га́-ду"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/obrigado.br.mp3",
+          "pt": "audio/pt/reading/obrigado.pt.mp3"
+        }
+      },
+      {
+        "text": "despertador",
+        "ipa": "/des.peh.ta.ˈdoh/",
+        "soundRu": "дэс-пэх-та-до́х",
+        "en": "alarm clock",
+        "ru": "будильник",
+        "variants": {
+          "pt": {
+            "ipa": "/dɨʃ.pɨɾ.tɐ.ˈdoɾ/",
+            "soundRu": "дыш-пыр-та-до́р"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/despertador.br.mp3",
+          "pt": "audio/pt/reading/despertador.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false
+  },
+  {
+    "id": "br-pt-spelling",
+    "pattern": "ô / ó · fato / facto",
+    "title": "Spelling: where Brazil and Portugal differ",
+    "rule": "После реформы 1990 года написание почти одинаковое, но кое-где осталось разным. Где гласная звучит по-разному, отличается и значок: {{econômico|э-ко-но́-ми-ку|экономичный}} в Бразилии и {{económico|и-ку-но́-ми-ку|экономичный}} в Португалии. Где буква читается только в Португалии, она там и пишется: {{fato|фа́-ту|факт (Бразилия)}} — {{facto|фа́к-ту|факт (Португалия)}}. На карточках показано написание каждой страны.",
+    "examples": [
+      {
+        "text": "econômico",
+        "ipa": "/e.ko.ˈno.mi.ku/",
+        "soundRu": "э-ко-но́-ми-ку",
+        "en": "economical (Brazil)",
+        "ru": "экономичный (Бразилия)",
+        "audio": {
+          "br": "audio/pt/reading/economico-br.br.mp3",
+          "pt": "audio/pt/reading/economico-br.pt.mp3"
+        }
+      },
+      {
+        "text": "económico",
+        "ipa": "/i.ku.ˈnɔ.mi.ku/",
+        "soundRu": "и-ку-но́-ми-ку",
+        "en": "economical (Portugal)",
+        "ru": "экономичный (Португалия)",
+        "audio": {
+          "br": "audio/pt/reading/economico-pt.br.mp3",
+          "pt": "audio/pt/reading/economico-pt.pt.mp3"
+        }
+      },
+      {
+        "text": "bebê",
+        "ipa": "/be.ˈbe/",
+        "soundRu": "бэ-бэ́",
+        "en": "baby (Brazil)",
+        "ru": "малыш (Бразилия)",
+        "audio": {
+          "br": "audio/pt/reading/bebe-br.br.mp3",
+          "pt": "audio/pt/reading/bebe-br.pt.mp3"
+        }
+      },
+      {
+        "text": "bebé",
+        "ipa": "/bɛ.ˈbɛ/",
+        "soundRu": "бэ-бэ́",
+        "en": "baby (Portugal)",
+        "ru": "малыш (Португалия)",
+        "audio": {
+          "br": "audio/pt/reading/bebe-pt.br.mp3",
+          "pt": "audio/pt/reading/bebe-pt.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "variants"
+    ],
+    "verified": false,
+    "doubt": "Примеры с португальским написанием пока озвучены бразильским голосом."
+  }
+]

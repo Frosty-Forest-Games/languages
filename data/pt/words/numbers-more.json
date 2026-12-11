@@ -1,0 +1,668 @@
+[
+  {
+    "id": "uma",
+    "text": "uma",
+    "en": "one (feminine)",
+    "ru": "Одна",
+    "ipa": "/ˈu.mɐ/",
+    "soundEn": "OO-muh",
+    "soundRu": "у́-ма",
+    "context": "Перед словами женского рода: {{uma hora|у́-ма о́-ра|один час}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "audio": {
+      "br": "audio/pt/words/uma.br.mp3",
+      "pt": "audio/pt/words/uma.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "duas",
+    "text": "duas",
+    "en": "two (feminine)",
+    "ru": "Две",
+    "ipa": "/ˈdu.ɐs/",
+    "soundEn": "DOO-uhs",
+    "soundRu": "ду́-ас",
+    "context": "{{Duas cervejas, por favor|ду́-ас сэх-вэ́-жас пох фа-во́х|два пива, пожалуйста}}.",
+    "categories": [
+      "numbers-0-20"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈdu.ɐʃ/",
+        "soundEn": "DOO-uhsh",
+        "soundRu": "ду́-аш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/duas.br.mp3",
+      "pt": "audio/pt/words/duas.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "primeiro",
+    "text": "primeiro",
+    "en": "first",
+    "ru": "Первый",
+    "ipa": "/pɾi.ˈmej.ɾu/",
+    "soundEn": "pree-MAY-roo",
+    "soundRu": "при-мэ́й-ру",
+    "context": "Женский род — {{primeira|при-мэ́й-ра|первая}}. Пишут 1.º или 1º, женский — 1.ª: {{o primeiro andar|у при-мэ́й-ру аⁿ-да́х|второй этаж}} — уже второй этаж (первый — {{o térreo|у тэ́-хю|первый этаж}} в Бразилии, {{o rés do chão|у рэж ду шаⁿу|первый этаж}} в Португалии).",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/pɾi.ˈmɐj.ɾu/",
+        "soundEn": "pree-MAI-roo",
+        "soundRu": "при-ма́й-ру"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/primeiro.br.mp3",
+      "pt": "audio/pt/words/primeiro.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "segundo",
+    "text": "segundo",
+    "en": "second",
+    "ru": "Второй",
+    "ipa": "/se.ˈɡũ.du/",
+    "soundEn": "seh-GOOⁿ-doo",
+    "soundRu": "сэ-гу́ⁿ-ду",
+    "context": "Это ещё и «секунда»: {{um segundo|уⁿ сэ-гу́ⁿ-ду|секунду}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/sɨ.ˈɡũ.du/",
+        "soundEn": "suh-GOOⁿ-doo",
+        "soundRu": "сы-гу́ⁿ-ду"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/segundo.br.mp3",
+      "pt": "audio/pt/words/segundo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "terceiro",
+    "text": "terceiro",
+    "en": "third",
+    "ru": "Третий",
+    "ipa": "/teh.ˈsej.ɾu/",
+    "soundEn": "tehh-SAY-roo",
+    "soundRu": "тэх-сэ́й-ру",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/tɨɾ.ˈsɐj.ɾu/",
+        "soundEn": "tuhr-SAI-roo",
+        "soundRu": "тыр-са́й-ру"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/terceiro.br.mp3",
+      "pt": "audio/pt/words/terceiro.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quarto",
+    "text": "quarto",
+    "en": "fourth",
+    "ru": "Четвёртый",
+    "ipa": "/ˈkwah.tu/",
+    "soundEn": "KWAHH-too",
+    "soundRu": "куа́х-ту",
+    "context": "Это ещё и «комната»: {{o quarto|у куа́х-ту|комната, спальня}}. И «четверть»: {{um quarto de hora|уⁿ куа́х-ту джи о́-ра|четверть часа}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈkwaɾ.tu/",
+        "soundEn": "KWAHR-too",
+        "soundRu": "куа́р-ту"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/quarto.br.mp3",
+      "pt": "audio/pt/words/quarto.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quinto",
+    "text": "quinto",
+    "en": "fifth",
+    "ru": "Пятый",
+    "ipa": "/ˈkĩ.tu/",
+    "soundEn": "KEEⁿ-too",
+    "soundRu": "ки́ⁿ-ту",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "br": "audio/pt/words/quinto.br.mp3",
+      "pt": "audio/pt/words/quinto.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sexto",
+    "text": "sexto",
+    "en": "sixth",
+    "ru": "Шестой",
+    "ipa": "/ˈses.tu/",
+    "soundEn": "SEHS-too",
+    "soundRu": "сэ́с-ту",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈsɐjʃ.tu/",
+        "soundEn": "SAISH-too",
+        "soundRu": "са́йш-ту"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/sexto.br.mp3",
+      "pt": "audio/pt/words/sexto.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "setimo",
+    "text": "sétimo",
+    "en": "seventh",
+    "ru": "Седьмой",
+    "ipa": "/ˈsɛ.t͡ʃi.mu/",
+    "soundEn": "SEH-chee-moo",
+    "soundRu": "сэ́-чи-му",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈsɛ.ti.mu/",
+        "soundEn": "SEH-tee-moo",
+        "soundRu": "сэ́-ти-му"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/setimo.br.mp3",
+      "pt": "audio/pt/words/setimo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "oitavo",
+    "text": "oitavo",
+    "en": "eighth",
+    "ru": "Восьмой",
+    "ipa": "/oj.ˈta.vu/",
+    "soundEn": "oy-TAH-voo",
+    "soundRu": "ой-та́-ву",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "br": "audio/pt/words/oitavo.br.mp3",
+      "pt": "audio/pt/words/oitavo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nono",
+    "text": "nono",
+    "en": "ninth",
+    "ru": "Девятый",
+    "ipa": "/ˈno.nu/",
+    "soundEn": "NOH-noo",
+    "soundRu": "но́-ну",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "br": "audio/pt/words/nono.br.mp3",
+      "pt": "audio/pt/words/nono.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "decimo",
+    "text": "décimo",
+    "en": "tenth",
+    "ru": "Десятый",
+    "ipa": "/ˈdɛ.si.mu/",
+    "soundEn": "DEH-see-moo",
+    "soundRu": "дэ́-си-му",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "audio": {
+      "br": "audio/pt/words/decimo.br.mp3",
+      "pt": "audio/pt/words/decimo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ultimo",
+    "text": "último",
+    "en": "last",
+    "ru": "Последний",
+    "ipa": "/ˈuw.t͡ʃi.mu/",
+    "soundEn": "OO-chee-moo",
+    "soundRu": "у́-чи-му",
+    "context": "Последний раз — {{a última vez|а у́-чи-ма вэйс|последний раз}}.",
+    "categories": [
+      "numbers-ordinals"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈuɫ.ti.mu/",
+        "soundEn": "OOL-tee-moo",
+        "soundRu": "у́л-ти-му"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ultimo.br.mp3",
+      "pt": "audio/pt/words/ultimo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rule-e",
+    "title": "The little word \"e\" joins the parts",
+    "rule": "Части числа соединяются словом {{e|и}} («и»): двадцать «и» один, сто «и» три. После {{mil|миу|тысяча}} слово {{e|и}} ставят, только если дальше идёт число до ста или круглые сотни: {{mil e quinhentos|миу и ки-не́ⁿ-тус|полторы тысячи}}, но {{mil duzentos e trinta|миу ду-зэ́ⁿ-тус и три́ⁿ-та|тысяча двести тридцать}}.",
+    "examples": [
+      {
+        "text": "vinte e um",
+        "ipa": "/ˈvĩ.t͡ʃi i ˈũ/",
+        "soundRu": "ви́ⁿ-чи и уⁿ",
+        "en": "21",
+        "ru": "двадцать один",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈvĩ.tɨ i ˈũ/",
+            "soundRu": "виⁿт и уⁿ"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/vinte-e-um.br.mp3",
+          "pt": "audio/pt/words/vinte-e-um.pt.mp3"
+        }
+      },
+      {
+        "text": "cento e três",
+        "ipa": "/ˈsẽ.tu i ˈtɾejs/",
+        "soundRu": "сэ́ⁿ-ту и трэйс",
+        "en": "103",
+        "ru": "сто три",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈsẽ.tu i ˈtɾeʃ/",
+            "soundRu": "сэ́ⁿ-ту и трэш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/cento-e-tres.br.mp3",
+          "pt": "audio/pt/words/cento-e-tres.pt.mp3"
+        }
+      },
+      {
+        "text": "mil e quinhentos",
+        "ipa": "/ˈmiw i ki.ˈɲẽ.tus/",
+        "soundRu": "миу и ки-не́ⁿ-тус",
+        "en": "1500",
+        "ru": "полторы тысячи",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈmiɫ i ki.ˈɲẽ.tuʃ/",
+            "soundRu": "мил и ки-не́ⁿ-туш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/mil-e-quinhentos.br.mp3",
+          "pt": "audio/pt/words/mil-e-quinhentos.pt.mp3"
+        }
+      },
+      {
+        "text": "mil duzentos e trinta",
+        "ipa": "/ˈmiw du.ˈzẽ.tus i ˈtɾĩ.tɐ/",
+        "soundRu": "миу ду-зэ́ⁿ-тус и три́ⁿ-та",
+        "en": "1230",
+        "ru": "тысяча двести тридцать",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈmiɫ du.ˈzẽ.tuʃ i ˈtɾĩ.tɐ/",
+            "soundRu": "мил ду-зэ́ⁿ-туш и три́ⁿ-та"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/mil-duzentos-e-trinta.br.mp3",
+          "pt": "audio/pt/words/mil-duzentos-e-trinta.pt.mp3"
+        }
+      },
+      {
+        "text": "dois mil e vinte e cinco",
+        "ipa": "/ˈdojs ˈmiw i ˈvĩ.t͡ʃi i ˈsĩ.ku/",
+        "soundRu": "дойс миу и ви́ⁿ-чи и си́ⁿ-ку",
+        "en": "2025",
+        "ru": "две тысячи двадцать пять",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈdojʃ ˈmiɫ i ˈvĩ.tɨ i ˈsĩ.ku/",
+            "soundRu": "дойш мил и виⁿт и си́ⁿ-ку"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/dois-mil-e-vinte-e-cinco.br.mp3",
+          "pt": "audio/pt/words/dois-mil-e-vinte-e-cinco.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-gender",
+    "title": "One and two change with the noun",
+    "rule": "Как в русском, «один» и «два» меняются по роду: {{um|уⁿ|один}} / {{uma|у́-ма|одна}}, {{dois|дойс|два}} / {{duas|ду́-ас|две}}. Так же сотни от двухсот: {{duzentos|ду-зэ́ⁿ-тус|двести (м. р.)}} / {{duzentas|ду-зэ́ⁿ-тас|двести (ж. р.)}}. При счёте и в ценах — мужской род.",
+    "examples": [
+      {
+        "text": "um café",
+        "ipa": "/ˈũ ka.ˈfɛ/",
+        "soundRu": "уⁿ ка-фэ́",
+        "en": "one coffee",
+        "ru": "один кофе",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈũ kɐ.ˈfɛ/",
+            "soundRu": "уⁿ ка-фэ́"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/um-cafe.br.mp3",
+          "pt": "audio/pt/words/um-cafe.pt.mp3"
+        }
+      },
+      {
+        "text": "uma cerveja",
+        "ipa": "/ˈu.mɐ seh.ˈve.ʒɐ/",
+        "soundRu": "у́-ма сэх-вэ́-жа",
+        "en": "one beer",
+        "ru": "одно пиво",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈu.mɐ sɨɾ.ˈvɐ.ʒɐ/",
+            "soundRu": "у́-ма сыр-ва́-жа"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/uma-cerveja.br.mp3",
+          "pt": "audio/pt/words/uma-cerveja.pt.mp3"
+        }
+      },
+      {
+        "text": "dois homens",
+        "ipa": "/ˈdojs ˈɔ.mẽj̃s/",
+        "soundRu": "дойс о́-мэⁿйс",
+        "en": "two men",
+        "ru": "двое мужчин",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈdojʃ ˈɔ.mɐ̃j̃ʃ/",
+            "soundRu": "дойш о́-маⁿйш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/dois-homens.br.mp3",
+          "pt": "audio/pt/words/dois-homens.pt.mp3"
+        }
+      },
+      {
+        "text": "duas mulheres",
+        "ipa": "/ˈdu.ɐs mu.ˈʎɛ.ɾis/",
+        "soundRu": "ду́-ас му-ле́-рис",
+        "en": "two women",
+        "ru": "две женщины",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈdu.ɐʃ mu.ˈʎɛ.ɾɨʃ/",
+            "soundRu": "ду́-аш му-ле́-рыш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/duas-mulheres.br.mp3",
+          "pt": "audio/pt/words/duas-mulheres.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-16-19",
+    "title": "Sixteen to nineteen: Brazil and Portugal spell them differently",
+    "rule": "Шестнадцать — это «десять и шесть». В Бразилии в середине {{e|э}}: {{dezesseis|дэ-зэ-сэ́йс|шестнадцать}}, {{dezessete|дэ-зэ-сэ́-чи|семнадцать}}, {{dezenove|дэ-зэ-но́-ви|девятнадцать}}. В Португалии {{a|а}}: {{dezasseis|ды-за-са́йш|шестнадцать}}, {{dezassete|ды-за-сэ́т|семнадцать}}, {{dezanove|ды-за-но́в|девятнадцать}}. {{Dezoito|дэ-зо́й-ту|восемнадцать}} везде одинаково. Четырнадцать в Бразилии часто {{quatorze|ка-то́х-зи|четырнадцать}}, в Португалии только {{catorze|ка-то́рз|четырнадцать}}.",
+    "examples": [
+      {
+        "text": "dezesseis",
+        "ipa": "/de.ze.ˈsejs/",
+        "soundRu": "дэ-зэ-сэ́йс",
+        "en": "16 in Brazil",
+        "ru": "шестнадцать (Бразилия)",
+        "audio": {
+          "br": "audio/pt/words/dezesseis.br.mp3",
+          "pt": "audio/pt/words/dezesseis.pt.mp3"
+        }
+      },
+      {
+        "text": "dezasseis",
+        "ipa": "/dɨ.zɐ.ˈsɐjʃ/",
+        "soundRu": "ды-за-са́йш",
+        "en": "16 in Portugal",
+        "ru": "шестнадцать (Португалия)",
+        "audio": {
+          "br": "audio/pt/words/dezasseis.br.mp3",
+          "pt": "audio/pt/words/dezasseis.pt.mp3"
+        }
+      },
+      {
+        "text": "dezenove",
+        "ipa": "/de.ze.ˈnɔ.vi/",
+        "soundRu": "дэ-зэ-но́-ви",
+        "en": "19 in Brazil",
+        "ru": "девятнадцать (Бразилия)",
+        "audio": {
+          "br": "audio/pt/words/dezenove.br.mp3",
+          "pt": "audio/pt/words/dezenove.pt.mp3"
+        }
+      },
+      {
+        "text": "dezanove",
+        "ipa": "/dɨ.zɐ.ˈnɔ.vɨ/",
+        "soundRu": "ды-за-но́в",
+        "en": "19 in Portugal",
+        "ru": "девятнадцать (Португалия)",
+        "audio": {
+          "br": "audio/pt/words/dezanove.br.mp3",
+          "pt": "audio/pt/words/dezanove.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false,
+    "doubt": "Примеры с португальским написанием пока озвучены бразильским голосом."
+  },
+  {
+    "id": "rule-meia",
+    "title": "Brazil: \"meia\" means six on the phone",
+    "rule": "Когда в Бразилии диктуют номер телефона или квартиры, вместо {{seis|сэйс|шесть}} часто говорят {{meia|мэ́й-а|полдюжины}} — от {{meia dúzia|мэ́й-а ду́-зя|полдюжины}}, «половина дюжины». Так {{seis|сэйс|шесть}} не спутать с {{três|трэйс|три}}. В Португалии так не говорят.",
+    "examples": [
+      {
+        "text": "meia dúzia",
+        "ipa": "/ˈmej.ɐ ˈdu.zjɐ/",
+        "soundRu": "мэ́й-а ду́-зя",
+        "en": "half a dozen",
+        "ru": "полдюжины",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈmɐj.ɐ ˈdu.zjɐ/",
+            "soundRu": "ма́й-а ду́-зя"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/meia-duzia.br.mp3",
+          "pt": "audio/pt/words/meia-duzia.pt.mp3"
+        }
+      },
+      {
+        "text": "três, meia, dois",
+        "ipa": "/ˈtɾejs ˈmej.ɐ ˈdojs/",
+        "soundRu": "трэйс мэ́й-а дойс",
+        "en": "3-6-2 (a phone number)",
+        "ru": "три, шесть, два (по телефону)",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtɾeʃ ˈmɐj.ɐ ˈdojʃ/",
+            "soundRu": "трэш ма́й-а дойш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/tres-meia-dois.br.mp3",
+          "pt": "audio/pt/words/tres-meia-dois.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-prices",
+    "title": "Prices: reais in Brazil, euros in Portugal",
+    "rule": "В Бразилии цена в реалах, знак {{R$|хэ-а́йс}} пишут перед числом. В Португалии — евро, знак после числа: 2,50 €. Копейки отделяют запятой, тысячи — точкой: 1.500. Говорят «два реала и пятьдесят сентаво»; в разговоре слово для копеек часто опускают: {{dois e cinquenta|дойс и сиⁿ-куэ́ⁿ-та|два пятьдесят}}.",
+    "examples": [
+      {
+        "text": "dois reais e cinquenta centavos",
+        "ipa": "/ˈdojs he.ˈajs i sĩ.ˈkwẽ.tɐ sẽ.ˈta.vus/",
+        "soundRu": "дойс хэ-а́йс и сиⁿ-куэ́ⁿ-та сэⁿ-та́-вус",
+        "en": "R$ 2,50",
+        "ru": "два реала пятьдесят",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈdojʃ ʁi.ˈajʃ i sĩ.ˈkwẽ.tɐ sẽ.ˈta.vuʃ/",
+            "soundRu": "дойш ри-а́йш и сиⁿ-куэ́ⁿ-та сэⁿ-та́-вуш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/dois-reais-e-cinquenta-centavos.br.mp3",
+          "pt": "audio/pt/words/dois-reais-e-cinquenta-centavos.pt.mp3"
+        }
+      },
+      {
+        "text": "dois euros e cinquenta cêntimos",
+        "ipa": "/ˈdojs ˈew.ɾus i sĩ.ˈkwẽ.tɐ ˈsẽ.t͡ʃi.mus/",
+        "soundRu": "дойс э́у-рус и сиⁿ-куэ́ⁿ-та сэ́ⁿ-чи-мус",
+        "en": "2,50 €",
+        "ru": "два евро пятьдесят",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈdojʃ ˈew.ɾuʃ i sĩ.ˈkwẽ.tɐ ˈsẽ.ti.muʃ/",
+            "soundRu": "дойш э́у-руш и сиⁿ-куэ́ⁿ-та сэ́ⁿ-ти-муш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/dois-euros-e-cinquenta-centimos.br.mp3",
+          "pt": "audio/pt/words/dois-euros-e-cinquenta-centimos.pt.mp3"
+        }
+      },
+      {
+        "text": "um real",
+        "ipa": "/ˈũ he.ˈaw/",
+        "soundRu": "уⁿ хэ-а́у",
+        "en": "R$ 1",
+        "ru": "один реал",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈũ ʁi.ˈaɫ/",
+            "soundRu": "уⁿ ри-а́л"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/um-real.br.mp3",
+          "pt": "audio/pt/words/um-real.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-years",
+    "title": "Years: said like ordinary numbers",
+    "rule": "Год читают как обычное число: «тысяча девятьсот восемьдесят девять». Год пишут без точки: 1989, 2026.",
+    "examples": [
+      {
+        "text": "mil novecentos e oitenta e nove",
+        "ipa": "/ˈmiw nɔ.vi.ˈsẽ.tus i oj.ˈtẽ.tɐ i ˈnɔ.vi/",
+        "soundRu": "миу но-ви-сэ́ⁿ-тус и ой-тэ́ⁿ-та и но́-ви",
+        "en": "the year 1989",
+        "ru": "тысяча девятьсот восемьдесят девять",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈmiɫ nɔ.vɨ.ˈsẽ.tuʃ i oj.ˈtẽ.tɐ i ˈnɔ.vɨ/",
+            "soundRu": "мил но-вы-сэ́ⁿ-туш и ой-тэ́ⁿ-та и нов"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/mil-novecentos-e-oitenta-e-nove.br.mp3",
+          "pt": "audio/pt/words/mil-novecentos-e-oitenta-e-nove.pt.mp3"
+        }
+      },
+      {
+        "text": "dois mil e vinte e seis",
+        "ipa": "/ˈdojs ˈmiw i ˈvĩ.t͡ʃi i ˈsejs/",
+        "soundRu": "дойс миу и ви́ⁿ-чи и сэйс",
+        "en": "the year 2026",
+        "ru": "две тысячи двадцать шесть",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈdojʃ ˈmiɫ i ˈvĩ.tɨ i ˈsɐjʃ/",
+            "soundRu": "дойш мил и виⁿт и сайш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/dois-mil-e-vinte-e-seis.br.mp3",
+          "pt": "audio/pt/words/dois-mil-e-vinte-e-seis.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "numbers-rules"
+    ],
+    "verified": false
+  }
+]

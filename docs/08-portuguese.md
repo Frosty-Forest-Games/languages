@@ -122,3 +122,43 @@ francesinha, bifana (🇵🇹).
 - Onde fica…? / Onde é…? / Where is…?
 - Você fala inglês / russo? (🇵🇹: Fala inglês?)
 - Socorro!, Posso pagar com cartão?, Mais devagar, por favor, Pode repetir?
+
+---
+
+## Decisions made while building (Phase 17)
+
+- **Readings come from two IPAs.** Each card is written with a 🇧🇷 IPA and a 🇵🇹 IPA, and one script
+  turns each IPA into syllables, stress, `soundRu` and `soundEn`, so §1 is applied the same way
+  everywhere. The IPA is broad: b / d / g are not softened between vowels.
+- **Nasal vowels are written with ⁿ** (vowel + ⁿ: «наⁿу», "nowⁿ"), as §1 says. ⁿ is explained in the
+  config's `readingSigns`. ão is «аⁿу» / "owⁿ", ãe «аⁿй» / "aiⁿ", õe «оⁿй» / "oyⁿ".
+- **R:** 🇧🇷 r at the start of a word, rr and r at the end of a syllable are «х» / "h" (senhor
+  «сэ-ньо́х», "seh-NYOHH"); 🇵🇹 throat r is written «р» / "r" («сы-ньо́р»), and so is the tap r
+  between vowels. lh and nh soften the next vowel («му-ле́-рис», «ба-не́й-ру»), "ly" / "ny" in EN.
+- **EN vowels:** open ɔ is "aw", closed o "oh"; open ɛ and closed e are both "eh"; the 🇵🇹 reduced
+  ɐ and ɨ are "uh".
+- **🇵🇹 final -e:** the silent ɨ is dropped only when one consonant is left (leite «лайт», "LAIT"),
+  otherwise it stays as a short «ы» / "uh" (vezes «вэ́-зыш», sempre «сэ́ⁿ-пры»), so readings never end
+  in clusters a learner cannot say. Lisbon "ei" is ɐj, so 🇵🇹 leite is «лайт» / "LAIT" (not "LAYT"
+  as in §2).
+- **Cards:** 🇧🇷 is the main variant (the card's own fields); `variants.pt` holds the 🇵🇹 text when
+  the spelling or word differs (banheiro / casa de banho, celular / telemóvel, ponto de ônibus / paragem),
+  its own reading, word-by-word breakdown and gender, and the notes. The variant system is the
+  Spanish one (master plan §12).
+- **Audio:** Phase A is 🇧🇷 only (Francisca and Antonio). The voice test passed: cidade, tarde,
+  leite, mesmo, três, Rio, carro, porta, "Obrigado, até amanhã." and "Quanto custa o pão?" were heard
+  correctly by speech-to-text. A 🇵🇹 learner hears the 🇧🇷 recording where the spelling is the same
+  (the card says so); 🇵🇹 audio comes after a pt-PT voice test.
+- **Numbers:** a new `"system": "portuguese"` builder. "e" joins tens and units (vinte e um),
+  hundreds and the rest (cento e três), and comes after mil only before a number under 100 or a
+  round hundred (mil e quinhentos, mil duzentos e trinta). 100 alone is cem. Each piece can have a
+  per-variant spelling (🇧🇷 dezesseis, quatorze / 🇵🇹 dezasseis, catorze). Prices: 🇧🇷 "dois reais e
+  cinquenta centavos" (R$ 2,50), 🇵🇹 "dois euros e cinquenta cêntimos" (2,50 €).
+- **Reading** has three decks: 🔤 Letters and sounds (nasal vowels, m / n after a vowel,
+  lh / nh / ch, x, s / c / z, r, final -e / -o / -l, ti / di), ✒️ Stress and accent marks, 🌍 Brazil
+  and Portugal (how they sound, 🇵🇹 vowel reduction, spelling and word differences; African
+  Portuguese is mentioned there). §2 item 10, the comparison deck with audio in both variants, waits
+  for the 🇵🇹 audio.
+- **Scope** is the same as German: Reading, Learn First (5 word decks with 110 words, 37 phrases),
+  Numbers, Time and 14 time and number phrases. The "Same thing, different words" deck, grammar
+  notes, extra categories and Culture (§3) come later.

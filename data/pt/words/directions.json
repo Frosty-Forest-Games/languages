@@ -1,0 +1,469 @@
+[
+  {
+    "id": "a-esquerda",
+    "text": "à esquerda",
+    "en": "On the left / to the left",
+    "ru": "Налево, слева",
+    "ipa": "/a is.ˈkeh.dɐ/",
+    "soundEn": "ah ees-KEHH-duh",
+    "soundRu": "а ис-кэ́х-да",
+    "context": "Значок над {{à|а}} показывает, что слились два {{a|а}}: «к» и «та» (левая рука, сторона).",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 1
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/a ɨʃ.ˈkeɾ.dɐ/",
+        "soundEn": "ah uhsh-KEHR-duh",
+        "soundRu": "а ыш-кэ́р-да"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/a-esquerda.br.mp3",
+      "pt": "audio/pt/words/a-esquerda.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "a-direita",
+    "text": "à direita",
+    "en": "On the right / to the right",
+    "ru": "Направо, справа",
+    "ipa": "/a d͡ʒi.ˈɾej.tɐ/",
+    "soundEn": "ah jee-RAY-tuh",
+    "soundRu": "а джи-рэ́й-та",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 2
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/a di.ˈɾɐj.tɐ/",
+        "soundEn": "ah dee-RAI-tuh",
+        "soundRu": "а ди-ра́й-та"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/a-direita.br.mp3",
+      "pt": "audio/pt/words/a-direita.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "em-frente",
+    "text": "em frente",
+    "en": "Straight ahead",
+    "ru": "Прямо",
+    "ipa": "/ẽj̃ ˈfɾẽ.t͡ʃi/",
+    "soundEn": "ayⁿ FREHⁿ-chee",
+    "soundRu": "эⁿй фрэ́ⁿ-чи",
+    "breakdown": [
+      {
+        "text": "em",
+        "soundRu": "эⁿй",
+        "en": "in",
+        "ru": "в"
+      },
+      {
+        "text": "frente",
+        "soundRu": "фрэ́ⁿ-чи",
+        "en": "front",
+        "ru": "перёд"
+      }
+    ],
+    "context": "В Бразилии говорят и {{reto|хэ́-ту|прямо}}, {{sempre reto|сэ́ⁿ-при хэ́-ту|всё время прямо}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 3
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ̃j̃ ˈfɾẽ.tɨ/",
+        "soundEn": "aiⁿ frehⁿt",
+        "soundRu": "аⁿй фрэⁿт",
+        "breakdown": [
+          {
+            "text": "em",
+            "soundRu": "аⁿй",
+            "en": "in",
+            "ru": "в"
+          },
+          {
+            "text": "frente",
+            "soundRu": "фрэⁿт",
+            "en": "front",
+            "ru": "перёд"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/em-frente.br.mp3",
+      "pt": "audio/pt/words/em-frente.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "aqui",
+    "text": "aqui",
+    "en": "Here",
+    "ru": "Здесь",
+    "ipa": "/a.ˈki/",
+    "soundEn": "ah-KEE",
+    "soundRu": "а-ки́",
+    "categories": [
+      "little-words",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 4
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈki/",
+        "soundEn": "uh-KEE",
+        "soundRu": "а-ки́"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/aqui.br.mp3",
+      "pt": "audio/pt/words/aqui.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ali",
+    "text": "ali",
+    "en": "There (nearby)",
+    "ru": "Там (недалеко)",
+    "ipa": "/a.ˈli/",
+    "soundEn": "ah-LEE",
+    "soundRu": "а-ли́",
+    "context": "Совсем далеко — {{lá|ла|там}}.",
+    "categories": [
+      "little-words",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 5
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈli/",
+        "soundEn": "uh-LEE",
+        "soundRu": "а-ли́"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ali.br.mp3",
+      "pt": "audio/pt/words/ali.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "la",
+    "text": "lá",
+    "en": "There (far away)",
+    "ru": "Там (далеко)",
+    "ipa": "/ˈla/",
+    "soundEn": "lah",
+    "soundRu": "ла",
+    "categories": [
+      "little-words",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 6
+    },
+    "audio": {
+      "br": "audio/pt/words/la.br.mp3",
+      "pt": "audio/pt/words/la.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "perto",
+    "text": "perto",
+    "en": "Near",
+    "ru": "Близко",
+    "ipa": "/ˈpɛh.tu/",
+    "soundEn": "PEHH-too",
+    "soundRu": "пэ́х-ту",
+    "context": "Рядом с чем-то — {{perto de|пэ́х-ту джи|рядом с}}.",
+    "categories": [
+      "little-words",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 7
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈpɛɾ.tu/",
+        "soundEn": "PEHR-too",
+        "soundRu": "пэ́р-ту"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/perto.br.mp3",
+      "pt": "audio/pt/words/perto.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "longe",
+    "text": "longe",
+    "en": "Far",
+    "ru": "Далеко",
+    "ipa": "/ˈlõ.ʒi/",
+    "soundEn": "LOHⁿ-zhee",
+    "soundRu": "ло́ⁿ-жи",
+    "context": "Вопрос: {{É longe?|э ло́ⁿ-жи|это далеко?}}.",
+    "categories": [
+      "little-words",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 8
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈlõ.ʒɨ/",
+        "soundEn": "lohⁿzh",
+        "soundRu": "лоⁿж"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/longe.br.mp3",
+      "pt": "audio/pt/words/longe.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "em-cima",
+    "text": "em cima",
+    "en": "Above, upstairs",
+    "ru": "Наверху",
+    "ipa": "/ẽj̃ ˈsi.mɐ/",
+    "soundEn": "ayⁿ SEE-muh",
+    "soundRu": "эⁿй си́-ма",
+    "breakdown": [
+      {
+        "text": "em",
+        "soundRu": "эⁿй",
+        "en": "in",
+        "ru": "в"
+      },
+      {
+        "text": "cima",
+        "soundRu": "си́-ма",
+        "en": "top",
+        "ru": "верх"
+      }
+    ],
+    "categories": [
+      "little-words",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 9
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ̃j̃ ˈsi.mɐ/",
+        "soundEn": "aiⁿ SEE-muh",
+        "soundRu": "аⁿй си́-ма",
+        "breakdown": [
+          {
+            "text": "em",
+            "soundRu": "аⁿй",
+            "en": "in",
+            "ru": "в"
+          },
+          {
+            "text": "cima",
+            "soundRu": "си́-ма",
+            "en": "top",
+            "ru": "верх"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/em-cima.br.mp3",
+      "pt": "audio/pt/words/em-cima.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "embaixo",
+    "text": "embaixo",
+    "en": "Below, downstairs",
+    "ru": "Внизу",
+    "ipa": "/ẽj̃.ˈbaj.ʃu/",
+    "soundEn": "ayⁿ-BAI-shoo",
+    "soundRu": "эⁿй-ба́й-шу",
+    "context": "В Бразилии пишут слитно, в Португалии раздельно: {{em baixo|аⁿй ба́й-шу|внизу}}.",
+    "categories": [
+      "little-words",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 10
+    },
+    "variants": {
+      "pt": {
+        "text": "em baixo",
+        "ipa": "/ɐ̃j̃ ˈbaj.ʃu/",
+        "soundEn": "aiⁿ BAI-shoo",
+        "soundRu": "аⁿй ба́й-шу"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/embaixo.br.mp3",
+      "pt": "audio/pt/words/embaixo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "atras",
+    "text": "atrás",
+    "en": "Behind",
+    "ru": "Сзади, позади",
+    "ipa": "/a.ˈtɾajs/",
+    "soundEn": "ah-TRAIS",
+    "soundRu": "а-тра́йс",
+    "categories": [
+      "little-words",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 11
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈtɾaʃ/",
+        "soundEn": "uh-TRAHSH",
+        "soundRu": "а-тра́ш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/atras.br.mp3",
+      "pt": "audio/pt/words/atras.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ao-lado",
+    "text": "ao lado",
+    "en": "Next to it",
+    "ru": "Рядом",
+    "ipa": "/aw ˈla.du/",
+    "soundEn": "ow LAH-doo",
+    "soundRu": "ау ла́-ду",
+    "breakdown": [
+      {
+        "text": "ao",
+        "soundRu": "ау",
+        "en": "at the",
+        "ru": "у"
+      },
+      {
+        "text": "lado",
+        "soundRu": "ла́-ду",
+        "en": "side",
+        "ru": "бок, сторона"
+      }
+    ],
+    "context": "Рядом с чем-то — {{ao lado de|ау ла́-ду джи|рядом с}}.",
+    "categories": [
+      "little-words",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 12
+    },
+    "audio": {
+      "br": "audio/pt/words/ao-lado.br.mp3",
+      "pt": "audio/pt/words/ao-lado.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rua",
+    "text": "a rua",
+    "en": "Street",
+    "ru": "Улица",
+    "gender": "f",
+    "ipa": "/a ˈhu.ɐ/",
+    "soundEn": "ah HOO-uh",
+    "soundRu": "а ху́-а",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 13
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ˈʁu.ɐ/",
+        "soundEn": "uh ROO-uh",
+        "soundRu": "а ру́-а"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/rua.br.mp3",
+      "pt": "audio/pt/words/rua.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "esquina",
+    "text": "a esquina",
+    "en": "Corner",
+    "ru": "Угол (улицы)",
+    "gender": "f",
+    "ipa": "/a is.ˈki.nɐ/",
+    "soundEn": "ah ees-KEE-nuh",
+    "soundRu": "а ис-ки́-на",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 14
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ɨʃ.ˈki.nɐ/",
+        "soundEn": "uh uhsh-KEE-nuh",
+        "soundRu": "а ыш-ки́-на"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/esquina.br.mp3",
+      "pt": "audio/pt/words/esquina.pt.mp3"
+    },
+    "verified": false
+  }
+]

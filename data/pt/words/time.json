@@ -1,0 +1,1168 @@
+[
+  {
+    "id": "hoje",
+    "text": "hoje",
+    "en": "Today",
+    "ru": "Сегодня",
+    "ipa": "/ˈo.ʒi/",
+    "soundEn": "OH-zhee",
+    "soundRu": "о́-жи",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈo.ʒɨ/",
+        "soundEn": "ohzh",
+        "soundRu": "ож"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/hoje.br.mp3",
+      "pt": "audio/pt/words/hoje.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "amanha",
+    "text": "amanhã",
+    "en": "Tomorrow",
+    "ru": "Завтра",
+    "ipa": "/a.ma.ˈɲɐ̃/",
+    "soundEn": "ah-mah-NYAHⁿ",
+    "soundRu": "а-ма-ня́ⁿ",
+    "context": "Утро — {{a manhã|а ма-ня́ⁿ|утро}}: то же слово с артиклем. Завтра утром — {{amanhã de manhã|а-ма-ня́ⁿ джи ма-ня́ⁿ|завтра утром}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.mɐ.ˈɲɐ̃/",
+        "soundEn": "uh-muh-NYAHⁿ",
+        "soundRu": "а-ма-ня́ⁿ"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/amanha.br.mp3",
+      "pt": "audio/pt/words/amanha.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ontem",
+    "text": "ontem",
+    "en": "Yesterday",
+    "ru": "Вчера",
+    "ipa": "/ˈõ.tẽj̃/",
+    "soundEn": "OHⁿ-tayⁿ",
+    "soundRu": "о́ⁿ-тэⁿй",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈõ.tɐ̃j̃/",
+        "soundEn": "OHⁿ-taiⁿ",
+        "soundRu": "о́ⁿ-таⁿй"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ontem.br.mp3",
+      "pt": "audio/pt/words/ontem.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "agora",
+    "text": "agora",
+    "en": "Now",
+    "ru": "Сейчас",
+    "ipa": "/a.ˈɡɔ.ɾɐ/",
+    "soundEn": "ah-GAW-ruh",
+    "soundRu": "а-го́-ра",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈɡɔ.ɾɐ/",
+        "soundEn": "uh-GAW-ruh",
+        "soundRu": "а-го́-ра"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/agora.br.mp3",
+      "pt": "audio/pt/words/agora.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "depois",
+    "text": "depois",
+    "en": "Later, afterwards",
+    "ru": "Потом, после",
+    "ipa": "/de.ˈpojs/",
+    "soundEn": "deh-POYS",
+    "soundRu": "дэ-по́йс",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/dɨ.ˈpojʃ/",
+        "soundEn": "duh-POYSH",
+        "soundRu": "ды-по́йш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/depois.br.mp3",
+      "pt": "audio/pt/words/depois.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "antes",
+    "text": "antes",
+    "en": "Before",
+    "ru": "Раньше, до",
+    "ipa": "/ˈɐ̃.t͡ʃis/",
+    "soundEn": "AHⁿ-chees",
+    "soundRu": "а́ⁿ-чис",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈɐ̃.tɨʃ/",
+        "soundEn": "AHⁿ-tuhsh",
+        "soundRu": "а́ⁿ-тыш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/antes.br.mp3",
+      "pt": "audio/pt/words/antes.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "logo",
+    "text": "logo",
+    "en": "Soon, right away",
+    "ru": "Скоро, сразу",
+    "ipa": "/ˈlɔ.ɡu/",
+    "soundEn": "LAW-goo",
+    "soundRu": "ло́-гу",
+    "context": "Как в {{até logo|а-тэ́ ло́-гу|до встречи}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "br": "audio/pt/words/logo.br.mp3",
+      "pt": "audio/pt/words/logo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cedo",
+    "text": "cedo",
+    "en": "Early",
+    "ru": "Рано",
+    "ipa": "/ˈse.du/",
+    "soundEn": "SEH-doo",
+    "soundRu": "сэ́-ду",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "br": "audio/pt/words/cedo.br.mp3",
+      "pt": "audio/pt/words/cedo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tarde-late",
+    "text": "tarde",
+    "en": "Late",
+    "ru": "Поздно",
+    "ipa": "/ˈtah.d͡ʒi/",
+    "soundEn": "TAHH-jee",
+    "soundRu": "та́х-джи",
+    "context": "С артиклем это «время после полудня»: {{a tarde|а та́х-джи|день, после обеда}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈtaɾ.dɨ/",
+        "soundEn": "tahrd",
+        "soundRu": "тард"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/tarde-late.br.mp3",
+      "pt": "audio/pt/words/tarde-late.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sempre",
+    "text": "sempre",
+    "en": "Always",
+    "ru": "Всегда",
+    "ipa": "/ˈsẽ.pɾi/",
+    "soundEn": "SEHⁿ-pree",
+    "soundRu": "сэ́ⁿ-при",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ˈsẽ.pɾɨ/",
+        "soundEn": "SEHⁿ-pruh",
+        "soundRu": "сэ́ⁿ-пры"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/sempre.br.mp3",
+      "pt": "audio/pt/words/sempre.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nunca",
+    "text": "nunca",
+    "en": "Never",
+    "ru": "Никогда",
+    "ipa": "/ˈnũ.kɐ/",
+    "soundEn": "NOOⁿ-kuh",
+    "soundRu": "ну́ⁿ-ка",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "br": "audio/pt/words/nunca.br.mp3",
+      "pt": "audio/pt/words/nunca.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "as-vezes",
+    "text": "às vezes",
+    "en": "Sometimes",
+    "ru": "Иногда",
+    "ipa": "/as ˈve.zis/",
+    "soundEn": "ahs VEH-zees",
+    "soundRu": "ас вэ́-зис",
+    "breakdown": [
+      {
+        "text": "às",
+        "soundRu": "ас",
+        "en": "at the",
+        "ru": "в"
+      },
+      {
+        "text": "vezes",
+        "soundRu": "вэ́-зис",
+        "en": "times",
+        "ru": "разы"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/aʃ ˈve.zɨʃ/",
+        "soundEn": "ahsh VEH-zuhsh",
+        "soundRu": "аш вэ́-зыш",
+        "breakdown": [
+          {
+            "text": "às",
+            "soundRu": "аш",
+            "en": "at the",
+            "ru": "в"
+          },
+          {
+            "text": "vezes",
+            "soundRu": "вэ́-зыш",
+            "en": "times",
+            "ru": "разы"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/as-vezes.br.mp3",
+      "pt": "audio/pt/words/as-vezes.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ainda",
+    "text": "ainda",
+    "en": "Still, yet",
+    "ru": "Ещё, всё ещё",
+    "ipa": "/a.ˈĩ.dɐ/",
+    "soundEn": "ah-EEⁿ-duh",
+    "soundRu": "а-и́ⁿ-да",
+    "context": "Ещё нет — {{ainda não|а-и́ⁿ-да наⁿу|ещё нет}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈĩ.dɐ/",
+        "soundEn": "uh-EEⁿ-duh",
+        "soundRu": "а-и́ⁿ-да"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ainda.br.mp3",
+      "pt": "audio/pt/words/ainda.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "manha",
+    "text": "a manhã",
+    "en": "Morning",
+    "ru": "Утро",
+    "gender": "f",
+    "ipa": "/a ma.ˈɲɐ̃/",
+    "soundEn": "ah mah-NYAHⁿ",
+    "soundRu": "а ма-ня́ⁿ",
+    "context": "Утром — {{de manhã|джи ма-ня́ⁿ|утром}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ mɐ.ˈɲɐ̃/",
+        "soundEn": "uh muh-NYAHⁿ",
+        "soundRu": "а ма-ня́ⁿ"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/manha.br.mp3",
+      "pt": "audio/pt/words/manha.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tarde-afternoon",
+    "text": "a tarde",
+    "en": "Afternoon",
+    "ru": "День (после обеда)",
+    "gender": "f",
+    "ipa": "/a ˈtah.d͡ʒi/",
+    "soundEn": "ah TAHH-jee",
+    "soundRu": "а та́х-джи",
+    "context": "Днём — {{à tarde|а та́х-джи|днём}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ˈtaɾ.dɨ/",
+        "soundEn": "uh tahrd",
+        "soundRu": "а тард"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/tarde-afternoon.br.mp3",
+      "pt": "audio/pt/words/tarde-afternoon.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "noite",
+    "text": "a noite",
+    "en": "Evening, night",
+    "ru": "Вечер, ночь",
+    "gender": "f",
+    "ipa": "/a ˈnoj.t͡ʃi/",
+    "soundEn": "ah NOY-chee",
+    "soundRu": "а но́й-чи",
+    "context": "Одно слово и для вечера, и для ночи. Вечером — {{à noite|а но́й-чи|вечером}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ˈnoj.tɨ/",
+        "soundEn": "uh noyt",
+        "soundRu": "а нойт"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/noite.br.mp3",
+      "pt": "audio/pt/words/noite.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "meio-dia",
+    "text": "o meio-dia",
+    "en": "Noon",
+    "ru": "Полдень",
+    "gender": "m",
+    "ipa": "/u ˌmej.u.ˈd͡ʒi.ɐ/",
+    "soundEn": "oo may-oo-JEE-uh",
+    "soundRu": "у мэй-у-джи́-а",
+    "categories": [
+      "time-words",
+      "time-clock"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/u ˌmɐj.u.ˈdi.ɐ/",
+        "soundEn": "oo mai-oo-DEE-uh",
+        "soundRu": "у май-у-ди́-а"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/meio-dia.br.mp3",
+      "pt": "audio/pt/words/meio-dia.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "meia-noite",
+    "text": "a meia-noite",
+    "en": "Midnight",
+    "ru": "Полночь",
+    "gender": "f",
+    "ipa": "/a ˌmej.ɐ.ˈnoj.t͡ʃi/",
+    "soundEn": "ah may-uh-NOY-chee",
+    "soundRu": "а мэй-а-но́й-чи",
+    "categories": [
+      "time-words",
+      "time-clock"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ˌmɐj.ɐ.ˈnoj.tɨ/",
+        "soundEn": "uh mai-uh-NOYT",
+        "soundRu": "а май-а-но́йт"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/meia-noite.br.mp3",
+      "pt": "audio/pt/words/meia-noite.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "dia",
+    "text": "o dia",
+    "en": "Day",
+    "ru": "День",
+    "gender": "m",
+    "ipa": "/u ˈd͡ʒi.ɐ/",
+    "soundEn": "oo JEE-uh",
+    "soundRu": "у джи́-а",
+    "context": "Слово мужского рода, хотя кончается на {{-a|а}}.",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/u ˈdi.ɐ/",
+        "soundEn": "oo DEE-uh",
+        "soundRu": "у ди́-а"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/dia.br.mp3",
+      "pt": "audio/pt/words/dia.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "semana",
+    "text": "a semana",
+    "en": "Week",
+    "ru": "Неделя",
+    "gender": "f",
+    "ipa": "/a se.ˈmɐ.nɐ/",
+    "soundEn": "ah seh-MUH-nuh",
+    "soundRu": "а сэ-ма́-на",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ sɨ.ˈmɐ.nɐ/",
+        "soundEn": "uh suh-MUH-nuh",
+        "soundRu": "а сы-ма́-на"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/semana.br.mp3",
+      "pt": "audio/pt/words/semana.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "fim-de-semana",
+    "text": "o fim de semana",
+    "en": "Weekend",
+    "ru": "Выходные",
+    "gender": "m",
+    "ipa": "/u ˈfĩ d͡ʒi se.ˈmɐ.nɐ/",
+    "soundEn": "oo feeⁿ jee seh-MUH-nuh",
+    "soundRu": "у фиⁿ джи сэ-ма́-на",
+    "breakdown": [
+      {
+        "text": "o fim",
+        "soundRu": "у фиⁿ",
+        "en": "the end",
+        "ru": "конец"
+      },
+      {
+        "text": "de",
+        "soundRu": "джи",
+        "en": "of",
+        "ru": "чего"
+      },
+      {
+        "text": "semana",
+        "soundRu": "сэ-ма́-на",
+        "en": "week",
+        "ru": "неделя"
+      }
+    ],
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/u ˈfĩ dɨ sɨ.ˈmɐ.nɐ/",
+        "soundEn": "oo feeⁿ duh suh-MUH-nuh",
+        "soundRu": "у фиⁿ ды сы-ма́-на",
+        "breakdown": [
+          {
+            "text": "o fim",
+            "soundRu": "у фиⁿ",
+            "en": "the end",
+            "ru": "конец"
+          },
+          {
+            "text": "de",
+            "soundRu": "ды",
+            "en": "of",
+            "ru": "чего"
+          },
+          {
+            "text": "semana",
+            "soundRu": "сы-ма́-на",
+            "en": "week",
+            "ru": "неделя"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/fim-de-semana.br.mp3",
+      "pt": "audio/pt/words/fim-de-semana.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mes",
+    "text": "o mês",
+    "en": "Month",
+    "ru": "Месяц",
+    "gender": "m",
+    "ipa": "/u ˈmejs/",
+    "soundEn": "oo mays",
+    "soundRu": "у мэйс",
+    "categories": [
+      "time-words"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/u ˈmeʃ/",
+        "soundEn": "oo mehsh",
+        "soundRu": "у мэш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/mes.br.mp3",
+      "pt": "audio/pt/words/mes.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ano",
+    "text": "o ano",
+    "en": "Year",
+    "ru": "Год",
+    "gender": "m",
+    "ipa": "/u ˈɐ.nu/",
+    "soundEn": "oo UH-noo",
+    "soundRu": "у а́-ну",
+    "context": "С Новым годом — {{Feliz Ano Novo!|фэ-ли́с а́-ну но́-ву|с Новым годом!}}.",
+    "categories": [
+      "time-words"
+    ],
+    "audio": {
+      "br": "audio/pt/words/ano.br.mp3",
+      "pt": "audio/pt/words/ano.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "hora",
+    "text": "a hora",
+    "en": "Hour; time",
+    "ru": "Час; время",
+    "gender": "f",
+    "ipa": "/a ˈɔ.ɾɐ/",
+    "soundEn": "ah AW-ruh",
+    "soundRu": "а о́-ра",
+    "context": "{{H|а-га́}} не читается.",
+    "categories": [
+      "time-clock"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ˈɔ.ɾɐ/",
+        "soundEn": "uh AW-ruh",
+        "soundRu": "а о́-ра"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/hora.br.mp3",
+      "pt": "audio/pt/words/hora.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "minuto",
+    "text": "o minuto",
+    "en": "Minute",
+    "ru": "Минута",
+    "gender": "m",
+    "ipa": "/u mi.ˈnu.tu/",
+    "soundEn": "oo mee-NOO-too",
+    "soundRu": "у ми-ну́-ту",
+    "categories": [
+      "time-clock"
+    ],
+    "audio": {
+      "br": "audio/pt/words/minuto.br.mp3",
+      "pt": "audio/pt/words/minuto.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "relogio",
+    "text": "o relógio",
+    "en": "Clock, watch",
+    "ru": "Часы",
+    "gender": "m",
+    "ipa": "/u he.ˈlɔ.ʒju/",
+    "soundEn": "oo heh-LAW-zhyoo",
+    "soundRu": "у хэ-ло́-жю",
+    "categories": [
+      "time-clock"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/u ʁɨ.ˈlɔ.ʒju/",
+        "soundEn": "oo ruh-LAW-zhyoo",
+        "soundRu": "у ры-ло́-жю"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/relogio.br.mp3",
+      "pt": "audio/pt/words/relogio.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "e-meia",
+    "text": "e meia",
+    "en": "Half past",
+    "ru": "С половиной (… тридцать)",
+    "ipa": "/i ˈmej.ɐ/",
+    "soundEn": "ee MAY-uh",
+    "soundRu": "и мэ́й-а",
+    "breakdown": [
+      {
+        "text": "e",
+        "soundRu": "и",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "meia",
+        "soundRu": "мэ́й-а",
+        "en": "half",
+        "ru": "половина"
+      }
+    ],
+    "context": "{{Duas e meia|ду́-ас и мэ́й-а|два тридцать}} — 2:30, «два и половина».",
+    "categories": [
+      "time-clock"
+    ],
+    "variants": {
+      "pt": {
+        "ipa": "/i ˈmɐj.ɐ/",
+        "soundEn": "ee MAI-uh",
+        "soundRu": "и ма́й-а",
+        "breakdown": [
+          {
+            "text": "e",
+            "soundRu": "и",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "meia",
+            "soundRu": "ма́й-а",
+            "en": "half",
+            "ru": "половина"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/e-meia.br.mp3",
+      "pt": "audio/pt/words/e-meia.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "e-quinze",
+    "text": "e quinze",
+    "en": "Quarter past",
+    "ru": "Пятнадцать минут (после часа)",
+    "ipa": "/i ˈkĩ.zi/",
+    "soundEn": "ee KEEⁿ-zee",
+    "soundRu": "и ки́ⁿ-зи",
+    "breakdown": [
+      {
+        "text": "e",
+        "soundRu": "и",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "quinze",
+        "soundRu": "ки́ⁿ-зи",
+        "en": "fifteen",
+        "ru": "пятнадцать"
+      }
+    ],
+    "context": "В Бразилии — {{e quinze|и ки́ⁿ-зи|и пятнадцать}}, в Португалии чаще {{e um quarto|и уⁿ куа́р-ту|и четверть}}.",
+    "categories": [
+      "time-clock"
+    ],
+    "variants": {
+      "pt": {
+        "text": "e um quarto",
+        "ipa": "/i ˈũ ˈkwaɾ.tu/",
+        "soundEn": "ee ooⁿ KWAHR-too",
+        "soundRu": "и уⁿ куа́р-ту",
+        "breakdown": [
+          {
+            "text": "e",
+            "soundRu": "и",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "um quarto",
+            "soundRu": "уⁿ куа́р-ту",
+            "en": "a quarter",
+            "ru": "четверть"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/e-quinze.br.mp3",
+      "pt": "audio/pt/words/e-quinze.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "rule-que-horas",
+    "title": "\"Que horas são?\": é uma, são duas",
+    "rule": "Который час — {{Que horas são?|ки о́-рас саⁿу|который час?}} («какие часы есть?»). Ответ во множественном числе: {{São três horas|саⁿу трэйс о́-рас|три часа}}. Но с единицей, полднем и полночью — в единственном: {{É uma hora|э у́-ма о́-ра|час}}, {{É meio-dia|э мэй-у-джи́-а|полдень}}.",
+    "examples": [
+      {
+        "text": "São três horas.",
+        "ipa": "/ˈsɐ̃w̃ ˈtɾejs ˈɔ.ɾɐs/",
+        "soundRu": "саⁿу трэйс о́-рас",
+        "en": "It’s three o’clock.",
+        "ru": "Три часа.",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈsɐ̃w̃ ˈtɾeʃ ˈɔ.ɾɐʃ/",
+            "soundRu": "саⁿу трэш о́-раш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/sao-tres-horas.br.mp3",
+          "pt": "audio/pt/words/sao-tres-horas.pt.mp3"
+        }
+      },
+      {
+        "text": "É uma hora.",
+        "ipa": "/ˈɛ ˈu.mɐ ˈɔ.ɾɐ/",
+        "soundRu": "э у́-ма о́-ра",
+        "en": "It’s one o’clock.",
+        "ru": "Час.",
+        "audio": {
+          "br": "audio/pt/words/e-uma-hora.br.mp3",
+          "pt": "audio/pt/words/e-uma-hora.pt.mp3"
+        }
+      },
+      {
+        "text": "É meio-dia.",
+        "ipa": "/ˈɛ ˌmej.u.ˈd͡ʒi.ɐ/",
+        "soundRu": "э мэй-у-джи́-а",
+        "en": "It’s noon.",
+        "ru": "Полдень.",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈɛ ˌmɐj.u.ˈdi.ɐ/",
+            "soundRu": "э май-у-ди́-а"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/e-meio-dia.br.mp3",
+          "pt": "audio/pt/words/e-meio-dia.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-e-meia",
+    "title": "Minutes after the hour: \"e\"",
+    "rule": "Минуты после часа добавляют через {{e|и}} («и»): {{três e dez|трэйс и дэйс|три десять}} — 3:10, {{três e meia|трэйс и мэ́й-а|три тридцать}} — 3:30. Четверть: в Бразилии {{e quinze|и ки́ⁿ-зи|и пятнадцать}}, в Португалии {{e um quarto|и уⁿ куа́р-ту|и четверть}}.",
+    "examples": [
+      {
+        "text": "três e dez",
+        "ipa": "/ˈtɾejs i ˈdɛjs/",
+        "soundRu": "трэйс и дэйс",
+        "en": "3:10",
+        "ru": "три десять",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtɾeʃ i ˈdɛʃ/",
+            "soundRu": "трэш и дэш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/tres-e-dez.br.mp3",
+          "pt": "audio/pt/words/tres-e-dez.pt.mp3"
+        }
+      },
+      {
+        "text": "três e meia",
+        "ipa": "/ˈtɾejs i ˈmej.ɐ/",
+        "soundRu": "трэйс и мэ́й-а",
+        "en": "3:30",
+        "ru": "три тридцать",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtɾeʃ i ˈmɐj.ɐ/",
+            "soundRu": "трэш и ма́й-а"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/tres-e-meia.br.mp3",
+          "pt": "audio/pt/words/tres-e-meia.pt.mp3"
+        }
+      },
+      {
+        "text": "três e quinze",
+        "ipa": "/ˈtɾejs i ˈkĩ.zi/",
+        "soundRu": "трэйс и ки́ⁿ-зи",
+        "en": "3:15 (Brazil)",
+        "ru": "три пятнадцать",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtɾeʃ i ˈkĩ.zɨ/",
+            "soundRu": "трэш и киⁿз"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/tres-e-quinze.br.mp3",
+          "pt": "audio/pt/words/tres-e-quinze.pt.mp3"
+        }
+      },
+      {
+        "text": "três e um quarto",
+        "ipa": "/ˈtɾejs i ˈũ ˈkwah.tu/",
+        "soundRu": "трэйс и уⁿ куа́х-ту",
+        "en": "3:15 (Portugal)",
+        "ru": "четверть четвёртого",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtɾeʃ i ˈũ ˈkwaɾ.tu/",
+            "soundRu": "трэш и уⁿ куа́р-ту"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/tres-e-um-quarto.br.mp3",
+          "pt": "audio/pt/words/tres-e-um-quarto.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-para-menos",
+    "title": "Minutes to the hour: Brazil \"para\", Portugal \"menos\"",
+    "rule": "Без пятнадцати три в Бразилии — {{quinze para as três|ки́ⁿ-зи па́-ра ас трэйс|без пятнадцати три}} («пятнадцать до трёх»). В Португалии — {{três menos um quarto|трэш мэ́-нуш уⁿ куа́р-ту|без четверти три}} («три минус четверть»). Оба значат 2:45.",
+    "examples": [
+      {
+        "text": "quinze para as três",
+        "ipa": "/ˈkĩ.zi ˈpa.ɾɐ as ˈtɾejs/",
+        "soundRu": "ки́ⁿ-зи па́-ра ас трэйс",
+        "en": "2:45 (Brazil)",
+        "ru": "без пятнадцати три",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈkĩ.zɨ ˈpɐ.ɾɐ ɐʃ ˈtɾeʃ/",
+            "soundRu": "киⁿз па́-ра аш трэш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/quinze-para-as-tres.br.mp3",
+          "pt": "audio/pt/words/quinze-para-as-tres.pt.mp3"
+        }
+      },
+      {
+        "text": "dez para as oito",
+        "ipa": "/ˈdɛjs ˈpa.ɾɐ as ˈoj.tu/",
+        "soundRu": "дэйс па́-ра ас о́й-ту",
+        "en": "7:50 (Brazil)",
+        "ru": "без десяти восемь",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈdɛʃ ˈpɐ.ɾɐ ɐʃ ˈoj.tu/",
+            "soundRu": "дэш па́-ра аш о́й-ту"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/dez-para-as-oito.br.mp3",
+          "pt": "audio/pt/words/dez-para-as-oito.pt.mp3"
+        }
+      },
+      {
+        "text": "três menos um quarto",
+        "ipa": "/ˈtɾejs ˈme.nus ˈũ ˈkwah.tu/",
+        "soundRu": "трэйс мэ́-нус уⁿ куа́х-ту",
+        "en": "2:45 (Portugal)",
+        "ru": "без четверти три",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtɾeʃ ˈme.nuʃ ˈũ ˈkwaɾ.tu/",
+            "soundRu": "трэш мэ́-нуш уⁿ куа́р-ту"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/tres-menos-um-quarto.br.mp3",
+          "pt": "audio/pt/words/tres-menos-um-quarto.pt.mp3"
+        }
+      },
+      {
+        "text": "oito menos dez",
+        "ipa": "/ˈoj.tu ˈme.nus ˈdɛjs/",
+        "soundRu": "о́й-ту мэ́-нус дэйс",
+        "en": "7:50 (Portugal)",
+        "ru": "без десяти восемь",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈoj.tu ˈme.nuʃ ˈdɛʃ/",
+            "soundRu": "о́й-ту мэ́-нуш дэш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/oito-menos-dez.br.mp3",
+          "pt": "audio/pt/words/oito-menos-dez.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-as",
+    "title": "\"At\" a time: às",
+    "rule": "Во сколько — {{às|ас|в}} и время: {{às três|ас трэйс|в три}}. С единицей — {{à uma|а у́-ма|в час}}, с полднем — {{ao meio-dia|ау мэй-у-джи́-а|в полдень}}. Часть дня добавляют так: {{às oito da manhã|ас о́й-ту да ма-ня́ⁿ|в восемь утра}}, {{às duas da tarde|ас ду́-ас да та́х-джи|в два часа дня}}, {{às dez da noite|ас дэйс да но́й-чи|в десять вечера}}.",
+    "examples": [
+      {
+        "text": "às três",
+        "ipa": "/as ˈtɾejs/",
+        "soundRu": "ас трэйс",
+        "en": "at three",
+        "ru": "в три",
+        "variants": {
+          "pt": {
+            "ipa": "/aʃ ˈtɾeʃ/",
+            "soundRu": "аш трэш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/as-tres.br.mp3",
+          "pt": "audio/pt/words/as-tres.pt.mp3"
+        }
+      },
+      {
+        "text": "à uma",
+        "ipa": "/a ˈu.mɐ/",
+        "soundRu": "а у́-ма",
+        "en": "at one",
+        "ru": "в час",
+        "audio": {
+          "br": "audio/pt/words/a-uma.br.mp3",
+          "pt": "audio/pt/words/a-uma.pt.mp3"
+        }
+      },
+      {
+        "text": "às duas da tarde",
+        "ipa": "/as ˈdu.ɐs da ˈtah.d͡ʒi/",
+        "soundRu": "ас ду́-ас да та́х-джи",
+        "en": "at 2 pm",
+        "ru": "в два часа дня",
+        "variants": {
+          "pt": {
+            "ipa": "/aʃ ˈdu.ɐʃ dɐ ˈtaɾ.dɨ/",
+            "soundRu": "аш ду́-аш да тард"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/as-duas-da-tarde.br.mp3",
+          "pt": "audio/pt/words/as-duas-da-tarde.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-24h",
+    "title": "The 24-hour clock",
+    "rule": "В расписаниях и объявлениях время 24-часовое, и за числом идёт {{horas|о́-рас|часов}}: {{às quinze horas|ас ки́ⁿ-зи о́-рас|в пятнадцать часов}}. Пишут с буквой {{h|а-га́}}: {{15h30|ки́ⁿ-зи о́-рас и три́ⁿ-та|пятнадцать тридцать}}, в Португалии и 15:30. В разговоре чаще {{às três da tarde|ас трэйс да та́х-джи|в три часа дня}}.",
+    "examples": [
+      {
+        "text": "às quinze horas",
+        "ipa": "/as ˈkĩ.zi ˈɔ.ɾɐs/",
+        "soundRu": "ас ки́ⁿ-зи о́-рас",
+        "en": "at 15:00",
+        "ru": "в пятнадцать часов",
+        "variants": {
+          "pt": {
+            "ipa": "/aʃ ˈkĩ.zɨ ˈɔ.ɾɐʃ/",
+            "soundRu": "аш киⁿз о́-раш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/as-quinze-horas.br.mp3",
+          "pt": "audio/pt/words/as-quinze-horas.pt.mp3"
+        }
+      },
+      {
+        "text": "às vinte e uma horas",
+        "ipa": "/as ˈvĩ.t͡ʃi i ˈu.mɐ ˈɔ.ɾɐs/",
+        "soundRu": "ас ви́ⁿ-чи и у́-ма о́-рас",
+        "en": "at 21:00",
+        "ru": "в двадцать один час",
+        "variants": {
+          "pt": {
+            "ipa": "/aʃ ˈvĩ.tɨ i ˈu.mɐ ˈɔ.ɾɐʃ/",
+            "soundRu": "аш виⁿт и у́-ма о́-раш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/as-vinte-e-uma-horas.br.mp3",
+          "pt": "audio/pt/words/as-vinte-e-uma-horas.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-clock"
+    ],
+    "verified": false
+  },
+  {
+    "id": "rule-dates",
+    "title": "Dates: day, \"de\", month",
+    "rule": "Дата — число, {{de|джи}} и месяц: {{cinco de maio|си́ⁿ-ку джи ма́й-у|пятое мая}} («пять мая»). Первое число в Бразилии — {{primeiro|при-мэ́й-ру|первое}}: {{primeiro de janeiro|при-мэ́й-ру джи жа-нэ́й-ру|первое января}}. Пишут в русском порядке: 05/05/2026.",
+    "examples": [
+      {
+        "text": "cinco de maio",
+        "ipa": "/ˈsĩ.ku d͡ʒi ˈmaj.u/",
+        "soundRu": "си́ⁿ-ку джи ма́й-у",
+        "en": "the fifth of May",
+        "ru": "пятое мая",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈsĩ.ku dɨ ˈmaj.u/",
+            "soundRu": "си́ⁿ-ку ды ма́й-у"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/cinco-de-maio.br.mp3",
+          "pt": "audio/pt/words/cinco-de-maio.pt.mp3"
+        }
+      },
+      {
+        "text": "primeiro de janeiro",
+        "ipa": "/pɾi.ˈmej.ɾu d͡ʒi ʒa.ˈnej.ɾu/",
+        "soundRu": "при-мэ́й-ру джи жа-нэ́й-ру",
+        "en": "the first of January",
+        "ru": "первое января",
+        "variants": {
+          "pt": {
+            "ipa": "/pɾi.ˈmɐj.ɾu dɨ ʒɐ.ˈnɐj.ɾu/",
+            "soundRu": "при-ма́й-ру ды жа-на́й-ру"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/primeiro-de-janeiro.br.mp3",
+          "pt": "audio/pt/words/primeiro-de-janeiro.pt.mp3"
+        }
+      },
+      {
+        "text": "vinte e cinco de dezembro",
+        "ipa": "/ˈvĩ.t͡ʃi i ˈsĩ.ku d͡ʒi de.ˈzẽ.bɾu/",
+        "soundRu": "ви́ⁿ-чи и си́ⁿ-ку джи дэ-зэ́ⁿ-бру",
+        "en": "the 25th of December",
+        "ru": "двадцать пятое декабря",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈvĩ.tɨ i ˈsĩ.ku dɨ dɨ.ˈzẽ.bɾu/",
+            "soundRu": "виⁿт и си́ⁿ-ку ды ды-зэ́ⁿ-бру"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/words/vinte-e-cinco-de-dezembro.br.mp3",
+          "pt": "audio/pt/words/vinte-e-cinco-de-dezembro.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "time-dates"
+    ],
+    "verified": false
+  }
+]

@@ -1,0 +1,612 @@
+[
+  {
+    "id": "o-que",
+    "text": "o quê?",
+    "en": "What?",
+    "ru": "Что?",
+    "gender": "m",
+    "ipa": "/u ˈke/",
+    "soundEn": "oo keh",
+    "soundRu": "у кэ",
+    "context": "Отдельно или в конце вопроса — {{o quê?|у кэ|что?}}. В начале — без ударения: {{O que é isso?|у ки э и́-су|что это?}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 1
+    },
+    "audio": {
+      "br": "audio/pt/words/o-que.br.mp3",
+      "pt": "audio/pt/words/o-que.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "onde",
+    "text": "onde",
+    "en": "Where",
+    "ru": "Где",
+    "ipa": "/ˈõ.d͡ʒi/",
+    "soundEn": "OHⁿ-jee",
+    "soundRu": "о́ⁿ-джи",
+    "context": "Куда — {{aonde|а-о́ⁿ-джи|куда}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 2
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈõ.dɨ/",
+        "soundEn": "ohⁿd",
+        "soundRu": "оⁿд"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/onde.br.mp3",
+      "pt": "audio/pt/words/onde.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quando",
+    "text": "quando",
+    "en": "When",
+    "ru": "Когда",
+    "ipa": "/ˈkwɐ̃.du/",
+    "soundEn": "KWAHⁿ-doo",
+    "soundRu": "куа́ⁿ-ду",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 3
+    },
+    "audio": {
+      "br": "audio/pt/words/quando.br.mp3",
+      "pt": "audio/pt/words/quando.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quanto",
+    "text": "quanto",
+    "en": "How much",
+    "ru": "Сколько",
+    "ipa": "/ˈkwɐ̃.tu/",
+    "soundEn": "KWAHⁿ-too",
+    "soundRu": "куа́ⁿ-ту",
+    "context": "{{Quanto custa?|куа́ⁿ-ту ку́с-та|сколько стоит?}} Перед словами меняется: {{quantos|куа́ⁿ-тус|сколько (мужской род)}}, {{quantas|куа́ⁿ-тас|сколько (женский род)}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 4
+    },
+    "audio": {
+      "br": "audio/pt/words/quanto.br.mp3",
+      "pt": "audio/pt/words/quanto.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "quem",
+    "text": "quem",
+    "en": "Who",
+    "ru": "Кто",
+    "ipa": "/ˈkẽj̃/",
+    "soundEn": "kayⁿ",
+    "soundRu": "кэⁿй",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 5
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈkɐ̃j̃/",
+        "soundEn": "kaiⁿ",
+        "soundRu": "каⁿй"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/quem.br.mp3",
+      "pt": "audio/pt/words/quem.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "por-que",
+    "text": "por quê?",
+    "en": "Why?",
+    "ru": "Почему?",
+    "ipa": "/poh ˈke/",
+    "soundEn": "pohh keh",
+    "soundRu": "пох кэ",
+    "context": "В Бразилии пишут раздельно, в Португалии слитно: {{porquê?|пур-кэ́|почему?}}. Ответ «потому что» — {{porque|по́х-ки|потому что}}, слитно и без ударения на конце.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 6
+    },
+    "variants": {
+      "pt": {
+        "text": "porquê?",
+        "ipa": "/puɾ.ˈke/",
+        "soundEn": "poor-KEH",
+        "soundRu": "пур-кэ́"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/por-que.br.mp3",
+      "pt": "audio/pt/words/por-que.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "como",
+    "text": "como",
+    "en": "How",
+    "ru": "Как",
+    "ipa": "/ˈko.mu/",
+    "soundEn": "KOH-moo",
+    "soundRu": "ко́-му",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 7
+    },
+    "audio": {
+      "br": "audio/pt/words/como.br.mp3",
+      "pt": "audio/pt/words/como.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "isto",
+    "text": "isto",
+    "en": "This (by me)",
+    "ru": "Это (здесь, у меня)",
+    "ipa": "/ˈis.tu/",
+    "soundEn": "EES-too",
+    "soundRu": "и́с-ту",
+    "context": "Рядом со мной — {{isto|и́с-ту|это}}, рядом с вами — {{isso|и́-су|это}}, далеко — {{aquilo|а-ки́-лу|то}}. В Бразилии в разговоре почти всегда говорят {{isso|и́-су|это}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 8
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈiʃ.tu/",
+        "soundEn": "EESH-too",
+        "soundRu": "и́ш-ту"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/isto.br.mp3",
+      "pt": "audio/pt/words/isto.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "isso",
+    "text": "isso",
+    "en": "That (by you)",
+    "ru": "Это (у вас)",
+    "ipa": "/ˈi.su/",
+    "soundEn": "EE-soo",
+    "soundRu": "и́-су",
+    "context": "Ещё значит «да, точно!»: {{Isso!|и́-су|именно!}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 9
+    },
+    "audio": {
+      "br": "audio/pt/words/isso.br.mp3",
+      "pt": "audio/pt/words/isso.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "aquilo",
+    "text": "aquilo",
+    "en": "That (over there)",
+    "ru": "То (вон там)",
+    "ipa": "/a.ˈki.lu/",
+    "soundEn": "ah-KEE-loo",
+    "soundRu": "а-ки́-лу",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 10
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈki.lu/",
+        "soundEn": "uh-KEE-loo",
+        "soundRu": "а-ки́-лу"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/aquilo.br.mp3",
+      "pt": "audio/pt/words/aquilo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "eu",
+    "text": "eu",
+    "en": "I",
+    "ru": "Я",
+    "ipa": "/ˈew/",
+    "soundEn": "ehw",
+    "soundRu": "эу",
+    "context": "Часто опускают: глагол сам показывает, кто: {{falo|фа́-лу|я говорю}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 11
+    },
+    "audio": {
+      "br": "audio/pt/words/eu.br.mp3",
+      "pt": "audio/pt/words/eu.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ele",
+    "text": "ele",
+    "en": "He",
+    "ru": "Он",
+    "ipa": "/ˈe.li/",
+    "soundEn": "EH-lee",
+    "soundRu": "э́-ли",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 12
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈe.lɨ/",
+        "soundEn": "ehl",
+        "soundRu": "эл"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ele.br.mp3",
+      "pt": "audio/pt/words/ele.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ela",
+    "text": "ela",
+    "en": "She",
+    "ru": "Она",
+    "ipa": "/ˈɛ.lɐ/",
+    "soundEn": "EH-luh",
+    "soundRu": "э́-ла",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 13
+    },
+    "audio": {
+      "br": "audio/pt/words/ela.br.mp3",
+      "pt": "audio/pt/words/ela.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "nos",
+    "text": "nós",
+    "en": "We",
+    "ru": "Мы",
+    "ipa": "/ˈnɔs/",
+    "soundEn": "naws",
+    "soundRu": "нос",
+    "context": "В Бразилии в разговоре чаще {{a gente|а жэ́ⁿ-чи|мы (дословно «люди»)}}, а глагол — как для «он»: {{a gente vai|а жэ́ⁿ-чи вай|мы идём}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 14
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈnɔʃ/",
+        "soundEn": "nawsh",
+        "soundRu": "нош"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/nos.br.mp3",
+      "pt": "audio/pt/words/nos.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "e",
+    "text": "e",
+    "en": "And",
+    "ru": "И",
+    "ipa": "/ˈi/",
+    "soundEn": "ee",
+    "soundRu": "и",
+    "context": "Пишется {{e|и}}, а звучит «и».",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 15
+    },
+    "audio": {
+      "br": "audio/pt/words/e.br.mp3",
+      "pt": "audio/pt/words/e.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mas",
+    "text": "mas",
+    "en": "But",
+    "ru": "Но",
+    "ipa": "/ˈmajs/",
+    "soundEn": "mais",
+    "soundRu": "майс",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 16
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈmɐʃ/",
+        "soundEn": "muhsh",
+        "soundRu": "маш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/mas.br.mp3",
+      "pt": "audio/pt/words/mas.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ou",
+    "text": "ou",
+    "en": "Or",
+    "ru": "Или",
+    "ipa": "/ˈow/",
+    "soundEn": "oh",
+    "soundRu": "оу",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 17
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈo/",
+        "soundEn": "oh",
+        "soundRu": "о"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ou.br.mp3",
+      "pt": "audio/pt/words/ou.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "com",
+    "text": "com",
+    "en": "With",
+    "ru": "С",
+    "ipa": "/ˈkõ/",
+    "soundEn": "kohⁿ",
+    "soundRu": "коⁿ",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 18
+    },
+    "audio": {
+      "br": "audio/pt/words/com.br.mp3",
+      "pt": "audio/pt/words/com.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "sem",
+    "text": "sem",
+    "en": "Without",
+    "ru": "Без",
+    "ipa": "/ˈsẽj̃/",
+    "soundEn": "sayⁿ",
+    "soundRu": "сэⁿй",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 19
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈsɐ̃j̃/",
+        "soundEn": "saiⁿ",
+        "soundRu": "саⁿй"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/sem.br.mp3",
+      "pt": "audio/pt/words/sem.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "para",
+    "text": "para",
+    "en": "For, to",
+    "ru": "Для, в (куда)",
+    "ipa": "/ˈpa.ɾɐ/",
+    "soundEn": "PAH-ruh",
+    "soundRu": "па́-ра",
+    "context": "В Бразилии в разговоре — {{pra|пра|для, в}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 20
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈpɐ.ɾɐ/",
+        "soundEn": "PUH-ruh",
+        "soundRu": "па́-ра"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/para.br.mp3",
+      "pt": "audio/pt/words/para.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "muito",
+    "text": "muito",
+    "en": "Very, a lot",
+    "ru": "Очень, много",
+    "ipa": "/ˈmũj̃.tu/",
+    "soundEn": "MOOYⁿ-too",
+    "soundRu": "му́ⁿй-ту",
+    "context": "Пишется без значка, но звучит в нос.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 21
+    },
+    "audio": {
+      "br": "audio/pt/words/muito.br.mp3",
+      "pt": "audio/pt/words/muito.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "tambem",
+    "text": "também",
+    "en": "Also, too",
+    "ru": "Тоже, также",
+    "ipa": "/tɐ̃.ˈbẽj̃/",
+    "soundEn": "tahⁿ-BAYⁿ",
+    "soundRu": "таⁿ-бэ́ⁿй",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 22
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/tɐ̃.ˈbɐ̃j̃/",
+        "soundEn": "tahⁿ-BAIⁿ",
+        "soundRu": "таⁿ-ба́ⁿй"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/tambem.br.mp3",
+      "pt": "audio/pt/words/tambem.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mais",
+    "text": "mais",
+    "en": "More",
+    "ru": "Больше, ещё",
+    "ipa": "/ˈmajs/",
+    "soundEn": "mais",
+    "soundRu": "майс",
+    "context": "Ещё один — {{mais um|майс уⁿ|ещё один}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 23
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈmajʃ/",
+        "soundEn": "maish",
+        "soundRu": "майш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/mais.br.mp3",
+      "pt": "audio/pt/words/mais.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ja",
+    "text": "já",
+    "en": "Already",
+    "ru": "Уже",
+    "ipa": "/ˈʒa/",
+    "soundEn": "zhah",
+    "soundRu": "жа",
+    "context": "Ещё значит «сейчас, сию минуту»: {{Já vou!|жа во|уже иду!}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 24
+    },
+    "audio": {
+      "br": "audio/pt/words/ja.br.mp3",
+      "pt": "audio/pt/words/ja.pt.mp3"
+    },
+    "verified": false
+  }
+]

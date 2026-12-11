@@ -508,10 +508,15 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   cards), Learn First (5 word decks with 99 words, 36 phrases), Numbers (the German number builder,
   Number practice in euros), Time, 14 time and number phrases, 🇦🇹 / 🇨🇭 "Also said" items with
   regional voices, audio (Katja and Conrad). Details: `06-german.md` (Decisions made while building).
+- [x] **Phase 17: 🇵🇹 Portuguese (Dec 2026).** 🇧🇷 Brazil as the main variant and 🇵🇹 Portugal as the
+  second (own spelling, reading and words where they differ), Reading (3 decks, 13 cards), Learn First
+  (5 word decks with 110 words, 37 phrases), Numbers (the Portuguese number builder, Number practice in
+  reais and euros), Time, 14 time and number phrases, 🇧🇷 audio (Francisca and Antonio). Details:
+  `08-portuguese.md` (Decisions made while building).
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
-  🇹🇷 Turkish (done), 🇩🇪 German (done), then 🇵🇹 Portuguese, 🇳🇱 Dutch.
+  🇹🇷 Turkish (done), 🇩🇪 German (done), 🇵🇹 Portuguese (done), then 🇳🇱 Dutch.
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.
@@ -600,6 +605,11 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
 - **German numbers** (decided in Phase 16): `"system": "german"`: units 0–19, tens 20–90, the whole
   number one word, units before tens with "und", "eins" only at the end, no "ein" before a first
   hundert / tausend; prices "zwei Euro fünfzig", "fünfzig Cent".
+- **Portuguese numbers** (decided in Phase 17): `"system": "portuguese"`: like the Spanish builder
+  (units 0–19, tens, hundreds, "cem" for 100 alone), with "e" between all parts and after "mil" only
+  before a number under 100 or a round hundred. A piece may carry a per-variant `text` (🇧🇷 dezesseis /
+  🇵🇹 dezasseis). Prices per variant: "dois reais e cinquenta centavos" (R$ 2,50), "dois euros e
+  cinquenta cêntimos" (2,50 €).
 - **Diagrams** (decided in Phase 10): each part a card can show has `data-part="…"` in the SVG
   (classes: `zone` = a highlight area with no outline, `line` = an outline only, `dot`, `dashed` = a
   hidden part such as the tang). A card's `"diagram": { "deck": "knife", "highlight": "tang" }` shows

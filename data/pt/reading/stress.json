@@ -1,0 +1,178 @@
+[
+  {
+    "id": "accent-marks",
+    "pattern": "á · â · ã · à",
+    "title": "Accent marks",
+    "rule": "Знак «´» ({{á|а}}, {{é|э}}, {{ó|о}}) — ударение и открытая гласная. Знак «^» ({{â|а}}, {{ê|э}}, {{ô|о}}) — ударение и закрытая гласная. Так различаются {{avó|а-во́|бабушка}} и {{avô|а-во́|дедушка}}: у бабушки «о» открытое, у дедушки закрытое, почти «оу» (русскими буквами разницу не передать, слушайте звук). Тильда «~» ({{ã|аⁿ}}, {{õ|оⁿ}}) — звук в нос. Обратный знак в {{à|а}} ударения не значит: это слияние {{a|а}} + {{a|а}}.",
+    "examples": [
+      {
+        "text": "avó",
+        "ipa": "/a.ˈvɔ/",
+        "soundRu": "а-во́",
+        "en": "grandmother",
+        "ru": "бабушка",
+        "variants": {
+          "pt": {
+            "ipa": "/ɐ.ˈvɔ/",
+            "soundRu": "а-во́"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/avo-grandmother.br.mp3",
+          "pt": "audio/pt/reading/avo-grandmother.pt.mp3"
+        }
+      },
+      {
+        "text": "avô",
+        "ipa": "/a.ˈvo/",
+        "soundRu": "а-во́",
+        "en": "grandfather",
+        "ru": "дедушка",
+        "variants": {
+          "pt": {
+            "ipa": "/ɐ.ˈvo/",
+            "soundRu": "а-во́"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/avo-grandfather.br.mp3",
+          "pt": "audio/pt/reading/avo-grandfather.pt.mp3"
+        }
+      },
+      {
+        "text": "café",
+        "ipa": "/ka.ˈfɛ/",
+        "soundRu": "ка-фэ́",
+        "en": "coffee",
+        "ru": "кофе",
+        "variants": {
+          "pt": {
+            "ipa": "/kɐ.ˈfɛ/",
+            "soundRu": "ка-фэ́"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/cafe.br.mp3",
+          "pt": "audio/pt/reading/cafe.pt.mp3"
+        }
+      },
+      {
+        "text": "você",
+        "ipa": "/vo.ˈse/",
+        "soundRu": "во-сэ́",
+        "en": "you",
+        "ru": "вы",
+        "audio": {
+          "br": "audio/pt/reading/voce.br.mp3",
+          "pt": "audio/pt/reading/voce.pt.mp3"
+        }
+      },
+      {
+        "text": "está",
+        "ipa": "/is.ˈta/",
+        "soundRu": "ис-та́",
+        "en": "is",
+        "ru": "есть",
+        "variants": {
+          "pt": {
+            "ipa": "/ɨʃ.ˈta/",
+            "soundRu": "ыш-та́"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/esta.br.mp3",
+          "pt": "audio/pt/reading/esta.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "stress"
+    ],
+    "verified": false
+  },
+  {
+    "id": "stress-rules",
+    "pattern": "livro · falar · hotel",
+    "title": "Where the stress falls",
+    "rule": "Если значка нет: слово на {{-a|а}}, {{-e|и}}, {{-o|у}} (и на {{-s|с}}, {{-am|аⁿу}}, {{-em|эⁿй}}) — ударение на предпоследний слог: {{livro|ли́-вру|книга}}. На остальные буквы ({{-r|х}}, {{-l|у}}, {{-z|с}}, {{-i|и}}, {{-u|у}}, носовые) — на последний: {{falar|фа-ла́х|говорить}}, {{hotel|о-тэ́у|гостиница}}. Когда ударение не по правилу, ставят значок: {{táxi|та́к-си|такси}}, {{café|ка-фэ́|кофе}}.",
+    "examples": [
+      {
+        "text": "livro",
+        "ipa": "/ˈli.vɾu/",
+        "soundRu": "ли́-вру",
+        "en": "book",
+        "ru": "книга",
+        "audio": {
+          "br": "audio/pt/reading/livro.br.mp3",
+          "pt": "audio/pt/reading/livro.pt.mp3"
+        }
+      },
+      {
+        "text": "falar",
+        "ipa": "/fa.ˈlah/",
+        "soundRu": "фа-ла́х",
+        "en": "to speak",
+        "ru": "говорить",
+        "variants": {
+          "pt": {
+            "ipa": "/fɐ.ˈlaɾ/",
+            "soundRu": "фа-ла́р"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/falar.br.mp3",
+          "pt": "audio/pt/reading/falar.pt.mp3"
+        }
+      },
+      {
+        "text": "hotel",
+        "ipa": "/o.ˈtɛw/",
+        "soundRu": "о-тэ́у",
+        "en": "hotel",
+        "ru": "гостиница",
+        "variants": {
+          "pt": {
+            "ipa": "/ɔ.ˈtɛɫ/",
+            "soundRu": "о-тэ́л"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/hotel.br.mp3",
+          "pt": "audio/pt/reading/hotel.pt.mp3"
+        }
+      },
+      {
+        "text": "feliz",
+        "ipa": "/fe.ˈlis/",
+        "soundRu": "фэ-ли́с",
+        "en": "happy",
+        "ru": "счастливый",
+        "variants": {
+          "pt": {
+            "ipa": "/fɨ.ˈliʃ/",
+            "soundRu": "фы-ли́ш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/feliz.br.mp3",
+          "pt": "audio/pt/reading/feliz.pt.mp3"
+        }
+      },
+      {
+        "text": "táxi",
+        "ipa": "/ˈtak.si/",
+        "soundRu": "та́к-си",
+        "en": "taxi",
+        "ru": "такси",
+        "audio": {
+          "br": "audio/pt/reading/taxi.br.mp3",
+          "pt": "audio/pt/reading/taxi.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "stress"
+    ],
+    "verified": false
+  }
+]

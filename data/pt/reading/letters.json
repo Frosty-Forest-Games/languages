@@ -1,0 +1,734 @@
+[
+  {
+    "id": "nasal-tilde",
+    "pattern": "ã · ão · ãe · õe",
+    "title": "The tilde: vowels through the nose",
+    "ipa": "/ɐ̃/ · /ɐ̃w̃/ · /ɐ̃j̃/ · /õj̃/",
+    "soundEn": "ahⁿ · owⁿ · aiⁿ · oyⁿ",
+    "soundRu": "аⁿ · аⁿу · аⁿй · оⁿй",
+    "rule": "Волнистый значок ~ (тильда) над гласной — звук «в нос»: воздух идёт и через рот, и через нос, а «н» не произносится. В чтении это знак ⁿ. Главный звук языка — {{ão|аⁿу}}: «аⁿу», одним слогом, как в {{não|наⁿу|нет}}. Множественное число от него часто на {{-ões|оⁿйс}}: {{limão|ли-ма́ⁿу|лимон}} — {{limões|ли-мо́ⁿйс|лимоны}}.",
+    "examples": [
+      {
+        "text": "pão",
+        "ipa": "/ˈpɐ̃w̃/",
+        "soundRu": "паⁿу",
+        "en": "bread",
+        "ru": "хлеб",
+        "audio": {
+          "br": "audio/pt/reading/pao.br.mp3",
+          "pt": "audio/pt/reading/pao.pt.mp3"
+        }
+      },
+      {
+        "text": "mãe",
+        "ipa": "/ˈmɐ̃j̃/",
+        "soundRu": "маⁿй",
+        "en": "mother",
+        "ru": "мама",
+        "audio": {
+          "br": "audio/pt/reading/mae.br.mp3",
+          "pt": "audio/pt/reading/mae.pt.mp3"
+        }
+      },
+      {
+        "text": "limões",
+        "ipa": "/li.ˈmõj̃s/",
+        "soundRu": "ли-мо́ⁿйс",
+        "en": "lemons",
+        "ru": "лимоны",
+        "variants": {
+          "pt": {
+            "ipa": "/li.ˈmõj̃ʃ/",
+            "soundRu": "ли-мо́ⁿйш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/limoes.br.mp3",
+          "pt": "audio/pt/reading/limoes.pt.mp3"
+        }
+      },
+      {
+        "text": "maçã",
+        "ipa": "/ma.ˈsɐ̃/",
+        "soundRu": "ма-са́ⁿ",
+        "en": "apple",
+        "ru": "яблоко",
+        "variants": {
+          "pt": {
+            "ipa": "/mɐ.ˈsɐ̃/",
+            "soundRu": "ма-са́ⁿ"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/maca.br.mp3",
+          "pt": "audio/pt/reading/maca.pt.mp3"
+        }
+      },
+      {
+        "text": "irmã",
+        "ipa": "/ih.ˈmɐ̃/",
+        "soundRu": "их-ма́ⁿ",
+        "en": "sister",
+        "ru": "сестра",
+        "variants": {
+          "pt": {
+            "ipa": "/iɾ.ˈmɐ̃/",
+            "soundRu": "ир-ма́ⁿ"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/irma.br.mp3",
+          "pt": "audio/pt/reading/irma.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "nasal-m-n",
+    "pattern": "am · em · im · om · um · an · en · in · on · un",
+    "title": "m and n after a vowel: a nasal vowel",
+    "ipa": "/ɐ̃/ · /ẽ/ · /ĩ/ · /õ/ · /ũ/",
+    "soundEn": "vowel + ⁿ",
+    "soundRu": "гласная + ⁿ",
+    "rule": "Если после гласной в том же слоге стоит {{m|м}} или {{n|н}}, гласная звучит в нос, а сама буква почти не слышна: {{tempo|тэ́ⁿ-пу|время}} — «тэ́ⁿ-пу». На конце слова {{-em|эⁿй}} звучит как носовое «эⁿй» (в Португалии «аⁿй»): {{bem|бэⁿй|хорошо}}; {{-am|аⁿу}} — как {{ão|аⁿу}}: {{falam|фа́-лаⁿу|говорят}}. Между гласными {{m|м}} и {{n|н}} читаются как обычно: {{cama|ка́-ма|кровать}}.",
+    "examples": [
+      {
+        "text": "tempo",
+        "ipa": "/ˈtẽ.pu/",
+        "soundRu": "тэ́ⁿ-пу",
+        "en": "time",
+        "ru": "время",
+        "audio": {
+          "br": "audio/pt/reading/tempo.br.mp3",
+          "pt": "audio/pt/reading/tempo.pt.mp3"
+        }
+      },
+      {
+        "text": "bem",
+        "ipa": "/ˈbẽj̃/",
+        "soundRu": "бэⁿй",
+        "en": "well",
+        "ru": "хорошо",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈbɐ̃j̃/",
+            "soundRu": "баⁿй"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/bem.br.mp3",
+          "pt": "audio/pt/reading/bem.pt.mp3"
+        }
+      },
+      {
+        "text": "sim",
+        "ipa": "/ˈsĩ/",
+        "soundRu": "сиⁿ",
+        "en": "yes",
+        "ru": "да",
+        "audio": {
+          "br": "audio/pt/reading/sim.br.mp3",
+          "pt": "audio/pt/reading/sim.pt.mp3"
+        }
+      },
+      {
+        "text": "mundo",
+        "ipa": "/ˈmũ.du/",
+        "soundRu": "му́ⁿ-ду",
+        "en": "world",
+        "ru": "мир",
+        "audio": {
+          "br": "audio/pt/reading/mundo.br.mp3",
+          "pt": "audio/pt/reading/mundo.pt.mp3"
+        }
+      },
+      {
+        "text": "falam",
+        "ipa": "/ˈfa.lɐ̃w̃/",
+        "soundRu": "фа́-лаⁿу",
+        "en": "they speak",
+        "ru": "говорят",
+        "audio": {
+          "br": "audio/pt/reading/falam.br.mp3",
+          "pt": "audio/pt/reading/falam.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "lh-nh-ch",
+    "pattern": "lh · nh · ch",
+    "title": "lh, nh and ch",
+    "ipa": "/ʎ/ · /ɲ/ · /ʃ/",
+    "soundEn": "ly · ny · sh",
+    "soundRu": "ль · нь · ш",
+    "rule": "{{lh|ль}} — мягкое «ль», как в «поля́»; {{nh|нь}} — мягкое «нь», как в «ня́ня». Буква {{h|а-га́}} здесь просто делает звук мягким. {{ch|ш}} — всегда «ш»: {{chá|ша|чай}}.",
+    "examples": [
+      {
+        "text": "trabalho",
+        "ipa": "/tɾa.ˈba.ʎu/",
+        "soundRu": "тра-ба́-лю",
+        "en": "work",
+        "ru": "работа",
+        "variants": {
+          "pt": {
+            "ipa": "/tɾɐ.ˈba.ʎu/",
+            "soundRu": "тра-ба́-лю"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/trabalho.br.mp3",
+          "pt": "audio/pt/reading/trabalho.pt.mp3"
+        }
+      },
+      {
+        "text": "filho",
+        "ipa": "/ˈfi.ʎu/",
+        "soundRu": "фи́-лю",
+        "en": "son",
+        "ru": "сын",
+        "audio": {
+          "br": "audio/pt/reading/filho.br.mp3",
+          "pt": "audio/pt/reading/filho.pt.mp3"
+        }
+      },
+      {
+        "text": "vinho",
+        "ipa": "/ˈvi.ɲu/",
+        "soundRu": "ви́-ню",
+        "en": "wine",
+        "ru": "вино",
+        "audio": {
+          "br": "audio/pt/reading/vinho.br.mp3",
+          "pt": "audio/pt/reading/vinho.pt.mp3"
+        }
+      },
+      {
+        "text": "senhor",
+        "ipa": "/se.ˈɲoh/",
+        "soundRu": "сэ-ньо́х",
+        "en": "sir, mister",
+        "ru": "господин",
+        "variants": {
+          "pt": {
+            "ipa": "/sɨ.ˈɲoɾ/",
+            "soundRu": "сы-ньо́р"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/senhor.br.mp3",
+          "pt": "audio/pt/reading/senhor.pt.mp3"
+        }
+      },
+      {
+        "text": "chá",
+        "ipa": "/ˈʃa/",
+        "soundRu": "ша",
+        "en": "tea",
+        "ru": "чай",
+        "audio": {
+          "br": "audio/pt/reading/cha.br.mp3",
+          "pt": "audio/pt/reading/cha.pt.mp3"
+        }
+      },
+      {
+        "text": "chuva",
+        "ipa": "/ˈʃu.vɐ/",
+        "soundRu": "шу́-ва",
+        "en": "rain",
+        "ru": "дождь",
+        "audio": {
+          "br": "audio/pt/reading/chuva.br.mp3",
+          "pt": "audio/pt/reading/chuva.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "x",
+    "pattern": "x",
+    "title": "The many sounds of x",
+    "ipa": "/ʃ/ · /ks/ · /s/ · /z/",
+    "soundEn": "sh · ks · s · z",
+    "soundRu": "ш · кс · с · з",
+    "rule": "Чаще всего {{x|ш}} — «ш»: в начале слова и после {{ai|ай}}, {{ei|эй}}, {{ou|оу}}. В {{ex-|эз}} перед гласной — «з». В заимствованных словах — «кс», а в нескольких словах — «с». Точно узнать можно только по словарю.",
+    "examples": [
+      {
+        "text": "xícara",
+        "ipa": "/ˈʃi.ka.ɾɐ/",
+        "soundRu": "ши́-ка-ра",
+        "en": "cup (Brazil)",
+        "ru": "чашка",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈʃi.kɐ.ɾɐ/",
+            "soundRu": "ши́-ка-ра"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/xicara.br.mp3",
+          "pt": "audio/pt/reading/xicara.pt.mp3"
+        }
+      },
+      {
+        "text": "peixe",
+        "ipa": "/ˈpej.ʃi/",
+        "soundRu": "пэ́й-ши",
+        "en": "fish",
+        "ru": "рыба",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈpɐj.ʃɨ/",
+            "soundRu": "пайш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/peixe.br.mp3",
+          "pt": "audio/pt/reading/peixe.pt.mp3"
+        }
+      },
+      {
+        "text": "exame",
+        "ipa": "/e.ˈza.mi/",
+        "soundRu": "э-за́-ми",
+        "en": "exam",
+        "ru": "экзамен",
+        "variants": {
+          "pt": {
+            "ipa": "/i.ˈza.mɨ/",
+            "soundRu": "и-за́м"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/exame.br.mp3",
+          "pt": "audio/pt/reading/exame.pt.mp3"
+        }
+      },
+      {
+        "text": "táxi",
+        "ipa": "/ˈtak.si/",
+        "soundRu": "та́к-си",
+        "en": "taxi",
+        "ru": "такси",
+        "audio": {
+          "br": "audio/pt/reading/taxi.br.mp3",
+          "pt": "audio/pt/reading/taxi.pt.mp3"
+        }
+      },
+      {
+        "text": "próximo",
+        "ipa": "/ˈpɾɔ.si.mu/",
+        "soundRu": "про́-си-му",
+        "en": "next",
+        "ru": "следующий",
+        "audio": {
+          "br": "audio/pt/reading/proximo.br.mp3",
+          "pt": "audio/pt/reading/proximo.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "s-c-z",
+    "pattern": "s · ss · ç · z",
+    "title": "s, ss, ç and z",
+    "ipa": "/s/ · /z/",
+    "soundEn": "s · z",
+    "soundRu": "с · з",
+    "rule": "Одна {{s|з}} между гласными — «з»: {{casa|ка́-за|дом}}. Двойная {{ss|с}} — «с»: {{isso|и́-су|это}}. {{ç|с}} (перед {{a|а}}, {{o|о}}, {{u|у}}) и {{c|с}} перед {{e|э}}, {{i|и}} — «с». {{z|з}} — «з». На конце слога {{s|с}} и {{z|с}} в Бразилии звучат «с», а в Португалии и в Рио-де-Жанейро — «ш» (перед звонким согласным «ж»): {{mesmo|мэ́ж-му|тот же самый}} — «мэ́ж-му».",
+    "examples": [
+      {
+        "text": "casa",
+        "ipa": "/ˈka.zɐ/",
+        "soundRu": "ка́-за",
+        "en": "house",
+        "ru": "дом",
+        "audio": {
+          "br": "audio/pt/reading/casa.br.mp3",
+          "pt": "audio/pt/reading/casa.pt.mp3"
+        }
+      },
+      {
+        "text": "isso",
+        "ipa": "/ˈi.su/",
+        "soundRu": "и́-су",
+        "en": "that",
+        "ru": "это",
+        "audio": {
+          "br": "audio/pt/reading/isso.br.mp3",
+          "pt": "audio/pt/reading/isso.pt.mp3"
+        }
+      },
+      {
+        "text": "maçã",
+        "ipa": "/ma.ˈsɐ̃/",
+        "soundRu": "ма-са́ⁿ",
+        "en": "apple",
+        "ru": "яблоко",
+        "variants": {
+          "pt": {
+            "ipa": "/mɐ.ˈsɐ̃/",
+            "soundRu": "ма-са́ⁿ"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/maca.br.mp3",
+          "pt": "audio/pt/reading/maca.pt.mp3"
+        }
+      },
+      {
+        "text": "cinco",
+        "ipa": "/ˈsĩ.ku/",
+        "soundRu": "си́ⁿ-ку",
+        "en": "five",
+        "ru": "пять",
+        "audio": {
+          "br": "audio/pt/reading/cinco.br.mp3",
+          "pt": "audio/pt/reading/cinco.pt.mp3"
+        }
+      },
+      {
+        "text": "mesmo",
+        "ipa": "/ˈmez.mu/",
+        "soundRu": "мэ́з-му",
+        "en": "same",
+        "ru": "тот же",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈmeʒ.mu/",
+            "soundRu": "мэ́ж-му"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/mesmo.br.mp3",
+          "pt": "audio/pt/reading/mesmo.pt.mp3"
+        }
+      },
+      {
+        "text": "três",
+        "ipa": "/ˈtɾejs/",
+        "soundRu": "трэйс",
+        "en": "three",
+        "ru": "три",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtɾeʃ/",
+            "soundRu": "трэш"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/tres.br.mp3",
+          "pt": "audio/pt/reading/tres.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "r",
+    "pattern": "r · rr",
+    "title": "The R family",
+    "ipa": "/ɾ/ · /h/ (🇧🇷) · /ʁ/ (🇵🇹)",
+    "soundEn": "r · h · throaty r",
+    "soundRu": "р · х · горловое р",
+    "rule": "Одна {{r|р}} между гласными — короткое «р», одно касание: {{caro|ка́-ру|дорогой}}. В начале слова и двойная {{rr|х}} в Бразилии звучат почти как «х»: {{Rio|хи́-у|Рио}} — «хи́-у». В Португалии это горловое «р», как во французском; в чтении для Португалии оно записано просто «р». На конце слога в Бразилии тоже часто «х» ({{porta|по́х-та|дверь}}), а в Португалии — короткое «р».",
+    "examples": [
+      {
+        "text": "caro",
+        "ipa": "/ˈka.ɾu/",
+        "soundRu": "ка́-ру",
+        "en": "expensive",
+        "ru": "дорогой",
+        "audio": {
+          "br": "audio/pt/reading/caro.br.mp3",
+          "pt": "audio/pt/reading/caro.pt.mp3"
+        }
+      },
+      {
+        "text": "carro",
+        "ipa": "/ˈka.hu/",
+        "soundRu": "ка́-ху",
+        "en": "car",
+        "ru": "машина",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈka.ʁu/",
+            "soundRu": "ка́-ру"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/carro.br.mp3",
+          "pt": "audio/pt/reading/carro.pt.mp3"
+        }
+      },
+      {
+        "text": "Rio",
+        "ipa": "/ˈhi.u/",
+        "soundRu": "хи́-у",
+        "en": "Rio",
+        "ru": "Рио",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈʁi.u/",
+            "soundRu": "ри́-у"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/rio.br.mp3",
+          "pt": "audio/pt/reading/rio.pt.mp3"
+        }
+      },
+      {
+        "text": "porta",
+        "ipa": "/ˈpɔh.tɐ/",
+        "soundRu": "по́х-та",
+        "en": "door",
+        "ru": "дверь",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈpɔɾ.tɐ/",
+            "soundRu": "по́р-та"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/porta.br.mp3",
+          "pt": "audio/pt/reading/porta.pt.mp3"
+        }
+      },
+      {
+        "text": "mar",
+        "ipa": "/ˈmah/",
+        "soundRu": "мах",
+        "en": "sea",
+        "ru": "море",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈmaɾ/",
+            "soundRu": "мар"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/mar.br.mp3",
+          "pt": "audio/pt/reading/mar.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "final-e-o-l",
+    "pattern": "-e · -o · -l",
+    "title": "Word endings: -e, -o, -l",
+    "ipa": "/i/ · /u/ · /w/ (🇧🇷)",
+    "soundEn": "ee · oo · w",
+    "soundRu": "и · у · у",
+    "rule": "Безударное {{-o|у}} на конце везде звучит «у»: {{livro|ли́-вру|книга}}. Безударное {{-e|и}} в Бразилии — «и»: {{leite|лэ́й-чи|молоко}}, а в Португалии почти пропадает: «лайт». {{-l|у}} на конце слога в Бразилии звучит как «у»: {{Brasil|бра-зи́у|Бразилия}} — «бра-зи́у»; в Португалии это твёрдое «л».",
+    "examples": [
+      {
+        "text": "livro",
+        "ipa": "/ˈli.vɾu/",
+        "soundRu": "ли́-вру",
+        "en": "book",
+        "ru": "книга",
+        "audio": {
+          "br": "audio/pt/reading/livro.br.mp3",
+          "pt": "audio/pt/reading/livro.pt.mp3"
+        }
+      },
+      {
+        "text": "leite",
+        "ipa": "/ˈlej.t͡ʃi/",
+        "soundRu": "лэ́й-чи",
+        "en": "milk",
+        "ru": "молоко",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈlɐj.tɨ/",
+            "soundRu": "лайт"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/leite.br.mp3",
+          "pt": "audio/pt/reading/leite.pt.mp3"
+        }
+      },
+      {
+        "text": "tarde",
+        "ipa": "/ˈtah.d͡ʒi/",
+        "soundRu": "та́х-джи",
+        "en": "afternoon; late",
+        "ru": "день; поздно",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtaɾ.dɨ/",
+            "soundRu": "тард"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/tarde.br.mp3",
+          "pt": "audio/pt/reading/tarde.pt.mp3"
+        }
+      },
+      {
+        "text": "Brasil",
+        "ipa": "/bɾa.ˈziw/",
+        "soundRu": "бра-зи́у",
+        "en": "Brazil",
+        "ru": "Бразилия",
+        "variants": {
+          "pt": {
+            "ipa": "/bɾɐ.ˈziɫ/",
+            "soundRu": "бра-зи́л"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/brasil.br.mp3",
+          "pt": "audio/pt/reading/brasil.pt.mp3"
+        }
+      },
+      {
+        "text": "sol",
+        "ipa": "/ˈsɔw/",
+        "soundRu": "соу",
+        "en": "sun",
+        "ru": "солнце",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈsɔɫ/",
+            "soundRu": "сол"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/sol.br.mp3",
+          "pt": "audio/pt/reading/sol.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  },
+  {
+    "id": "ti-di",
+    "pattern": "ti · di · te · de",
+    "title": "Brazil: ti and di sound \"chee\" and \"jee\"",
+    "ipa": "/t͡ʃi/ · /d͡ʒi/ (🇧🇷)",
+    "soundEn": "chee · jee",
+    "soundRu": "чи · джи",
+    "rule": "В большей части Бразилии {{t|т}} и {{d|д}} перед звуком «и» звучат «ч» и «дж»: {{tia|чи́-а|тётя}} — «чи́-а», {{dia|джи́-а|день}} — «джи́-а». Это касается и конечных {{-te|чи}} и {{-de|джи}}, ведь {{e|и}} там звучит «и»: {{cidade|си-да́-джи|город}}. В Португалии — обычные «т» и «д».",
+    "examples": [
+      {
+        "text": "tia",
+        "ipa": "/ˈt͡ʃi.ɐ/",
+        "soundRu": "чи́-а",
+        "en": "aunt",
+        "ru": "тётя",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈti.ɐ/",
+            "soundRu": "ти́-а"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/tia.br.mp3",
+          "pt": "audio/pt/reading/tia.pt.mp3"
+        }
+      },
+      {
+        "text": "dia",
+        "ipa": "/ˈd͡ʒi.ɐ/",
+        "soundRu": "джи́-а",
+        "en": "day",
+        "ru": "день",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈdi.ɐ/",
+            "soundRu": "ди́-а"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/dia.br.mp3",
+          "pt": "audio/pt/reading/dia.pt.mp3"
+        }
+      },
+      {
+        "text": "cidade",
+        "ipa": "/si.ˈda.d͡ʒi/",
+        "soundRu": "си-да́-джи",
+        "en": "city",
+        "ru": "город",
+        "variants": {
+          "pt": {
+            "ipa": "/si.ˈda.dɨ/",
+            "soundRu": "си-да́д"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/cidade.br.mp3",
+          "pt": "audio/pt/reading/cidade.pt.mp3"
+        }
+      },
+      {
+        "text": "noite",
+        "ipa": "/ˈnoj.t͡ʃi/",
+        "soundRu": "но́й-чи",
+        "en": "night",
+        "ru": "ночь",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈnoj.tɨ/",
+            "soundRu": "нойт"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/noite.br.mp3",
+          "pt": "audio/pt/reading/noite.pt.mp3"
+        }
+      },
+      {
+        "text": "tarde",
+        "ipa": "/ˈtah.d͡ʒi/",
+        "soundRu": "та́х-джи",
+        "en": "afternoon; late",
+        "ru": "день; поздно",
+        "variants": {
+          "pt": {
+            "ipa": "/ˈtaɾ.dɨ/",
+            "soundRu": "тард"
+          }
+        },
+        "audio": {
+          "br": "audio/pt/reading/tarde.br.mp3",
+          "pt": "audio/pt/reading/tarde.pt.mp3"
+        }
+      }
+    ],
+    "categories": [
+      "letters"
+    ],
+    "verified": false
+  }
+]

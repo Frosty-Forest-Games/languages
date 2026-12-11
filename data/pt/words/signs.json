@@ -1,0 +1,820 @@
+[
+  {
+    "id": "entrada",
+    "text": "a entrada",
+    "en": "Entrance",
+    "ru": "Вход",
+    "gender": "f",
+    "ipa": "/a ẽ.ˈtɾa.dɐ/",
+    "soundEn": "ah ehⁿ-TRAH-duh",
+    "soundRu": "а эⁿ-тра́-да",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 1
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ẽ.ˈtɾa.dɐ/",
+        "soundEn": "uh ehⁿ-TRAH-duh",
+        "soundRu": "а эⁿ-тра́-да"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/entrada.br.mp3",
+      "pt": "audio/pt/words/entrada.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "saida",
+    "text": "a saída",
+    "en": "Exit",
+    "ru": "Выход",
+    "gender": "f",
+    "ipa": "/a sa.ˈi.dɐ/",
+    "soundEn": "ah sah-EE-duh",
+    "soundRu": "а са-и́-да",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 2
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ sɐ.ˈi.dɐ/",
+        "soundEn": "uh suh-EE-duh",
+        "soundRu": "а са-и́-да"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/saida.br.mp3",
+      "pt": "audio/pt/words/saida.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "saida-de-emergencia",
+    "text": "a saída de emergência",
+    "en": "Emergency exit",
+    "ru": "Запасный выход",
+    "gender": "f",
+    "ipa": "/a sa.ˈi.dɐ d͡ʒi e.meh.ˈʒẽ.sjɐ/",
+    "soundEn": "ah sah-EE-duh jee eh-mehh-ZHEHⁿ-syuh",
+    "soundRu": "а са-и́-да джи э-мэх-жэ́ⁿ-ся",
+    "breakdown": [
+      {
+        "text": "a saída",
+        "soundRu": "а са-и́-да",
+        "en": "exit",
+        "ru": "выход"
+      },
+      {
+        "text": "de",
+        "soundRu": "джи",
+        "en": "of",
+        "ru": "на случай"
+      },
+      {
+        "text": "emergência",
+        "soundRu": "э-мэх-жэ́ⁿ-ся",
+        "en": "emergency",
+        "ru": "чрезвычайная ситуация"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 3
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ sɐ.ˈi.dɐ dɨ i.mɨɾ.ˈʒẽ.sjɐ/",
+        "soundEn": "uh suh-EE-duh duh ee-muhr-ZHEHⁿ-syuh",
+        "soundRu": "а са-и́-да ды и-мыр-жэ́ⁿ-ся",
+        "breakdown": [
+          {
+            "text": "a saída",
+            "soundRu": "а са-и́-да",
+            "en": "exit",
+            "ru": "выход"
+          },
+          {
+            "text": "de",
+            "soundRu": "ды",
+            "en": "of",
+            "ru": "на случай"
+          },
+          {
+            "text": "emergência",
+            "soundRu": "и-мыр-жэ́ⁿ-ся",
+            "en": "emergency",
+            "ru": "чрезвычайная ситуация"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/saida-de-emergencia.br.mp3",
+      "pt": "audio/pt/words/saida-de-emergencia.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "aberto",
+    "text": "aberto",
+    "en": "Open",
+    "ru": "Открыто",
+    "ipa": "/a.ˈbɛh.tu/",
+    "soundEn": "ah-BEHH-too",
+    "soundRu": "а-бэ́х-ту",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 4
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ.ˈbɛɾ.tu/",
+        "soundEn": "uh-BEHR-too",
+        "soundRu": "а-бэ́р-ту"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/aberto.br.mp3",
+      "pt": "audio/pt/words/aberto.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "fechado",
+    "text": "fechado",
+    "en": "Closed",
+    "ru": "Закрыто",
+    "ipa": "/fe.ˈʃa.du/",
+    "soundEn": "feh-SHAH-doo",
+    "soundRu": "фэ-ша́-ду",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 5
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/fɨ.ˈʃa.du/",
+        "soundEn": "fuh-SHAH-doo",
+        "soundRu": "фы-ша́-ду"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/fechado.br.mp3",
+      "pt": "audio/pt/words/fechado.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "empurre",
+    "text": "empurre",
+    "en": "Push",
+    "ru": "От себя",
+    "ipa": "/ẽ.ˈpu.hi/",
+    "soundEn": "ehⁿ-POO-hee",
+    "soundRu": "эⁿ-пу́-хи",
+    "context": "Осторожно: похожее {{puxe|пу́-ши|тяните}} значит как раз «к себе».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 6
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ẽ.ˈpu.ʁɨ/",
+        "soundEn": "ehⁿ-POOR",
+        "soundRu": "эⁿ-пу́р"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/empurre.br.mp3",
+      "pt": "audio/pt/words/empurre.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "puxe",
+    "text": "puxe",
+    "en": "Pull",
+    "ru": "К себе",
+    "ipa": "/ˈpu.ʃi/",
+    "soundEn": "POO-shee",
+    "soundRu": "пу́-ши",
+    "context": "Звучит почти как английское {{en:push}}, а значит наоборот — «тяните на себя».",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 7
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈpu.ʃɨ/",
+        "soundEn": "poosh",
+        "soundRu": "пуш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/puxe.br.mp3",
+      "pt": "audio/pt/words/puxe.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "banheiro",
+    "text": "o banheiro",
+    "en": "Toilet",
+    "ru": "Туалет",
+    "gender": "m",
+    "ipa": "/u ba.ˈɲej.ɾu/",
+    "soundEn": "oo bah-NYAY-roo",
+    "soundRu": "у ба-не́й-ру",
+    "context": "В Бразилии — {{o banheiro|у ба-не́й-ру|туалет}}, в Португалии — {{a casa de banho|а ка́-за ды ба́-ню|туалет}} (дословно «комната для мытья»).",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 8
+    },
+    "variants": {
+      "pt": {
+        "text": "a casa de banho",
+        "gender": "f",
+        "ipa": "/ɐ ˈka.zɐ dɨ ˈbɐ.ɲu/",
+        "soundEn": "uh KAH-zuh duh BUH-nyoo",
+        "soundRu": "а ка́-за ды ба́-ню"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/banheiro.br.mp3",
+      "pt": "audio/pt/words/banheiro.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "homens",
+    "text": "homens",
+    "en": "Men",
+    "ru": "Мужской (туалет)",
+    "ipa": "/ˈɔ.mẽj̃s/",
+    "soundEn": "AW-mayⁿs",
+    "soundRu": "о́-мэⁿйс",
+    "context": "В Бразилии на дверях пишут и {{masculino|мас-ку-ли́-ну|мужской}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 9
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈɔ.mɐ̃j̃ʃ/",
+        "soundEn": "AW-maiⁿsh",
+        "soundRu": "о́-маⁿйш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/homens.br.mp3",
+      "pt": "audio/pt/words/homens.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "mulheres",
+    "text": "mulheres",
+    "en": "Women",
+    "ru": "Женский (туалет)",
+    "ipa": "/mu.ˈʎɛ.ɾis/",
+    "soundEn": "moo-LYEH-rees",
+    "soundRu": "му-ле́-рис",
+    "context": "В Бразилии на дверях пишут и {{feminino|фэ-ми-ни́-ну|женский}}. В Португалии чаще {{senhoras|сы-ньо́-раш|дамы}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 10
+    },
+    "variants": {
+      "pt": {
+        "text": "senhoras",
+        "en": "Ladies",
+        "ru": "Женский (туалет), дословно «дамы»",
+        "ipa": "/sɨ.ˈɲɔ.ɾɐʃ/",
+        "soundEn": "suh-NYAW-ruhsh",
+        "soundRu": "сы-ньо́-раш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/mulheres.br.mp3",
+      "pt": "audio/pt/words/mulheres.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "farmacia",
+    "text": "a farmácia",
+    "en": "Pharmacy",
+    "ru": "Аптека",
+    "gender": "f",
+    "ipa": "/a fah.ˈma.sjɐ/",
+    "soundEn": "ah fahh-MAH-syuh",
+    "soundRu": "а фах-ма́-ся",
+    "categories": [
+      "health",
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 11
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ fɐɾ.ˈma.sjɐ/",
+        "soundEn": "uh fuhr-MAH-syuh",
+        "soundRu": "а фар-ма́-ся"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/farmacia.br.mp3",
+      "pt": "audio/pt/words/farmacia.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "caixa",
+    "text": "a caixa",
+    "en": "Checkout",
+    "ru": "Касса",
+    "gender": "f",
+    "ipa": "/a ˈkaj.ʃɐ/",
+    "soundEn": "ah KAI-shuh",
+    "soundRu": "а ка́й-ша",
+    "context": "Ещё значит «коробка». Банкомат — {{o caixa eletrônico|у ка́й-ша э-лэ-тро́-ни-ку|банкомат}} в Бразилии и {{o multibanco|у мул-ти-ба́ⁿ-ку|банкомат}} в Португалии.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 12
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ˈkaj.ʃɐ/",
+        "soundEn": "uh KAI-shuh",
+        "soundRu": "а ка́й-ша"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/caixa.br.mp3",
+      "pt": "audio/pt/words/caixa.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "proibido",
+    "text": "proibido",
+    "en": "Forbidden",
+    "ru": "Запрещено",
+    "ipa": "/pɾo.i.ˈbi.du/",
+    "soundEn": "proh-ee-BEE-doo",
+    "soundRu": "про-и-би́-ду",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 13
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/pɾu.i.ˈbi.du/",
+        "soundEn": "proo-ee-BEE-doo",
+        "soundRu": "пру-и-би́-ду"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/proibido.br.mp3",
+      "pt": "audio/pt/words/proibido.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "proibida-a-entrada",
+    "text": "proibida a entrada",
+    "en": "No entry",
+    "ru": "Вход воспрещён",
+    "ipa": "/pɾo.i.ˈbi.dɐ a ẽ.ˈtɾa.dɐ/",
+    "soundEn": "proh-ee-BEE-duh ah ehⁿ-TRAH-duh",
+    "soundRu": "про-и-би́-да а эⁿ-тра́-да",
+    "breakdown": [
+      {
+        "text": "proibida",
+        "soundRu": "про-и-би́-да",
+        "en": "forbidden",
+        "ru": "запрещена"
+      },
+      {
+        "text": "a entrada",
+        "soundRu": "а эⁿ-тра́-да",
+        "en": "the entry",
+        "ru": "вход"
+      }
+    ],
+    "context": "Пишут и {{entrada proibida|эⁿ-тра́-да про-и-би́-да|вход запрещён}}. {{A entrada|а эⁿ-тра́-да|вход}} женского рода, поэтому {{proibida|про-и-би́-да|запрещена}}, а не {{proibido|про-и-би́-ду|запрещён}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 14
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/pɾu.i.ˈbi.dɐ ɐ ẽ.ˈtɾa.dɐ/",
+        "soundEn": "proo-ee-BEE-duh uh ehⁿ-TRAH-duh",
+        "soundRu": "пру-и-би́-да а эⁿ-тра́-да",
+        "breakdown": [
+          {
+            "text": "proibida",
+            "soundRu": "пру-и-би́-да",
+            "en": "forbidden",
+            "ru": "запрещена"
+          },
+          {
+            "text": "a entrada",
+            "soundRu": "а эⁿ-тра́-да",
+            "en": "the entry",
+            "ru": "вход"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/proibida-a-entrada.br.mp3",
+      "pt": "audio/pt/words/proibida-a-entrada.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "proibido-fumar",
+    "text": "proibido fumar",
+    "en": "No smoking",
+    "ru": "Курить запрещено",
+    "ipa": "/pɾo.i.ˈbi.du fu.ˈmah/",
+    "soundEn": "proh-ee-BEE-doo foo-MAHH",
+    "soundRu": "про-и-би́-ду фу-ма́х",
+    "breakdown": [
+      {
+        "text": "proibido",
+        "soundRu": "про-и-би́-ду",
+        "en": "forbidden",
+        "ru": "запрещено"
+      },
+      {
+        "text": "fumar",
+        "soundRu": "фу-ма́х",
+        "en": "to smoke",
+        "ru": "курить"
+      }
+    ],
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 15
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/pɾu.i.ˈbi.du fu.ˈmaɾ/",
+        "soundEn": "proo-ee-BEE-doo foo-MAHR",
+        "soundRu": "пру-и-би́-ду фу-ма́р",
+        "breakdown": [
+          {
+            "text": "proibido",
+            "soundRu": "пру-и-би́-ду",
+            "en": "forbidden",
+            "ru": "запрещено"
+          },
+          {
+            "text": "fumar",
+            "soundRu": "фу-ма́р",
+            "en": "to smoke",
+            "ru": "курить"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/proibido-fumar.br.mp3",
+      "pt": "audio/pt/words/proibido-fumar.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ponto-de-onibus",
+    "text": "o ponto de ônibus",
+    "en": "Bus stop",
+    "ru": "Остановка",
+    "gender": "m",
+    "ipa": "/u ˈpõ.tu d͡ʒi ˈo.ni.bus/",
+    "soundEn": "oo POHⁿ-too jee OH-nee-boos",
+    "soundRu": "у по́ⁿ-ту джи о́-ни-бус",
+    "breakdown": [
+      {
+        "text": "o ponto",
+        "soundRu": "у по́ⁿ-ту",
+        "en": "point",
+        "ru": "точка"
+      },
+      {
+        "text": "de",
+        "soundRu": "джи",
+        "en": "of",
+        "ru": "для"
+      },
+      {
+        "text": "ônibus",
+        "soundRu": "о́-ни-бус",
+        "en": "bus",
+        "ru": "автобус"
+      }
+    ],
+    "context": "Автобус в Бразилии — {{o ônibus|у о́-ни-бус|автобус}}, в Португалии — {{o autocarro|у ау-то-ка́-ру|автобус}}. Остановка там — {{a paragem|а па-ра́-жаⁿй|остановка}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 16
+    },
+    "variants": {
+      "pt": {
+        "text": "a paragem",
+        "gender": "f",
+        "ipa": "/ɐ pɐ.ˈɾa.ʒɐ̃j̃/",
+        "soundEn": "uh puh-RAH-zhaiⁿ",
+        "soundRu": "а па-ра́-жаⁿй",
+        "breakdown": [
+          {
+            "text": "a paragem",
+            "soundRu": "а па-ра́-жаⁿй",
+            "en": "stop",
+            "ru": "остановка"
+          }
+        ]
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ponto-de-onibus.br.mp3",
+      "pt": "audio/pt/words/ponto-de-onibus.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "estacao",
+    "text": "a estação",
+    "en": "Station",
+    "ru": "Станция, вокзал",
+    "gender": "f",
+    "ipa": "/a is.ta.ˈsɐ̃w̃/",
+    "soundEn": "ah ees-tah-SOWⁿ",
+    "soundRu": "а ис-та-са́ⁿу",
+    "context": "Метро — {{o metrô|у мэ-тро́|метро}} в Бразилии и {{o metro|у мэ́-тру|метро}} в Португалии.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 17
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ ɨʃ.tɐ.ˈsɐ̃w̃/",
+        "soundEn": "uh uhsh-tuh-SOWⁿ",
+        "soundRu": "а ыш-та-са́ⁿу"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/estacao.br.mp3",
+      "pt": "audio/pt/words/estacao.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "promocao",
+    "text": "a promoção",
+    "en": "Special offer",
+    "ru": "Акция, скидка",
+    "gender": "f",
+    "ipa": "/a pɾo.mo.ˈsɐ̃w̃/",
+    "soundEn": "ah proh-moh-SOWⁿ",
+    "soundRu": "а про-мо-са́ⁿу",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 18
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐ pɾu.mu.ˈsɐ̃w̃/",
+        "soundEn": "uh proo-moo-SOWⁿ",
+        "soundRu": "а пру-му-са́ⁿу"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/promocao.br.mp3",
+      "pt": "audio/pt/words/promocao.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "cuidado",
+    "text": "cuidado",
+    "en": "Caution",
+    "ru": "Осторожно",
+    "ipa": "/kuj.ˈda.du/",
+    "soundEn": "kooy-DAH-doo",
+    "soundRu": "куй-да́-ду",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 19
+    },
+    "audio": {
+      "br": "audio/pt/words/cuidado.br.mp3",
+      "pt": "audio/pt/words/cuidado.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "perigo",
+    "text": "perigo",
+    "en": "Danger",
+    "ru": "Опасно",
+    "ipa": "/pe.ˈɾi.ɡu/",
+    "soundEn": "peh-REE-goo",
+    "soundRu": "пэ-ри́-гу",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 20
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/pɨ.ˈɾi.ɡu/",
+        "soundEn": "puh-REE-goo",
+        "soundRu": "пы-ри́-гу"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/perigo.br.mp3",
+      "pt": "audio/pt/words/perigo.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "livre",
+    "text": "livre",
+    "en": "Vacant, free",
+    "ru": "Свободно",
+    "ipa": "/ˈli.vɾi/",
+    "soundEn": "LEE-vree",
+    "soundRu": "ли́-ври",
+    "context": "Свободно (место, туалет), но не «бесплатно». Бесплатно — {{grátis|гра́-чис|бесплатно}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 21
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ˈli.vɾɨ/",
+        "soundEn": "LEE-vruh",
+        "soundRu": "ли́-вры"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/livre.br.mp3",
+      "pt": "audio/pt/words/livre.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "ocupado",
+    "text": "ocupado",
+    "en": "Occupied",
+    "ru": "Занято",
+    "ipa": "/o.ku.ˈpa.du/",
+    "soundEn": "oh-koo-PAH-doo",
+    "soundRu": "о-ку-па́-ду",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 22
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɔ.ku.ˈpa.du/",
+        "soundEn": "aw-koo-PAH-doo",
+        "soundRu": "о-ку-па́-ду"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/ocupado.br.mp3",
+      "pt": "audio/pt/words/ocupado.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "informacoes",
+    "text": "as informações",
+    "en": "Information",
+    "ru": "Справочная, информация",
+    "gender": "f",
+    "ipa": "/as ĩ.foh.ma.ˈsõj̃s/",
+    "soundEn": "ahs eeⁿ-fohh-mah-SOYⁿS",
+    "soundRu": "ас иⁿ-фох-ма-со́ⁿйс",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 23
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/ɐʃ ĩ.fuɾ.mɐ.ˈsõj̃ʃ/",
+        "soundEn": "uhsh eeⁿ-foor-muh-SOYⁿSH",
+        "soundRu": "аш иⁿ-фур-ма-со́ⁿйш"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/informacoes.br.mp3",
+      "pt": "audio/pt/words/informacoes.pt.mp3"
+    },
+    "verified": false
+  },
+  {
+    "id": "elevador",
+    "text": "o elevador",
+    "en": "Lift, elevator",
+    "ru": "Лифт",
+    "gender": "m",
+    "ipa": "/u e.le.va.ˈdoh/",
+    "soundEn": "oo eh-leh-vah-DOHH",
+    "soundRu": "у э-лэ-ва-до́х",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 24
+    },
+    "variants": {
+      "pt": {
+        "ipa": "/u i.lɨ.vɐ.ˈdoɾ/",
+        "soundEn": "oo ee-luh-vuh-DOHR",
+        "soundRu": "у и-лы-ва-до́р"
+      }
+    },
+    "audio": {
+      "br": "audio/pt/words/elevador.br.mp3",
+      "pt": "audio/pt/words/elevador.pt.mp3"
+    },
+    "verified": false
+  }
+]
