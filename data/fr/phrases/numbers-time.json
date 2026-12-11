@@ -36,6 +36,7 @@
   },
   {
     "id": "on-est-le-combien",
+    "concept": "whats-the-date-today",
     "text": "On est le combien aujourd'hui ?",
     "en": "What's the date today?",
     "ru": "Какое сегодня число?",
@@ -71,6 +72,7 @@
   },
   {
     "id": "cest-ouvert-jusqua-quelle-heure",
+    "concept": "what-time-does-it-close",
     "text": "C'est ouvert jusqu'à quelle heure ?",
     "en": "Until what time is it open?",
     "ru": "До скольки открыто?",
@@ -215,6 +217,7 @@
   },
   {
     "id": "ca-prend-combien-de-temps",
+    "concept": "how-long-does-it-take",
     "text": "Ça prend combien de temps ?",
     "en": "How long does it take?",
     "ru": "Сколько это займёт?",
@@ -290,6 +293,7 @@
   },
   {
     "id": "a-demain",
+    "concept": "see-you-tomorrow",
     "text": "À demain !",
     "en": "See you tomorrow!",
     "ru": "До завтра!",
@@ -319,6 +323,7 @@
   },
   {
     "id": "il-est-trois-heures-et-demie",
+    "concept": "its-half-past-three",
     "text": "Il est trois heures et demie",
     "en": "It's half past three",
     "ru": "Сейчас половина четвёртого",
@@ -394,6 +399,7 @@
   },
   {
     "id": "deux-billets-svp",
+    "concept": "two-tickets-please",
     "text": "Deux billets, s'il vous plaît",
     "en": "Two tickets, please",
     "ru": "Два билета, пожалуйста",
@@ -429,6 +435,7 @@
   },
   {
     "id": "une-table-pour-deux",
+    "concept": "a-table-for-two-please",
     "text": "Une table pour deux, s'il vous plaît",
     "en": "A table for two, please",
     "ru": "Столик на двоих, пожалуйста",
@@ -469,6 +476,7 @@
   },
   {
     "id": "quel-est-votre-numero",
+    "concept": "whats-your-number",
     "text": "Quel est votre numéro de téléphone ?",
     "en": "What's your phone number?",
     "ru": "Какой у вас номер телефона?",
@@ -545,6 +553,7 @@
   },
   {
     "id": "vous-avez-quel-age",
+    "concept": "how-old-are-you",
     "text": "Vous avez quel âge ?",
     "en": "How old are you?",
     "ru": "Сколько вам лет?",
@@ -580,6 +589,7 @@
   },
   {
     "id": "jai-trente-ans",
+    "concept": "im-thirty",
     "text": "J'ai trente ans",
     "en": "I'm thirty",
     "ru": "Мне тридцать лет",

@@ -1,6 +1,7 @@
 [
   {
     "id": "bonjour",
+    "concept": "hello",
     "text": "bonjour",
     "en": "Hello / Good day",
     "ru": "Здравствуйте / Добрый день",
@@ -20,6 +21,7 @@
   },
   {
     "id": "bonsoir",
+    "concept": "good-evening",
     "text": "bonsoir",
     "en": "Good evening",
     "ru": "Добрый вечер",
@@ -58,6 +60,7 @@
   },
   {
     "id": "au-revoir",
+    "concept": "goodbye",
     "text": "au revoir",
     "en": "Goodbye",
     "ru": "До свидания",
@@ -96,6 +99,7 @@
   },
   {
     "id": "merci",
+    "concept": "thank-you",
     "text": "merci",
     "en": "Thank you",
     "ru": "Спасибо",
@@ -115,6 +119,7 @@
   },
   {
     "id": "sil-vous-plait",
+    "concept": "please-when-asking",
     "text": "s'il vous plaît",
     "en": "Please",
     "ru": "Пожалуйста (в просьбе)",
@@ -134,6 +139,7 @@
   },
   {
     "id": "oui",
+    "concept": "yes",
     "text": "oui",
     "en": "Yes",
     "ru": "Да",
@@ -154,6 +160,7 @@
   },
   {
     "id": "non",
+    "concept": "no",
     "text": "non",
     "en": "No",
     "ru": "Нет",
@@ -174,6 +181,7 @@
   },
   {
     "id": "daccord",
+    "concept": "ok",
     "text": "d'accord",
     "en": "OK, agreed",
     "ru": "Хорошо, согласен",
@@ -194,6 +202,7 @@
   },
   {
     "id": "excusez-moi",
+    "concept": "excuse-me",
     "text": "excusez-moi",
     "en": "Excuse me",
     "ru": "Извините",
@@ -232,6 +241,7 @@
   },
   {
     "id": "desole",
+    "concept": "sorry",
     "text": "désolé",
     "en": "I'm sorry",
     "ru": "Мне очень жаль, извините",
@@ -251,6 +261,7 @@
   },
   {
     "id": "monsieur",
+    "concept": "sir",
     "text": "monsieur",
     "gender": "m",
     "en": "Sir (to a man)",
@@ -272,6 +283,7 @@
   },
   {
     "id": "madame",
+    "concept": "madam",
     "text": "madame",
     "gender": "f",
     "en": "Madam (to a woman)",
@@ -293,6 +305,7 @@
   },
   {
     "id": "de-rien",
+    "concept": "youre-welcome",
     "text": "de rien",
     "en": "You're welcome",
     "ru": "Не за что",
@@ -331,6 +344,7 @@
   },
   {
     "id": "enchante",
+    "concept": "nice-to-meet-you",
     "text": "enchanté",
     "en": "Nice to meet you",
     "ru": "Очень приятно",
@@ -350,6 +364,7 @@
   },
   {
     "id": "ca-va",
+    "concept": "how-are-you",
     "text": "ça va ?",
     "en": "How are you? / Fine",
     "ru": "Как дела? / Нормально",
@@ -369,6 +384,7 @@
   },
   {
     "id": "bonne-nuit",
+    "concept": "good-night",
     "text": "bonne nuit",
     "en": "Good night",
     "ru": "Спокойной ночи",
@@ -388,6 +404,7 @@
   },
   {
     "id": "a-bientot",
+    "concept": "see-you-soon",
     "text": "à bientôt",
     "en": "See you soon",
     "ru": "До скорого",
@@ -406,6 +423,7 @@
   },
   {
     "id": "bon-appetit",
+    "concept": "enjoy-your-meal",
     "text": "bon appétit",
     "en": "Enjoy your meal",
     "ru": "Приятного аппетита",
@@ -426,6 +444,7 @@
   },
   {
     "id": "sante",
+    "concept": "cheers",
     "text": "santé !",
     "en": "Cheers!",
     "ru": "За здоровье!",
@@ -446,6 +465,7 @@
   },
   {
     "id": "tu",
+    "concept": "you",
     "text": "tu",
     "en": "You (informal)",
     "ru": "Ты",
@@ -466,6 +486,7 @@
   },
   {
     "id": "vous",
+    "concept": "you-polite-plural",
     "text": "vous",
     "en": "You (polite; plural)",
     "ru": "Вы",

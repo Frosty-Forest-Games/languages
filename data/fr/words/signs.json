@@ -1,6 +1,7 @@
 [
   {
     "id": "entree",
+    "concept": "entrance-in-the-wild",
     "text": "l'entrée",
     "gender": "f",
     "en": "Entrance",
@@ -21,6 +22,7 @@
   },
   {
     "id": "sortie",
+    "concept": "exit",
     "text": "la sortie",
     "gender": "f",
     "en": "Exit",
@@ -41,6 +43,7 @@
   },
   {
     "id": "ouvert",
+    "concept": "open",
     "text": "ouvert",
     "en": "Open",
     "ru": "Открыто",
@@ -60,6 +63,7 @@
   },
   {
     "id": "ferme",
+    "concept": "closed",
     "text": "fermé",
     "en": "Closed",
     "ru": "Закрыто",
@@ -79,6 +83,7 @@
   },
   {
     "id": "poussez",
+    "concept": "push",
     "text": "poussez",
     "en": "Push",
     "ru": "От себя",
@@ -98,6 +103,7 @@
   },
   {
     "id": "tirez",
+    "concept": "pull",
     "text": "tirez",
     "en": "Pull",
     "ru": "На себя",
@@ -117,6 +123,7 @@
   },
   {
     "id": "toilettes",
+    "concept": "toilet",
     "text": "les toilettes",
     "gender": "f",
     "en": "Toilets",
@@ -137,6 +144,7 @@
   },
   {
     "id": "hommes",
+    "concept": "man",
     "text": "hommes",
     "gender": "m",
     "en": "Men (toilets)",
@@ -157,6 +165,7 @@
   },
   {
     "id": "femmes",
+    "concept": "woman",
     "text": "femmes",
     "gender": "f",
     "en": "Women (toilets)",
@@ -177,6 +186,7 @@
   },
   {
     "id": "sortie-de-secours",
+    "concept": "emergency-exit",
     "text": "la sortie de secours",
     "gender": "f",
     "en": "Emergency exit",
@@ -235,6 +245,7 @@
   },
   {
     "id": "caisse",
+    "concept": "cash-desk-checkout",
     "text": "la caisse",
     "gender": "f",
     "en": "Checkout, till",
@@ -254,6 +265,7 @@
   },
   {
     "id": "pharmacie",
+    "concept": "pharmacy",
     "text": "la pharmacie",
     "gender": "f",
     "en": "Pharmacy",
@@ -275,6 +287,7 @@
   },
   {
     "id": "arret",
+    "concept": "stop",
     "text": "l'arrêt",
     "gender": "m",
     "en": "Stop (bus, tram)",
@@ -295,6 +308,7 @@
   },
   {
     "id": "gare",
+    "concept": "railway-station",
     "text": "la gare",
     "gender": "f",
     "en": "Railway station",
@@ -315,6 +329,7 @@
   },
   {
     "id": "soldes",
+    "concept": "sale",
     "text": "les soldes",
     "gender": "m",
     "en": "Sale",
@@ -335,6 +350,7 @@
   },
   {
     "id": "complet",
+    "concept": "full",
     "text": "complet",
     "en": "Full, no vacancies",
     "ru": "Мест нет",
@@ -354,6 +370,7 @@
   },
   {
     "id": "libre",
+    "concept": "free",
     "text": "libre",
     "en": "Free, vacant",
     "ru": "Свободно",
@@ -373,6 +390,7 @@
   },
   {
     "id": "occupe",
+    "concept": "busy",
     "text": "occupé",
     "en": "Occupied, busy",
     "ru": "Занято",
@@ -411,6 +429,7 @@
   },
   {
     "id": "renseignements",
+    "concept": "information",
     "text": "les renseignements",
     "gender": "m",
     "en": "Information desk",
@@ -430,6 +449,7 @@
   },
   {
     "id": "attention",
+    "concept": "attention",
     "text": "attention",
     "en": "Caution, watch out",
     "ru": "Внимание, осторожно",
@@ -450,6 +470,7 @@
   },
   {
     "id": "prive",
+    "concept": "private-property",
     "text": "privé",
     "en": "Private",
     "ru": "Частное, посторонним вход воспрещён",
@@ -468,6 +489,7 @@
   },
   {
     "id": "horaires",
+    "concept": "opening-hours",
     "text": "les horaires d'ouverture",
     "gender": "m",
     "en": "Opening hours",
@@ -507,6 +529,7 @@
   },
   {
     "id": "en-panne",
+    "concept": "broken",
     "text": "en panne",
     "en": "Out of order",
     "ru": "Не работает",

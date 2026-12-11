@@ -255,6 +255,7 @@
   },
   {
     "id": "jai-besoin-de",
+    "concept": "mchirdeba",
     "text": "j'ai besoin de",
     "en": "I need",
     "ru": "Мне нужен, нужно",
@@ -2070,6 +2071,7 @@
   },
   {
     "id": "argent",
+    "concept": "money",
     "text": "l'argent",
     "gender": "m",
     "en": "Money",
@@ -2090,6 +2092,7 @@
   },
   {
     "id": "carte",
+    "concept": "card",
     "text": "la carte",
     "gender": "f",
     "en": "Card (bank card); menu; map",
@@ -2110,6 +2113,7 @@
   },
   {
     "id": "liquide",
+    "concept": "cash",
     "text": "le liquide",
     "gender": "m",
     "en": "Cash",
@@ -2130,6 +2134,7 @@
   },
   {
     "id": "addition",
+    "concept": "the-bill",
     "text": "l'addition",
     "gender": "f",
     "en": "The bill",
@@ -2171,6 +2176,7 @@
   },
   {
     "id": "billet",
+    "concept": "ticket",
     "text": "le billet",
     "gender": "m",
     "en": "Ticket; banknote",
@@ -2192,6 +2198,7 @@
   },
   {
     "id": "medecin",
+    "concept": "doctor-health",
     "text": "le médecin",
     "gender": "m",
     "en": "Doctor",
@@ -2212,6 +2219,7 @@
   },
   {
     "id": "cle",
+    "concept": "key",
     "text": "la clé",
     "gender": "f",
     "en": "Key",

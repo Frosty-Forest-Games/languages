@@ -1,6 +1,7 @@
 [
   {
     "id": "eau",
+    "concept": "water",
     "text": "l'eau",
     "gender": "f",
     "en": "Water",
@@ -21,6 +22,7 @@
   },
   {
     "id": "pain",
+    "concept": "bread",
     "text": "le pain",
     "gender": "m",
     "en": "Bread",
@@ -37,6 +39,7 @@
   },
   {
     "id": "fruits",
+    "concept": "fruit",
     "text": "les fruits",
     "gender": "m",
     "en": "Fruit",
@@ -53,6 +56,7 @@
   },
   {
     "id": "pomme",
+    "concept": "apple",
     "text": "la pomme",
     "gender": "f",
     "en": "Apple",
@@ -69,6 +73,7 @@
   },
   {
     "id": "poire",
+    "concept": "pear",
     "text": "la poire",
     "gender": "f",
     "en": "Pear",
@@ -84,6 +89,7 @@
   },
   {
     "id": "peche",
+    "concept": "peach",
     "text": "la pêche",
     "gender": "f",
     "en": "Peach",
@@ -100,6 +106,7 @@
   },
   {
     "id": "cerise",
+    "concept": "sweet-cherry",
     "text": "la cerise",
     "gender": "f",
     "en": "Cherry",
@@ -116,6 +123,7 @@
   },
   {
     "id": "fraise",
+    "concept": "strawberry",
     "text": "la fraise",
     "gender": "f",
     "en": "Strawberry",
@@ -146,6 +154,7 @@
   },
   {
     "id": "raisin",
+    "concept": "grapes",
     "text": "le raisin",
     "gender": "m",
     "en": "Grapes",
@@ -162,6 +171,7 @@
   },
   {
     "id": "orange",
+    "concept": "orange-food-fruit",
     "text": "l'orange",
     "gender": "f",
     "en": "Orange",
@@ -178,6 +188,7 @@
   },
   {
     "id": "citron",
+    "concept": "lemon",
     "text": "le citron",
     "gender": "m",
     "en": "Lemon",
@@ -193,6 +204,7 @@
   },
   {
     "id": "banane",
+    "concept": "banana",
     "text": "la banane",
     "gender": "f",
     "en": "Banana",
@@ -208,6 +220,7 @@
   },
   {
     "id": "melon",
+    "concept": "melon",
     "text": "le melon",
     "gender": "m",
     "en": "Melon",
@@ -240,6 +253,7 @@
   },
   {
     "id": "legumes",
+    "concept": "vegetables",
     "text": "les légumes",
     "gender": "m",
     "en": "Vegetables",
@@ -256,6 +270,7 @@
   },
   {
     "id": "pomme-de-terre",
+    "concept": "potato",
     "text": "la pomme de terre",
     "gender": "f",
     "en": "Potato",
@@ -272,6 +287,7 @@
   },
   {
     "id": "tomate",
+    "concept": "tomato",
     "text": "la tomate",
     "gender": "f",
     "en": "Tomato",
@@ -287,6 +303,7 @@
   },
   {
     "id": "concombre",
+    "concept": "cucumber",
     "text": "le concombre",
     "gender": "m",
     "en": "Cucumber",
@@ -303,6 +320,7 @@
   },
   {
     "id": "oignon",
+    "concept": "onion",
     "text": "l'oignon",
     "gender": "m",
     "en": "Onion",
@@ -319,6 +337,7 @@
   },
   {
     "id": "ail",
+    "concept": "garlic",
     "text": "l'ail",
     "gender": "m",
     "en": "Garlic",
@@ -334,6 +353,7 @@
   },
   {
     "id": "carotte",
+    "concept": "carrot",
     "text": "la carotte",
     "gender": "f",
     "en": "Carrot",
@@ -349,6 +369,7 @@
   },
   {
     "id": "chou",
+    "concept": "cabbage",
     "text": "le chou",
     "gender": "m",
     "en": "Cabbage",
@@ -365,6 +386,7 @@
   },
   {
     "id": "poivron",
+    "concept": "pepper",
     "text": "le poivron",
     "gender": "m",
     "en": "Bell pepper",
@@ -381,6 +403,7 @@
   },
   {
     "id": "aubergine",
+    "concept": "eggplant",
     "text": "l'aubergine",
     "gender": "f",
     "en": "Eggplant (aubergine)",
@@ -412,6 +435,7 @@
   },
   {
     "id": "champignon",
+    "concept": "mushroom",
     "text": "le champignon",
     "gender": "m",
     "en": "Mushroom",
@@ -428,6 +452,7 @@
   },
   {
     "id": "salade",
+    "concept": "salad",
     "text": "la salade",
     "gender": "f",
     "en": "Lettuce / salad",
@@ -444,6 +469,7 @@
   },
   {
     "id": "beurre",
+    "concept": "butter",
     "text": "le beurre",
     "gender": "m",
     "en": "Butter",
@@ -460,6 +486,7 @@
   },
   {
     "id": "fromage",
+    "concept": "cheese",
     "text": "le fromage",
     "gender": "m",
     "en": "Cheese",
@@ -476,6 +503,7 @@
   },
   {
     "id": "oeuf",
+    "concept": "egg",
     "text": "l'œuf",
     "gender": "m",
     "en": "Egg",
@@ -492,6 +520,7 @@
   },
   {
     "id": "sel",
+    "concept": "salt",
     "text": "le sel",
     "gender": "m",
     "en": "Salt",
@@ -507,6 +536,7 @@
   },
   {
     "id": "sucre",
+    "concept": "sugar",
     "text": "le sucre",
     "gender": "m",
     "en": "Sugar",
@@ -522,6 +552,7 @@
   },
   {
     "id": "poivre",
+    "concept": "black-pepper",
     "text": "le poivre",
     "gender": "m",
     "en": "Black pepper",
@@ -538,6 +569,7 @@
   },
   {
     "id": "riz",
+    "concept": "rice",
     "text": "le riz",
     "gender": "m",
     "en": "Rice",
@@ -554,6 +586,7 @@
   },
   {
     "id": "pates",
+    "concept": "pasta",
     "text": "les pâtes",
     "gender": "f",
     "en": "Pasta",
@@ -570,6 +603,7 @@
   },
   {
     "id": "farine",
+    "concept": "flour",
     "text": "la farine",
     "gender": "f",
     "en": "Flour",
@@ -585,6 +619,7 @@
   },
   {
     "id": "miel",
+    "concept": "honey",
     "text": "le miel",
     "gender": "m",
     "en": "Honey",
@@ -600,6 +635,7 @@
   },
   {
     "id": "huile",
+    "concept": "oil",
     "text": "l'huile",
     "gender": "f",
     "en": "Oil (cooking oil)",
@@ -648,6 +684,7 @@
   },
   {
     "id": "viande",
+    "concept": "meat",
     "text": "la viande",
     "gender": "f",
     "en": "Meat",
@@ -664,6 +701,7 @@
   },
   {
     "id": "poulet",
+    "concept": "chicken",
     "text": "le poulet",
     "gender": "m",
     "en": "Chicken",
@@ -679,6 +717,7 @@
   },
   {
     "id": "porc",
+    "concept": "pork",
     "text": "le porc",
     "gender": "m",
     "en": "Pork",
@@ -695,6 +734,7 @@
   },
   {
     "id": "boeuf",
+    "concept": "beef",
     "text": "le bœuf",
     "gender": "m",
     "en": "Beef",
@@ -711,6 +751,7 @@
   },
   {
     "id": "agneau",
+    "concept": "lamb",
     "text": "l'agneau",
     "gender": "m",
     "en": "Lamb",
@@ -743,6 +784,7 @@
   },
   {
     "id": "saucisse",
+    "concept": "sausage",
     "text": "la saucisse",
     "gender": "f",
     "en": "Sausage",
@@ -759,6 +801,7 @@
   },
   {
     "id": "poisson",
+    "concept": "fish",
     "text": "le poisson",
     "gender": "m",
     "en": "Fish",
@@ -822,6 +865,7 @@
   },
   {
     "id": "cafe",
+    "concept": "coffee",
     "text": "le café",
     "gender": "m",
     "en": "Coffee",
@@ -838,6 +882,7 @@
   },
   {
     "id": "the",
+    "concept": "tea",
     "text": "le thé",
     "gender": "m",
     "en": "Tea",
@@ -870,6 +915,7 @@
   },
   {
     "id": "lait",
+    "concept": "milk",
     "text": "le lait",
     "gender": "m",
     "en": "Milk",
@@ -886,6 +932,7 @@
   },
   {
     "id": "vin",
+    "concept": "wine",
     "text": "le vin",
     "gender": "m",
     "en": "Wine",
@@ -902,6 +949,7 @@
   },
   {
     "id": "biere",
+    "concept": "beer",
     "text": "la bière",
     "gender": "f",
     "en": "Beer",
@@ -949,6 +997,7 @@
   },
   {
     "id": "eau-gazeuse",
+    "concept": "sparkling-water",
     "text": "l'eau gazeuse",
     "gender": "f",
     "en": "Sparkling water",

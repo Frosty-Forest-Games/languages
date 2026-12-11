@@ -1,6 +1,7 @@
 [
   {
     "id": "couleur",
+    "concept": "colour",
     "text": "la couleur",
     "gender": "f",
     "en": "Colour",
@@ -17,6 +18,7 @@
   },
   {
     "id": "rouge",
+    "concept": "red",
     "text": "rouge",
     "en": "Red",
     "ru": "Красный",
@@ -32,6 +34,7 @@
   },
   {
     "id": "orange-couleur",
+    "concept": "orange",
     "text": "orange",
     "en": "Orange",
     "ru": "Оранжевый",
@@ -47,6 +50,7 @@
   },
   {
     "id": "jaune",
+    "concept": "yellow",
     "text": "jaune",
     "en": "Yellow",
     "ru": "Жёлтый",
@@ -61,6 +65,7 @@
   },
   {
     "id": "vert",
+    "concept": "green",
     "text": "vert",
     "en": "Green",
     "ru": "Зелёный",
@@ -76,6 +81,7 @@
   },
   {
     "id": "bleu",
+    "concept": "blue",
     "text": "bleu",
     "en": "Blue",
     "ru": "Синий, голубой",
@@ -91,6 +97,7 @@
   },
   {
     "id": "violet",
+    "concept": "violet",
     "text": "violet",
     "en": "Purple / violet",
     "ru": "Фиолетовый",
@@ -106,6 +113,7 @@
   },
   {
     "id": "rose",
+    "concept": "pink",
     "text": "rose",
     "en": "Pink",
     "ru": "Розовый",
@@ -121,6 +129,7 @@
   },
   {
     "id": "marron",
+    "concept": "brown",
     "text": "marron",
     "en": "Brown",
     "ru": "Коричневый",
@@ -136,6 +145,7 @@
   },
   {
     "id": "noir",
+    "concept": "black",
     "text": "noir",
     "en": "Black",
     "ru": "Чёрный",
@@ -151,6 +161,7 @@
   },
   {
     "id": "blanc",
+    "concept": "white",
     "text": "blanc",
     "en": "White",
     "ru": "Белый",
@@ -166,6 +177,7 @@
   },
   {
     "id": "gris",
+    "concept": "grey",
     "text": "gris",
     "en": "Grey",
     "ru": "Серый",
@@ -181,6 +193,7 @@
   },
   {
     "id": "dore",
+    "concept": "golden",
     "text": "doré",
     "en": "Golden",
     "ru": "Золотистый",
@@ -196,6 +209,7 @@
   },
   {
     "id": "clair",
+    "concept": "light",
     "text": "clair",
     "en": "Light (colour)",
     "ru": "Светлый",
@@ -211,6 +225,7 @@
   },
   {
     "id": "fonce",
+    "concept": "dark",
     "text": "foncé",
     "en": "Dark (colour)",
     "ru": "Тёмный (о цвете)",
@@ -226,6 +241,7 @@
   },
   {
     "id": "cercle",
+    "concept": "circle",
     "text": "le cercle",
     "gender": "m",
     "en": "Circle",
@@ -241,6 +257,7 @@
   },
   {
     "id": "carre",
+    "concept": "square",
     "text": "le carré",
     "gender": "m",
     "en": "Square",
@@ -256,6 +273,7 @@
   },
   {
     "id": "triangle",
+    "concept": "triangle",
     "text": "le triangle",
     "gender": "m",
     "en": "Triangle",
@@ -271,6 +289,7 @@
   },
   {
     "id": "rectangle",
+    "concept": "rectangle",
     "text": "le rectangle",
     "gender": "m",
     "en": "Rectangle",
@@ -286,6 +305,7 @@
   },
   {
     "id": "etoile",
+    "concept": "star",
     "text": "l'étoile",
     "gender": "f",
     "en": "Star",
@@ -301,6 +321,7 @@
   },
   {
     "id": "ligne",
+    "concept": "line",
     "text": "la ligne",
     "gender": "f",
     "en": "Line",
@@ -317,6 +338,7 @@
   },
   {
     "id": "coeur",
+    "concept": "heart",
     "text": "le cœur",
     "gender": "m",
     "en": "Heart",

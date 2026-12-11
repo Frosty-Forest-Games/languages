@@ -1,6 +1,7 @@
 [
   {
     "id": "cest-combien",
+    "concept": "how-much-is-it",
     "text": "C'est combien ?",
     "en": "How much is it?",
     "ru": "Сколько стоит?",
@@ -34,6 +35,7 @@
   },
   {
     "id": "je-ne-comprends-pas",
+    "concept": "i-dont-understand-phrase",
     "text": "Je ne comprends pas",
     "en": "I don't understand",
     "ru": "Я не понимаю",
@@ -73,6 +75,7 @@
   },
   {
     "id": "laddition",
+    "concept": "the-bill-please",
     "text": "L'addition, s'il vous plaît",
     "en": "The bill, please",
     "ru": "Счёт, пожалуйста",
@@ -106,6 +109,7 @@
   },
   {
     "id": "ou-est",
+    "concept": "where-is",
     "text": "Où est… ?",
     "en": "Where is…?",
     "ru": "Где находится…?",
@@ -238,6 +242,7 @@
   },
   {
     "id": "plus-lentement",
+    "concept": "speak-slower",
     "text": "Plus lentement, s'il vous plaît",
     "en": "More slowly, please",
     "ru": "Помедленнее, пожалуйста",
@@ -277,6 +282,7 @@
   },
   {
     "id": "vous-pouvez-repeter",
+    "concept": "please-repeat",
     "text": "Vous pouvez répéter ?",
     "en": "Could you repeat?",
     "ru": "Повторите, пожалуйста?",
@@ -315,6 +321,7 @@
   },
   {
     "id": "je-peux-payer-par-carte",
+    "concept": "can-i-pay-by-card",
     "text": "Je peux payer par carte ?",
     "en": "Can I pay by card?",
     "ru": "Можно заплатить картой?",
@@ -365,6 +372,7 @@
   },
   {
     "id": "ou-sont-les-toilettes",
+    "concept": "where-is-the-toilet",
     "text": "Où sont les toilettes ?",
     "en": "Where are the toilets?",
     "ru": "Где туалет?",
@@ -404,6 +412,7 @@
   },
   {
     "id": "je-voudrais-ca",
+    "concept": "id-like-this",
     "text": "Je voudrais ça, s'il vous plaît",
     "en": "I'd like this, please",
     "ru": "Дайте вот это, пожалуйста",
@@ -449,6 +458,7 @@
   },
   {
     "id": "quest-ce-que-cest",
+    "concept": "what-is-this",
     "text": "Qu'est-ce que c'est ?",
     "en": "What is this?",
     "ru": "Что это?",
@@ -482,6 +492,7 @@
   },
   {
     "id": "je-ne-sais-pas",
+    "concept": "i-dont-know",
     "text": "Je ne sais pas",
     "en": "I don't know",
     "ru": "Я не знаю",
@@ -521,6 +532,7 @@
   },
   {
     "id": "je-ne-parle-pas-francais",
+    "concept": "i-dont-speak-the-language",
     "text": "Je ne parle pas français",
     "en": "I don't speak French",
     "ru": "Я не говорю по-французски",
@@ -565,6 +577,7 @@
   },
   {
     "id": "je-parle-un-peu-francais",
+    "concept": "i-speak-a-little-the-language",
     "text": "Je parle un peu français",
     "en": "I speak a little French",
     "ru": "Я немного говорю по-французски",
@@ -610,6 +623,7 @@
   },
   {
     "id": "comment-allez-vous",
+    "concept": "how-are-you-polite",
     "text": "Comment allez-vous ?",
     "en": "How are you? (polite)",
     "ru": "Как поживаете?",
@@ -649,6 +663,7 @@
   },
   {
     "id": "tres-bien-merci",
+    "concept": "fine-thanks",
     "text": "Très bien, merci. Et vous ?",
     "en": "Very well, thanks. And you?",
     "ru": "Очень хорошо, спасибо. А вы?",
@@ -699,6 +714,7 @@
   },
   {
     "id": "je-mappelle",
+    "concept": "my-name-is",
     "text": "Je m'appelle…",
     "en": "My name is…",
     "ru": "Меня зовут…",
@@ -732,6 +748,7 @@
   },
   {
     "id": "comment-vous-appelez-vous",
+    "concept": "whats-your-name",
     "text": "Comment vous appelez-vous ?",
     "en": "What's your name?",
     "ru": "Как вас зовут?",
@@ -816,6 +833,7 @@
   },
   {
     "id": "vous-venez-dou",
+    "concept": "where-are-you-from",
     "text": "Vous venez d'où ?",
     "en": "Where are you from?",
     "ru": "Откуда вы?",
@@ -855,6 +873,7 @@
   },
   {
     "id": "la-carte-svp",
+    "concept": "the-menu-please",
     "text": "La carte, s'il vous plaît",
     "en": "The menu, please",
     "ru": "Меню, пожалуйста",
@@ -888,6 +907,7 @@
   },
   {
     "id": "un-cafe-svp",
+    "concept": "one-coffee-please",
     "text": "Un café, s'il vous plaît",
     "en": "A coffee, please",
     "ru": "Кофе, пожалуйста",
@@ -972,6 +992,7 @@
   },
   {
     "id": "encore-un-svp",
+    "concept": "one-more-please",
     "text": "Encore un, s'il vous plaît",
     "en": "One more, please",
     "ru": "Ещё один, пожалуйста",
@@ -1011,6 +1032,7 @@
   },
   {
     "id": "cest-delicieux",
+    "concept": "its-delicious",
     "text": "C'est délicieux",
     "en": "It's delicious",
     "ru": "Очень вкусно",
@@ -1044,6 +1066,7 @@
   },
   {
     "id": "non-merci",
+    "concept": "no-thank-you",
     "text": "Non, merci",
     "en": "No, thank you",
     "ru": "Нет, спасибо",
@@ -1076,6 +1099,7 @@
   },
   {
     "id": "un-moment-svp",
+    "concept": "just-a-moment",
     "text": "Un moment, s'il vous plaît",
     "en": "Just a moment, please",
     "ru": "Минутку, пожалуйста",
@@ -1114,6 +1138,7 @@
   },
   {
     "id": "ca-me-plait",
+    "concept": "i-like-it",
     "text": "Ça me plaît",
     "en": "I like it",
     "ru": "Мне нравится",
@@ -1153,6 +1178,7 @@
   },
   {
     "id": "je-nai-pas-de-monnaie",
+    "concept": "i-dont-have-change",
     "text": "Je n'ai pas de monnaie",
     "en": "I don't have change",
     "ru": "У меня нет мелочи",
@@ -1197,6 +1223,7 @@
   },
   {
     "id": "cest-tout",
+    "concept": "thats-all",
     "text": "C'est tout",
     "en": "That's all",
     "ru": "Это всё",
@@ -1230,6 +1257,7 @@
   },
   {
     "id": "pour-aller-au-centre",
+    "concept": "how-do-i-get-to-the-centre",
     "text": "Pour aller au centre-ville ?",
     "en": "How do I get to the town centre?",
     "ru": "Как пройти в центр?",
@@ -1275,6 +1303,7 @@
   },
   {
     "id": "cest-loin",
+    "concept": "is-it-far",
     "text": "C'est loin ?",
     "en": "Is it far?",
     "ru": "Это далеко?",
@@ -1307,6 +1336,7 @@
   },
   {
     "id": "vous-pouvez-vous-arreter-ici",
+    "concept": "stop-here-please",
     "text": "Vous pouvez vous arrêter ici ?",
     "en": "Can you stop here?",
     "ru": "Остановите здесь, пожалуйста",
@@ -1352,6 +1382,7 @@
   },
   {
     "id": "excusez-moi-de-vous-deranger",
+    "concept": "sorry-to-bother-you",
     "text": "Excusez-moi de vous déranger",
     "en": "Sorry to bother you",
     "ru": "Извините, что беспокою",
@@ -1396,6 +1427,7 @@
   },
   {
     "id": "vous-pouvez-maider",
+    "concept": "can-you-help-me",
     "text": "Vous pouvez m'aider ?",
     "en": "Can you help me?",
     "ru": "Вы можете мне помочь?",
@@ -1434,6 +1466,7 @@
   },
   {
     "id": "au-secours",
+    "concept": "help",
     "text": "Au secours !",
     "en": "Help!",
     "ru": "Помогите!",
@@ -1461,6 +1494,7 @@
   },
   {
     "id": "appelez-un-medecin",
+    "concept": "call-a-doctor",
     "text": "Appelez un médecin !",
     "en": "Call a doctor!",
     "ru": "Вызовите врача!",
@@ -1500,6 +1534,7 @@
   },
   {
     "id": "appelez-la-police",
+    "concept": "call-the-police",
     "text": "Appelez la police !",
     "en": "Call the police!",
     "ru": "Вызовите полицию!",
@@ -1532,6 +1567,7 @@
   },
   {
     "id": "je-suis-perdu",
+    "concept": "im-lost",
     "text": "Je suis perdu / perdue",
     "en": "I'm lost (man / woman)",
     "ru": "Я заблудился / заблудилась",
@@ -1571,6 +1607,7 @@
   },
   {
     "id": "je-ne-me-sens-pas-bien",
+    "concept": "i-dont-feel-well",
     "text": "Je ne me sens pas bien",
     "en": "I don't feel well",
     "ru": "Мне плохо",
@@ -1615,6 +1652,7 @@
   },
   {
     "id": "quelle-heure-est-il",
+    "concept": "what-time-is-it",
     "text": "Quelle heure est-il ?",
     "en": "What time is it?",
     "ru": "Который час?",

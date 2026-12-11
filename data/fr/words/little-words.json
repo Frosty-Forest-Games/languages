@@ -1,6 +1,7 @@
 [
   {
     "id": "ou-where",
+    "concept": "where",
     "text": "où",
     "en": "Where",
     "ru": "Где / Куда",
@@ -20,6 +21,7 @@
   },
   {
     "id": "combien",
+    "concept": "how-much",
     "text": "combien",
     "en": "How much / How many",
     "ru": "Сколько",
@@ -39,6 +41,7 @@
   },
   {
     "id": "quoi",
+    "concept": "what",
     "text": "quoi",
     "en": "What",
     "ru": "Что",
@@ -77,6 +80,7 @@
   },
   {
     "id": "quand",
+    "concept": "when-little-words",
     "text": "quand",
     "en": "When",
     "ru": "Когда",
@@ -97,6 +101,7 @@
   },
   {
     "id": "qui",
+    "concept": "who",
     "text": "qui",
     "en": "Who",
     "ru": "Кто",
@@ -115,6 +120,7 @@
   },
   {
     "id": "pourquoi",
+    "concept": "why",
     "text": "pourquoi",
     "en": "Why",
     "ru": "Почему",
@@ -134,6 +140,7 @@
   },
   {
     "id": "comment",
+    "concept": "how",
     "text": "comment",
     "en": "How",
     "ru": "Как",
@@ -153,6 +160,7 @@
   },
   {
     "id": "quel",
+    "concept": "which-little-words",
     "text": "quel / quelle",
     "en": "Which, what",
     "ru": "Какой / какая",
@@ -210,6 +218,7 @@
   },
   {
     "id": "je",
+    "concept": "i",
     "text": "je",
     "en": "I",
     "ru": "Я",
@@ -229,6 +238,7 @@
   },
   {
     "id": "il",
+    "concept": "that-he-she",
     "text": "il",
     "en": "He; it",
     "ru": "Он",
@@ -265,6 +275,7 @@
   },
   {
     "id": "nous",
+    "concept": "we",
     "text": "nous",
     "en": "We",
     "ru": "Мы",
@@ -302,6 +313,7 @@
   },
   {
     "id": "et",
+    "concept": "and",
     "text": "et",
     "en": "And",
     "ru": "И",
@@ -321,6 +333,7 @@
   },
   {
     "id": "mais",
+    "concept": "but",
     "text": "mais",
     "en": "But",
     "ru": "Но",
@@ -339,6 +352,7 @@
   },
   {
     "id": "ou-or",
+    "concept": "or",
     "text": "ou",
     "en": "Or",
     "ru": "Или",
@@ -358,6 +372,7 @@
   },
   {
     "id": "ne-pas",
+    "concept": "not",
     "text": "ne… pas",
     "en": "Not",
     "ru": "Не (отрицание)",
@@ -396,6 +411,7 @@
   },
   {
     "id": "sans",
+    "concept": "without",
     "text": "sans",
     "en": "Without",
     "ru": "Без",
@@ -434,6 +450,7 @@
   },
   {
     "id": "tres",
+    "concept": "much",
     "text": "très",
     "en": "Very",
     "ru": "Очень",
@@ -452,6 +469,7 @@
   },
   {
     "id": "aussi",
+    "concept": "also-too",
     "text": "aussi",
     "en": "Also, too",
     "ru": "Тоже",
@@ -471,6 +489,7 @@
   },
   {
     "id": "beaucoup",
+    "concept": "a-lot",
     "text": "beaucoup",
     "en": "A lot; very much",
     "ru": "Много; очень",
@@ -490,6 +509,7 @@
   },
   {
     "id": "un-peu",
+    "concept": "a-little",
     "text": "un peu",
     "en": "A little",
     "ru": "Немного",
@@ -509,6 +529,7 @@
   },
   {
     "id": "voila",
+    "concept": "here-you-are",
     "text": "voilà",
     "en": "Here it is; there you go",
     "ru": "Вот (держите); вот и всё",

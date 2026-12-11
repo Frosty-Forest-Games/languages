@@ -1,6 +1,7 @@
 [
   {
     "id": "aujourdhui",
+    "concept": "today",
     "text": "aujourd'hui",
     "en": "Today",
     "ru": "Сегодня",
@@ -16,6 +17,7 @@
   },
   {
     "id": "demain",
+    "concept": "tomorrow",
     "text": "demain",
     "en": "Tomorrow",
     "ru": "Завтра",
@@ -31,6 +33,7 @@
   },
   {
     "id": "hier",
+    "concept": "yesterday",
     "text": "hier",
     "en": "Yesterday",
     "ru": "Вчера",
@@ -46,6 +49,7 @@
   },
   {
     "id": "avant-hier",
+    "concept": "the-day-before-yesterday",
     "text": "avant-hier",
     "en": "The day before yesterday",
     "ru": "Позавчера",
@@ -61,6 +65,7 @@
   },
   {
     "id": "apres-demain",
+    "concept": "the-day-after-tomorrow",
     "text": "après-demain",
     "en": "The day after tomorrow",
     "ru": "Послезавтра",
@@ -75,6 +80,7 @@
   },
   {
     "id": "maintenant",
+    "concept": "now",
     "text": "maintenant",
     "en": "Now",
     "ru": "Сейчас",
@@ -105,6 +111,7 @@
   },
   {
     "id": "plus-tard",
+    "concept": "later",
     "text": "plus tard",
     "en": "Later",
     "ru": "Позже",
@@ -119,6 +126,7 @@
   },
   {
     "id": "tot",
+    "concept": "early",
     "text": "tôt",
     "en": "Early",
     "ru": "Рано",
@@ -133,6 +141,7 @@
   },
   {
     "id": "tard",
+    "concept": "late",
     "text": "tard",
     "en": "Late",
     "ru": "Поздно",
@@ -148,6 +157,7 @@
   },
   {
     "id": "deja",
+    "concept": "already",
     "text": "déjà",
     "en": "Already",
     "ru": "Уже",
@@ -162,6 +172,7 @@
   },
   {
     "id": "encore",
+    "concept": "more",
     "text": "encore",
     "en": "Still; again; more",
     "ru": "Ещё",
@@ -177,6 +188,7 @@
   },
   {
     "id": "toujours",
+    "concept": "always",
     "text": "toujours",
     "en": "Always; still",
     "ru": "Всегда; всё ещё",
@@ -191,6 +203,7 @@
   },
   {
     "id": "jamais",
+    "concept": "never",
     "text": "jamais",
     "en": "Never",
     "ru": "Никогда",
@@ -220,6 +233,7 @@
   },
   {
     "id": "parfois",
+    "concept": "sometimes",
     "text": "parfois",
     "en": "Sometimes",
     "ru": "Иногда",
@@ -234,6 +248,7 @@
   },
   {
     "id": "bientot",
+    "concept": "soon",
     "text": "bientôt",
     "en": "Soon",
     "ru": "Скоро",
@@ -248,6 +263,7 @@
   },
   {
     "id": "matin",
+    "concept": "morning",
     "text": "le matin",
     "gender": "m",
     "en": "Morning; in the morning",
@@ -279,6 +295,7 @@
   },
   {
     "id": "soir",
+    "concept": "evening",
     "text": "le soir",
     "gender": "m",
     "en": "Evening; in the evening",
@@ -295,6 +312,7 @@
   },
   {
     "id": "nuit",
+    "concept": "night",
     "text": "la nuit",
     "gender": "f",
     "en": "Night",
@@ -310,6 +328,7 @@
   },
   {
     "id": "midi",
+    "concept": "noon",
     "text": "midi",
     "gender": "m",
     "en": "Noon",
@@ -326,6 +345,7 @@
   },
   {
     "id": "minuit",
+    "concept": "midnight",
     "text": "minuit",
     "gender": "m",
     "en": "Midnight",
@@ -341,6 +361,7 @@
   },
   {
     "id": "jour",
+    "concept": "day",
     "text": "le jour",
     "gender": "m",
     "en": "Day",
@@ -357,6 +378,7 @@
   },
   {
     "id": "semaine",
+    "concept": "week",
     "text": "la semaine",
     "gender": "f",
     "en": "Week",
@@ -372,6 +394,7 @@
   },
   {
     "id": "mois",
+    "concept": "month",
     "text": "le mois",
     "gender": "m",
     "en": "Month",
@@ -387,6 +410,7 @@
   },
   {
     "id": "annee",
+    "concept": "year",
     "text": "l'année",
     "gender": "f",
     "en": "Year",
@@ -403,6 +427,7 @@
   },
   {
     "id": "week-end",
+    "concept": "the-weekend",
     "text": "le week-end",
     "gender": "m",
     "en": "Weekend",
@@ -418,6 +443,7 @@
   },
   {
     "id": "heure",
+    "concept": "hour",
     "text": "l'heure",
     "gender": "f",
     "en": "Hour; time (on the clock)",
@@ -434,6 +460,7 @@
   },
   {
     "id": "minute",
+    "concept": "minute",
     "text": "la minute",
     "gender": "f",
     "en": "Minute",

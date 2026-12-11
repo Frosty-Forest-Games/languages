@@ -1,6 +1,7 @@
 [
   {
     "id": "a-gauche",
+    "concept": "to-the-left",
     "text": "à gauche",
     "en": "To the left",
     "ru": "Налево",
@@ -20,6 +21,7 @@
   },
   {
     "id": "a-droite",
+    "concept": "to-the-right",
     "text": "à droite",
     "en": "To the right",
     "ru": "Направо",
@@ -39,6 +41,7 @@
   },
   {
     "id": "tout-droit",
+    "concept": "straight-ahead",
     "text": "tout droit",
     "en": "Straight ahead",
     "ru": "Прямо",
@@ -58,6 +61,7 @@
   },
   {
     "id": "en-face",
+    "concept": "opposite",
     "text": "en face",
     "en": "Opposite",
     "ru": "Напротив",
@@ -77,6 +81,7 @@
   },
   {
     "id": "derriere",
+    "concept": "back-behind",
     "text": "derrière",
     "en": "Behind",
     "ru": "Позади, за",
@@ -95,6 +100,7 @@
   },
   {
     "id": "devant",
+    "concept": "ahead",
     "text": "devant",
     "en": "In front (of)",
     "ru": "Перед, впереди",
@@ -113,6 +119,7 @@
   },
   {
     "id": "ici",
+    "concept": "here",
     "text": "ici",
     "en": "Here",
     "ru": "Здесь, сюда",
@@ -152,6 +159,7 @@
   },
   {
     "id": "la-bas",
+    "concept": "there",
     "text": "là-bas",
     "en": "Over there",
     "ru": "Вон там",
@@ -170,6 +178,7 @@
   },
   {
     "id": "pres",
+    "concept": "near-close-by",
     "text": "près",
     "en": "Near",
     "ru": "Близко",
@@ -189,6 +198,7 @@
   },
   {
     "id": "loin",
+    "concept": "far",
     "text": "loin",
     "en": "Far",
     "ru": "Далеко",
@@ -208,6 +218,7 @@
   },
   {
     "id": "en-haut",
+    "concept": "up",
     "text": "en haut",
     "en": "Up, upstairs",
     "ru": "Наверху, наверх",
@@ -227,6 +238,7 @@
   },
   {
     "id": "en-bas",
+    "concept": "down",
     "text": "en bas",
     "en": "Down, downstairs",
     "ru": "Внизу, вниз",
@@ -245,6 +257,7 @@
   },
   {
     "id": "a-cote",
+    "concept": "next-to",
     "text": "à côté",
     "en": "Next to, nearby",
     "ru": "Рядом",
@@ -264,6 +277,7 @@
   },
   {
     "id": "au-coin",
+    "concept": "corner",
     "text": "au coin",
     "en": "On the corner",
     "ru": "На углу",
@@ -321,6 +335,7 @@
   },
   {
     "id": "rue",
+    "concept": "street",
     "text": "la rue",
     "gender": "f",
     "en": "Street",

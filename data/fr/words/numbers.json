@@ -1,6 +1,7 @@
 [
   {
     "id": "zero",
+    "concept": "n0",
     "text": "zéro",
     "en": "0",
     "ru": "Ноль",
@@ -16,6 +17,7 @@
   },
   {
     "id": "un",
+    "concept": "n1",
     "text": "un",
     "en": "1",
     "ru": "Один",
@@ -31,6 +33,7 @@
   },
   {
     "id": "deux",
+    "concept": "n2",
     "text": "deux",
     "en": "2",
     "ru": "Два",
@@ -46,6 +49,7 @@
   },
   {
     "id": "trois",
+    "concept": "n3",
     "text": "trois",
     "en": "3",
     "ru": "Три",
@@ -61,6 +65,7 @@
   },
   {
     "id": "quatre",
+    "concept": "n4",
     "text": "quatre",
     "en": "4",
     "ru": "Четыре",
@@ -75,6 +80,7 @@
   },
   {
     "id": "cinq",
+    "concept": "n5",
     "text": "cinq",
     "en": "5",
     "ru": "Пять",
@@ -90,6 +96,7 @@
   },
   {
     "id": "six",
+    "concept": "n6",
     "text": "six",
     "en": "6",
     "ru": "Шесть",
@@ -105,6 +112,7 @@
   },
   {
     "id": "sept",
+    "concept": "n7",
     "text": "sept",
     "en": "7",
     "ru": "Семь",
@@ -119,6 +127,7 @@
   },
   {
     "id": "huit",
+    "concept": "n8",
     "text": "huit",
     "en": "8",
     "ru": "Восемь",
@@ -149,6 +158,7 @@
   },
   {
     "id": "dix",
+    "concept": "n10",
     "text": "dix",
     "en": "10",
     "ru": "Десять",
@@ -164,6 +174,7 @@
   },
   {
     "id": "onze",
+    "concept": "n11",
     "text": "onze",
     "en": "11",
     "ru": "Одиннадцать",
@@ -179,6 +190,7 @@
   },
   {
     "id": "douze",
+    "concept": "n12",
     "text": "douze",
     "en": "12",
     "ru": "Двенадцать",
@@ -193,6 +205,7 @@
   },
   {
     "id": "treize",
+    "concept": "n13",
     "text": "treize",
     "en": "13",
     "ru": "Тринадцать",
@@ -207,6 +220,7 @@
   },
   {
     "id": "quatorze",
+    "concept": "n14",
     "text": "quatorze",
     "en": "14",
     "ru": "Четырнадцать",
@@ -221,6 +235,7 @@
   },
   {
     "id": "quinze",
+    "concept": "n15",
     "text": "quinze",
     "en": "15",
     "ru": "Пятнадцать",
@@ -235,6 +250,7 @@
   },
   {
     "id": "seize",
+    "concept": "n16",
     "text": "seize",
     "en": "16",
     "ru": "Шестнадцать",
@@ -250,6 +266,7 @@
   },
   {
     "id": "dix-sept",
+    "concept": "n17",
     "text": "dix-sept",
     "en": "17",
     "ru": "Семнадцать",
@@ -265,6 +282,7 @@
   },
   {
     "id": "dix-huit",
+    "concept": "n18",
     "text": "dix-huit",
     "en": "18",
     "ru": "Восемнадцать",
@@ -280,6 +298,7 @@
   },
   {
     "id": "dix-neuf",
+    "concept": "n19",
     "text": "dix-neuf",
     "en": "19",
     "ru": "Девятнадцать",
@@ -295,6 +314,7 @@
   },
   {
     "id": "vingt",
+    "concept": "n20",
     "text": "vingt",
     "en": "20",
     "ru": "Двадцать",
@@ -311,6 +331,7 @@
   },
   {
     "id": "trente",
+    "concept": "n30",
     "text": "trente",
     "en": "30",
     "ru": "Тридцать",
@@ -325,6 +346,7 @@
   },
   {
     "id": "quarante",
+    "concept": "n40",
     "text": "quarante",
     "en": "40",
     "ru": "Сорок",
@@ -339,6 +361,7 @@
   },
   {
     "id": "cinquante",
+    "concept": "n50",
     "text": "cinquante",
     "en": "50",
     "ru": "Пятьдесят",
@@ -353,6 +376,7 @@
   },
   {
     "id": "soixante",
+    "concept": "n60",
     "text": "soixante",
     "en": "60",
     "ru": "Шестьдесят",
@@ -368,6 +392,7 @@
   },
   {
     "id": "soixante-dix",
+    "concept": "n70",
     "text": "soixante-dix",
     "en": "70",
     "ru": "Семьдесят",
@@ -383,6 +408,7 @@
   },
   {
     "id": "quatre-vingts",
+    "concept": "n80",
     "text": "quatre-vingts",
     "en": "80",
     "ru": "Восемьдесят",
@@ -398,6 +424,7 @@
   },
   {
     "id": "quatre-vingt-dix",
+    "concept": "n90",
     "text": "quatre-vingt-dix",
     "en": "90",
     "ru": "Девяносто",
@@ -413,6 +440,7 @@
   },
   {
     "id": "cent",
+    "concept": "n100",
     "text": "cent",
     "en": "100",
     "ru": "Сто",
@@ -428,6 +456,7 @@
   },
   {
     "id": "deux-cents",
+    "concept": "n200",
     "text": "deux cents",
     "en": "200",
     "ru": "Двести",
@@ -443,6 +472,7 @@
   },
   {
     "id": "trois-cents",
+    "concept": "n300",
     "text": "trois cents",
     "en": "300",
     "ru": "Триста",
@@ -457,6 +487,7 @@
   },
   {
     "id": "quatre-cents",
+    "concept": "n400",
     "text": "quatre cents",
     "en": "400",
     "ru": "Четыреста",
@@ -471,6 +502,7 @@
   },
   {
     "id": "cinq-cents",
+    "concept": "n500",
     "text": "cinq cents",
     "en": "500",
     "ru": "Пятьсот",
@@ -485,6 +517,7 @@
   },
   {
     "id": "six-cents",
+    "concept": "n600",
     "text": "six cents",
     "en": "600",
     "ru": "Шестьсот",
@@ -500,6 +533,7 @@
   },
   {
     "id": "sept-cents",
+    "concept": "n700",
     "text": "sept cents",
     "en": "700",
     "ru": "Семьсот",
@@ -514,6 +548,7 @@
   },
   {
     "id": "huit-cents",
+    "concept": "n800",
     "text": "huit cents",
     "en": "800",
     "ru": "Восемьсот",
@@ -543,6 +578,7 @@
   },
   {
     "id": "mille",
+    "concept": "1",
     "text": "mille",
     "en": "1000",
     "ru": "Тысяча",
@@ -558,6 +594,7 @@
   },
   {
     "id": "deux-mille",
+    "concept": "2",
     "text": "deux mille",
     "en": "2000",
     "ru": "Две тысячи",
@@ -572,6 +609,7 @@
   },
   {
     "id": "dix-mille",
+    "concept": "n10000",
     "text": "dix mille",
     "en": "10000",
     "ru": "Десять тысяч",
@@ -587,6 +625,7 @@
   },
   {
     "id": "cent-mille",
+    "concept": "n100000",
     "text": "cent mille",
     "en": "100000",
     "ru": "Сто тысяч",
@@ -601,6 +640,7 @@
   },
   {
     "id": "un-million",
+    "concept": "n1000000",
     "text": "un million",
     "gender": "m",
     "en": "1000000",
@@ -617,6 +657,7 @@
   },
   {
     "id": "un-milliard",
+    "concept": "n1000000000",
     "text": "un milliard",
     "gender": "m",
     "en": "1000000000",
