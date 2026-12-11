@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { LANG_ORDER, configs, loadLanguage, mergeCategories, myLanguages } from './data';
-import { getDeck, getMenu, getPackDeck, learnFirstCards } from './decks';
+import { categoryCards, getDeck, getMenu, getPackDeck, learnFirstCards } from './decks';
 import { conceptIndex, sisterCodes, sisterWords } from './sisters';
 import { STARRED, createPack, deletePack, inAnyPack, nextPackName, removeFromPack, renamePack, resolveIds, toggleId, togglePackCard } from './packs';
 import type { LangCode } from './types';
@@ -570,6 +570,17 @@ describe('📖 verb forms', () => {
     const t = verbTables(withImperfect, conj);
     expect(t.more.map((x) => x.id)).toEqual(['imperfect']);
     expect(t.later).not.toContain('Imperfect');
+  });
+
+  it('puts the cards that belong mainly to a category first in its deck', async () => {
+    const ka = await loadLanguage('ka');
+    const words = ka.sections.words!;
+    const cats = mergeCategories(words.config);
+    const people = categoryCards(words, cats.find((c) => c.id === 'people')!, () => true);
+    const firstOther = people.findIndex((c) => c.categories[0] !== 'people');
+    expect(firstOther).toBeGreaterThan(0);
+    expect(people.slice(firstOther).every((c) => c.categories[0] !== 'people')).toBe(true);
+    expect(people[0].categories[0]).toBe('people');
   });
 
   it('keeps the converted verbs in Learn First with their ids, and has the verbs of batches 1 and 2', async () => {

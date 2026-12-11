@@ -482,6 +482,9 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **🇬🇪 Bigger Georgian, Session 5 (Dec 2026):** verb batch 2 (18 new verbs, 40 verb cards in all),
   👋 Small talk phrases (34), ☕ Restaurant and café (68) with the 📜 Reading a Georgian menu sub-deck (34),
   18 restaurant phrases.
+- [x] **🇬🇪 Bigger Georgian, Session 6 (Dec 2026):** the existing categories filled: Shopping (34),
+  Transport (36), City (39), Places (36), Health (26), People (28), Feelings (18), Emergencies (14),
+  Culture (39), 39 phrases; a category deck now starts with its own cards (§14).
 - [ ] **Phase 15+: New languages, one at a time:** Letters or Reading, Learn First, Numbers, Time,
   with one standard voice after a voice test on the language file's test words. Order (the owner's):
   🇦🇲 Armenian, 🇸🇪 Swedish, 🇳🇴 Norwegian, 🇩🇰 Danish and 🔗 Sister languages (§13) (done), then
@@ -658,6 +661,9 @@ language, today's and future ones. There is no language-specific code for them.
   under the mode switch: **[▶ In order] [🔀 Random] [☆ only (N)]**.
 - ▶ starts again from the first card in the deck's own order; 🔀 shuffles and starts from the first
   card. The one in use is highlighted. (They replace the old 🔀 toggle in the mode bar.)
+- **A category deck's own order (Dec 2026):** first the cards whose *first* category is this one (or one
+  of its sub-decks), then the cards that are only also in it, each group in file order. So 👪 People
+  starts with Mother, not with Dentist (a Health card also in People).
 - **☆ only (N)** limits the deck to its starred cards; N counts them. With N = 0 it's greyed out and a
   tap explains how to star. Taking the last star away switches it off. It's saved with the deck.
 - In Quiz mode only ☆ only shows (a new round starts with the starred cards).

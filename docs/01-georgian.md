@@ -221,45 +221,45 @@ is whole sentences, so it went into the 👋 Small talk phrases (Session 5), not
 | Words | 🕐 Time | 70 | 70 | — | — |
 | Words | 👋 Greetings and politeness | 26 | 26 | — | — |
 | Words | 🏃 Verbs | 33 | 51 | 60 (3 batches) | 1, 5, 8 |
-| Words | 🎨 Describing words | 0 | 50 | 50 | 2 |
+| Words | 🎨 Describing words | 0 | 59 | 50 | 2 |
 | Words | 🔤 Little words | 27 | 27 | — | — |
 | Words | 🍽 Food and drink | 68 | 94 | — | — |
 | Words | ☕ Restaurant and café | 1 | 68 | 40 (+ menu sub-deck) | 5 |
-| Words | 🛒 Shopping and money | 13 | 24 | 30 | 6 |
-| Words | 🚕 Transport | 5 | 11 | 35 | 6 |
-| Words | 🏙 City and directions | 22 | 24 | 30 | 6 |
-| Words | 🏛 Places | 1 | 0 | 30 | 6 |
+| Words | 🛒 Shopping and money | 13 | 34 | 30 | 6 |
+| Words | 🚕 Transport | 5 | 36 | 35 | 6 |
+| Words | 🏙 City and directions | 22 | 39 | 30 | 6 |
+| Words | 🏛 Places | 1 | 36 | 30 | 6 |
 | Words | 🏠 Home and household | 0 | 4 | 35 | 7 |
 | Words | 🫀 Body | 0 | 0 | 30 | 7 |
-| Words | 💊 Health and pharmacy | 3 | 7 | 30 | 6 |
-| Words | 👪 People and family | 2 | 4 | 30 | 6 |
-| Words | 😊 Feelings and personality | 2 | 3 | 25 | 6 |
-| Words | 👕 Clothes | 0 | 0 | 25 | 7 |
+| Words | 💊 Health and pharmacy | 3 | 26 | 30 | 6 |
+| Words | 👪 People and family | 2 | 28 | 30 | 6 |
+| Words | 😊 Feelings and personality | 2 | 18 | 25 | 6 |
+| Words | 👕 Clothes | 0 | 3 | 25 | 7 |
 | Words | 🌈 Colors and shapes | 23 | 23 | — | — |
-| Words | 🌦 Weather and nature | 0 | 0 | 30 | 7 |
+| Words | 🌦 Weather and nature | 0 | 1 | 30 | 7 |
 | Words | 🐾 Animals | 0 | 0 | 25 | 7 |
-| Words | 💼 Work and study | 0 | 2 | 25 | 7 |
+| Words | 💼 Work and study | 0 | 4 | 25 | 7 |
 | Words | 📱 Phone and tech | 0 | 2 | 25 | 7 |
-| Words | 🚨 Emergencies and safety | 4 | 4 | 20 | 6 |
-| Words | 🎭 Culture | 1 | 10 | 30 | 6 |
-| Words | 🔗 Connecting words | 0 | 31 | 30 | 2 |
+| Words | 🚨 Emergencies and safety | 4 | 14 | 20 | 6 |
+| Words | 🎭 Culture | 1 | 39 | 30 | 6 |
+| Words | 🔗 Connecting words | 0 | 32 | 30 | 2 |
 | Words | 🏦 Bank and money | 0 | 31 | 30 | 3 |
-| Words | 🏛 Documents and Public Service Hall | 0 | 49 | 40 | 3 |
+| Words | 🏛 Documents and Public Service Hall | 0 | 51 | 40 | 3 |
 | Words | 🔑 Home and bills | 0 | 43 | 40 | 3 |
-| Words | 🔤 International words | 0 | 66 | 40 | 4 |
+| Words | 🔤 International words | 0 | 74 | 40 | 4 |
 | Words | 🛒 Supermarket and labels | 0 | 44 | 35 | 4 |
 | Words | 🪧 Read it in the wild | 0 | 56 | 40 | 4 |
 | Phrases | 🔢 Numbers | 7 | 7 | — | — |
 | Phrases | 🕐 Time | 13 | 13 | — | — |
 | Phrases | 👋 Small talk | 7 | 34 | 10–15 phrases | 5 |
 | Phrases | ☕ Restaurant | 6 | 18 | 10–15 phrases | 5 |
-| Phrases | 🛒 Shopping | 5 | 10 | — | — |
-| Phrases | 🚕 Transport and taxi | 4 | 4 | — | — |
+| Phrases | 🛒 Shopping | 5 | 19 | — | — |
+| Phrases | 🚕 Transport and taxi | 4 | 12 | — | — |
 | Phrases | 🏨 Hotel and renting | 0 | 11 | 10–15 phrases | 3 |
-| Phrases | 💊 Doctor and pharmacy | 1 | 1 | — | — |
-| Phrases | 🚨 Emergencies | 4 | 4 | — | — |
+| Phrases | 💊 Doctor and pharmacy | 1 | 14 | — | — |
+| Phrases | 🚨 Emergencies | 4 | 10 | — | — |
 | Phrases | 📱 Phone and messages | 0 | 0 | — | — |
-| Phrases | 🎭 Culture | 0 | 0 | — | — |
+| Phrases | 🎭 Culture | 0 | 5 | — | — |
 | Phrases | 💬 Everyday expressions and reactions | 15 | 25 | — | — |
 | Phrases | 🏦 Bank and money | 0 | 10 | 10–15 phrases | 3 |
 | Phrases | 🏛 Documents and offices | 0 | 11 | 10–15 phrases | 3 |
@@ -367,6 +367,46 @@ is whole sentences, so it went into the 👋 Small talk phrases (Session 5), not
   you recommend, nothing spicy, without meat, I'm vegetarian, to take away, a glass of red wine, bring
   the bill, is service included, it was very tasty.
 - Left out: "can we order?" (unsure of the natural wording).
+
+### Session 6 (Dec 2026): the existing categories filled
+New word cards are in one file per category (`words/shopping.json`, `transport.json`, `city.json`,
+`places.json`, `health.json`, `people.json`, `feelings.json`, `emergencies.json`, `culture.json`), the
+39 phrases in `phrases/session6-phrases.json`. Existing cards got the extra categories where they fit.
+- **🛒 Shopping (34):** shop, mall, size, trying on, fitting room, return, exchange; cheap, expensive and
+  receipt added. Phrases (19): just looking, can I try it on, where's the fitting room, what size,
+  bigger / smaller, give me this one, can I return it, can you knock a bit off (doubt).
+- **🚕 Transport (36):** train, railway station, bus station, plane, flight, departures / arrivals,
+  cable car, car, bicycle, driver, passenger, seat, luggage, suitcase, road, turn, travel card (doubt
+  on the current name), top-up, calling a taxi; left / right / straight added. Phrases (12): does this
+  bus go to the centre, how much to the airport, how long, turn right / left, go straight, stop at the
+  next stop (marshrutka), one ticket to Batumi.
+- **🏙 City (39):** river, traffic light, north / south / east / west, opposite, between, map, Old Town,
+  city, village; address added.
+- **🏛 Places (36):** school, kindergarten, church, cathedral, monastery, fortress, embassy, police
+  station, post office, gym, hotel სასტუმრო, zoo, sulphur baths; plus the places that were already
+  cards (hospital, pharmacy, bank, museum, theatre, market, Public Service Hall, park…).
+- **💊 Health (26):** pain, headache, stomach ache, sore throat, fever, a cold, cough, allergy, medicine,
+  tablet, prescription, painkiller, antibiotic, bandage, plaster (doubt), dentist, insurance,
+  appointment (doubt). Phrases (Doctor and pharmacy, 14): it hurts here, headache, stomach ache, sore
+  throat, fever, allergy, a painkiller, do I need a prescription, how many times a day, I feel better,
+  I have insurance, I need a doctor, where is the hospital.
+- **👪 People (28):** mother დედა / father მამა (a trap for Russian speakers), parents, family, child,
+  son or daughter შვილი, son, daughter, brother, sister, grandmother, grandfather, husband, wife,
+  friend, boy, girl, colleague, guest, relative; neighbour added. Sister და is its own card
+  (`da-sister`), because the card და "and" has the same text.
+- **😊 Feelings (18):** happy, sad / bored, angry, I'm afraid, I'm glad, I'm worried, surprised, calm,
+  kind, cheerful, clever, lazy, friendly, shy, proud. "I like it" მომწონს and "I don't like it" are
+  phrase cards already, so no word cards for them.
+- **🚨 Emergencies (14):** ambulance (112), fire, fire brigade, accident, danger, careful!, thief, stolen,
+  lost. Phrases (10): call an ambulance, my phone was stolen, I lost my bag, there's been an accident,
+  I need a doctor, where is the hospital.
+- **🎭 Culture (39):** supra, tamada, toast, gaumarjos!, qvevri, polyphonic singing, Georgian dance,
+  icon, cross, Easter, Christmas (7 Jan), New Year, Giorgoba, Tbilisoba, Mtskheta, Svaneti, alphabet,
+  poem, The Knight in the Panther's Skin, hospitality. Phrases (5): a guest is from God, Christ is
+  risen! / He is risen indeed!, Merry Christmas, Happy New Year.
+- **Fixed:** Session 4 had added a second "Emergency exit" card (საგანგებო გასასვლელი) next to the
+  existing სათადარიგო გასასვლელი. The new one is removed (with its audio); the existing one is now
+  also in 🪧 Read it in the wild.
 
 ### 🎭 Culture category
 Supra, tamada, toasts (გაუმარჯოს!), holidays (Giorgoba, Easter, New Year), saints, churches,

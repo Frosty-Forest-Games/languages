@@ -54,14 +54,20 @@ export function findCategory(section: SectionData, id: string): { cat: CategoryD
   return undefined;
 }
 
+/** Cards whose first category is the deck's come first, then those that are only also in it (file order kept). */
+function mainFirst(cards: Card[], ids: Set<string>): Card[] {
+  const main = cards.filter((c) => ids.has(c.categories[0]));
+  return main.length === cards.length ? cards : [...main, ...cards.filter((c) => !ids.has(c.categories[0]))];
+}
+
 export function categoryCards(section: SectionData, cat: CategoryDef, visible: Visible): Card[] {
   const ids = new Set([cat.id, ...(cat.subdecks ?? []).map((s) => s.id)]);
-  return section.cards.filter((c) => visible(c) && c.categories.some((x) => ids.has(x)));
+  return mainFirst(section.cards.filter((c) => visible(c) && c.categories.some((x) => ids.has(x))), ids);
 }
 
 function subdeckCards(section: SectionData, id: string, visible: Visible): Card[] {
   if (isPracticeDeck(id) && section.practice) return section.practice(1, id);
-  return section.cards.filter((c) => visible(c) && c.categories.includes(id));
+  return mainFirst(section.cards.filter((c) => visible(c) && c.categories.includes(id)), new Set([id]));
 }
 
 export function learnFirstCards(section: SectionData, visible: Visible, subdeck?: string): Card[] {

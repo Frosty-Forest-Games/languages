@@ -1,0 +1,214 @@
+[
+  {
+    "id": "skola",
+    "text": "სკოლა",
+    "en": "School",
+    "ru": "Школа",
+    "ipa": "/skʼɔlɑ/",
+    "soundEn": "SK'OH-lah",
+    "soundRu": "ск'о́-ла",
+    "categories": [
+      "places",
+      "work"
+    ],
+    "audio": "audio/ka/words/skola.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sabavshvo-baghi",
+    "text": "საბავშვო ბაღი",
+    "en": "Kindergarten",
+    "ru": "Детский сад",
+    "ipa": "/sɑbɑvʃvɔ bɑɣi/",
+    "soundEn": "SAH-bahv-shvoh BAH-ghee",
+    "soundRu": "са́-бав-шво ба́-гхи",
+    "context": "Дословно «детский сад»: {{ბაღი|ба́-гхи|сад}}.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/ka/words/sabavshvo-baghi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "eklesia",
+    "text": "ეკლესია",
+    "en": "Church",
+    "ru": "Церковь",
+    "ipa": "/ɛkʼlɛsiɑ/",
+    "soundEn": "EHK'-leh-see-ah",
+    "soundRu": "э́к'-лэ-си-а",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/ka/words/eklesia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tadzari",
+    "text": "ტაძარი",
+    "en": "Cathedral, temple",
+    "ru": "Собор, храм",
+    "ipa": "/tʼɑd͡zɑri/",
+    "soundEn": "T'AH-dzah-ree",
+    "soundRu": "т'а́-дза-ри",
+    "context": "Например, {{სამების ტაძარი|са́-мэ-бис т'а́-дза-ри|собор Самеба}} — собор Святой Троицы в Тбилиси.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/ka/words/tadzari.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "monasteri",
+    "text": "მონასტერი",
+    "en": "Monastery",
+    "ru": "Монастырь",
+    "ipa": "/mɔnɑstʼɛri/",
+    "soundEn": "MOH-nahs-t'eh-ree",
+    "soundRu": "мо́-нас-т'э-ри",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/ka/words/monasteri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tsikhe",
+    "text": "ციხე",
+    "en": "Fortress; prison",
+    "ru": "Крепость; тюрьма",
+    "ipa": "/t͡sʰiχɛ/",
+    "soundEn": "TSEE-kheh",
+    "soundRu": "ци́-хэ",
+    "context": "{{ნარიყალას ციხე|на́-ри-къа-лас ци́-хэ|крепость Нарикала}} над Старым городом.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/ka/words/tsikhe.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "saelcho",
+    "text": "საელჩო",
+    "en": "Embassy",
+    "ru": "Посольство",
+    "ipa": "/sɑɛlt͡ʃʰɔ/",
+    "soundEn": "SAH-ehl-choh",
+    "soundRu": "са́-эл-чо",
+    "context": "От {{ელჩი|э́л-чи|посол}} — «посол».",
+    "categories": [
+      "places",
+      "documents"
+    ],
+    "audio": "audio/ka/words/saelcho.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "politsiis-ganqopileba",
+    "text": "პოლიციის განყოფილება",
+    "en": "Police station",
+    "ru": "Отделение полиции",
+    "ipa": "/pʼɔlit͡sʰiis ɡɑnqʼɔpʰilɛbɑ/",
+    "soundEn": "P'OH-lee-tsee-ees GAHN-q'oh-pee-leh-bah",
+    "soundRu": "п'о́-ли-ци-ис га́н-къо-пи-лэ-ба",
+    "context": "{{განყოფილება|га́н-къо-пи-лэ-ба|отделение}} — «отделение».",
+    "categories": [
+      "places",
+      "emergencies"
+    ],
+    "audio": "audio/ka/words/politsiis-ganqopileba.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "posta",
+    "text": "ფოსტა",
+    "en": "Post office; mail",
+    "ru": "Почта",
+    "ipa": "/pʰɔstʼɑ/",
+    "soundEn": "POHS-t'ah",
+    "soundRu": "по́с-т'а",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/ka/words/posta.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sportdarbazi",
+    "text": "სპორტდარბაზი",
+    "en": "Gym",
+    "ru": "Спортзал",
+    "ipa": "/spʼɔrtʼdɑrbɑzi/",
+    "soundEn": "SP'OHR-t'dahr-bah-zee",
+    "soundRu": "сп'о́р-т'дар-ба-зи",
+    "context": "{{სპორტი|сп'о́р-т'и|спорт}} + {{დარბაზი|да́р-ба-зи|зал}}. Ещё говорят {{ფიტნესი|пи́т'-нэ-си|фитнес}}.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/ka/words/sportdarbazi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sastumro",
+    "text": "სასტუმრო",
+    "en": "Hotel",
+    "ru": "Гостиница",
+    "ipa": "/sɑstʼumrɔ/",
+    "soundEn": "SAHS-t'oom-roh",
+    "soundRu": "са́с-т'ум-ро",
+    "context": "Обычное слово. На вывесках бывает {{ჰოტელი|һо́-т'э-ли|отель}}.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/ka/words/sastumro.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "zooparki",
+    "text": "ზოოპარკი",
+    "en": "Zoo",
+    "ru": "Зоопарк",
+    "ipa": "/zɔɔpʼɑrkʼi/",
+    "soundEn": "ZOH-oh-p'ahr-k'ee",
+    "soundRu": "зо́-о-п'ар-к'и",
+    "categories": [
+      "places",
+      "international"
+    ],
+    "audio": "audio/ka/words/zooparki.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "abanoebi",
+    "text": "აბანოები",
+    "en": "Sulphur baths",
+    "ru": "Серные бани",
+    "ipa": "/ɑbɑnɔɛbi/",
+    "soundEn": "AH-bah-noh-eh-bee",
+    "soundRu": "а́-ба-но-э-би",
+    "context": "Район бань — {{აბანოთუბანი|а́-ба-но-ту-ба-ни|Абанотубани}}. Одна баня — {{აბანო|а́-ба-но|баня}}.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/ka/words/abanoebi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]
