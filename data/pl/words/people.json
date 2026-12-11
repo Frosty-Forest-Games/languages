@@ -1,0 +1,349 @@
+[
+  {
+    "id": "mama",
+    "concept": "mother",
+    "text": "mama",
+    "gender": "f",
+    "en": "Mum, mother",
+    "ru": "Мама, мать",
+    "ipa": "/ˈmama/",
+    "soundEn": "MAH-mah",
+    "soundRu": "ма́-ма",
+    "context": "Официально — {{matka|ма́т-ка|мать}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/mama.mp3",
+    "verified": false
+  },
+  {
+    "id": "tata",
+    "concept": "father",
+    "text": "tata",
+    "gender": "m",
+    "en": "Dad, father",
+    "ru": "Папа, отец",
+    "ipa": "/ˈtata/",
+    "soundEn": "TAH-tah",
+    "soundRu": "та́-та",
+    "context": "Мужской род, хотя на {{-a|а}}. Официально — {{ojciec|о́й-чец|отец}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/tata.mp3",
+    "verified": false
+  },
+  {
+    "id": "rodzice",
+    "concept": "parents",
+    "text": "rodzice",
+    "en": "Parents",
+    "ru": "Родители",
+    "ipa": "/rɔˈd͡ʑit͡sɛ/",
+    "soundEn": "roh-JEE-tseh",
+    "soundRu": "ро-джи́-цэ",
+    "context": "Множественное число.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/rodzice.mp3",
+    "verified": false
+  },
+  {
+    "id": "rodzina",
+    "concept": "family",
+    "text": "rodzina",
+    "gender": "f",
+    "en": "Family",
+    "ru": "Семья",
+    "ipa": "/rɔˈd͡ʑina/",
+    "soundEn": "roh-JEE-nah",
+    "soundRu": "ро-джи́-на",
+    "context": "Ловушка: не «родина»! Родина — {{ojczyzna|ой-чы́з-на|родина}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/rodzina.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziecko",
+    "concept": "child",
+    "text": "dziecko",
+    "gender": "n",
+    "en": "Child",
+    "ru": "Ребёнок",
+    "ipa": "/ˈd͡ʑɛt͡skɔ/",
+    "soundEn": "JETS-koh",
+    "soundRu": "дже́ц-ко",
+    "context": "Множественное — {{dzieci|дже́-чи|дети}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/dziecko.mp3",
+    "verified": false
+  },
+  {
+    "id": "syn",
+    "concept": "son",
+    "text": "syn",
+    "gender": "m",
+    "en": "Son",
+    "ru": "Сын",
+    "ipa": "/sɨn/",
+    "soundEn": "sin",
+    "soundRu": "сын",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/syn.mp3",
+    "verified": false
+  },
+  {
+    "id": "corka",
+    "concept": "daughter",
+    "text": "córka",
+    "gender": "f",
+    "en": "Daughter",
+    "ru": "Дочь",
+    "ipa": "/ˈt͡surka/",
+    "soundEn": "TSOOR-kah",
+    "soundRu": "цу́р-ка",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/corka.mp3",
+    "verified": false
+  },
+  {
+    "id": "brat",
+    "concept": "brother",
+    "text": "brat",
+    "gender": "m",
+    "en": "Brother",
+    "ru": "Брат",
+    "ipa": "/brat/",
+    "soundEn": "braht",
+    "soundRu": "брат",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/brat.mp3",
+    "verified": false
+  },
+  {
+    "id": "siostra",
+    "concept": "sister",
+    "text": "siostra",
+    "gender": "f",
+    "en": "Sister",
+    "ru": "Сестра",
+    "ipa": "/ˈɕɔstra/",
+    "soundEn": "SHOHS-trah",
+    "soundRu": "сьо́с-тра",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/siostra.mp3",
+    "verified": false
+  },
+  {
+    "id": "babcia",
+    "concept": "grandmother",
+    "text": "babcia",
+    "gender": "f",
+    "en": "Grandmother",
+    "ru": "Бабушка",
+    "ipa": "/ˈbapt͡ɕa/",
+    "soundEn": "BAHP-chah",
+    "soundRu": "ба́п-ча",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/babcia.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziadek",
+    "concept": "grandfather",
+    "text": "dziadek",
+    "gender": "m",
+    "en": "Grandfather",
+    "ru": "Дедушка",
+    "ipa": "/ˈd͡ʑadɛk/",
+    "soundEn": "JAH-dek",
+    "soundRu": "джа́-дэк",
+    "context": "{{dziadkowie|джат-ко́-вье|бабушка и дедушка}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/dziadek.mp3",
+    "verified": false
+  },
+  {
+    "id": "maz",
+    "concept": "husband",
+    "text": "mąż",
+    "gender": "m",
+    "en": "Husband",
+    "ru": "Муж",
+    "ipa": "/mɔ̃ʂ/",
+    "soundEn": "monsh",
+    "soundRu": "монш",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/maz.mp3",
+    "verified": false
+  },
+  {
+    "id": "zona",
+    "concept": "wife",
+    "text": "żona",
+    "gender": "f",
+    "en": "Wife",
+    "ru": "Жена",
+    "ipa": "/ˈʐɔna/",
+    "soundEn": "ZHOH-nah",
+    "soundRu": "жо́-на",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/zona.mp3",
+    "verified": false
+  },
+  {
+    "id": "przyjaciel",
+    "concept": "friend",
+    "text": "przyjaciel",
+    "gender": "m",
+    "en": "Friend (close)",
+    "ru": "Друг",
+    "ipa": "/pʂɨˈjat͡ɕɛl/",
+    "soundEn": "pshih-YAH-chel",
+    "soundRu": "пшы-я́-чел",
+    "context": "Близкий друг. Подруга — {{przyjaciółka|пшы-я-чу́у̯-ка|подруга}}. Приятель, знакомый — {{kolega|ко-ле́-га|приятель; коллега}}, {{znajomy|зна-йо́-мы|знакомый}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/przyjaciel.mp3",
+    "verified": false
+  },
+  {
+    "id": "kolega",
+    "concept": "colleague",
+    "text": "kolega",
+    "gender": "m",
+    "en": "Colleague; buddy",
+    "ru": "Коллега; приятель",
+    "ipa": "/kɔˈlɛɡa/",
+    "soundEn": "koh-LEH-gah",
+    "soundRu": "ко-ле́-га",
+    "context": "Мужской род, хотя на {{-a|а}}. {{kolega z pracy|ко-ле́-га спра́-цы|коллега по работе}}. Женщина — {{koleżanka|ко-ле-жа́н-ка|коллега, приятельница}}.",
+    "categories": [
+      "people",
+      "work"
+    ],
+    "audio": "audio/pl/words/kolega.mp3",
+    "verified": false
+  },
+  {
+    "id": "chlopak",
+    "concept": "boy",
+    "text": "chłopak",
+    "gender": "m",
+    "en": "Boy; boyfriend",
+    "ru": "Парень; молодой человек",
+    "ipa": "/ˈxwɔpak/",
+    "soundEn": "KHWOH-pahk",
+    "soundRu": "ху̯о́-пак",
+    "context": "{{Mój chłopak|муй ху̯о́-пак|мой парень}}. Мальчик — также {{chłopiec|ху̯о́-пьец|мальчик}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/chlopak.mp3",
+    "verified": false
+  },
+  {
+    "id": "dziewczyna",
+    "concept": "girl",
+    "text": "dziewczyna",
+    "gender": "f",
+    "en": "Girl; girlfriend",
+    "ru": "Девушка; подруга (пара)",
+    "ipa": "/d͡ʑɛfˈt͡ʂɨna/",
+    "soundEn": "jef-CHIH-nah",
+    "soundRu": "джеф-чы́-на",
+    "context": "{{Moja dziewczyna|мо́-я джеф-чы́-на|моя девушка}}. Девочка — {{dziewczynka|джеф-чы́н-ка|девочка}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/dziewczyna.mp3",
+    "verified": false
+  },
+  {
+    "id": "gosc",
+    "concept": "guest",
+    "text": "gość",
+    "gender": "m",
+    "en": "Guest",
+    "ru": "Гость",
+    "ipa": "/ɡɔɕt͡ɕ/",
+    "soundEn": "gohshch",
+    "soundRu": "госьчь",
+    "categories": [
+      "people",
+      "culture"
+    ],
+    "audio": "audio/pl/words/gosc.mp3",
+    "verified": false
+  },
+  {
+    "id": "krewny",
+    "concept": "relative",
+    "text": "krewny",
+    "gender": "m",
+    "en": "Relative",
+    "ru": "Родственник",
+    "ipa": "/ˈkrɛvnɨ/",
+    "soundEn": "KREV-nih",
+    "soundRu": "крэ́в-ны",
+    "context": "Родственница — {{krewna|крэ́в-на|родственница}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/krewny.mp3",
+    "verified": false
+  },
+  {
+    "id": "mezczyzna",
+    "text": "mężczyzna",
+    "gender": "m",
+    "en": "Man",
+    "ru": "Мужчина",
+    "ipa": "/mɛ̃ʂˈt͡ʂɨzna/",
+    "soundEn": "mensh-CHIZ-nah",
+    "soundRu": "мэнш-чы́з-на",
+    "context": "Мужской род, хотя на {{-a|а}}. Женщина — {{kobieta|ко-бье́-та|женщина}}.",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/mezczyzna.mp3",
+    "verified": false
+  },
+  {
+    "id": "kobieta",
+    "text": "kobieta",
+    "gender": "f",
+    "en": "Woman",
+    "ru": "Женщина",
+    "ipa": "/kɔˈbjɛta/",
+    "soundEn": "koh-BYEH-tah",
+    "soundRu": "ко-бье́-та",
+    "categories": [
+      "people"
+    ],
+    "audio": "audio/pl/words/kobieta.mp3",
+    "verified": false
+  }
+]
