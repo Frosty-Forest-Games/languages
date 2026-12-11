@@ -3853,5 +3853,5215 @@
     "audio": "audio/fr/words/v-say.mp3",
     "verified": false,
     "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-find",
+    "concept": "to-find",
+    "type": "verb",
+    "text": "je trouve",
+    "noun": {
+      "text": "trouver",
+      "soundRu": "тру-вэ́",
+      "soundEn": "troo-VAY",
+      "en": "to find",
+      "ru": "находить"
+    },
+    "verbTag": "er",
+    "en": "I find",
+    "ru": "Я нахожу",
+    "ipa": "/ʒə tʁuv/",
+    "soundEn": "zhuh TROOV",
+    "soundRu": "жё тру́в",
+    "context": "Ещё «считаю»: {{Je trouve ça cher|жё трув са шэ́р|по-моему, это дорого}}. {{Je ne trouve pas mes clés|жён трув па мэ клэ́|не могу найти ключи}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je trouve",
+            "soundEn": "zhuh TROOV",
+            "soundRu": "жё тру́в",
+            "ipa": "/ʒə tʁuv/",
+            "en": "I find",
+            "ru": "я нахожу"
+          },
+          "2sg": {
+            "text": "tu trouves",
+            "soundEn": "tü TROOV",
+            "soundRu": "тю тру́в",
+            "ipa": "/ty tʁuv/",
+            "en": "you find",
+            "ru": "ты находишь"
+          },
+          "3sg": {
+            "text": "il trouve / elle trouve",
+            "soundEn": "eel TROOV / el TROOV",
+            "soundRu": "иль тру́в / эль тру́в",
+            "ipa": "/il tʁuv ‖ ɛl tʁuv/",
+            "en": "he/she finds",
+            "ru": "он/она находит",
+            "say": "il trouve, elle trouve"
+          },
+          "1pl": {
+            "text": "nous trouvons",
+            "soundEn": "noo troo-VOHⁿ",
+            "soundRu": "ну тру-во́ⁿ",
+            "ipa": "/nu tʁu.vɔ̃/",
+            "en": "we find",
+            "ru": "мы находим"
+          },
+          "2pl": {
+            "text": "vous trouvez",
+            "soundEn": "voo troo-VAY",
+            "soundRu": "ву тру-вэ́",
+            "ipa": "/vu tʁu.ve/",
+            "en": "you (all) find",
+            "ru": "вы находите"
+          },
+          "3pl": {
+            "text": "ils trouvent / elles trouvent",
+            "soundEn": "eel TROOV / el TROOV",
+            "soundRu": "иль тру́в / эль тру́в",
+            "ipa": "/il tʁuv ‖ ɛl tʁuv/",
+            "en": "they find",
+            "ru": "они находят",
+            "say": "ils trouvent, elles trouvent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai trouvé",
+            "soundEn": "zhay troo-VAY",
+            "soundRu": "жэ тру-вэ́",
+            "ipa": "/ʒe tʁu.ve/",
+            "en": "I found",
+            "ru": "я нашёл / нашла"
+          },
+          "2sg": {
+            "text": "tu as trouvé",
+            "soundEn": "tü ah troo-VAY",
+            "soundRu": "тю а тру-вэ́",
+            "ipa": "/ty a tʁu.ve/",
+            "en": "you found",
+            "ru": "ты нашёл / нашла"
+          },
+          "3sg": {
+            "text": "il a trouvé / elle a trouvé",
+            "soundEn": "ee-lah troo-VAY / eh-lah troo-VAY",
+            "soundRu": "и-ла тру-вэ́ / э-ла тру-вэ́",
+            "ipa": "/i.la tʁu.ve ‖ ɛ.la tʁu.ve/",
+            "en": "he/she found",
+            "ru": "он нашёл / она нашла",
+            "say": "il a trouvé, elle a trouvé"
+          },
+          "1pl": {
+            "text": "nous avons trouvé",
+            "soundEn": "noo-zah-vohⁿ troo-VAY",
+            "soundRu": "ну-за-воⁿ тру-вэ́",
+            "ipa": "/nu.za.vɔ̃ tʁu.ve/",
+            "en": "we found",
+            "ru": "мы нашли"
+          },
+          "2pl": {
+            "text": "vous avez trouvé",
+            "soundEn": "voo-zah-vay troo-VAY",
+            "soundRu": "ву-за-вэ тру-вэ́",
+            "ipa": "/vu.za.ve tʁu.ve/",
+            "en": "you (all) found",
+            "ru": "вы нашли"
+          },
+          "3pl": {
+            "text": "ils ont trouvé / elles ont trouvé",
+            "soundEn": "eel-zohⁿ troo-VAY / el-zohⁿ troo-VAY",
+            "soundRu": "иль-зоⁿ тру-вэ́ / эль-зоⁿ тру-вэ́",
+            "ipa": "/il.zɔ̃ tʁu.ve ‖ ɛl.zɔ̃ tʁu.ve/",
+            "en": "they found",
+            "ru": "они нашли",
+            "say": "ils ont trouvé, elles ont trouvé"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{trouvé|тру-вэ́|нашёл}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je trouverai",
+            "soundEn": "zhuh troov-RAY",
+            "soundRu": "жё трув-рэ́",
+            "ipa": "/ʒə tʁuv.ʁe/",
+            "en": "I will find",
+            "ru": "я найду"
+          },
+          "2sg": {
+            "text": "tu trouveras",
+            "soundEn": "tü troov-RAH",
+            "soundRu": "тю трув-ра́",
+            "ipa": "/ty tʁuv.ʁa/",
+            "en": "you will find",
+            "ru": "ты найдёшь"
+          },
+          "3sg": {
+            "text": "il trouvera / elle trouvera",
+            "soundEn": "eel troov-RAH / el troov-RAH",
+            "soundRu": "иль трув-ра́ / эль трув-ра́",
+            "ipa": "/il tʁuv.ʁa ‖ ɛl tʁuv.ʁa/",
+            "en": "he/she will find",
+            "ru": "он/она найдёт",
+            "say": "il trouvera, elle trouvera"
+          },
+          "1pl": {
+            "text": "nous trouverons",
+            "soundEn": "noo troov-ROHⁿ",
+            "soundRu": "ну трув-ро́ⁿ",
+            "ipa": "/nu tʁuv.ʁɔ̃/",
+            "en": "we will find",
+            "ru": "мы найдём"
+          },
+          "2pl": {
+            "text": "vous trouverez",
+            "soundEn": "voo troov-RAY",
+            "soundRu": "ву трув-рэ́",
+            "ipa": "/vu tʁuv.ʁe/",
+            "en": "you (all) will find",
+            "ru": "вы найдёте"
+          },
+          "3pl": {
+            "text": "ils trouveront / elles trouveront",
+            "soundEn": "eel troov-ROHⁿ / el troov-ROHⁿ",
+            "soundRu": "иль трув-ро́ⁿ / эль трув-ро́ⁿ",
+            "ipa": "/il tʁuv.ʁɔ̃ ‖ ɛl tʁuv.ʁɔ̃/",
+            "en": "they will find",
+            "ru": "они найдут",
+            "say": "ils trouveront, elles trouveront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais trouver|жё вэ тру-вэ́|я найду}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-find.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-sit",
+    "concept": "to-sit",
+    "type": "verb",
+    "text": "je m'assieds",
+    "noun": {
+      "text": "s'asseoir",
+      "soundRu": "са-суа́р",
+      "soundEn": "sah-SWAHR",
+      "en": "to sit down",
+      "ru": "садиться"
+    },
+    "verbTag": "irregular",
+    "en": "I sit down",
+    "ru": "Я сажусь",
+    "ipa": "/ʒə ma.sje/",
+    "soundEn": "zhuh mah-SYAY",
+    "soundRu": "жё ма-сьэ́",
+    "context": "«Я сижу» (состояние) — {{je suis assis|жё сюи-за-си́|я сижу}}. Приглашение сесть: {{Asseyez-vous|а-сэ-йэ-ву́|садитесь}}. «Стою» — {{je suis debout|жё сюи дё-бу́|я стою}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je m'assieds",
+            "soundEn": "zhuh mah-SYAY",
+            "soundRu": "жё ма-сьэ́",
+            "ipa": "/ʒə ma.sje/",
+            "en": "I sit down",
+            "ru": "я сажусь"
+          },
+          "2sg": {
+            "text": "tu t'assieds",
+            "soundEn": "tü tah-SYAY",
+            "soundRu": "тю та-сьэ́",
+            "ipa": "/ty ta.sje/",
+            "en": "you sit down",
+            "ru": "ты садишься"
+          },
+          "3sg": {
+            "text": "il s'assied / elle s'assied",
+            "soundEn": "eel sah-SYAY / el sah-SYAY",
+            "soundRu": "иль са-сьэ́ / эль са-сьэ́",
+            "ipa": "/il sa.sje ‖ ɛl sa.sje/",
+            "en": "he/she sits down",
+            "ru": "он/она садится",
+            "say": "il s'assied, elle s'assied"
+          },
+          "1pl": {
+            "text": "nous nous asseyons",
+            "soundEn": "noo noo-zah-seh-YOHⁿ",
+            "soundRu": "ну ну-за-сэ-йо́ⁿ",
+            "ipa": "/nu nu.za.sɛ.jɔ̃/",
+            "en": "we sit down",
+            "ru": "мы садимся"
+          },
+          "2pl": {
+            "text": "vous vous asseyez",
+            "soundEn": "voo voo-zah-seh-YAY",
+            "soundRu": "ву ву-за-сэ-йэ́",
+            "ipa": "/vu vu.za.sɛ.je/",
+            "en": "you (all) sit down",
+            "ru": "вы садитесь"
+          },
+          "3pl": {
+            "text": "ils s'asseyent / elles s'asseyent",
+            "soundEn": "eel sah-SEHY / el sah-SEHY",
+            "soundRu": "иль са-сэ́й / эль са-сэ́й",
+            "ipa": "/il sa.sɛj ‖ ɛl sa.sɛj/",
+            "en": "they sit down",
+            "ru": "они садятся",
+            "say": "ils s'asseyent, elles s'asseyent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "je me suis assis(e)",
+            "soundEn": "zhuh muh swee ah-SEE",
+            "soundRu": "жё мё сюи а-си́",
+            "ipa": "/ʒə mə sɥi a.si/",
+            "en": "I sat down",
+            "ru": "я сел / села",
+            "say": "je me suis assis"
+          },
+          "2sg": {
+            "text": "tu t'es assis(e)",
+            "soundEn": "tü teh ah-SEE",
+            "soundRu": "тю тэ а-си́",
+            "ipa": "/ty tɛ a.si/",
+            "en": "you sat down",
+            "ru": "ты сел / села",
+            "say": "tu t'es assis"
+          },
+          "3sg": {
+            "text": "il s'est assis / elle s'est assise",
+            "soundEn": "eel seh-tah-SEE / el seh-tah-SEEZ",
+            "soundRu": "иль сэ-та-си́ / эль сэ-та-си́з",
+            "ipa": "/il sɛ.ta.si ‖ ɛl sɛ.ta.siz/",
+            "en": "he/she sat down",
+            "ru": "он сел / она села",
+            "say": "il s'est assis, elle s'est assise"
+          },
+          "1pl": {
+            "text": "nous nous sommes assis(es)",
+            "soundEn": "noo noo soh-mah-SEE",
+            "soundRu": "ну ну со-ма-си́",
+            "ipa": "/nu nu sɔ.ma.si/",
+            "en": "we sat down",
+            "ru": "мы сели",
+            "say": "nous nous sommes assis"
+          },
+          "2pl": {
+            "text": "vous vous êtes assis(e)(s)",
+            "soundEn": "voo voo-zeh-tah-SEE",
+            "soundRu": "ву ву-зэ-та-си́",
+            "ipa": "/vu vu.zɛ.ta.si/",
+            "en": "you (all) sat down",
+            "ru": "вы сели",
+            "say": "vous vous êtes assis"
+          },
+          "3pl": {
+            "text": "ils se sont assis / elles se sont assises",
+            "soundEn": "eel suh sohⁿ-tah-SEE / el suh sohⁿ-tah-SEEZ",
+            "soundRu": "иль сё соⁿ-та-си́ / эль сё соⁿ-та-си́з",
+            "ipa": "/il sə sɔ̃.ta.si ‖ ɛl sə sɔ̃.ta.siz/",
+            "en": "they sat down",
+            "ru": "они сели",
+            "say": "ils se sont assis, elles se sont assises"
+          }
+        },
+        "note": "С {{être|этр|быть}}, и причастие согласуется. Женская форма звучит иначе: {{assise|а-си́з|села}} — со «з» на конце; во мн. ч. {{s|эс}} не добавляют: {{ils se sont assis|иль сё соⁿ-та-си́|они сели}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je m'assiérai",
+            "soundEn": "zhuh mah-syay-RAY",
+            "soundRu": "жё ма-сьэ-рэ́",
+            "ipa": "/ʒə ma.sje.ʁe/",
+            "en": "I will sit down",
+            "ru": "я сяду"
+          },
+          "2sg": {
+            "text": "tu t'assiéras",
+            "soundEn": "tü tah-syay-RAH",
+            "soundRu": "тю та-сьэ-ра́",
+            "ipa": "/ty ta.sje.ʁa/",
+            "en": "you will sit down",
+            "ru": "ты сядешь"
+          },
+          "3sg": {
+            "text": "il s'assiéra / elle s'assiéra",
+            "soundEn": "eel sah-syay-RAH / el sah-syay-RAH",
+            "soundRu": "иль са-сьэ-ра́ / эль са-сьэ-ра́",
+            "ipa": "/il sa.sje.ʁa ‖ ɛl sa.sje.ʁa/",
+            "en": "he/she will sit down",
+            "ru": "он/она сядет",
+            "say": "il s'assiéra, elle s'assiéra"
+          },
+          "1pl": {
+            "text": "nous nous assiérons",
+            "soundEn": "noo noo-zah-syay-ROHⁿ",
+            "soundRu": "ну ну-за-сьэ-ро́ⁿ",
+            "ipa": "/nu nu.za.sje.ʁɔ̃/",
+            "en": "we will sit down",
+            "ru": "мы сядем"
+          },
+          "2pl": {
+            "text": "vous vous assiérez",
+            "soundEn": "voo voo-zah-syay-RAY",
+            "soundRu": "ву ву-за-сьэ-рэ́",
+            "ipa": "/vu vu.za.sje.ʁe/",
+            "en": "you (all) will sit down",
+            "ru": "вы сядете"
+          },
+          "3pl": {
+            "text": "ils s'assiéront / elles s'assiéront",
+            "soundEn": "eel sah-syay-ROHⁿ / el sah-syay-ROHⁿ",
+            "soundRu": "иль са-сьэ-ро́ⁿ / эль са-сьэ-ро́ⁿ",
+            "ipa": "/il sa.sje.ʁɔ̃ ‖ ɛl sa.sje.ʁɔ̃/",
+            "en": "they will sit down",
+            "ru": "они сядут",
+            "say": "ils s'assiéront, elles s'assiéront"
+          }
+        },
+        "note": "В разговоре чаще {{je vais m'asseoir|жё вэ ма-суа́р|я сяду}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-sit.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-call",
+    "concept": "to-call",
+    "type": "verb",
+    "text": "j'appelle",
+    "noun": {
+      "text": "appeler",
+      "soundRu": "а-плэ́",
+      "soundEn": "ah-PLAY",
+      "en": "to call",
+      "ru": "звонить"
+    },
+    "verbTag": "er",
+    "en": "I call (on the phone)",
+    "ru": "Я звоню",
+    "ipa": "/ʒa.pɛl/",
+    "soundEn": "zhah-PEL",
+    "soundRu": "жа-пэ́ль",
+    "context": "И «звонить», и «звать»: {{Je m'appelle Anna|жё ма-пэ-ла-на́|меня зовут Анна}}. {{Je vous rappelle|жё ву ра-пэ́ль|я вам перезвоню}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "j'appelle",
+            "soundEn": "zhah-PEL",
+            "soundRu": "жа-пэ́ль",
+            "ipa": "/ʒa.pɛl/",
+            "en": "I call",
+            "ru": "я звоню"
+          },
+          "2sg": {
+            "text": "tu appelles",
+            "soundEn": "tü ah-PEL",
+            "soundRu": "тю а-пэ́ль",
+            "ipa": "/ty a.pɛl/",
+            "en": "you call",
+            "ru": "ты звонишь"
+          },
+          "3sg": {
+            "text": "il appelle / elle appelle",
+            "soundEn": "ee-lah-PEL / eh-lah-PEL",
+            "soundRu": "и-ла-пэ́ль / э-ла-пэ́ль",
+            "ipa": "/i.la.pɛl ‖ ɛ.la.pɛl/",
+            "en": "he/she calls",
+            "ru": "он/она звонит",
+            "say": "il appelle, elle appelle"
+          },
+          "1pl": {
+            "text": "nous appelons",
+            "soundEn": "noo-zah-PLOHⁿ",
+            "soundRu": "ну-за-пло́ⁿ",
+            "ipa": "/nu.za.plɔ̃/",
+            "en": "we call",
+            "ru": "мы звоним"
+          },
+          "2pl": {
+            "text": "vous appelez",
+            "soundEn": "voo-zah-PLAY",
+            "soundRu": "ву-за-плэ́",
+            "ipa": "/vu.za.ple/",
+            "en": "you (all) call",
+            "ru": "вы звоните"
+          },
+          "3pl": {
+            "text": "ils appellent / elles appellent",
+            "soundEn": "eel-zah-PEL / el-zah-PEL",
+            "soundRu": "иль-за-пэ́ль / эль-за-пэ́ль",
+            "ipa": "/il.za.pɛl ‖ ɛl.za.pɛl/",
+            "en": "they call",
+            "ru": "они звонят",
+            "say": "ils appellent, elles appellent"
+          }
+        },
+        "note": "Где на {{e|ё}} падает ударение, пишется {{ll|ль}}: {{j'appelle|жа-пэ́ль|я звоню}}, но {{nous appelons|ну-за-пло́ⁿ|мы звоним}}."
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai appelé",
+            "soundEn": "zhay ah-PLAY",
+            "soundRu": "жэ а-плэ́",
+            "ipa": "/ʒe a.ple/",
+            "en": "I called",
+            "ru": "я позвонил / позвонила"
+          },
+          "2sg": {
+            "text": "tu as appelé",
+            "soundEn": "tü ah ah-PLAY",
+            "soundRu": "тю а а-плэ́",
+            "ipa": "/ty a a.ple/",
+            "en": "you called",
+            "ru": "ты позвонил / позвонила"
+          },
+          "3sg": {
+            "text": "il a appelé / elle a appelé",
+            "soundEn": "ee-lah ah-PLAY / eh-lah ah-PLAY",
+            "soundRu": "и-ла а-плэ́ / э-ла а-плэ́",
+            "ipa": "/i.la a.ple ‖ ɛ.la a.ple/",
+            "en": "he/she called",
+            "ru": "он позвонил / она позвонила",
+            "say": "il a appelé, elle a appelé"
+          },
+          "1pl": {
+            "text": "nous avons appelé",
+            "soundEn": "noo-zah-vohⁿ ah-PLAY",
+            "soundRu": "ну-за-воⁿ а-плэ́",
+            "ipa": "/nu.za.vɔ̃ a.ple/",
+            "en": "we called",
+            "ru": "мы позвонили"
+          },
+          "2pl": {
+            "text": "vous avez appelé",
+            "soundEn": "voo-zah-vay ah-PLAY",
+            "soundRu": "ву-за-вэ а-плэ́",
+            "ipa": "/vu.za.ve a.ple/",
+            "en": "you (all) called",
+            "ru": "вы позвонили"
+          },
+          "3pl": {
+            "text": "ils ont appelé / elles ont appelé",
+            "soundEn": "eel-zohⁿ ah-PLAY / el-zohⁿ ah-PLAY",
+            "soundRu": "иль-зоⁿ а-плэ́ / эль-зоⁿ а-плэ́",
+            "ipa": "/il.zɔ̃ a.ple ‖ ɛl.zɔ̃ a.ple/",
+            "en": "they called",
+            "ru": "они позвонили",
+            "say": "ils ont appelé, elles ont appelé"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{appelé|а-плэ́|позвонил}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "j'appellerai",
+            "soundEn": "zhah-pel-RAY",
+            "soundRu": "жа-пэль-рэ́",
+            "ipa": "/ʒa.pɛl.ʁe/",
+            "en": "I will call",
+            "ru": "я позвоню"
+          },
+          "2sg": {
+            "text": "tu appelleras",
+            "soundEn": "tü ah-pel-RAH",
+            "soundRu": "тю а-пэль-ра́",
+            "ipa": "/ty a.pɛl.ʁa/",
+            "en": "you will call",
+            "ru": "ты позвонишь"
+          },
+          "3sg": {
+            "text": "il appellera / elle appellera",
+            "soundEn": "ee-lah-pel-RAH / eh-lah-pel-RAH",
+            "soundRu": "и-ла-пэль-ра́ / э-ла-пэль-ра́",
+            "ipa": "/i.la.pɛl.ʁa ‖ ɛ.la.pɛl.ʁa/",
+            "en": "he/she will call",
+            "ru": "он/она позвонит",
+            "say": "il appellera, elle appellera"
+          },
+          "1pl": {
+            "text": "nous appellerons",
+            "soundEn": "noo-zah-pel-ROHⁿ",
+            "soundRu": "ну-за-пэль-ро́ⁿ",
+            "ipa": "/nu.za.pɛl.ʁɔ̃/",
+            "en": "we will call",
+            "ru": "мы позвоним"
+          },
+          "2pl": {
+            "text": "vous appellerez",
+            "soundEn": "voo-zah-pel-RAY",
+            "soundRu": "ву-за-пэль-рэ́",
+            "ipa": "/vu.za.pɛl.ʁe/",
+            "en": "you (all) will call",
+            "ru": "вы позвоните"
+          },
+          "3pl": {
+            "text": "ils appelleront / elles appelleront",
+            "soundEn": "eel-zah-pel-ROHⁿ / el-zah-pel-ROHⁿ",
+            "soundRu": "иль-за-пэль-ро́ⁿ / эль-за-пэль-ро́ⁿ",
+            "ipa": "/il.za.pɛl.ʁɔ̃ ‖ ɛl.za.pɛl.ʁɔ̃/",
+            "en": "they will call",
+            "ru": "они позвонят",
+            "say": "ils appelleront, elles appelleront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais appeler|жё вэ а-плэ́|я позвоню}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-call.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-ask",
+    "concept": "to-ask",
+    "type": "verb",
+    "text": "je demande",
+    "noun": {
+      "text": "demander",
+      "soundRu": "дё-маⁿ-дэ́",
+      "soundEn": "duh-mahⁿ-DAY",
+      "en": "to ask",
+      "ru": "спрашивать"
+    },
+    "verbTag": "er",
+    "en": "I ask (someone)",
+    "ru": "Я спрашиваю",
+    "ipa": "/ʒə də.mɑ̃d/",
+    "soundEn": "zhuh duh-MAHⁿD",
+    "soundRu": "жё дё-ма́ⁿд",
+    "context": "И «спрашивать», и «просить»: {{Je peux vous demander quelque chose ?|жё пё ву дё-маⁿ-дэ кэль-кё шо́з|можно вас кое о чём спросить?}} Ловушка: «требовать» — не {{demander|дё-маⁿ-дэ́|просить}}, а {{exiger|эг-зи-жэ́|требовать}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je demande",
+            "soundEn": "zhuh duh-MAHⁿD",
+            "soundRu": "жё дё-ма́ⁿд",
+            "ipa": "/ʒə də.mɑ̃d/",
+            "en": "I ask",
+            "ru": "я спрашиваю"
+          },
+          "2sg": {
+            "text": "tu demandes",
+            "soundEn": "tü duh-MAHⁿD",
+            "soundRu": "тю дё-ма́ⁿд",
+            "ipa": "/ty də.mɑ̃d/",
+            "en": "you ask",
+            "ru": "ты спрашиваешь"
+          },
+          "3sg": {
+            "text": "il demande / elle demande",
+            "soundEn": "eel duh-MAHⁿD / el duh-MAHⁿD",
+            "soundRu": "иль дё-ма́ⁿд / эль дё-ма́ⁿд",
+            "ipa": "/il də.mɑ̃d ‖ ɛl də.mɑ̃d/",
+            "en": "he/she asks",
+            "ru": "он/она спрашивает",
+            "say": "il demande, elle demande"
+          },
+          "1pl": {
+            "text": "nous demandons",
+            "soundEn": "noo duh-mahⁿ-DOHⁿ",
+            "soundRu": "ну дё-маⁿ-до́ⁿ",
+            "ipa": "/nu də.mɑ̃.dɔ̃/",
+            "en": "we ask",
+            "ru": "мы спрашиваем"
+          },
+          "2pl": {
+            "text": "vous demandez",
+            "soundEn": "voo duh-mahⁿ-DAY",
+            "soundRu": "ву дё-маⁿ-дэ́",
+            "ipa": "/vu də.mɑ̃.de/",
+            "en": "you (all) ask",
+            "ru": "вы спрашиваете"
+          },
+          "3pl": {
+            "text": "ils demandent / elles demandent",
+            "soundEn": "eel duh-MAHⁿD / el duh-MAHⁿD",
+            "soundRu": "иль дё-ма́ⁿд / эль дё-ма́ⁿд",
+            "ipa": "/il də.mɑ̃d ‖ ɛl də.mɑ̃d/",
+            "en": "they ask",
+            "ru": "они спрашивают",
+            "say": "ils demandent, elles demandent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai demandé",
+            "soundEn": "zhay duh-mahⁿ-DAY",
+            "soundRu": "жэ дё-маⁿ-дэ́",
+            "ipa": "/ʒe də.mɑ̃.de/",
+            "en": "I asked",
+            "ru": "я спросил / спросила"
+          },
+          "2sg": {
+            "text": "tu as demandé",
+            "soundEn": "tü ah duh-mahⁿ-DAY",
+            "soundRu": "тю а дё-маⁿ-дэ́",
+            "ipa": "/ty a də.mɑ̃.de/",
+            "en": "you asked",
+            "ru": "ты спросил / спросила"
+          },
+          "3sg": {
+            "text": "il a demandé / elle a demandé",
+            "soundEn": "ee-lah duh-mahⁿ-DAY / eh-lah duh-mahⁿ-DAY",
+            "soundRu": "и-ла дё-маⁿ-дэ́ / э-ла дё-маⁿ-дэ́",
+            "ipa": "/i.la də.mɑ̃.de ‖ ɛ.la də.mɑ̃.de/",
+            "en": "he/she asked",
+            "ru": "он спросил / она спросила",
+            "say": "il a demandé, elle a demandé"
+          },
+          "1pl": {
+            "text": "nous avons demandé",
+            "soundEn": "noo-zah-vohⁿ duh-mahⁿ-DAY",
+            "soundRu": "ну-за-воⁿ дё-маⁿ-дэ́",
+            "ipa": "/nu.za.vɔ̃ də.mɑ̃.de/",
+            "en": "we asked",
+            "ru": "мы спросили"
+          },
+          "2pl": {
+            "text": "vous avez demandé",
+            "soundEn": "voo-zah-vay duh-mahⁿ-DAY",
+            "soundRu": "ву-за-вэ дё-маⁿ-дэ́",
+            "ipa": "/vu.za.ve də.mɑ̃.de/",
+            "en": "you (all) asked",
+            "ru": "вы спросили"
+          },
+          "3pl": {
+            "text": "ils ont demandé / elles ont demandé",
+            "soundEn": "eel-zohⁿ duh-mahⁿ-DAY / el-zohⁿ duh-mahⁿ-DAY",
+            "soundRu": "иль-зоⁿ дё-маⁿ-дэ́ / эль-зоⁿ дё-маⁿ-дэ́",
+            "ipa": "/il.zɔ̃ də.mɑ̃.de ‖ ɛl.zɔ̃ də.mɑ̃.de/",
+            "en": "they asked",
+            "ru": "они спросили",
+            "say": "ils ont demandé, elles ont demandé"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{demandé|дё-маⁿ-дэ́|спросил}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je demanderai",
+            "soundEn": "zhuh duh-mahⁿd-RAY",
+            "soundRu": "жё дё-маⁿд-рэ́",
+            "ipa": "/ʒə də.mɑ̃d.ʁe/",
+            "en": "I will ask",
+            "ru": "я спрошу"
+          },
+          "2sg": {
+            "text": "tu demanderas",
+            "soundEn": "tü duh-mahⁿd-RAH",
+            "soundRu": "тю дё-маⁿд-ра́",
+            "ipa": "/ty də.mɑ̃d.ʁa/",
+            "en": "you will ask",
+            "ru": "ты спросишь"
+          },
+          "3sg": {
+            "text": "il demandera / elle demandera",
+            "soundEn": "eel duh-mahⁿd-RAH / el duh-mahⁿd-RAH",
+            "soundRu": "иль дё-маⁿд-ра́ / эль дё-маⁿд-ра́",
+            "ipa": "/il də.mɑ̃d.ʁa ‖ ɛl də.mɑ̃d.ʁa/",
+            "en": "he/she will ask",
+            "ru": "он/она спросит",
+            "say": "il demandera, elle demandera"
+          },
+          "1pl": {
+            "text": "nous demanderons",
+            "soundEn": "noo duh-mahⁿd-ROHⁿ",
+            "soundRu": "ну дё-маⁿд-ро́ⁿ",
+            "ipa": "/nu də.mɑ̃d.ʁɔ̃/",
+            "en": "we will ask",
+            "ru": "мы спросим"
+          },
+          "2pl": {
+            "text": "vous demanderez",
+            "soundEn": "voo duh-mahⁿd-RAY",
+            "soundRu": "ву дё-маⁿд-рэ́",
+            "ipa": "/vu də.mɑ̃d.ʁe/",
+            "en": "you (all) will ask",
+            "ru": "вы спросите"
+          },
+          "3pl": {
+            "text": "ils demanderont / elles demanderont",
+            "soundEn": "eel duh-mahⁿd-ROHⁿ / el duh-mahⁿd-ROHⁿ",
+            "soundRu": "иль дё-маⁿд-ро́ⁿ / эль дё-маⁿд-ро́ⁿ",
+            "ipa": "/il də.mɑ̃d.ʁɔ̃ ‖ ɛl də.mɑ̃d.ʁɔ̃/",
+            "en": "they will ask",
+            "ru": "они спросят",
+            "say": "ils demanderont, elles demanderont"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais demander|жё вэ дё-маⁿ-дэ́|я спрошу}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-ask.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-answer",
+    "concept": "to-answer",
+    "type": "verb",
+    "text": "je réponds",
+    "noun": {
+      "text": "répondre",
+      "soundRu": "рэ-по́ⁿдр",
+      "soundEn": "ray-POHⁿDR",
+      "en": "to answer",
+      "ru": "отвечать"
+    },
+    "verbTag": "re",
+    "en": "I answer",
+    "ru": "Я отвечаю",
+    "ipa": "/ʒə ʁe.pɔ̃/",
+    "soundEn": "zhuh ray-POHⁿ",
+    "soundRu": "жё рэ-по́ⁿ",
+    "context": "С предлогом {{à|а|(кому)}}: {{répondre à un message|рэ-поⁿ-дра эⁿ мэ-са́ж|ответить на сообщение}}. Автоответчик — {{le répondeur|лё рэ-поⁿ-дё́р|автоответчик}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je réponds",
+            "soundEn": "zhuh ray-POHⁿ",
+            "soundRu": "жё рэ-по́ⁿ",
+            "ipa": "/ʒə ʁe.pɔ̃/",
+            "en": "I answer",
+            "ru": "я отвечаю"
+          },
+          "2sg": {
+            "text": "tu réponds",
+            "soundEn": "tü ray-POHⁿ",
+            "soundRu": "тю рэ-по́ⁿ",
+            "ipa": "/ty ʁe.pɔ̃/",
+            "en": "you answer",
+            "ru": "ты отвечаешь"
+          },
+          "3sg": {
+            "text": "il répond / elle répond",
+            "soundEn": "eel ray-POHⁿ / el ray-POHⁿ",
+            "soundRu": "иль рэ-по́ⁿ / эль рэ-по́ⁿ",
+            "ipa": "/il ʁe.pɔ̃ ‖ ɛl ʁe.pɔ̃/",
+            "en": "he/she answers",
+            "ru": "он/она отвечает",
+            "say": "il répond, elle répond"
+          },
+          "1pl": {
+            "text": "nous répondons",
+            "soundEn": "noo ray-pohⁿ-DOHⁿ",
+            "soundRu": "ну рэ-поⁿ-до́ⁿ",
+            "ipa": "/nu ʁe.pɔ̃.dɔ̃/",
+            "en": "we answer",
+            "ru": "мы отвечаем"
+          },
+          "2pl": {
+            "text": "vous répondez",
+            "soundEn": "voo ray-pohⁿ-DAY",
+            "soundRu": "ву рэ-поⁿ-дэ́",
+            "ipa": "/vu ʁe.pɔ̃.de/",
+            "en": "you (all) answer",
+            "ru": "вы отвечаете"
+          },
+          "3pl": {
+            "text": "ils répondent / elles répondent",
+            "soundEn": "eel ray-POHⁿD / el ray-POHⁿD",
+            "soundRu": "иль рэ-по́ⁿд / эль рэ-по́ⁿд",
+            "ipa": "/il ʁe.pɔ̃d ‖ ɛl ʁe.pɔ̃d/",
+            "en": "they answer",
+            "ru": "они отвечают",
+            "say": "ils répondent, elles répondent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai répondu",
+            "soundEn": "zhay ray-pohⁿ-DÜ",
+            "soundRu": "жэ рэ-поⁿ-дю́",
+            "ipa": "/ʒe ʁe.pɔ̃.dy/",
+            "en": "I answered",
+            "ru": "я ответил / ответила"
+          },
+          "2sg": {
+            "text": "tu as répondu",
+            "soundEn": "tü ah ray-pohⁿ-DÜ",
+            "soundRu": "тю а рэ-поⁿ-дю́",
+            "ipa": "/ty a ʁe.pɔ̃.dy/",
+            "en": "you answered",
+            "ru": "ты ответил / ответила"
+          },
+          "3sg": {
+            "text": "il a répondu / elle a répondu",
+            "soundEn": "ee-lah ray-pohⁿ-DÜ / eh-lah ray-pohⁿ-DÜ",
+            "soundRu": "и-ла рэ-поⁿ-дю́ / э-ла рэ-поⁿ-дю́",
+            "ipa": "/i.la ʁe.pɔ̃.dy ‖ ɛ.la ʁe.pɔ̃.dy/",
+            "en": "he/she answered",
+            "ru": "он ответил / она ответила",
+            "say": "il a répondu, elle a répondu"
+          },
+          "1pl": {
+            "text": "nous avons répondu",
+            "soundEn": "noo-zah-vohⁿ ray-pohⁿ-DÜ",
+            "soundRu": "ну-за-воⁿ рэ-поⁿ-дю́",
+            "ipa": "/nu.za.vɔ̃ ʁe.pɔ̃.dy/",
+            "en": "we answered",
+            "ru": "мы ответили"
+          },
+          "2pl": {
+            "text": "vous avez répondu",
+            "soundEn": "voo-zah-vay ray-pohⁿ-DÜ",
+            "soundRu": "ву-за-вэ рэ-поⁿ-дю́",
+            "ipa": "/vu.za.ve ʁe.pɔ̃.dy/",
+            "en": "you (all) answered",
+            "ru": "вы ответили"
+          },
+          "3pl": {
+            "text": "ils ont répondu / elles ont répondu",
+            "soundEn": "eel-zohⁿ ray-pohⁿ-DÜ / el-zohⁿ ray-pohⁿ-DÜ",
+            "soundRu": "иль-зоⁿ рэ-поⁿ-дю́ / эль-зоⁿ рэ-поⁿ-дю́",
+            "ipa": "/il.zɔ̃ ʁe.pɔ̃.dy ‖ ɛl.zɔ̃ ʁe.pɔ̃.dy/",
+            "en": "they answered",
+            "ru": "они ответили",
+            "say": "ils ont répondu, elles ont répondu"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{répondu|рэ-поⁿ-дю́|ответил}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je répondrai",
+            "soundEn": "zhuh ray-pohⁿ-DRAY",
+            "soundRu": "жё рэ-поⁿ-дрэ́",
+            "ipa": "/ʒə ʁe.pɔ̃.dʁe/",
+            "en": "I will answer",
+            "ru": "я отвечу"
+          },
+          "2sg": {
+            "text": "tu répondras",
+            "soundEn": "tü ray-pohⁿ-DRAH",
+            "soundRu": "тю рэ-поⁿ-дра́",
+            "ipa": "/ty ʁe.pɔ̃.dʁa/",
+            "en": "you will answer",
+            "ru": "ты ответишь"
+          },
+          "3sg": {
+            "text": "il répondra / elle répondra",
+            "soundEn": "eel ray-pohⁿ-DRAH / el ray-pohⁿ-DRAH",
+            "soundRu": "иль рэ-поⁿ-дра́ / эль рэ-поⁿ-дра́",
+            "ipa": "/il ʁe.pɔ̃.dʁa ‖ ɛl ʁe.pɔ̃.dʁa/",
+            "en": "he/she will answer",
+            "ru": "он/она ответит",
+            "say": "il répondra, elle répondra"
+          },
+          "1pl": {
+            "text": "nous répondrons",
+            "soundEn": "noo ray-pohⁿ-DROHⁿ",
+            "soundRu": "ну рэ-поⁿ-дро́ⁿ",
+            "ipa": "/nu ʁe.pɔ̃.dʁɔ̃/",
+            "en": "we will answer",
+            "ru": "мы ответим"
+          },
+          "2pl": {
+            "text": "vous répondrez",
+            "soundEn": "voo ray-pohⁿ-DRAY",
+            "soundRu": "ву рэ-поⁿ-дрэ́",
+            "ipa": "/vu ʁe.pɔ̃.dʁe/",
+            "en": "you (all) will answer",
+            "ru": "вы ответите"
+          },
+          "3pl": {
+            "text": "ils répondront / elles répondront",
+            "soundEn": "eel ray-pohⁿ-DROHⁿ / el ray-pohⁿ-DROHⁿ",
+            "soundRu": "иль рэ-поⁿ-дро́ⁿ / эль рэ-поⁿ-дро́ⁿ",
+            "ipa": "/il ʁe.pɔ̃.dʁɔ̃ ‖ ɛl ʁe.pɔ̃.dʁɔ̃/",
+            "en": "they will answer",
+            "ru": "они ответят",
+            "say": "ils répondront, elles répondront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais répondre|жё вэ рэ-по́ⁿдр|я отвечу}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-answer.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-learn",
+    "concept": "to-learn",
+    "type": "verb",
+    "text": "j'apprends",
+    "noun": {
+      "text": "apprendre",
+      "soundRu": "а-пра́ⁿдр",
+      "soundEn": "ah-PRAHⁿDR",
+      "en": "to learn",
+      "ru": "учить"
+    },
+    "verbTag": "irregular",
+    "en": "I learn, I study",
+    "ru": "Я учу",
+    "ipa": "/ʒa.pʁɑ̃/",
+    "soundEn": "zhah-PRAHⁿ",
+    "soundRu": "жа-пра́ⁿ",
+    "context": "{{J'apprends le français|жа-праⁿ лё фраⁿ-сэ́|я учу французский}}. Учиться в вузе — {{étudier|э-тю-дьэ́|учиться}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "j'apprends",
+            "soundEn": "zhah-PRAHⁿ",
+            "soundRu": "жа-пра́ⁿ",
+            "ipa": "/ʒa.pʁɑ̃/",
+            "en": "I learn",
+            "ru": "я учу"
+          },
+          "2sg": {
+            "text": "tu apprends",
+            "soundEn": "tü ah-PRAHⁿ",
+            "soundRu": "тю а-пра́ⁿ",
+            "ipa": "/ty a.pʁɑ̃/",
+            "en": "you learn",
+            "ru": "ты учишь"
+          },
+          "3sg": {
+            "text": "il apprend / elle apprend",
+            "soundEn": "ee-lah-PRAHⁿ / eh-lah-PRAHⁿ",
+            "soundRu": "и-ла-пра́ⁿ / э-ла-пра́ⁿ",
+            "ipa": "/i.la.pʁɑ̃ ‖ ɛ.la.pʁɑ̃/",
+            "en": "he/she learns",
+            "ru": "он/она учит",
+            "say": "il apprend, elle apprend"
+          },
+          "1pl": {
+            "text": "nous apprenons",
+            "soundEn": "noo-zah-pruh-NOHⁿ",
+            "soundRu": "ну-за-прё-но́ⁿ",
+            "ipa": "/nu.za.pʁə.nɔ̃/",
+            "en": "we learn",
+            "ru": "мы учим"
+          },
+          "2pl": {
+            "text": "vous apprenez",
+            "soundEn": "voo-zah-pruh-NAY",
+            "soundRu": "ву-за-прё-нэ́",
+            "ipa": "/vu.za.pʁə.ne/",
+            "en": "you (all) learn",
+            "ru": "вы учите"
+          },
+          "3pl": {
+            "text": "ils apprennent / elles apprennent",
+            "soundEn": "eel-zah-PREN / el-zah-PREN",
+            "soundRu": "иль-за-прэ́н / эль-за-прэ́н",
+            "ipa": "/il.za.pʁɛn ‖ ɛl.za.pʁɛn/",
+            "en": "they learn",
+            "ru": "они учат",
+            "say": "ils apprennent, elles apprennent"
+          }
+        },
+        "note": "Спрягается как {{prendre|праⁿдр|брать}}."
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai appris",
+            "soundEn": "zhay ah-PREE",
+            "soundRu": "жэ а-при́",
+            "ipa": "/ʒe a.pʁi/",
+            "en": "I learned",
+            "ru": "я выучил / выучила"
+          },
+          "2sg": {
+            "text": "tu as appris",
+            "soundEn": "tü ah ah-PREE",
+            "soundRu": "тю а а-при́",
+            "ipa": "/ty a a.pʁi/",
+            "en": "you learned",
+            "ru": "ты выучил / выучила"
+          },
+          "3sg": {
+            "text": "il a appris / elle a appris",
+            "soundEn": "ee-lah ah-PREE / eh-lah ah-PREE",
+            "soundRu": "и-ла а-при́ / э-ла а-при́",
+            "ipa": "/i.la a.pʁi ‖ ɛ.la a.pʁi/",
+            "en": "he/she learned",
+            "ru": "он выучил / она выучила",
+            "say": "il a appris, elle a appris"
+          },
+          "1pl": {
+            "text": "nous avons appris",
+            "soundEn": "noo-zah-vohⁿ ah-PREE",
+            "soundRu": "ну-за-воⁿ а-при́",
+            "ipa": "/nu.za.vɔ̃ a.pʁi/",
+            "en": "we learned",
+            "ru": "мы выучили"
+          },
+          "2pl": {
+            "text": "vous avez appris",
+            "soundEn": "voo-zah-vay ah-PREE",
+            "soundRu": "ву-за-вэ а-при́",
+            "ipa": "/vu.za.ve a.pʁi/",
+            "en": "you (all) learned",
+            "ru": "вы выучили"
+          },
+          "3pl": {
+            "text": "ils ont appris / elles ont appris",
+            "soundEn": "eel-zohⁿ ah-PREE / el-zohⁿ ah-PREE",
+            "soundRu": "иль-зоⁿ а-при́ / эль-зоⁿ а-при́",
+            "ipa": "/il.zɔ̃ a.pʁi ‖ ɛl.zɔ̃ a.pʁi/",
+            "en": "they learned",
+            "ru": "они выучили",
+            "say": "ils ont appris, elles ont appris"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{appris|а-при́|выучил}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "j'apprendrai",
+            "soundEn": "zhah-prahⁿ-DRAY",
+            "soundRu": "жа-праⁿ-дрэ́",
+            "ipa": "/ʒa.pʁɑ̃.dʁe/",
+            "en": "I will learn",
+            "ru": "я выучу"
+          },
+          "2sg": {
+            "text": "tu apprendras",
+            "soundEn": "tü ah-prahⁿ-DRAH",
+            "soundRu": "тю а-праⁿ-дра́",
+            "ipa": "/ty a.pʁɑ̃.dʁa/",
+            "en": "you will learn",
+            "ru": "ты выучишь"
+          },
+          "3sg": {
+            "text": "il apprendra / elle apprendra",
+            "soundEn": "ee-lah-prahⁿ-DRAH / eh-lah-prahⁿ-DRAH",
+            "soundRu": "и-ла-праⁿ-дра́ / э-ла-праⁿ-дра́",
+            "ipa": "/i.la.pʁɑ̃.dʁa ‖ ɛ.la.pʁɑ̃.dʁa/",
+            "en": "he/she will learn",
+            "ru": "он/она выучит",
+            "say": "il apprendra, elle apprendra"
+          },
+          "1pl": {
+            "text": "nous apprendrons",
+            "soundEn": "noo-zah-prahⁿ-DROHⁿ",
+            "soundRu": "ну-за-праⁿ-дро́ⁿ",
+            "ipa": "/nu.za.pʁɑ̃.dʁɔ̃/",
+            "en": "we will learn",
+            "ru": "мы выучим"
+          },
+          "2pl": {
+            "text": "vous apprendrez",
+            "soundEn": "voo-zah-prahⁿ-DRAY",
+            "soundRu": "ву-за-праⁿ-дрэ́",
+            "ipa": "/vu.za.pʁɑ̃.dʁe/",
+            "en": "you (all) will learn",
+            "ru": "вы выучите"
+          },
+          "3pl": {
+            "text": "ils apprendront / elles apprendront",
+            "soundEn": "eel-zah-prahⁿ-DROHⁿ / el-zah-prahⁿ-DROHⁿ",
+            "soundRu": "иль-за-праⁿ-дро́ⁿ / эль-за-праⁿ-дро́ⁿ",
+            "ipa": "/il.za.pʁɑ̃.dʁɔ̃ ‖ ɛl.za.pʁɑ̃.dʁɔ̃/",
+            "en": "they will learn",
+            "ru": "они выучат",
+            "say": "ils apprendront, elles apprendront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais apprendre|жё вэ а-пра́ⁿдр|я выучу}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-learn.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-sell",
+    "concept": "to-sell",
+    "type": "verb",
+    "text": "je vends",
+    "noun": {
+      "text": "vendre",
+      "soundRu": "ваⁿдр",
+      "soundEn": "vahⁿdr",
+      "en": "to sell",
+      "ru": "продавать"
+    },
+    "verbTag": "re",
+    "en": "I sell",
+    "ru": "Я продаю",
+    "ipa": "/ʒə vɑ̃/",
+    "soundEn": "zhuh VAHⁿ",
+    "soundRu": "жё ва́ⁿ",
+    "context": "{{Vous vendez des timbres ?|ву ваⁿ-дэ дэ тэ́ⁿбр|у вас продаются марки?}} Продавец — {{le vendeur|лё ваⁿ-дё́р|продавец}}, табличка — {{À vendre|а ва́ⁿдр|продаётся}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je vends",
+            "soundEn": "zhuh VAHⁿ",
+            "soundRu": "жё ва́ⁿ",
+            "ipa": "/ʒə vɑ̃/",
+            "en": "I sell",
+            "ru": "я продаю"
+          },
+          "2sg": {
+            "text": "tu vends",
+            "soundEn": "tü VAHⁿ",
+            "soundRu": "тю ва́ⁿ",
+            "ipa": "/ty vɑ̃/",
+            "en": "you sell",
+            "ru": "ты продаёшь"
+          },
+          "3sg": {
+            "text": "il vend / elle vend",
+            "soundEn": "eel VAHⁿ / el VAHⁿ",
+            "soundRu": "иль ва́ⁿ / эль ва́ⁿ",
+            "ipa": "/il vɑ̃ ‖ ɛl vɑ̃/",
+            "en": "he/she sells",
+            "ru": "он/она продаёт",
+            "say": "il vend, elle vend"
+          },
+          "1pl": {
+            "text": "nous vendons",
+            "soundEn": "noo vahⁿ-DOHⁿ",
+            "soundRu": "ну ваⁿ-до́ⁿ",
+            "ipa": "/nu vɑ̃.dɔ̃/",
+            "en": "we sell",
+            "ru": "мы продаём"
+          },
+          "2pl": {
+            "text": "vous vendez",
+            "soundEn": "voo vahⁿ-DAY",
+            "soundRu": "ву ваⁿ-дэ́",
+            "ipa": "/vu vɑ̃.de/",
+            "en": "you (all) sell",
+            "ru": "вы продаёте"
+          },
+          "3pl": {
+            "text": "ils vendent / elles vendent",
+            "soundEn": "eel VAHⁿD / el VAHⁿD",
+            "soundRu": "иль ва́ⁿд / эль ва́ⁿд",
+            "ipa": "/il vɑ̃d ‖ ɛl vɑ̃d/",
+            "en": "they sell",
+            "ru": "они продают",
+            "say": "ils vendent, elles vendent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai vendu",
+            "soundEn": "zhay vahⁿ-DÜ",
+            "soundRu": "жэ ваⁿ-дю́",
+            "ipa": "/ʒe vɑ̃.dy/",
+            "en": "I sold",
+            "ru": "я продал / продала"
+          },
+          "2sg": {
+            "text": "tu as vendu",
+            "soundEn": "tü ah vahⁿ-DÜ",
+            "soundRu": "тю а ваⁿ-дю́",
+            "ipa": "/ty a vɑ̃.dy/",
+            "en": "you sold",
+            "ru": "ты продал / продала"
+          },
+          "3sg": {
+            "text": "il a vendu / elle a vendu",
+            "soundEn": "ee-lah vahⁿ-DÜ / eh-lah vahⁿ-DÜ",
+            "soundRu": "и-ла ваⁿ-дю́ / э-ла ваⁿ-дю́",
+            "ipa": "/i.la vɑ̃.dy ‖ ɛ.la vɑ̃.dy/",
+            "en": "he/she sold",
+            "ru": "он продал / она продала",
+            "say": "il a vendu, elle a vendu"
+          },
+          "1pl": {
+            "text": "nous avons vendu",
+            "soundEn": "noo-zah-vohⁿ vahⁿ-DÜ",
+            "soundRu": "ну-за-воⁿ ваⁿ-дю́",
+            "ipa": "/nu.za.vɔ̃ vɑ̃.dy/",
+            "en": "we sold",
+            "ru": "мы продали"
+          },
+          "2pl": {
+            "text": "vous avez vendu",
+            "soundEn": "voo-zah-vay vahⁿ-DÜ",
+            "soundRu": "ву-за-вэ ваⁿ-дю́",
+            "ipa": "/vu.za.ve vɑ̃.dy/",
+            "en": "you (all) sold",
+            "ru": "вы продали"
+          },
+          "3pl": {
+            "text": "ils ont vendu / elles ont vendu",
+            "soundEn": "eel-zohⁿ vahⁿ-DÜ / el-zohⁿ vahⁿ-DÜ",
+            "soundRu": "иль-зоⁿ ваⁿ-дю́ / эль-зоⁿ ваⁿ-дю́",
+            "ipa": "/il.zɔ̃ vɑ̃.dy ‖ ɛl.zɔ̃ vɑ̃.dy/",
+            "en": "they sold",
+            "ru": "они продали",
+            "say": "ils ont vendu, elles ont vendu"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{vendu|ваⁿ-дю́|продал}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je vendrai",
+            "soundEn": "zhuh vahⁿ-DRAY",
+            "soundRu": "жё ваⁿ-дрэ́",
+            "ipa": "/ʒə vɑ̃.dʁe/",
+            "en": "I will sell",
+            "ru": "я продам"
+          },
+          "2sg": {
+            "text": "tu vendras",
+            "soundEn": "tü vahⁿ-DRAH",
+            "soundRu": "тю ваⁿ-дра́",
+            "ipa": "/ty vɑ̃.dʁa/",
+            "en": "you will sell",
+            "ru": "ты продашь"
+          },
+          "3sg": {
+            "text": "il vendra / elle vendra",
+            "soundEn": "eel vahⁿ-DRAH / el vahⁿ-DRAH",
+            "soundRu": "иль ваⁿ-дра́ / эль ваⁿ-дра́",
+            "ipa": "/il vɑ̃.dʁa ‖ ɛl vɑ̃.dʁa/",
+            "en": "he/she will sell",
+            "ru": "он/она продаст",
+            "say": "il vendra, elle vendra"
+          },
+          "1pl": {
+            "text": "nous vendrons",
+            "soundEn": "noo vahⁿ-DROHⁿ",
+            "soundRu": "ну ваⁿ-дро́ⁿ",
+            "ipa": "/nu vɑ̃.dʁɔ̃/",
+            "en": "we will sell",
+            "ru": "мы продадим"
+          },
+          "2pl": {
+            "text": "vous vendrez",
+            "soundEn": "voo vahⁿ-DRAY",
+            "soundRu": "ву ваⁿ-дрэ́",
+            "ipa": "/vu vɑ̃.dʁe/",
+            "en": "you (all) will sell",
+            "ru": "вы продадите"
+          },
+          "3pl": {
+            "text": "ils vendront / elles vendront",
+            "soundEn": "eel vahⁿ-DROHⁿ / el vahⁿ-DROHⁿ",
+            "soundRu": "иль ваⁿ-дро́ⁿ / эль ваⁿ-дро́ⁿ",
+            "ipa": "/il vɑ̃.dʁɔ̃ ‖ ɛl vɑ̃.dʁɔ̃/",
+            "en": "they will sell",
+            "ru": "они продадут",
+            "say": "ils vendront, elles vendront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais vendre|жё вэ ва́ⁿдр|я продам}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-sell.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-bring",
+    "concept": "to-bring",
+    "type": "verb",
+    "text": "j'apporte",
+    "noun": {
+      "text": "apporter",
+      "soundRu": "а-пор-тэ́",
+      "soundEn": "ah-por-TAY",
+      "en": "to bring",
+      "ru": "приносить"
+    },
+    "verbTag": "er",
+    "en": "I bring",
+    "ru": "Я приношу",
+    "ipa": "/ʒa.pɔʁt/",
+    "soundEn": "zhah-PORT",
+    "soundRu": "жа-по́рт",
+    "context": "{{Vous pouvez m'apporter l'addition ?|ву пу-вэ ма-пор-тэ ла-ди-сьо́ⁿ|принесите счёт, пожалуйста}}. Человека «приводят»: {{amener|ам-нэ́|приводить}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "j'apporte",
+            "soundEn": "zhah-PORT",
+            "soundRu": "жа-по́рт",
+            "ipa": "/ʒa.pɔʁt/",
+            "en": "I bring",
+            "ru": "я приношу"
+          },
+          "2sg": {
+            "text": "tu apportes",
+            "soundEn": "tü ah-PORT",
+            "soundRu": "тю а-по́рт",
+            "ipa": "/ty a.pɔʁt/",
+            "en": "you bring",
+            "ru": "ты приносишь"
+          },
+          "3sg": {
+            "text": "il apporte / elle apporte",
+            "soundEn": "ee-lah-PORT / eh-lah-PORT",
+            "soundRu": "и-ла-по́рт / э-ла-по́рт",
+            "ipa": "/i.la.pɔʁt ‖ ɛ.la.pɔʁt/",
+            "en": "he/she brings",
+            "ru": "он/она приносит",
+            "say": "il apporte, elle apporte"
+          },
+          "1pl": {
+            "text": "nous apportons",
+            "soundEn": "noo-zah-por-TOHⁿ",
+            "soundRu": "ну-за-пор-то́ⁿ",
+            "ipa": "/nu.za.pɔʁ.tɔ̃/",
+            "en": "we bring",
+            "ru": "мы приносим"
+          },
+          "2pl": {
+            "text": "vous apportez",
+            "soundEn": "voo-zah-por-TAY",
+            "soundRu": "ву-за-пор-тэ́",
+            "ipa": "/vu.za.pɔʁ.te/",
+            "en": "you (all) bring",
+            "ru": "вы приносите"
+          },
+          "3pl": {
+            "text": "ils apportent / elles apportent",
+            "soundEn": "eel-zah-PORT / el-zah-PORT",
+            "soundRu": "иль-за-по́рт / эль-за-по́рт",
+            "ipa": "/il.za.pɔʁt ‖ ɛl.za.pɔʁt/",
+            "en": "they bring",
+            "ru": "они приносят",
+            "say": "ils apportent, elles apportent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai apporté",
+            "soundEn": "zhay ah-por-TAY",
+            "soundRu": "жэ а-пор-тэ́",
+            "ipa": "/ʒe a.pɔʁ.te/",
+            "en": "I brought",
+            "ru": "я принёс / принесла"
+          },
+          "2sg": {
+            "text": "tu as apporté",
+            "soundEn": "tü ah ah-por-TAY",
+            "soundRu": "тю а а-пор-тэ́",
+            "ipa": "/ty a a.pɔʁ.te/",
+            "en": "you brought",
+            "ru": "ты принёс / принесла"
+          },
+          "3sg": {
+            "text": "il a apporté / elle a apporté",
+            "soundEn": "ee-lah ah-por-TAY / eh-lah ah-por-TAY",
+            "soundRu": "и-ла а-пор-тэ́ / э-ла а-пор-тэ́",
+            "ipa": "/i.la a.pɔʁ.te ‖ ɛ.la a.pɔʁ.te/",
+            "en": "he/she brought",
+            "ru": "он принёс / она принесла",
+            "say": "il a apporté, elle a apporté"
+          },
+          "1pl": {
+            "text": "nous avons apporté",
+            "soundEn": "noo-zah-vohⁿ ah-por-TAY",
+            "soundRu": "ну-за-воⁿ а-пор-тэ́",
+            "ipa": "/nu.za.vɔ̃ a.pɔʁ.te/",
+            "en": "we brought",
+            "ru": "мы принесли"
+          },
+          "2pl": {
+            "text": "vous avez apporté",
+            "soundEn": "voo-zah-vay ah-por-TAY",
+            "soundRu": "ву-за-вэ а-пор-тэ́",
+            "ipa": "/vu.za.ve a.pɔʁ.te/",
+            "en": "you (all) brought",
+            "ru": "вы принесли"
+          },
+          "3pl": {
+            "text": "ils ont apporté / elles ont apporté",
+            "soundEn": "eel-zohⁿ ah-por-TAY / el-zohⁿ ah-por-TAY",
+            "soundRu": "иль-зоⁿ а-пор-тэ́ / эль-зоⁿ а-пор-тэ́",
+            "ipa": "/il.zɔ̃ a.pɔʁ.te ‖ ɛl.zɔ̃ a.pɔʁ.te/",
+            "en": "they brought",
+            "ru": "они принесли",
+            "say": "ils ont apporté, elles ont apporté"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{apporté|а-пор-тэ́|принёс}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "j'apporterai",
+            "soundEn": "zhah-por-tuh-RAY",
+            "soundRu": "жа-пор-тё-рэ́",
+            "ipa": "/ʒa.pɔʁ.tə.ʁe/",
+            "en": "I will bring",
+            "ru": "я принесу"
+          },
+          "2sg": {
+            "text": "tu apporteras",
+            "soundEn": "tü ah-por-tuh-RAH",
+            "soundRu": "тю а-пор-тё-ра́",
+            "ipa": "/ty a.pɔʁ.tə.ʁa/",
+            "en": "you will bring",
+            "ru": "ты принесёшь"
+          },
+          "3sg": {
+            "text": "il apportera / elle apportera",
+            "soundEn": "ee-lah-por-tuh-RAH / eh-lah-por-tuh-RAH",
+            "soundRu": "и-ла-пор-тё-ра́ / э-ла-пор-тё-ра́",
+            "ipa": "/i.la.pɔʁ.tə.ʁa ‖ ɛ.la.pɔʁ.tə.ʁa/",
+            "en": "he/she will bring",
+            "ru": "он/она принесёт",
+            "say": "il apportera, elle apportera"
+          },
+          "1pl": {
+            "text": "nous apporterons",
+            "soundEn": "noo-zah-por-tuh-ROHⁿ",
+            "soundRu": "ну-за-пор-тё-ро́ⁿ",
+            "ipa": "/nu.za.pɔʁ.tə.ʁɔ̃/",
+            "en": "we will bring",
+            "ru": "мы принесём"
+          },
+          "2pl": {
+            "text": "vous apporterez",
+            "soundEn": "voo-zah-por-tuh-RAY",
+            "soundRu": "ву-за-пор-тё-рэ́",
+            "ipa": "/vu.za.pɔʁ.tə.ʁe/",
+            "en": "you (all) will bring",
+            "ru": "вы принесёте"
+          },
+          "3pl": {
+            "text": "ils apporteront / elles apporteront",
+            "soundEn": "eel-zah-por-tuh-ROHⁿ / el-zah-por-tuh-ROHⁿ",
+            "soundRu": "иль-за-пор-тё-ро́ⁿ / эль-за-пор-тё-ро́ⁿ",
+            "ipa": "/il.za.pɔʁ.tə.ʁɔ̃ ‖ ɛl.za.pɔʁ.tə.ʁɔ̃/",
+            "en": "they will bring",
+            "ru": "они принесут",
+            "say": "ils apporteront, elles apporteront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais apporter|жё вэ а-пор-тэ́|я принесу}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-bring.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-begin",
+    "concept": "to-begin",
+    "type": "verb",
+    "text": "je commence",
+    "noun": {
+      "text": "commencer",
+      "soundRu": "ко-маⁿ-сэ́",
+      "soundEn": "koh-mahⁿ-SAY",
+      "en": "to begin",
+      "ru": "начинать"
+    },
+    "verbTag": "er",
+    "en": "I begin, I start",
+    "ru": "Я начинаю",
+    "ipa": "/ʒə kɔ.mɑ̃s/",
+    "soundEn": "zhuh koh-MAHⁿS",
+    "soundRu": "жё ко-ма́ⁿс",
+    "context": "{{Le film commence à huit heures|лё фильм ко-маⁿ-са юи-тё́р|фильм начинается в восемь}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je commence",
+            "soundEn": "zhuh koh-MAHⁿS",
+            "soundRu": "жё ко-ма́ⁿс",
+            "ipa": "/ʒə kɔ.mɑ̃s/",
+            "en": "I begin",
+            "ru": "я начинаю"
+          },
+          "2sg": {
+            "text": "tu commences",
+            "soundEn": "tü koh-MAHⁿS",
+            "soundRu": "тю ко-ма́ⁿс",
+            "ipa": "/ty kɔ.mɑ̃s/",
+            "en": "you begin",
+            "ru": "ты начинаешь"
+          },
+          "3sg": {
+            "text": "il commence / elle commence",
+            "soundEn": "eel koh-MAHⁿS / el koh-MAHⁿS",
+            "soundRu": "иль ко-ма́ⁿс / эль ко-ма́ⁿс",
+            "ipa": "/il kɔ.mɑ̃s ‖ ɛl kɔ.mɑ̃s/",
+            "en": "he/she begins",
+            "ru": "он/она начинает",
+            "say": "il commence, elle commence"
+          },
+          "1pl": {
+            "text": "nous commencons",
+            "soundEn": "noo koh-mahⁿ-SOHⁿ",
+            "soundRu": "ну ко-маⁿ-со́ⁿ",
+            "ipa": "/nu kɔ.mɑ̃.sɔ̃/",
+            "en": "we begin",
+            "ru": "мы начинаем"
+          },
+          "2pl": {
+            "text": "vous commencez",
+            "soundEn": "voo koh-mahⁿ-SAY",
+            "soundRu": "ву ко-маⁿ-сэ́",
+            "ipa": "/vu kɔ.mɑ̃.se/",
+            "en": "you (all) begin",
+            "ru": "вы начинаете"
+          },
+          "3pl": {
+            "text": "ils commencent / elles commencent",
+            "soundEn": "eel koh-MAHⁿS / el koh-MAHⁿS",
+            "soundRu": "иль ко-ма́ⁿс / эль ко-ма́ⁿс",
+            "ipa": "/il kɔ.mɑ̃s ‖ ɛl kɔ.mɑ̃s/",
+            "en": "they begin",
+            "ru": "они начинают",
+            "say": "ils commencent, elles commencent"
+          }
+        },
+        "note": "{{nous commençons|ну ко-маⁿ-со́ⁿ|мы начинаем}} — с {{ç|с}}, чтобы {{c|с}} перед {{o|о}} читалась «с»."
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai commencé",
+            "soundEn": "zhay koh-mahⁿ-SAY",
+            "soundRu": "жэ ко-маⁿ-сэ́",
+            "ipa": "/ʒe kɔ.mɑ̃.se/",
+            "en": "I began",
+            "ru": "я начал / начала"
+          },
+          "2sg": {
+            "text": "tu as commencé",
+            "soundEn": "tü ah koh-mahⁿ-SAY",
+            "soundRu": "тю а ко-маⁿ-сэ́",
+            "ipa": "/ty a kɔ.mɑ̃.se/",
+            "en": "you began",
+            "ru": "ты начал / начала"
+          },
+          "3sg": {
+            "text": "il a commencé / elle a commencé",
+            "soundEn": "ee-lah koh-mahⁿ-SAY / eh-lah koh-mahⁿ-SAY",
+            "soundRu": "и-ла ко-маⁿ-сэ́ / э-ла ко-маⁿ-сэ́",
+            "ipa": "/i.la kɔ.mɑ̃.se ‖ ɛ.la kɔ.mɑ̃.se/",
+            "en": "he/she began",
+            "ru": "он начал / она начала",
+            "say": "il a commencé, elle a commencé"
+          },
+          "1pl": {
+            "text": "nous avons commencé",
+            "soundEn": "noo-zah-vohⁿ koh-mahⁿ-SAY",
+            "soundRu": "ну-за-воⁿ ко-маⁿ-сэ́",
+            "ipa": "/nu.za.vɔ̃ kɔ.mɑ̃.se/",
+            "en": "we began",
+            "ru": "мы начали"
+          },
+          "2pl": {
+            "text": "vous avez commencé",
+            "soundEn": "voo-zah-vay koh-mahⁿ-SAY",
+            "soundRu": "ву-за-вэ ко-маⁿ-сэ́",
+            "ipa": "/vu.za.ve kɔ.mɑ̃.se/",
+            "en": "you (all) began",
+            "ru": "вы начали"
+          },
+          "3pl": {
+            "text": "ils ont commencé / elles ont commencé",
+            "soundEn": "eel-zohⁿ koh-mahⁿ-SAY / el-zohⁿ koh-mahⁿ-SAY",
+            "soundRu": "иль-зоⁿ ко-маⁿ-сэ́ / эль-зоⁿ ко-маⁿ-сэ́",
+            "ipa": "/il.zɔ̃ kɔ.mɑ̃.se ‖ ɛl.zɔ̃ kɔ.mɑ̃.se/",
+            "en": "they began",
+            "ru": "они начали",
+            "say": "ils ont commencé, elles ont commencé"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{commencé|ко-маⁿ-сэ́|начал}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je commencerai",
+            "soundEn": "zhuh koh-mahⁿs-RAY",
+            "soundRu": "жё ко-маⁿс-рэ́",
+            "ipa": "/ʒə kɔ.mɑ̃s.ʁe/",
+            "en": "I will begin",
+            "ru": "я начну"
+          },
+          "2sg": {
+            "text": "tu commenceras",
+            "soundEn": "tü koh-mahⁿs-RAH",
+            "soundRu": "тю ко-маⁿс-ра́",
+            "ipa": "/ty kɔ.mɑ̃s.ʁa/",
+            "en": "you will begin",
+            "ru": "ты начнёшь"
+          },
+          "3sg": {
+            "text": "il commencera / elle commencera",
+            "soundEn": "eel koh-mahⁿs-RAH / el koh-mahⁿs-RAH",
+            "soundRu": "иль ко-маⁿс-ра́ / эль ко-маⁿс-ра́",
+            "ipa": "/il kɔ.mɑ̃s.ʁa ‖ ɛl kɔ.mɑ̃s.ʁa/",
+            "en": "he/she will begin",
+            "ru": "он/она начнёт",
+            "say": "il commencera, elle commencera"
+          },
+          "1pl": {
+            "text": "nous commencerons",
+            "soundEn": "noo koh-mahⁿs-ROHⁿ",
+            "soundRu": "ну ко-маⁿс-ро́ⁿ",
+            "ipa": "/nu kɔ.mɑ̃s.ʁɔ̃/",
+            "en": "we will begin",
+            "ru": "мы начнём"
+          },
+          "2pl": {
+            "text": "vous commencerez",
+            "soundEn": "voo koh-mahⁿs-RAY",
+            "soundRu": "ву ко-маⁿс-рэ́",
+            "ipa": "/vu kɔ.mɑ̃s.ʁe/",
+            "en": "you (all) will begin",
+            "ru": "вы начнёте"
+          },
+          "3pl": {
+            "text": "ils commenceront / elles commenceront",
+            "soundEn": "eel koh-mahⁿs-ROHⁿ / el koh-mahⁿs-ROHⁿ",
+            "soundRu": "иль ко-маⁿс-ро́ⁿ / эль ко-маⁿс-ро́ⁿ",
+            "ipa": "/il kɔ.mɑ̃s.ʁɔ̃ ‖ ɛl kɔ.mɑ̃s.ʁɔ̃/",
+            "en": "they will begin",
+            "ru": "они начнут",
+            "say": "ils commenceront, elles commenceront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais commencer|жё вэ ко-маⁿ-сэ́|я начну}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-begin.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-cook",
+    "concept": "to-cook",
+    "type": "verb",
+    "text": "je cuisine",
+    "noun": {
+      "text": "cuisiner",
+      "soundRu": "кюи-зи-нэ́",
+      "soundEn": "kwee-zee-NAY",
+      "en": "to cook",
+      "ru": "готовить"
+    },
+    "verbTag": "er",
+    "en": "I cook",
+    "ru": "Я готовлю",
+    "ipa": "/ʒə kɥi.zin/",
+    "soundEn": "zhuh kwee-ZEEN",
+    "soundRu": "жё кюи-зи́н",
+    "context": "Чаще говорят {{faire la cuisine|фэр ла кюи-зи́н|готовить еду}}. {{la cuisine|ла кюи-зи́н|кухня}} — и комната, и кухня страны.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je cuisine",
+            "soundEn": "zhuh kwee-ZEEN",
+            "soundRu": "жё кюи-зи́н",
+            "ipa": "/ʒə kɥi.zin/",
+            "en": "I cook",
+            "ru": "я готовлю"
+          },
+          "2sg": {
+            "text": "tu cuisines",
+            "soundEn": "tü kwee-ZEEN",
+            "soundRu": "тю кюи-зи́н",
+            "ipa": "/ty kɥi.zin/",
+            "en": "you cook",
+            "ru": "ты готовишь"
+          },
+          "3sg": {
+            "text": "il cuisine / elle cuisine",
+            "soundEn": "eel kwee-ZEEN / el kwee-ZEEN",
+            "soundRu": "иль кюи-зи́н / эль кюи-зи́н",
+            "ipa": "/il kɥi.zin ‖ ɛl kɥi.zin/",
+            "en": "he/she cooks",
+            "ru": "он/она готовит",
+            "say": "il cuisine, elle cuisine"
+          },
+          "1pl": {
+            "text": "nous cuisinons",
+            "soundEn": "noo kwee-zee-NOHⁿ",
+            "soundRu": "ну кюи-зи-но́ⁿ",
+            "ipa": "/nu kɥi.zi.nɔ̃/",
+            "en": "we cook",
+            "ru": "мы готовим"
+          },
+          "2pl": {
+            "text": "vous cuisinez",
+            "soundEn": "voo kwee-zee-NAY",
+            "soundRu": "ву кюи-зи-нэ́",
+            "ipa": "/vu kɥi.zi.ne/",
+            "en": "you (all) cook",
+            "ru": "вы готовите"
+          },
+          "3pl": {
+            "text": "ils cuisinent / elles cuisinent",
+            "soundEn": "eel kwee-ZEEN / el kwee-ZEEN",
+            "soundRu": "иль кюи-зи́н / эль кюи-зи́н",
+            "ipa": "/il kɥi.zin ‖ ɛl kɥi.zin/",
+            "en": "they cook",
+            "ru": "они готовят",
+            "say": "ils cuisinent, elles cuisinent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai cuisiné",
+            "soundEn": "zhay kwee-zee-NAY",
+            "soundRu": "жэ кюи-зи-нэ́",
+            "ipa": "/ʒe kɥi.zi.ne/",
+            "en": "I cooked",
+            "ru": "я приготовил / приготовила"
+          },
+          "2sg": {
+            "text": "tu as cuisiné",
+            "soundEn": "tü ah kwee-zee-NAY",
+            "soundRu": "тю а кюи-зи-нэ́",
+            "ipa": "/ty a kɥi.zi.ne/",
+            "en": "you cooked",
+            "ru": "ты приготовил / приготовила"
+          },
+          "3sg": {
+            "text": "il a cuisiné / elle a cuisiné",
+            "soundEn": "ee-lah kwee-zee-NAY / eh-lah kwee-zee-NAY",
+            "soundRu": "и-ла кюи-зи-нэ́ / э-ла кюи-зи-нэ́",
+            "ipa": "/i.la kɥi.zi.ne ‖ ɛ.la kɥi.zi.ne/",
+            "en": "he/she cooked",
+            "ru": "он приготовил / она приготовила",
+            "say": "il a cuisiné, elle a cuisiné"
+          },
+          "1pl": {
+            "text": "nous avons cuisiné",
+            "soundEn": "noo-zah-vohⁿ kwee-zee-NAY",
+            "soundRu": "ну-за-воⁿ кюи-зи-нэ́",
+            "ipa": "/nu.za.vɔ̃ kɥi.zi.ne/",
+            "en": "we cooked",
+            "ru": "мы приготовили"
+          },
+          "2pl": {
+            "text": "vous avez cuisiné",
+            "soundEn": "voo-zah-vay kwee-zee-NAY",
+            "soundRu": "ву-за-вэ кюи-зи-нэ́",
+            "ipa": "/vu.za.ve kɥi.zi.ne/",
+            "en": "you (all) cooked",
+            "ru": "вы приготовили"
+          },
+          "3pl": {
+            "text": "ils ont cuisiné / elles ont cuisiné",
+            "soundEn": "eel-zohⁿ kwee-zee-NAY / el-zohⁿ kwee-zee-NAY",
+            "soundRu": "иль-зоⁿ кюи-зи-нэ́ / эль-зоⁿ кюи-зи-нэ́",
+            "ipa": "/il.zɔ̃ kɥi.zi.ne ‖ ɛl.zɔ̃ kɥi.zi.ne/",
+            "en": "they cooked",
+            "ru": "они приготовили",
+            "say": "ils ont cuisiné, elles ont cuisiné"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{cuisiné|кюи-зи-нэ́|приготовил}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je cuisinerai",
+            "soundEn": "zhuh kwee-zeen-RAY",
+            "soundRu": "жё кюи-зин-рэ́",
+            "ipa": "/ʒə kɥi.zin.ʁe/",
+            "en": "I will cook",
+            "ru": "я буду готовить"
+          },
+          "2sg": {
+            "text": "tu cuisineras",
+            "soundEn": "tü kwee-zeen-RAH",
+            "soundRu": "тю кюи-зин-ра́",
+            "ipa": "/ty kɥi.zin.ʁa/",
+            "en": "you will cook",
+            "ru": "ты будешь готовить"
+          },
+          "3sg": {
+            "text": "il cuisinera / elle cuisinera",
+            "soundEn": "eel kwee-zeen-RAH / el kwee-zeen-RAH",
+            "soundRu": "иль кюи-зин-ра́ / эль кюи-зин-ра́",
+            "ipa": "/il kɥi.zin.ʁa ‖ ɛl kɥi.zin.ʁa/",
+            "en": "he/she will cook",
+            "ru": "он/она будет готовить",
+            "say": "il cuisinera, elle cuisinera"
+          },
+          "1pl": {
+            "text": "nous cuisinerons",
+            "soundEn": "noo kwee-zeen-ROHⁿ",
+            "soundRu": "ну кюи-зин-ро́ⁿ",
+            "ipa": "/nu kɥi.zin.ʁɔ̃/",
+            "en": "we will cook",
+            "ru": "мы будем готовить"
+          },
+          "2pl": {
+            "text": "vous cuisinerez",
+            "soundEn": "voo kwee-zeen-RAY",
+            "soundRu": "ву кюи-зин-рэ́",
+            "ipa": "/vu kɥi.zin.ʁe/",
+            "en": "you (all) will cook",
+            "ru": "вы будете готовить"
+          },
+          "3pl": {
+            "text": "ils cuisineront / elles cuisineront",
+            "soundEn": "eel kwee-zeen-ROHⁿ / el kwee-zeen-ROHⁿ",
+            "soundRu": "иль кюи-зин-ро́ⁿ / эль кюи-зин-ро́ⁿ",
+            "ipa": "/il kɥi.zin.ʁɔ̃ ‖ ɛl kɥi.zin.ʁɔ̃/",
+            "en": "they will cook",
+            "ru": "они будут готовить",
+            "say": "ils cuisineront, elles cuisineront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais cuisiner|жё вэ кюи-зи-нэ́|я собираюсь готовить}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-cook.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-wash",
+    "concept": "to-wash",
+    "type": "verb",
+    "text": "je lave",
+    "noun": {
+      "text": "laver",
+      "soundRu": "ла-вэ́",
+      "soundEn": "lah-VAY",
+      "en": "to wash",
+      "ru": "мыть"
+    },
+    "verbTag": "er",
+    "en": "I wash",
+    "ru": "Я мою",
+    "ipa": "/ʒə lav/",
+    "soundEn": "zhuh LAHV",
+    "soundRu": "жё ла́в",
+    "context": "Мыться — {{se laver|сё ла-вэ́|мыться}}: {{je me lave les mains|жё мё лав лэ мэ́ⁿ|я мою руки}}. Мыть посуду — {{faire la vaisselle|фэр ла вэ-сэ́ль|мыть посуду}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je lave",
+            "soundEn": "zhuh LAHV",
+            "soundRu": "жё ла́в",
+            "ipa": "/ʒə lav/",
+            "en": "I wash",
+            "ru": "я мою"
+          },
+          "2sg": {
+            "text": "tu laves",
+            "soundEn": "tü LAHV",
+            "soundRu": "тю ла́в",
+            "ipa": "/ty lav/",
+            "en": "you wash",
+            "ru": "ты моешь"
+          },
+          "3sg": {
+            "text": "il lave / elle lave",
+            "soundEn": "eel LAHV / el LAHV",
+            "soundRu": "иль ла́в / эль ла́в",
+            "ipa": "/il lav ‖ ɛl lav/",
+            "en": "he/she washes",
+            "ru": "он/она моет",
+            "say": "il lave, elle lave"
+          },
+          "1pl": {
+            "text": "nous lavons",
+            "soundEn": "noo lah-VOHⁿ",
+            "soundRu": "ну ла-во́ⁿ",
+            "ipa": "/nu la.vɔ̃/",
+            "en": "we wash",
+            "ru": "мы моем"
+          },
+          "2pl": {
+            "text": "vous lavez",
+            "soundEn": "voo lah-VAY",
+            "soundRu": "ву ла-вэ́",
+            "ipa": "/vu la.ve/",
+            "en": "you (all) wash",
+            "ru": "вы моете"
+          },
+          "3pl": {
+            "text": "ils lavent / elles lavent",
+            "soundEn": "eel LAHV / el LAHV",
+            "soundRu": "иль ла́в / эль ла́в",
+            "ipa": "/il lav ‖ ɛl lav/",
+            "en": "they wash",
+            "ru": "они моют",
+            "say": "ils lavent, elles lavent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai lavé",
+            "soundEn": "zhay lah-VAY",
+            "soundRu": "жэ ла-вэ́",
+            "ipa": "/ʒe la.ve/",
+            "en": "I washed",
+            "ru": "я помыл / помыла"
+          },
+          "2sg": {
+            "text": "tu as lavé",
+            "soundEn": "tü ah lah-VAY",
+            "soundRu": "тю а ла-вэ́",
+            "ipa": "/ty a la.ve/",
+            "en": "you washed",
+            "ru": "ты помыл / помыла"
+          },
+          "3sg": {
+            "text": "il a lavé / elle a lavé",
+            "soundEn": "ee-lah lah-VAY / eh-lah lah-VAY",
+            "soundRu": "и-ла ла-вэ́ / э-ла ла-вэ́",
+            "ipa": "/i.la la.ve ‖ ɛ.la la.ve/",
+            "en": "he/she washed",
+            "ru": "он помыл / она помыла",
+            "say": "il a lavé, elle a lavé"
+          },
+          "1pl": {
+            "text": "nous avons lavé",
+            "soundEn": "noo-zah-vohⁿ lah-VAY",
+            "soundRu": "ну-за-воⁿ ла-вэ́",
+            "ipa": "/nu.za.vɔ̃ la.ve/",
+            "en": "we washed",
+            "ru": "мы помыли"
+          },
+          "2pl": {
+            "text": "vous avez lavé",
+            "soundEn": "voo-zah-vay lah-VAY",
+            "soundRu": "ву-за-вэ ла-вэ́",
+            "ipa": "/vu.za.ve la.ve/",
+            "en": "you (all) washed",
+            "ru": "вы помыли"
+          },
+          "3pl": {
+            "text": "ils ont lavé / elles ont lavé",
+            "soundEn": "eel-zohⁿ lah-VAY / el-zohⁿ lah-VAY",
+            "soundRu": "иль-зоⁿ ла-вэ́ / эль-зоⁿ ла-вэ́",
+            "ipa": "/il.zɔ̃ la.ve ‖ ɛl.zɔ̃ la.ve/",
+            "en": "they washed",
+            "ru": "они помыли",
+            "say": "ils ont lavé, elles ont lavé"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{lavé|ла-вэ́|помыл}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je laverai",
+            "soundEn": "zhuh lahv-RAY",
+            "soundRu": "жё лав-рэ́",
+            "ipa": "/ʒə lav.ʁe/",
+            "en": "I will wash",
+            "ru": "я помою"
+          },
+          "2sg": {
+            "text": "tu laveras",
+            "soundEn": "tü lahv-RAH",
+            "soundRu": "тю лав-ра́",
+            "ipa": "/ty lav.ʁa/",
+            "en": "you will wash",
+            "ru": "ты помоешь"
+          },
+          "3sg": {
+            "text": "il lavera / elle lavera",
+            "soundEn": "eel lahv-RAH / el lahv-RAH",
+            "soundRu": "иль лав-ра́ / эль лав-ра́",
+            "ipa": "/il lav.ʁa ‖ ɛl lav.ʁa/",
+            "en": "he/she will wash",
+            "ru": "он/она помоет",
+            "say": "il lavera, elle lavera"
+          },
+          "1pl": {
+            "text": "nous laverons",
+            "soundEn": "noo lahv-ROHⁿ",
+            "soundRu": "ну лав-ро́ⁿ",
+            "ipa": "/nu lav.ʁɔ̃/",
+            "en": "we will wash",
+            "ru": "мы помоем"
+          },
+          "2pl": {
+            "text": "vous laverez",
+            "soundEn": "voo lahv-RAY",
+            "soundRu": "ву лав-рэ́",
+            "ipa": "/vu lav.ʁe/",
+            "en": "you (all) will wash",
+            "ru": "вы помоете"
+          },
+          "3pl": {
+            "text": "ils laveront / elles laveront",
+            "soundEn": "eel lahv-ROHⁿ / el lahv-ROHⁿ",
+            "soundRu": "иль лав-ро́ⁿ / эль лав-ро́ⁿ",
+            "ipa": "/il lav.ʁɔ̃ ‖ ɛl lav.ʁɔ̃/",
+            "en": "they will wash",
+            "ru": "они помоют",
+            "say": "ils laveront, elles laveront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais laver|жё вэ ла-вэ́|я помою}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-wash.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-put-on",
+    "concept": "to-wear",
+    "type": "verb",
+    "text": "je mets",
+    "noun": {
+      "text": "mettre",
+      "soundRu": "мэтр",
+      "soundEn": "metr",
+      "en": "to put; to put on (clothes)",
+      "ru": "надевать; класть"
+    },
+    "verbTag": "irregular",
+    "en": "I put on (clothes); I put",
+    "ru": "Я надеваю; кладу",
+    "ipa": "/ʒə mɛ/",
+    "soundEn": "zhuh MEH",
+    "soundRu": "жё мэ́",
+    "context": "{{Je mets mon manteau|жё мэ моⁿ ман-то́|надеваю пальто}}; ещё «класть, ставить»: {{Mettez-le ici|мэ-тэ-лё и-си́|положите сюда}}. «Носить» (одежду) — {{porter|пор-тэ́|носить}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je mets",
+            "soundEn": "zhuh MEH",
+            "soundRu": "жё мэ́",
+            "ipa": "/ʒə mɛ/",
+            "en": "I put on",
+            "ru": "я надеваю"
+          },
+          "2sg": {
+            "text": "tu mets",
+            "soundEn": "tü MEH",
+            "soundRu": "тю мэ́",
+            "ipa": "/ty mɛ/",
+            "en": "you put on",
+            "ru": "ты надеваешь"
+          },
+          "3sg": {
+            "text": "il met / elle met",
+            "soundEn": "eel MEH / el MEH",
+            "soundRu": "иль мэ́ / эль мэ́",
+            "ipa": "/il mɛ ‖ ɛl mɛ/",
+            "en": "he/she puts on",
+            "ru": "он/она надевает",
+            "say": "il met, elle met"
+          },
+          "1pl": {
+            "text": "nous mettons",
+            "soundEn": "noo meh-TOHⁿ",
+            "soundRu": "ну мэ-то́ⁿ",
+            "ipa": "/nu mɛ.tɔ̃/",
+            "en": "we put on",
+            "ru": "мы надеваем"
+          },
+          "2pl": {
+            "text": "vous mettez",
+            "soundEn": "voo meh-TAY",
+            "soundRu": "ву мэ-тэ́",
+            "ipa": "/vu mɛ.te/",
+            "en": "you (all) put on",
+            "ru": "вы надеваете"
+          },
+          "3pl": {
+            "text": "ils mettent / elles mettent",
+            "soundEn": "eel MET / el MET",
+            "soundRu": "иль мэ́т / эль мэ́т",
+            "ipa": "/il mɛt ‖ ɛl mɛt/",
+            "en": "they put on",
+            "ru": "они надевают",
+            "say": "ils mettent, elles mettent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai mis",
+            "soundEn": "zhay MEE",
+            "soundRu": "жэ ми́",
+            "ipa": "/ʒe mi/",
+            "en": "I put on",
+            "ru": "я надел / надела"
+          },
+          "2sg": {
+            "text": "tu as mis",
+            "soundEn": "tü ah MEE",
+            "soundRu": "тю а ми́",
+            "ipa": "/ty a mi/",
+            "en": "you put on",
+            "ru": "ты надел / надела"
+          },
+          "3sg": {
+            "text": "il a mis / elle a mis",
+            "soundEn": "ee-lah MEE / eh-lah MEE",
+            "soundRu": "и-ла ми́ / э-ла ми́",
+            "ipa": "/i.la mi ‖ ɛ.la mi/",
+            "en": "he/she put on",
+            "ru": "он надел / она надела",
+            "say": "il a mis, elle a mis"
+          },
+          "1pl": {
+            "text": "nous avons mis",
+            "soundEn": "noo-zah-vohⁿ MEE",
+            "soundRu": "ну-за-воⁿ ми́",
+            "ipa": "/nu.za.vɔ̃ mi/",
+            "en": "we put on",
+            "ru": "мы надели"
+          },
+          "2pl": {
+            "text": "vous avez mis",
+            "soundEn": "voo-zah-vay MEE",
+            "soundRu": "ву-за-вэ ми́",
+            "ipa": "/vu.za.ve mi/",
+            "en": "you (all) put on",
+            "ru": "вы надели"
+          },
+          "3pl": {
+            "text": "ils ont mis / elles ont mis",
+            "soundEn": "eel-zohⁿ MEE / el-zohⁿ MEE",
+            "soundRu": "иль-зоⁿ ми́ / эль-зоⁿ ми́",
+            "ipa": "/il.zɔ̃ mi ‖ ɛl.zɔ̃ mi/",
+            "en": "they put on",
+            "ru": "они надели",
+            "say": "ils ont mis, elles ont mis"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{mis|ми|надел}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je mettrai",
+            "soundEn": "zhuh meh-TRAY",
+            "soundRu": "жё мэ-трэ́",
+            "ipa": "/ʒə mɛ.tʁe/",
+            "en": "I will put on",
+            "ru": "я надену"
+          },
+          "2sg": {
+            "text": "tu mettras",
+            "soundEn": "tü meh-TRAH",
+            "soundRu": "тю мэ-тра́",
+            "ipa": "/ty mɛ.tʁa/",
+            "en": "you will put on",
+            "ru": "ты наденешь"
+          },
+          "3sg": {
+            "text": "il mettra / elle mettra",
+            "soundEn": "eel meh-TRAH / el meh-TRAH",
+            "soundRu": "иль мэ-тра́ / эль мэ-тра́",
+            "ipa": "/il mɛ.tʁa ‖ ɛl mɛ.tʁa/",
+            "en": "he/she will put on",
+            "ru": "он/она наденет",
+            "say": "il mettra, elle mettra"
+          },
+          "1pl": {
+            "text": "nous mettrons",
+            "soundEn": "noo meh-TROHⁿ",
+            "soundRu": "ну мэ-тро́ⁿ",
+            "ipa": "/nu mɛ.tʁɔ̃/",
+            "en": "we will put on",
+            "ru": "мы наденем"
+          },
+          "2pl": {
+            "text": "vous mettrez",
+            "soundEn": "voo meh-TRAY",
+            "soundRu": "ву мэ-трэ́",
+            "ipa": "/vu mɛ.tʁe/",
+            "en": "you (all) will put on",
+            "ru": "вы наденете"
+          },
+          "3pl": {
+            "text": "ils mettront / elles mettront",
+            "soundEn": "eel meh-TROHⁿ / el meh-TROHⁿ",
+            "soundRu": "иль мэ-тро́ⁿ / эль мэ-тро́ⁿ",
+            "ipa": "/il mɛ.tʁɔ̃ ‖ ɛl mɛ.tʁɔ̃/",
+            "en": "they will put on",
+            "ru": "они наденут",
+            "say": "ils mettront, elles mettront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais mettre|жё вэ мэ́тр|я надену}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-put-on.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-forget",
+    "concept": "to-forget",
+    "type": "verb",
+    "text": "j'oublie",
+    "noun": {
+      "text": "oublier",
+      "soundRu": "у-бли-йэ́",
+      "soundEn": "oo-blee-YAY",
+      "en": "to forget",
+      "ru": "забывать"
+    },
+    "verbTag": "er",
+    "en": "I forget",
+    "ru": "Я забываю",
+    "ipa": "/ʒu.bli/",
+    "soundEn": "zhoo-BLEE",
+    "soundRu": "жу-бли́",
+    "context": "{{J'ai oublié mon passeport|жэ у-бли-йэ моⁿ пас-по́р|я забыл паспорт}}. {{N'oubliez pas !|ну-бли-йэ па́|не забудьте!}}",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "j'oublie",
+            "soundEn": "zhoo-BLEE",
+            "soundRu": "жу-бли́",
+            "ipa": "/ʒu.bli/",
+            "en": "I forget",
+            "ru": "я забываю"
+          },
+          "2sg": {
+            "text": "tu oublies",
+            "soundEn": "tü oo-BLEE",
+            "soundRu": "тю у-бли́",
+            "ipa": "/ty u.bli/",
+            "en": "you forget",
+            "ru": "ты забываешь"
+          },
+          "3sg": {
+            "text": "il oublie / elle oublie",
+            "soundEn": "ee-loo-BLEE / eh-loo-BLEE",
+            "soundRu": "и-лу-бли́ / э-лу-бли́",
+            "ipa": "/i.lu.bli ‖ ɛ.lu.bli/",
+            "en": "he/she forgets",
+            "ru": "он/она забывает",
+            "say": "il oublie, elle oublie"
+          },
+          "1pl": {
+            "text": "nous oublions",
+            "soundEn": "noo-zoo-blee-YOHⁿ",
+            "soundRu": "ну-зу-бли-йо́ⁿ",
+            "ipa": "/nu.zu.bli.jɔ̃/",
+            "en": "we forget",
+            "ru": "мы забываем"
+          },
+          "2pl": {
+            "text": "vous oubliez",
+            "soundEn": "voo-zoo-blee-YAY",
+            "soundRu": "ву-зу-бли-йэ́",
+            "ipa": "/vu.zu.bli.je/",
+            "en": "you (all) forget",
+            "ru": "вы забываете"
+          },
+          "3pl": {
+            "text": "ils oublient / elles oublient",
+            "soundEn": "eel-zoo-BLEE / el-zoo-BLEE",
+            "soundRu": "иль-зу-бли́ / эль-зу-бли́",
+            "ipa": "/il.zu.bli ‖ ɛl.zu.bli/",
+            "en": "they forget",
+            "ru": "они забывают",
+            "say": "ils oublient, elles oublient"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai oublié",
+            "soundEn": "zhay oo-blee-YAY",
+            "soundRu": "жэ у-бли-йэ́",
+            "ipa": "/ʒe u.bli.je/",
+            "en": "I forgot",
+            "ru": "я забыл / забыла"
+          },
+          "2sg": {
+            "text": "tu as oublié",
+            "soundEn": "tü ah oo-blee-YAY",
+            "soundRu": "тю а у-бли-йэ́",
+            "ipa": "/ty a u.bli.je/",
+            "en": "you forgot",
+            "ru": "ты забыл / забыла"
+          },
+          "3sg": {
+            "text": "il a oublié / elle a oublié",
+            "soundEn": "ee-lah oo-blee-YAY / eh-lah oo-blee-YAY",
+            "soundRu": "и-ла у-бли-йэ́ / э-ла у-бли-йэ́",
+            "ipa": "/i.la u.bli.je ‖ ɛ.la u.bli.je/",
+            "en": "he/she forgot",
+            "ru": "он забыл / она забыла",
+            "say": "il a oublié, elle a oublié"
+          },
+          "1pl": {
+            "text": "nous avons oublié",
+            "soundEn": "noo-zah-vohⁿ oo-blee-YAY",
+            "soundRu": "ну-за-воⁿ у-бли-йэ́",
+            "ipa": "/nu.za.vɔ̃ u.bli.je/",
+            "en": "we forgot",
+            "ru": "мы забыли"
+          },
+          "2pl": {
+            "text": "vous avez oublié",
+            "soundEn": "voo-zah-vay oo-blee-YAY",
+            "soundRu": "ву-за-вэ у-бли-йэ́",
+            "ipa": "/vu.za.ve u.bli.je/",
+            "en": "you (all) forgot",
+            "ru": "вы забыли"
+          },
+          "3pl": {
+            "text": "ils ont oublié / elles ont oublié",
+            "soundEn": "eel-zohⁿ oo-blee-YAY / el-zohⁿ oo-blee-YAY",
+            "soundRu": "иль-зоⁿ у-бли-йэ́ / эль-зоⁿ у-бли-йэ́",
+            "ipa": "/il.zɔ̃ u.bli.je ‖ ɛl.zɔ̃ u.bli.je/",
+            "en": "they forgot",
+            "ru": "они забыли",
+            "say": "ils ont oublié, elles ont oublié"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{oublié|у-бли-йэ́|забыл}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "j'oublierai",
+            "soundEn": "zhoo-blee-RAY",
+            "soundRu": "жу-бли-рэ́",
+            "ipa": "/ʒu.bli.ʁe/",
+            "en": "I will forget",
+            "ru": "я забуду"
+          },
+          "2sg": {
+            "text": "tu oublieras",
+            "soundEn": "tü oo-blee-RAH",
+            "soundRu": "тю у-бли-ра́",
+            "ipa": "/ty u.bli.ʁa/",
+            "en": "you will forget",
+            "ru": "ты забудешь"
+          },
+          "3sg": {
+            "text": "il oubliera / elle oubliera",
+            "soundEn": "ee-loo-blee-RAH / eh-loo-blee-RAH",
+            "soundRu": "и-лу-бли-ра́ / э-лу-бли-ра́",
+            "ipa": "/i.lu.bli.ʁa ‖ ɛ.lu.bli.ʁa/",
+            "en": "he/she will forget",
+            "ru": "он/она забудет",
+            "say": "il oubliera, elle oubliera"
+          },
+          "1pl": {
+            "text": "nous oublierons",
+            "soundEn": "noo-zoo-blee-ROHⁿ",
+            "soundRu": "ну-зу-бли-ро́ⁿ",
+            "ipa": "/nu.zu.bli.ʁɔ̃/",
+            "en": "we will forget",
+            "ru": "мы забудем"
+          },
+          "2pl": {
+            "text": "vous oublierez",
+            "soundEn": "voo-zoo-blee-RAY",
+            "soundRu": "ву-зу-бли-рэ́",
+            "ipa": "/vu.zu.bli.ʁe/",
+            "en": "you (all) will forget",
+            "ru": "вы забудете"
+          },
+          "3pl": {
+            "text": "ils oublieront / elles oublieront",
+            "soundEn": "eel-zoo-blee-ROHⁿ / el-zoo-blee-ROHⁿ",
+            "soundRu": "иль-зу-бли-ро́ⁿ / эль-зу-бли-ро́ⁿ",
+            "ipa": "/il.zu.bli.ʁɔ̃ ‖ ɛl.zu.bli.ʁɔ̃/",
+            "en": "they will forget",
+            "ru": "они забудут",
+            "say": "ils oublieront, elles oublieront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais oublier|жё вэ у-бли-йэ́|я забуду}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-forget.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-remember",
+    "concept": "to-remember",
+    "type": "verb",
+    "text": "je me souviens",
+    "noun": {
+      "text": "se souvenir",
+      "soundRu": "сё сув-ни́р",
+      "soundEn": "suh soov-NEER",
+      "en": "to remember",
+      "ru": "помнить"
+    },
+    "verbTag": "irregular",
+    "en": "I remember",
+    "ru": "Я помню",
+    "ipa": "/ʒə mə su.vjɛ̃/",
+    "soundEn": "zhuh muh soo-VYAⁿ",
+    "soundRu": "жё мё су-вьэ́ⁿ",
+    "context": "С {{de|дё|(о чём)}}: {{Je me souviens de vous|жё мё су-вьэⁿ дё ву́|я вас помню}}. Проще, без {{de|дё|(о чём)}}: {{je me rappelle|жё мё ра-пэ́ль|я помню}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je me souviens",
+            "soundEn": "zhuh muh soo-VYAⁿ",
+            "soundRu": "жё мё су-вьэ́ⁿ",
+            "ipa": "/ʒə mə su.vjɛ̃/",
+            "en": "I remember",
+            "ru": "я помню"
+          },
+          "2sg": {
+            "text": "tu te souviens",
+            "soundEn": "tü tuh soo-VYAⁿ",
+            "soundRu": "тю тё су-вьэ́ⁿ",
+            "ipa": "/ty tə su.vjɛ̃/",
+            "en": "you remember",
+            "ru": "ты помнишь"
+          },
+          "3sg": {
+            "text": "il se souvient / elle se souvient",
+            "soundEn": "eel suh soo-VYAⁿ / el suh soo-VYAⁿ",
+            "soundRu": "иль сё су-вьэ́ⁿ / эль сё су-вьэ́ⁿ",
+            "ipa": "/il sə su.vjɛ̃ ‖ ɛl sə su.vjɛ̃/",
+            "en": "he/she remembers",
+            "ru": "он/она помнит",
+            "say": "il se souvient, elle se souvient"
+          },
+          "1pl": {
+            "text": "nous nous souvenons",
+            "soundEn": "noo noo soov-NOHⁿ",
+            "soundRu": "ну ну сув-но́ⁿ",
+            "ipa": "/nu nu suv.nɔ̃/",
+            "en": "we remember",
+            "ru": "мы помним"
+          },
+          "2pl": {
+            "text": "vous vous souvenez",
+            "soundEn": "voo voo soov-NAY",
+            "soundRu": "ву ву сув-нэ́",
+            "ipa": "/vu vu suv.ne/",
+            "en": "you (all) remember",
+            "ru": "вы помните"
+          },
+          "3pl": {
+            "text": "ils se souviennent / elles se souviennent",
+            "soundEn": "eel suh soo-VYEN / el suh soo-VYEN",
+            "soundRu": "иль сё су-вьэ́н / эль сё су-вьэ́н",
+            "ipa": "/il sə su.vjɛn ‖ ɛl sə su.vjɛn/",
+            "en": "they remember",
+            "ru": "они помнят",
+            "say": "ils se souviennent, elles se souviennent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "je me suis souvenu(e)",
+            "soundEn": "zhuh muh swee soov-NÜ",
+            "soundRu": "жё мё сюи сув-ню́",
+            "ipa": "/ʒə mə sɥi suv.ny/",
+            "en": "I remembered",
+            "ru": "я вспомнил / вспомнила",
+            "say": "je me suis souvenu"
+          },
+          "2sg": {
+            "text": "tu t'es souvenu(e)",
+            "soundEn": "tü teh soov-NÜ",
+            "soundRu": "тю тэ сув-ню́",
+            "ipa": "/ty tɛ suv.ny/",
+            "en": "you remembered",
+            "ru": "ты вспомнил / вспомнила",
+            "say": "tu t'es souvenu"
+          },
+          "3sg": {
+            "text": "il s'est souvenu / elle s'est souvenue",
+            "soundEn": "eel seh soov-NÜ / el seh soov-NÜ",
+            "soundRu": "иль сэ сув-ню́ / эль сэ сув-ню́",
+            "ipa": "/il sɛ suv.ny ‖ ɛl sɛ suv.ny/",
+            "en": "he/she remembered",
+            "ru": "он вспомнил / она вспомнила",
+            "say": "il s'est souvenu, elle s'est souvenue"
+          },
+          "1pl": {
+            "text": "nous nous sommes souvenu(e)s",
+            "soundEn": "noo noo som soov-NÜ",
+            "soundRu": "ну ну сом сув-ню́",
+            "ipa": "/nu nu sɔm suv.ny/",
+            "en": "we remembered",
+            "ru": "мы вспомнили",
+            "say": "nous nous sommes souvenus"
+          },
+          "2pl": {
+            "text": "vous vous êtes souvenu(e)(s)",
+            "soundEn": "voo voo-zet soov-NÜ",
+            "soundRu": "ву ву-зэт сув-ню́",
+            "ipa": "/vu vu.zɛt suv.ny/",
+            "en": "you (all) remembered",
+            "ru": "вы вспомнили",
+            "say": "vous vous êtes souvenus"
+          },
+          "3pl": {
+            "text": "ils se sont souvenus / elles se sont souvenues",
+            "soundEn": "eel suh sohⁿ soov-NÜ / el suh sohⁿ soov-NÜ",
+            "soundRu": "иль сё соⁿ сув-ню́ / эль сё соⁿ сув-ню́",
+            "ipa": "/il sə sɔ̃ suv.ny ‖ ɛl sə sɔ̃ suv.ny/",
+            "en": "they remembered",
+            "ru": "они вспомнили",
+            "say": "ils se sont souvenus, elles se sont souvenues"
+          }
+        },
+        "note": "С {{être|этр|быть}}, и причастие согласуется: {{souvenue|сув-ню́|женщина}}, {{souvenus|сув-ню́|мн. ч.}} — на слух то же самое."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je me souviendrai",
+            "soundEn": "zhuh muh soo-vyaⁿ-DRAY",
+            "soundRu": "жё мё су-вьэⁿ-дрэ́",
+            "ipa": "/ʒə mə su.vjɛ̃.dʁe/",
+            "en": "I will remember",
+            "ru": "я вспомню"
+          },
+          "2sg": {
+            "text": "tu te souviendras",
+            "soundEn": "tü tuh soo-vyaⁿ-DRAH",
+            "soundRu": "тю тё су-вьэⁿ-дра́",
+            "ipa": "/ty tə su.vjɛ̃.dʁa/",
+            "en": "you will remember",
+            "ru": "ты вспомнишь"
+          },
+          "3sg": {
+            "text": "il se souviendra / elle se souviendra",
+            "soundEn": "eel suh soo-vyaⁿ-DRAH / el suh soo-vyaⁿ-DRAH",
+            "soundRu": "иль сё су-вьэⁿ-дра́ / эль сё су-вьэⁿ-дра́",
+            "ipa": "/il sə su.vjɛ̃.dʁa ‖ ɛl sə su.vjɛ̃.dʁa/",
+            "en": "he/she will remember",
+            "ru": "он/она вспомнит",
+            "say": "il se souviendra, elle se souviendra"
+          },
+          "1pl": {
+            "text": "nous nous souviendrons",
+            "soundEn": "noo noo soo-vyaⁿ-DROHⁿ",
+            "soundRu": "ну ну су-вьэⁿ-дро́ⁿ",
+            "ipa": "/nu nu su.vjɛ̃.dʁɔ̃/",
+            "en": "we will remember",
+            "ru": "мы вспомним"
+          },
+          "2pl": {
+            "text": "vous vous souviendrez",
+            "soundEn": "voo voo soo-vyaⁿ-DRAY",
+            "soundRu": "ву ву су-вьэⁿ-дрэ́",
+            "ipa": "/vu vu su.vjɛ̃.dʁe/",
+            "en": "you (all) will remember",
+            "ru": "вы вспомните"
+          },
+          "3pl": {
+            "text": "ils se souviendront / elles se souviendront",
+            "soundEn": "eel suh soo-vyaⁿ-DROHⁿ / el suh soo-vyaⁿ-DROHⁿ",
+            "soundRu": "иль сё су-вьэⁿ-дро́ⁿ / эль сё су-вьэⁿ-дро́ⁿ",
+            "ipa": "/il sə su.vjɛ̃.dʁɔ̃ ‖ ɛl sə su.vjɛ̃.dʁɔ̃/",
+            "en": "they will remember",
+            "ru": "они вспомнят",
+            "say": "ils se souviendront, elles se souviendront"
+          }
+        },
+        "note": "В разговоре чаще {{je vais me souvenir|жё вэ мё сув-ни́р|я вспомню}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-remember.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-think",
+    "concept": "to-think",
+    "type": "verb",
+    "text": "je pense",
+    "noun": {
+      "text": "penser",
+      "soundRu": "паⁿ-сэ́",
+      "soundEn": "pahⁿ-SAY",
+      "en": "to think",
+      "ru": "думать"
+    },
+    "verbTag": "er",
+    "en": "I think",
+    "ru": "Я думаю",
+    "ipa": "/ʒə pɑ̃s/",
+    "soundEn": "zhuh PAHⁿS",
+    "soundRu": "жё па́ⁿс",
+    "context": "{{Je pense que oui|жё паⁿс кё уи́|думаю, да}}. «Думать о» — {{penser à|паⁿ-сэ а́|думать о}}: {{Je pense à toi|жё паⁿ-са туа́|я думаю о тебе}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je pense",
+            "soundEn": "zhuh PAHⁿS",
+            "soundRu": "жё па́ⁿс",
+            "ipa": "/ʒə pɑ̃s/",
+            "en": "I think",
+            "ru": "я думаю"
+          },
+          "2sg": {
+            "text": "tu penses",
+            "soundEn": "tü PAHⁿS",
+            "soundRu": "тю па́ⁿс",
+            "ipa": "/ty pɑ̃s/",
+            "en": "you think",
+            "ru": "ты думаешь"
+          },
+          "3sg": {
+            "text": "il pense / elle pense",
+            "soundEn": "eel PAHⁿS / el PAHⁿS",
+            "soundRu": "иль па́ⁿс / эль па́ⁿс",
+            "ipa": "/il pɑ̃s ‖ ɛl pɑ̃s/",
+            "en": "he/she thinks",
+            "ru": "он/она думает",
+            "say": "il pense, elle pense"
+          },
+          "1pl": {
+            "text": "nous pensons",
+            "soundEn": "noo pahⁿ-SOHⁿ",
+            "soundRu": "ну паⁿ-со́ⁿ",
+            "ipa": "/nu pɑ̃.sɔ̃/",
+            "en": "we think",
+            "ru": "мы думаем"
+          },
+          "2pl": {
+            "text": "vous pensez",
+            "soundEn": "voo pahⁿ-SAY",
+            "soundRu": "ву паⁿ-сэ́",
+            "ipa": "/vu pɑ̃.se/",
+            "en": "you (all) think",
+            "ru": "вы думаете"
+          },
+          "3pl": {
+            "text": "ils pensent / elles pensent",
+            "soundEn": "eel PAHⁿS / el PAHⁿS",
+            "soundRu": "иль па́ⁿс / эль па́ⁿс",
+            "ipa": "/il pɑ̃s ‖ ɛl pɑ̃s/",
+            "en": "they think",
+            "ru": "они думают",
+            "say": "ils pensent, elles pensent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai pensé",
+            "soundEn": "zhay pahⁿ-SAY",
+            "soundRu": "жэ паⁿ-сэ́",
+            "ipa": "/ʒe pɑ̃.se/",
+            "en": "I thought",
+            "ru": "я подумал / подумала"
+          },
+          "2sg": {
+            "text": "tu as pensé",
+            "soundEn": "tü ah pahⁿ-SAY",
+            "soundRu": "тю а паⁿ-сэ́",
+            "ipa": "/ty a pɑ̃.se/",
+            "en": "you thought",
+            "ru": "ты подумал / подумала"
+          },
+          "3sg": {
+            "text": "il a pensé / elle a pensé",
+            "soundEn": "ee-lah pahⁿ-SAY / eh-lah pahⁿ-SAY",
+            "soundRu": "и-ла паⁿ-сэ́ / э-ла паⁿ-сэ́",
+            "ipa": "/i.la pɑ̃.se ‖ ɛ.la pɑ̃.se/",
+            "en": "he/she thought",
+            "ru": "он подумал / она подумала",
+            "say": "il a pensé, elle a pensé"
+          },
+          "1pl": {
+            "text": "nous avons pensé",
+            "soundEn": "noo-zah-vohⁿ pahⁿ-SAY",
+            "soundRu": "ну-за-воⁿ паⁿ-сэ́",
+            "ipa": "/nu.za.vɔ̃ pɑ̃.se/",
+            "en": "we thought",
+            "ru": "мы подумали"
+          },
+          "2pl": {
+            "text": "vous avez pensé",
+            "soundEn": "voo-zah-vay pahⁿ-SAY",
+            "soundRu": "ву-за-вэ паⁿ-сэ́",
+            "ipa": "/vu.za.ve pɑ̃.se/",
+            "en": "you (all) thought",
+            "ru": "вы подумали"
+          },
+          "3pl": {
+            "text": "ils ont pensé / elles ont pensé",
+            "soundEn": "eel-zohⁿ pahⁿ-SAY / el-zohⁿ pahⁿ-SAY",
+            "soundRu": "иль-зоⁿ паⁿ-сэ́ / эль-зоⁿ паⁿ-сэ́",
+            "ipa": "/il.zɔ̃ pɑ̃.se ‖ ɛl.zɔ̃ pɑ̃.se/",
+            "en": "they thought",
+            "ru": "они подумали",
+            "say": "ils ont pensé, elles ont pensé"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{pensé|паⁿ-сэ́|подумал}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je penserai",
+            "soundEn": "zhuh pahⁿs-RAY",
+            "soundRu": "жё паⁿс-рэ́",
+            "ipa": "/ʒə pɑ̃s.ʁe/",
+            "en": "I will think",
+            "ru": "я буду думать"
+          },
+          "2sg": {
+            "text": "tu penseras",
+            "soundEn": "tü pahⁿs-RAH",
+            "soundRu": "тю паⁿс-ра́",
+            "ipa": "/ty pɑ̃s.ʁa/",
+            "en": "you will think",
+            "ru": "ты будешь думать"
+          },
+          "3sg": {
+            "text": "il pensera / elle pensera",
+            "soundEn": "eel pahⁿs-RAH / el pahⁿs-RAH",
+            "soundRu": "иль паⁿс-ра́ / эль паⁿс-ра́",
+            "ipa": "/il pɑ̃s.ʁa ‖ ɛl pɑ̃s.ʁa/",
+            "en": "he/she will think",
+            "ru": "он/она будет думать",
+            "say": "il pensera, elle pensera"
+          },
+          "1pl": {
+            "text": "nous penserons",
+            "soundEn": "noo pahⁿs-ROHⁿ",
+            "soundRu": "ну паⁿс-ро́ⁿ",
+            "ipa": "/nu pɑ̃s.ʁɔ̃/",
+            "en": "we will think",
+            "ru": "мы будем думать"
+          },
+          "2pl": {
+            "text": "vous penserez",
+            "soundEn": "voo pahⁿs-RAY",
+            "soundRu": "ву паⁿс-рэ́",
+            "ipa": "/vu pɑ̃s.ʁe/",
+            "en": "you (all) will think",
+            "ru": "вы будете думать"
+          },
+          "3pl": {
+            "text": "ils penseront / elles penseront",
+            "soundEn": "eel pahⁿs-ROHⁿ / el pahⁿs-ROHⁿ",
+            "soundRu": "иль паⁿс-ро́ⁿ / эль паⁿс-ро́ⁿ",
+            "ipa": "/il pɑ̃s.ʁɔ̃ ‖ ɛl pɑ̃s.ʁɔ̃/",
+            "en": "they will think",
+            "ru": "они будут думать",
+            "say": "ils penseront, elles penseront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais penser|жё вэ паⁿ-сэ́|я собираюсь думать}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-think.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-listen",
+    "concept": "to-listen",
+    "type": "verb",
+    "text": "j'écoute",
+    "noun": {
+      "text": "écouter",
+      "soundRu": "э-ку-тэ́",
+      "soundEn": "ay-koo-TAY",
+      "en": "to listen",
+      "ru": "слушать"
+    },
+    "verbTag": "er",
+    "en": "I listen (to)",
+    "ru": "Я слушаю",
+    "ipa": "/ʒe.kut/",
+    "soundEn": "zhay-KOOT",
+    "soundRu": "жэ-ку́т",
+    "context": "Без предлога: {{J'écoute la radio|жэ-кут ла ра-дьо́|я слушаю радио}}. По телефону: {{Je vous écoute|жё ву-зэ-ку́т|слушаю вас}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "j'écoute",
+            "soundEn": "zhay-KOOT",
+            "soundRu": "жэ-ку́т",
+            "ipa": "/ʒe.kut/",
+            "en": "I listen",
+            "ru": "я слушаю"
+          },
+          "2sg": {
+            "text": "tu écoutes",
+            "soundEn": "tü ay-KOOT",
+            "soundRu": "тю э-ку́т",
+            "ipa": "/ty e.kut/",
+            "en": "you listen",
+            "ru": "ты слушаешь"
+          },
+          "3sg": {
+            "text": "il écoute / elle écoute",
+            "soundEn": "ee-lay-KOOT / eh-lay-KOOT",
+            "soundRu": "и-лэ-ку́т / э-лэ-ку́т",
+            "ipa": "/i.le.kut ‖ ɛ.le.kut/",
+            "en": "he/she listens",
+            "ru": "он/она слушает",
+            "say": "il écoute, elle écoute"
+          },
+          "1pl": {
+            "text": "nous écoutons",
+            "soundEn": "noo-zay-koo-TOHⁿ",
+            "soundRu": "ну-зэ-ку-то́ⁿ",
+            "ipa": "/nu.ze.ku.tɔ̃/",
+            "en": "we listen",
+            "ru": "мы слушаем"
+          },
+          "2pl": {
+            "text": "vous écoutez",
+            "soundEn": "voo-zay-koo-TAY",
+            "soundRu": "ву-зэ-ку-тэ́",
+            "ipa": "/vu.ze.ku.te/",
+            "en": "you (all) listen",
+            "ru": "вы слушаете"
+          },
+          "3pl": {
+            "text": "ils écoutent / elles écoutent",
+            "soundEn": "eel-zay-KOOT / el-zay-KOOT",
+            "soundRu": "иль-зэ-ку́т / эль-зэ-ку́т",
+            "ipa": "/il.ze.kut ‖ ɛl.ze.kut/",
+            "en": "they listen",
+            "ru": "они слушают",
+            "say": "ils écoutent, elles écoutent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai écouté",
+            "soundEn": "zhay ay-koo-TAY",
+            "soundRu": "жэ э-ку-тэ́",
+            "ipa": "/ʒe e.ku.te/",
+            "en": "I listened",
+            "ru": "я слушал / слушала"
+          },
+          "2sg": {
+            "text": "tu as écouté",
+            "soundEn": "tü ah ay-koo-TAY",
+            "soundRu": "тю а э-ку-тэ́",
+            "ipa": "/ty a e.ku.te/",
+            "en": "you listened",
+            "ru": "ты слушал / слушала"
+          },
+          "3sg": {
+            "text": "il a écouté / elle a écouté",
+            "soundEn": "ee-lah ay-koo-TAY / eh-lah ay-koo-TAY",
+            "soundRu": "и-ла э-ку-тэ́ / э-ла э-ку-тэ́",
+            "ipa": "/i.la e.ku.te ‖ ɛ.la e.ku.te/",
+            "en": "he/she listened",
+            "ru": "он слушал / она слушала",
+            "say": "il a écouté, elle a écouté"
+          },
+          "1pl": {
+            "text": "nous avons écouté",
+            "soundEn": "noo-zah-vohⁿ ay-koo-TAY",
+            "soundRu": "ну-за-воⁿ э-ку-тэ́",
+            "ipa": "/nu.za.vɔ̃ e.ku.te/",
+            "en": "we listened",
+            "ru": "мы слушали"
+          },
+          "2pl": {
+            "text": "vous avez écouté",
+            "soundEn": "voo-zah-vay ay-koo-TAY",
+            "soundRu": "ву-за-вэ э-ку-тэ́",
+            "ipa": "/vu.za.ve e.ku.te/",
+            "en": "you (all) listened",
+            "ru": "вы слушали"
+          },
+          "3pl": {
+            "text": "ils ont écouté / elles ont écouté",
+            "soundEn": "eel-zohⁿ ay-koo-TAY / el-zohⁿ ay-koo-TAY",
+            "soundRu": "иль-зоⁿ э-ку-тэ́ / эль-зоⁿ э-ку-тэ́",
+            "ipa": "/il.zɔ̃ e.ku.te ‖ ɛl.zɔ̃ e.ku.te/",
+            "en": "they listened",
+            "ru": "они слушали",
+            "say": "ils ont écouté, elles ont écouté"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{écouté|э-ку-тэ́|слушал}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "j'écouterai",
+            "soundEn": "zhay-koot-RAY",
+            "soundRu": "жэ-кут-рэ́",
+            "ipa": "/ʒe.kut.ʁe/",
+            "en": "I will listen",
+            "ru": "я буду слушать"
+          },
+          "2sg": {
+            "text": "tu écouteras",
+            "soundEn": "tü ay-koot-RAH",
+            "soundRu": "тю э-кут-ра́",
+            "ipa": "/ty e.kut.ʁa/",
+            "en": "you will listen",
+            "ru": "ты будешь слушать"
+          },
+          "3sg": {
+            "text": "il écoutera / elle écoutera",
+            "soundEn": "ee-lay-koot-RAH / eh-lay-koot-RAH",
+            "soundRu": "и-лэ-кут-ра́ / э-лэ-кут-ра́",
+            "ipa": "/i.le.kut.ʁa ‖ ɛ.le.kut.ʁa/",
+            "en": "he/she will listen",
+            "ru": "он/она будет слушать",
+            "say": "il écoutera, elle écoutera"
+          },
+          "1pl": {
+            "text": "nous écouterons",
+            "soundEn": "noo-zay-koot-ROHⁿ",
+            "soundRu": "ну-зэ-кут-ро́ⁿ",
+            "ipa": "/nu.ze.kut.ʁɔ̃/",
+            "en": "we will listen",
+            "ru": "мы будем слушать"
+          },
+          "2pl": {
+            "text": "vous écouterez",
+            "soundEn": "voo-zay-koot-RAY",
+            "soundRu": "ву-зэ-кут-рэ́",
+            "ipa": "/vu.ze.kut.ʁe/",
+            "en": "you (all) will listen",
+            "ru": "вы будете слушать"
+          },
+          "3pl": {
+            "text": "ils écouteront / elles écouteront",
+            "soundEn": "eel-zay-koot-ROHⁿ / el-zay-koot-ROHⁿ",
+            "soundRu": "иль-зэ-кут-ро́ⁿ / эль-зэ-кут-ро́ⁿ",
+            "ipa": "/il.ze.kut.ʁɔ̃ ‖ ɛl.ze.kut.ʁɔ̃/",
+            "en": "they will listen",
+            "ru": "они будут слушать",
+            "say": "ils écouteront, elles écouteront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais écouter|жё вэ э-ку-тэ́|я собираюсь слушать}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-listen.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-watch",
+    "concept": "to-watch",
+    "type": "verb",
+    "text": "je regarde",
+    "noun": {
+      "text": "regarder",
+      "soundRu": "рё-гар-дэ́",
+      "soundEn": "ruh-gahr-DAY",
+      "en": "to watch",
+      "ru": "смотреть"
+    },
+    "verbTag": "er",
+    "en": "I watch, I look at",
+    "ru": "Я смотрю",
+    "ipa": "/ʒə ʁə.ɡaʁd/",
+    "soundEn": "zhuh ruh-GAHRD",
+    "soundRu": "жё рё-га́рд",
+    "context": "{{regarder la télé|рё-гар-дэ ла тэ-лэ́|смотреть телевизор}}. {{Regardez !|рё-гар-дэ́|смотрите!}} В магазине: {{Je regarde, merci|жё рё-га́рд, мэр-си́|я просто смотрю, спасибо}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je regarde",
+            "soundEn": "zhuh ruh-GAHRD",
+            "soundRu": "жё рё-га́рд",
+            "ipa": "/ʒə ʁə.ɡaʁd/",
+            "en": "I watch",
+            "ru": "я смотрю"
+          },
+          "2sg": {
+            "text": "tu regardes",
+            "soundEn": "tü ruh-GAHRD",
+            "soundRu": "тю рё-га́рд",
+            "ipa": "/ty ʁə.ɡaʁd/",
+            "en": "you watch",
+            "ru": "ты смотришь"
+          },
+          "3sg": {
+            "text": "il regarde / elle regarde",
+            "soundEn": "eel ruh-GAHRD / el ruh-GAHRD",
+            "soundRu": "иль рё-га́рд / эль рё-га́рд",
+            "ipa": "/il ʁə.ɡaʁd ‖ ɛl ʁə.ɡaʁd/",
+            "en": "he/she watches",
+            "ru": "он/она смотрит",
+            "say": "il regarde, elle regarde"
+          },
+          "1pl": {
+            "text": "nous regardons",
+            "soundEn": "noo ruh-gahr-DOHⁿ",
+            "soundRu": "ну рё-гар-до́ⁿ",
+            "ipa": "/nu ʁə.ɡaʁ.dɔ̃/",
+            "en": "we watch",
+            "ru": "мы смотрим"
+          },
+          "2pl": {
+            "text": "vous regardez",
+            "soundEn": "voo ruh-gahr-DAY",
+            "soundRu": "ву рё-гар-дэ́",
+            "ipa": "/vu ʁə.ɡaʁ.de/",
+            "en": "you (all) watch",
+            "ru": "вы смотрите"
+          },
+          "3pl": {
+            "text": "ils regardent / elles regardent",
+            "soundEn": "eel ruh-GAHRD / el ruh-GAHRD",
+            "soundRu": "иль рё-га́рд / эль рё-га́рд",
+            "ipa": "/il ʁə.ɡaʁd ‖ ɛl ʁə.ɡaʁd/",
+            "en": "they watch",
+            "ru": "они смотрят",
+            "say": "ils regardent, elles regardent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai regardé",
+            "soundEn": "zhay ruh-gahr-DAY",
+            "soundRu": "жэ рё-гар-дэ́",
+            "ipa": "/ʒe ʁə.ɡaʁ.de/",
+            "en": "I watched",
+            "ru": "я смотрел / смотрела"
+          },
+          "2sg": {
+            "text": "tu as regardé",
+            "soundEn": "tü ah ruh-gahr-DAY",
+            "soundRu": "тю а рё-гар-дэ́",
+            "ipa": "/ty a ʁə.ɡaʁ.de/",
+            "en": "you watched",
+            "ru": "ты смотрел / смотрела"
+          },
+          "3sg": {
+            "text": "il a regardé / elle a regardé",
+            "soundEn": "ee-lah ruh-gahr-DAY / eh-lah ruh-gahr-DAY",
+            "soundRu": "и-ла рё-гар-дэ́ / э-ла рё-гар-дэ́",
+            "ipa": "/i.la ʁə.ɡaʁ.de ‖ ɛ.la ʁə.ɡaʁ.de/",
+            "en": "he/she watched",
+            "ru": "он смотрел / она смотрела",
+            "say": "il a regardé, elle a regardé"
+          },
+          "1pl": {
+            "text": "nous avons regardé",
+            "soundEn": "noo-zah-vohⁿ ruh-gahr-DAY",
+            "soundRu": "ну-за-воⁿ рё-гар-дэ́",
+            "ipa": "/nu.za.vɔ̃ ʁə.ɡaʁ.de/",
+            "en": "we watched",
+            "ru": "мы смотрели"
+          },
+          "2pl": {
+            "text": "vous avez regardé",
+            "soundEn": "voo-zah-vay ruh-gahr-DAY",
+            "soundRu": "ву-за-вэ рё-гар-дэ́",
+            "ipa": "/vu.za.ve ʁə.ɡaʁ.de/",
+            "en": "you (all) watched",
+            "ru": "вы смотрели"
+          },
+          "3pl": {
+            "text": "ils ont regardé / elles ont regardé",
+            "soundEn": "eel-zohⁿ ruh-gahr-DAY / el-zohⁿ ruh-gahr-DAY",
+            "soundRu": "иль-зоⁿ рё-гар-дэ́ / эль-зоⁿ рё-гар-дэ́",
+            "ipa": "/il.zɔ̃ ʁə.ɡaʁ.de ‖ ɛl.zɔ̃ ʁə.ɡaʁ.de/",
+            "en": "they watched",
+            "ru": "они смотрели",
+            "say": "ils ont regardé, elles ont regardé"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{regardé|рё-гар-дэ́|смотрел}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je regarderai",
+            "soundEn": "zhuh ruh-gahr-duh-RAY",
+            "soundRu": "жё рё-гар-дё-рэ́",
+            "ipa": "/ʒə ʁə.ɡaʁ.də.ʁe/",
+            "en": "I will watch",
+            "ru": "я буду смотреть"
+          },
+          "2sg": {
+            "text": "tu regarderas",
+            "soundEn": "tü ruh-gahr-duh-RAH",
+            "soundRu": "тю рё-гар-дё-ра́",
+            "ipa": "/ty ʁə.ɡaʁ.də.ʁa/",
+            "en": "you will watch",
+            "ru": "ты будешь смотреть"
+          },
+          "3sg": {
+            "text": "il regardera / elle regardera",
+            "soundEn": "eel ruh-gahr-duh-RAH / el ruh-gahr-duh-RAH",
+            "soundRu": "иль рё-гар-дё-ра́ / эль рё-гар-дё-ра́",
+            "ipa": "/il ʁə.ɡaʁ.də.ʁa ‖ ɛl ʁə.ɡaʁ.də.ʁa/",
+            "en": "he/she will watch",
+            "ru": "он/она будет смотреть",
+            "say": "il regardera, elle regardera"
+          },
+          "1pl": {
+            "text": "nous regarderons",
+            "soundEn": "noo ruh-gahr-duh-ROHⁿ",
+            "soundRu": "ну рё-гар-дё-ро́ⁿ",
+            "ipa": "/nu ʁə.ɡaʁ.də.ʁɔ̃/",
+            "en": "we will watch",
+            "ru": "мы будем смотреть"
+          },
+          "2pl": {
+            "text": "vous regarderez",
+            "soundEn": "voo ruh-gahr-duh-RAY",
+            "soundRu": "ву рё-гар-дё-рэ́",
+            "ipa": "/vu ʁə.ɡaʁ.də.ʁe/",
+            "en": "you (all) will watch",
+            "ru": "вы будете смотреть"
+          },
+          "3pl": {
+            "text": "ils regarderont / elles regarderont",
+            "soundEn": "eel ruh-gahr-duh-ROHⁿ / el ruh-gahr-duh-ROHⁿ",
+            "soundRu": "иль рё-гар-дё-ро́ⁿ / эль рё-гар-дё-ро́ⁿ",
+            "ipa": "/il ʁə.ɡaʁ.də.ʁɔ̃ ‖ ɛl ʁə.ɡaʁ.də.ʁɔ̃/",
+            "en": "they will watch",
+            "ru": "они будут смотреть",
+            "say": "ils regarderont, elles regarderont"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais regarder|жё вэ рё-гар-дэ́|я собираюсь смотреть}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-watch.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-play",
+    "concept": "to-play",
+    "type": "verb",
+    "text": "je joue",
+    "noun": {
+      "text": "jouer",
+      "soundRu": "жу-э́",
+      "soundEn": "zhoo-AY",
+      "en": "to play",
+      "ru": "играть"
+    },
+    "verbTag": "er",
+    "en": "I play",
+    "ru": "Я играю",
+    "ipa": "/ʒə ʒu/",
+    "soundEn": "zhuh ZHOO",
+    "soundRu": "жё жу́",
+    "context": "Игра — {{jouer au|жу-э о́|играть в}}: {{jouer au foot|жу-э о фу́т|играть в футбол}}; инструмент — {{jouer du|жу-э дю́|играть на}}: {{jouer du piano|жу-э дю пья-но́|играть на пианино}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je joue",
+            "soundEn": "zhuh ZHOO",
+            "soundRu": "жё жу́",
+            "ipa": "/ʒə ʒu/",
+            "en": "I play",
+            "ru": "я играю"
+          },
+          "2sg": {
+            "text": "tu joues",
+            "soundEn": "tü ZHOO",
+            "soundRu": "тю жу́",
+            "ipa": "/ty ʒu/",
+            "en": "you play",
+            "ru": "ты играешь"
+          },
+          "3sg": {
+            "text": "il joue / elle joue",
+            "soundEn": "eel ZHOO / el ZHOO",
+            "soundRu": "иль жу́ / эль жу́",
+            "ipa": "/il ʒu ‖ ɛl ʒu/",
+            "en": "he/she plays",
+            "ru": "он/она играет",
+            "say": "il joue, elle joue"
+          },
+          "1pl": {
+            "text": "nous jouons",
+            "soundEn": "noo zhoo-OHⁿ",
+            "soundRu": "ну жу-о́ⁿ",
+            "ipa": "/nu ʒu.ɔ̃/",
+            "en": "we play",
+            "ru": "мы играем"
+          },
+          "2pl": {
+            "text": "vous jouez",
+            "soundEn": "voo zhoo-AY",
+            "soundRu": "ву жу-э́",
+            "ipa": "/vu ʒu.e/",
+            "en": "you (all) play",
+            "ru": "вы играете"
+          },
+          "3pl": {
+            "text": "ils jouent / elles jouent",
+            "soundEn": "eel ZHOO / el ZHOO",
+            "soundRu": "иль жу́ / эль жу́",
+            "ipa": "/il ʒu ‖ ɛl ʒu/",
+            "en": "they play",
+            "ru": "они играют",
+            "say": "ils jouent, elles jouent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai joué",
+            "soundEn": "zhay zhoo-AY",
+            "soundRu": "жэ жу-э́",
+            "ipa": "/ʒe ʒu.e/",
+            "en": "I played",
+            "ru": "я играл / играла"
+          },
+          "2sg": {
+            "text": "tu as joué",
+            "soundEn": "tü ah zhoo-AY",
+            "soundRu": "тю а жу-э́",
+            "ipa": "/ty a ʒu.e/",
+            "en": "you played",
+            "ru": "ты играл / играла"
+          },
+          "3sg": {
+            "text": "il a joué / elle a joué",
+            "soundEn": "ee-lah zhoo-AY / eh-lah zhoo-AY",
+            "soundRu": "и-ла жу-э́ / э-ла жу-э́",
+            "ipa": "/i.la ʒu.e ‖ ɛ.la ʒu.e/",
+            "en": "he/she played",
+            "ru": "он играл / она играла",
+            "say": "il a joué, elle a joué"
+          },
+          "1pl": {
+            "text": "nous avons joué",
+            "soundEn": "noo-zah-vohⁿ zhoo-AY",
+            "soundRu": "ну-за-воⁿ жу-э́",
+            "ipa": "/nu.za.vɔ̃ ʒu.e/",
+            "en": "we played",
+            "ru": "мы играли"
+          },
+          "2pl": {
+            "text": "vous avez joué",
+            "soundEn": "voo-zah-vay zhoo-AY",
+            "soundRu": "ву-за-вэ жу-э́",
+            "ipa": "/vu.za.ve ʒu.e/",
+            "en": "you (all) played",
+            "ru": "вы играли"
+          },
+          "3pl": {
+            "text": "ils ont joué / elles ont joué",
+            "soundEn": "eel-zohⁿ zhoo-AY / el-zohⁿ zhoo-AY",
+            "soundRu": "иль-зоⁿ жу-э́ / эль-зоⁿ жу-э́",
+            "ipa": "/il.zɔ̃ ʒu.e ‖ ɛl.zɔ̃ ʒu.e/",
+            "en": "they played",
+            "ru": "они играли",
+            "say": "ils ont joué, elles ont joué"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{joué|жу-э́|играл}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je jouerai",
+            "soundEn": "zhuh zhoo-RAY",
+            "soundRu": "жё жу-рэ́",
+            "ipa": "/ʒə ʒu.ʁe/",
+            "en": "I will play",
+            "ru": "я буду играть"
+          },
+          "2sg": {
+            "text": "tu joueras",
+            "soundEn": "tü zhoo-RAH",
+            "soundRu": "тю жу-ра́",
+            "ipa": "/ty ʒu.ʁa/",
+            "en": "you will play",
+            "ru": "ты будешь играть"
+          },
+          "3sg": {
+            "text": "il jouera / elle jouera",
+            "soundEn": "eel zhoo-RAH / el zhoo-RAH",
+            "soundRu": "иль жу-ра́ / эль жу-ра́",
+            "ipa": "/il ʒu.ʁa ‖ ɛl ʒu.ʁa/",
+            "en": "he/she will play",
+            "ru": "он/она будет играть",
+            "say": "il jouera, elle jouera"
+          },
+          "1pl": {
+            "text": "nous jouerons",
+            "soundEn": "noo zhoo-ROHⁿ",
+            "soundRu": "ну жу-ро́ⁿ",
+            "ipa": "/nu ʒu.ʁɔ̃/",
+            "en": "we will play",
+            "ru": "мы будем играть"
+          },
+          "2pl": {
+            "text": "vous jouerez",
+            "soundEn": "voo zhoo-RAY",
+            "soundRu": "ву жу-рэ́",
+            "ipa": "/vu ʒu.ʁe/",
+            "en": "you (all) will play",
+            "ru": "вы будете играть"
+          },
+          "3pl": {
+            "text": "ils joueront / elles joueront",
+            "soundEn": "eel zhoo-ROHⁿ / el zhoo-ROHⁿ",
+            "soundRu": "иль жу-ро́ⁿ / эль жу-ро́ⁿ",
+            "ipa": "/il ʒu.ʁɔ̃ ‖ ɛl ʒu.ʁɔ̃/",
+            "en": "they will play",
+            "ru": "они будут играть",
+            "say": "ils joueront, elles joueront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais jouer|жё вэ жу-э́|я собираюсь играть}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-play.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-run",
+    "concept": "to-run",
+    "type": "verb",
+    "text": "je cours",
+    "noun": {
+      "text": "courir",
+      "soundRu": "ку-ри́р",
+      "soundEn": "koo-REER",
+      "en": "to run",
+      "ru": "бегать"
+    },
+    "verbTag": "irregular",
+    "en": "I run",
+    "ru": "Я бегу",
+    "ipa": "/ʒə kuʁ/",
+    "soundEn": "zhuh KOOR",
+    "soundRu": "жё ку́р",
+    "context": "Бегать для спорта — {{faire du jogging|фэр дю джо-ги́нг|бегать трусцой}}. Будущее пишется с двумя {{r|эр}}: {{je courrai|жё ку-рэ́|я побегу}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je cours",
+            "soundEn": "zhuh KOOR",
+            "soundRu": "жё ку́р",
+            "ipa": "/ʒə kuʁ/",
+            "en": "I run",
+            "ru": "я бегу"
+          },
+          "2sg": {
+            "text": "tu cours",
+            "soundEn": "tü KOOR",
+            "soundRu": "тю ку́р",
+            "ipa": "/ty kuʁ/",
+            "en": "you run",
+            "ru": "ты бежишь"
+          },
+          "3sg": {
+            "text": "il court / elle court",
+            "soundEn": "eel KOOR / el KOOR",
+            "soundRu": "иль ку́р / эль ку́р",
+            "ipa": "/il kuʁ ‖ ɛl kuʁ/",
+            "en": "he/she runs",
+            "ru": "он/она бежит",
+            "say": "il court, elle court"
+          },
+          "1pl": {
+            "text": "nous courons",
+            "soundEn": "noo koo-ROHⁿ",
+            "soundRu": "ну ку-ро́ⁿ",
+            "ipa": "/nu ku.ʁɔ̃/",
+            "en": "we run",
+            "ru": "мы бежим"
+          },
+          "2pl": {
+            "text": "vous courez",
+            "soundEn": "voo koo-RAY",
+            "soundRu": "ву ку-рэ́",
+            "ipa": "/vu ku.ʁe/",
+            "en": "you (all) run",
+            "ru": "вы бежите"
+          },
+          "3pl": {
+            "text": "ils courent / elles courent",
+            "soundEn": "eel KOOR / el KOOR",
+            "soundRu": "иль ку́р / эль ку́р",
+            "ipa": "/il kuʁ ‖ ɛl kuʁ/",
+            "en": "they run",
+            "ru": "они бегут",
+            "say": "ils courent, elles courent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai couru",
+            "soundEn": "zhay koo-RÜ",
+            "soundRu": "жэ ку-рю́",
+            "ipa": "/ʒe ku.ʁy/",
+            "en": "I ran",
+            "ru": "я бегал / бегала"
+          },
+          "2sg": {
+            "text": "tu as couru",
+            "soundEn": "tü ah koo-RÜ",
+            "soundRu": "тю а ку-рю́",
+            "ipa": "/ty a ku.ʁy/",
+            "en": "you ran",
+            "ru": "ты бегал / бегала"
+          },
+          "3sg": {
+            "text": "il a couru / elle a couru",
+            "soundEn": "ee-lah koo-RÜ / eh-lah koo-RÜ",
+            "soundRu": "и-ла ку-рю́ / э-ла ку-рю́",
+            "ipa": "/i.la ku.ʁy ‖ ɛ.la ku.ʁy/",
+            "en": "he/she ran",
+            "ru": "он бегал / она бегала",
+            "say": "il a couru, elle a couru"
+          },
+          "1pl": {
+            "text": "nous avons couru",
+            "soundEn": "noo-zah-vohⁿ koo-RÜ",
+            "soundRu": "ну-за-воⁿ ку-рю́",
+            "ipa": "/nu.za.vɔ̃ ku.ʁy/",
+            "en": "we ran",
+            "ru": "мы бегали"
+          },
+          "2pl": {
+            "text": "vous avez couru",
+            "soundEn": "voo-zah-vay koo-RÜ",
+            "soundRu": "ву-за-вэ ку-рю́",
+            "ipa": "/vu.za.ve ku.ʁy/",
+            "en": "you (all) ran",
+            "ru": "вы бегали"
+          },
+          "3pl": {
+            "text": "ils ont couru / elles ont couru",
+            "soundEn": "eel-zohⁿ koo-RÜ / el-zohⁿ koo-RÜ",
+            "soundRu": "иль-зоⁿ ку-рю́ / эль-зоⁿ ку-рю́",
+            "ipa": "/il.zɔ̃ ku.ʁy ‖ ɛl.zɔ̃ ku.ʁy/",
+            "en": "they ran",
+            "ru": "они бегали",
+            "say": "ils ont couru, elles ont couru"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{couru|ку-рю́|бегал}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je courrai",
+            "soundEn": "zhuh koo-RAY",
+            "soundRu": "жё ку-рэ́",
+            "ipa": "/ʒə ku.ʁe/",
+            "en": "I will run",
+            "ru": "я буду бегать"
+          },
+          "2sg": {
+            "text": "tu courras",
+            "soundEn": "tü koo-RAH",
+            "soundRu": "тю ку-ра́",
+            "ipa": "/ty ku.ʁa/",
+            "en": "you will run",
+            "ru": "ты будешь бегать"
+          },
+          "3sg": {
+            "text": "il courra / elle courra",
+            "soundEn": "eel koo-RAH / el koo-RAH",
+            "soundRu": "иль ку-ра́ / эль ку-ра́",
+            "ipa": "/il ku.ʁa ‖ ɛl ku.ʁa/",
+            "en": "he/she will run",
+            "ru": "он/она будет бегать",
+            "say": "il courra, elle courra"
+          },
+          "1pl": {
+            "text": "nous courrons",
+            "soundEn": "noo koo-ROHⁿ",
+            "soundRu": "ну ку-ро́ⁿ",
+            "ipa": "/nu ku.ʁɔ̃/",
+            "en": "we will run",
+            "ru": "мы будем бегать"
+          },
+          "2pl": {
+            "text": "vous courrez",
+            "soundEn": "voo koo-RAY",
+            "soundRu": "ву ку-рэ́",
+            "ipa": "/vu ku.ʁe/",
+            "en": "you (all) will run",
+            "ru": "вы будете бегать"
+          },
+          "3pl": {
+            "text": "ils courront / elles courront",
+            "soundEn": "eel koo-ROHⁿ / el koo-ROHⁿ",
+            "soundRu": "иль ку-ро́ⁿ / эль ку-ро́ⁿ",
+            "ipa": "/il ku.ʁɔ̃ ‖ ɛl ku.ʁɔ̃/",
+            "en": "they will run",
+            "ru": "они будут бегать",
+            "say": "ils courront, elles courront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais courir|жё вэ ку-ри́р|я собираюсь бегать}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-run.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-walk",
+    "concept": "to-walk",
+    "type": "verb",
+    "text": "je me promène",
+    "noun": {
+      "text": "se promener",
+      "soundRu": "сё пром-нэ́",
+      "soundEn": "suh prom-NAY",
+      "en": "to go for a walk",
+      "ru": "гулять"
+    },
+    "verbTag": "er",
+    "en": "I go for a walk",
+    "ru": "Я гуляю",
+    "ipa": "/ʒə mə pʁɔ.mɛn/",
+    "soundEn": "zhuh muh proh-MEN",
+    "soundRu": "жё мё про-мэ́н",
+    "context": "Прогулка — {{une promenade|юн пром-на́д|прогулка}}. Идти пешком — {{marcher|мар-шэ́|ходить}}, {{à pied|а пьэ́|пешком}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je me promène",
+            "soundEn": "zhuh muh proh-MEN",
+            "soundRu": "жё мё про-мэ́н",
+            "ipa": "/ʒə mə pʁɔ.mɛn/",
+            "en": "I go for a walk",
+            "ru": "я гуляю"
+          },
+          "2sg": {
+            "text": "tu te promènes",
+            "soundEn": "tü tuh proh-MEN",
+            "soundRu": "тю тё про-мэ́н",
+            "ipa": "/ty tə pʁɔ.mɛn/",
+            "en": "you go for a walk",
+            "ru": "ты гуляешь"
+          },
+          "3sg": {
+            "text": "il se promène / elle se promène",
+            "soundEn": "eel suh proh-MEN / el suh proh-MEN",
+            "soundRu": "иль сё про-мэ́н / эль сё про-мэ́н",
+            "ipa": "/il sə pʁɔ.mɛn ‖ ɛl sə pʁɔ.mɛn/",
+            "en": "he/she goes for a walk",
+            "ru": "он/она гуляет",
+            "say": "il se promène, elle se promène"
+          },
+          "1pl": {
+            "text": "nous nous promenons",
+            "soundEn": "noo noo prom-NOHⁿ",
+            "soundRu": "ну ну пром-но́ⁿ",
+            "ipa": "/nu nu pʁɔm.nɔ̃/",
+            "en": "we go for a walk",
+            "ru": "мы гуляем"
+          },
+          "2pl": {
+            "text": "vous vous promenez",
+            "soundEn": "voo voo prom-NAY",
+            "soundRu": "ву ву пром-нэ́",
+            "ipa": "/vu vu pʁɔm.ne/",
+            "en": "you (all) go for a walk",
+            "ru": "вы гуляете"
+          },
+          "3pl": {
+            "text": "ils se promènent / elles se promènent",
+            "soundEn": "eel suh proh-MEN / el suh proh-MEN",
+            "soundRu": "иль сё про-мэ́н / эль сё про-мэ́н",
+            "ipa": "/il sə pʁɔ.mɛn ‖ ɛl sə pʁɔ.mɛn/",
+            "en": "they go for a walk",
+            "ru": "они гуляют",
+            "say": "ils se promènent, elles se promènent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "je me suis promené(e)",
+            "soundEn": "zhuh muh swee prom-NAY",
+            "soundRu": "жё мё сюи пром-нэ́",
+            "ipa": "/ʒə mə sɥi pʁɔm.ne/",
+            "en": "I went for a walk",
+            "ru": "я погулял / погуляла",
+            "say": "je me suis promené"
+          },
+          "2sg": {
+            "text": "tu t'es promené(e)",
+            "soundEn": "tü teh prom-NAY",
+            "soundRu": "тю тэ пром-нэ́",
+            "ipa": "/ty tɛ pʁɔm.ne/",
+            "en": "you went for a walk",
+            "ru": "ты погулял / погуляла",
+            "say": "tu t'es promené"
+          },
+          "3sg": {
+            "text": "il s'est promené / elle s'est promenée",
+            "soundEn": "eel seh prom-NAY / el seh prom-NAY",
+            "soundRu": "иль сэ пром-нэ́ / эль сэ пром-нэ́",
+            "ipa": "/il sɛ pʁɔm.ne ‖ ɛl sɛ pʁɔm.ne/",
+            "en": "he/she went for a walk",
+            "ru": "он погулял / она погуляла",
+            "say": "il s'est promené, elle s'est promenée"
+          },
+          "1pl": {
+            "text": "nous nous sommes promené(e)s",
+            "soundEn": "noo noo som prom-NAY",
+            "soundRu": "ну ну сом пром-нэ́",
+            "ipa": "/nu nu sɔm pʁɔm.ne/",
+            "en": "we went for a walk",
+            "ru": "мы погуляли",
+            "say": "nous nous sommes promenés"
+          },
+          "2pl": {
+            "text": "vous vous êtes promené(e)(s)",
+            "soundEn": "voo voo-zet prom-NAY",
+            "soundRu": "ву ву-зэт пром-нэ́",
+            "ipa": "/vu vu.zɛt pʁɔm.ne/",
+            "en": "you (all) went for a walk",
+            "ru": "вы погуляли",
+            "say": "vous vous êtes promenés"
+          },
+          "3pl": {
+            "text": "ils se sont promenés / elles se sont promenées",
+            "soundEn": "eel suh sohⁿ prom-NAY / el suh sohⁿ prom-NAY",
+            "soundRu": "иль сё соⁿ пром-нэ́ / эль сё соⁿ пром-нэ́",
+            "ipa": "/il sə sɔ̃ pʁɔm.ne ‖ ɛl sə sɔ̃ pʁɔm.ne/",
+            "en": "they went for a walk",
+            "ru": "они погуляли",
+            "say": "ils se sont promenés, elles se sont promenées"
+          }
+        },
+        "note": "С {{être|этр|быть}}, и причастие согласуется: {{promenée|пром-нэ́|женщина}}, {{promenés|пром-нэ́|мн. ч.}} — на слух то же самое."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je me promènerai",
+            "soundEn": "zhuh muh proh-men-RAY",
+            "soundRu": "жё мё про-мэн-рэ́",
+            "ipa": "/ʒə mə pʁɔ.mɛn.ʁe/",
+            "en": "I will go for a walk",
+            "ru": "я буду гулять"
+          },
+          "2sg": {
+            "text": "tu te promèneras",
+            "soundEn": "tü tuh proh-men-RAH",
+            "soundRu": "тю тё про-мэн-ра́",
+            "ipa": "/ty tə pʁɔ.mɛn.ʁa/",
+            "en": "you will go for a walk",
+            "ru": "ты будешь гулять"
+          },
+          "3sg": {
+            "text": "il se promènera / elle se promènera",
+            "soundEn": "eel suh proh-men-RAH / el suh proh-men-RAH",
+            "soundRu": "иль сё про-мэн-ра́ / эль сё про-мэн-ра́",
+            "ipa": "/il sə pʁɔ.mɛn.ʁa ‖ ɛl sə pʁɔ.mɛn.ʁa/",
+            "en": "he/she will go for a walk",
+            "ru": "он/она будет гулять",
+            "say": "il se promènera, elle se promènera"
+          },
+          "1pl": {
+            "text": "nous nous promènerons",
+            "soundEn": "noo noo proh-men-ROHⁿ",
+            "soundRu": "ну ну про-мэн-ро́ⁿ",
+            "ipa": "/nu nu pʁɔ.mɛn.ʁɔ̃/",
+            "en": "we will go for a walk",
+            "ru": "мы будем гулять"
+          },
+          "2pl": {
+            "text": "vous vous promènerez",
+            "soundEn": "voo voo proh-men-RAY",
+            "soundRu": "ву ву про-мэн-рэ́",
+            "ipa": "/vu vu pʁɔ.mɛn.ʁe/",
+            "en": "you (all) will go for a walk",
+            "ru": "вы будете гулять"
+          },
+          "3pl": {
+            "text": "ils se promèneront / elles se promèneront",
+            "soundEn": "eel suh proh-men-ROHⁿ / el suh proh-men-ROHⁿ",
+            "soundRu": "иль сё про-мэн-ро́ⁿ / эль сё про-мэн-ро́ⁿ",
+            "ipa": "/il sə pʁɔ.mɛn.ʁɔ̃ ‖ ɛl sə pʁɔ.mɛn.ʁɔ̃/",
+            "en": "they will go for a walk",
+            "ru": "они будут гулять",
+            "say": "ils se promèneront, elles se promèneront"
+          }
+        },
+        "note": "В разговоре чаще {{je vais me promener|жё вэ мё пром-нэ́|я пойду погуляю}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-walk.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-arrive",
+    "concept": "to-arrive",
+    "type": "verb",
+    "text": "j'arrive",
+    "noun": {
+      "text": "arriver",
+      "soundRu": "а-ри-вэ́",
+      "soundEn": "ah-ree-VAY",
+      "en": "to arrive",
+      "ru": "приезжать"
+    },
+    "verbTag": "er",
+    "en": "I arrive, I come",
+    "ru": "Я приезжаю, прихожу",
+    "ipa": "/ʒa.ʁiv/",
+    "soundEn": "zhah-REEV",
+    "soundRu": "жа-ри́в",
+    "context": "{{J'arrive !|жа-ри́в|иду! уже бегу!}} — когда зовут. Ещё «получаться»: {{Je n'y arrive pas|жё ни-я-рив па́|у меня не получается}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "j'arrive",
+            "soundEn": "zhah-REEV",
+            "soundRu": "жа-ри́в",
+            "ipa": "/ʒa.ʁiv/",
+            "en": "I arrive",
+            "ru": "я приезжаю"
+          },
+          "2sg": {
+            "text": "tu arrives",
+            "soundEn": "tü ah-REEV",
+            "soundRu": "тю а-ри́в",
+            "ipa": "/ty a.ʁiv/",
+            "en": "you arrive",
+            "ru": "ты приезжаешь"
+          },
+          "3sg": {
+            "text": "il arrive / elle arrive",
+            "soundEn": "ee-lah-REEV / eh-lah-REEV",
+            "soundRu": "и-ла-ри́в / э-ла-ри́в",
+            "ipa": "/i.la.ʁiv ‖ ɛ.la.ʁiv/",
+            "en": "he/she arrives",
+            "ru": "он/она приезжает",
+            "say": "il arrive, elle arrive"
+          },
+          "1pl": {
+            "text": "nous arrivons",
+            "soundEn": "noo-zah-ree-VOHⁿ",
+            "soundRu": "ну-за-ри-во́ⁿ",
+            "ipa": "/nu.za.ʁi.vɔ̃/",
+            "en": "we arrive",
+            "ru": "мы приезжаем"
+          },
+          "2pl": {
+            "text": "vous arrivez",
+            "soundEn": "voo-zah-ree-VAY",
+            "soundRu": "ву-за-ри-вэ́",
+            "ipa": "/vu.za.ʁi.ve/",
+            "en": "you (all) arrive",
+            "ru": "вы приезжаете"
+          },
+          "3pl": {
+            "text": "ils arrivent / elles arrivent",
+            "soundEn": "eel-zah-REEV / el-zah-REEV",
+            "soundRu": "иль-за-ри́в / эль-за-ри́в",
+            "ipa": "/il.za.ʁiv ‖ ɛl.za.ʁiv/",
+            "en": "they arrive",
+            "ru": "они приезжают",
+            "say": "ils arrivent, elles arrivent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "je suis arrivé(e)",
+            "soundEn": "zhuh swee ah-ree-VAY",
+            "soundRu": "жё сюи а-ри-вэ́",
+            "ipa": "/ʒə sɥi a.ʁi.ve/",
+            "en": "I arrived",
+            "ru": "я приехал / приехала",
+            "say": "je suis arrivé"
+          },
+          "2sg": {
+            "text": "tu es arrivé(e)",
+            "soundEn": "tü eh ah-ree-VAY",
+            "soundRu": "тю э а-ри-вэ́",
+            "ipa": "/ty ɛ a.ʁi.ve/",
+            "en": "you arrived",
+            "ru": "ты приехал / приехала",
+            "say": "tu es arrivé"
+          },
+          "3sg": {
+            "text": "il est arrivé / elle est arrivée",
+            "soundEn": "ee-leh-tah-ree-VAY / eh-leh-tah-ree-VAY",
+            "soundRu": "и-лэ-та-ри-вэ́ / э-лэ-та-ри-вэ́",
+            "ipa": "/i.lɛ.ta.ʁi.ve ‖ ɛ.lɛ.ta.ʁi.ve/",
+            "en": "he/she arrived",
+            "ru": "он приехал / она приехала",
+            "say": "il est arrivé, elle est arrivée"
+          },
+          "1pl": {
+            "text": "nous sommes arrivé(e)s",
+            "soundEn": "noo soh-mah-ree-VAY",
+            "soundRu": "ну со-ма-ри-вэ́",
+            "ipa": "/nu sɔ.ma.ʁi.ve/",
+            "en": "we arrived",
+            "ru": "мы приехали",
+            "say": "nous sommes arrivés"
+          },
+          "2pl": {
+            "text": "vous êtes arrivé(e)(s)",
+            "soundEn": "voo-zeh-tah-ree-VAY",
+            "soundRu": "ву-зэ-та-ри-вэ́",
+            "ipa": "/vu.zɛ.ta.ʁi.ve/",
+            "en": "you (all) arrived",
+            "ru": "вы приехали",
+            "say": "vous êtes arrivés"
+          },
+          "3pl": {
+            "text": "ils sont arrivés / elles sont arrivées",
+            "soundEn": "eel sohⁿ-tah-ree-VAY / el sohⁿ-tah-ree-VAY",
+            "soundRu": "иль соⁿ-та-ри-вэ́ / эль соⁿ-та-ри-вэ́",
+            "ipa": "/il sɔ̃.ta.ʁi.ve ‖ ɛl sɔ̃.ta.ʁi.ve/",
+            "en": "they arrived",
+            "ru": "они приехали",
+            "say": "ils sont arrivés, elles sont arrivées"
+          }
+        },
+        "note": "С {{être|этр|быть}}, и причастие согласуется: {{arrivée|а-ри-вэ́|женщина}}, {{arrivés|а-ри-вэ́|мн. ч.}} — на слух то же самое."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "j'arriverai",
+            "soundEn": "zhah-reev-RAY",
+            "soundRu": "жа-рив-рэ́",
+            "ipa": "/ʒa.ʁiv.ʁe/",
+            "en": "I will arrive",
+            "ru": "я приеду"
+          },
+          "2sg": {
+            "text": "tu arriveras",
+            "soundEn": "tü ah-reev-RAH",
+            "soundRu": "тю а-рив-ра́",
+            "ipa": "/ty a.ʁiv.ʁa/",
+            "en": "you will arrive",
+            "ru": "ты приедешь"
+          },
+          "3sg": {
+            "text": "il arrivera / elle arrivera",
+            "soundEn": "ee-lah-reev-RAH / eh-lah-reev-RAH",
+            "soundRu": "и-ла-рив-ра́ / э-ла-рив-ра́",
+            "ipa": "/i.la.ʁiv.ʁa ‖ ɛ.la.ʁiv.ʁa/",
+            "en": "he/she will arrive",
+            "ru": "он/она приедет",
+            "say": "il arrivera, elle arrivera"
+          },
+          "1pl": {
+            "text": "nous arriverons",
+            "soundEn": "noo-zah-reev-ROHⁿ",
+            "soundRu": "ну-за-рив-ро́ⁿ",
+            "ipa": "/nu.za.ʁiv.ʁɔ̃/",
+            "en": "we will arrive",
+            "ru": "мы приедем"
+          },
+          "2pl": {
+            "text": "vous arriverez",
+            "soundEn": "voo-zah-reev-RAY",
+            "soundRu": "ву-за-рив-рэ́",
+            "ipa": "/vu.za.ʁiv.ʁe/",
+            "en": "you (all) will arrive",
+            "ru": "вы приедете"
+          },
+          "3pl": {
+            "text": "ils arriveront / elles arriveront",
+            "soundEn": "eel-zah-reev-ROHⁿ / el-zah-reev-ROHⁿ",
+            "soundRu": "иль-за-рив-ро́ⁿ / эль-за-рив-ро́ⁿ",
+            "ipa": "/il.za.ʁiv.ʁɔ̃ ‖ ɛl.za.ʁiv.ʁɔ̃/",
+            "en": "they will arrive",
+            "ru": "они приедут",
+            "say": "ils arriveront, elles arriveront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais arriver|жё вэ а-ри-вэ́|я приеду}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-arrive.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-leave",
+    "concept": "to-leave",
+    "type": "verb",
+    "text": "je laisse",
+    "noun": {
+      "text": "laisser",
+      "soundRu": "лэ-сэ́",
+      "soundEn": "leh-SAY",
+      "en": "to leave (something); to let",
+      "ru": "оставлять"
+    },
+    "verbTag": "er",
+    "en": "I leave (something); I let",
+    "ru": "Я оставляю",
+    "ipa": "/ʒə lɛs/",
+    "soundEn": "zhuh LES",
+    "soundRu": "жё лэ́с",
+    "context": "{{J'ai laissé mon sac dans le train|жэ лэ-сэ моⁿ сак даⁿ лё трэ́ⁿ|я оставил сумку в поезде}}. {{Laissez-moi passer|лэ-сэ-муа па-сэ́|дайте пройти}}. Уходить — {{partir|пар-ти́р|уходить, уезжать}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je laisse",
+            "soundEn": "zhuh LES",
+            "soundRu": "жё лэ́с",
+            "ipa": "/ʒə lɛs/",
+            "en": "I leave",
+            "ru": "я оставляю"
+          },
+          "2sg": {
+            "text": "tu laisses",
+            "soundEn": "tü LES",
+            "soundRu": "тю лэ́с",
+            "ipa": "/ty lɛs/",
+            "en": "you leave",
+            "ru": "ты оставляешь"
+          },
+          "3sg": {
+            "text": "il laisse / elle laisse",
+            "soundEn": "eel LES / el LES",
+            "soundRu": "иль лэ́с / эль лэ́с",
+            "ipa": "/il lɛs ‖ ɛl lɛs/",
+            "en": "he/she leaves",
+            "ru": "он/она оставляет",
+            "say": "il laisse, elle laisse"
+          },
+          "1pl": {
+            "text": "nous laissons",
+            "soundEn": "noo leh-SOHⁿ",
+            "soundRu": "ну лэ-со́ⁿ",
+            "ipa": "/nu lɛ.sɔ̃/",
+            "en": "we leave",
+            "ru": "мы оставляем"
+          },
+          "2pl": {
+            "text": "vous laissez",
+            "soundEn": "voo leh-SAY",
+            "soundRu": "ву лэ-сэ́",
+            "ipa": "/vu lɛ.se/",
+            "en": "you (all) leave",
+            "ru": "вы оставляете"
+          },
+          "3pl": {
+            "text": "ils laissent / elles laissent",
+            "soundEn": "eel LES / el LES",
+            "soundRu": "иль лэ́с / эль лэ́с",
+            "ipa": "/il lɛs ‖ ɛl lɛs/",
+            "en": "they leave",
+            "ru": "они оставляют",
+            "say": "ils laissent, elles laissent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai laissé",
+            "soundEn": "zhay leh-SAY",
+            "soundRu": "жэ лэ-сэ́",
+            "ipa": "/ʒe lɛ.se/",
+            "en": "I left",
+            "ru": "я оставил / оставила"
+          },
+          "2sg": {
+            "text": "tu as laissé",
+            "soundEn": "tü ah leh-SAY",
+            "soundRu": "тю а лэ-сэ́",
+            "ipa": "/ty a lɛ.se/",
+            "en": "you left",
+            "ru": "ты оставил / оставила"
+          },
+          "3sg": {
+            "text": "il a laissé / elle a laissé",
+            "soundEn": "ee-lah leh-SAY / eh-lah leh-SAY",
+            "soundRu": "и-ла лэ-сэ́ / э-ла лэ-сэ́",
+            "ipa": "/i.la lɛ.se ‖ ɛ.la lɛ.se/",
+            "en": "he/she left",
+            "ru": "он оставил / она оставила",
+            "say": "il a laissé, elle a laissé"
+          },
+          "1pl": {
+            "text": "nous avons laissé",
+            "soundEn": "noo-zah-vohⁿ leh-SAY",
+            "soundRu": "ну-за-воⁿ лэ-сэ́",
+            "ipa": "/nu.za.vɔ̃ lɛ.se/",
+            "en": "we left",
+            "ru": "мы оставили"
+          },
+          "2pl": {
+            "text": "vous avez laissé",
+            "soundEn": "voo-zah-vay leh-SAY",
+            "soundRu": "ву-за-вэ лэ-сэ́",
+            "ipa": "/vu.za.ve lɛ.se/",
+            "en": "you (all) left",
+            "ru": "вы оставили"
+          },
+          "3pl": {
+            "text": "ils ont laissé / elles ont laissé",
+            "soundEn": "eel-zohⁿ leh-SAY / el-zohⁿ leh-SAY",
+            "soundRu": "иль-зоⁿ лэ-сэ́ / эль-зоⁿ лэ-сэ́",
+            "ipa": "/il.zɔ̃ lɛ.se ‖ ɛl.zɔ̃ lɛ.se/",
+            "en": "they left",
+            "ru": "они оставили",
+            "say": "ils ont laissé, elles ont laissé"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{laissé|лэ-сэ́|оставил}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je laisserai",
+            "soundEn": "zhuh les-RAY",
+            "soundRu": "жё лэс-рэ́",
+            "ipa": "/ʒə lɛs.ʁe/",
+            "en": "I will leave",
+            "ru": "я оставлю"
+          },
+          "2sg": {
+            "text": "tu laisseras",
+            "soundEn": "tü les-RAH",
+            "soundRu": "тю лэс-ра́",
+            "ipa": "/ty lɛs.ʁa/",
+            "en": "you will leave",
+            "ru": "ты оставишь"
+          },
+          "3sg": {
+            "text": "il laissera / elle laissera",
+            "soundEn": "eel les-RAH / el les-RAH",
+            "soundRu": "иль лэс-ра́ / эль лэс-ра́",
+            "ipa": "/il lɛs.ʁa ‖ ɛl lɛs.ʁa/",
+            "en": "he/she will leave",
+            "ru": "он/она оставит",
+            "say": "il laissera, elle laissera"
+          },
+          "1pl": {
+            "text": "nous laisserons",
+            "soundEn": "noo les-ROHⁿ",
+            "soundRu": "ну лэс-ро́ⁿ",
+            "ipa": "/nu lɛs.ʁɔ̃/",
+            "en": "we will leave",
+            "ru": "мы оставим"
+          },
+          "2pl": {
+            "text": "vous laisserez",
+            "soundEn": "voo les-RAY",
+            "soundRu": "ву лэс-рэ́",
+            "ipa": "/vu lɛs.ʁe/",
+            "en": "you (all) will leave",
+            "ru": "вы оставите"
+          },
+          "3pl": {
+            "text": "ils laisseront / elles laisseront",
+            "soundEn": "eel les-ROHⁿ / el les-ROHⁿ",
+            "soundRu": "иль лэс-ро́ⁿ / эль лэс-ро́ⁿ",
+            "ipa": "/il lɛs.ʁɔ̃ ‖ ɛl lɛs.ʁɔ̃/",
+            "en": "they will leave",
+            "ru": "они оставят",
+            "say": "ils laisseront, elles laisseront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais laisser|жё вэ лэ-сэ́|я оставлю}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-leave.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-return",
+    "concept": "to-return",
+    "type": "verb",
+    "text": "je reviens",
+    "noun": {
+      "text": "revenir",
+      "soundRu": "рё-вё-ни́р",
+      "soundEn": "ruh-vuh-NEER",
+      "en": "to come back",
+      "ru": "возвращаться"
+    },
+    "verbTag": "irregular",
+    "en": "I come back, I return",
+    "ru": "Я возвращаюсь",
+    "ipa": "/ʒə ʁə.vjɛ̃/",
+    "soundEn": "zhuh ruh-VYAⁿ",
+    "soundRu": "жё рё-вьэ́ⁿ",
+    "context": "{{Je reviens tout de suite|жё рё-вьэⁿ тут-суи́т|сейчас вернусь}}. Вернуться домой — {{rentrer|раⁿ-трэ́|вернуться (домой)}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je reviens",
+            "soundEn": "zhuh ruh-VYAⁿ",
+            "soundRu": "жё рё-вьэ́ⁿ",
+            "ipa": "/ʒə ʁə.vjɛ̃/",
+            "en": "I come back",
+            "ru": "я возвращаюсь"
+          },
+          "2sg": {
+            "text": "tu reviens",
+            "soundEn": "tü ruh-VYAⁿ",
+            "soundRu": "тю рё-вьэ́ⁿ",
+            "ipa": "/ty ʁə.vjɛ̃/",
+            "en": "you come back",
+            "ru": "ты возвращаешься"
+          },
+          "3sg": {
+            "text": "il revient / elle revient",
+            "soundEn": "eel ruh-VYAⁿ / el ruh-VYAⁿ",
+            "soundRu": "иль рё-вьэ́ⁿ / эль рё-вьэ́ⁿ",
+            "ipa": "/il ʁə.vjɛ̃ ‖ ɛl ʁə.vjɛ̃/",
+            "en": "he/she comes back",
+            "ru": "он/она возвращается",
+            "say": "il revient, elle revient"
+          },
+          "1pl": {
+            "text": "nous revenons",
+            "soundEn": "noo ruh-vuh-NOHⁿ",
+            "soundRu": "ну рё-вё-но́ⁿ",
+            "ipa": "/nu ʁə.və.nɔ̃/",
+            "en": "we come back",
+            "ru": "мы возвращаемся"
+          },
+          "2pl": {
+            "text": "vous revenez",
+            "soundEn": "voo ruh-vuh-NAY",
+            "soundRu": "ву рё-вё-нэ́",
+            "ipa": "/vu ʁə.və.ne/",
+            "en": "you (all) come back",
+            "ru": "вы возвращаетесь"
+          },
+          "3pl": {
+            "text": "ils reviennent / elles reviennent",
+            "soundEn": "eel ruh-VYEN / el ruh-VYEN",
+            "soundRu": "иль рё-вьэ́н / эль рё-вьэ́н",
+            "ipa": "/il ʁə.vjɛn ‖ ɛl ʁə.vjɛn/",
+            "en": "they come back",
+            "ru": "они возвращаются",
+            "say": "ils reviennent, elles reviennent"
+          }
+        },
+        "note": "Спрягается как {{venir|вё-ни́р|приходить}}."
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "je suis revenu(e)",
+            "soundEn": "zhuh swee ruh-vuh-NÜ",
+            "soundRu": "жё сюи рё-вё-ню́",
+            "ipa": "/ʒə sɥi ʁə.və.ny/",
+            "en": "I came back",
+            "ru": "я вернулся / вернулась",
+            "say": "je suis revenu"
+          },
+          "2sg": {
+            "text": "tu es revenu(e)",
+            "soundEn": "tü eh ruh-vuh-NÜ",
+            "soundRu": "тю э рё-вё-ню́",
+            "ipa": "/ty ɛ ʁə.və.ny/",
+            "en": "you came back",
+            "ru": "ты вернулся / вернулась",
+            "say": "tu es revenu"
+          },
+          "3sg": {
+            "text": "il est revenu / elle est revenue",
+            "soundEn": "ee-leh ruh-vuh-NÜ / eh-leh ruh-vuh-NÜ",
+            "soundRu": "и-лэ рё-вё-ню́ / э-лэ рё-вё-ню́",
+            "ipa": "/i.lɛ ʁə.və.ny ‖ ɛ.lɛ ʁə.və.ny/",
+            "en": "he/she came back",
+            "ru": "он вернулся / она вернулась",
+            "say": "il est revenu, elle est revenue"
+          },
+          "1pl": {
+            "text": "nous sommes revenu(e)s",
+            "soundEn": "noo som ruh-vuh-NÜ",
+            "soundRu": "ну сом рё-вё-ню́",
+            "ipa": "/nu sɔm ʁə.və.ny/",
+            "en": "we came back",
+            "ru": "мы вернулись",
+            "say": "nous sommes revenus"
+          },
+          "2pl": {
+            "text": "vous êtes revenu(e)(s)",
+            "soundEn": "voo-zet ruh-vuh-NÜ",
+            "soundRu": "ву-зэт рё-вё-ню́",
+            "ipa": "/vu.zɛt ʁə.və.ny/",
+            "en": "you (all) came back",
+            "ru": "вы вернулись",
+            "say": "vous êtes revenus"
+          },
+          "3pl": {
+            "text": "ils sont revenus / elles sont revenues",
+            "soundEn": "eel sohⁿ ruh-vuh-NÜ / el sohⁿ ruh-vuh-NÜ",
+            "soundRu": "иль соⁿ рё-вё-ню́ / эль соⁿ рё-вё-ню́",
+            "ipa": "/il sɔ̃ ʁə.və.ny ‖ ɛl sɔ̃ ʁə.və.ny/",
+            "en": "they came back",
+            "ru": "они вернулись",
+            "say": "ils sont revenus, elles sont revenues"
+          }
+        },
+        "note": "С {{être|этр|быть}}, и причастие согласуется: {{revenue|рё-вё-ню́|женщина}}, {{revenus|рё-вё-ню́|мн. ч.}} — на слух то же самое."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je reviendrai",
+            "soundEn": "zhuh ruh-vyaⁿ-DRAY",
+            "soundRu": "жё рё-вьэⁿ-дрэ́",
+            "ipa": "/ʒə ʁə.vjɛ̃.dʁe/",
+            "en": "I will come back",
+            "ru": "я вернусь"
+          },
+          "2sg": {
+            "text": "tu reviendras",
+            "soundEn": "tü ruh-vyaⁿ-DRAH",
+            "soundRu": "тю рё-вьэⁿ-дра́",
+            "ipa": "/ty ʁə.vjɛ̃.dʁa/",
+            "en": "you will come back",
+            "ru": "ты вернёшься"
+          },
+          "3sg": {
+            "text": "il reviendra / elle reviendra",
+            "soundEn": "eel ruh-vyaⁿ-DRAH / el ruh-vyaⁿ-DRAH",
+            "soundRu": "иль рё-вьэⁿ-дра́ / эль рё-вьэⁿ-дра́",
+            "ipa": "/il ʁə.vjɛ̃.dʁa ‖ ɛl ʁə.vjɛ̃.dʁa/",
+            "en": "he/she will come back",
+            "ru": "он/она вернётся",
+            "say": "il reviendra, elle reviendra"
+          },
+          "1pl": {
+            "text": "nous reviendrons",
+            "soundEn": "noo ruh-vyaⁿ-DROHⁿ",
+            "soundRu": "ну рё-вьэⁿ-дро́ⁿ",
+            "ipa": "/nu ʁə.vjɛ̃.dʁɔ̃/",
+            "en": "we will come back",
+            "ru": "мы вернёмся"
+          },
+          "2pl": {
+            "text": "vous reviendrez",
+            "soundEn": "voo ruh-vyaⁿ-DRAY",
+            "soundRu": "ву рё-вьэⁿ-дрэ́",
+            "ipa": "/vu ʁə.vjɛ̃.dʁe/",
+            "en": "you (all) will come back",
+            "ru": "вы вернётесь"
+          },
+          "3pl": {
+            "text": "ils reviendront / elles reviendront",
+            "soundEn": "eel ruh-vyaⁿ-DROHⁿ / el ruh-vyaⁿ-DROHⁿ",
+            "soundRu": "иль рё-вьэⁿ-дро́ⁿ / эль рё-вьэⁿ-дро́ⁿ",
+            "ipa": "/il ʁə.vjɛ̃.dʁɔ̃ ‖ ɛl ʁə.vjɛ̃.dʁɔ̃/",
+            "en": "they will come back",
+            "ru": "они вернутся",
+            "say": "ils reviendront, elles reviendront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais revenir|жё вэ рё-вё-ни́р|я вернусь}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-return.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-send",
+    "concept": "to-send",
+    "type": "verb",
+    "text": "j'envoie",
+    "noun": {
+      "text": "envoyer",
+      "soundRu": "аⁿ-вуа-йэ́",
+      "soundEn": "ahⁿ-vwah-YAY",
+      "en": "to send",
+      "ru": "отправлять"
+    },
+    "verbTag": "irregular",
+    "en": "I send",
+    "ru": "Я отправляю",
+    "ipa": "/ʒɑ̃.vwa/",
+    "soundEn": "zhahⁿ-VWAH",
+    "soundRu": "жаⁿ-вуа́",
+    "context": "{{Je vous envoie un mail|жё ву-заⁿ-вуа эⁿ мэ́ль|я пришлю вам письмо}}. Будущее неправильное: {{j'enverrai|жаⁿ-вэ-рэ́|я отправлю}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "j'envoie",
+            "soundEn": "zhahⁿ-VWAH",
+            "soundRu": "жаⁿ-вуа́",
+            "ipa": "/ʒɑ̃.vwa/",
+            "en": "I send",
+            "ru": "я отправляю"
+          },
+          "2sg": {
+            "text": "tu envoies",
+            "soundEn": "tü ahⁿ-VWAH",
+            "soundRu": "тю аⁿ-вуа́",
+            "ipa": "/ty ɑ̃.vwa/",
+            "en": "you send",
+            "ru": "ты отправляешь"
+          },
+          "3sg": {
+            "text": "il envoie / elle envoie",
+            "soundEn": "ee-lahⁿ-VWAH / eh-lahⁿ-VWAH",
+            "soundRu": "и-лаⁿ-вуа́ / э-лаⁿ-вуа́",
+            "ipa": "/i.lɑ̃.vwa ‖ ɛ.lɑ̃.vwa/",
+            "en": "he/she sends",
+            "ru": "он/она отправляет",
+            "say": "il envoie, elle envoie"
+          },
+          "1pl": {
+            "text": "nous envoyons",
+            "soundEn": "noo-zahⁿ-vwah-YOHⁿ",
+            "soundRu": "ну-заⁿ-вуа-йо́ⁿ",
+            "ipa": "/nu.zɑ̃.vwa.jɔ̃/",
+            "en": "we send",
+            "ru": "мы отправляем"
+          },
+          "2pl": {
+            "text": "vous envoyez",
+            "soundEn": "voo-zahⁿ-vwah-YAY",
+            "soundRu": "ву-заⁿ-вуа-йэ́",
+            "ipa": "/vu.zɑ̃.vwa.je/",
+            "en": "you (all) send",
+            "ru": "вы отправляете"
+          },
+          "3pl": {
+            "text": "ils envoient / elles envoient",
+            "soundEn": "eel-zahⁿ-VWAH / el-zahⁿ-VWAH",
+            "soundRu": "иль-заⁿ-вуа́ / эль-заⁿ-вуа́",
+            "ipa": "/il.zɑ̃.vwa ‖ ɛl.zɑ̃.vwa/",
+            "en": "they send",
+            "ru": "они отправляют",
+            "say": "ils envoient, elles envoient"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai envoyé",
+            "soundEn": "zhay ahⁿ-vwah-YAY",
+            "soundRu": "жэ аⁿ-вуа-йэ́",
+            "ipa": "/ʒe ɑ̃.vwa.je/",
+            "en": "I sent",
+            "ru": "я отправил / отправила"
+          },
+          "2sg": {
+            "text": "tu as envoyé",
+            "soundEn": "tü ah ahⁿ-vwah-YAY",
+            "soundRu": "тю а аⁿ-вуа-йэ́",
+            "ipa": "/ty a ɑ̃.vwa.je/",
+            "en": "you sent",
+            "ru": "ты отправил / отправила"
+          },
+          "3sg": {
+            "text": "il a envoyé / elle a envoyé",
+            "soundEn": "ee-lah ahⁿ-vwah-YAY / eh-lah ahⁿ-vwah-YAY",
+            "soundRu": "и-ла аⁿ-вуа-йэ́ / э-ла аⁿ-вуа-йэ́",
+            "ipa": "/i.la ɑ̃.vwa.je ‖ ɛ.la ɑ̃.vwa.je/",
+            "en": "he/she sent",
+            "ru": "он отправил / она отправила",
+            "say": "il a envoyé, elle a envoyé"
+          },
+          "1pl": {
+            "text": "nous avons envoyé",
+            "soundEn": "noo-zah-vohⁿ ahⁿ-vwah-YAY",
+            "soundRu": "ну-за-воⁿ аⁿ-вуа-йэ́",
+            "ipa": "/nu.za.vɔ̃ ɑ̃.vwa.je/",
+            "en": "we sent",
+            "ru": "мы отправили"
+          },
+          "2pl": {
+            "text": "vous avez envoyé",
+            "soundEn": "voo-zah-vay ahⁿ-vwah-YAY",
+            "soundRu": "ву-за-вэ аⁿ-вуа-йэ́",
+            "ipa": "/vu.za.ve ɑ̃.vwa.je/",
+            "en": "you (all) sent",
+            "ru": "вы отправили"
+          },
+          "3pl": {
+            "text": "ils ont envoyé / elles ont envoyé",
+            "soundEn": "eel-zohⁿ ahⁿ-vwah-YAY / el-zohⁿ ahⁿ-vwah-YAY",
+            "soundRu": "иль-зоⁿ аⁿ-вуа-йэ́ / эль-зоⁿ аⁿ-вуа-йэ́",
+            "ipa": "/il.zɔ̃ ɑ̃.vwa.je ‖ ɛl.zɔ̃ ɑ̃.vwa.je/",
+            "en": "they sent",
+            "ru": "они отправили",
+            "say": "ils ont envoyé, elles ont envoyé"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{envoyé|аⁿ-вуа-йэ́|отправил}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "j'enverrai",
+            "soundEn": "zhahⁿ-veh-RAY",
+            "soundRu": "жаⁿ-вэ-рэ́",
+            "ipa": "/ʒɑ̃.vɛ.ʁe/",
+            "en": "I will send",
+            "ru": "я отправлю"
+          },
+          "2sg": {
+            "text": "tu enverras",
+            "soundEn": "tü ahⁿ-veh-RAH",
+            "soundRu": "тю аⁿ-вэ-ра́",
+            "ipa": "/ty ɑ̃.vɛ.ʁa/",
+            "en": "you will send",
+            "ru": "ты отправишь"
+          },
+          "3sg": {
+            "text": "il enverra / elle enverra",
+            "soundEn": "ee-lahⁿ-veh-RAH / eh-lahⁿ-veh-RAH",
+            "soundRu": "и-лаⁿ-вэ-ра́ / э-лаⁿ-вэ-ра́",
+            "ipa": "/i.lɑ̃.vɛ.ʁa ‖ ɛ.lɑ̃.vɛ.ʁa/",
+            "en": "he/she will send",
+            "ru": "он/она отправит",
+            "say": "il enverra, elle enverra"
+          },
+          "1pl": {
+            "text": "nous enverrons",
+            "soundEn": "noo-zahⁿ-veh-ROHⁿ",
+            "soundRu": "ну-заⁿ-вэ-ро́ⁿ",
+            "ipa": "/nu.zɑ̃.vɛ.ʁɔ̃/",
+            "en": "we will send",
+            "ru": "мы отправим"
+          },
+          "2pl": {
+            "text": "vous enverrez",
+            "soundEn": "voo-zahⁿ-veh-RAY",
+            "soundRu": "ву-заⁿ-вэ-рэ́",
+            "ipa": "/vu.zɑ̃.vɛ.ʁe/",
+            "en": "you (all) will send",
+            "ru": "вы отправите"
+          },
+          "3pl": {
+            "text": "ils enverront / elles enverront",
+            "soundEn": "eel-zahⁿ-veh-ROHⁿ / el-zahⁿ-veh-ROHⁿ",
+            "soundRu": "иль-заⁿ-вэ-ро́ⁿ / эль-заⁿ-вэ-ро́ⁿ",
+            "ipa": "/il.zɑ̃.vɛ.ʁɔ̃ ‖ ɛl.zɑ̃.vɛ.ʁɔ̃/",
+            "en": "they will send",
+            "ru": "они отправят",
+            "say": "ils enverront, elles enverront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais envoyer|жё вэ аⁿ-вуа-йэ́|я отправлю}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-send.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-sign",
+    "concept": "to-sign",
+    "type": "verb",
+    "text": "je signe",
+    "noun": {
+      "text": "signer",
+      "soundRu": "си-ньэ́",
+      "soundEn": "see-NYAY",
+      "en": "to sign",
+      "ru": "подписывать"
+    },
+    "verbTag": "er",
+    "en": "I sign",
+    "ru": "Я подписываю",
+    "ipa": "/ʒə siɲ/",
+    "soundEn": "zhuh SEENY",
+    "soundRu": "жё си́нь",
+    "context": "{{gn|нь}} читается «нь». {{Signez ici, s'il vous plaît|си-ньэ и-си́, силь ву плэ́|подпишите здесь, пожалуйста}}. Подпись — {{la signature|ла си-ньа-тю́р|подпись}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je signe",
+            "soundEn": "zhuh SEENY",
+            "soundRu": "жё си́нь",
+            "ipa": "/ʒə siɲ/",
+            "en": "I sign",
+            "ru": "я подписываю"
+          },
+          "2sg": {
+            "text": "tu signes",
+            "soundEn": "tü SEENY",
+            "soundRu": "тю си́нь",
+            "ipa": "/ty siɲ/",
+            "en": "you sign",
+            "ru": "ты подписываешь"
+          },
+          "3sg": {
+            "text": "il signe / elle signe",
+            "soundEn": "eel SEENY / el SEENY",
+            "soundRu": "иль си́нь / эль си́нь",
+            "ipa": "/il siɲ ‖ ɛl siɲ/",
+            "en": "he/she signs",
+            "ru": "он/она подписывает",
+            "say": "il signe, elle signe"
+          },
+          "1pl": {
+            "text": "nous signons",
+            "soundEn": "noo see-NYOHⁿ",
+            "soundRu": "ну си-ньо́ⁿ",
+            "ipa": "/nu si.ɲɔ̃/",
+            "en": "we sign",
+            "ru": "мы подписываем"
+          },
+          "2pl": {
+            "text": "vous signez",
+            "soundEn": "voo see-NYAY",
+            "soundRu": "ву си-ньэ́",
+            "ipa": "/vu si.ɲe/",
+            "en": "you (all) sign",
+            "ru": "вы подписываете"
+          },
+          "3pl": {
+            "text": "ils signent / elles signent",
+            "soundEn": "eel SEENY / el SEENY",
+            "soundRu": "иль си́нь / эль си́нь",
+            "ipa": "/il siɲ ‖ ɛl siɲ/",
+            "en": "they sign",
+            "ru": "они подписывают",
+            "say": "ils signent, elles signent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai signé",
+            "soundEn": "zhay see-NYAY",
+            "soundRu": "жэ си-ньэ́",
+            "ipa": "/ʒe si.ɲe/",
+            "en": "I signed",
+            "ru": "я подписал / подписала"
+          },
+          "2sg": {
+            "text": "tu as signé",
+            "soundEn": "tü ah see-NYAY",
+            "soundRu": "тю а си-ньэ́",
+            "ipa": "/ty a si.ɲe/",
+            "en": "you signed",
+            "ru": "ты подписал / подписала"
+          },
+          "3sg": {
+            "text": "il a signé / elle a signé",
+            "soundEn": "ee-lah see-NYAY / eh-lah see-NYAY",
+            "soundRu": "и-ла си-ньэ́ / э-ла си-ньэ́",
+            "ipa": "/i.la si.ɲe ‖ ɛ.la si.ɲe/",
+            "en": "he/she signed",
+            "ru": "он подписал / она подписала",
+            "say": "il a signé, elle a signé"
+          },
+          "1pl": {
+            "text": "nous avons signé",
+            "soundEn": "noo-zah-vohⁿ see-NYAY",
+            "soundRu": "ну-за-воⁿ си-ньэ́",
+            "ipa": "/nu.za.vɔ̃ si.ɲe/",
+            "en": "we signed",
+            "ru": "мы подписали"
+          },
+          "2pl": {
+            "text": "vous avez signé",
+            "soundEn": "voo-zah-vay see-NYAY",
+            "soundRu": "ву-за-вэ си-ньэ́",
+            "ipa": "/vu.za.ve si.ɲe/",
+            "en": "you (all) signed",
+            "ru": "вы подписали"
+          },
+          "3pl": {
+            "text": "ils ont signé / elles ont signé",
+            "soundEn": "eel-zohⁿ see-NYAY / el-zohⁿ see-NYAY",
+            "soundRu": "иль-зоⁿ си-ньэ́ / эль-зоⁿ си-ньэ́",
+            "ipa": "/il.zɔ̃ si.ɲe ‖ ɛl.zɔ̃ si.ɲe/",
+            "en": "they signed",
+            "ru": "они подписали",
+            "say": "ils ont signé, elles ont signé"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{signé|си-ньэ́|подписал}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je signerai",
+            "soundEn": "zhuh seeny-RAY",
+            "soundRu": "жё синь-рэ́",
+            "ipa": "/ʒə siɲ.ʁe/",
+            "en": "I will sign",
+            "ru": "я подпишу"
+          },
+          "2sg": {
+            "text": "tu signeras",
+            "soundEn": "tü seeny-RAH",
+            "soundRu": "тю синь-ра́",
+            "ipa": "/ty siɲ.ʁa/",
+            "en": "you will sign",
+            "ru": "ты подпишешь"
+          },
+          "3sg": {
+            "text": "il signera / elle signera",
+            "soundEn": "eel seeny-RAH / el seeny-RAH",
+            "soundRu": "иль синь-ра́ / эль синь-ра́",
+            "ipa": "/il siɲ.ʁa ‖ ɛl siɲ.ʁa/",
+            "en": "he/she will sign",
+            "ru": "он/она подпишет",
+            "say": "il signera, elle signera"
+          },
+          "1pl": {
+            "text": "nous signerons",
+            "soundEn": "noo seeny-ROHⁿ",
+            "soundRu": "ну синь-ро́ⁿ",
+            "ipa": "/nu siɲ.ʁɔ̃/",
+            "en": "we will sign",
+            "ru": "мы подпишем"
+          },
+          "2pl": {
+            "text": "vous signerez",
+            "soundEn": "voo seeny-RAY",
+            "soundRu": "ву синь-рэ́",
+            "ipa": "/vu siɲ.ʁe/",
+            "en": "you (all) will sign",
+            "ru": "вы подпишете"
+          },
+          "3pl": {
+            "text": "ils signeront / elles signeront",
+            "soundEn": "eel seeny-ROHⁿ / el seeny-ROHⁿ",
+            "soundRu": "иль синь-ро́ⁿ / эль синь-ро́ⁿ",
+            "ipa": "/il siɲ.ʁɔ̃ ‖ ɛl siɲ.ʁɔ̃/",
+            "en": "they will sign",
+            "ru": "они подпишут",
+            "say": "ils signeront, elles signeront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais signer|жё вэ си-ньэ́|я подпишу}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-sign.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-depart",
+    "type": "verb",
+    "text": "je pars",
+    "noun": {
+      "text": "partir",
+      "soundRu": "пар-ти́р",
+      "soundEn": "pahr-TEER",
+      "en": "to leave, to go away",
+      "ru": "уезжать"
+    },
+    "verbTag": "irregular",
+    "en": "I leave, I go away",
+    "ru": "Я уезжаю, ухожу",
+    "ipa": "/ʒə paʁ/",
+    "soundEn": "zhuh PAHR",
+    "soundRu": "жё па́р",
+    "context": "{{Le train part à quelle heure ?|лё трэⁿ пар-та кэ-лё́р|во сколько отходит поезд?}} {{Je pars en vacances|жё пар аⁿ ва-ка́ⁿс|я уезжаю в отпуск}}.",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je pars",
+            "soundEn": "zhuh PAHR",
+            "soundRu": "жё па́р",
+            "ipa": "/ʒə paʁ/",
+            "en": "I leave",
+            "ru": "я уезжаю"
+          },
+          "2sg": {
+            "text": "tu pars",
+            "soundEn": "tü PAHR",
+            "soundRu": "тю па́р",
+            "ipa": "/ty paʁ/",
+            "en": "you leave",
+            "ru": "ты уезжаешь"
+          },
+          "3sg": {
+            "text": "il part / elle part",
+            "soundEn": "eel PAHR / el PAHR",
+            "soundRu": "иль па́р / эль па́р",
+            "ipa": "/il paʁ ‖ ɛl paʁ/",
+            "en": "he/she leaves",
+            "ru": "он/она уезжает",
+            "say": "il part, elle part"
+          },
+          "1pl": {
+            "text": "nous partons",
+            "soundEn": "noo pahr-TOHⁿ",
+            "soundRu": "ну пар-то́ⁿ",
+            "ipa": "/nu paʁ.tɔ̃/",
+            "en": "we leave",
+            "ru": "мы уезжаем"
+          },
+          "2pl": {
+            "text": "vous partez",
+            "soundEn": "voo pahr-TAY",
+            "soundRu": "ву пар-тэ́",
+            "ipa": "/vu paʁ.te/",
+            "en": "you (all) leave",
+            "ru": "вы уезжаете"
+          },
+          "3pl": {
+            "text": "ils partent / elles partent",
+            "soundEn": "eel PAHRT / el PAHRT",
+            "soundRu": "иль па́рт / эль па́рт",
+            "ipa": "/il paʁt ‖ ɛl paʁt/",
+            "en": "they leave",
+            "ru": "они уезжают",
+            "say": "ils partent, elles partent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "je suis parti(e)",
+            "soundEn": "zhuh swee pahr-TEE",
+            "soundRu": "жё сюи пар-ти́",
+            "ipa": "/ʒə sɥi paʁ.ti/",
+            "en": "I left",
+            "ru": "я уехал / уехала",
+            "say": "je suis parti"
+          },
+          "2sg": {
+            "text": "tu es parti(e)",
+            "soundEn": "tü eh pahr-TEE",
+            "soundRu": "тю э пар-ти́",
+            "ipa": "/ty ɛ paʁ.ti/",
+            "en": "you left",
+            "ru": "ты уехал / уехала",
+            "say": "tu es parti"
+          },
+          "3sg": {
+            "text": "il est parti / elle est partie",
+            "soundEn": "ee-leh pahr-TEE / eh-leh pahr-TEE",
+            "soundRu": "и-лэ пар-ти́ / э-лэ пар-ти́",
+            "ipa": "/i.lɛ paʁ.ti ‖ ɛ.lɛ paʁ.ti/",
+            "en": "he/she left",
+            "ru": "он уехал / она уехала",
+            "say": "il est parti, elle est partie"
+          },
+          "1pl": {
+            "text": "nous sommes parti(e)s",
+            "soundEn": "noo som pahr-TEE",
+            "soundRu": "ну сом пар-ти́",
+            "ipa": "/nu sɔm paʁ.ti/",
+            "en": "we left",
+            "ru": "мы уехали",
+            "say": "nous sommes partis"
+          },
+          "2pl": {
+            "text": "vous êtes parti(e)(s)",
+            "soundEn": "voo-zet pahr-TEE",
+            "soundRu": "ву-зэт пар-ти́",
+            "ipa": "/vu.zɛt paʁ.ti/",
+            "en": "you (all) left",
+            "ru": "вы уехали",
+            "say": "vous êtes partis"
+          },
+          "3pl": {
+            "text": "ils sont partis / elles sont parties",
+            "soundEn": "eel sohⁿ pahr-TEE / el sohⁿ pahr-TEE",
+            "soundRu": "иль соⁿ пар-ти́ / эль соⁿ пар-ти́",
+            "ipa": "/il sɔ̃ paʁ.ti ‖ ɛl sɔ̃ paʁ.ti/",
+            "en": "they left",
+            "ru": "они уехали",
+            "say": "ils sont partis, elles sont parties"
+          }
+        },
+        "note": "С {{être|этр|быть}}, и причастие согласуется: {{partie|пар-ти́|женщина}}, {{partis|пар-ти́|мн. ч.}} — на слух то же самое."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je partirai",
+            "soundEn": "zhuh pahr-tee-RAY",
+            "soundRu": "жё пар-ти-рэ́",
+            "ipa": "/ʒə paʁ.ti.ʁe/",
+            "en": "I will leave",
+            "ru": "я уеду"
+          },
+          "2sg": {
+            "text": "tu partiras",
+            "soundEn": "tü pahr-tee-RAH",
+            "soundRu": "тю пар-ти-ра́",
+            "ipa": "/ty paʁ.ti.ʁa/",
+            "en": "you will leave",
+            "ru": "ты уедешь"
+          },
+          "3sg": {
+            "text": "il partira / elle partira",
+            "soundEn": "eel pahr-tee-RAH / el pahr-tee-RAH",
+            "soundRu": "иль пар-ти-ра́ / эль пар-ти-ра́",
+            "ipa": "/il paʁ.ti.ʁa ‖ ɛl paʁ.ti.ʁa/",
+            "en": "he/she will leave",
+            "ru": "он/она уедет",
+            "say": "il partira, elle partira"
+          },
+          "1pl": {
+            "text": "nous partirons",
+            "soundEn": "noo pahr-tee-ROHⁿ",
+            "soundRu": "ну пар-ти-ро́ⁿ",
+            "ipa": "/nu paʁ.ti.ʁɔ̃/",
+            "en": "we will leave",
+            "ru": "мы уедем"
+          },
+          "2pl": {
+            "text": "vous partirez",
+            "soundEn": "voo pahr-tee-RAY",
+            "soundRu": "ву пар-ти-рэ́",
+            "ipa": "/vu paʁ.ti.ʁe/",
+            "en": "you (all) will leave",
+            "ru": "вы уедете"
+          },
+          "3pl": {
+            "text": "ils partiront / elles partiront",
+            "soundEn": "eel pahr-tee-ROHⁿ / el pahr-tee-ROHⁿ",
+            "soundRu": "иль пар-ти-ро́ⁿ / эль пар-ти-ро́ⁿ",
+            "ipa": "/il paʁ.ti.ʁɔ̃ ‖ ɛl paʁ.ti.ʁɔ̃/",
+            "en": "they will leave",
+            "ru": "они уедут",
+            "say": "ils partiront, elles partiront"
+          }
+        },
+        "note": "В разговоре чаще {{aller|а-лэ́|идти}} + глагол: {{je vais partir|жё вэ пар-ти́р|я уеду}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-depart.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
+  },
+  {
+    "id": "v-must",
+    "type": "verb",
+    "text": "je dois",
+    "noun": {
+      "text": "devoir",
+      "soundRu": "дё-вуа́р",
+      "soundEn": "duh-VWAHR",
+      "en": "must, to have to; to owe",
+      "ru": "быть должным"
+    },
+    "verbTag": "irregular",
+    "en": "I must, I have to",
+    "ru": "Я должен / должна",
+    "ipa": "/ʒə dwa/",
+    "soundEn": "zhuh DWAH",
+    "soundRu": "жё дуа́",
+    "context": "{{Je dois y aller|жё дуа-зи-я-лэ́|мне пора идти}}. Ещё «быть должным» (деньги): {{Je vous dois combien ?|жё ву дуа коⁿ-бьэ́ⁿ|сколько я вам должен?}}",
+    "tenses": {
+      "present": {
+        "forms": {
+          "1sg": {
+            "text": "je dois",
+            "soundEn": "zhuh DWAH",
+            "soundRu": "жё дуа́",
+            "ipa": "/ʒə dwa/",
+            "en": "I must",
+            "ru": "я должен / должна"
+          },
+          "2sg": {
+            "text": "tu dois",
+            "soundEn": "tü DWAH",
+            "soundRu": "тю дуа́",
+            "ipa": "/ty dwa/",
+            "en": "you must",
+            "ru": "ты должен / должна"
+          },
+          "3sg": {
+            "text": "il doit / elle doit",
+            "soundEn": "eel DWAH / el DWAH",
+            "soundRu": "иль дуа́ / эль дуа́",
+            "ipa": "/il dwa ‖ ɛl dwa/",
+            "en": "he/she must",
+            "ru": "он должен / она должна",
+            "say": "il doit, elle doit"
+          },
+          "1pl": {
+            "text": "nous devons",
+            "soundEn": "noo duh-VOHⁿ",
+            "soundRu": "ну дё-во́ⁿ",
+            "ipa": "/nu də.vɔ̃/",
+            "en": "we must",
+            "ru": "мы должны"
+          },
+          "2pl": {
+            "text": "vous devez",
+            "soundEn": "voo duh-VAY",
+            "soundRu": "ву дё-вэ́",
+            "ipa": "/vu də.ve/",
+            "en": "you (all) must",
+            "ru": "вы должны"
+          },
+          "3pl": {
+            "text": "ils doivent / elles doivent",
+            "soundEn": "eel DWAHV / el DWAHV",
+            "soundRu": "иль дуа́в / эль дуа́в",
+            "ipa": "/il dwav ‖ ɛl dwav/",
+            "en": "they must",
+            "ru": "они должны",
+            "say": "ils doivent, elles doivent"
+          }
+        }
+      },
+      "past": {
+        "forms": {
+          "1sg": {
+            "text": "j'ai dû",
+            "soundEn": "zhay DÜ",
+            "soundRu": "жэ дю́",
+            "ipa": "/ʒe dy/",
+            "en": "I had to",
+            "ru": "я должен был / должна была"
+          },
+          "2sg": {
+            "text": "tu as dû",
+            "soundEn": "tü ah DÜ",
+            "soundRu": "тю а дю́",
+            "ipa": "/ty a dy/",
+            "en": "you had to",
+            "ru": "ты должен был / должна была"
+          },
+          "3sg": {
+            "text": "il a dû / elle a dû",
+            "soundEn": "ee-lah DÜ / eh-lah DÜ",
+            "soundRu": "и-ла дю́ / э-ла дю́",
+            "ipa": "/i.la dy ‖ ɛ.la dy/",
+            "en": "he/she had to",
+            "ru": "он должен был / она должна была",
+            "say": "il a dû, elle a dû"
+          },
+          "1pl": {
+            "text": "nous avons dû",
+            "soundEn": "noo-zah-vohⁿ DÜ",
+            "soundRu": "ну-за-воⁿ дю́",
+            "ipa": "/nu.za.vɔ̃ dy/",
+            "en": "we had to",
+            "ru": "мы должны были"
+          },
+          "2pl": {
+            "text": "vous avez dû",
+            "soundEn": "voo-zah-vay DÜ",
+            "soundRu": "ву-за-вэ дю́",
+            "ipa": "/vu.za.ve dy/",
+            "en": "you (all) had to",
+            "ru": "вы должны были"
+          },
+          "3pl": {
+            "text": "ils ont dû / elles ont dû",
+            "soundEn": "eel-zohⁿ DÜ / el-zohⁿ DÜ",
+            "soundRu": "иль-зоⁿ дю́ / эль-зоⁿ дю́",
+            "ipa": "/il.zɔ̃ dy ‖ ɛl.zɔ̃ dy/",
+            "en": "they had to",
+            "ru": "они должны были",
+            "say": "ils ont dû, elles ont dû"
+          }
+        },
+        "note": "{{avoir|а-вуа́р|иметь}} + причастие {{dû|дю|должен был}}."
+      },
+      "future": {
+        "forms": {
+          "1sg": {
+            "text": "je devrai",
+            "soundEn": "zhuh duh-VRAY",
+            "soundRu": "жё дё-врэ́",
+            "ipa": "/ʒə də.vʁe/",
+            "en": "I will have to",
+            "ru": "я должен буду / должна буду"
+          },
+          "2sg": {
+            "text": "tu devras",
+            "soundEn": "tü duh-VRAH",
+            "soundRu": "тю дё-вра́",
+            "ipa": "/ty də.vʁa/",
+            "en": "you will have to",
+            "ru": "ты должен будешь / должна будешь"
+          },
+          "3sg": {
+            "text": "il devra / elle devra",
+            "soundEn": "eel duh-VRAH / el duh-VRAH",
+            "soundRu": "иль дё-вра́ / эль дё-вра́",
+            "ipa": "/il də.vʁa ‖ ɛl də.vʁa/",
+            "en": "he/she will have to",
+            "ru": "он должен будет / она должна будет",
+            "say": "il devra, elle devra"
+          },
+          "1pl": {
+            "text": "nous devrons",
+            "soundEn": "noo duh-VROHⁿ",
+            "soundRu": "ну дё-вро́ⁿ",
+            "ipa": "/nu də.vʁɔ̃/",
+            "en": "we will have to",
+            "ru": "мы должны будем"
+          },
+          "2pl": {
+            "text": "vous devrez",
+            "soundEn": "voo duh-VRAY",
+            "soundRu": "ву дё-врэ́",
+            "ipa": "/vu də.vʁe/",
+            "en": "you (all) will have to",
+            "ru": "вы должны будете"
+          },
+          "3pl": {
+            "text": "ils devront / elles devront",
+            "soundEn": "eel duh-VROHⁿ / el duh-VROHⁿ",
+            "soundRu": "иль дё-вро́ⁿ / эль дё-вро́ⁿ",
+            "ipa": "/il də.vʁɔ̃ ‖ ɛl də.vʁɔ̃/",
+            "en": "they will have to",
+            "ru": "они должны будут",
+            "say": "ils devront, elles devront"
+          }
+        },
+        "note": "Чаще просто настоящее время: {{Je dois partir demain|жё дуа пар-тир дё-мэ́ⁿ|мне завтра нужно уехать}}."
+      }
+    },
+    "categories": [
+      "verbs"
+    ],
+    "audio": "audio/fr/words/v-must.mp3",
+    "verified": false,
+    "doubt": "Формы в таблицах 📖 составлены без носителя языка — проверить. Связки в формах ({{nous avons|ну-за-во́ⁿ|мы имеем}}, {{il est allé|и-лэ-та-лэ́|он пошёл}}) даны как в аккуратной речи; в разговоре после вспомогательного глагола связку часто не делают."
   }
 ]
