@@ -2237,5 +2237,209 @@
     },
     "audio": "audio/fr/words/cle.mp3",
     "verified": false
+  },
+  {
+    "id": "on-peut",
+    "concept": "may-i",
+    "text": "on peut ?",
+    "en": "May I? Can we? (Is it allowed?)",
+    "ru": "Можно?",
+    "ipa": "/ɔ̃ pø/",
+    "soundEn": "ohⁿ PUH",
+    "soundRu": "оⁿ пё́",
+    "context": "Самый частый способ спросить разрешение: {{On peut entrer ?|оⁿ пё аⁿ-трэ́|можно войти?}}, {{On peut s'asseoir ici ?|оⁿ пё са-суар и-си́|можно здесь сесть?}}. {{on|оⁿ|мы, люди}} здесь значит «люди вообще».",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 27
+    },
+    "audio": "audio/fr/words/on-peut.mp3",
+    "verified": false
+  },
+  {
+    "id": "aidez-moi",
+    "concept": "help-me",
+    "text": "aidez-moi",
+    "en": "Help me (polite)",
+    "ru": "Помогите мне",
+    "ipa": "/ɛ.de.mwa/",
+    "soundEn": "eh-day-MWAH",
+    "soundRu": "э-дэ-муа́",
+    "context": "Вежливая просьба: {{Vous pouvez m'aider ?|ву пу-вэ мэ-дэ́|вы можете мне помочь?}}. На «ты» — {{aide-moi|эд-муа́|помоги мне}}. В опасности кричат {{Au secours !|о-ску́р|на помощь!}}",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 28
+    },
+    "audio": "audio/fr/words/aidez-moi.mp3",
+    "verified": false
+  },
+  {
+    "id": "donnez-moi",
+    "concept": "give-me",
+    "text": "donnez-moi…",
+    "en": "Give me… (polite)",
+    "ru": "Дайте мне…",
+    "ipa": "/dɔ.ne.mwa/",
+    "soundEn": "doh-nay-MWAH",
+    "soundRu": "до-нэ-муа́",
+    "context": "Привычнее и мягче для французов: {{Je vais prendre…|жё вэ пра́ⁿдр|я возьму…}} или {{Vous me donnez… ?|ву мё до-нэ́|дадите мне…?}}. Например: {{Je vais prendre une baguette, s'il vous plaît|жё вэ праⁿ-дрюн ба-гэ́т, силь ву плэ́|мне багет, пожалуйста}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 29
+    },
+    "audio": "audio/fr/words/donnez-moi.mp3",
+    "verified": false
+  },
+  {
+    "id": "attendez",
+    "concept": "wait",
+    "text": "attendez",
+    "en": "Wait (polite)",
+    "ru": "Подождите",
+    "ipa": "/a.tɑ̃.de/",
+    "soundEn": "ah-tahⁿ-DAY",
+    "soundRu": "а-таⁿ-дэ́",
+    "context": "{{Attendez, s'il vous plaît|а-таⁿ-дэ́, силь ву плэ́|подождите, пожалуйста}}. На «ты» — {{attends|а-та́ⁿ|подожди}}. Короче и мягче: {{Un instant|эⁿ-нэⁿс-та́ⁿ|минутку}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 30
+    },
+    "audio": "audio/fr/words/attendez.mp3",
+    "verified": false
+  },
+  {
+    "id": "euro",
+    "concept": "euro",
+    "text": "l'euro",
+    "gender": "m",
+    "en": "Euro",
+    "ru": "Евро",
+    "ipa": "/lø.ʁo/",
+    "soundEn": "luh-ROH",
+    "soundRu": "лё-ро́",
+    "context": "Со связкой: {{un euro|эⁿ-нё-ро́|один евро}}, {{deux euros|дё-зё-ро́|два евро}}. Центы — {{centimes|саⁿ-ти́м|сантимы}}; 2,50 € читают {{deux euros cinquante|дё-зё-ро сэⁿ-ка́ⁿт|два евро пятьдесят}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 31
+    },
+    "audio": "audio/fr/words/euro.mp3",
+    "verified": false
+  },
+  {
+    "id": "prix",
+    "concept": "price",
+    "text": "le prix",
+    "gender": "m",
+    "en": "Price",
+    "ru": "Цена",
+    "ipa": "/lə pʁi/",
+    "soundEn": "luh PREE",
+    "soundRu": "лё при́",
+    "context": "Буква {{x|икс}} на конце не читается. {{Quel est le prix ?|кэ-лэ лё при́|какая цена?}} На ценниках: {{prix au kilo|при о ки-ло́|цена за килограмм}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 32
+    },
+    "audio": "audio/fr/words/prix.mp3",
+    "verified": false
+  },
+  {
+    "id": "taxi",
+    "concept": "taxi",
+    "text": "le taxi",
+    "gender": "m",
+    "en": "Taxi",
+    "ru": "Такси",
+    "ipa": "/lə tak.si/",
+    "soundEn": "luh tahk-SEE",
+    "soundRu": "лё так-си́",
+    "context": "Ударение на последний слог: «так-си́». Стоянка такси — {{station de taxis|ста-сьоⁿ дё так-си́|стоянка такси}}. В Париже свободная машина — с зелёным огоньком на крыше.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 33
+    },
+    "audio": "audio/fr/words/taxi.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-faim",
+    "concept": "im-hungry",
+    "text": "j'ai faim",
+    "en": "I'm hungry",
+    "ru": "Я голоден / голодна",
+    "ipa": "/ʒe fɛ̃/",
+    "soundEn": "zhay FAⁿ",
+    "soundRu": "жэ фэ́ⁿ",
+    "context": "Буквально «у меня голод», одинаково для мужчины и женщины. {{J'ai très faim|жэ трэ фэ́ⁿ|я очень голоден}}. Похоже звучит {{la fin|ла фэ́ⁿ|конец}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 34
+    },
+    "audio": "audio/fr/words/jai-faim.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-soif",
+    "concept": "im-thirsty",
+    "text": "j'ai soif",
+    "en": "I'm thirsty",
+    "ru": "Я хочу пить",
+    "ipa": "/ʒe swaf/",
+    "soundEn": "zhay SWAHF",
+    "soundRu": "жэ суа́ф",
+    "context": "Буквально «у меня жажда». {{J'ai très soif|жэ трэ суа́ф|очень хочу пить}}.",
+    "categories": [
+      "food-basics"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 35
+    },
+    "audio": "audio/fr/words/jai-soif.mp3",
+    "verified": false
+  },
+  {
+    "id": "nourriture",
+    "concept": "food",
+    "text": "la nourriture",
+    "gender": "f",
+    "en": "Food",
+    "ru": "Еда",
+    "ipa": "/la nu.ʁi.tyʁ/",
+    "soundEn": "lah noo-ree-TÜR",
+    "soundRu": "ла ну-ри-тю́р",
+    "context": "В разговоре чаще говорят глаголом {{manger|маⁿ-жэ́|есть}}: {{On va manger ?|оⁿ ва маⁿ-жэ́|пойдём поедим?}}, {{Il y a à manger ?|иль-я а маⁿ-жэ́|есть что поесть?}}",
+    "categories": [
+      "food-basics"
+    ],
+    "learnFirst": {
+      "deck": "needs",
+      "order": 36
+    },
+    "audio": "audio/fr/words/nourriture.mp3",
+    "verified": false
   }
 ]

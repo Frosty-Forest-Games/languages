@@ -91,11 +91,16 @@
     "categories": [
       "time-words"
     ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 31
+    },
     "audio": "audio/fr/words/maintenant.mp3",
     "verified": false
   },
   {
     "id": "tout-de-suite",
+    "concept": "right-now",
     "text": "tout de suite",
     "en": "Right away",
     "ru": "Сейчас же, сразу",
@@ -121,6 +126,10 @@
     "categories": [
       "time-words"
     ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 32
+    },
     "audio": "audio/fr/words/plus-tard.mp3",
     "verified": false
   },
@@ -183,6 +192,10 @@
     "categories": [
       "time-words"
     ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 30
+    },
     "audio": "audio/fr/words/encore.mp3",
     "verified": false
   },

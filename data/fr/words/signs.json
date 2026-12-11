@@ -546,5 +546,192 @@
     },
     "audio": "audio/fr/words/en-panne.mp3",
     "verified": false
+  },
+  {
+    "id": "entree-interdite",
+    "concept": "no-entry",
+    "text": "entrée interdite",
+    "en": "No entry",
+    "ru": "Вход запрещён",
+    "ipa": "/ɑ̃.tʁe ɛ̃.tɛʁ.dit/",
+    "soundEn": "ahⁿ-tray aⁿ-tehr-DEET",
+    "soundRu": "аⁿ-трэ эⁿ-тэр-ди́т",
+    "context": "Также {{Défense d'entrer|дэ-фаⁿс даⁿ-трэ́|входить запрещено}}, {{Accès interdit|ак-сэ эⁿ-тэр-ди́|доступ запрещён}}. Для машин — {{sens interdit|саⁿс эⁿ-тэр-ди́|въезд запрещён}}.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 28
+    },
+    "audio": "audio/fr/words/entree-interdite.mp3",
+    "verified": false
+  },
+  {
+    "id": "interdit-de-fumer",
+    "concept": "no-smoking",
+    "text": "interdit de fumer",
+    "en": "No smoking",
+    "ru": "Курить запрещено",
+    "ipa": "/ɛ̃.tɛʁ.di də fy.me/",
+    "soundEn": "aⁿ-tehr-dee duh fü-MAY",
+    "soundRu": "эⁿ-тэр-ди дё фю-мэ́",
+    "context": "Ещё пишут {{Défense de fumer|дэ-фаⁿс дё фю-мэ́|курить запрещено}} или {{Espace non-fumeur|эс-пас ноⁿ-фю-мё́р|зона для некурящих}}. Во Франции нельзя курить в кафе и барах, на террасе — можно.",
+    "categories": [
+      "in-the-wild"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 29
+    },
+    "audio": "audio/fr/words/interdit-de-fumer.mp3",
+    "verified": false
+  },
+  {
+    "id": "hopital",
+    "concept": "hospital",
+    "text": "l'hôpital",
+    "gender": "m",
+    "en": "Hospital",
+    "ru": "Больница",
+    "ipa": "/lo.pi.tal/",
+    "soundEn": "loh-pee-TAHL",
+    "soundRu": "ло-пи-та́ль",
+    "context": "Буква {{h|аш}} не читается. Приёмный покой — {{les urgences|лэ-зюр-жа́ⁿс|скорая помощь, приёмное отделение}}: так написано на указателях.",
+    "categories": [
+      "health"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 30
+    },
+    "audio": "audio/fr/words/hopital.mp3",
+    "verified": false
+  },
+  {
+    "id": "metro",
+    "concept": "metro",
+    "text": "le métro",
+    "gender": "m",
+    "en": "Metro",
+    "ru": "Метро",
+    "ipa": "/lə me.tʁo/",
+    "soundEn": "luh may-TROH",
+    "soundRu": "лё мэ-тро́",
+    "context": "Знак — большая буква {{M|эм}}. В Париже есть ещё {{le RER|лё э-рё-э́р|скоростные электрички}}: они идут и под центром, и в пригороды.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 31
+    },
+    "audio": "audio/fr/words/metro.mp3",
+    "verified": false
+  },
+  {
+    "id": "station",
+    "concept": "station",
+    "text": "la station",
+    "gender": "f",
+    "en": "Station (metro)",
+    "ru": "Станция (метро)",
+    "ipa": "/la sta.sjɔ̃/",
+    "soundEn": "lah stah-SYOHⁿ",
+    "soundRu": "ла ста-сьо́ⁿ",
+    "context": "{{station de métro|ста-сьоⁿ дё мэ-тро́|станция метро}}. Вокзал поездов — {{la gare|ла га́р|вокзал}}, автобусная остановка — {{l'arrêt|ла-рэ́|остановка}}.",
+    "categories": [
+      "transport"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 32
+    },
+    "audio": "audio/fr/words/station.mp3",
+    "verified": false
+  },
+  {
+    "id": "pause-dejeuner",
+    "concept": "break",
+    "text": "la pause déjeuner",
+    "gender": "f",
+    "en": "Lunch break (closed)",
+    "ru": "Обеденный перерыв",
+    "ipa": "/la poz de.ʒœ.ne/",
+    "soundEn": "lah pohz day-zhuh-NAY",
+    "soundRu": "ла поз дэ-жё-нэ́",
+    "context": "Небольшие магазины и почта часто закрыты в обед, примерно с 12 до 14. На двери: {{Fermé de 12 h à 14 h|фэр-мэ дё ду-зёр а ка-тор-зё́р|закрыто с 12 до 14}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 33
+    },
+    "audio": "audio/fr/words/pause-dejeuner.mp3",
+    "verified": false
+  },
+  {
+    "id": "distributeur",
+    "concept": "atm",
+    "text": "le distributeur",
+    "gender": "m",
+    "en": "ATM, cash machine",
+    "ru": "Банкомат",
+    "ipa": "/lə dis.tʁi.by.tœʁ/",
+    "soundEn": "luh dees-tree-bü-TUHR",
+    "soundRu": "лё дис-три-бю-тё́р",
+    "context": "Полностью — {{distributeur de billets|дис-три-бю-тёр дё би-йэ́|банкомат}}; на вывесках — {{DAB|дэ-а-бэ́}}. Говорят и просто {{le distributeur|лё дис-три-бю-тё́р|банкомат}}.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 34
+    },
+    "audio": "audio/fr/words/distributeur.mp3",
+    "verified": false
+  },
+  {
+    "id": "bureau-de-change",
+    "concept": "currency-exchange",
+    "text": "le bureau de change",
+    "gender": "m",
+    "en": "Currency exchange",
+    "ru": "Обмен валюты",
+    "ipa": "/lə by.ʁo də ʃɑ̃ʒ/",
+    "soundEn": "luh bü-roh duh SHAHⁿZH",
+    "soundRu": "лё бю-ро дё ша́ⁿж",
+    "context": "На вывеске — {{Change|шаⁿж|обмен}}. Обменников во Франции мало, курс в них обычно хуже, чем снять евро в банкомате.",
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 35
+    },
+    "audio": "audio/fr/words/bureau-de-change.mp3",
+    "verified": false
+  },
+  {
+    "id": "police",
+    "concept": "police",
+    "text": "la police",
+    "gender": "f",
+    "en": "Police",
+    "ru": "Полиция",
+    "ipa": "/la pɔ.lis/",
+    "soundEn": "lah poh-LEES",
+    "soundRu": "ла по-ли́с",
+    "context": "Телефон — 17 (или 112). Участок — {{le commissariat|лё ко-ми-са-рья́|полицейский участок}}; в маленьких городах — {{la gendarmerie|ла жаⁿ-дар-мё-ри́|жандармерия}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "signs",
+      "order": 36
+    },
+    "audio": "audio/fr/words/police.mp3",
+    "verified": false
   }
 ]

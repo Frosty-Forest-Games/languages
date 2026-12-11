@@ -222,6 +222,7 @@
   },
   {
     "id": "pardon",
+    "concept": "forgive-me",
     "text": "pardon",
     "en": "Sorry / Excuse me / Pardon?",
     "ru": "Простите / Извините / Что, простите?",
@@ -503,6 +504,86 @@
       "order": 25
     },
     "audio": "audio/fr/words/vous.mp3",
+    "verified": false
+  },
+  {
+    "id": "merci-beaucoup",
+    "concept": "thank-you-very-much",
+    "text": "merci beaucoup",
+    "en": "Thank you very much",
+    "ru": "Большое спасибо",
+    "ipa": "/mɛʁ.si bo.ku/",
+    "soundEn": "mehr-see boh-KOO",
+    "soundRu": "мэр-си бо-ку́",
+    "context": "Ещё теплее: {{merci mille fois|мэр-си миль фуа́|тысячу раз спасибо}}. Ответ: {{de rien|дё рьэ́ⁿ|не за что}} или {{je vous en prie|жё ву-заⁿ при́|пожалуйста, не стоит}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 26
+    },
+    "audio": "audio/fr/words/merci-beaucoup.mp3",
+    "verified": false
+  },
+  {
+    "id": "ce-nest-pas-grave",
+    "concept": "no-problem",
+    "text": "ce n'est pas grave",
+    "en": "No problem, it's OK",
+    "ru": "Ничего страшного",
+    "ipa": "/sə nɛ pa ɡʁav/",
+    "soundEn": "suh neh pah GRAHV",
+    "soundRu": "сё нэ па гра́в",
+    "context": "Отвечают на извинение. В разговоре {{ne|нё|не}} пропадает: {{C'est pas grave|сэ па гра́в|ничего страшного}}. Ещё: {{Pas de problème|па дё про-блэ́м|без проблем}}, {{Pas de souci|па дё су-си́|не беспокойтесь}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 27
+    },
+    "audio": "audio/fr/words/ce-nest-pas-grave.mp3",
+    "verified": false
+  },
+  {
+    "id": "ouais",
+    "concept": "yeah",
+    "text": "ouais",
+    "en": "Yeah",
+    "ru": "Ага, да",
+    "ipa": "/wɛ/",
+    "soundEn": "weh",
+    "soundRu": "уэ",
+    "context": "Разговорное {{oui|уи|да}}: между своими, не в официальной обстановке. Часто {{Ouais, ouais|уэ уэ́|ага, ага}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 28
+    },
+    "audio": "audio/fr/words/ouais.mp3",
+    "verified": false
+  },
+  {
+    "id": "bien",
+    "concept": "fine",
+    "text": "bien",
+    "en": "Well, fine, good",
+    "ru": "Хорошо",
+    "ipa": "/bjɛ̃/",
+    "soundEn": "byaⁿ",
+    "soundRu": "бьэⁿ",
+    "context": "{{Ça va bien|са ва бьэ́ⁿ|всё хорошо}}, {{Très bien !|трэ бьэ́ⁿ|очень хорошо, отлично}}, {{Bien sûr|бьэⁿ сю́р|конечно}}. «Пока» по-дружески — {{salut|са-лю́|привет, пока}}.",
+    "categories": [
+      "politeness"
+    ],
+    "learnFirst": {
+      "deck": "politeness",
+      "order": 29
+    },
+    "audio": "audio/fr/words/bien.mp3",
     "verified": false
   }
 ]

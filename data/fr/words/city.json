@@ -1,0 +1,44 @@
+[
+  {
+    "id": "passage-pieton",
+    "concept": "pedestrian-crossing",
+    "text": "le passage piéton",
+    "gender": "m",
+    "en": "Pedestrian crossing",
+    "ru": "Пешеходный переход",
+    "ipa": "/lə pa.saʒ pje.tɔ̃/",
+    "soundEn": "luh pah-sahzh pyay-TOHⁿ",
+    "soundRu": "лё па-саж пьэ-то́ⁿ",
+    "context": "Переходите на зелёного человечка; на «зебре» машины обычно пропускают пешехода. Табличка: {{Piétons, traversez en deux temps|пьэ-то́ⁿ, тра-вэр-сэ аⁿ дё та́ⁿ|пешеходы, переходите в два приёма}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 20
+    },
+    "audio": "audio/fr/words/passage-pieton.mp3",
+    "verified": false
+  },
+  {
+    "id": "centre-ville",
+    "concept": "town-centre",
+    "text": "le centre-ville",
+    "gender": "m",
+    "en": "Town centre",
+    "ru": "Центр города",
+    "ipa": "/lə sɑ̃.tʁə.vil/",
+    "soundEn": "luh sahⁿ-truh-VEEL",
+    "soundRu": "лё саⁿ-трё-ви́ль",
+    "context": "На дорожных указателях: {{Centre-ville|саⁿ-трё-ви́ль|центр города}}. «Поехать в город» — {{aller en ville|а-лэ аⁿ ви́ль|поехать в центр}}.",
+    "categories": [
+      "city"
+    ],
+    "learnFirst": {
+      "deck": "directions",
+      "order": 21
+    },
+    "audio": "audio/fr/words/centre-ville.mp3",
+    "verified": false
+  }
+]

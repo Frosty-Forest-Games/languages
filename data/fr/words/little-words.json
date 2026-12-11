@@ -546,5 +546,25 @@
     },
     "audio": "audio/fr/words/voila.mp3",
     "verified": false
+  },
+  {
+    "id": "ce-cette",
+    "concept": "this",
+    "text": "ce / cette",
+    "en": "This (ce livre, cette rue)",
+    "ru": "Этот, эта",
+    "ipa": "/sə ‖ sɛt/",
+    "soundEn": "suh / set",
+    "soundRu": "сё / сэт",
+    "context": "{{ce livre|сё ли́вр|эта книга}} (м. р.), {{cette rue|сэт рю́|эта улица}} (ж. р.); в м. р. перед гласной — {{cet|сэт|этот}}: {{cet hôtel|сэ-то-тэ́ль|эта гостиница}}; во мн. ч. — {{ces|сэ|эти}}. Просто «это» — {{c'est|сэ|это (есть)}} или {{ça|са|это}}.",
+    "categories": [
+      "little-words"
+    ],
+    "learnFirst": {
+      "deck": "little-words",
+      "order": 29
+    },
+    "audio": "audio/fr/words/ce-cette.mp3",
+    "verified": false
   }
 ]

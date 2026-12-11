@@ -1689,5 +1689,341 @@
     },
     "audio": "audio/fr/phrases/quelle-heure-est-il.mp3",
     "verified": false
+  },
+  {
+    "id": "jai-compris",
+    "concept": "got-it-understood",
+    "text": "J'ai compris",
+    "en": "Got it, I understand",
+    "ru": "Понял(а)",
+    "ipa": "/ʒe kɔ̃.pʁi/",
+    "soundEn": "zhay kohⁿ-PREE",
+    "soundRu": "жэ коⁿ-при́",
+    "context": "Одинаково для мужчины и женщины.",
+    "breakdown": [
+      {
+        "text": "j'ai compris",
+        "soundRu": "жэ коⁿ-при́",
+        "en": "I (have) understood",
+        "ru": "я понял(а)"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Compris !",
+        "soundEn": "kohⁿ-PREE",
+        "soundRu": "коⁿ-при́",
+        "ipa": "/kɔ̃.pʁi/",
+        "note": "коротко, между своими",
+        "audio": "audio/fr/phrases/jai-compris.also-1.mp3"
+      },
+      {
+        "text": "C'est noté",
+        "soundEn": "seh noh-TAY",
+        "soundRu": "сэ но-тэ́",
+        "ipa": "/sɛ nɔ.te/",
+        "note": "«принято, записал(а)», когда вам что-то сообщили",
+        "audio": "audio/fr/phrases/jai-compris.also-2.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 43
+    },
+    "audio": "audio/fr/phrases/jai-compris.mp3",
+    "verified": false
+  },
+  {
+    "id": "de-leau-svp",
+    "concept": "water-please",
+    "text": "De l'eau, s'il vous plaît",
+    "en": "Water, please",
+    "ru": "Воды, пожалуйста",
+    "ipa": "/də lo sil vu plɛ/",
+    "soundEn": "duh LOH, seel voo PLEH",
+    "soundRu": "дё ло́, силь ву плэ́",
+    "context": "В кафе бесплатную воду из-под крана просят так: {{Une carafe d'eau, s'il vous plaît|юн ка-раф до́, силь ву плэ́|графин воды, пожалуйста}}.",
+    "breakdown": [
+      {
+        "text": "de l'eau",
+        "soundRu": "дё ло́",
+        "en": "(some) water",
+        "ru": "воды"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "restaurant"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 44
+    },
+    "audio": "audio/fr/phrases/de-leau-svp.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-ne-veux-pas-ca",
+    "concept": "i-dont-want-this",
+    "text": "Je ne veux pas ça",
+    "en": "I don't want this",
+    "ru": "Я не хочу это",
+    "ipa": "/ʒə nə vø pa sa/",
+    "soundEn": "zhuh nuh vuh pah SAH",
+    "soundRu": "жё нё вё па са́",
+    "context": "Звучит резковато; мягче — {{Non merci|ноⁿ мэр-си́|нет, спасибо}}. В разговоре {{ne|нё|не}} пропадает: {{Je veux pas ça|жё вё па са́|не хочу это}}.",
+    "breakdown": [
+      {
+        "text": "je ne veux pas",
+        "soundRu": "жё нё вё па́",
+        "en": "I don't want",
+        "ru": "я не хочу"
+      },
+      {
+        "text": "ça",
+        "soundRu": "са",
+        "en": "this, that",
+        "ru": "это"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Non merci, ça ira",
+        "soundEn": "nohⁿ mehr-SEE, sah ee-RAH",
+        "soundRu": "ноⁿ мэр-си́, са и-ра́",
+        "ipa": "/nɔ̃ mɛʁ.si sa i.ʁa/",
+        "note": "вежливее: «нет, спасибо, не надо»",
+        "audio": "audio/fr/phrases/je-ne-veux-pas-ca.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "shopping"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 45
+    },
+    "audio": "audio/fr/phrases/je-ne-veux-pas-ca.mp3",
+    "verified": false
+  },
+  {
+    "id": "jai-besoin-daide",
+    "concept": "i-need-help",
+    "text": "J'ai besoin d'aide",
+    "en": "I need help",
+    "ru": "Мне нужна помощь",
+    "ipa": "/ʒe bə.zwɛ̃ dɛd/",
+    "soundEn": "zhay buh-zwaⁿ DED",
+    "soundRu": "жэ бё-зуэⁿ дэ́д",
+    "breakdown": [
+      {
+        "text": "j'ai besoin",
+        "soundRu": "жэ бё-зуэ́ⁿ",
+        "en": "I need",
+        "ru": "мне нужно"
+      },
+      {
+        "text": "d'aide",
+        "soundRu": "дэд",
+        "en": "(of) help",
+        "ru": "помощь"
+      }
+    ],
+    "categories": [
+      "emergencies"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 46
+    },
+    "audio": "audio/fr/phrases/jai-besoin-daide.mp3",
+    "verified": false
+  },
+  {
+    "id": "oui-svp",
+    "concept": "yes-please",
+    "text": "Oui, s'il vous plaît",
+    "en": "Yes, please",
+    "ru": "Да, пожалуйста",
+    "ipa": "/wi sil vu plɛ/",
+    "soundEn": "wee, seel voo PLEH",
+    "soundRu": "уи, силь ву плэ́",
+    "context": "Осторожно: если в ответ на предложение сказать просто {{Merci|мэр-си́|спасибо}} (особенно с жестом рукой), это часто значит «нет, спасибо».",
+    "breakdown": [
+      {
+        "text": "oui",
+        "soundRu": "уи",
+        "en": "yes",
+        "ru": "да"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Oui, merci",
+        "soundEn": "wee, mehr-SEE",
+        "soundRu": "уи, мэр-си́",
+        "ipa": "/wi mɛʁ.si/",
+        "note": "тоже «да, спасибо», когда вам что-то предлагают",
+        "audio": "audio/fr/phrases/oui-svp.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 47
+    },
+    "audio": "audio/fr/phrases/oui-svp.mp3",
+    "verified": false
+  },
+  {
+    "id": "je-ne-parle-pas-bien-francais",
+    "concept": "i-dont-speak-the-language-well",
+    "text": "Je ne parle pas bien français",
+    "en": "I don't speak French well",
+    "ru": "Я плохо говорю по-французски",
+    "ipa": "/ʒə nə paʁl pa bjɛ̃ fʁɑ̃.sɛ/",
+    "soundEn": "zhuh nuh pahrl pah byaⁿ frahⁿ-SEH",
+    "soundRu": "жё нё парль па бьэⁿ фраⁿ-сэ́",
+    "breakdown": [
+      {
+        "text": "je ne parle pas",
+        "soundRu": "жё нё парль па́",
+        "en": "I don't speak",
+        "ru": "я не говорю"
+      },
+      {
+        "text": "bien",
+        "soundRu": "бьэⁿ",
+        "en": "well",
+        "ru": "хорошо"
+      },
+      {
+        "text": "français",
+        "soundRu": "фраⁿ-сэ́",
+        "en": "French",
+        "ru": "по-французски"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 48
+    },
+    "audio": "audio/fr/phrases/je-ne-parle-pas-bien-francais.mp3",
+    "verified": false
+  },
+  {
+    "id": "comment-on-dit-ca-en-francais",
+    "concept": "how-do-you-say-this-in-the-language",
+    "text": "Comment on dit ça en français ?",
+    "en": "How do you say this in French?",
+    "ru": "Как это сказать по-французски?",
+    "ipa": "/kɔ.mɑ̃.tɔ̃ di sa ɑ̃ fʁɑ̃.sɛ/",
+    "soundEn": "koh-mahⁿ-tohⁿ dee sah ahⁿ frahⁿ-SEH",
+    "soundRu": "ко-маⁿ-тоⁿ ди са аⁿ фраⁿ-сэ́",
+    "context": "Связка: {{comment on|ко-маⁿ-то́ⁿ|как (говорят)}} звучит «ко-маⁿ-тоⁿ».",
+    "breakdown": [
+      {
+        "text": "comment",
+        "soundRu": "ко-ма́ⁿ",
+        "en": "how",
+        "ru": "как"
+      },
+      {
+        "text": "on dit",
+        "soundRu": "оⁿ ди́",
+        "en": "one says",
+        "ru": "говорят"
+      },
+      {
+        "text": "ça",
+        "soundRu": "са",
+        "en": "this",
+        "ru": "это"
+      },
+      {
+        "text": "en français",
+        "soundRu": "аⁿ фраⁿ-сэ́",
+        "en": "in French",
+        "ru": "по-французски"
+      }
+    ],
+    "alsoSaid": [
+      {
+        "text": "Comment dit-on ça en français ?",
+        "soundEn": "koh-mahⁿ dee-tohⁿ sah ahⁿ frahⁿ-SEH",
+        "soundRu": "ко-маⁿ ди-тоⁿ са аⁿ фраⁿ-сэ́",
+        "ipa": "/kɔ.mɑ̃ di.tɔ̃ sa ɑ̃ fʁɑ̃.sɛ/",
+        "note": "более книжный порядок слов",
+        "audio": "audio/fr/phrases/comment-on-dit-ca-en-francais.also-1.mp3"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 49
+    },
+    "audio": "audio/fr/phrases/comment-on-dit-ca-en-francais.mp3",
+    "verified": false
+  },
+  {
+    "id": "vous-pouvez-me-lecrire",
+    "concept": "write-it-down-for-me-please",
+    "text": "Vous pouvez me l'écrire, s'il vous plaît ?",
+    "en": "Write it down for me, please",
+    "ru": "Напишите мне, пожалуйста",
+    "ipa": "/vu pu.ve mə le.kʁiʁ sil vu plɛ/",
+    "soundEn": "voo poo-vay muh lay-KREER, seel voo PLEH",
+    "soundRu": "ву пу-вэ мё лэ-кри́р, силь ву плэ́",
+    "context": "Удобно для адресов, цен и имён.",
+    "breakdown": [
+      {
+        "text": "vous pouvez",
+        "soundRu": "ву пу-вэ́",
+        "en": "you can",
+        "ru": "вы можете"
+      },
+      {
+        "text": "me l'écrire",
+        "soundRu": "мё лэ-кри́р",
+        "en": "write it for me",
+        "ru": "написать мне это"
+      },
+      {
+        "text": "s'il vous plaît",
+        "soundRu": "силь ву плэ́",
+        "en": "please",
+        "ru": "пожалуйста"
+      }
+    ],
+    "categories": [
+      "everyday"
+    ],
+    "learnFirst": {
+      "deck": "essentials",
+      "order": 50
+    },
+    "audio": "audio/fr/phrases/vous-pouvez-me-lecrire.mp3",
+    "verified": false
   }
 ]
