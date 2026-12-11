@@ -1,0 +1,152 @@
+[
+  {
+    "id": "karetka",
+    "concept": "ambulance",
+    "text": "karetka",
+    "gender": "f",
+    "en": "Ambulance",
+    "ru": "Скорая помощь (машина)",
+    "ipa": "/kaˈrɛtka/",
+    "soundEn": "kah-RET-kah",
+    "soundRu": "ка-рэ́т-ка",
+    "context": "Единый номер экстренных служб — 112. Скорая служба — {{pogotowie|по-го-то́-вье|скорая помощь}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/karetka.mp3",
+    "verified": false
+  },
+  {
+    "id": "pozar",
+    "concept": "fire",
+    "text": "pożar",
+    "gender": "m",
+    "en": "Fire (a blaze)",
+    "ru": "Пожар",
+    "ipa": "/ˈpɔʐar/",
+    "soundEn": "POH-zhahr",
+    "soundRu": "по́-жар",
+    "context": "{{Pożar!|по́-жар|пожар!}} Огонь — {{ogień|о́-гьень|огонь}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/pozar.mp3",
+    "verified": false
+  },
+  {
+    "id": "straz-pozarna",
+    "concept": "fire-brigade",
+    "text": "straż pożarna",
+    "gender": "f",
+    "en": "Fire brigade",
+    "ru": "Пожарная служба",
+    "ipa": "/straʂ pɔˈʐarna/",
+    "soundEn": "strahsh poh-ZHAHR-nah",
+    "soundRu": "страш по-жа́р-на",
+    "context": "Пожарный — {{strażak|стра́-жак|пожарный}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/straz-pozarna.mp3",
+    "verified": false
+  },
+  {
+    "id": "wypadek",
+    "concept": "accident",
+    "text": "wypadek",
+    "gender": "m",
+    "en": "Accident",
+    "ru": "Авария, несчастный случай",
+    "ipa": "/vɨˈpadɛk/",
+    "soundEn": "vih-PAH-dek",
+    "soundRu": "вы-па́-дэк",
+    "context": "{{wypadek samochodowy|вы-па́-дэк са-мо-хо-до́-вы|автоавария}}. Ловушка: русское «выпадать» тут ни при чём.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/wypadek.mp3",
+    "verified": false
+  },
+  {
+    "id": "niebezpieczenstwo",
+    "concept": "danger",
+    "text": "niebezpieczeństwo",
+    "gender": "n",
+    "en": "Danger",
+    "ru": "Опасность",
+    "ipa": "/ɲɛbɛspjɛˈt͡ʂɛɲstfɔ/",
+    "soundEn": "nyeh-bes-pyeh-CHEN-stfoh",
+    "soundRu": "нье-бэс-пье-чэ́нь-стфо",
+    "context": "{{niebezpieczny|нье-бэс-пье́ч-ны|опасный}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/niebezpieczenstwo.mp3",
+    "verified": false
+  },
+  {
+    "id": "ostroznie",
+    "concept": "careful",
+    "text": "ostrożnie!",
+    "en": "Careful!",
+    "ru": "Осторожно!",
+    "ipa": "/ɔsˈtrɔʐɲɛ/",
+    "soundEn": "ohs-TROHZH-nyeh",
+    "soundRu": "ос-тро́ж-нье",
+    "context": "На табличках также {{Uwaga!|у-ва́-га|внимание!}}",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/ostroznie.mp3",
+    "verified": false
+  },
+  {
+    "id": "zlodziej",
+    "concept": "thief",
+    "text": "złodziej",
+    "gender": "m",
+    "en": "Thief",
+    "ru": "Вор",
+    "ipa": "/ˈzwɔd͡ʑɛj/",
+    "soundEn": "ZWOH-jey",
+    "soundRu": "зу̯о́-джей",
+    "context": "Похоже на русское «злодей», но значит просто «вор». {{Łapać złodzieja!|у̯а́-пачь зу̯о-дже́-я|держи вора!}}",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/zlodziej.mp3",
+    "verified": false
+  },
+  {
+    "id": "skradziony",
+    "concept": "stolen",
+    "text": "skradziony",
+    "en": "Stolen",
+    "ru": "Украденный",
+    "ipa": "/skraˈd͡ʑɔnɨ/",
+    "soundEn": "skrah-JOH-nih",
+    "soundRu": "скра-джо́-ны",
+    "context": "{{Ukradli mi telefon|у-кра́-дли ми тэ-ле́-фон|у меня украли телефон}}.",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/skradziony.mp3",
+    "verified": false
+  },
+  {
+    "id": "zgubiony",
+    "concept": "lost",
+    "text": "zgubiony",
+    "en": "Lost",
+    "ru": "Потерянный",
+    "ipa": "/zɡuˈbjɔnɨ/",
+    "soundEn": "zgoo-BYOH-nih",
+    "soundRu": "згу-бьо́-ны",
+    "context": "{{Zgubiłem portfel|згу-би́-у̯эм по́р-тфэл|я потерял кошелёк}} (женщина: {{Zgubiłam|згу-би́-у̯ам|я потеряла}}).",
+    "categories": [
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/zgubiony.mp3",
+    "verified": false
+  }
+]

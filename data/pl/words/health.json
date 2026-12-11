@@ -1,0 +1,337 @@
+[
+  {
+    "id": "bol",
+    "concept": "pain",
+    "text": "ból",
+    "gender": "m",
+    "en": "Pain",
+    "ru": "Боль",
+    "ipa": "/bul/",
+    "soundEn": "bool",
+    "soundRu": "бул",
+    "context": "Мужской род! {{Boli mnie…|бо́-ли мнье|у меня болит…}}: {{Boli mnie głowa|бо́-ли мнье гу̯о́-ва|у меня болит голова}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/bol.mp3",
+    "verified": false
+  },
+  {
+    "id": "bol-glowy",
+    "concept": "headache",
+    "text": "ból głowy",
+    "gender": "m",
+    "en": "Headache",
+    "ru": "Головная боль",
+    "ipa": "/bul ˈɡwɔvɨ/",
+    "soundEn": "bool GWOH-vih",
+    "soundRu": "бул гу̯о́-вы",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/bol-glowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "bol-brzucha",
+    "concept": "stomach-ache",
+    "text": "ból brzucha",
+    "gender": "m",
+    "en": "Stomach ache",
+    "ru": "Боль в животе",
+    "ipa": "/bul ˈbʐuxa/",
+    "soundEn": "bool BZHOO-khah",
+    "soundRu": "бул бжу́-ха",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/bol-brzucha.mp3",
+    "verified": false
+  },
+  {
+    "id": "bol-gardla",
+    "concept": "sore-throat",
+    "text": "ból gardła",
+    "gender": "m",
+    "en": "Sore throat",
+    "ru": "Боль в горле",
+    "ipa": "/bul ˈɡardwa/",
+    "soundEn": "bool GAHR-dwah",
+    "soundRu": "бул га́р-ду̯а",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/bol-gardla.mp3",
+    "verified": false
+  },
+  {
+    "id": "goraczka",
+    "concept": "fever",
+    "text": "gorączka",
+    "gender": "f",
+    "en": "Fever",
+    "ru": "Жар, высокая температура",
+    "ipa": "/ɡɔˈrɔnt͡ʂka/",
+    "soundEn": "goh-ROHNCH-kah",
+    "soundRu": "го-ро́нч-ка",
+    "context": "{{Mam gorączkę|мам го-ро́н-чкэ|у меня жар}}. Также {{Mam temperaturę|мам тэм-пэ-ра-ту́-рэ|у меня температура}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/goraczka.mp3",
+    "verified": false
+  },
+  {
+    "id": "przeziebienie",
+    "concept": "a-cold",
+    "text": "przeziębienie",
+    "gender": "n",
+    "en": "A cold",
+    "ru": "Простуда",
+    "ipa": "/pʂɛʑɛmˈbjɛɲɛ/",
+    "soundEn": "psheh-zhem-BYEH-nyeh",
+    "soundRu": "пшэ-зьем-бье́-нье",
+    "context": "{{Jestem przeziębiony|е́с-тэм пшэ-зьем-бьо́-ны|я простыл}} (женщина: {{przeziębiona|пшэ-зьем-бьо́-на|простыла}}).",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/przeziebienie.mp3",
+    "verified": false
+  },
+  {
+    "id": "kaszel",
+    "concept": "cough",
+    "text": "kaszel",
+    "gender": "m",
+    "en": "Cough",
+    "ru": "Кашель",
+    "ipa": "/ˈkaʂɛl/",
+    "soundEn": "KAH-shel",
+    "soundRu": "ка́-шэл",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/kaszel.mp3",
+    "verified": false
+  },
+  {
+    "id": "alergia",
+    "concept": "allergy",
+    "text": "alergia",
+    "gender": "f",
+    "en": "Allergy",
+    "ru": "Аллергия",
+    "ipa": "/aˈlɛrɡja/",
+    "soundEn": "ah-LER-gyah",
+    "soundRu": "а-ле́р-гья",
+    "context": "Также {{uczulenie|у-чу-ле́-нье|аллергия}}: {{Mam uczulenie na orzechy|мам у-чу-ле́-нье на о-жэ́-хы|у меня аллергия на орехи}}.",
+    "categories": [
+      "health",
+      "international"
+    ],
+    "audio": "audio/pl/words/alergia.mp3",
+    "verified": false
+  },
+  {
+    "id": "lek",
+    "concept": "medicine",
+    "text": "lek",
+    "gender": "m",
+    "en": "Medicine",
+    "ru": "Лекарство",
+    "ipa": "/lɛk/",
+    "soundEn": "lek",
+    "soundRu": "лек",
+    "context": "Также {{lekarstwo|ле-ка́р-стфо|лекарство}}. Ловушка: врач — {{lekarz|ле́-каш|врач}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/lek.mp3",
+    "verified": false
+  },
+  {
+    "id": "tabletka",
+    "concept": "tablet",
+    "text": "tabletka",
+    "gender": "f",
+    "en": "Tablet, pill",
+    "ru": "Таблетка",
+    "ipa": "/taˈblɛtka/",
+    "soundEn": "tah-BLET-kah",
+    "soundRu": "та-бле́т-ка",
+    "context": "{{dwa razy dziennie|два ра́-зы дже́н-нье|два раза в день}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/tabletka.mp3",
+    "verified": false
+  },
+  {
+    "id": "recepta",
+    "concept": "prescription",
+    "text": "recepta",
+    "gender": "f",
+    "en": "Prescription",
+    "ru": "Рецепт",
+    "ipa": "/rɛˈt͡sɛpta/",
+    "soundEn": "reh-TSEP-tah",
+    "soundRu": "рэ-цэ́п-та",
+    "context": "{{na receptę|на рэ-цэ́п-тэ|по рецепту}}, {{bez recepty|бэс рэ-цэ́п-ты|без рецепта}}. Рецепт сейчас электронный — код приходит в телефон.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/recepta.mp3",
+    "verified": false
+  },
+  {
+    "id": "lek-przeciwbolowy",
+    "concept": "painkiller",
+    "text": "lek przeciwbólowy",
+    "gender": "m",
+    "en": "Painkiller",
+    "ru": "Обезболивающее",
+    "ipa": "/lɛk pʂɛt͡ɕivbuˈlɔvɨ/",
+    "soundEn": "lek psheh-cheev-boo-LOH-vih",
+    "soundRu": "лек пшэ-чив-бу-ло́-вы",
+    "context": "{{przeciw|пшэ́-чиф|против}} + {{ból|бул|боль}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/lek-przeciwbolowy.mp3",
+    "verified": false
+  },
+  {
+    "id": "antybiotyk",
+    "concept": "antibiotic",
+    "text": "antybiotyk",
+    "gender": "m",
+    "en": "Antibiotic",
+    "ru": "Антибиотик",
+    "ipa": "/antɨˈbjɔtɨk/",
+    "soundEn": "ahn-tih-BYOH-tik",
+    "soundRu": "ан-ты-бьо́-тык",
+    "context": "Только по рецепту.",
+    "categories": [
+      "health",
+      "international"
+    ],
+    "audio": "audio/pl/words/antybiotyk.mp3",
+    "verified": false
+  },
+  {
+    "id": "bandaz",
+    "concept": "bandage",
+    "text": "bandaż",
+    "gender": "m",
+    "en": "Bandage",
+    "ru": "Бинт",
+    "ipa": "/ˈbandaʂ/",
+    "soundEn": "BAHN-dahsh",
+    "soundRu": "ба́н-даш",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/bandaz.mp3",
+    "verified": false
+  },
+  {
+    "id": "plaster",
+    "concept": "plaster",
+    "text": "plaster",
+    "gender": "m",
+    "en": "Plaster (sticking plaster)",
+    "ru": "Пластырь",
+    "ipa": "/ˈplastɛr/",
+    "soundEn": "PLAHS-ter",
+    "soundRu": "пла́с-тэр",
+    "context": "Также «ломтик»: {{plaster sera|пла́с-тэр сэ́-ра|ломтик сыра}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/plaster.mp3",
+    "verified": false
+  },
+  {
+    "id": "ubezpieczenie",
+    "concept": "insurance",
+    "text": "ubezpieczenie",
+    "gender": "n",
+    "en": "Insurance",
+    "ru": "Страховка",
+    "ipa": "/ubɛspjɛˈt͡ʂɛɲɛ/",
+    "soundEn": "oo-bes-pyeh-CHEH-nyeh",
+    "soundRu": "у-бэс-пье-чэ́-нье",
+    "context": "{{Mam ubezpieczenie|мам у-бэс-пье-чэ́-нье|у меня есть страховка}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/ubezpieczenie.mp3",
+    "verified": false
+  },
+  {
+    "id": "wizyta",
+    "concept": "appointment",
+    "text": "wizyta",
+    "gender": "f",
+    "en": "Appointment (at a doctor)",
+    "ru": "Приём (у врача)",
+    "ipa": "/viˈzɨta/",
+    "soundEn": "vee-ZIH-tah",
+    "soundRu": "ви-зы́-та",
+    "context": "{{umówić się na wizytę|у-му́-вичь сье на ви-зы́-тэ|записаться на приём}}. Также «визит».",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/wizyta.mp3",
+    "verified": false
+  },
+  {
+    "id": "przychodnia",
+    "text": "przychodnia",
+    "gender": "f",
+    "en": "Clinic (GP surgery)",
+    "ru": "Поликлиника",
+    "ipa": "/pʂɨˈxɔdɲa/",
+    "soundEn": "pshih-KHOHD-nyah",
+    "soundRu": "пшы-хо́д-ня",
+    "context": "Обычный врач — {{lekarz rodzinny|ле́-каш ро-джи́н-ны|семейный врач}}.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/przychodnia.mp3",
+    "verified": false
+  },
+  {
+    "id": "sor",
+    "text": "SOR",
+    "gender": "m",
+    "en": "Hospital emergency department",
+    "ru": "Приёмный покой (неотложка в больнице)",
+    "ipa": "/sɔr/",
+    "soundEn": "sohr",
+    "soundRu": "сор",
+    "context": "Сокращение {{Szpitalny Oddział Ratunkowy|шпи-та́л-ны о́д-джау̯ ра-тун-ко́-вы|больничное отделение неотложной помощи}}. Указатель в больнице.",
+    "categories": [
+      "health",
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/sor.mp3",
+    "verified": false
+  },
+  {
+    "id": "apteka-dyzurna",
+    "text": "apteka dyżurna",
+    "gender": "f",
+    "en": "Duty pharmacy (open at night)",
+    "ru": "Дежурная аптека",
+    "ipa": "/apˈtɛka dɨˈʐurna/",
+    "soundEn": "ahp-TEH-kah dih-ZHOOR-nah",
+    "soundRu": "ап-тэ́-ка ды-жу́р-на",
+    "context": "Ночью и в праздники открыта одна аптека в районе; список висит на дверях других аптек.",
+    "categories": [
+      "health"
+    ],
+    "audio": "audio/pl/words/apteka-dyzurna.mp3",
+    "verified": false
+  }
+]

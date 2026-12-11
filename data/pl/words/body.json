@@ -1,0 +1,457 @@
+[
+  {
+    "id": "cialo",
+    "concept": "body",
+    "text": "ciało",
+    "gender": "n",
+    "en": "Body",
+    "ru": "Тело",
+    "ipa": "/ˈt͡ɕawɔ/",
+    "soundEn": "CHAH-woh",
+    "soundRu": "ча́-у̯о",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/cialo.mp3",
+    "verified": false
+  },
+  {
+    "id": "glowa",
+    "concept": "head",
+    "text": "głowa",
+    "gender": "f",
+    "en": "Head",
+    "ru": "Голова",
+    "ipa": "/ˈɡwɔva/",
+    "soundEn": "GWOH-vah",
+    "soundRu": "гу̯о́-ва",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/glowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "twarz",
+    "concept": "face",
+    "text": "twarz",
+    "gender": "f",
+    "en": "Face",
+    "ru": "Лицо",
+    "ipa": "/tfaʂ/",
+    "soundEn": "tfahsh",
+    "soundRu": "тфаш",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/twarz.mp3",
+    "verified": false
+  },
+  {
+    "id": "oko",
+    "concept": "eye",
+    "text": "oko",
+    "gender": "n",
+    "en": "Eye",
+    "ru": "Глаз",
+    "ipa": "/ˈɔkɔ/",
+    "soundEn": "OH-koh",
+    "soundRu": "о́-ко",
+    "context": "Множественное — {{oczy|о́-чы|глаза}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/oko.mp3",
+    "verified": false
+  },
+  {
+    "id": "ucho",
+    "concept": "ear",
+    "text": "ucho",
+    "gender": "n",
+    "en": "Ear",
+    "ru": "Ухо",
+    "ipa": "/ˈuxɔ/",
+    "soundEn": "OO-khoh",
+    "soundRu": "у́-хо",
+    "context": "Множественное — {{uszy|у́-шы|уши}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/ucho.mp3",
+    "verified": false
+  },
+  {
+    "id": "nos",
+    "concept": "nose",
+    "text": "nos",
+    "gender": "m",
+    "en": "Nose",
+    "ru": "Нос",
+    "ipa": "/nɔs/",
+    "soundEn": "nohs",
+    "soundRu": "нос",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/nos.mp3",
+    "verified": false
+  },
+  {
+    "id": "usta",
+    "concept": "mouth",
+    "text": "usta",
+    "en": "Mouth",
+    "ru": "Рот",
+    "ipa": "/ˈusta/",
+    "soundEn": "OOS-tah",
+    "soundRu": "у́с-та",
+    "context": "Только множественное число, как русское «уста».",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/usta.mp3",
+    "verified": false
+  },
+  {
+    "id": "warga",
+    "concept": "lip",
+    "text": "warga",
+    "gender": "f",
+    "en": "Lip",
+    "ru": "Губа",
+    "ipa": "/ˈvarɡa/",
+    "soundEn": "VAHR-gah",
+    "soundRu": "ва́р-га",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/warga.mp3",
+    "verified": false
+  },
+  {
+    "id": "zab",
+    "concept": "tooth",
+    "text": "ząb",
+    "gender": "m",
+    "en": "Tooth",
+    "ru": "Зуб",
+    "ipa": "/zɔmp/",
+    "soundEn": "zohmp",
+    "soundRu": "зомп",
+    "context": "Множественное — {{zęby|зэ́м-бы|зубы}}. {{Boli mnie ząb|бо́-ли мнье зомп|у меня болит зуб}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/zab.mp3",
+    "verified": false
+  },
+  {
+    "id": "jezyk",
+    "concept": "tongue",
+    "text": "język",
+    "gender": "m",
+    "en": "Tongue; language",
+    "ru": "Язык",
+    "ipa": "/ˈjɛ̃zɨk/",
+    "soundEn": "YEN-zik",
+    "soundRu": "е́н-зык",
+    "context": "Как и в русском — и орган, и язык: {{język polski|е́н-зык по́л-ски|польский язык}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/jezyk.mp3",
+    "verified": false
+  },
+  {
+    "id": "wlosy",
+    "concept": "hair",
+    "text": "włosy",
+    "en": "Hair",
+    "ru": "Волосы",
+    "ipa": "/ˈvwɔsɨ/",
+    "soundEn": "VWOH-sih",
+    "soundRu": "ву̯о́-сы",
+    "context": "Множественное число.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/wlosy.mp3",
+    "verified": false
+  },
+  {
+    "id": "brew",
+    "concept": "eyebrow",
+    "text": "brew",
+    "gender": "f",
+    "en": "Eyebrow",
+    "ru": "Бровь",
+    "ipa": "/brɛf/",
+    "soundEn": "bref",
+    "soundRu": "брэф",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/brew.mp3",
+    "verified": false
+  },
+  {
+    "id": "policzek",
+    "concept": "cheek",
+    "text": "policzek",
+    "gender": "m",
+    "en": "Cheek",
+    "ru": "Щека",
+    "ipa": "/pɔˈlit͡ʂɛk/",
+    "soundEn": "poh-LEE-chek",
+    "soundRu": "по-ли́-чэк",
+    "context": "Ещё значит «пощёчина».",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/policzek.mp3",
+    "verified": false
+  },
+  {
+    "id": "szyja",
+    "concept": "neck",
+    "text": "szyja",
+    "gender": "f",
+    "en": "Neck",
+    "ru": "Шея",
+    "ipa": "/ˈʂɨja/",
+    "soundEn": "SHIH-yah",
+    "soundRu": "шы́-я",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/szyja.mp3",
+    "verified": false
+  },
+  {
+    "id": "gardlo",
+    "concept": "throat",
+    "text": "gardło",
+    "gender": "n",
+    "en": "Throat",
+    "ru": "Горло",
+    "ipa": "/ˈɡardwɔ/",
+    "soundEn": "GAHR-dwoh",
+    "soundRu": "га́р-ду̯о",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/gardlo.mp3",
+    "verified": false
+  },
+  {
+    "id": "ramie",
+    "concept": "shoulder",
+    "text": "ramię",
+    "gender": "n",
+    "en": "Shoulder; arm",
+    "ru": "Плечо; рука",
+    "ipa": "/ˈramjɛ/",
+    "soundEn": "RAH-myeh",
+    "soundRu": "ра́-мье",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/ramie.mp3",
+    "verified": false
+  },
+  {
+    "id": "reka",
+    "concept": "hand",
+    "text": "ręka",
+    "gender": "f",
+    "en": "Hand; arm",
+    "ru": "Рука",
+    "ipa": "/ˈrɛŋka/",
+    "soundEn": "REN-kah",
+    "soundRu": "рэ́н-ка",
+    "context": "Множественное — {{ręce|рэ́н-цэ|руки}}.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/reka.mp3",
+    "verified": false
+  },
+  {
+    "id": "palec",
+    "concept": "finger",
+    "text": "palec",
+    "gender": "m",
+    "en": "Finger; toe",
+    "ru": "Палец",
+    "ipa": "/ˈpalɛt͡s/",
+    "soundEn": "PAH-lets",
+    "soundRu": "па́-лец",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/palec.mp3",
+    "verified": false
+  },
+  {
+    "id": "paznokiec",
+    "concept": "nail",
+    "text": "paznokieć",
+    "gender": "m",
+    "en": "Nail",
+    "ru": "Ноготь",
+    "ipa": "/pazˈnɔkjɛt͡ɕ/",
+    "soundEn": "pahz-NOH-kyech",
+    "soundRu": "паз-но́-кечь",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/paznokiec.mp3",
+    "verified": false
+  },
+  {
+    "id": "lokiec",
+    "concept": "elbow",
+    "text": "łokieć",
+    "gender": "m",
+    "en": "Elbow",
+    "ru": "Локоть",
+    "ipa": "/ˈwɔkjɛt͡ɕ/",
+    "soundEn": "WOH-kyech",
+    "soundRu": "у̯о́-кечь",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/lokiec.mp3",
+    "verified": false
+  },
+  {
+    "id": "klatka-piersiowa",
+    "concept": "chest",
+    "text": "klatka piersiowa",
+    "gender": "f",
+    "en": "Chest",
+    "ru": "Грудная клетка",
+    "ipa": "/ˈklatka pjɛrˈɕɔva/",
+    "soundEn": "KLAHT-kah pyer-SHOH-vah",
+    "soundRu": "кла́т-ка пьер-сьо́-ва",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/klatka-piersiowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "brzuch",
+    "concept": "belly",
+    "text": "brzuch",
+    "gender": "m",
+    "en": "Belly",
+    "ru": "Живот",
+    "ipa": "/bʐux/",
+    "soundEn": "bzhookh",
+    "soundRu": "бжух",
+    "context": "Похоже на русское «брюхо», но слово обычное, не грубое.",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/brzuch.mp3",
+    "verified": false
+  },
+  {
+    "id": "zoladek",
+    "concept": "stomach",
+    "text": "żołądek",
+    "gender": "m",
+    "en": "Stomach",
+    "ru": "Желудок",
+    "ipa": "/ʐɔˈwɔndɛk/",
+    "soundEn": "zhoh-WOHN-dek",
+    "soundRu": "жо-у̯о́н-дэк",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/zoladek.mp3",
+    "verified": false
+  },
+  {
+    "id": "noga",
+    "concept": "leg",
+    "text": "noga",
+    "gender": "f",
+    "en": "Leg; foot",
+    "ru": "Нога",
+    "ipa": "/ˈnɔɡa/",
+    "soundEn": "NOH-gah",
+    "soundRu": "но́-га",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/noga.mp3",
+    "verified": false
+  },
+  {
+    "id": "kolano",
+    "concept": "knee",
+    "text": "kolano",
+    "gender": "n",
+    "en": "Knee",
+    "ru": "Колено",
+    "ipa": "/kɔˈlanɔ/",
+    "soundEn": "koh-LAH-noh",
+    "soundRu": "ко-ла́-но",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/kolano.mp3",
+    "verified": false
+  },
+  {
+    "id": "skora",
+    "concept": "skin",
+    "text": "skóra",
+    "gender": "f",
+    "en": "Skin; leather",
+    "ru": "Кожа",
+    "ipa": "/ˈskura/",
+    "soundEn": "SKOO-rah",
+    "soundRu": "ску́-ра",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/skora.mp3",
+    "verified": false
+  },
+  {
+    "id": "krew",
+    "concept": "blood",
+    "text": "krew",
+    "gender": "f",
+    "en": "Blood",
+    "ru": "Кровь",
+    "ipa": "/krɛf/",
+    "soundEn": "kref",
+    "soundRu": "крэф",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/krew.mp3",
+    "verified": false
+  },
+  {
+    "id": "kosc",
+    "concept": "bone",
+    "text": "kość",
+    "gender": "f",
+    "en": "Bone",
+    "ru": "Кость",
+    "ipa": "/kɔɕt͡ɕ/",
+    "soundEn": "kohshch",
+    "soundRu": "косьчь",
+    "categories": [
+      "body"
+    ],
+    "audio": "audio/pl/words/kosc.mp3",
+    "verified": false
+  }
+]
