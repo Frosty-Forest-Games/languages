@@ -207,8 +207,7 @@ The shared verb system is described in the plan, §16. Georgian specifics:
 ### Categories: card counts (`TASK-georgian-expansion.md` §4)
 Counted the way the app counts (a card in two sub-decks counts once). "Start" is the state before
 Session 2; "Session" is the session of the task file that fills the category. New categories still
-to come: 🔤 International words, 🪧 Read it in the wild, 🛒 Supermarket and labels (Session 4),
-💬 Small talk words (Session 5).
+to come: 💬 Small talk words (Session 5).
 
 | Section | Category | Start (before Session 2) | Now | Target | Session |
 |---|---|---|---|---|---|
@@ -218,34 +217,34 @@ to come: 🔤 International words, 🪧 Read it in the wild, 🛒 Supermarket an
 | Words | 🏃 Verbs | 33 | 33 | 60 (3 batches) | 1, 5, 8 |
 | Words | 🎨 Describing words | 0 | 50 | 50 | 2 |
 | Words | 🔤 Little words | 27 | 27 | — | — |
-| Words | 🍽 Food and drink | 68 | 68 | — | — |
-| Words | ☕ Restaurant and café | 1 | 5 | 40 (+ menu sub-deck) | 5 |
-| Words | 🛒 Shopping and money | 13 | 12 | 30 | 6 |
-| Words | 🚕 Transport | 5 | 5 | 35 | 6 |
-| Words | 🏙 City and directions | 22 | 22 | 30 | 6 |
+| Words | 🍽 Food and drink | 68 | 76 | — | — |
+| Words | ☕ Restaurant and café | 1 | 9 | 40 (+ menu sub-deck) | 5 |
+| Words | 🛒 Shopping and money | 13 | 24 | 30 | 6 |
+| Words | 🚕 Transport | 5 | 11 | 35 | 6 |
+| Words | 🏙 City and directions | 22 | 24 | 30 | 6 |
 | Words | 🏛 Places | 1 | 0 | 30 | 6 |
 | Words | 🏠 Home and household | 0 | 1 | 35 | 7 |
 | Words | 🫀 Body | 0 | 0 | 30 | 7 |
-| Words | 💊 Health and pharmacy | 3 | 3 | 30 | 6 |
-| Words | 👪 People and family | 2 | 2 | 30 | 6 |
+| Words | 💊 Health and pharmacy | 3 | 7 | 30 | 6 |
+| Words | 👪 People and family | 2 | 4 | 30 | 6 |
 | Words | 😊 Feelings and personality | 2 | 3 | 25 | 6 |
 | Words | 👕 Clothes | 0 | 0 | 25 | 7 |
 | Words | 🌈 Colors and shapes | 23 | 23 | — | — |
 | Words | 🌦 Weather and nature | 0 | 0 | 30 | 7 |
 | Words | 🐾 Animals | 0 | 0 | 25 | 7 |
-| Words | 💼 Work and study | 0 | 0 | 25 | 7 |
-| Words | 📱 Phone and tech | 0 | 0 | 25 | 7 |
+| Words | 💼 Work and study | 0 | 2 | 25 | 7 |
+| Words | 📱 Phone and tech | 0 | 2 | 25 | 7 |
 | Words | 🚨 Emergencies and safety | 4 | 4 | 20 | 6 |
-| Words | 🎭 Culture | 1 | 1 | 30 | 6 |
+| Words | 🎭 Culture | 1 | 10 | 30 | 6 |
 | Words | 🔗 Connecting words | 0 | 30 | 30 | 2 |
 | Words | 🏦 Bank and money | 0 | 31 | 30 | 3 |
 | Words | 🏛 Documents and Public Service Hall | 0 | 49 | 40 | 3 |
-| Words | 🔑 Home and bills | 0 | 40 | 40 | 3 |
+| Words | 🔑 Home and bills | 0 | 43 | 40 | 3 |
 | Phrases | 🔢 Numbers | 7 | 7 | — | — |
 | Phrases | 🕐 Time | 13 | 13 | — | — |
 | Phrases | 👋 Small talk | 7 | 10 | 10–15 phrases | 5 |
 | Phrases | ☕ Restaurant | 6 | 8 | 10–15 phrases | 5 |
-| Phrases | 🛒 Shopping | 5 | 9 | — | — |
+| Phrases | 🛒 Shopping | 5 | 10 | — | — |
 | Phrases | 🚕 Transport and taxi | 4 | 4 | — | — |
 | Phrases | 🏨 Hotel and renting | 0 | 11 | 10–15 phrases | 3 |
 | Phrases | 💊 Doctor and pharmacy | 1 | 1 | — | — |
@@ -255,6 +254,7 @@ to come: 🔤 International words, 🪧 Read it in the wild, 🛒 Supermarket an
 | Phrases | 💬 Everyday expressions and reactions | 15 | 25 | — | — |
 | Phrases | 🏦 Bank and money | 0 | 10 | 10–15 phrases | 3 |
 | Phrases | 🏛 Documents and offices | 0 | 11 | 10–15 phrases | 3 |
+| Phrases | 🛒 Supermarket | 0 | 14 | 10–15 phrases | 4 |
 
 ### Session 2 (Dec 2026): placements, 🎨 Describing words, 🔗 Connecting words
 - **Placements fixed:** Toilet ტუალეტი moved from Places to 🏠 Home (it stays in Learn First → Signs),
@@ -306,6 +306,35 @@ to come: 🔤 International words, 🪧 Read it in the wild, 🛒 Supermarket an
   10 bank (where's an ATM, open an account, change dollars, today's rate, the ATM kept my card…),
   11 documents (what documents are needed, I have an appointment, is it my turn, where do I sign, when
   will it be ready, does the translation need a notary, help me fill in the form…).
+
+### Session 4 (Dec 2026): 🔤 International words, 🪧 Read it in the wild, 🛒 Supermarket and labels
+- **🔤 International words (62):** after Connecting words. 36 new cards (`words/international.json`)
+  plus existing ones added: taxi, metro, ticket, bank, ATM, passport, internet, terminal, lift, lemon,
+  tomato, potato, centre, police, toilet, pharmacy, lemonade, and the shared supermarket words (kefir,
+  pasta, kilogram, gram, litre, special offer, natural, supermarket, bag/park). No new code: Learn
+  already shows the Georgian big, and Test shows only the Georgian until Reveal. Two "traps" are taught
+  on purpose: football is ფეხბურთი ("foot-ball", not футбол), and hotel ჰოტელი is the sign word while
+  people say სასტუმრო. "Minute" was left out: it is წუთი, not an international word.
+- **🪧 Read it in the wild (56):** after City. 36 new cards (`words/in-the-wild.json`): 9 Tbilisi metro
+  stations (ids `metro-…`) and "next station", street words (avenue, square, lane, dead end,
+  neighbourhood, district, building, block, bridge), shop fronts (bakery, tone, market, hairdresser,
+  beauty salon, repair, building materials, flowers, optician, dentist, laundry), and signs (parking,
+  private property, staff only, emergency exit, for sale, for rent). Added: street, entrance (of a
+  building), floor, apartment, pharmacy, currency exchange, open, closed, break, working hours,
+  checkout, toilet, attention. **Moved from City** (as promised in Session 2): Entrance, Exit, Push,
+  Pull, No entry, No smoking; they stay in Learn first → Signs. Reception was left out: unsure what
+  the signs say (რესეფშენი? მიმღები?), to ask a native speaker.
+- **🛒 Supermarket and labels (44):** after Food and drink. 23 new cards (`words/supermarket.json`):
+  kefir, sour cream, cottage cheese, flour, buckwheat, pasta, best before, produced on, ingredients,
+  weight, kilogram, gram, litre, fat content, special offer, natural, gluten-free, sugar-free, bag,
+  basket, trolley, loyalty card. Added: the food basics (milk, matsoni, cheese, butter, eggs, bread,
+  sugar, salt, oil, rice, meat, chicken, sausage, fish), price, discount, new, receipt, card, cash,
+  checkout. Doubts noted: the exact label wording for best before and gluten-free, and what the
+  checkout calls a loyalty card.
+- **🛒 Supermarket phrases (14, `phrases/supermarket-phrases.json`):** do you want a bag, I don't need
+  a bag, card or cash, by card please, do you have change, I don't need the receipt, where is the
+  milk, where is the checkout, loyalty card, a kilo of tomatoes, half a kilo of cheese, please weigh
+  it, is this fresh; plus the existing "I don't have change".
 
 ### 🎭 Culture category
 Supra, tamada, toasts (გაუმარჯოს!), holidays (Giorgoba, Easter, New Year), saints, churches,

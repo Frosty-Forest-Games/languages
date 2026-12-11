@@ -1,0 +1,579 @@
+[
+  {
+    "id": "kape",
+    "text": "კაფე",
+    "en": "Café",
+    "ru": "Кафе",
+    "ipa": "/kʼɑpʰɛ/",
+    "soundEn": "K'AH-peh",
+    "soundRu": "к'а́-пэ",
+    "categories": [
+      "international",
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/kape.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "restorani",
+    "text": "რესტორანი",
+    "en": "Restaurant",
+    "ru": "Ресторан",
+    "ipa": "/rɛstʼɔrɑni/",
+    "soundEn": "REHS-t'oh-rah-nee",
+    "soundRu": "рэ́с-т'о-ра-ни",
+    "categories": [
+      "international",
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/restorani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pitsa",
+    "text": "პიცა",
+    "en": "Pizza",
+    "ru": "Пицца",
+    "ipa": "/pʼit͡sʰɑ/",
+    "soundEn": "P'EE-tsah",
+    "soundRu": "п'и́-ца",
+    "context": "{{ც|ц}} читается как «ц»: {{პი-ცა|п'и-ца|пицца}}.",
+    "categories": [
+      "international",
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/pitsa.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "salati",
+    "text": "სალათი",
+    "en": "Salad",
+    "ru": "Салат",
+    "ipa": "/sɑlɑtʰi/",
+    "soundEn": "SAH-lah-tee",
+    "soundRu": "са́-ла-ти",
+    "categories": [
+      "international",
+      "restaurant"
+    ],
+    "audio": "audio/ka/words/salati.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "shokoladi",
+    "text": "შოკოლადი",
+    "en": "Chocolate",
+    "ru": "Шоколад",
+    "ipa": "/ʃɔkʼɔlɑdi/",
+    "soundEn": "SHOH-k'oh-lah-dee",
+    "soundRu": "шо́-к'о-ла-ди",
+    "categories": [
+      "international",
+      "food-basics"
+    ],
+    "audio": "audio/ka/words/shokoladi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "banani",
+    "text": "ბანანი",
+    "en": "Banana",
+    "ru": "Банан",
+    "ipa": "/bɑnɑni/",
+    "soundEn": "BAH-nah-nee",
+    "soundRu": "ба́-на-ни",
+    "categories": [
+      "international",
+      "food-fruit"
+    ],
+    "audio": "audio/ka/words/banani.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "teleponi",
+    "text": "ტელეფონი",
+    "en": "Telephone",
+    "ru": "Телефон",
+    "ipa": "/tʼɛlɛpʰɔni/",
+    "soundEn": "T'EH-leh-poh-nee",
+    "soundRu": "т'э́-лэ-по-ни",
+    "categories": [
+      "international",
+      "tech"
+    ],
+    "audio": "audio/ka/words/teleponi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kompiuteri",
+    "text": "კომპიუტერი",
+    "en": "Computer",
+    "ru": "Компьютер",
+    "ipa": "/kʼɔmpʼiutʼɛri/",
+    "soundEn": "K'OHM-p'ee-oo-t'eh-ree",
+    "soundRu": "к'о́м-п'и-у-т'э-ри",
+    "categories": [
+      "international",
+      "tech"
+    ],
+    "audio": "audio/ka/words/kompiuteri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "poto",
+    "text": "ფოტო",
+    "en": "Photo",
+    "ru": "Фото",
+    "ipa": "/pʰɔtʼɔ/",
+    "soundEn": "POH-t'oh",
+    "soundRu": "по́-т'о",
+    "context": "Полное слово — {{ფოტოსურათი|по́-т'о-су-ра-ти|фотография}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/ka/words/poto.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "avtobusi",
+    "text": "ავტობუსი",
+    "en": "Bus",
+    "ru": "Автобус",
+    "ipa": "/ɑvtʼɔbusi/",
+    "soundEn": "AHV-t'oh-boo-see",
+    "soundRu": "а́в-т'о-бу-си",
+    "categories": [
+      "international",
+      "transport"
+    ],
+    "audio": "audio/ka/words/avtobusi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "aeroporti",
+    "text": "აეროპორტი",
+    "en": "Airport",
+    "ru": "Аэропорт",
+    "ipa": "/ɑɛrɔpʼɔrtʼi/",
+    "soundEn": "AH-eh-roh-p'ohr-t'ee",
+    "soundRu": "а́-э-ро-п'ор-т'и",
+    "categories": [
+      "international",
+      "transport"
+    ],
+    "audio": "audio/ka/words/aeroporti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "marshrutka",
+    "text": "მარშრუტკა",
+    "en": "Minibus (marshrutka)",
+    "ru": "Маршрутка",
+    "ipa": "/mɑrʃrutʼkʼɑ/",
+    "soundEn": "MAHR-shroot'-k'ah",
+    "soundRu": "ма́р-шрут'-к'а",
+    "context": "Слово пришло из русского и так и пишется.",
+    "categories": [
+      "international",
+      "transport"
+    ],
+    "audio": "audio/ka/words/marshrutka.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "benzini",
+    "text": "ბენზინი",
+    "en": "Petrol",
+    "ru": "Бензин",
+    "ipa": "/bɛnzini/",
+    "soundEn": "BEHN-zee-nee",
+    "soundRu": "бэ́н-зи-ни",
+    "categories": [
+      "international",
+      "transport"
+    ],
+    "audio": "audio/ka/words/benzini.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "hoteli",
+    "text": "ჰოტელი",
+    "en": "Hotel",
+    "ru": "Отель",
+    "ipa": "/hɔtʼɛli/",
+    "soundEn": "HOH-t'eh-lee",
+    "soundRu": "һо́-т'э-ли",
+    "context": "Так пишут на вывесках. Обычное грузинское слово — {{სასტუმრო|са́с-т'ум-ро|гостиница}}. {{ჰ|һ}} — лёгкий выдох.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/ka/words/hoteli.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "opisi",
+    "text": "ოფისი",
+    "en": "Office",
+    "ru": "Офис",
+    "ipa": "/ɔpʰisi/",
+    "soundEn": "OH-pee-see",
+    "soundRu": "о́-пи-си",
+    "categories": [
+      "international",
+      "work"
+    ],
+    "audio": "audio/ka/words/opisi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "biznesi",
+    "text": "ბიზნესი",
+    "en": "Business",
+    "ru": "Бизнес",
+    "ipa": "/biznɛsi/",
+    "soundEn": "BEEZ-neh-see",
+    "soundRu": "би́з-нэ-си",
+    "categories": [
+      "international",
+      "work"
+    ],
+    "audio": "audio/ka/words/biznesi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "studenti",
+    "text": "სტუდენტი",
+    "en": "Student",
+    "ru": "Студент",
+    "ipa": "/stʼudɛntʼi/",
+    "soundEn": "ST'OO-dehn-t'ee",
+    "soundRu": "ст'у́-дэн-т'и",
+    "categories": [
+      "international",
+      "people"
+    ],
+    "audio": "audio/ka/words/studenti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "turisti",
+    "text": "ტურისტი",
+    "en": "Tourist",
+    "ru": "Турист",
+    "ipa": "/tʼuristʼi/",
+    "soundEn": "T'OO-rees-t'ee",
+    "soundRu": "т'у́-рис-т'и",
+    "categories": [
+      "international",
+      "people"
+    ],
+    "audio": "audio/ka/words/turisti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "doktori",
+    "text": "დოქტორი",
+    "en": "Doctor (title)",
+    "ru": "Доктор",
+    "ipa": "/dɔkʰtʼɔri/",
+    "soundEn": "DOHK-t'oh-ree",
+    "soundRu": "до́к-т'о-ри",
+    "context": "Так говорят про звание и пишут на табличках. «Врач» в обычной речи — {{ექიმი|э́-ки-ми|врач}}.",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/ka/words/doktori.mp3",
+    "verified": false,
+    "doubt": "Проверить, насколько {{დოქტორი|до́к-т'о-ри|доктор}} употребляется в значении «врач». Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "klinika",
+    "text": "კლინიკა",
+    "en": "Clinic",
+    "ru": "Клиника",
+    "ipa": "/kʼlinikʼɑ/",
+    "soundEn": "K'LEE-nee-k'ah",
+    "soundRu": "к'ли́-ни-к'а",
+    "categories": [
+      "international",
+      "health"
+    ],
+    "audio": "audio/ka/words/klinika.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "problema",
+    "text": "პრობლემა",
+    "en": "Problem",
+    "ru": "Проблема",
+    "ipa": "/pʼrɔblɛmɑ/",
+    "soundEn": "P'ROHB-leh-mah",
+    "soundRu": "п'ро́б-лэ-ма",
+    "context": "{{პრობლემა არ არის|п'ро́б-лэ-ма ар а́-рис|нет проблем}} — «без проблем».",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/ka/words/problema.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "idea",
+    "text": "იდეა",
+    "en": "Idea",
+    "ru": "Идея",
+    "ipa": "/idɛɑ/",
+    "soundEn": "EE-deh-ah",
+    "soundRu": "и́-дэ-а",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/ka/words/idea.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "inpormatsia",
+    "text": "ინფორმაცია",
+    "en": "Information",
+    "ru": "Информация",
+    "ipa": "/inpʰɔrmɑt͡sʰiɑ/",
+    "soundEn": "EEN-pohr-mah-tsee-ah",
+    "soundRu": "и́н-пор-ма-ци-а",
+    "context": "Надпись над справочной стойкой.",
+    "categories": [
+      "international",
+      "in-the-wild"
+    ],
+    "audio": "audio/ka/words/inpormatsia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "musika",
+    "text": "მუსიკა",
+    "en": "Music",
+    "ru": "Музыка",
+    "ipa": "/musikʼɑ/",
+    "soundEn": "MOO-see-k'ah",
+    "soundRu": "му́-си-к'а",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/ka/words/musika.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kontserti",
+    "text": "კონცერტი",
+    "en": "Concert",
+    "ru": "Концерт",
+    "ipa": "/kʼɔnt͡sʰɛrtʼi/",
+    "soundEn": "K'OHN-tsehr-t'ee",
+    "soundRu": "к'о́н-цэр-т'и",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/ka/words/kontserti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pestivali",
+    "text": "ფესტივალი",
+    "en": "Festival",
+    "ru": "Фестиваль",
+    "ipa": "/pʰɛstʼivɑli/",
+    "soundEn": "PEHS-t'ee-vah-lee",
+    "soundRu": "пэ́с-т'и-ва-ли",
+    "context": "{{ფ|п}} — «п» с выдохом: «пестивали».",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/ka/words/pestivali.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "teatri",
+    "text": "თეატრი",
+    "en": "Theatre",
+    "ru": "Театр",
+    "ipa": "/tʰɛɑtʼri/",
+    "soundEn": "TEH-aht'-ree",
+    "soundRu": "тэ́-ат'-ри",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/ka/words/teatri.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kino",
+    "text": "კინო",
+    "en": "Cinema",
+    "ru": "Кино",
+    "ipa": "/kʼinɔ/",
+    "soundEn": "K'EE-noh",
+    "soundRu": "к'и́-но",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/ka/words/kino.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pilmi",
+    "text": "ფილმი",
+    "en": "Film",
+    "ru": "Фильм",
+    "ipa": "/pʰilmi/",
+    "soundEn": "PEEL-mee",
+    "soundRu": "пи́л-ми",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/ka/words/pilmi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "muzeumi",
+    "text": "მუზეუმი",
+    "en": "Museum",
+    "ru": "Музей",
+    "ipa": "/muzɛumi/",
+    "soundEn": "MOO-zeh-oo-mee",
+    "soundRu": "му́-зэ-у-ми",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/ka/words/muzeumi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "universiteti",
+    "text": "უნივერსიტეტი",
+    "en": "University",
+    "ru": "Университет",
+    "ipa": "/univɛrsitʼɛtʼi/",
+    "soundEn": "OO-nee-vehr-see-t'eh-t'ee",
+    "soundRu": "у́-ни-вэр-си-т'э-т'и",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/ka/words/universiteti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "biblioteka",
+    "text": "ბიბლიოთეკა",
+    "en": "Library",
+    "ru": "Библиотека",
+    "ipa": "/bibliɔtʰɛkʼɑ/",
+    "soundEn": "BEEB-lee-oh-teh-k'ah",
+    "soundRu": "би́б-ли-о-тэ-к'а",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/ka/words/biblioteka.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ekskursia",
+    "text": "ექსკურსია",
+    "en": "Excursion, guided tour",
+    "ru": "Экскурсия",
+    "ipa": "/ɛkʰskʼursiɑ/",
+    "soundEn": "EHK-sk'oor-see-ah",
+    "soundRu": "э́к-ск'ур-си-а",
+    "categories": [
+      "international",
+      "culture"
+    ],
+    "audio": "audio/ka/words/ekskursia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sporti",
+    "text": "სპორტი",
+    "en": "Sport",
+    "ru": "Спорт",
+    "ipa": "/spʼɔrtʼi/",
+    "soundEn": "SP'OHR-t'ee",
+    "soundRu": "сп'о́р-т'и",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/ka/words/sporti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "pekhburti",
+    "text": "ფეხბურთი",
+    "en": "Football",
+    "ru": "Футбол",
+    "ipa": "/pʰɛχburtʰi/",
+    "soundEn": "PEHKH-boor-tee",
+    "soundRu": "пэ́х-бур-ти",
+    "context": "Ловушка: не «футбол», а своё слово — {{ფეხი|пэ́-хи|нога}} «нога» + {{ბურთი|бу́р-ти|мяч}} «мяч».",
+    "categories": [
+      "international"
+    ],
+    "audio": "audio/ka/words/pekhburti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "temperatura",
+    "text": "ტემპერატურა",
+    "en": "Temperature (fever)",
+    "ru": "Температура",
+    "ipa": "/tʼɛmpʼɛrɑtʼurɑ/",
+    "soundEn": "T'EHM-p'eh-rah-t'oo-rah",
+    "soundRu": "т'э́м-п'э-ра-т'у-ра",
+    "context": "Как и по-русски: и погода, и «у меня температура».",
+    "categories": [
+      "international",
+      "health"
+    ],
+    "audio": "audio/ka/words/temperatura.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

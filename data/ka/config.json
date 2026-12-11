@@ -26,6 +26,9 @@
           { "id": "verbs-how", "name": "How Georgian verbs work", "icon": "📘" }
         ] },
         { "id": "connecting", "name": "Connecting words", "icon": "🔗", "after": "little-words" },
+        { "id": "international", "name": "International words", "icon": "🔤", "after": "connecting" },
+        { "id": "supermarket", "name": "Supermarket and labels", "icon": "🛒", "after": "food" },
+        { "id": "in-the-wild", "name": "Read it in the wild", "icon": "🪧", "after": "city" },
         { "id": "bank", "name": "Bank and money", "icon": "🏦", "after": "shopping" },
         { "id": "documents", "name": "Documents and Public Service Hall", "icon": "🏛", "after": "places", "subdecks": [
           { "id": "documents-write", "name": "Write it in Georgian", "icon": "✍️" }
@@ -35,6 +38,7 @@
     { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
       "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] },
       "categories": [
+        { "id": "supermarket", "name": "Supermarket", "icon": "🛒", "after": "shopping" },
         { "id": "bank", "name": "Bank and money", "icon": "🏦", "after": "shopping" },
         { "id": "documents", "name": "Documents and offices", "icon": "🏛", "after": "hotel" }
       ] }

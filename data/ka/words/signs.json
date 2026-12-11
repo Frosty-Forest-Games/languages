@@ -10,7 +10,8 @@
     "context": "Надпись на дверях магазинов и учреждений. {{ღია|гхи́-а|открытый}}, а {{-ა|а}} на конце — «есть»: «открыто».",
     "categories": [
       "shopping",
-      "adjectives"
+      "adjectives",
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -30,7 +31,7 @@
     "soundRu": "шэ́-сас-влэ-ли",
     "context": "Надпись над входом. Сравните с {{გასასვლელი|га́-сас-влэ-ли|выход}}: отличается только начало слова.",
     "categories": [
-      "city"
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -50,7 +51,7 @@
     "soundRu": "га́-сас-влэ-ли",
     "context": "Надпись над выходом. Сравните с {{შესასვლელი|шэ́-сас-влэ-ли|вход}}.",
     "categories": [
-      "city"
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -71,7 +72,8 @@
     "context": "Надпись на двери. Противоположное — {{ღიაა|гхи́-а-а|открыто}}.",
     "categories": [
       "shopping",
-      "adjectives"
+      "adjectives",
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -92,7 +94,9 @@
     "context": "На табличках часто пишут просто {{en:WC}}.",
     "categories": [
       "home",
-      "home-bills"
+      "home-bills",
+      "international",
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -152,7 +156,7 @@
     "soundRu": "тквэ́н-к'эн",
     "context": "Надпись на двери. Буквально «к вам» — тяните дверь на себя. Пара: {{თქვენგან|тквэ́н-ган|от себя}}.",
     "categories": [
-      "city"
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -172,7 +176,7 @@
     "soundRu": "тквэ́н-ган",
     "context": "Надпись на двери. Буквально «от вас» — толкайте дверь от себя. Пара: {{თქვენკენ|тквэ́н-к'эн|к себе}}.",
     "categories": [
-      "city"
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -192,7 +196,7 @@
     "soundRu": "шэ́с-вла а́-к'рдза-лу-ли-а",
     "context": "{{შესვლა|шэ́с-вла|вход}} + {{აკრძალულია|а́-к'рдза-лу-ли-а|запрещено}}. Слово {{აკრძალულია|а́-к'рдза-лу-ли-а|запрещено}} встречается на многих запрещающих табличках.",
     "categories": [
-      "city"
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -211,7 +215,9 @@
     "soundEn": "SAH-lah-roh",
     "soundRu": "са́-ла-ро",
     "categories": [
-      "shopping"
+      "shopping",
+      "in-the-wild",
+      "supermarket"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -230,7 +236,9 @@
     "soundEn": "AHP-tee-ah-kee",
     "soundRu": "а́п-ти-а-ки",
     "categories": [
-      "health"
+      "health",
+      "international",
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -269,7 +277,8 @@
     "soundEn": "MEHT'-roh",
     "soundRu": "мэ́т'-ро",
     "categories": [
-      "transport"
+      "transport",
+      "international"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -348,7 +357,8 @@
     "soundRu": "па́с-да-к'лэ-ба",
     "context": "Буквально «снижение цены»: {{ფასი|па́-си|цена}} + {{დაკლება|да́-к'лэ-ба|снижение}}.",
     "categories": [
-      "shopping"
+      "shopping",
+      "supermarket"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -368,7 +378,8 @@
     "soundRu": "шэ́с-вэ-нэ-ба",
     "context": "Табличка на двери магазина или учреждения: закрыто на перерыв.",
     "categories": [
-      "shopping"
+      "shopping",
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -387,7 +398,8 @@
     "soundEn": "SAH-moo-shah-oh SAH-ah-teh-bee",
     "soundRu": "са́-му-ша-о са́-а-тэ-би",
     "categories": [
-      "shopping"
+      "shopping",
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -406,7 +418,8 @@
     "soundEn": "BAHN-k'oh-mah-t'ee",
     "soundRu": "ба́н-к'о-ма-т'и",
     "categories": [
-      "bank"
+      "bank",
+      "international"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -425,7 +438,8 @@
     "soundEn": "VAH-loo-t'ees GAHTS-vlah",
     "soundRu": "ва́-лу-т'ис га́ц-вла",
     "categories": [
-      "bank"
+      "bank",
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -444,7 +458,8 @@
     "soundEn": "P'OH-lee-tsee-ah",
     "soundRu": "п'о́-ли-ци-а",
     "categories": [
-      "emergencies"
+      "emergencies",
+      "international"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -464,7 +479,7 @@
     "soundRu": "мо́-ц'э-ва а́-к'рдза-лу-ли-а",
     "context": "{{მოწევა|мо́-ц'э-ва|курение}} + {{აკრძალულია|а́-к'рдза-лу-ли-а|запрещено}}.",
     "categories": [
-      "city"
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
@@ -484,7 +499,8 @@
     "soundRu": "къу́-рад-гхэ-ба",
     "context": "На предупреждающих табличках и в объявлениях.",
     "categories": [
-      "emergencies"
+      "emergencies",
+      "in-the-wild"
     ],
     "learnFirst": {
       "deck": "signs",
