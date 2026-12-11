@@ -1,0 +1,458 @@
+[
+  {
+    "id": "paszport",
+    "concept": "passport",
+    "text": "paszport",
+    "gender": "m",
+    "en": "Passport",
+    "ru": "Паспорт",
+    "ipa": "/ˈpaʂpɔrt/",
+    "soundEn": "PAHSH-pohrt",
+    "soundRu": "па́ш-порт",
+    "context": "{{numer paszportu|ну́-мэр паш-по́р-ту|номер паспорта}}.",
+    "categories": [
+      "documents",
+      "international"
+    ],
+    "audio": "audio/pl/words/paszport.mp3",
+    "verified": false
+  },
+  {
+    "id": "dowod-osobisty",
+    "concept": "id-card",
+    "text": "dowód osobisty",
+    "gender": "m",
+    "en": "ID card",
+    "ru": "Удостоверение личности",
+    "ipa": "/ˈdɔvut ɔsɔˈbistɨ/",
+    "soundEn": "DOH-voot oh-soh-BEES-tih",
+    "soundRu": "до́-вут о-со-би́с-ты",
+    "context": "Польский внутренний документ, в разговоре — {{dowód|до́-вут|удостоверение; доказательство}}. Иностранцу обычно нужен паспорт.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/dowod-osobisty.mp3",
+    "verified": false
+  },
+  {
+    "id": "dokument",
+    "concept": "document",
+    "text": "dokument",
+    "gender": "m",
+    "en": "Document",
+    "ru": "Документ",
+    "ipa": "/dɔˈkumɛnt/",
+    "soundEn": "doh-KOO-ment",
+    "soundRu": "до-ку́-мэнт",
+    "context": "{{Proszę dokumenty|про́-шэ до-ку-мэ́н-ты|ваши документы, пожалуйста}}.",
+    "categories": [
+      "documents",
+      "international"
+    ],
+    "audio": "audio/pl/words/dokument.mp3",
+    "verified": false
+  },
+  {
+    "id": "formularz",
+    "concept": "form",
+    "text": "formularz",
+    "gender": "m",
+    "en": "Form",
+    "ru": "Бланк, анкета",
+    "ipa": "/fɔrˈmulaʂ/",
+    "soundEn": "fohr-MOO-lahsh",
+    "soundRu": "фор-му́-лаш",
+    "context": "{{wypełnić formularz|вы-пэ́у̯-ничь фор-му́-лаш|заполнить бланк}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/formularz.mp3",
+    "verified": false
+  },
+  {
+    "id": "wniosek",
+    "concept": "application",
+    "text": "wniosek",
+    "gender": "m",
+    "en": "Application",
+    "ru": "Заявление",
+    "ipa": "/ˈvɲɔsɛk/",
+    "soundEn": "VNYOH-sek",
+    "soundRu": "внё́-сэк",
+    "context": "{{złożyć wniosek|зу̯о́-жычь внё́-сэк|подать заявление}}. Ещё значит «вывод».",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/wniosek.mp3",
+    "verified": false
+  },
+  {
+    "id": "podpis",
+    "concept": "signature",
+    "text": "podpis",
+    "gender": "m",
+    "en": "Signature",
+    "ru": "Подпись",
+    "ipa": "/ˈpɔtpis/",
+    "soundEn": "POHT-pees",
+    "soundRu": "по́т-пис",
+    "context": "{{Proszę tu podpisać|про́-шэ ту пот-пи́-сачь|подпишите здесь, пожалуйста}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/podpis.mp3",
+    "verified": false
+  },
+  {
+    "id": "kopia",
+    "concept": "copy",
+    "text": "kopia",
+    "gender": "f",
+    "en": "Copy",
+    "ru": "Копия",
+    "ipa": "/ˈkɔpja/",
+    "soundEn": "KOH-pyah",
+    "soundRu": "ко́-пья",
+    "context": "Ксерокопия в разговоре — {{ksero|ксэ́-ро|ксерокс, копия}}; так же называют копировальную точку.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/kopia.mp3",
+    "verified": false
+  },
+  {
+    "id": "oplata",
+    "concept": "fee",
+    "text": "opłata",
+    "gender": "f",
+    "en": "Fee",
+    "ru": "Плата, сбор",
+    "ipa": "/ɔˈpwata/",
+    "soundEn": "oh-PWAH-tah",
+    "soundRu": "о-пу̯а́-та",
+    "context": "{{opłata skarbowa|о-пу̯а́-та скар-бо́-ва|госпошлина}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/oplata.mp3",
+    "verified": false
+  },
+  {
+    "id": "termin",
+    "concept": "deadline",
+    "text": "termin",
+    "gender": "m",
+    "en": "Deadline; appointment",
+    "ru": "Срок; запись",
+    "ipa": "/ˈtɛrmin/",
+    "soundEn": "TER-meen",
+    "soundRu": "тэ́р-мин",
+    "context": "Два значения: {{termin ważności|тэ́р-мин важ-но́сь-чи|срок действия}} и «запись»: {{Mam termin na dziesiątą|мам тэ́р-мин на дже-сьо́н-тон|я записан на десять}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/termin.mp3",
+    "verified": false
+  },
+  {
+    "id": "kolejka",
+    "concept": "queue",
+    "text": "kolejka",
+    "gender": "f",
+    "en": "Queue",
+    "ru": "Очередь",
+    "ipa": "/kɔˈlɛjka/",
+    "soundEn": "koh-LEY-kah",
+    "soundRu": "ко-ле́й-ка",
+    "context": "{{Kto ostatni?|кто ос-та́т-ни|кто последний?}} В учреждениях берут талон — {{numerek|ну-мэ́-рэк|талон, номерок}}.",
+    "categories": [
+      "documents",
+      "bank"
+    ],
+    "audio": "audio/pl/words/kolejka.mp3",
+    "verified": false
+  },
+  {
+    "id": "numerek",
+    "text": "numerek",
+    "gender": "m",
+    "en": "Queue ticket",
+    "ru": "Талон (номерок)",
+    "ipa": "/nuˈmɛrɛk/",
+    "soundEn": "noo-MEH-rek",
+    "soundRu": "ну-мэ́-рэк",
+    "context": "Талон из автомата у входа; номер показывают на табло.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/numerek.mp3",
+    "verified": false
+  },
+  {
+    "id": "pieczatka",
+    "concept": "stamp",
+    "text": "pieczątka",
+    "gender": "f",
+    "en": "Stamp",
+    "ru": "Печать, штамп",
+    "ipa": "/pjɛˈt͡ʂɔntka/",
+    "soundEn": "pyeh-CHOHNT-kah",
+    "soundRu": "пье-чо́нт-ка",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/pieczatka.mp3",
+    "verified": false
+  },
+  {
+    "id": "zaswiadczenie",
+    "concept": "certificate",
+    "text": "zaświadczenie",
+    "gender": "n",
+    "en": "Certificate (official note)",
+    "ru": "Справка",
+    "ipa": "/zaɕfjatˈt͡ʂɛɲɛ/",
+    "soundEn": "zahsh-fyaht-CHEH-nyeh",
+    "soundRu": "зась-фьят-чэ́-нье",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/zaswiadczenie.mp3",
+    "verified": false
+  },
+  {
+    "id": "umowa",
+    "concept": "contract",
+    "text": "umowa",
+    "gender": "f",
+    "en": "Contract, agreement",
+    "ru": "Договор",
+    "ipa": "/uˈmɔva/",
+    "soundEn": "oo-MOH-vah",
+    "soundRu": "у-мо́-ва",
+    "context": "{{umowa najmu|у-мо́-ва на́й-му|договор найма}}.",
+    "categories": [
+      "documents",
+      "home-bills"
+    ],
+    "audio": "audio/pl/words/umowa.mp3",
+    "verified": false
+  },
+  {
+    "id": "adres",
+    "concept": "address",
+    "text": "adres",
+    "gender": "m",
+    "en": "Address",
+    "ru": "Адрес",
+    "ipa": "/ˈadrɛs/",
+    "soundEn": "AH-dres",
+    "soundRu": "а́-дрэс",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/adres.mp3",
+    "verified": false
+  },
+  {
+    "id": "imie",
+    "concept": "first-name",
+    "text": "imię",
+    "gender": "n",
+    "en": "First name",
+    "ru": "Имя",
+    "ipa": "/ˈimjɛ/",
+    "soundEn": "EE-myeh",
+    "soundRu": "и́-мье",
+    "context": "{{Mam na imię…|мам на и́-мье|меня зовут…}}",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/imie.mp3",
+    "verified": false
+  },
+  {
+    "id": "nazwisko",
+    "concept": "surname",
+    "text": "nazwisko",
+    "gender": "n",
+    "en": "Surname",
+    "ru": "Фамилия",
+    "ipa": "/nazˈviskɔ/",
+    "soundEn": "nahz-VEES-koh",
+    "soundRu": "наз-ви́с-ко",
+    "context": "Ложный друг: не «название», а «фамилия».",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/nazwisko.mp3",
+    "verified": false
+  },
+  {
+    "id": "data-urodzenia",
+    "concept": "date-of-birth",
+    "text": "data urodzenia",
+    "gender": "f",
+    "en": "Date of birth",
+    "ru": "Дата рождения",
+    "ipa": "/ˈdata urɔˈd͡zɛɲa/",
+    "soundEn": "DAH-tah oo-roh-DZEH-nyah",
+    "soundRu": "да́-та у-ро-дзэ́-ня",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/data-urodzenia.mp3",
+    "verified": false
+  },
+  {
+    "id": "miejsce-urodzenia",
+    "concept": "place-of-birth",
+    "text": "miejsce urodzenia",
+    "gender": "n",
+    "en": "Place of birth",
+    "ru": "Место рождения",
+    "ipa": "/ˈmjɛjst͡sɛ urɔˈd͡zɛɲa/",
+    "soundEn": "MYEY-stseh oo-roh-DZEH-nyah",
+    "soundRu": "мье́й-сцэ у-ро-дзэ́-ня",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/miejsce-urodzenia.mp3",
+    "verified": false
+  },
+  {
+    "id": "obywatelstwo",
+    "concept": "citizenship",
+    "text": "obywatelstwo",
+    "gender": "n",
+    "en": "Citizenship",
+    "ru": "Гражданство",
+    "ipa": "/ɔbɨvaˈtɛlstfɔ/",
+    "soundEn": "oh-bih-vah-TEL-stfoh",
+    "soundRu": "о-бы-ва-тэ́л-стфо",
+    "context": "В анкетах также {{narodowość|на-ро-до́-восьчь|национальность}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/obywatelstwo.mp3",
+    "verified": false
+  },
+  {
+    "id": "plec",
+    "concept": "sex",
+    "text": "płeć",
+    "gender": "f",
+    "en": "Sex (on forms)",
+    "ru": "Пол",
+    "ipa": "/pwɛt͡ɕ/",
+    "soundEn": "pwech",
+    "soundRu": "пу̯эчь",
+    "context": "{{mężczyzna|мэнш-чы́з-на|мужчина}} / {{kobieta|ко-бье́-та|женщина}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/plec.mp3",
+    "verified": false
+  },
+  {
+    "id": "niewazny",
+    "concept": "expired",
+    "text": "nieważny",
+    "en": "Invalid, expired",
+    "ru": "Недействительный",
+    "ipa": "/ɲɛˈvaʐnɨ/",
+    "soundEn": "nyeh-VAHZH-nih",
+    "soundRu": "нье-ва́ж-ны",
+    "context": "Ловушка: и «недействительный» (о документе), и «неважный».",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/niewazny.mp3",
+    "verified": false
+  },
+  {
+    "id": "zgloszenie",
+    "text": "zgłoszenie",
+    "gender": "n",
+    "en": "Report (e.g. to the police)",
+    "ru": "Заявление (в полицию)",
+    "ipa": "/zɡwɔˈʂɛɲɛ/",
+    "soundEn": "zgwoh-SHEH-nyeh",
+    "soundRu": "згу̯о-шэ́-нье",
+    "context": "{{zgłosić kradzież|згу̯о́-сичь кра́-джеш|заявить о краже}}.",
+    "categories": [
+      "documents",
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/zgloszenie.mp3",
+    "verified": false
+  },
+  {
+    "id": "zameldowanie",
+    "concept": "registration",
+    "text": "zameldowanie",
+    "gender": "n",
+    "en": "Registration (of residence)",
+    "ru": "Регистрация (прописка)",
+    "ipa": "/zamɛldɔˈvaɲɛ/",
+    "soundEn": "zah-mel-doh-VAH-nyeh",
+    "soundRu": "за-мэл-до-ва́-нье",
+    "context": "В гостинице — «заселение».",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/zameldowanie.mp3",
+    "verified": false
+  },
+  {
+    "id": "tlumaczenie",
+    "concept": "translation",
+    "text": "tłumaczenie",
+    "gender": "n",
+    "en": "Translation",
+    "ru": "Перевод",
+    "ipa": "/twumaˈt͡ʂɛɲɛ/",
+    "soundEn": "twoo-mah-CHEH-nyeh",
+    "soundRu": "ту̯у-ма-чэ́-нье",
+    "context": "Присяжный переводчик — {{tłumacz przysięgły|ту̯у́-мач пшы-сье́н-гу̯ы|присяжный переводчик}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/tlumaczenie.mp3",
+    "verified": false
+  },
+  {
+    "id": "urzad",
+    "text": "urząd",
+    "gender": "m",
+    "en": "Office (public)",
+    "ru": "Учреждение, ведомство",
+    "ipa": "/ˈuʐɔnt/",
+    "soundEn": "OO-zhohnt",
+    "soundRu": "у́-жонт",
+    "context": "{{urząd miasta|у́-жонт мья́с-та|мэрия}}, {{urząd skarbowy|у́-жонт скар-бо́-вы|налоговая}}.",
+    "categories": [
+      "documents"
+    ],
+    "audio": "audio/pl/words/urzad.mp3",
+    "verified": false
+  },
+  {
+    "id": "ambasada",
+    "concept": "embassy",
+    "text": "ambasada",
+    "gender": "f",
+    "en": "Embassy",
+    "ru": "Посольство",
+    "ipa": "/ambaˈsada/",
+    "soundEn": "ahm-bah-SAH-dah",
+    "soundRu": "ам-ба-са́-да",
+    "context": "Консульство — {{konsulat|кон-су́-лат|консульство}}.",
+    "categories": [
+      "documents",
+      "places"
+    ],
+    "audio": "audio/pl/words/ambasada.mp3",
+    "verified": false
+  }
+]

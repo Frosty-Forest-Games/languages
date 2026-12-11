@@ -1,0 +1,193 @@
+[
+  {
+    "id": "szkola",
+    "concept": "school",
+    "text": "szkoła",
+    "gender": "f",
+    "en": "School",
+    "ru": "Школа",
+    "ipa": "/ˈʂkɔwa/",
+    "soundEn": "SHKOH-wah",
+    "soundRu": "шко́-у̯а",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/pl/words/szkola.mp3",
+    "verified": false
+  },
+  {
+    "id": "przedszkole",
+    "concept": "kindergarten",
+    "text": "przedszkole",
+    "gender": "n",
+    "en": "Kindergarten",
+    "ru": "Детский сад",
+    "ipa": "/pʂɛtˈʂkɔlɛ/",
+    "soundEn": "pshet-SHKOH-leh",
+    "soundRu": "пшэт-шко́-ле",
+    "context": "Дословно «до школы».",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/pl/words/przedszkole.mp3",
+    "verified": false
+  },
+  {
+    "id": "kosciol",
+    "concept": "church",
+    "text": "kościół",
+    "gender": "m",
+    "en": "Church",
+    "ru": "Костёл, церковь",
+    "ipa": "/ˈkɔɕt͡ɕuw/",
+    "soundEn": "KOHSH-choow",
+    "soundRu": "ко́сь-чуу̯",
+    "context": "Православная церковь — {{cerkiew|цэ́р-кеф|церковь (православная)}}.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/pl/words/kosciol.mp3",
+    "verified": false
+  },
+  {
+    "id": "katedra",
+    "concept": "cathedral",
+    "text": "katedra",
+    "gender": "f",
+    "en": "Cathedral",
+    "ru": "Собор",
+    "ipa": "/kaˈtɛdra/",
+    "soundEn": "kah-TEH-drah",
+    "soundRu": "ка-тэ́-дра",
+    "context": "Также «кафедра» в университете.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/pl/words/katedra.mp3",
+    "verified": false
+  },
+  {
+    "id": "klasztor",
+    "concept": "monastery",
+    "text": "klasztor",
+    "gender": "m",
+    "en": "Monastery",
+    "ru": "Монастырь",
+    "ipa": "/ˈklaʂtɔr/",
+    "soundEn": "KLAHSH-tohr",
+    "soundRu": "кла́ш-тор",
+    "context": "Самый известный — {{Jasna Góra|я́с-на гу́-ра|Ясная Гура}} в Ченстохове.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/pl/words/klasztor.mp3",
+    "verified": false
+  },
+  {
+    "id": "zamek",
+    "concept": "fortress",
+    "text": "zamek",
+    "gender": "m",
+    "en": "Castle; lock",
+    "ru": "Замок",
+    "ipa": "/ˈzamɛk/",
+    "soundEn": "ZAH-mek",
+    "soundRu": "за́-мэк",
+    "context": "Как и в русском — замок и замок: {{Zamek Królewski|за́-мэк кру-ле́ф-ски|Королевский замок}}, {{zamek w drzwiach|за́-мэк вджвьях|дверной замок}}.",
+    "categories": [
+      "places",
+      "culture"
+    ],
+    "audio": "audio/pl/words/zamek.mp3",
+    "verified": false
+  },
+  {
+    "id": "komisariat",
+    "concept": "police-station",
+    "text": "komisariat",
+    "gender": "m",
+    "en": "Police station",
+    "ru": "Отделение полиции",
+    "ipa": "/kɔmiˈsarjat/",
+    "soundEn": "koh-mee-SAH-ryaht",
+    "soundRu": "ко-ми-са́-рьят",
+    "categories": [
+      "places",
+      "emergencies"
+    ],
+    "audio": "audio/pl/words/komisariat.mp3",
+    "verified": false
+  },
+  {
+    "id": "poczta",
+    "concept": "post-office",
+    "text": "poczta",
+    "gender": "f",
+    "en": "Post office; mail",
+    "ru": "Почта",
+    "ipa": "/ˈpɔt͡ʂta/",
+    "soundEn": "POHCH-tah",
+    "soundRu": "по́ч-та",
+    "context": "Посылки чаще забирают из автомата — {{paczkomat|пач-ко́-мат|почтовый автомат}}.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/pl/words/poczta.mp3",
+    "verified": false
+  },
+  {
+    "id": "paczkomat",
+    "text": "paczkomat",
+    "gender": "m",
+    "en": "Parcel locker",
+    "ru": "Почтовый автомат (постамат)",
+    "ipa": "/pat͡ʂˈkɔmat/",
+    "soundEn": "pahch-KOH-maht",
+    "soundRu": "пач-ко́-мат",
+    "context": "Жёлтые автоматы для посылок повсюду; код для открытия приходит в телефон.",
+    "categories": [
+      "places",
+      "in-the-wild"
+    ],
+    "audio": "audio/pl/words/paczkomat.mp3",
+    "verified": false
+  },
+  {
+    "id": "silownia",
+    "concept": "gym",
+    "text": "siłownia",
+    "gender": "f",
+    "en": "Gym",
+    "ru": "Спортзал, тренажёрный зал",
+    "ipa": "/ɕiˈwɔvɲa/",
+    "soundEn": "shee-WOHV-nyah",
+    "soundRu": "си-у̯о́в-ня",
+    "context": "От {{siła|си́-у̯а|сила}}.",
+    "categories": [
+      "places"
+    ],
+    "audio": "audio/pl/words/silownia.mp3",
+    "verified": false
+  },
+  {
+    "id": "zoo",
+    "concept": "zoo",
+    "text": "zoo",
+    "gender": "n",
+    "en": "Zoo",
+    "ru": "Зоопарк",
+    "ipa": "/ˈzɔɔ/",
+    "soundEn": "ZOH-oh",
+    "soundRu": "зо́-о",
+    "context": "Не склоняется.",
+    "categories": [
+      "places",
+      "animals"
+    ],
+    "audio": "audio/pl/words/zoo.mp3",
+    "verified": false
+  }
+]

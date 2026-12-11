@@ -1,0 +1,369 @@
+[
+  {
+    "id": "bank",
+    "concept": "bank",
+    "text": "bank",
+    "gender": "m",
+    "en": "Bank",
+    "ru": "Банк",
+    "ipa": "/bank/",
+    "soundEn": "bahnk",
+    "soundRu": "банк",
+    "context": "{{w banku|вба́н-ку|в банке}}.",
+    "categories": [
+      "bank",
+      "international",
+      "places"
+    ],
+    "audio": "audio/pl/words/bank.mp3",
+    "verified": false
+  },
+  {
+    "id": "blik",
+    "text": "BLIK",
+    "gender": "m",
+    "en": "BLIK (phone payment code)",
+    "ru": "БЛИК (код оплаты в банковском приложении)",
+    "ipa": "/blik/",
+    "soundEn": "bleek",
+    "soundRu": "блик",
+    "context": "Польская система: шестизначный код из банковского приложения — платить в магазине и в интернете, снимать наличные, переводить по номеру телефона. {{Płacę BLIKIEM|пу̯а́-цэ бли́-кем|плачу блик-кодом}}.",
+    "categories": [
+      "bank",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/blik.mp3",
+    "verified": false
+  },
+  {
+    "id": "konto",
+    "text": "konto",
+    "gender": "n",
+    "en": "Bank account",
+    "ru": "Счёт (в банке)",
+    "ipa": "/ˈkɔntɔ/",
+    "soundEn": "KOHN-toh",
+    "soundRu": "ко́н-то",
+    "context": "{{numer konta|ну́-мэр ко́н-та|номер счёта}}. Банковский счёт также называют {{rachunek|ра-ху́-нэк|счёт}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/konto.mp3",
+    "verified": false
+  },
+  {
+    "id": "pin",
+    "concept": "pin-code",
+    "text": "PIN",
+    "gender": "m",
+    "en": "PIN code",
+    "ru": "ПИН-код",
+    "ipa": "/pin/",
+    "soundEn": "peen",
+    "soundRu": "пин",
+    "context": "На экране: {{Wprowadź PIN|фпро́-вачь пин|введите ПИН}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/pin.mp3",
+    "verified": false
+  },
+  {
+    "id": "saldo",
+    "concept": "balance",
+    "text": "saldo",
+    "gender": "n",
+    "en": "Balance",
+    "ru": "Баланс, остаток",
+    "ipa": "/ˈsaldɔ/",
+    "soundEn": "SAHL-doh",
+    "soundRu": "са́л-до",
+    "context": "В банкомате: {{sprawdź saldo|спрафчь са́л-до|проверить баланс}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/saldo.mp3",
+    "verified": false
+  },
+  {
+    "id": "przelew",
+    "concept": "bank-transfer",
+    "text": "przelew",
+    "gender": "m",
+    "en": "Bank transfer",
+    "ru": "Перевод (денег)",
+    "ipa": "/ˈpʂɛlɛf/",
+    "soundEn": "PSHEH-lef",
+    "soundRu": "пшэ́-леф",
+    "context": "{{zrobić przelew|зро́-бичь пшэ́-леф|сделать перевод}}. Мгновенный — {{przelew natychmiastowy|пшэ́-леф на-тых-мьяс-то́-вы|мгновенный перевод}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/przelew.mp3",
+    "verified": false
+  },
+  {
+    "id": "wyplata",
+    "concept": "cash-withdrawal",
+    "text": "wypłata",
+    "gender": "f",
+    "en": "Cash withdrawal; pay",
+    "ru": "Снятие наличных; зарплата",
+    "ipa": "/vɨˈpwata/",
+    "soundEn": "vih-PWAH-tah",
+    "soundRu": "вы-пу̯а́-та",
+    "context": "В банкомате: {{wypłata gotówki|вы-пу̯а́-та го-ту́ф-ки|снятие наличных}}. В разговоре — ещё и «зарплата».",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/wyplata.mp3",
+    "verified": false
+  },
+  {
+    "id": "lokata",
+    "concept": "savings-deposit",
+    "text": "lokata",
+    "gender": "f",
+    "en": "Savings deposit",
+    "ru": "Вклад, депозит",
+    "ipa": "/lɔˈkata/",
+    "soundEn": "loh-KAH-tah",
+    "soundRu": "ло-ка́-та",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/lokata.mp3",
+    "verified": false
+  },
+  {
+    "id": "kurs",
+    "concept": "exchange-rate",
+    "text": "kurs",
+    "gender": "m",
+    "en": "Exchange rate",
+    "ru": "Курс",
+    "ipa": "/kurs/",
+    "soundEn": "koors",
+    "soundRu": "курс",
+    "context": "{{kurs wymiany|курс вы-мья́-ны|курс обмена}} — в {{kantor|ка́н-тор|обменный пункт}} сравнивают {{kupno|ку́п-но|покупка}} и {{sprzedaż|спшэ́-даш|продажа}}. Также «курс» (учёба).",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/kurs.mp3",
+    "verified": false
+  },
+  {
+    "id": "dolar",
+    "concept": "dollar",
+    "text": "dolar",
+    "gender": "m",
+    "en": "Dollar",
+    "ru": "Доллар",
+    "ipa": "/ˈdɔlar/",
+    "soundEn": "DOH-lahr",
+    "soundRu": "до́-лар",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/dolar.mp3",
+    "verified": false
+  },
+  {
+    "id": "euro",
+    "concept": "euro",
+    "text": "euro",
+    "gender": "n",
+    "en": "Euro",
+    "ru": "Евро",
+    "ipa": "/ˈɛwrɔ/",
+    "soundEn": "EHW-roh",
+    "soundRu": "э́у̯-ро",
+    "context": "Не склоняется. В Польше платят злотыми, евро берут не везде.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/euro.mp3",
+    "verified": false
+  },
+  {
+    "id": "rubel",
+    "concept": "rouble",
+    "text": "rubel",
+    "gender": "m",
+    "en": "Rouble",
+    "ru": "Рубль",
+    "ipa": "/ˈrubɛl/",
+    "soundEn": "ROO-bel",
+    "soundRu": "ру́-бэл",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/rubel.mp3",
+    "verified": false
+  },
+  {
+    "id": "prowizja",
+    "concept": "commission",
+    "text": "prowizja",
+    "gender": "f",
+    "en": "Commission, fee",
+    "ru": "Комиссия",
+    "ipa": "/prɔˈvizja/",
+    "soundEn": "proh-VEE-zyah",
+    "soundRu": "про-ви́-зья",
+    "context": "{{bez prowizji|бэс про-ви́-зьи|без комиссии}}. Некоторые синие уличные банкоматы берут большую комиссию — лучше банкомат банка.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/prowizja.mp3",
+    "verified": false
+  },
+  {
+    "id": "bez-przewalutowania",
+    "text": "bez przewalutowania",
+    "en": "Without currency conversion",
+    "ru": "Без конвертации",
+    "ipa": "/bɛs pʂɛvalutɔˈvaɲa/",
+    "soundEn": "bes psheh-vah-loo-toh-VAH-nyah",
+    "soundRu": "бэс пшэ-ва-лу-то-ва́-ня",
+    "context": "Банкомат или терминал предлагает пересчитать в вашу валюту по своему курсу. Выбирайте {{bez przewalutowania|бэс пшэ-ва-лу-то-ва́-ня|без конвертации}}, платите в злотых — обычно выгоднее.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/bez-przewalutowania.mp3",
+    "verified": false
+  },
+  {
+    "id": "zblizeniowo",
+    "text": "zbliżeniowo",
+    "en": "Contactless",
+    "ru": "Бесконтактно",
+    "ipa": "/zbliʐɛˈɲɔvɔ/",
+    "soundEn": "zblee-zheh-NYOH-voh",
+    "soundRu": "збли-жэ-нё́-во",
+    "context": "{{Płacę zbliżeniowo|пу̯а́-цэ збли-жэ-нё́-во|плачу бесконтактно}} — картой или телефоном.",
+    "categories": [
+      "bank",
+      "shopping"
+    ],
+    "audio": "audio/pl/words/zblizeniowo.mp3",
+    "verified": false
+  },
+  {
+    "id": "kredyt",
+    "concept": "loan",
+    "text": "kredyt",
+    "gender": "m",
+    "en": "Loan",
+    "ru": "Кредит",
+    "ipa": "/ˈkrɛdɨt/",
+    "soundEn": "KREH-dit",
+    "soundRu": "крэ́-дыт",
+    "context": "Небольшой заём — {{pożyczka|по-жы́ч-ка|заём, одолжение}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/kredyt.mp3",
+    "verified": false
+  },
+  {
+    "id": "oddzial",
+    "concept": "branch",
+    "text": "oddział",
+    "gender": "m",
+    "en": "Branch (of a bank)",
+    "ru": "Отделение",
+    "ipa": "/ˈɔdd͡ʑaw/",
+    "soundEn": "OHD-jahw",
+    "soundRu": "о́д-джау̯",
+    "context": "Также «отделение» в больнице.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/oddzial.mp3",
+    "verified": false
+  },
+  {
+    "id": "kwota",
+    "concept": "amount",
+    "text": "kwota",
+    "gender": "f",
+    "en": "Amount",
+    "ru": "Сумма",
+    "ipa": "/ˈkfɔta/",
+    "soundEn": "KFOH-tah",
+    "soundRu": "кфо́-та",
+    "context": "На экране: {{wybierz kwotę|вы́-бьеш кфо́-тэ|выберите сумму}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/kwota.mp3",
+    "verified": false
+  },
+  {
+    "id": "wloz-karte",
+    "concept": "insert-your-card",
+    "text": "włóż kartę",
+    "en": "Insert your card",
+    "ru": "Вставьте карту",
+    "ipa": "/vwuʂ ˈkartɛ/",
+    "soundEn": "vwoosh KAHR-teh",
+    "soundRu": "ву̯уш ка́р-тэ",
+    "context": "Надпись на банкомате и терминале.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/wloz-karte.mp3",
+    "verified": false
+  },
+  {
+    "id": "odbierz-karte",
+    "concept": "take-your-card",
+    "text": "odbierz kartę",
+    "en": "Take your card",
+    "ru": "Заберите карту",
+    "ipa": "/ˈɔdbjɛʂ ˈkartɛ/",
+    "soundEn": "OHD-byesh KAHR-teh",
+    "soundRu": "о́д-бьеш ка́р-тэ",
+    "context": "Банкомат сначала возвращает карту, потом деньги: {{odbierz gotówkę|о́д-бьеш го-ту́ф-кэ|заберите наличные}}.",
+    "categories": [
+      "bank"
+    ],
+    "audio": "audio/pl/words/odbierz-karte.mp3",
+    "verified": false
+  },
+  {
+    "id": "zatwierdz",
+    "concept": "confirm",
+    "text": "zatwierdź",
+    "en": "Confirm",
+    "ru": "Подтвердить",
+    "ipa": "/ˈzatfjɛrt͡ɕ/",
+    "soundEn": "ZAHT-fyerch",
+    "soundRu": "за́т-фьерчь",
+    "context": "Зелёная кнопка на терминале.",
+    "categories": [
+      "bank",
+      "tech"
+    ],
+    "audio": "audio/pl/words/zatwierdz.mp3",
+    "verified": false
+  },
+  {
+    "id": "anuluj",
+    "concept": "cancel",
+    "text": "anuluj",
+    "en": "Cancel",
+    "ru": "Отмена",
+    "ipa": "/aˈnuluj/",
+    "soundEn": "ah-NOO-looy",
+    "soundRu": "а-ну́-луй",
+    "context": "Красная кнопка на терминале.",
+    "categories": [
+      "bank",
+      "tech"
+    ],
+    "audio": "audio/pl/words/anuluj.mp3",
+    "verified": false
+  }
+]
