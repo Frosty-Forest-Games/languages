@@ -560,7 +560,8 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **🙋 About me, Georgian part 1 (Dec 2026)** (§19, `docs/TASK-search-and-about-me.md` Session 2):
   the About me category in Words and Phrases (pinned), Level chips 1 · 2 · 3 · All, the new 📜 story
   card, the Georgian About me words (all eight groups) and the Who I am, My work and Escape rooms phrases
-  and stories, with audio. Next: the other six phrase groups (Session 3), then the other languages.
+  and stories, with audio. **Session 3 (Dec 2026):** the other six phrase groups and their stories;
+  Georgian About me is complete. Next: the other languages, 2–3 per session (Session 4+).
 - [ ] **Later: backup and pack order** (§14, not built yet): export / import of packs and stars, and
   reordering the cards inside a pack.
 - [ ] **Later: Categories** for every language, a few at a time (continuing batch 1).

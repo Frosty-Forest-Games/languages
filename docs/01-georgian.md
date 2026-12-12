@@ -585,6 +585,21 @@ problem, Help!) are not repeated as phrases.
   system, AR, game master, dungeon, B-movie, space opera, juggling, werewolf, school sweetheart, the
   spelling of გეიმ-დიზაინერი.
 - Blanks: `___` for age and durations; the recording says "…" there (a pause).
+- **Session 3 (Dec 2026):** the other six groups, same file: ✍️ Writing L1 6 + L2 7 (incl. "My favourite
+  genre is RPG", also in ⭐ Favourites, Level 1), 🎙 Voice acting L1 3 + L2 6 ("I'm a voice actor" is the My
+  work card), 🎲 D&D L1 5 + L2 6, 🎮 Interests L1 8 + L2 8, 🌍 Languages L1 2 + L2 3 ("I'm learning Georgian"
+  is the existing Small talk card, which also stands for "I'm learning [this language]"), ⭐ Favourites L1 6
+  + L2 10, and 10 📜 stories (A game writer's job, My dream project, My strangest roles, What is D&D?, My D&D
+  work, Songs in other languages, Languages, Films, Books, Games; "Games" has 2 sentences, as in the source).
+- Names are in Georgian script, with the original in `context`: ვერნერ ჰერცოგი, დევიდ ლინჩი, ტაკეში კიტანო,
+  ინგმარ ბერგმანი, ძმები კოენები, ალეხანდრო ხოდოროვსკი, რეი ბრედბერი, ტოლკინი, ჟოზე სარამაგუ („სიბრმავე“), ანი
+  ერნო, ჰან განი, კაძუო იშიგურო, ლასლო კრასნაჰორკაი, ედგარ ალან პო, გრინჩი; titles ბრეიკინგ ბედი, ბეთერ ქოლ
+  სოლი, ვიჩერი (The Witcher), ყინულისა და ცეცხლის სიმღერა, დრეზდენის ფაილები, საიბერპანკ 2077 (read and recorded
+  as ორი ათას სამოცდაჩვიდმეტი), ბაიოშოკი, დისონორდი, დანჯენს ენდ დრაგონს / დი-ენ-დი, ეფ-ბი-აი (FBI).
+  Doubts on the cards: the spelling of these titles and of Saramago, FBI, game master, narrative design.
+  Not marked on the cards (no doubt field on stories yet): ჰან განი for Han Kang.
+- "Play an instrument" is ვუკრავ (not ვთამაშობ); "I've voiced…" uses the experience form გამიხმოვანებია; the D&D
+  dice line uses the informal "you" (გამოგივა), as people talk about games.
 
 ---
 

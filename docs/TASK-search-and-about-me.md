@@ -236,6 +236,7 @@ Russian translations.
    The About me category is in the Georgian config for now; each new language adds it to its own config.
 3. **Session 3:** **Georgian**: the remaining phrases and stories (Writing, Voice, D&D, Interests,
    Languages, Favourites) + audio. The owner checks it on his phone.
+   **Done (Dec 2026):** see `01-georgian.md` "🙋 About me". Georgian About me is complete.
 4. **Session 4+:** the other languages, **2–3 languages per session** (the content is identical, so
    it's mostly translation and audio). Track progress in `docs/fill-progress.md`.
 
