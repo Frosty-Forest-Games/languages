@@ -1088,3 +1088,54 @@ button.verb-row:active { transform: scale(0.98); }
 .sign-key li { display: flex; gap: 10px; align-items: baseline; }
 .sign-key li p { margin: 0; }
 .sign-chip { display: inline-flex; justify-content: center; min-width: 1.8em; padding: 1px 6px; border-radius: 8px; background: var(--surface); font-weight: 700; color: var(--text); }
+
+/* =========================================================================
+   🔍 Search
+   ========================================================================= */
+.topbar-actions { display: flex; align-items: center; gap: 2px; }
+.search { display: flex; flex-direction: column; gap: 10px; }
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-left: 14px;
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--faint);
+  box-shadow: var(--shadow-sm), 0 0 0 1px var(--line);
+}
+.search-box:focus-within { outline: 2px solid var(--accent); }
+.search-input { box-shadow: none; background: none; padding: 0 4px; font-size: 1.05rem; min-height: 50px; }
+.search-input:focus { outline: none; }
+.search-input::-webkit-search-cancel-button { display: none; }
+.search-clear { color: var(--muted); min-width: 44px; min-height: 44px; }
+.search-filters { flex: none; }
+.search-filters button { min-height: 36px; font-size: 0.88rem; }
+.search-results { display: flex; flex-direction: column; gap: 8px; }
+.search-hint { text-align: center; padding: 18px 12px; }
+.search-empty { padding: 36px 0; }
+.search-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.search-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: none;
+  border-radius: 18px;
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  font: inherit;
+  box-shadow: var(--shadow-sm), 0 0 0 1px var(--line);
+}
+.search-item:active { background: var(--surface-2); }
+.search-item.is-archived { opacity: 0.72; }
+.search-type { flex: none; width: 28px; text-align: center; font-size: 1.15rem; }
+.search-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.search-text > span { overflow: hidden; text-overflow: ellipsis; }
+.search-via { font-size: 0.85rem; color: var(--accent); white-space: nowrap; }
+.search-meaning { color: var(--muted); font-size: 0.9rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.search-where { font-size: 0.75rem; color: var(--faint); white-space: nowrap; }
+.search-pack { font-weight: 650; }
+.search-marks { flex: none; font-size: 0.9rem; letter-spacing: 2px; }

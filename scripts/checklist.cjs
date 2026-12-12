@@ -164,6 +164,44 @@ async function checkLang(browser, lang) {
     await page.evaluate(() => localStorage.removeItem('cards.languages'));
   }
 
+  // ---- 🔍 search: opens from the top bar on the tab's filter, finds a card without its accents,
+  // opens it with all its buttons, and Back keeps the query. Archived cards are found too, with 📦.
+  {
+    const fold = (t) => t.normalize('NFD').replace(/\p{M}/gu, '').replace(/ł/g, 'l').replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/ß/g, 'ss');
+    const sec = cfg.sections.find((x) => x.id === 'words') ?? cfg.sections[0];
+    const files = fs.readdirSync(`${ROOT}${lang}/${sec.id}`).sort();
+    const sample = files.flatMap((f) => JSON.parse(fs.readFileSync(`${ROOT}${lang}/${sec.id}/${f}`, 'utf8'))).find((c) => c.text && c.text.length >= 3 && !/[\/(]/.test(c.text));
+    await open(`#/${lang}/${sec.id}`);
+    await click('.topbar [aria-label="Search"]');
+    ok(page.url().endsWith(`#/${lang}/search`) && await page.evaluate(() => document.activeElement?.classList.contains('search-input')), `${lang} 🔍 opens search with the keyboard ready`);
+    ok((await page.locator('.search-filters button.on').innerText()) === sec.name, `${lang} search starts on the ${sec.name} filter`);
+    const q = fold(sample.text).toUpperCase();
+    await page.locator('.search-input').fill(q); await page.waitForTimeout(250);
+    const first = await page.locator('.search-item .target').first().innerText().catch(() => '');
+    ok(first === sample.text || (await page.locator(`.search-item .target:text-is("${sample.text}")`).count()) > 0, `${lang} search "${q}" finds “${sample.text}” (first: ${first})`);
+    await page.screenshot({ path: `${SHOTS}/search-${lang}.png` });
+    await page.locator(`.search-item:has(.target:text-is("${sample.text}"))`).first().click(); await page.waitForTimeout(400);
+    ok(page.url().includes(`/search/card/`) && await page.locator('.card').count() === 1 && await page.locator('[aria-label="Star this card"], [aria-label="Starred: tap to unstar"]').count() === 1
+      && await page.locator('[aria-label="Add to a pack"], [aria-label^="In a pack"]').count() === 1, `${lang} search result opens the card with ☆ 📌 📦`);
+    await page.screenshot({ path: `${SHOTS}/search-${lang}-card.png` });
+    await click('.subbar [aria-label="Back"]'); await page.waitForTimeout(250);
+    ok(page.url().endsWith(`#/${lang}/search`) && (await page.locator('.search-input').inputValue()) === q && await page.locator('.search-item').count() > 0, `${lang} Back keeps the query "${q}"`);
+    await page.locator('.search-input').fill('qqzzxxqq'); await page.waitForTimeout(200);
+    ok(/No results/.test(await page.locator('.search-results').innerText()), `${lang} search: No results`);
+    const archived = (await store(`${lang}.archive`)) ?? [];
+    if (archived.length) {
+      await page.locator('.search-filters button:has-text("All")').click();
+      const card = cfg.sections.flatMap((x) => fs.existsSync(`${ROOT}${lang}/${x.id}`) ? fs.readdirSync(`${ROOT}${lang}/${x.id}`).flatMap((f) => JSON.parse(fs.readFileSync(`${ROOT}${lang}/${x.id}/${f}`, 'utf8'))) : []).find((c) => c.id === archived[0]);
+      const t = card && (card.text ?? card.letter ?? card.pattern);
+      if (t) {
+        await page.locator('.search-input').fill(t); await page.waitForTimeout(250);
+        ok(await page.locator('.search-item.is-archived').count() > 0, `${lang} search finds the archived “${t}” with 📦`);
+      }
+    }
+    await click('.subbar [aria-label="Back"]'); await page.waitForTimeout(250);
+    ok(page.url().endsWith(`#/${lang}/${sec.id}`), `${lang} Back from search returns to ${sec.name}`);
+  }
+
   ok(errors.length === 0, `${lang} no errors ${errors.join(' | ')}`);
   console.log(`${lang}: checked ${n0} decks`);
   await ctx.close();

@@ -26,6 +26,7 @@ import type { Card, WordCard } from './types';
 import { isVisible, mainVariantFor, resolveWord, shownVariantsFor } from './variants';
 import { isVerb, verbFormAudio, verbTables } from './verbs';
 import { signsIn } from './signs';
+import { buildIndex, matchRank, normalize, search, searchPacks } from './search';
 
 const all = () => true;
 
@@ -938,4 +939,75 @@ describe('every language works with stars and packs', () => {
       }
     });
   }
+});
+
+describe('🔍 search', () => {
+  it('ignores case, accents, marks and apostrophes', () => {
+    expect(normalize('Żółty')).toBe('zolty');
+    expect(normalize('Café')).toBe('cafe');
+    expect(normalize("C'est combien ?")).toBe('cest combien');
+    expect(normalize('Ёлка')).toBe('елка');
+    expect(normalize('Straße · Øl')).toBe('strasse ol');
+  });
+
+  it('ranks exact, then start, then start of a word, then inside', () => {
+    expect(matchRank('cafe', 'cafe')).toBe(0);
+    expect(matchRank('cafes', 'cafe')).toBe(1);
+    expect(matchRank('le cafe', 'cafe')).toBe(2);
+    expect(matchRank('decafe', 'cafe')).toBe(3);
+    expect(matchRank('tea', 'cafe')).toBe(-1);
+  });
+
+  it('finds Polish żółty from "zolty" and French café from "cafe"', async () => {
+    const pl = await loadLanguage('pl');
+    expect(search(buildIndex(pl.cards), 'zolty')[0].card.kind === 'word' && (search(buildIndex(pl.cards), 'zolty')[0].card as WordCard).text).toBe('żółty');
+    const fr = await loadLanguage('fr');
+    const hits = search(buildIndex(fr.cards), 'cafe');
+    expect(hits.length).toBeGreaterThan(1);
+    expect((hits[0].card as WordCard).text).toBe('le café');
+  });
+
+  it('finds a verb by one of its 📖 Forms, and says which form matched', async () => {
+    const ka = await loadLanguage('ka');
+    const hit = search(buildIndex(ka.cards), 'წავედი')[0];
+    expect(hit.card.id).toBe('v-go');
+    expect(hit.via).toBe('წავედი');
+  });
+
+  it('finds "Also said" variants, English and Russian', async () => {
+    const fr = await loadLanguage('fr');
+    const ix = buildIndex(fr.cards);
+    expect(search(ix, 'et avec ceci').some((h) => h.card.id === 'et-avec-ceci')).toBe(true);
+    expect(search(ix, 'Autre chose').some((h) => h.card.id === 'et-avec-ceci')).toBe(true);
+    expect(search(ix, 'что-нибудь ещё').some((h) => h.card.id === 'et-avec-ceci')).toBe(true);
+    expect(search(ix, 'anything else').some((h) => h.card.id === 'et-avec-ceci')).toBe(true);
+  });
+
+  it("puts the card's own text before a translation match, and respects the filter", async () => {
+    const fr = await loadLanguage('fr');
+    const ix = buildIndex(fr.cards);
+    const hits = search(ix, 'le cafe');
+    expect(hits[0].score).toBe(0);
+    expect(hits.every((h, i) => i === 0 || hits[i - 1].score <= h.score)).toBe(true);
+    expect(search(ix, 'cafe', (c) => c.section === 'phrases').every((h) => h.card.section === 'phrases')).toBe(true);
+    expect(search(ix, '   ')).toEqual([]);
+  });
+
+  it('builds the index for every language quickly, without generated cards', async () => {
+    for (const code of LANG_ORDER) {
+      const data = await loadLanguage(code);
+      const t0 = performance.now();
+      const ix = buildIndex(data.cards);
+      search(ix, 'a');
+      expect(performance.now() - t0).toBeLessThan(500);
+      expect(ix.every((e) => !e.card.generated)).toBe(true);
+    }
+  });
+
+  it('matches pack names', () => {
+    const packs = [{ id: 'p1', name: 'Kitchen words', cardIds: [], createdAt: '' }, { id: 'p2', name: 'Bank', cardIds: [], createdAt: '' }];
+    expect(searchPacks(packs, 'kitch').map((p) => p.id)).toEqual(['p1']);
+    expect(searchPacks(packs, 'words').map((p) => p.id)).toEqual(['p1']);
+    expect(searchPacks(packs, 'zzz')).toEqual([]);
+  });
 });

@@ -18,6 +18,7 @@ import { glyphFor } from '../letters';
 import { variantPicker } from './settings';
 import { diagramView } from '../diagrams';
 import { icon } from './icons';
+import { foundHash, searchHash } from './search';
 
 function progress(done: number, total: number, label: string): HTMLElement {
   return h('div', { class: 'progress-row' },
@@ -41,19 +42,30 @@ const MODES: { id: Mode; label: string }[] = [
   { id: 'quiz', label: 'Quiz' },
 ];
 
-export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pack' }>): Screen | null {
+/** 🔍 One search result as a deck of one card. Archived cards stay in it (with Restore), like in a personal pack. */
+function foundDeck(ctx: Ctx, id: string): Deck | null {
+  const card = ctx.data.byId.get(id);
+  return card ? { key: id, title: 'Search', icon: '🔍', cards: [card], shuffleDefault: false, pack: 'search' } : null;
+}
+
+export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pack' | 'found' }>): Screen | null {
   const lang = ctx.config.code;
-  const found: Deck | null = route.name === 'pack'
-    ? getPackDeck(ctx.data, route.key, getStarred(lang), getPacks(lang), (id) => ctx.starred.has(id))
-    : getDeck(ctx.data, route.section, route.key, ctx.visible);
+  const found: Deck | null = route.name === 'found'
+    ? foundDeck(ctx, route.id)
+    : route.name === 'pack'
+      ? getPackDeck(ctx.data, route.key, getStarred(lang), getPacks(lang), (id) => ctx.starred.has(id))
+      : getDeck(ctx.data, route.section, route.key, ctx.visible);
   if (!found) return null;
   const deck = found;
-  const deckId = route.name === 'pack' ? `packs/${route.key}` : `${route.section}/${route.key}`;
-  const selfHash = route.name === 'pack' ? packHash(lang, route.key) : deckHash(lang, route.section, route.key);
+  /** A single search result: no start row, no Quiz, no previous / next. */
+  const single = route.name === 'found';
+  const deckId = route.name === 'found' ? 'search/card' : route.name === 'pack' ? `packs/${route.key}` : `${route.section}/${route.key}`;
+  const selfHash = route.name === 'found' ? foundHash(lang, route.id) : route.name === 'pack' ? packHash(lang, route.key) : deckHash(lang, route.section, route.key);
   const runKey = `${lang}/${deckId}`;
   const state: DeckState = getDeckState(lang, deckId) ?? { mode: 'learn', shuffle: deck.shuffleDefault, seed: newSeed() };
-  if (!quizOn(ctx.config) && state.mode === 'quiz') state.mode = 'learn';
-  if (route.quiz) {
+  if ((!quizOn(ctx.config) || single) && state.mode === 'quiz') state.mode = 'learn';
+  if (single) state.cardId = route.id;
+  if (route.name !== 'found' && route.quiz) {
     // Opened from a "Quiz" shortcut: start a fresh round (if the language has quizzes), and drop
     // /quiz from the address.
     if (quizOn(ctx.config)) {
@@ -84,7 +96,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
 
   /** In this deck now: visible and not archived (packs: see Deck.pack), and still starred in ⭐ Starred. */
   const inDeck = (c: Card): boolean =>
-    (!!deck.pack || ctx.visible(c)) && (deck.pack === 'own' || !ctx.archived.has(c.id)) && (!deck.keep || deck.keep(c));
+    (!!deck.pack || ctx.visible(c)) && (deck.pack === 'own' || deck.pack === 'search' || !ctx.archived.has(c.id)) && (!deck.keep || deck.keep(c));
   const starredHere = (): number => (deck.generate ? 0 : deckCards().filter((c) => inDeck(c) && ctx.starred.has(c.id)).length);
   /** The deck's cards with "⭐ only" applied, in the deck's own order. */
   const pool = (): Card[] => {
@@ -115,7 +127,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
 
   function next() {
     const cards = ordered();
-    if (atEnd || !cards.length) return;
+    if (single || atEnd || !cards.length) return;
     const i = currentIndex(cards);
     if (i >= cards.length - 1) {
       atEnd = true;
@@ -125,7 +137,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
 
   function prev() {
     const cards = ordered();
-    if (!cards.length) return;
+    if (single || !cards.length) return;
     if (atEnd) {
       atEnd = false;
       show(cards[cards.length - 1], 'prev');
@@ -168,7 +180,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
     ctx.archived.add(card.id);
     buzz(15);
     after();
-    toast(deck.pack === 'own' ? 'Archived. It stays in this pack with a 📦 mark.' : 'Card archived', {
+    toast(deck.pack === 'own' ? 'Archived. It stays in this pack with a 📦 mark.' : deck.pack === 'search' ? 'Card archived. Restore it here or in the Archive.' : 'Card archived', {
       label: 'Undo',
       run: () => {
         restoreCard(lang, card.id);
@@ -274,7 +286,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
   /** The card's own marks above it: archived (in a pack), or a variant hidden by the settings. */
   function cardNotes(card: Card): HTMLElement | null {
     const notes: string[] = [];
-    if (ctx.archived.has(card.id)) notes.push('📦 Archived · still in this pack');
+    if (ctx.archived.has(card.id)) notes.push(single ? '📦 Archived' : '📦 Archived · still in this pack');
     if (card.kind === 'word' && card.onlyIn && !isVisible(card, ctx.variants)) {
       const names = card.onlyIn.map((v) => ctx.config.variants?.find((x) => x.code === v)).map((v) => (v ? `${v.flag} ${v.name}` : '')).filter(Boolean);
       notes.push(`Only in ${names.join(', ')} · hidden by your variant settings`);
@@ -387,6 +399,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
     const view = marked(showFull ? renderFull(card, ctx) : renderFront(card, ctx, face), card);
     const stage = h('div', { class: `stage ${direction ? `slide-${direction}` : revealed ? 'flip' : ''}` }, cardNotes(card), note && h('p', { class: 'face-note' }, note), view);
     attachGestures(stage);
+    if (single) return [stage, controls(card)];
     return [
       progress(i + 1, cards.length, `${i + 1} of ${cards.length}`),
       stage,
@@ -402,7 +415,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
     return h(
       'div',
       { class: 'controls' },
-      h('button', { class: 'ctl round', 'aria-label': 'Previous card', onclick: prev }, icon('back', 24)),
+      single ? h('span', { class: 'ctl-spacer' }) : h('button', { class: 'ctl round', 'aria-label': 'Previous card', onclick: prev }, icon('back', 24)),
       testFront
         ? h('button', { class: 'ctl round', 'aria-label': 'Skip to the next card', onclick: next }, icon('next', 24))
         : audioUrl(audio)
@@ -410,7 +423,9 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
           : h('span', { class: 'ctl-spacer' }),
       testFront
         ? h('button', { class: 'ctl primary wide', onclick: reveal }, icon('eye', 20), h('span', null, 'Reveal'))
-        : h('button', { class: 'ctl primary wide', onclick: next, disabled: atEnd || !card }, h('span', null, 'Next'), icon('next', 20)),
+        : single
+          ? h('button', { class: 'ctl primary wide', onclick: () => ctx.back(searchHash(lang)) }, icon('search', 20), h('span', null, 'Results'))
+          : h('button', { class: 'ctl primary wide', onclick: next, disabled: atEnd || !card }, h('span', null, 'Next'), icon('next', 20)),
       cardButtons(card),
     );
   }
@@ -421,7 +436,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
     // Wrong answers come from the deck first, then from its section (a pack: from the sections its cards are in).
     const pool_ = pool();
     const sections = new Set(pool_.map((c) => c.section));
-    const wider = route.name === 'pack'
+    const wider = route.name !== 'deck'
       ? ctx.data.cards.filter((c) => ctx.active(c) && sections.has(c.section))
       : sectionCards(ctx.data.sections[route.section]!, ctx.active);
     return {
@@ -544,7 +559,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
     return h(
       'div',
       { class: 'mode-bar' },
-      h('div', { class: 'segmented', role: 'tablist' }, MODES.map((m) =>
+      h('div', { class: 'segmented', role: 'tablist' }, MODES.filter((m) => !single || m.id !== 'quiz').map((m) =>
         m.id === 'quiz' && !quizOn(ctx.config)
           ? h('button', { role: 'tab', 'aria-disabled': 'true', class: 'later', onclick: () => toast(`Quizzes for ${ctx.config.name} come later.`) }, m.label)
           : h('button', { role: 'tab', 'aria-selected': String(state.mode === m.id), class: state.mode === m.id ? 'on' : '', onclick: () => setMode(m.id) }, m.label))),
@@ -552,7 +567,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
   }
 
   function draw(direction?: 'next' | 'prev') {
-    root.replaceChildren(modeBar(), startRow(), ...(state.mode === 'quiz' ? quizStage() : cardStage(direction)).filter(Boolean) as Node[]);
+    root.replaceChildren(modeBar(), ...(single ? [] : [startRow()]), ...(state.mode === 'quiz' ? quizStage() : cardStage(direction)).filter(Boolean) as Node[]);
   }
 
   function onKey(e: KeyboardEvent) {
@@ -597,8 +612,8 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
     : null;
 
   return {
-    title: deck.pack === 'starred' ? '⭐ Starred' : deck.pack === 'own' ? `📌 ${deck.title}` : deck.title,
-    back: route.name === 'pack' ? packsHash(lang) : deckParent(ctx, route.section, route.key),
+    title: deck.pack === 'starred' ? '⭐ Starred' : deck.pack === 'own' ? `📌 ${deck.title}` : deck.pack === 'search' ? '🔍 Search' : deck.title,
+    back: route.name === 'found' ? searchHash(lang) : route.name === 'pack' ? packsHash(lang) : deckParent(ctx, route.section, route.key),
     body: root,
     hideTabs: true,
     actions: variantsButton || editButton ? h('div', { class: 'subbar-actions' }, variantsButton, editButton) : null,

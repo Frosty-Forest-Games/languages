@@ -5,6 +5,7 @@
 //   #/ka/words/deck/cat.food       a deck (add /quiz to open it straight in Quiz mode)
 //   #/ka/packs                     📌 My packs (with ⭐ Starred)
 //   #/ka/packs/deck/starred        a pack as a deck (starred, or a pack id; add /quiz as above)
+//   #/ka/search                    🔍 Search;  #/ka/search/card/<id>  one search result as a card
 //   #/ka/archive   #/ka/settings   #/ka/check (cards not yet checked by a native speaker)   #/ka/reported (🚩 reported audio)   #/ka/languages (My languages)
 import type { Card, LangCode, LangConfig, SectionId } from '../types';
 import type { LangData } from '../data';
@@ -23,6 +24,8 @@ export type Route =
   | { name: 'packs'; lang: LangCode }
   | { name: 'pack'; lang: LangCode; key: string; quiz: boolean }
   | { name: 'archive'; lang: LangCode }
+  | { name: 'search'; lang: LangCode }
+  | { name: 'found'; lang: LangCode; id: string }
   | { name: 'settings'; lang: LangCode }
   | { name: 'check'; lang: LangCode }
   | { name: 'reported'; lang: LangCode }
@@ -35,6 +38,7 @@ export function parseHash(hash: string): Route | null {
   if (!LANG_ORDER.includes(lang as LangCode)) return null;
   const l = lang as LangCode;
   if (a === 'archive') return { name: 'archive', lang: l };
+  if (a === 'search') return b === 'card' && c ? { name: 'found', lang: l, id: c } : { name: 'search', lang: l };
   if (a === 'packs') return b === 'deck' && c ? { name: 'pack', lang: l, key: c, quiz: d === 'quiz' } : { name: 'packs', lang: l };
   if (a === 'settings') return { name: 'settings', lang: l };
   if (a === 'check') return { name: 'check', lang: l };
@@ -71,11 +75,13 @@ export interface Ctx extends CardCtx {
   /** Visible and not archived. */
   active: (card: Card) => boolean;
   go: (hash: string, replace?: boolean) => void;
+  /** Like the screen's ← button: the browser's back when it leads to `target`, otherwise go there. */
+  back: (target: string) => void;
   /** Re-read settings and archive from storage, then redraw the current screen. */
   refresh: () => void;
 }
 
-export function makeCtx(data: LangData, route: Route, go: Ctx['go'], refresh: Ctx['refresh']): Ctx {
+export function makeCtx(data: LangData, route: Route, go: Ctx['go'], refresh: Ctx['refresh'], back: Ctx['back'] = (t) => go(t)): Ctx {
   const config = data.config;
   const variants = getVariants(config);
   const archived = new Set(getArchive(config.code));
@@ -92,6 +98,7 @@ export function makeCtx(data: LangData, route: Route, go: Ctx['go'], refresh: Ct
     visible,
     active: (c) => visible(c) && !archived.has(c.id),
     go,
+    back,
     refresh,
   };
 }

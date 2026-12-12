@@ -73,7 +73,7 @@ One app with many languages. The owner is a Russian speaker who is fluent in Eng
 ### Structure
 
 ```
-Top bar:   [🇬🇪 Georgian ▾]                         [⚙️]
+Top bar:   [🇬🇪 Georgian ▾]                    [🔍] [⚙️]
            ↑ language switcher. It shows only the user's **active languages**.
              The app remembers the last language used.
 
@@ -553,6 +553,10 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
 - [x] **Shared features (Dec 2026): deck start buttons, ⭐ Starred, 📌 My packs** (§14), built once
   in shared code for every language; tested in Georgian. The other languages are checked with the
   new-language checklist (§15) in a later session.
+- [x] **🔍 Search (Dec 2026)** (§18, `docs/TASK-search-and-about-me.md` Session 1): a 🔍 button in the
+  top bar searches the open language, every deck, live as you type, ignoring case and accents; results
+  open as a card with all its buttons. Built once in shared code, tested in Georgian and French, and part
+  of the new-language checklist (§15, step 10).
 - [ ] **Later: backup and pack order** (§14, not built yet): export / import of packs and stars, and
   reordering the cards inside a pack.
 - [ ] **Later: Categories** for every language, a few at a time (continuing batch 1).
@@ -829,6 +833,9 @@ all nine languages in Dec 2026.
    and the row goes when the sisters are switched off in My languages. Link the new language's
    cards with `concept` (check-data warns about a concept no sister has).
 9. Special signs in the readings (ð, θ, ' …) are explained in the config's `readingSigns` (§17).
+10. **🔍 Search** (§18): the 🔍 button opens search with the keyboard ready, on the tab's filter; a
+   card's text typed in capitals and without accents finds it; the result opens with ☆ / 📌 / 📦; Back
+   keeps the query; nonsense shows "No results"; an archived card is found with 📦.
 
 ---
 
@@ -882,3 +889,29 @@ sign must be explained where it is seen:
   bottom; tapping it opens the explanations. Shared code: `src/signs.ts`, `signKey` in `src/ui/cards.ts`.
 - A new language that uses a special sign adds it to `readingSigns` (part of the new-language checklist).
 
+---
+
+## 18. 🔍 Search (Dec 2026)
+
+- **Where:** a 🔍 button in the top bar, on every screen of a language (`#/<lang>/search`). It opens with
+  the keyboard ready. Opened from a tab, it starts on that tab's filter.
+- **Scope:** the open language only, every category and deck. Filter tabs: **All** plus the language's
+  own tabs (Letters / Reading / Words / Phrases). Cards hidden by the variant settings are left out;
+  archived cards are included, marked 📦. Number-practice cards are made by the app and never found.
+- **What it matches:** the card's text, its English and Russian, Spanish variant texts, "Also said"
+  variants, every row of the 📖 Forms tables (the result says which form matched: "→ წავედი"), the
+  verbal noun, Swedish noun forms, letters and their names, reading-rule patterns and examples, English
+  cards' definitions and examples, and the user's own 📌 pack names (a matching pack opens the pack).
+  The 📜 story cards of About me (Session 2) are to be added to the index when they're built.
+- **How:** live as you type. Case, accents and marks are ignored (`zolty` finds `żółty`, `cafe` finds
+  `café`, Georgian capitals find small letters); apostrophes are dropped (`cest` finds `c'est`).
+  Order: exact match, then the text starting with the query, then a word starting with it, then
+  anywhere; the card's own text before an example word on a rule card, and both before a translation;
+  then the shorter text. 60 results at a time, with "Show more".
+- **A result** shows the type (🔤 word, 📖 verb, 💬 phrase, 📜 story, 🔠 letter, 🔈 reading rule), the
+  text, EN · RU, the category and ⭐ / 📌 / 📦. Tapping it opens the card alone
+  (`#/<lang>/search/card/<id>`): Learn / Test, 🔊, Star, Pack, Archive / Restore, 📖 Forms; the big
+  button and ← go back to the results with the query kept (kept until the app is closed).
+- **Speed:** the index is built once per language, the first time search opens (a few milliseconds).
+- **Code:** `src/search.ts` (index and matching, unit-tested), `src/ui/search.ts` (screen), the one-card
+  deck in `src/ui/deck.ts` (`foundDeck`).

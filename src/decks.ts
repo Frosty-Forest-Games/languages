@@ -24,7 +24,7 @@ export interface Deck {
    * note). A personal pack also keeps archived cards (with a 📦 mark); Starred leaves them out, as
    * every other deck does.
    */
-  pack?: 'starred' | 'own';
+  pack?: 'starred' | 'own' | 'search';
   /** A condition checked each time the deck is drawn (⭐ Starred: the card is still starred). */
   keep?: (card: Card) => boolean;
 }

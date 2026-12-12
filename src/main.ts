@@ -24,6 +24,7 @@ import { h, sheet } from './ui/dom';
 import { groupScreen, menuScreen, sectionScreen, type Screen } from './ui/home';
 import { flag, icon, type IconName } from './ui/icons';
 import { settingsScreen } from './ui/settings';
+import { openSearch, searchScreen } from './ui/search';
 import { setupOffline } from './pwa';
 
 const app = document.getElementById('app')!;
@@ -101,7 +102,9 @@ function topBar(ctx: Ctx): HTMLElement {
   return h('header', { class: 'topbar' },
     h('button', { class: 'lang-btn', onclick: () => languageSheet(c.code), 'aria-label': `Language: ${c.name}. Tap to change.` },
       flag(c.code, 30), h('span', null, c.name), h('span', { class: 'caret' }, icon('down', 18))),
-    h('button', { class: 'icon-btn', 'aria-label': 'Settings', onclick: () => go(`#/${c.code}/settings`) }, icon('settings', 24)));
+    h('div', { class: 'topbar-actions' },
+      h('button', { class: 'icon-btn', 'aria-label': 'Search', onclick: () => go(openSearch(ctx, ctx.route, location.hash)) }, icon('search', 24)),
+      h('button', { class: 'icon-btn', 'aria-label': 'Settings', onclick: () => go(`#/${c.code}/settings`) }, icon('settings', 24))));
 }
 
 function subBar(screen: Screen): HTMLElement | null {
@@ -150,7 +153,7 @@ async function render(): Promise<void> {
   const [data] = await Promise.all([loadLanguage(route.lang), loadSisters(route.lang)]);
   if (token !== renderToken) return; // a newer navigation started meanwhile
 
-  const ctx = makeCtx(data, route, go, () => void render());
+  const ctx = makeCtx(data, route, go, () => void render(), goBack);
   applyTheme(route.lang);
 
   const sameScreen = location.hash === lastHash;
@@ -160,7 +163,8 @@ async function render(): Promise<void> {
     route.name === 'section' ? sectionScreen(ctx, route.section)
     : route.name === 'group' ? groupScreen(ctx, route.section, route.group)
     : route.name === 'menu' ? menuScreen(ctx, route.section, route.key)
-    : route.name === 'deck' || route.name === 'pack' ? deckScreen(ctx, route)
+    : route.name === 'deck' || route.name === 'pack' || route.name === 'found' ? deckScreen(ctx, route)
+    : route.name === 'search' ? searchScreen(ctx)
     : route.name === 'packs' ? packsScreen(ctx)
     : route.name === 'archive' ? archiveScreen(ctx)
     : route.name === 'check' ? checkScreen(ctx, `#/${route.lang}/settings`)
@@ -190,7 +194,7 @@ async function render(): Promise<void> {
     else visited.push(location.hash);
   }
   lastHash = location.hash;
-  if (!['settings', 'check', 'reported', 'languages'].includes(route.name)) setLastRoute(location.hash, route.lang);
+  if (!['settings', 'check', 'reported', 'languages', 'search', 'found'].includes(route.name)) setLastRoute(location.hash, route.lang);
   document.title = `${config.flag} ${config.name} · Flash cards`;
   screen.mounted?.();
 }
