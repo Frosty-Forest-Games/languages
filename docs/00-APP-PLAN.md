@@ -557,6 +557,10 @@ Stop after each phase so the owner can test it on his phone. Commit to git after
   top bar searches the open language, every deck, live as you type, ignoring case and accents; results
   open as a card with all its buttons. Built once in shared code, tested in Georgian and French, and part
   of the new-language checklist (§15, step 10).
+- [x] **🙋 About me, Georgian part 1 (Dec 2026)** (§19, `docs/TASK-search-and-about-me.md` Session 2):
+  the About me category in Words and Phrases (pinned), Level chips 1 · 2 · 3 · All, the new 📜 story
+  card, the Georgian About me words (all eight groups) and the Who I am, My work and Escape rooms phrases
+  and stories, with audio. Next: the other six phrase groups (Session 3), then the other languages.
 - [ ] **Later: backup and pack order** (§14, not built yet): export / import of packs and stars, and
   reordering the cards inside a pack.
 - [ ] **Later: Categories** for every language, a few at a time (continuing batch 1).
@@ -836,6 +840,10 @@ all nine languages in Dec 2026.
 10. **🔍 Search** (§18): the 🔍 button opens search with the keyboard ready, on the tab's filter; a
    card's text typed in capitals and without accents finds it; the result opens with ☆ / 📌 / 📦; Back
    keeps the query; nonsense shows "No results"; an archived card is found with 📦.
+11. **🙋 About me** (§19), once the language has its About me cards: the pinned 🙋 tile in Words and
+   Phrases opens the menu with "All about me" first; a Phrases sub-deck shows the Level chips and goes
+   Level 1 → 2 → 3; a 📜 story shows its paragraph, a tapped sentence shows its readings and plays, and
+   ▶ Play all plays them in turn; the Quiz skips stories.
 
 ---
 
@@ -902,7 +910,8 @@ sign must be explained where it is seen:
   variants, every row of the 📖 Forms tables (the result says which form matched: "→ წავედი"), the
   verbal noun, Swedish noun forms, letters and their names, reading-rule patterns and examples, English
   cards' definitions and examples, and the user's own 📌 pack names (a matching pack opens the pack).
-  The 📜 story cards of About me (Session 2) are to be added to the index when they're built.
+  The 📜 story cards' sentences and their meanings are in the index too (the result says which sentence
+  matched).
 - **How:** live as you type. Case, accents and marks are ignored (`zolty` finds `żółty`, `cafe` finds
   `café`, Georgian capitals find small letters); apostrophes are dropped (`cest` finds `c'est`).
   Order: exact match, then the text starting with the query, then a word starting with it, then
@@ -915,3 +924,36 @@ sign must be explained where it is seen:
 - **Speed:** the index is built once per language, the first time search opens (a few milliseconds).
 - **Code:** `src/search.ts` (index and matching, unit-tested), `src/ui/search.ts` (screen), the one-card
   deck in `src/ui/deck.ts` (`foundDeck`).
+
+## 19. 🙋 About me and 📜 story cards (Dec 2026)
+
+Source text and rules: `docs/TASK-search-and-about-me.md` Part 2. Built in shared code; Georgian first.
+
+- **The category:** `about-me` (🙋 About me), in both Words and Phrases, `pinned: true` (it sits in the
+  pinned grid, after Learn First and before the normal categories). Its nine sub-decks: `me-who` 👋 Who
+  I am, `me-work` 💼 My work, `me-escape` 🧩 Escape rooms and puzzle games, `me-writing` ✍️ Writing and
+  game design, `me-voice` 🎙 Voice acting, `me-dnd` 🎲 D&D and my channel, `me-interests` 🎮 My interests,
+  `me-languages` 🌍 My languages, `me-favourites` ⭐ My favourites. For now it is defined in each
+  language's `config.json` (Georgian so far), since a category only shows once the language has its
+  cards; the menu's first deck is named by the category's `allName` ("All about me").
+- **Levels:** an About me card has `level`: 1 "In one sentence", 2 "A bit more", 3 "The full story"
+  (📜 stories). A deck whose cards have levels is sorted Level 1 → 2 → 3 (file order kept inside a
+  level), and when it has more than one level its start row gets **Level chips 1 · 2 · 3 · All**
+  (several can be on; none, or all of them, means All; remembered per deck). Phrases show a small
+  "Level 2 · A bit more" tag. A card without `level` (an existing card reused in About me, such as
+  "I live in Tbilisi") counts as Level 1. Words are all Level 1, so word decks show no chips.
+- **📜 Story card** (`"type": "story"`, a phrase card): `sentences` is the paragraph, sentence by
+  sentence; each sentence has `text`, `ipa`, `soundEn`, `soundRu`, `en`, `ru`, `breakdown` and its own
+  `audio` (`audio/<lang>/phrases/<id>.s1.mp3`…). The card's `text` is the sentences joined with spaces
+  (check-data enforces it), its `audio` the whole paragraph, and its `en` / `ru` the story's title. No
+  card-level readings. The card shows the paragraph with each sentence tappable (the panel below it
+  shows that sentence's readings, meaning and word by word, and plays it), ▶ Play all (the sentences in
+  turn, highlighted as they play), and a collapsible Translation. Test mode shows the paragraph; the
+  Quiz skips stories and never uses them as wrong answers. Search finds a story by any sentence.
+- **Blanks:** name, age and durations are written `___` (privacy). Readings keep `___`; the card's
+  `say` has "…" in its place, so the recording pauses there; `context` says what to put in.
+- **Concepts:** every About me card has a `concept` starting with `me-` (stories: their id), so each
+  language gets the same cards. Existing cards reused in About me keep their own concept.
+- **Code:** `byLevel` / `cardLevel` in `src/decks.ts`, the chips in `src/ui/deck.ts` (`levelRow`),
+  `storyFull` in `src/ui/cards.ts`, `playAll` in `src/ui/audio.ts`, `isStory` in `src/quiz.ts`;
+  check-data's `checkStory`; generate-audio makes the sentence files.

@@ -202,6 +202,27 @@ async function checkLang(browser, lang) {
     ok(page.url().endsWith(`#/${lang}/${sec.id}`), `${lang} Back from search returns to ${sec.name}`);
   }
 
+  // ---- 🙋 About me (§19): the pinned tile, "All about me", Level chips, a 📜 story
+  if (cfg.sections.some((s) => (s.categories ?? []).some((c) => c.id === 'about-me'))) {
+    await open(`#/${lang}/phrases`);
+    ok(await page.locator('.pinned-grid .tile-title:text-is("About me")').count() === 1, `${lang} 🙋 About me is a pinned tile in Phrases`);
+    await open(`#/${lang}/phrases/menu/cat.about-me`);
+    ok(/All about me/.test(await page.locator('.home').innerText()), `${lang} About me menu starts with "All about me"`);
+    await open(`#/${lang}/phrases/deck/cat.me-who`);
+    await click('.start-btn:has-text("In order")');
+    ok(await page.locator('.level-chip').count() === 4, `${lang} Level chips 1 · 2 · 3 · All`);
+    ok(/Level 1/.test(await page.locator('.card').innerText()), `${lang} In order starts at Level 1`);
+    await click('.level-chip:text-is("3")');
+    ok(await page.locator('.card.story').count() === 1, `${lang} Level 3 shows a 📜 story`);
+    await click('.story-sentence');
+    ok(await page.locator('.story-panel .pron').count() === 1 && await page.locator('.story-sentence.on').count() === 1, `${lang} a tapped sentence shows its readings`);
+    ok(await page.locator('.story-play').count() === 1, `${lang} the story has ▶ Play all`);
+    await page.screenshot({ path: `${SHOTS}/19-${lang}-story.png` });
+    await click('.level-chip:text-is("All")');
+    await open(`#/${lang}/words/deck/cat.about-me`);
+    ok(await page.locator('.level-chip').count() === 0, `${lang} About me words: no Level chips (all Level 1)`);
+  }
+
   ok(errors.length === 0, `${lang} no errors ${errors.join(' | ')}`);
   console.log(`${lang}: checked ${n0} decks`);
   await ctx.close();

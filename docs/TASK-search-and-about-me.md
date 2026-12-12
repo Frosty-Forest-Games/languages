@@ -232,6 +232,8 @@ Russian translations.
    Session 2: add the 📜 story cards' sentences to the search index (`src/search.ts`, `fieldsOf`).
 2. **Session 2:** the About me structure (category, levels and chips, 📜 story card type) +
    **Georgian** words (§2.5) + the Who I am, Work and Escape rooms phrases and stories
+   **Done (Dec 2026):** see `00-APP-PLAN.md` §19 and `01-georgian.md` "🙋 About me"; checklist step 11.
+   The About me category is in the Georgian config for now; each new language adds it to its own config.
 3. **Session 3:** **Georgian**: the remaining phrases and stories (Writing, Voice, D&D, Interests,
    Languages, Favourites) + audio. The owner checks it on his phone.
 4. **Session 4+:** the other languages, **2–3 languages per session** (the content is identical, so

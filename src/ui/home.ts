@@ -260,7 +260,7 @@ export function menuScreen(ctx: Ctx, sid: SectionId, key: string): Screen | null
     title: menu.title,
     back: group ? groupHash(lang, sid, group.id) : sectionHash(lang, sid),
     body: h('div', { class: 'home' },
-      feature(ctx, { icon: 'layers', title: key === 'lf' ? first.title : `All ${menu.title.toLowerCase()}`, subtitle: `Every card in ${menu.title}`, cards: first.cards, href: deckHash(lang, sid, first.key), quizHref: deckHash(lang, sid, first.key, true), primary: true }),
+      feature(ctx, { icon: 'layers', title: key === 'lf' || first.title !== 'All' ? first.title : `All ${menu.title.toLowerCase()}`, subtitle: `Every card in ${menu.title}`, cards: first.cards, href: deckHash(lang, sid, first.key), quizHref: deckHash(lang, sid, first.key, true), primary: true }),
       sectionTitle(key === 'lf' ? 'Step by step' : 'Decks'),
       h('div', { class: 'list' }, rest.map((it) =>
         tile(ctx, { emoji: it.icon, title: it.title, cards: it.cards, href: deckHash(lang, sid, it.key), quizHref: deckHash(lang, sid, it.key, true), cls: 'row' })))),

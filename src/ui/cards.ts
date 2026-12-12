@@ -294,11 +294,11 @@ function breakdownList(card: WordCard, list: NonNullable<WordCard['breakdown']>)
 function storyFull(card: WordCard, ctx: CardCtx): HTMLElement {
   const sentences = card.sentences ?? [];
   const spans = sentences.map((s, i) => h('span', {
-    class: 'story-sentence', role: 'button', tabindex: '0', lang: card.lang,
+    class: 'story-sentence no-tap', role: 'button', tabindex: '0', lang: card.lang,
     onclick: (e: Event) => { e.stopPropagation(); pick(i, true); },
     onkeydown: (e: KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); pick(i, true); } },
   }, s.text));
-  const panel = h('div', { class: 'story-panel' }, h('p', { class: 'story-help' }, 'Tap a sentence to see how to read it and what it means.'));
+  const panel = h('div', { class: 'story-panel no-tap' }, h('p', { class: 'story-help' }, 'Tap a sentence to see how to read it and what it means.'));
   let picked = -1;
   function mark(i: number) {
     spans.forEach((el, k) => el.classList.toggle('on', k === i));
@@ -332,7 +332,7 @@ function storyFull(card: WordCard, ctx: CardCtx): HTMLElement {
     h('div', { class: 'card-hero' },
       h('div', { class: 'tags' }, h('span', { class: 'story-tag' }, '📜 Story'), levelTag(card)),
       h('div', { class: 'meaning' }, h('div', { class: 'en' }, card.en), h('div', { class: 'ru', lang: 'ru' }, card.ru))),
-    h('p', { class: 'story-text' }, spans.flatMap((el, i) => (i ? [' ', el] : [el]))),
+    h('p', { class: 'story-text no-tap' }, spans.flatMap((el, i) => (i ? [' ', el] : [el]))),
     playBtn && h('div', { class: 'story-actions' }, playBtn),
     panel,
     h('details', { class: 'detail story-translation' },

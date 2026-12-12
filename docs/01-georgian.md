@@ -565,6 +565,27 @@ problem, Help!) are not repeated as phrases.
 - Not done (optional in the task): a 👂 quiz question with a random variant (quizzes come last), and
   tapping a breakdown word to open its card.
 
+### 🙋 About me (Dec 2026, `TASK-search-and-about-me.md` Session 2; plan §19)
+- **Words** (`words/about-me.json`, 117 new cards, all Level 1, concepts `me-…`) for all eight groups of
+  §2.5, plus 17 existing cards that joined the sub-decks (ოჯახი, ცოლი, ოთახი, გასაღები, კოდი, დოკუმენტი,
+  ფოტოსურათი, ვპოულობ, რუკა, ვიდეო, ფილმი, წიგნი, ენა, ვლაპარაკობ, ვსწავლობ, თარგმანი, აპლიკაცია).
+  Merged where Georgian has one word: board game = tabletop game (სამაგიდო თამაში); RPG = role-playing
+  game (როლური თამაში); quest = city quest (ქვესთი, in three sub-decks); voiceover = to voice
+  (გახმოვანება); writer = author (მწერალი). "To record" is `chatsera-record` (ჩაწერა is also the doctor's
+  appointment card). MMORPG is ონლაინ როლური თამაში (Latin abbreviations aren't read well by the voice).
+- **Phrases** (`phrases/about-me.json`): 👋 Who I am L1 6 + L2 7, 💼 My work L1 7 + L2 6, 🧩 Escape rooms
+  L1 5 + L2 11, and 7 📜 stories (My roots, My wife, What I do, How I started, What is an escape room?,
+  A detective game in a folder, The monster hunter). "My name is…" (მე მქვია…) and "I live in Tbilisi" are
+  the existing cards, added to Who I am.
+- Choices: escape room = ესქეიპ რუმი (also ქვესთ რუმი), game designer = გეიმ-დიზაინერი, "I make" = ვქმნი
+  (I create), "I moved here" = გადმოვედი (towards the speaker, since he lives in Georgia), "I'm married" =
+  დაქორწინებული ვარ (also ცოლიანი ვარ), "met at school" = ერთმანეთი სკოლაში გავიცანით, school sweethearts =
+  სკოლაში ერთმანეთი შეგვიყვარდა, live-action game = "in some games actors play with you" (no set term).
+- Doubts noted on the cards: escape room, voice actor, city quest, narrative design, worldbuilding, game
+  system, AR, game master, dungeon, B-movie, space opera, juggling, werewolf, school sweetheart, the
+  spelling of გეიმ-დიზაინერი.
+- Blanks: `___` for age and durations; the recording says "…" there (a pause).
+
 ---
 
 ## 5. Example data
