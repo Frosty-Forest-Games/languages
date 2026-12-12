@@ -958,3 +958,5 @@ Source text and rules: `docs/TASK-search-and-about-me.md` Part 2. Built in share
 - **Code:** `byLevel` / `cardLevel` in `src/decks.ts`, the chips in `src/ui/deck.ts` (`levelRow`),
   `storyFull` in `src/ui/cards.ts`, `playAll` in `src/ui/audio.ts`, `isStory` in `src/quiz.ts`;
   check-data's `checkStory`; generate-audio makes the sentence files.
+- **To read them all:** `npm run about-me-doc -- --lang <code>` writes `docs/about-me/<code>.md`: every
+  word, phrase and story with readings, meanings and the checker's questions (⚠), sub-deck by sub-deck.

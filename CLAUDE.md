@@ -44,6 +44,8 @@
 - `npm run check-data`: check all data files; run after every content batch
 - `npm run concepts`: export the Georgian concept list to `data/concepts.json`
 - `npm run missing-concepts -- --lang <code>`: what a language lacks compared with Georgian (start of every fill-in session)
+- `npm run about-me-doc -- --lang <code>`: all 🙋 About me cards of a language as one document, `docs/about-me/<code>.md`
+  (run it again after changing About me cards)
 - `npm run checklist -- <codes>`: the new-language checklist in a phone-sized browser (after
   `npm run build` and `npx vite preview --port 4177`)
 - File layout and data decisions: `docs/00-APP-PLAN.md` §11

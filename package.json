@@ -12,7 +12,8 @@
     "audio": "node scripts/generate-audio.ts",
     "checklist": "node scripts/checklist.cjs",
     "concepts": "node scripts/export-concepts.ts",
-    "missing-concepts": "node scripts/missing-concepts.ts"
+    "missing-concepts": "node scripts/missing-concepts.ts",
+    "about-me-doc": "node scripts/about-me-doc.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
