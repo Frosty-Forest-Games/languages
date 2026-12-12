@@ -21,6 +21,8 @@ export interface CategoryDef {
   subdecks?: SubdeckDef[];
   /** A language's own new category: placed right after this category (otherwise at the end). */
   after?: string;
+  /** The name of its "All" deck, when not just "All" (🙋 About me: "All about me"). */
+  allName?: string;
 }
 
 /** English "General" / "Specialist" tiles: each opens a grid of decks, optionally under sub-headings. */
@@ -181,6 +183,18 @@ export interface AlsoSaid {
   region?: string;
 }
 
+/** One sentence of a 📜 story card. */
+export interface StorySentence {
+  text: string;
+  ipa: string;
+  soundEn: string;
+  soundRu: string;
+  en: string;
+  ru: string;
+  breakdown?: TextWithMeaning[];
+  audio?: string;
+}
+
 /** Audio is a path ("audio/ka/words/x.mp3") or, for Spanish, one path per variant. */
 export type AudioRef = string | Record<string, string>;
 
@@ -228,8 +242,19 @@ interface CardCommon {
 }
 
 export interface RawWordCard extends CardCommon, Partial<WordFields> {
-  /** "verb": the card shows the verbal noun, a tag and the 📖 Forms button. */
-  type?: 'verb';
+  /**
+   * "verb": the card shows the verbal noun, a tag and the 📖 Forms button.
+   * "story": a 📜 story card, a short paragraph of `sentences` (plan §19).
+   */
+  type?: 'verb' | 'story';
+  /** 🙋 About me cards: 1 "In one sentence", 2 "A bit more", 3 "The full story" (📜 story cards). */
+  level?: 1 | 2 | 3;
+  /**
+   * 📜 Story cards: the paragraph, sentence by sentence. Each sentence has its own readings, meaning,
+   * breakdown and audio (audio/<lang>/phrases/<card id>.s1.mp3…). The card's `text` is the sentences
+   * joined, its `audio` the whole paragraph, and its `en` / `ru` the story's title.
+   */
+  sentences?: StorySentence[];
   /** Verbs: the dictionary form (Georgian has no infinitive: the verbal noun წერა "writing"). */
   noun?: ReadWord & { soundEn?: string; en: string; ru: string };
   /** Verbs: a key of the config's conjugation.tags ("regular", "irregular", "upside-down"). */

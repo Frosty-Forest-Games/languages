@@ -2,7 +2,7 @@
 // buttons at the bottom. The same screen shows every deck, ⭐ Starred and 📌 personal packs included.
 import type { Card, Mode } from '../types';
 import { audioUrl } from '../data';
-import { getDeck, getPackDeck, sectionCards, type Deck } from '../decks';
+import { cardLevel, getDeck, getPackDeck, sectionCards, type Deck } from '../decks';
 import { inAnyPack, toggleId } from '../packs';
 import { makeRound, quizOn, quizTypesFor, type Question, type QuizEnv } from '../quiz';
 import { newSeed, seededRandom, shuffle } from '../random';
@@ -11,7 +11,7 @@ import { deckHash, deckParent, packHash, packsHash, type Ctx, type Route } from 
 import { editPackSheet, pinSheet } from './packs';
 import { isVisible } from '../variants';
 import { play, playUrl } from './audio';
-import { cardAudio, faceNote, pickFace, renderFront, renderFull, type Face } from './cards';
+import { cardAudio, faceNote, LEVEL_NAMES, pickFace, renderFront, renderFull, type Face } from './cards';
 import { buzz, h, sheet, toast, type Child } from './dom';
 import type { Screen } from './home';
 import { glyphFor } from '../letters';
@@ -99,9 +99,12 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
     (!!deck.pack || ctx.visible(c)) && (deck.pack === 'own' || deck.pack === 'search' || !ctx.archived.has(c.id)) && (!deck.keep || deck.keep(c));
   const starredHere = (): number => (deck.generate ? 0 : deckCards().filter((c) => inDeck(c) && ctx.starred.has(c.id)).length);
   /** The deck's cards with "⭐ only" applied, in the deck's own order. */
+  /** 🙋 About me: the Level chips picked (none, or a level the deck doesn't have = All). */
+  const pickedLevels = (): number[] => (deck.levels ? (state.levels ?? []).filter((l) => deck.levels!.includes(l)) : []);
   const pool = (): Card[] => {
     if (state.starOnly && !starredHere()) state.starOnly = false; // the last star was taken away
-    return deckCards().filter((c) => inDeck(c) && (!state.starOnly || ctx.starred.has(c.id)));
+    const levels = pickedLevels();
+    return deckCards().filter((c) => inDeck(c) && (!state.starOnly || ctx.starred.has(c.id)) && (!levels.length || levels.includes(cardLevel(c))));
   };
   const ordered = (): Card[] => {
     const cards = pool();
@@ -264,6 +267,32 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
       newRun();
       draw();
     } else show(ordered()[0], 'next');
+  }
+
+  /** Level chips: 1 · 2 · 3 · All. Several levels can be on at once; none (or every one) means All. */
+  function toggleLevel(level: number | null) {
+    let picked = pickedLevels();
+    if (level === null) picked = [];
+    else picked = picked.includes(level) ? picked.filter((l) => l !== level) : [...picked, level].sort();
+    if (picked.length === deck.levels!.length) picked = [];
+    state.levels = picked;
+    atEnd = false;
+    buzz();
+    if (state.mode === 'quiz') {
+      newRun();
+      draw();
+    } else show(ordered()[0], 'next');
+  }
+
+  function levelRow(): HTMLElement | null {
+    if (!deck.levels || deck.levels.length < 2) return null;
+    const picked = pickedLevels();
+    const chip = (label: string, on: boolean, title: string, onclick: () => void) =>
+      h('button', { class: `start-btn level-chip ${on ? 'on' : ''}`, 'aria-pressed': String(on), title, onclick }, label);
+    return h('div', { class: 'level-row', role: 'group', 'aria-label': 'Levels' },
+      h('span', { class: 'level-row-label' }, 'Level'),
+      deck.levels.map((l) => chip(String(l), picked.includes(l), LEVEL_NAMES[l] ?? '', () => toggleLevel(l))),
+      chip('All', !picked.length, 'Every level', () => toggleLevel(null)));
   }
 
   function startRow(): HTMLElement {
@@ -567,7 +596,7 @@ export function deckScreen(ctx: Ctx, route: Extract<Route, { name: 'deck' | 'pac
   }
 
   function draw(direction?: 'next' | 'prev') {
-    root.replaceChildren(modeBar(), ...(single ? [] : [startRow()]), ...(state.mode === 'quiz' ? quizStage() : cardStage(direction)).filter(Boolean) as Node[]);
+    root.replaceChildren(modeBar(), ...(single ? [] : [startRow(), levelRow()].filter((x): x is HTMLElement => !!x)), ...(state.mode === 'quiz' ? quizStage() : cardStage(direction)).filter(Boolean) as Node[]);
   }
 
   function onKey(e: KeyboardEvent) {

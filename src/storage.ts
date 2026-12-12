@@ -179,6 +179,8 @@ export interface DeckState {
   cardId?: string;
   /** "⭐ only": the deck shows only its starred cards. */
   starOnly?: boolean;
+  /** 🙋 About me decks: the Level chips picked (none = All). */
+  levels?: number[];
 }
 
 export function getDeckState(code: LangCode, deckId: string): DeckState | undefined {

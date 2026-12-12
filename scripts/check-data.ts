@@ -63,6 +63,22 @@ function checkNotes(at: string, lang: string, obj: Record<string, unknown>): voi
   for (const e of (obj.exceptions as unknown[] | undefined) ?? []) checkNote(at, lang, e, 'exceptions');
 }
 
+// ---------- 📜 Story cards (plan §19) ----------
+function checkStory(at: string, c: Record<string, unknown>): void {
+  const list = c.sentences as Record<string, unknown>[] | undefined;
+  if (!Array.isArray(list) || list.length < 2) return void warn(at, 'a story card needs "sentences": a list of at least 2');
+  for (const [i, st] of list.entries()) {
+    const where = `${at} sentence ${i + 1}`;
+    for (const f of ['text', 'ipa', 'soundEn', 'soundRu', 'en', 'ru']) if (!st[f]) warn(where, `missing "${f}"`);
+    for (const b of (st.breakdown as Record<string, unknown>[] | undefined) ?? [])
+      if (!b.soundRu) warn(where, `breakdown word "${b.text}" needs "soundRu" (how to read it)`);
+    if (st.audio !== undefined && (typeof st.audio !== 'string' || !st.audio.endsWith('.mp3'))) warn(where, 'audio must be an .mp3 path');
+  }
+  const joined = list.map((st) => st.text).join(' ');
+  if (c.text !== joined) warn(at, 'a story card\'s "text" must be its sentences joined with spaces (search and Test mode show it)');
+  if (c.level !== undefined && c.level !== 3) warn(at, 'story cards are level 3 ("The full story")');
+}
+
 // ---------- Diagrams (English): data/<lang>/diagrams/<deck>.svg, parts marked data-part="…" ----------
 const diagramCache = new Map<string, Set<string> | null>();
 function diagramParts(lang: string, deck: string): Set<string> | null {
@@ -248,7 +264,11 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
           }
           for (const e of ('letter' in c ? (c.examples as Record<string, unknown>[] | undefined) ?? [] : []))
             if (!e.soundRu) warn(at, `example "${e.text}" needs "soundRu" (how to read it)`);
-          if (c.type !== undefined || c.tenses !== undefined) checkVerb(at, lang, c, config.conjugation);
+          if ((c.type !== undefined && c.type !== 'story') || c.tenses !== undefined) checkVerb(at, lang, c, config.conjugation);
+          // 🙋 About me levels and 📜 story cards (plan §19).
+          if (c.level !== undefined && ![1, 2, 3].includes(c.level as number)) warn(at, 'level must be 1, 2 or 3');
+          if (c.type === 'story') checkStory(at, c);
+          else if (c.sentences !== undefined) warn(at, '"sentences" belong on story cards: add "type": "story"');
           const ex = c.example as Record<string, unknown> | undefined;
           if (ex && typeof ex === 'object' && !ex.soundRu) warn(at, 'example needs "soundRu" (how to read it)');
         }
@@ -273,7 +293,7 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
           for (const v of (c.onlyIn as string[] | undefined) ?? []) if (!variantCodes.has(v)) warn(at, `unknown variant "${v}" in onlyIn`);
           // Every field must exist either on the card or in every variant that applies.
           const applies = (c.onlyIn as string[] | undefined) ?? (variants ? [...variantCodes] : []);
-          for (const f of ['text', 'ipa', 'soundEn', 'soundRu']) {
+          for (const f of c.type === 'story' ? ['text'] : ['text', 'ipa', 'soundEn', 'soundRu']) {
             if (c[f] !== undefined) continue;
             if (!applies.length) warn(at, `missing "${f}"`);
             else for (const v of applies) if (variants?.[v]?.[f] === undefined) warn(at, `missing "${f}" (not on the card, nor in variant "${v}")`);

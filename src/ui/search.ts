@@ -53,7 +53,7 @@ const LIMIT = 60;
 function typeOf(card: Card): { icon: string; name: string } {
   if (card.kind === 'letter') return { icon: '🔠', name: 'Letter' };
   if (card.kind === 'reading') return { icon: '🔈', name: 'Reading' };
-  if (card.kind === 'word' && (card as { type?: string }).type === 'story') return { icon: '📜', name: 'Story' };
+  if (card.kind === 'word' && card.type === 'story') return { icon: '📜', name: 'Story' };
   if (card.kind === 'word' && isVerb(card)) return { icon: '📖', name: 'Verb' };
   if (card.section === 'phrases') return { icon: '💬', name: 'Phrase' };
   return { icon: '🔤', name: 'Word' };

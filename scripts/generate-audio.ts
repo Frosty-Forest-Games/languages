@@ -170,6 +170,9 @@ function collectJobs(): { jobs: Job[]; warnings: string[] } {
               for (const [person, form] of Object.entries(data.forms))
                 add(verbFormAudio({ ...c, lang } as unknown as WordCard, tense, person), say(form), voices, `${where} ${tense} ${person}`);
           }
+          // 📜 Story cards: one file per sentence (the card's own audio is the whole paragraph).
+          for (const [i, st] of ((c.sentences as Raw[] | undefined) ?? []).entries())
+            add(st.audio, say(st), voices, `${where} sentence ${i + 1}`);
           // "Also said" variants of a phrase: each has its own file.
           // A regional one (German 🇦🇹 / 🇨🇭) is said in that region's voice.
           for (const a of (c.alsoSaid as Raw[] | undefined) ?? [])

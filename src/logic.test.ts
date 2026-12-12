@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { LANG_ORDER, configs, loadLanguage, mergeCategories, myLanguages } from './data';
-import { categoryCards, getDeck, getMenu, getPackDeck, learnFirstCards } from './decks';
+import { byLevel, cardLevel, categoryCards, getDeck, getMenu, getPackDeck, learnFirstCards } from './decks';
 import { conceptIndex, sisterCodes, sisterWords } from './sisters';
 import { STARRED, createPack, deletePack, inAnyPack, nextPackName, removeFromPack, renamePack, resolveIds, toggleId, togglePackCard } from './packs';
 import type { LangCode } from './types';
@@ -18,7 +18,7 @@ import trNumberParts from '../data/tr/number-parts.json';
 import deNumberParts from '../data/de/number-parts.json';
 import ptNumberParts from '../data/pt/number-parts.json';
 import nlNumberParts from '../data/nl/number-parts.json';
-import { makeQuestion, makeRound, quizOn, quizTypesFor, type QuizEnv } from './quiz';
+import { isStory, makeQuestion, makeRound, quizOn, quizTypesFor, type QuizEnv } from './quiz';
 import { seededRandom, shuffle } from './random';
 import { parseRich, plainRich } from './rich';
 import { cardLines, noteText, reportText, reviewText } from './review';
@@ -1009,5 +1009,71 @@ describe('🔍 search', () => {
     expect(searchPacks(packs, 'kitch').map((p) => p.id)).toEqual(['p1']);
     expect(searchPacks(packs, 'words').map((p) => p.id)).toEqual(['p1']);
     expect(searchPacks(packs, 'zzz')).toEqual([]);
+  });
+});
+
+describe('🙋 About me: levels and 📜 story cards', () => {
+  const word = (id: string, level?: 1 | 2 | 3, extra: Partial<WordCard> = {}): Card => ({
+    id, kind: 'word', lang: 'ka', section: 'phrases', categories: ['me-who'], verified: false,
+    text: id, en: `en ${id}`, ru: `ru ${id}`, ipa: '', soundEn: '', soundRu: '', level, ...extra,
+  } as WordCard);
+  const story = (id: string) => word(id, 3, {
+    type: 'story', text: 'ერთი. ორი.', en: 'A story', ru: 'История',
+    sentences: [
+      { text: 'ერთი.', ipa: 'ɛrtʰi', soundEn: 'ERti', soundRu: 'э́рти', en: 'One.', ru: 'Один.' },
+      { text: 'ორი.', ipa: 'ɔri', soundEn: 'ori', soundRu: 'ори', en: 'Two.', ru: 'Два.' },
+    ],
+  });
+
+  it('sorts a deck level 1 → 2 → 3, keeping file order within a level', () => {
+    const cards = [word('a', 2), word('b', 1), story('c'), word('d', 1), word('e', 2)];
+    const { cards: sorted, levels } = byLevel(cards);
+    expect(sorted.map((c) => c.id)).toEqual(['b', 'd', 'a', 'e', 'c']);
+    expect(levels).toEqual([1, 2, 3]);
+  });
+
+  it('leaves decks without levels alone, and counts a card without a level as level 1', () => {
+    const cards = [word('a'), word('b')];
+    expect(byLevel(cards)).toEqual({ cards });
+    expect(cardLevel(word('x'))).toBe(1);
+  });
+
+  it('skips story cards in the quiz and never offers them as wrong answers', () => {
+    const pool = [story('s1'), story('s2'), word('a', 1), word('b', 1), word('c', 1), word('d', 2)];
+    const env: QuizEnv = { pool, wider: pool, enabled: () => true, variants: null, variantInfo: {}, audio: () => undefined, rng: seededRandom(7) };
+    expect(isStory(pool[0])).toBe(true);
+    expect(makeQuestion(pool[0], env)).toBeNull();
+    const round = makeRound(pool, env, 20);
+    expect(round.length).toBeGreaterThan(0);
+    for (const q of round) {
+      expect(isStory(q.card)).toBe(false);
+      expect(q.options.some((o) => o.label === 'A story' || o.label === 'ერთი. ორი.')).toBe(false);
+    }
+  });
+
+  it('finds a story by one of its sentences or their meaning', () => {
+    const ix = buildIndex([story('s1'), word('a', 1)]);
+    const hit = search(ix, 'ორი')[0];
+    expect(hit.card.id).toBe('s1');
+    expect(hit.via).toBe('ორი.');
+    expect(search(ix, 'Два')[0].card.id).toBe('s1');
+  });
+
+  it('Georgian About me decks: sorted by level, with Level chips and "All about me"', async () => {
+    const ka = await loadLanguage('ka');
+    for (const section of ['words', 'phrases'] as const) {
+      const menu = getMenu(ka, section, 'cat.about-me', all)!;
+      expect(menu.items[0].title).toBe('All about me');
+      const deck = getDeck(ka, section, 'cat.about-me', all)!;
+      expect(deck.cards.length).toBeGreaterThan(0);
+      const levels = deck.cards.map(cardLevel);
+      expect(levels).toEqual([...levels].sort());
+    }
+    const phrases = getDeck(ka, 'phrases', 'cat.me-who', all)!;
+    expect(phrases.levels).toEqual([1, 2, 3]);
+    for (const c of phrases.cards.filter(isStory)) {
+      const w = c as WordCard;
+      expect(w.text).toBe(w.sentences!.map((s) => s.text).join(' '));
+    }
   });
 });

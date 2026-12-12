@@ -1,0 +1,3524 @@
+[
+  {
+    "id": "tslis-var",
+    "concept": "me-im-x-years-old",
+    "text": "___ წლის ვარ",
+    "en": "I'm ___ years old",
+    "ru": "Мне ___ лет",
+    "ipa": "/___ t͡sʼlis vɑr/",
+    "soundEn": "___ ts'lees vahr",
+    "soundRu": "___ ц'лис вар",
+    "say": "… წლის ვარ",
+    "breakdown": [
+      {
+        "text": "წლის",
+        "soundRu": "ц'лис",
+        "en": "years (old); years (ago)",
+        "ru": "лет"
+      },
+      {
+        "text": "ვარ",
+        "soundRu": "вар",
+        "en": "I am",
+        "ru": "я есть"
+      }
+    ],
+    "context": "Вместо ___ скажите свой возраст числом, например {{ათი|а́-ти|десять}} или {{ოცდახუთი|о́ц-да-ху-ти|двадцать пять}}. В записи на месте ___ пауза. {{წლის|ц'лис|лет, букв. «года»}} не меняется: {{ოცი წლის ვარ|о́-ци ц'лис вар|мне двадцать лет}}.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/tslis-var.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "rusetshi-davibade",
+    "concept": "me-i-was-born-in-russia",
+    "text": "რუსეთში დავიბადე",
+    "en": "I was born in Russia",
+    "ru": "Я родился в России",
+    "ipa": "/rusɛtʰʃi dɑvibɑdɛ/",
+    "soundEn": "ROO-seht-shee DAH-vee-bah-deh",
+    "soundRu": "ру́-сэт-ши да́-ви-ба-дэ",
+    "breakdown": [
+      {
+        "text": "რუსეთში",
+        "soundRu": "ру́-сэт-ши",
+        "en": "in Russia",
+        "ru": "в России"
+      },
+      {
+        "text": "დავიბადე",
+        "soundRu": "да́-ви-ба-дэ",
+        "en": "I was born",
+        "ru": "я родился"
+      }
+    ],
+    "context": "{{დავიბადე|да́-ви-ба-дэ|я родился}} — одинаково для мужчины и женщины.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/rusetshi-davibade.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dakortsinebuli-var",
+    "concept": "me-im-married",
+    "text": "დაქორწინებული ვარ",
+    "en": "I'm married",
+    "ru": "Я женат",
+    "ipa": "/dɑkʰɔrt͡sʼinɛbuli vɑr/",
+    "soundEn": "DAH-kohr-ts'ee-neh-boo-lee vahr",
+    "soundRu": "да́-кор-ц'и-нэ-бу-ли вар",
+    "breakdown": [
+      {
+        "text": "დაქორწინებული",
+        "soundRu": "да́-кор-ц'и-нэ-бу-ли",
+        "en": "married",
+        "ru": "женат"
+      },
+      {
+        "text": "ვარ",
+        "soundRu": "вар",
+        "en": "I am",
+        "ru": "я есть"
+      }
+    ],
+    "context": "Мужчины говорят и {{ცოლიანი ვარ|цо́-ли-а-ни вар|я женат, букв. «я с женой»}}; женщины — {{გათხოვილი ვარ|га́т-хо-ви-ли вар|я замужем}}.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/dakortsinebuli-var.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kartuli-pesvebi-makvs",
+    "concept": "me-i-have-georgian-roots",
+    "text": "ქართული ფესვები მაქვს",
+    "en": "I have Georgian roots",
+    "ru": "У меня грузинские корни",
+    "ipa": "/kʰɑrtʰuli pʰɛsvɛbi mɑkʰvs/",
+    "soundEn": "KAHR-too-lee PEHS-veh-bee mahkvs",
+    "soundRu": "ка́р-ту-ли пэ́с-вэ-би маквс",
+    "breakdown": [
+      {
+        "text": "ქართული",
+        "soundRu": "ка́р-ту-ли",
+        "en": "Georgian",
+        "ru": "грузинские"
+      },
+      {
+        "text": "ფესვები",
+        "soundRu": "пэ́с-вэ-би",
+        "en": "roots",
+        "ru": "корни"
+      },
+      {
+        "text": "მაქვს",
+        "soundRu": "маквс",
+        "en": "I have",
+        "ru": "у меня есть"
+      }
+    ],
+    "categories": [
+      "me-who"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/kartuli-pesvebi-makvs.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chemi-ojakhi-sakartvelodan-polonetidan",
+    "concept": "me-my-family-is-from-georgia-poland-latvia-and-russia",
+    "text": "ჩემი ოჯახი საქართველოდან, პოლონეთიდან, ლატვიიდან და რუსეთიდან არის",
+    "en": "My family is from Georgia, Poland, Latvia and Russia",
+    "ru": "Моя семья из Грузии, Польши, Латвии и России",
+    "ipa": "/t͡ʃʰɛmi ɔd͡ʒɑχi sɑkʰɑrtʰvɛlɔdɑn pʼɔlɔnɛtʰidɑn lɑtʼviidɑn dɑ rusɛtʰidɑn ɑris/",
+    "soundEn": "CHEH-mee OH-jah-khee SAH-kahr-tveh-loh-dahn P'OH-loh-neh-tee-dahn LAHT'-vee-ee-dahn dah ROO-seh-tee-dahn AH-rees",
+    "soundRu": "чэ́-ми о́-джа-хи са́-кар-твэ-ло-дан п'о́-ло-нэ-ти-дан ла́т'-ви-и-дан да ру́-сэ-ти-дан а́-рис",
+    "breakdown": [
+      {
+        "text": "ჩემი",
+        "soundRu": "чэ́-ми",
+        "en": "my",
+        "ru": "мой, моя"
+      },
+      {
+        "text": "ოჯახი",
+        "soundRu": "о́-джа-хи",
+        "en": "family",
+        "ru": "семья"
+      },
+      {
+        "text": "საქართველოდან",
+        "soundRu": "са́-кар-твэ-ло-дан",
+        "en": "from Georgia",
+        "ru": "из Грузии"
+      },
+      {
+        "text": "პოლონეთიდან",
+        "soundRu": "п'о́-ло-нэ-ти-дан",
+        "en": "from Poland",
+        "ru": "из Польши"
+      },
+      {
+        "text": "ლატვიიდან",
+        "soundRu": "ла́т'-ви-и-дан",
+        "en": "from Latvia",
+        "ru": "из Латвии"
+      },
+      {
+        "text": "და",
+        "soundRu": "да",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "რუსეთიდან",
+        "soundRu": "ру́-сэ-ти-дан",
+        "en": "from Russia",
+        "ru": "из России"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть, является"
+      }
+    ],
+    "context": "«Из …» — окончание {{-იდან|и́-дан|из}}: {{საქართველოდან|са́-кар-твэ-ло-дан|из Грузии}}.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/chemi-ojakhi-sakartvelodan-polonetidan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "polonetshi-tseli-vtskhovrobdi",
+    "concept": "me-i-lived-in-poland-for-x-years",
+    "text": "პოლონეთში ___ წელი ვცხოვრობდი",
+    "en": "I lived in Poland for ___ years",
+    "ru": "Я жил в Польше ___ лет",
+    "ipa": "/pʼɔlɔnɛtʰʃi ___ t͡sʼɛli vt͡sʰχɔvrɔbdi/",
+    "soundEn": "P'OH-loh-neht-shee ___ TS'EH-lee VTSKHOHV-rohb-dee",
+    "soundRu": "п'о́-ло-нэт-ши ___ ц'э́-ли вцхо́в-роб-ди",
+    "say": "პოლონეთში … წელი ვცხოვრობდი",
+    "breakdown": [
+      {
+        "text": "პოლონეთში",
+        "soundRu": "п'о́-ло-нэт-ши",
+        "en": "in Poland",
+        "ru": "в Польше"
+      },
+      {
+        "text": "წელი",
+        "soundRu": "ц'э́-ли",
+        "en": "year",
+        "ru": "год"
+      },
+      {
+        "text": "ვცხოვრობდი",
+        "soundRu": "вцхо́в-роб-ди",
+        "en": "I lived",
+        "ru": "я жил"
+      }
+    ],
+    "context": "Вместо ___ скажите сколько лет числом, например {{ათი|а́-ти|десять}} или {{ოცდახუთი|о́ц-да-ху-ти|двадцать пять}}. В записи на месте ___ пауза. После числа — {{წელი|ц'э́-ли|год}} в единственном числе.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/polonetshi-tseli-vtskhovrobdi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mamachemis-ojakhi-sakartvelodan-aris",
+    "concept": "me-my-fathers-side-of-the-family-is-from-georgia",
+    "text": "მამაჩემის ოჯახი საქართველოდან არის",
+    "en": "My father's side of the family is from Georgia",
+    "ru": "Семья моего отца из Грузии",
+    "ipa": "/mɑmɑt͡ʃʰɛmis ɔd͡ʒɑχi sɑkʰɑrtʰvɛlɔdɑn ɑris/",
+    "soundEn": "MAH-mah-cheh-mees OH-jah-khee SAH-kahr-tveh-loh-dahn AH-rees",
+    "soundRu": "ма́-ма-чэ-мис о́-джа-хи са́-кар-твэ-ло-дан а́-рис",
+    "breakdown": [
+      {
+        "text": "მამაჩემის",
+        "soundRu": "ма́-ма-чэ-мис",
+        "en": "my father's",
+        "ru": "моего отца"
+      },
+      {
+        "text": "ოჯახი",
+        "soundRu": "о́-джа-хи",
+        "en": "family",
+        "ru": "семья"
+      },
+      {
+        "text": "საქართველოდან",
+        "soundRu": "са́-кар-твэ-ло-дан",
+        "en": "from Georgia",
+        "ru": "из Грузии"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть, является"
+      }
+    ],
+    "context": "{{მამაჩემი|ма́-ма-чэ-ми|мой отец}} — одно слово: {{მამა|ма́-ма|отец}} + {{ჩემი|чэ́-ми|мой}}.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/mamachemis-ojakhi-sakartvelodan-aris.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "dedachemis-ojakhi-polonetidan-latviidan",
+    "concept": "me-my-mothers-side-is-from-poland-latvia-and-russia",
+    "text": "დედაჩემის ოჯახი პოლონეთიდან, ლატვიიდან და რუსეთიდან არის",
+    "en": "My mother's side is from Poland, Latvia and Russia",
+    "ru": "Семья моей матери из Польши, Латвии и России",
+    "ipa": "/dɛdɑt͡ʃʰɛmis ɔd͡ʒɑχi pʼɔlɔnɛtʰidɑn lɑtʼviidɑn dɑ rusɛtʰidɑn ɑris/",
+    "soundEn": "DEH-dah-cheh-mees OH-jah-khee P'OH-loh-neh-tee-dahn LAHT'-vee-ee-dahn dah ROO-seh-tee-dahn AH-rees",
+    "soundRu": "дэ́-да-чэ-мис о́-джа-хи п'о́-ло-нэ-ти-дан ла́т'-ви-и-дан да ру́-сэ-ти-дан а́-рис",
+    "breakdown": [
+      {
+        "text": "დედაჩემის",
+        "soundRu": "дэ́-да-чэ-мис",
+        "en": "my mother's",
+        "ru": "моей матери"
+      },
+      {
+        "text": "ოჯახი",
+        "soundRu": "о́-джа-хи",
+        "en": "family",
+        "ru": "семья"
+      },
+      {
+        "text": "პოლონეთიდან",
+        "soundRu": "п'о́-ло-нэ-ти-дан",
+        "en": "from Poland",
+        "ru": "из Польши"
+      },
+      {
+        "text": "ლატვიიდან",
+        "soundRu": "ла́т'-ви-и-дан",
+        "en": "from Latvia",
+        "ru": "из Латвии"
+      },
+      {
+        "text": "და",
+        "soundRu": "да",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "რუსეთიდან",
+        "soundRu": "ру́-сэ-ти-дан",
+        "en": "from Russia",
+        "ru": "из России"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть, является"
+      }
+    ],
+    "categories": [
+      "me-who"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/dedachemis-ojakhi-polonetidan-latviidan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "me-da-chemma-tsolma",
+    "concept": "me-my-wife-and-i-met-at-school",
+    "text": "მე და ჩემმა ცოლმა ერთმანეთი სკოლაში გავიცანით",
+    "en": "My wife and I met at school",
+    "ru": "Мы с женой познакомились в школе",
+    "ipa": "/mɛ dɑ t͡ʃʰɛmmɑ t͡sʰɔlmɑ ɛrtʰmɑnɛtʰi skʼɔlɑʃi ɡɑvit͡sʰɑnitʰ/",
+    "soundEn": "meh dah CHEHM-mah TSOHL-mah EHR-tmah-neh-tee SK'OH-lah-shee GAH-vee-tsah-neet",
+    "soundRu": "мэ да чэ́м-ма цо́л-ма э́р-тма-нэ-ти ск'о́-ла-ши га́-ви-ца-нит",
+    "breakdown": [
+      {
+        "text": "მე",
+        "soundRu": "мэ",
+        "en": "I, me",
+        "ru": "я"
+      },
+      {
+        "text": "და",
+        "soundRu": "да",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "ჩემმა",
+        "soundRu": "чэ́м-ма",
+        "en": "my",
+        "ru": "моя"
+      },
+      {
+        "text": "ცოლმა",
+        "soundRu": "цо́л-ма",
+        "en": "wife",
+        "ru": "жена"
+      },
+      {
+        "text": "ერთმანეთი",
+        "soundRu": "э́р-тма-нэ-ти",
+        "en": "each other",
+        "ru": "друг друга"
+      },
+      {
+        "text": "სკოლაში",
+        "soundRu": "ск'о́-ла-ши",
+        "en": "at school",
+        "ru": "в школе"
+      },
+      {
+        "text": "გავიცანით",
+        "soundRu": "га́-ви-ца-нит",
+        "en": "we got to know, we met",
+        "ru": "познакомились"
+      }
+    ],
+    "context": "Букв. «я и моя жена друг друга в школе узнали». {{ჩემმა ცოლმა|чэ́м-ма цо́л-ма|моя жена}} — с окончанием {{-მა|ма|окончание того, кто делает (в прошедшем)}}.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/me-da-chemma-tsolma.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tselia-ertad-vart",
+    "concept": "me-weve-been-together-for-x-years",
+    "text": "___ წელია ერთად ვართ",
+    "en": "We've been together for ___ years",
+    "ru": "Мы вместе уже ___ лет",
+    "ipa": "/___ t͡sʼɛliɑ ɛrtʰɑd vɑrtʰ/",
+    "soundEn": "___ TS'EH-lee-ah EHR-tahd vahrt",
+    "soundRu": "___ ц'э́-ли-а э́р-тад варт",
+    "say": "… წელია ერთად ვართ",
+    "breakdown": [
+      {
+        "text": "წელია",
+        "soundRu": "ц'э́-ли-а",
+        "en": "it's been … years",
+        "ru": "уже … лет"
+      },
+      {
+        "text": "ერთად",
+        "soundRu": "э́р-тад",
+        "en": "together",
+        "ru": "вместе"
+      },
+      {
+        "text": "ვართ",
+        "soundRu": "варт",
+        "en": "we are",
+        "ru": "мы есть"
+      }
+    ],
+    "context": "Вместо ___ скажите сколько лет числом, например {{ათი|а́-ти|десять}} или {{ოცდახუთი|о́ц-да-ху-ти|двадцать пять}}. В записи на месте ___ пауза. {{წელია|ц'э́-ли-а|уже … лет, букв. «год есть»}}.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/tselia-ertad-vart.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tselia-dakortsinebulebi-vart",
+    "concept": "me-weve-been-married-for-x-years",
+    "text": "___ წელია დაქორწინებულები ვართ",
+    "en": "We've been married for ___ years",
+    "ru": "Мы женаты уже ___ лет",
+    "ipa": "/___ t͡sʼɛliɑ dɑkʰɔrt͡sʼinɛbulɛbi vɑrtʰ/",
+    "soundEn": "___ TS'EH-lee-ah DAH-kohr-ts'ee-neh-boo-leh-bee vahrt",
+    "soundRu": "___ ц'э́-ли-а да́-кор-ц'и-нэ-бу-лэ-би варт",
+    "say": "… წელია დაქორწინებულები ვართ",
+    "breakdown": [
+      {
+        "text": "წელია",
+        "soundRu": "ц'э́-ли-а",
+        "en": "it's been … years",
+        "ru": "уже … лет"
+      },
+      {
+        "text": "დაქორწინებულები",
+        "soundRu": "да́-кор-ц'и-нэ-бу-лэ-би",
+        "en": "married (plural)",
+        "ru": "женаты"
+      },
+      {
+        "text": "ვართ",
+        "soundRu": "варт",
+        "en": "we are",
+        "ru": "мы есть"
+      }
+    ],
+    "context": "Вместо ___ скажите сколько лет числом, например {{ათი|а́-ти|десять}} или {{ოცდახუთი|о́ц-да-ху-ти|двадцать пять}}. В записи на месте ___ пауза.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/tselia-dakortsinebulebi-vart.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "sakartveloshi-tslis-tsin-gadmovedi",
+    "concept": "me-i-moved-to-georgia-x-years-ago",
+    "text": "საქართველოში ___ წლის წინ გადმოვედი",
+    "en": "I moved to Georgia ___ years ago",
+    "ru": "Я переехал в Грузию ___ лет назад",
+    "ipa": "/sɑkʰɑrtʰvɛlɔʃi ___ t͡sʼlis t͡sʼin ɡɑdmɔvɛdi/",
+    "soundEn": "SAH-kahr-tveh-loh-shee ___ ts'lees ts'een GAHD-moh-veh-dee",
+    "soundRu": "са́-кар-твэ-ло-ши ___ ц'лис ц'ин га́д-мо-вэ-ди",
+    "say": "საქართველოში … წლის წინ გადმოვედი",
+    "breakdown": [
+      {
+        "text": "საქართველოში",
+        "soundRu": "са́-кар-твэ-ло-ши",
+        "en": "to Georgia, in Georgia",
+        "ru": "в Грузию, в Грузии"
+      },
+      {
+        "text": "წლის",
+        "soundRu": "ц'лис",
+        "en": "years (old); years (ago)",
+        "ru": "лет"
+      },
+      {
+        "text": "წინ",
+        "soundRu": "ц'ин",
+        "en": "ago",
+        "ru": "назад"
+      },
+      {
+        "text": "გადმოვედი",
+        "soundRu": "га́д-мо-вэ-ди",
+        "en": "I moved (here)",
+        "ru": "я переехал (сюда)"
+      }
+    ],
+    "context": "Вместо ___ скажите сколько лет числом, например {{ათი|а́-ти|десять}} или {{ოცდახუთი|о́ц-да-ху-ти|двадцать пять}}. В записи на месте ___ пауза. {{წლის წინ|ц'лис ц'ин|лет назад}}. {{გადმოვედი|га́д-мо-вэ-ди|я переехал сюда}} — сюда, туда где вы сейчас.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/sakartveloshi-tslis-tsin-gadmovedi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "ak-tskhovreba-dzalian-momtsons",
+    "concept": "me-i-really-like-living-here",
+    "text": "აქ ცხოვრება ძალიან მომწონს",
+    "en": "I really like living here",
+    "ru": "Мне очень нравится здесь жить",
+    "ipa": "/ɑkʰ t͡sʰχɔvrɛbɑ d͡zɑliɑn mɔmt͡sʼɔns/",
+    "soundEn": "ahk TSKHOHV-reh-bah DZAH-lee-ahn MOHM-ts'ohns",
+    "soundRu": "ак цхо́в-рэ-ба дза́-ли-ан мо́м-ц'онс",
+    "breakdown": [
+      {
+        "text": "აქ",
+        "soundRu": "ак",
+        "en": "here",
+        "ru": "здесь"
+      },
+      {
+        "text": "ცხოვრება",
+        "soundRu": "цхо́в-рэ-ба",
+        "en": "living, life",
+        "ru": "жить, жизнь"
+      },
+      {
+        "text": "ძალიან",
+        "soundRu": "дза́-ли-ан",
+        "en": "very",
+        "ru": "очень"
+      },
+      {
+        "text": "მომწონს",
+        "soundRu": "мо́м-ц'онс",
+        "en": "I like",
+        "ru": "мне нравится"
+      }
+    ],
+    "context": "Букв. «здесь жизнь мне очень нравится».",
+    "categories": [
+      "me-who"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/ak-tskhovreba-dzalian-momtsons.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "geim-dizaineri-var",
+    "concept": "me-im-a-game-designer",
+    "text": "გეიმ-დიზაინერი ვარ",
+    "en": "I'm a game designer",
+    "ru": "Я геймдизайнер",
+    "ipa": "/ɡɛim dizɑinɛri vɑr/",
+    "soundEn": "GEH-eem-DEE-zah-ee-neh-ree vahr",
+    "soundRu": "гэ́-им-ди́-за-и-нэ-ри вар",
+    "breakdown": [
+      {
+        "text": "გეიმ-დიზაინერი",
+        "soundRu": "гэ́-им-ди́-за-и-нэ-ри",
+        "en": "game designer",
+        "ru": "геймдизайнер"
+      },
+      {
+        "text": "ვარ",
+        "soundRu": "вар",
+        "en": "I am",
+        "ru": "я есть"
+      }
+    ],
+    "context": "Говорят и {{თამაშების დიზაინერი ვარ|та́-ма-шэ-бис ди́-за-и-нэ-ри вар|я дизайнер игр}}.",
+    "categories": [
+      "me-work"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/geim-dizaineri-var.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "mtserali-var",
+    "concept": "me-im-a-writer",
+    "text": "მწერალი ვარ",
+    "en": "I'm a writer",
+    "ru": "Я писатель",
+    "ipa": "/mt͡sʼɛrɑli vɑr/",
+    "soundEn": "MTS'EH-rah-lee vahr",
+    "soundRu": "мц'э́-ра-ли вар",
+    "breakdown": [
+      {
+        "text": "მწერალი",
+        "soundRu": "мц'э́-ра-ли",
+        "en": "writer",
+        "ru": "писатель"
+      },
+      {
+        "text": "ვარ",
+        "soundRu": "вар",
+        "en": "I am",
+        "ru": "я есть"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/mtserali-var.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gamkhmovanebeli-msakhiobi-var",
+    "concept": "me-im-a-voice-actor",
+    "text": "გამხმოვანებელი მსახიობი ვარ",
+    "en": "I'm a voice actor",
+    "ru": "Я актёр озвучивания",
+    "ipa": "/ɡɑmχmɔvɑnɛbɛli msɑχiɔbi vɑr/",
+    "soundEn": "GAHM-khmoh-vah-neh-beh-lee MSAH-khee-oh-bee vahr",
+    "soundRu": "га́м-хмо-ва-нэ-бэ-ли мса́-хи-о-би вар",
+    "breakdown": [
+      {
+        "text": "გამხმოვანებელი",
+        "soundRu": "га́м-хмо-ва-нэ-бэ-ли",
+        "en": "voicing (voice-over)",
+        "ru": "озвучивающий"
+      },
+      {
+        "text": "მსახიობი",
+        "soundRu": "мса́-хи-о-би",
+        "en": "actor",
+        "ru": "актёр"
+      },
+      {
+        "text": "ვარ",
+        "soundRu": "вар",
+        "en": "I am",
+        "ru": "я есть"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/gamkhmovanebeli-msakhiobi-var.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить. Проверить, как обычно называют актёра озвучивания."
+  },
+  {
+    "id": "tamashebs-vkmni",
+    "concept": "me-i-make-games",
+    "text": "თამაშებს ვქმნი",
+    "en": "I make games",
+    "ru": "Я делаю игры",
+    "ipa": "/tʰɑmɑʃɛbs vkʰmni/",
+    "soundEn": "TAH-mah-shehbs vkmnee",
+    "soundRu": "та́-ма-шэбс вкмни",
+    "breakdown": [
+      {
+        "text": "თამაშებს",
+        "soundRu": "та́-ма-шэбс",
+        "en": "games",
+        "ru": "игры"
+      },
+      {
+        "text": "ვქმნი",
+        "soundRu": "вкмни",
+        "en": "I create, I make",
+        "ru": "я создаю"
+      }
+    ],
+    "context": "{{ვქმნი|вкмни|я создаю}} — «создаю». Можно и {{თამაშებს ვაკეთებ|та́-ма-шэбс ва́-к'э-тэб|я делаю игры}}.",
+    "categories": [
+      "me-work"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/tamashebs-vkmni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tavsatekh-tamashebs-vkmni",
+    "concept": "me-i-make-puzzle-games",
+    "text": "თავსატეხ თამაშებს ვქმნი",
+    "en": "I make puzzle games",
+    "ru": "Я делаю игры-головоломки",
+    "ipa": "/tʰɑvsɑtʼɛχ tʰɑmɑʃɛbs vkʰmni/",
+    "soundEn": "TAHV-sah-t'ehkh TAH-mah-shehbs vkmnee",
+    "soundRu": "та́в-са-т'эх та́-ма-шэбс вкмни",
+    "breakdown": [
+      {
+        "text": "თავსატეხ",
+        "soundRu": "та́в-са-т'эх",
+        "en": "puzzle (games)",
+        "ru": "головоломки (о играх)"
+      },
+      {
+        "text": "თამაშებს",
+        "soundRu": "та́-ма-шэбс",
+        "en": "games",
+        "ru": "игры"
+      },
+      {
+        "text": "ვქმნი",
+        "soundRu": "вкмни",
+        "en": "I create, I make",
+        "ru": "я создаю"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/tavsatekh-tamashebs-vkmni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "eskeip-rumebs-vkmni",
+    "concept": "me-i-make-escape-rooms",
+    "text": "ესქეიპ რუმებს ვქმნი",
+    "en": "I make escape rooms",
+    "ru": "Я делаю квест-комнаты (эскейп-румы)",
+    "ipa": "/ɛskʰɛipʼ rumɛbs vkʰmni/",
+    "soundEn": "EHS-keh-eep' ROO-mehbs vkmnee",
+    "soundRu": "э́с-кэ-ип' ру́-мэбс вкмни",
+    "breakdown": [
+      {
+        "text": "ესქეიპ",
+        "soundRu": "э́с-кэ-ип'",
+        "en": "escape",
+        "ru": "эскейп"
+      },
+      {
+        "text": "რუმებს",
+        "soundRu": "ру́-мэбс",
+        "en": "rooms",
+        "ru": "румы"
+      },
+      {
+        "text": "ვქმნი",
+        "soundRu": "вкмни",
+        "en": "I create, I make",
+        "ru": "я создаю"
+      }
+    ],
+    "context": "Говорят и {{ქვესთ რუმებს ვქმნი|квэст ру́-мэбс вкмни|я делаю квест-румы}}.",
+    "categories": [
+      "me-work"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/eskeip-rumebs-vkmni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить. Как чаще говорят в Тбилиси — проверить."
+  },
+  {
+    "id": "tamashebis-industriashi-vmushaob",
+    "concept": "me-i-work-in-the-games-industry",
+    "text": "თამაშების ინდუსტრიაში ვმუშაობ",
+    "en": "I work in the games industry",
+    "ru": "Я работаю в игровой индустрии",
+    "ipa": "/tʰɑmɑʃɛbis industʼriɑʃi vmuʃɑɔb/",
+    "soundEn": "TAH-mah-sheh-bees EEN-doos-t'ree-ah-shee VMOO-shah-ohb",
+    "soundRu": "та́-ма-шэ-бис и́н-дус-т'ри-а-ши вму́-ша-об",
+    "breakdown": [
+      {
+        "text": "თამაშების",
+        "soundRu": "та́-ма-шэ-бис",
+        "en": "of games",
+        "ru": "игр"
+      },
+      {
+        "text": "ინდუსტრიაში",
+        "soundRu": "и́н-дус-т'ри-а-ши",
+        "en": "in the industry",
+        "ru": "в индустрии"
+      },
+      {
+        "text": "ვმუშაობ",
+        "soundRu": "вму́-ша-об",
+        "en": "I work",
+        "ru": "я работаю"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/tamashebis-industriashi-vmushaob.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tamashebis-speroshi-tkhutmeti-tselia",
+    "concept": "me-ive-worked-in-games-for-15-years",
+    "text": "თამაშების სფეროში თხუთმეტი წელია ვმუშაობ",
+    "en": "I've worked in games for 15 years",
+    "ru": "Я работаю в играх 15 лет",
+    "ipa": "/tʰɑmɑʃɛbis spʰɛrɔʃi tʰχutʰmɛtʼi t͡sʼɛliɑ vmuʃɑɔb/",
+    "soundEn": "TAH-mah-sheh-bees SPEH-roh-shee TKHOOT-meh-t'ee TS'EH-lee-ah VMOO-shah-ohb",
+    "soundRu": "та́-ма-шэ-бис спэ́-ро-ши тху́т-мэ-т'и ц'э́-ли-а вму́-ша-об",
+    "breakdown": [
+      {
+        "text": "თამაშების",
+        "soundRu": "та́-ма-шэ-бис",
+        "en": "of games",
+        "ru": "игр"
+      },
+      {
+        "text": "სფეროში",
+        "soundRu": "спэ́-ро-ши",
+        "en": "in the field",
+        "ru": "в сфере"
+      },
+      {
+        "text": "თხუთმეტი",
+        "soundRu": "тху́т-мэ-т'и",
+        "en": "fifteen",
+        "ru": "пятнадцать"
+      },
+      {
+        "text": "წელია",
+        "soundRu": "ц'э́-ли-а",
+        "en": "it's been … years",
+        "ru": "уже … лет"
+      },
+      {
+        "text": "ვმუშაობ",
+        "soundRu": "вму́-ша-об",
+        "en": "I work",
+        "ru": "я работаю"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/tamashebis-speroshi-tkhutmeti-tselia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "bolo-tsameti-tselia-tavsatekh",
+    "concept": "me-for-the-last-13-years-ive-designed-puzzle-adventures",
+    "text": "ბოლო ცამეტი წელია თავსატეხ თავგადასავლებს ვქმნი",
+    "en": "For the last 13 years, I've designed puzzle adventures",
+    "ru": "Последние 13 лет я делаю приключения-головоломки",
+    "ipa": "/bɔlɔ t͡sʰɑmɛtʼi t͡sʼɛliɑ tʰɑvsɑtʼɛχ tʰɑvɡɑdɑsɑvlɛbs vkʰmni/",
+    "soundEn": "BOH-loh TSAH-meh-t'ee TS'EH-lee-ah TAHV-sah-t'ehkh TAHV-gah-dah-sahv-lehbs vkmnee",
+    "soundRu": "бо́-ло ца́-мэ-т'и ц'э́-ли-а та́в-са-т'эх та́в-га-да-сав-лэбс вкмни",
+    "breakdown": [
+      {
+        "text": "ბოლო",
+        "soundRu": "бо́-ло",
+        "en": "last",
+        "ru": "последний"
+      },
+      {
+        "text": "ცამეტი",
+        "soundRu": "ца́-мэ-т'и",
+        "en": "thirteen",
+        "ru": "тринадцать"
+      },
+      {
+        "text": "წელია",
+        "soundRu": "ц'э́-ли-а",
+        "en": "it's been … years",
+        "ru": "уже … лет"
+      },
+      {
+        "text": "თავსატეხ",
+        "soundRu": "та́в-са-т'эх",
+        "en": "puzzle (games)",
+        "ru": "головоломки (о играх)"
+      },
+      {
+        "text": "თავგადასავლებს",
+        "soundRu": "та́в-га-да-сав-лэбс",
+        "en": "adventures",
+        "ru": "приключения"
+      },
+      {
+        "text": "ვქმნი",
+        "soundRu": "вкмни",
+        "en": "I create, I make",
+        "ru": "я создаю"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/bolo-tsameti-tselia-tavsatekh.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tavsatekhebs-vigoneb-da-siuzhets",
+    "concept": "me-i-design-the-puzzles-and-write-the-story",
+    "text": "თავსატეხებს ვიგონებ და სიუჟეტს ვწერ",
+    "en": "I design the puzzles and write the story",
+    "ru": "Я придумываю головоломки и пишу сюжет",
+    "ipa": "/tʰɑvsɑtʼɛχɛbs viɡɔnɛb dɑ siuʒɛtʼs vt͡sʼɛr/",
+    "soundEn": "TAHV-sah-t'eh-khehbs VEE-goh-nehb dah SEE-oo-zheht's vts'ehr",
+    "soundRu": "та́в-са-т'э-хэбс ви́-го-нэб да си́-у-жэт'с вц'эр",
+    "breakdown": [
+      {
+        "text": "თავსატეხებს",
+        "soundRu": "та́в-са-т'э-хэбс",
+        "en": "puzzles",
+        "ru": "головоломки"
+      },
+      {
+        "text": "ვიგონებ",
+        "soundRu": "ви́-го-нэб",
+        "en": "I invent, I come up with",
+        "ru": "я придумываю"
+      },
+      {
+        "text": "და",
+        "soundRu": "да",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "სიუჟეტს",
+        "soundRu": "си́-у-жэт'с",
+        "en": "the story",
+        "ru": "сюжет"
+      },
+      {
+        "text": "ვწერ",
+        "soundRu": "вц'эр",
+        "en": "I write",
+        "ru": "я пишу"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/tavsatekhebs-vigoneb-da-siuzhets.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "personazhebs-aseve-vakhmovaneb",
+    "concept": "me-i-also-voice-the-characters",
+    "text": "პერსონაჟებს ასევე ვახმოვანებ",
+    "en": "I also voice the characters",
+    "ru": "А ещё я озвучиваю персонажей",
+    "ipa": "/pʼɛrsɔnɑʒɛbs ɑsɛvɛ vɑχmɔvɑnɛb/",
+    "soundEn": "P'EHR-soh-nah-zhehbs AH-seh-veh VAHKH-moh-vah-nehb",
+    "soundRu": "п'э́р-со-на-жэбс а́-сэ-вэ ва́х-мо-ва-нэб",
+    "breakdown": [
+      {
+        "text": "პერსონაჟებს",
+        "soundRu": "п'э́р-со-на-жэбс",
+        "en": "characters",
+        "ru": "персонажей"
+      },
+      {
+        "text": "ასევე",
+        "soundRu": "а́-сэ-вэ",
+        "en": "also",
+        "ru": "также"
+      },
+      {
+        "text": "ვახმოვანებ",
+        "soundRu": "ва́х-мо-ва-нэб",
+        "en": "I voice",
+        "ru": "я озвучиваю"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/personazhebs-aseve-vakhmovaneb.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "skhvadaskhva-tipis-tamashebze-vmushaob",
+    "concept": "me-i-work-on-many-kinds-of-games",
+    "text": "სხვადასხვა ტიპის თამაშებზე ვმუშაობ",
+    "en": "I work on many kinds of games",
+    "ru": "Я работаю над разными играми",
+    "ipa": "/sχvɑdɑsχvɑ tʼipʼis tʰɑmɑʃɛbzɛ vmuʃɑɔb/",
+    "soundEn": "SKHVAH-dahs-khvah T'EE-p'ees TAH-mah-shehb-zeh VMOO-shah-ohb",
+    "soundRu": "схва́-дас-хва т'и́-п'ис та́-ма-шэб-зэ вму́-ша-об",
+    "breakdown": [
+      {
+        "text": "სხვადასხვა",
+        "soundRu": "схва́-дас-хва",
+        "en": "different",
+        "ru": "разные"
+      },
+      {
+        "text": "ტიპის",
+        "soundRu": "т'и́-п'ис",
+        "en": "of types, kinds of",
+        "ru": "типов"
+      },
+      {
+        "text": "თამაშებზე",
+        "soundRu": "та́-ма-шэб-зэ",
+        "en": "on games",
+        "ru": "над играми"
+      },
+      {
+        "text": "ვმუშაობ",
+        "soundRu": "вму́-ша-об",
+        "en": "I work",
+        "ru": "я работаю"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/skhvadaskhva-tipis-tamashebze-vmushaob.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "nebismieri-tamashis-shekmna-shemidzlia",
+    "concept": "me-i-can-make-any-kind-of-game-but-puzzles-are-my-specialty",
+    "text": "ნებისმიერი თამაშის შექმნა შემიძლია, მაგრამ თავსატეხები ჩემი სპეციალობაა",
+    "en": "I can make any kind of game, but puzzles are my specialty",
+    "ru": "Я могу сделать любую игру, но головоломки — моя специальность",
+    "ipa": "/nɛbismiɛri tʰɑmɑʃis ʃɛkʰmnɑ ʃɛmid͡zliɑ mɑɡrɑm tʰɑvsɑtʼɛχɛbi t͡ʃʰɛmi spʼɛt͡sʰiɑlɔbɑɑ/",
+    "soundEn": "NEH-bees-mee-eh-ree TAH-mah-shees SHEHK-mnah SHEH-meedz-lee-ah MAHG-rahm TAHV-sah-t'eh-kheh-bee CHEH-mee SP'EH-tsee-ah-loh-bah-ah",
+    "soundRu": "нэ́-бис-ми-э-ри та́-ма-шис шэ́к-мна шэ́-мидз-ли-а ма́г-рам та́в-са-т'э-хэ-би чэ́-ми сп'э́-ци-а-ло-ба-а",
+    "breakdown": [
+      {
+        "text": "ნებისმიერი",
+        "soundRu": "нэ́-бис-ми-э-ри",
+        "en": "any",
+        "ru": "любой"
+      },
+      {
+        "text": "თამაშის",
+        "soundRu": "та́-ма-шис",
+        "en": "of a game",
+        "ru": "игры"
+      },
+      {
+        "text": "შექმნა",
+        "soundRu": "шэ́к-мна",
+        "en": "making, creating",
+        "ru": "создать, создание"
+      },
+      {
+        "text": "შემიძლია",
+        "soundRu": "шэ́-мидз-ли-а",
+        "en": "I can",
+        "ru": "я могу"
+      },
+      {
+        "text": "მაგრამ",
+        "soundRu": "ма́г-рам",
+        "en": "but",
+        "ru": "но"
+      },
+      {
+        "text": "თავსატეხები",
+        "soundRu": "та́в-са-т'э-хэ-би",
+        "en": "puzzles",
+        "ru": "головоломки"
+      },
+      {
+        "text": "ჩემი",
+        "soundRu": "чэ́-ми",
+        "en": "my",
+        "ru": "мой, моя"
+      },
+      {
+        "text": "სპეციალობაა",
+        "soundRu": "сп'э́-ци-а-ло-ба-а",
+        "en": "is (my) specialty",
+        "ru": "это специальность"
+      }
+    ],
+    "context": "{{სპეციალობაა|сп'э́-ци-а-ло-ба-а|специальность есть}} — {{სპეციალობა|сп'э́-ци-а-ло-ба|специальность}} + {{-ა|а|есть, короткое «არის»}}.",
+    "categories": [
+      "me-work"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/nebismieri-tamashis-shekmna-shemidzlia.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "itsit-ra-aris-eskeip",
+    "concept": "me-do-you-know-what-an-escape-room-is",
+    "text": "იცით, რა არის ესქეიპ რუმი?",
+    "en": "Do you know what an escape room is?",
+    "ru": "Вы знаете, что такое эскейп-рум?",
+    "ipa": "/it͡sʰitʰ rɑ ɑris ɛskʰɛipʼ rumi/",
+    "soundEn": "EE-tseet rah AH-rees EHS-keh-eep' ROO-mee",
+    "soundRu": "и́-цит ра а́-рис э́с-кэ-ип' ру́-ми",
+    "breakdown": [
+      {
+        "text": "იცით",
+        "soundRu": "и́-цит",
+        "en": "you know",
+        "ru": "вы знаете"
+      },
+      {
+        "text": "რა",
+        "soundRu": "ра",
+        "en": "what",
+        "ru": "что"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть, является"
+      },
+      {
+        "text": "ესქეიპ",
+        "soundRu": "э́с-кэ-ип'",
+        "en": "escape",
+        "ru": "эскейп"
+      },
+      {
+        "text": "რუმი",
+        "soundRu": "ру́-ми",
+        "en": "room",
+        "ru": "рум"
+      }
+    ],
+    "context": "{{იცით|и́-цит|вы знаете}} — вежливое «вы». Вместо {{ესქეიპ რუმი|э́с-кэ-ип' ру́-ми|эскейп-рум}} говорят и {{ქვესთ რუმი|квэст ру́-ми|квест-рум}}.",
+    "categories": [
+      "me-escape"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/itsit-ra-aris-eskeip.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "es-aris-tavsatekhi-tamashi",
+    "concept": "me-its-a-puzzle-game-in-a-real-room",
+    "text": "ეს არის თავსატეხი თამაში ნამდვილ ოთახში",
+    "en": "It's a puzzle game in a real room",
+    "ru": "Это игра-головоломка в настоящей комнате",
+    "ipa": "/ɛs ɑris tʰɑvsɑtʼɛχi tʰɑmɑʃi nɑmdvil ɔtʰɑχʃi/",
+    "soundEn": "ehs AH-rees TAHV-sah-t'eh-khee TAH-mah-shee NAHM-dveel OH-tahkh-shee",
+    "soundRu": "эс а́-рис та́в-са-т'э-хи та́-ма-ши на́м-двил о́-тах-ши",
+    "breakdown": [
+      {
+        "text": "ეს",
+        "soundRu": "эс",
+        "en": "this, it",
+        "ru": "это"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть, является"
+      },
+      {
+        "text": "თავსატეხი",
+        "soundRu": "та́в-са-т'э-хи",
+        "en": "puzzle",
+        "ru": "головоломка"
+      },
+      {
+        "text": "თამაში",
+        "soundRu": "та́-ма-ши",
+        "en": "game",
+        "ru": "игра"
+      },
+      {
+        "text": "ნამდვილ",
+        "soundRu": "на́м-двил",
+        "en": "real",
+        "ru": "настоящей"
+      },
+      {
+        "text": "ოთახში",
+        "soundRu": "о́-тах-ши",
+        "en": "in a room",
+        "ru": "в комнате"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/es-aris-tavsatekhi-tamashi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "samagido-tamashebsats-vkmni",
+    "concept": "me-i-also-make-board-games",
+    "text": "სამაგიდო თამაშებსაც ვქმნი",
+    "en": "I also make board games",
+    "ru": "Ещё я делаю настольные игры",
+    "ipa": "/sɑmɑɡidɔ tʰɑmɑʃɛbsɑt͡sʰ vkʰmni/",
+    "soundEn": "SAH-mah-gee-doh TAH-mah-shehb-sahts vkmnee",
+    "soundRu": "са́-ма-ги-до та́-ма-шэб-сац вкмни",
+    "breakdown": [
+      {
+        "text": "სამაგიდო",
+        "soundRu": "са́-ма-ги-до",
+        "en": "board, tabletop",
+        "ru": "настольные"
+      },
+      {
+        "text": "თამაშებსაც",
+        "soundRu": "та́-ма-шэб-сац",
+        "en": "games too",
+        "ru": "и игры"
+      },
+      {
+        "text": "ვქმნი",
+        "soundRu": "вкмни",
+        "en": "I create, I make",
+        "ru": "я создаю"
+      }
+    ],
+    "context": "{{-ც|ц|тоже, и}} на конце слова значит «и, тоже»: {{თამაშებსაც|та́-ма-шэб-сац|и игры тоже}}.",
+    "categories": [
+      "me-escape"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/samagido-tamashebsats-vkmni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kalakis-kvestebs-vkmni",
+    "concept": "me-i-make-city-quests",
+    "text": "ქალაქის ქვესთებს ვქმნი",
+    "en": "I make city quests",
+    "ru": "Я делаю городские квесты",
+    "ipa": "/kʰɑlɑkʰis kʰvɛstʰɛbs vkʰmni/",
+    "soundEn": "KAH-lah-kees KVEHS-tehbs vkmnee",
+    "soundRu": "ка́-ла-кис квэ́с-тэбс вкмни",
+    "breakdown": [
+      {
+        "text": "ქალაქის",
+        "soundRu": "ка́-ла-кис",
+        "en": "city (quest)",
+        "ru": "городской"
+      },
+      {
+        "text": "ქვესთებს",
+        "soundRu": "квэ́с-тэбс",
+        "en": "quests",
+        "ru": "квесты"
+      },
+      {
+        "text": "ვქმნი",
+        "soundRu": "вкмни",
+        "en": "I create, I make",
+        "ru": "я создаю"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/kalakis-kvestebs-vkmni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить. Проверить, говорят ли так о городских квестах."
+  },
+  {
+    "id": "detektiur-tamashebs-vkmni",
+    "concept": "me-i-make-detective-games",
+    "text": "დეტექტიურ თამაშებს ვქმნი",
+    "en": "I make detective games",
+    "ru": "Я делаю детективные игры",
+    "ipa": "/dɛtʼɛkʰtʼiur tʰɑmɑʃɛbs vkʰmni/",
+    "soundEn": "DEH-t'ehk-t'ee-oor TAH-mah-shehbs vkmnee",
+    "soundRu": "дэ́-т'эк-т'и-ур та́-ма-шэбс вкмни",
+    "breakdown": [
+      {
+        "text": "დეტექტიურ",
+        "soundRu": "дэ́-т'эк-т'и-ур",
+        "en": "detective (games)",
+        "ru": "детективные"
+      },
+      {
+        "text": "თამაშებს",
+        "soundRu": "та́-ма-шэбс",
+        "en": "games",
+        "ru": "игры"
+      },
+      {
+        "text": "ვქმნი",
+        "soundRu": "вкмни",
+        "en": "I create, I make",
+        "ru": "я создаю"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 1,
+    "audio": "audio/ka/phrases/detektiur-tamashebs-vkmni.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "motamasheebi-otakhshi-chaketilebi-arian",
+    "concept": "me-players-are-locked-in-a-room",
+    "text": "მოთამაშეები ოთახში ჩაკეტილები არიან",
+    "en": "Players are locked in a room",
+    "ru": "Игроки заперты в комнате",
+    "ipa": "/mɔtʰɑmɑʃɛɛbi ɔtʰɑχʃi t͡ʃʰɑkʼɛtʼilɛbi ɑriɑn/",
+    "soundEn": "MOH-tah-mah-sheh-eh-bee OH-tahkh-shee CHAH-k'eh-t'ee-leh-bee AH-ree-ahn",
+    "soundRu": "мо́-та-ма-шэ-э-би о́-тах-ши ча́-к'э-т'и-лэ-би а́-ри-ан",
+    "breakdown": [
+      {
+        "text": "მოთამაშეები",
+        "soundRu": "мо́-та-ма-шэ-э-би",
+        "en": "players",
+        "ru": "игроки"
+      },
+      {
+        "text": "ოთახში",
+        "soundRu": "о́-тах-ши",
+        "en": "in a room",
+        "ru": "в комнате"
+      },
+      {
+        "text": "ჩაკეტილები",
+        "soundRu": "ча́-к'э-т'и-лэ-би",
+        "en": "locked in",
+        "ru": "запертые"
+      },
+      {
+        "text": "არიან",
+        "soundRu": "а́-ри-ан",
+        "en": "(they) are",
+        "ru": "(они) есть"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/motamasheebi-otakhshi-chaketilebi-arian.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gamosasvlelad-erti-saati-akvt",
+    "concept": "me-they-have-one-hour-to-get-out",
+    "text": "გამოსასვლელად ერთი საათი აქვთ",
+    "en": "They have one hour to get out",
+    "ru": "У них есть час, чтобы выйти",
+    "ipa": "/ɡɑmɔsɑsvlɛlɑd ɛrtʰi sɑɑtʰi ɑkʰvtʰ/",
+    "soundEn": "GAH-moh-sahs-vleh-lahd EHR-tee SAH-ah-tee ahkvt",
+    "soundRu": "га́-мо-сас-влэ-лад э́р-ти са́-а-ти аквт",
+    "breakdown": [
+      {
+        "text": "გამოსასვლელად",
+        "soundRu": "га́-мо-сас-влэ-лад",
+        "en": "in order to get out",
+        "ru": "чтобы выйти"
+      },
+      {
+        "text": "ერთი",
+        "soundRu": "э́р-ти",
+        "en": "one",
+        "ru": "один"
+      },
+      {
+        "text": "საათი",
+        "soundRu": "са́-а-ти",
+        "en": "hour",
+        "ru": "час"
+      },
+      {
+        "text": "აქვთ",
+        "soundRu": "аквт",
+        "en": "they have",
+        "ru": "у них есть"
+      }
+    ],
+    "context": "{{გამოსასვლელად|га́-мо-сас-влэ-лад|чтобы выйти}} — «для выхода».",
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/gamosasvlelad-erti-saati-akvt.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "gamosasvlelad-tavsatekhebs-khsnian",
+    "concept": "me-to-get-out-they-solve-puzzles",
+    "text": "გამოსასვლელად თავსატეხებს ხსნიან",
+    "en": "To get out, they solve puzzles",
+    "ru": "Чтобы выйти, они решают головоломки",
+    "ipa": "/ɡɑmɔsɑsvlɛlɑd tʰɑvsɑtʼɛχɛbs χsniɑn/",
+    "soundEn": "GAH-moh-sahs-vleh-lahd TAHV-sah-t'eh-khehbs KHSNEE-ahn",
+    "soundRu": "га́-мо-сас-влэ-лад та́в-са-т'э-хэбс хсни́-ан",
+    "breakdown": [
+      {
+        "text": "გამოსასვლელად",
+        "soundRu": "га́-мо-сас-влэ-лад",
+        "en": "in order to get out",
+        "ru": "чтобы выйти"
+      },
+      {
+        "text": "თავსატეხებს",
+        "soundRu": "та́в-са-т'э-хэбс",
+        "en": "puzzles",
+        "ru": "головоломки"
+      },
+      {
+        "text": "ხსნიან",
+        "soundRu": "хсни́-ан",
+        "en": "they solve",
+        "ru": "решают"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/gamosasvlelad-tavsatekhebs-khsnian.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "otakhi-tsikhesimagres-an-kosmosur",
+    "concept": "me-the-room-looks-like-a-castle-or-a-spaceship",
+    "text": "ოთახი ციხესიმაგრეს ან კოსმოსურ ხომალდს ჰგავს",
+    "en": "The room looks like a castle or a spaceship",
+    "ru": "Комната похожа на замок или на космический корабль",
+    "ipa": "/ɔtʰɑχi t͡sʰiχɛsimɑɡrɛs ɑn kʼɔsmɔsur χɔmɑlds hɡɑvs/",
+    "soundEn": "OH-tah-khee TSEE-kheh-see-mahg-rehs ahn K'OHS-moh-soor KHOH-mahlds hgahvs",
+    "soundRu": "о́-та-хи ци́-хэ-си-маг-рэс ан к'о́с-мо-сур хо́-малдс һгавс",
+    "breakdown": [
+      {
+        "text": "ოთახი",
+        "soundRu": "о́-та-хи",
+        "en": "room",
+        "ru": "комната"
+      },
+      {
+        "text": "ციხესიმაგრეს",
+        "soundRu": "ци́-хэ-си-маг-рэс",
+        "en": "a castle",
+        "ru": "на замок"
+      },
+      {
+        "text": "ან",
+        "soundRu": "ан",
+        "en": "or",
+        "ru": "или"
+      },
+      {
+        "text": "კოსმოსურ",
+        "soundRu": "к'о́с-мо-сур",
+        "en": "space (ship)",
+        "ru": "космическому"
+      },
+      {
+        "text": "ხომალდს",
+        "soundRu": "хо́-малдс",
+        "en": "a ship",
+        "ru": "корабль"
+      },
+      {
+        "text": "ჰგავს",
+        "soundRu": "һгавс",
+        "en": "looks like",
+        "ru": "похож"
+      }
+    ],
+    "context": "{{ჰგავს|һгавс|похож}} — «похож на»: то, на что похоже, без «на».",
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/otakhi-tsikhesimagres-an-kosmosur.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "qvela-tamashs-tavisi-siuzheti",
+    "concept": "me-each-game-has-a-story",
+    "text": "ყველა თამაშს თავისი სიუჟეტი აქვს",
+    "en": "Each game has a story",
+    "ru": "У каждой игры своя история",
+    "ipa": "/qʼvɛlɑ tʰɑmɑʃs tʰɑvisi siuʒɛtʼi ɑkʰvs/",
+    "soundEn": "Q'VEH-lah TAH-mahshs TAH-vee-see SEE-oo-zheh-t'ee ahkvs",
+    "soundRu": "къвэ́-ла та́-машс та́-ви-си си́-у-жэ-т'и аквс",
+    "breakdown": [
+      {
+        "text": "ყველა",
+        "soundRu": "къвэ́-ла",
+        "en": "every, each",
+        "ru": "каждый, все"
+      },
+      {
+        "text": "თამაშს",
+        "soundRu": "та́-машс",
+        "en": "game",
+        "ru": "игре"
+      },
+      {
+        "text": "თავისი",
+        "soundRu": "та́-ви-си",
+        "en": "its own",
+        "ru": "свой"
+      },
+      {
+        "text": "სიუჟეტი",
+        "soundRu": "си́-у-жэ-т'и",
+        "en": "story, plot",
+        "ru": "сюжет"
+      },
+      {
+        "text": "აქვს",
+        "soundRu": "аквс",
+        "en": "it has",
+        "ru": "у него есть"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/qvela-tamashs-tavisi-siuzheti.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "motamasheebi-personazhebs-tamashoben",
+    "concept": "me-the-players-play-characters",
+    "text": "მოთამაშეები პერსონაჟებს თამაშობენ",
+    "en": "The players play characters",
+    "ru": "Игроки играют персонажей",
+    "ipa": "/mɔtʰɑmɑʃɛɛbi pʼɛrsɔnɑʒɛbs tʰɑmɑʃɔbɛn/",
+    "soundEn": "MOH-tah-mah-sheh-eh-bee P'EHR-soh-nah-zhehbs TAH-mah-shoh-behn",
+    "soundRu": "мо́-та-ма-шэ-э-би п'э́р-со-на-жэбс та́-ма-шо-бэн",
+    "breakdown": [
+      {
+        "text": "მოთამაშეები",
+        "soundRu": "мо́-та-ма-шэ-э-би",
+        "en": "players",
+        "ru": "игроки"
+      },
+      {
+        "text": "პერსონაჟებს",
+        "soundRu": "п'э́р-со-на-жэбс",
+        "en": "characters",
+        "ru": "персонажей"
+      },
+      {
+        "text": "თამაშობენ",
+        "soundRu": "та́-ма-шо-бэн",
+        "en": "they play",
+        "ru": "играют"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/motamasheebi-personazhebs-tamashoben.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "kalakis-kvestshi-motamasheebi-kalakshi",
+    "concept": "me-in-a-city-quest-you-walk-around-the-city-and-solve-puzzles",
+    "text": "ქალაქის ქვესთში მოთამაშეები ქალაქში დადიან და თავსატეხებს ხსნიან",
+    "en": "In a city quest, you walk around the city and solve puzzles",
+    "ru": "В городском квесте игроки ходят по городу и решают головоломки",
+    "ipa": "/kʰɑlɑkʰis kʰvɛstʰʃi mɔtʰɑmɑʃɛɛbi kʰɑlɑkʰʃi dɑdiɑn dɑ tʰɑvsɑtʼɛχɛbs χsniɑn/",
+    "soundEn": "KAH-lah-kees KVEHS-tshee MOH-tah-mah-sheh-eh-bee KAH-lahk-shee DAH-dee-ahn dah TAHV-sah-t'eh-khehbs KHSNEE-ahn",
+    "soundRu": "ка́-ла-кис квэ́с-тши мо́-та-ма-шэ-э-би ка́-лак-ши да́-ди-ан да та́в-са-т'э-хэбс хсни́-ан",
+    "breakdown": [
+      {
+        "text": "ქალაქის",
+        "soundRu": "ка́-ла-кис",
+        "en": "city (quest)",
+        "ru": "городской"
+      },
+      {
+        "text": "ქვესთში",
+        "soundRu": "квэ́с-тши",
+        "en": "in a quest",
+        "ru": "в квесте"
+      },
+      {
+        "text": "მოთამაშეები",
+        "soundRu": "мо́-та-ма-шэ-э-би",
+        "en": "players",
+        "ru": "игроки"
+      },
+      {
+        "text": "ქალაქში",
+        "soundRu": "ка́-лак-ши",
+        "en": "in the city, around the city",
+        "ru": "по городу"
+      },
+      {
+        "text": "დადიან",
+        "soundRu": "да́-ди-ан",
+        "en": "they walk around",
+        "ru": "ходят"
+      },
+      {
+        "text": "და",
+        "soundRu": "да",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "თავსატეხებს",
+        "soundRu": "та́в-са-т'э-хэбс",
+        "en": "puzzles",
+        "ru": "головоломки"
+      },
+      {
+        "text": "ხსნიან",
+        "soundRu": "хсни́-ан",
+        "en": "they solve",
+        "ru": "решают"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/kalakis-kvestshi-motamasheebi-kalakshi.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "zog-tamashshi-msakhiobebi-tkventan",
+    "concept": "me-in-a-live-action-game-actors-play-with-you",
+    "text": "ზოგ თამაშში მსახიობები თქვენთან ერთად თამაშობენ",
+    "en": "In a live-action game, actors play with you",
+    "ru": "В некоторых играх с вами играют актёры",
+    "ipa": "/zɔɡ tʰɑmɑʃʃi msɑχiɔbɛbi tʰkʰvɛntʰɑn ɛrtʰɑd tʰɑmɑʃɔbɛn/",
+    "soundEn": "zohg TAH-mahsh-shee MSAH-khee-oh-beh-bee TKVEHN-tahn EHR-tahd TAH-mah-shoh-behn",
+    "soundRu": "зог та́-маш-ши мса́-хи-о-бэ-би тквэ́н-тан э́р-тад та́-ма-шо-бэн",
+    "breakdown": [
+      {
+        "text": "ზოგ",
+        "soundRu": "зог",
+        "en": "some",
+        "ru": "некоторых"
+      },
+      {
+        "text": "თამაშში",
+        "soundRu": "та́-маш-ши",
+        "en": "in a game",
+        "ru": "в игре"
+      },
+      {
+        "text": "მსახიობები",
+        "soundRu": "мса́-хи-о-бэ-би",
+        "en": "actors",
+        "ru": "актёры"
+      },
+      {
+        "text": "თქვენთან",
+        "soundRu": "тквэ́н-тан",
+        "en": "with you",
+        "ru": "с вами"
+      },
+      {
+        "text": "ერთად",
+        "soundRu": "э́р-тад",
+        "en": "together",
+        "ru": "вместе"
+      },
+      {
+        "text": "თამაშობენ",
+        "soundRu": "та́-ма-шо-бэн",
+        "en": "they play",
+        "ru": "играют"
+      }
+    ],
+    "context": "Букв. «в некоторых играх актёры играют вместе с вами».",
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/zog-tamashshi-msakhiobebi-tkventan.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "chemi-samagido-tamashebi-dziritadad",
+    "concept": "me-my-tabletop-games-are-mostly-investigations",
+    "text": "ჩემი სამაგიდო თამაშები ძირითადად გამოძიებებია",
+    "en": "My tabletop games are mostly investigations",
+    "ru": "Мои настольные игры — в основном расследования",
+    "ipa": "/t͡ʃʰɛmi sɑmɑɡidɔ tʰɑmɑʃɛbi d͡ziritʰɑdɑd ɡɑmɔd͡ziɛbɛbiɑ/",
+    "soundEn": "CHEH-mee SAH-mah-gee-doh TAH-mah-sheh-bee DZEE-ree-tah-dahd GAH-moh-dzee-eh-beh-bee-ah",
+    "soundRu": "чэ́-ми са́-ма-ги-до та́-ма-шэ-би дзи́-ри-та-дад га́-мо-дзи-э-бэ-би-а",
+    "breakdown": [
+      {
+        "text": "ჩემი",
+        "soundRu": "чэ́-ми",
+        "en": "my",
+        "ru": "мой, моя"
+      },
+      {
+        "text": "სამაგიდო",
+        "soundRu": "са́-ма-ги-до",
+        "en": "board, tabletop",
+        "ru": "настольные"
+      },
+      {
+        "text": "თამაშები",
+        "soundRu": "та́-ма-шэ-би",
+        "en": "games",
+        "ru": "игры"
+      },
+      {
+        "text": "ძირითადად",
+        "soundRu": "дзи́-ри-та-дад",
+        "en": "mostly",
+        "ru": "в основном"
+      },
+      {
+        "text": "გამოძიებებია",
+        "soundRu": "га́-мо-дзи-э-бэ-би-а",
+        "en": "are investigations",
+        "ru": "это расследования"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/chemi-samagido-tamashebi-dziritadad.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "tamashi-aris-sakaghalde-dokumentebit",
+    "concept": "me-the-game-is-a-folder-with-documents-photos-and-evidence",
+    "text": "თამაში არის საქაღალდე დოკუმენტებით, ფოტოებითა და მტკიცებულებებით",
+    "en": "The game is a folder with documents, photos and evidence",
+    "ru": "Игра — это папка с документами, фотографиями и уликами",
+    "ipa": "/tʰɑmɑʃi ɑris sɑkʰɑɣɑldɛ dɔkʼumɛntʼɛbitʰ pʰɔtʼɔɛbitʰɑ dɑ mtʼkʼit͡sʰɛbulɛbɛbitʰ/",
+    "soundEn": "TAH-mah-shee AH-rees SAH-kah-ghahl-deh DOH-k'oo-mehn-t'eh-beet POH-t'oh-eh-bee-tah dah MT'K'EE-tseh-boo-leh-beh-beet",
+    "soundRu": "та́-ма-ши а́-рис са́-ка-гхал-дэ до́-к'у-мэн-т'э-бит по́-т'о-э-би-та да мт'к'и́-цэ-бу-лэ-бэ-бит",
+    "breakdown": [
+      {
+        "text": "თამაში",
+        "soundRu": "та́-ма-ши",
+        "en": "game",
+        "ru": "игра"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть, является"
+      },
+      {
+        "text": "საქაღალდე",
+        "soundRu": "са́-ка-гхал-дэ",
+        "en": "folder",
+        "ru": "папка"
+      },
+      {
+        "text": "დოკუმენტებით",
+        "soundRu": "до́-к'у-мэн-т'э-бит",
+        "en": "with documents",
+        "ru": "с документами"
+      },
+      {
+        "text": "ფოტოებითა",
+        "soundRu": "по́-т'о-э-би-та",
+        "en": "with photos (and)",
+        "ru": "с фотографиями"
+      },
+      {
+        "text": "და",
+        "soundRu": "да",
+        "en": "and",
+        "ru": "и"
+      },
+      {
+        "text": "მტკიცებულებებით",
+        "soundRu": "мт'к'и́-цэ-бу-лэ-бэ-бит",
+        "en": "with evidence",
+        "ru": "с уликами"
+      }
+    ],
+    "context": "«С чем-то» — окончание {{-ით|ит|с, при помощи}}; перед {{და|да|и}} оно становится {{-ითა|и́-та|с (перед «и»)}}.",
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/tamashi-aris-sakaghalde-dokumentebit.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "motamasheebma-unda-gaarkvion-vin",
+    "concept": "me-the-players-have-to-find-out-who-the-killer-is",
+    "text": "მოთამაშეებმა უნდა გაარკვიონ, ვინ არის მკვლელი",
+    "en": "The players have to find out who the killer is",
+    "ru": "Игроки должны выяснить, кто убийца",
+    "ipa": "/mɔtʰɑmɑʃɛɛbmɑ undɑ ɡɑɑrkʼviɔn vin ɑris mkʼvlɛli/",
+    "soundEn": "MOH-tah-mah-sheh-ehb-mah OON-dah GAH-ahr-k'vee-ohn veen AH-rees MK'VLEH-lee",
+    "soundRu": "мо́-та-ма-шэ-эб-ма у́н-да га́-ар-к'ви-он вин а́-рис мк'влэ́-ли",
+    "breakdown": [
+      {
+        "text": "მოთამაშეებმა",
+        "soundRu": "мо́-та-ма-шэ-эб-ма",
+        "en": "the players",
+        "ru": "игроки (кто должен)"
+      },
+      {
+        "text": "უნდა",
+        "soundRu": "у́н-да",
+        "en": "must, have to",
+        "ru": "должны"
+      },
+      {
+        "text": "გაარკვიონ",
+        "soundRu": "га́-ар-к'ви-он",
+        "en": "(they) find out",
+        "ru": "выяснить"
+      },
+      {
+        "text": "ვინ",
+        "soundRu": "вин",
+        "en": "who",
+        "ru": "кто"
+      },
+      {
+        "text": "არის",
+        "soundRu": "а́-рис",
+        "en": "is",
+        "ru": "есть, является"
+      },
+      {
+        "text": "მკვლელი",
+        "soundRu": "мк'влэ́-ли",
+        "en": "killer",
+        "ru": "убийца"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 2,
+    "audio": "audio/ka/phrases/motamasheebma-unda-gaarkvion-vin.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "me-story-my-roots",
+    "concept": "me-story-my-roots",
+    "type": "story",
+    "text": "რუსეთში დავიბადე. მაგრამ ჩემი ოჯახი სხვადასხვა ქვეყნიდან არის. მამაჩემის ოჯახი საქართველოდან არის. დედაჩემის ოჯახი პოლონეთიდან, ლატვიიდან და რუსეთიდან არის. პოლონეთში ___ წელი ვცხოვრობდი. ახლა თბილისში ვცხოვრობ.",
+    "en": "My roots",
+    "ru": "Мои корни",
+    "say": "რუსეთში დავიბადე. მაგრამ ჩემი ოჯახი სხვადასხვა ქვეყნიდან არის. მამაჩემის ოჯახი საქართველოდან არის. დედაჩემის ოჯახი პოლონეთიდან, ლატვიიდან და რუსეთიდან არის. პოლონეთში … წელი ვცხოვრობდი. ახლა თბილისში ვცხოვრობ.",
+    "sentences": [
+      {
+        "text": "რუსეთში დავიბადე.",
+        "ipa": "/rusɛtʰʃi dɑvibɑdɛ/",
+        "soundEn": "ROO-seht-shee DAH-vee-bah-deh",
+        "soundRu": "ру́-сэт-ши да́-ви-ба-дэ",
+        "en": "I was born in Russia.",
+        "ru": "Я родился в России.",
+        "breakdown": [
+          {
+            "text": "რუსეთში",
+            "soundRu": "ру́-сэт-ши",
+            "en": "in Russia",
+            "ru": "в России"
+          },
+          {
+            "text": "დავიბადე",
+            "soundRu": "да́-ви-ба-дэ",
+            "en": "I was born",
+            "ru": "я родился"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-my-roots.s1.mp3"
+      },
+      {
+        "text": "მაგრამ ჩემი ოჯახი სხვადასხვა ქვეყნიდან არის.",
+        "ipa": "/mɑɡrɑm t͡ʃʰɛmi ɔd͡ʒɑχi sχvɑdɑsχvɑ kʰvɛqʼnidɑn ɑris/",
+        "soundEn": "MAHG-rahm CHEH-mee OH-jah-khee SKHVAH-dahs-khvah KVEHQ'-nee-dahn AH-rees",
+        "soundRu": "ма́г-рам чэ́-ми о́-джа-хи схва́-дас-хва квэ́къ-ни-дан а́-рис",
+        "en": "But my family comes from different countries.",
+        "ru": "Но моя семья из разных стран.",
+        "breakdown": [
+          {
+            "text": "მაგრამ",
+            "soundRu": "ма́г-рам",
+            "en": "but",
+            "ru": "но"
+          },
+          {
+            "text": "ჩემი",
+            "soundRu": "чэ́-ми",
+            "en": "my",
+            "ru": "мой, моя"
+          },
+          {
+            "text": "ოჯახი",
+            "soundRu": "о́-джа-хи",
+            "en": "family",
+            "ru": "семья"
+          },
+          {
+            "text": "სხვადასხვა",
+            "soundRu": "схва́-дас-хва",
+            "en": "different",
+            "ru": "разные"
+          },
+          {
+            "text": "ქვეყნიდან",
+            "soundRu": "квэ́къ-ни-дан",
+            "en": "from countries",
+            "ru": "из стран"
+          },
+          {
+            "text": "არის",
+            "soundRu": "а́-рис",
+            "en": "is",
+            "ru": "есть, является"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-my-roots.s2.mp3"
+      },
+      {
+        "text": "მამაჩემის ოჯახი საქართველოდან არის.",
+        "ipa": "/mɑmɑt͡ʃʰɛmis ɔd͡ʒɑχi sɑkʰɑrtʰvɛlɔdɑn ɑris/",
+        "soundEn": "MAH-mah-cheh-mees OH-jah-khee SAH-kahr-tveh-loh-dahn AH-rees",
+        "soundRu": "ма́-ма-чэ-мис о́-джа-хи са́-кар-твэ-ло-дан а́-рис",
+        "en": "My father's family is from Georgia.",
+        "ru": "Семья моего отца из Грузии.",
+        "breakdown": [
+          {
+            "text": "მამაჩემის",
+            "soundRu": "ма́-ма-чэ-мис",
+            "en": "my father's",
+            "ru": "моего отца"
+          },
+          {
+            "text": "ოჯახი",
+            "soundRu": "о́-джа-хи",
+            "en": "family",
+            "ru": "семья"
+          },
+          {
+            "text": "საქართველოდან",
+            "soundRu": "са́-кар-твэ-ло-дан",
+            "en": "from Georgia",
+            "ru": "из Грузии"
+          },
+          {
+            "text": "არის",
+            "soundRu": "а́-рис",
+            "en": "is",
+            "ru": "есть, является"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-my-roots.s3.mp3"
+      },
+      {
+        "text": "დედაჩემის ოჯახი პოლონეთიდან, ლატვიიდან და რუსეთიდან არის.",
+        "ipa": "/dɛdɑt͡ʃʰɛmis ɔd͡ʒɑχi pʼɔlɔnɛtʰidɑn lɑtʼviidɑn dɑ rusɛtʰidɑn ɑris/",
+        "soundEn": "DEH-dah-cheh-mees OH-jah-khee P'OH-loh-neh-tee-dahn LAHT'-vee-ee-dahn dah ROO-seh-tee-dahn AH-rees",
+        "soundRu": "дэ́-да-чэ-мис о́-джа-хи п'о́-ло-нэ-ти-дан ла́т'-ви-и-дан да ру́-сэ-ти-дан а́-рис",
+        "en": "My mother's family is from Poland, Latvia and Russia.",
+        "ru": "Семья моей матери из Польши, Латвии и России.",
+        "breakdown": [
+          {
+            "text": "დედაჩემის",
+            "soundRu": "дэ́-да-чэ-мис",
+            "en": "my mother's",
+            "ru": "моей матери"
+          },
+          {
+            "text": "ოჯახი",
+            "soundRu": "о́-джа-хи",
+            "en": "family",
+            "ru": "семья"
+          },
+          {
+            "text": "პოლონეთიდან",
+            "soundRu": "п'о́-ло-нэ-ти-дан",
+            "en": "from Poland",
+            "ru": "из Польши"
+          },
+          {
+            "text": "ლატვიიდან",
+            "soundRu": "ла́т'-ви-и-дан",
+            "en": "from Latvia",
+            "ru": "из Латвии"
+          },
+          {
+            "text": "და",
+            "soundRu": "да",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "რუსეთიდან",
+            "soundRu": "ру́-сэ-ти-дан",
+            "en": "from Russia",
+            "ru": "из России"
+          },
+          {
+            "text": "არის",
+            "soundRu": "а́-рис",
+            "en": "is",
+            "ru": "есть, является"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-my-roots.s4.mp3"
+      },
+      {
+        "text": "პოლონეთში ___ წელი ვცხოვრობდი.",
+        "ipa": "/pʼɔlɔnɛtʰʃi ___ t͡sʼɛli vt͡sʰχɔvrɔbdi/",
+        "soundEn": "P'OH-loh-neht-shee ___ TS'EH-lee VTSKHOHV-rohb-dee",
+        "soundRu": "п'о́-ло-нэт-ши ___ ц'э́-ли вцхо́в-роб-ди",
+        "en": "I lived in Poland for ___ years.",
+        "ru": "Я жил в Польше ___ лет.",
+        "say": "პოლონეთში … წელი ვცხოვრობდი.",
+        "breakdown": [
+          {
+            "text": "პოლონეთში",
+            "soundRu": "п'о́-ло-нэт-ши",
+            "en": "in Poland",
+            "ru": "в Польше"
+          },
+          {
+            "text": "წელი",
+            "soundRu": "ц'э́-ли",
+            "en": "year",
+            "ru": "год"
+          },
+          {
+            "text": "ვცხოვრობდი",
+            "soundRu": "вцхо́в-роб-ди",
+            "en": "I lived",
+            "ru": "я жил"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-my-roots.s5.mp3"
+      },
+      {
+        "text": "ახლა თბილისში ვცხოვრობ.",
+        "ipa": "/ɑχlɑ tʰbilisʃi vt͡sʰχɔvrɔb/",
+        "soundEn": "AHKH-lah TBEE-lees-shee VTSKHOHV-rohb",
+        "soundRu": "а́х-ла тби́-лис-ши вцхо́в-роб",
+        "en": "Now I live in Tbilisi.",
+        "ru": "Сейчас я живу в Тбилиси.",
+        "breakdown": [
+          {
+            "text": "ახლა",
+            "soundRu": "а́х-ла",
+            "en": "now",
+            "ru": "сейчас"
+          },
+          {
+            "text": "თბილისში",
+            "soundRu": "тби́-лис-ши",
+            "en": "in Tbilisi",
+            "ru": "в Тбилиси"
+          },
+          {
+            "text": "ვცხოვრობ",
+            "soundRu": "вцхо́в-роб",
+            "en": "I live",
+            "ru": "я живу"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-my-roots.s6.mp3"
+      }
+    ],
+    "context": "Вместо ___ скажите, сколько лет вы там жили. В записи на месте ___ пауза.",
+    "categories": [
+      "me-who"
+    ],
+    "level": 3,
+    "audio": "audio/ka/phrases/me-story-my-roots.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "me-story-my-wife",
+    "concept": "me-story-my-wife",
+    "type": "story",
+    "text": "დაქორწინებული ვარ. მე და ჩემმა ცოლმა ერთმანეთი სკოლაში გავიცანით. სკოლაში ერთმანეთი შეგვიყვარდა. უკვე ბევრი წელია ერთად ვართ.",
+    "en": "My wife",
+    "ru": "Моя жена",
+    "sentences": [
+      {
+        "text": "დაქორწინებული ვარ.",
+        "ipa": "/dɑkʰɔrt͡sʼinɛbuli vɑr/",
+        "soundEn": "DAH-kohr-ts'ee-neh-boo-lee vahr",
+        "soundRu": "да́-кор-ц'и-нэ-бу-ли вар",
+        "en": "I'm married.",
+        "ru": "Я женат.",
+        "breakdown": [
+          {
+            "text": "დაქორწინებული",
+            "soundRu": "да́-кор-ц'и-нэ-бу-ли",
+            "en": "married",
+            "ru": "женат"
+          },
+          {
+            "text": "ვარ",
+            "soundRu": "вар",
+            "en": "I am",
+            "ru": "я есть"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-my-wife.s1.mp3"
+      },
+      {
+        "text": "მე და ჩემმა ცოლმა ერთმანეთი სკოლაში გავიცანით.",
+        "ipa": "/mɛ dɑ t͡ʃʰɛmmɑ t͡sʰɔlmɑ ɛrtʰmɑnɛtʰi skʼɔlɑʃi ɡɑvit͡sʰɑnitʰ/",
+        "soundEn": "meh dah CHEHM-mah TSOHL-mah EHR-tmah-neh-tee SK'OH-lah-shee GAH-vee-tsah-neet",
+        "soundRu": "мэ да чэ́м-ма цо́л-ма э́р-тма-нэ-ти ск'о́-ла-ши га́-ви-ца-нит",
+        "en": "My wife and I met at school.",
+        "ru": "Мы с женой познакомились в школе.",
+        "breakdown": [
+          {
+            "text": "მე",
+            "soundRu": "мэ",
+            "en": "I, me",
+            "ru": "я"
+          },
+          {
+            "text": "და",
+            "soundRu": "да",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "ჩემმა",
+            "soundRu": "чэ́м-ма",
+            "en": "my",
+            "ru": "моя"
+          },
+          {
+            "text": "ცოლმა",
+            "soundRu": "цо́л-ма",
+            "en": "wife",
+            "ru": "жена"
+          },
+          {
+            "text": "ერთმანეთი",
+            "soundRu": "э́р-тма-нэ-ти",
+            "en": "each other",
+            "ru": "друг друга"
+          },
+          {
+            "text": "სკოლაში",
+            "soundRu": "ск'о́-ла-ши",
+            "en": "at school",
+            "ru": "в школе"
+          },
+          {
+            "text": "გავიცანით",
+            "soundRu": "га́-ви-ца-нит",
+            "en": "we got to know, we met",
+            "ru": "познакомились"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-my-wife.s2.mp3"
+      },
+      {
+        "text": "სკოლაში ერთმანეთი შეგვიყვარდა.",
+        "ipa": "/skʼɔlɑʃi ɛrtʰmɑnɛtʰi ʃɛɡviqʼvɑrdɑ/",
+        "soundEn": "SK'OH-lah-shee EHR-tmah-neh-tee SHEHG-veeq'-vahr-dah",
+        "soundRu": "ск'о́-ла-ши э́р-тма-нэ-ти шэ́г-викъ-вар-да",
+        "en": "We were school sweethearts.",
+        "ru": "Мы полюбили друг друга ещё в школе.",
+        "breakdown": [
+          {
+            "text": "სკოლაში",
+            "soundRu": "ск'о́-ла-ши",
+            "en": "at school",
+            "ru": "в школе"
+          },
+          {
+            "text": "ერთმანეთი",
+            "soundRu": "э́р-тма-нэ-ти",
+            "en": "each other",
+            "ru": "друг друга"
+          },
+          {
+            "text": "შეგვიყვარდა",
+            "soundRu": "шэ́г-викъ-вар-да",
+            "en": "we fell in love (with)",
+            "ru": "мы полюбили"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-my-wife.s3.mp3"
+      },
+      {
+        "text": "უკვე ბევრი წელია ერთად ვართ.",
+        "ipa": "/ukʼvɛ bɛvri t͡sʼɛliɑ ɛrtʰɑd vɑrtʰ/",
+        "soundEn": "OOK'-veh BEHV-ree TS'EH-lee-ah EHR-tahd vahrt",
+        "soundRu": "у́к'-вэ бэ́в-ри ц'э́-ли-а э́р-тад варт",
+        "en": "We've been together for many years.",
+        "ru": "Мы вместе уже много лет.",
+        "breakdown": [
+          {
+            "text": "უკვე",
+            "soundRu": "у́к'-вэ",
+            "en": "already",
+            "ru": "уже"
+          },
+          {
+            "text": "ბევრი",
+            "soundRu": "бэ́в-ри",
+            "en": "many, a lot",
+            "ru": "много"
+          },
+          {
+            "text": "წელია",
+            "soundRu": "ц'э́-ли-а",
+            "en": "it's been … years",
+            "ru": "уже … лет"
+          },
+          {
+            "text": "ერთად",
+            "soundRu": "э́р-тад",
+            "en": "together",
+            "ru": "вместе"
+          },
+          {
+            "text": "ვართ",
+            "soundRu": "варт",
+            "en": "we are",
+            "ru": "мы есть"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-my-wife.s4.mp3"
+      }
+    ],
+    "categories": [
+      "me-who"
+    ],
+    "level": 3,
+    "audio": "audio/ka/phrases/me-story-my-wife.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "me-story-what-i-do",
+    "concept": "me-story-what-i-do",
+    "type": "story",
+    "text": "გეიმ-დიზაინერი, მწერალი და გამხმოვანებელი მსახიობი ვარ. ძირითადად თავსატეხ სათავგადასავლო თამაშებს ვქმნი. თავსატეხებს ვიგონებ და ვწყვეტ, რას გააკეთებენ მოთამაშეები. სიუჟეტსაც მე ვწერ. ზოგჯერ თამაშში ჩემს ხმასაც გაიგებთ.",
+    "en": "What I do",
+    "ru": "Чем я занимаюсь",
+    "sentences": [
+      {
+        "text": "გეიმ-დიზაინერი, მწერალი და გამხმოვანებელი მსახიობი ვარ.",
+        "ipa": "/ɡɛim dizɑinɛri mt͡sʼɛrɑli dɑ ɡɑmχmɔvɑnɛbɛli msɑχiɔbi vɑr/",
+        "soundEn": "GEH-eem-DEE-zah-ee-neh-ree MTS'EH-rah-lee dah GAHM-khmoh-vah-neh-beh-lee MSAH-khee-oh-bee vahr",
+        "soundRu": "гэ́-им-ди́-за-и-нэ-ри мц'э́-ра-ли да га́м-хмо-ва-нэ-бэ-ли мса́-хи-о-би вар",
+        "en": "I'm a game designer, a writer and a voice actor.",
+        "ru": "Я геймдизайнер, писатель и актёр озвучивания.",
+        "breakdown": [
+          {
+            "text": "გეიმ-დიზაინერი",
+            "soundRu": "гэ́-им-ди́-за-и-нэ-ри",
+            "en": "game designer",
+            "ru": "геймдизайнер"
+          },
+          {
+            "text": "მწერალი",
+            "soundRu": "мц'э́-ра-ли",
+            "en": "writer",
+            "ru": "писатель"
+          },
+          {
+            "text": "და",
+            "soundRu": "да",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "გამხმოვანებელი",
+            "soundRu": "га́м-хмо-ва-нэ-бэ-ли",
+            "en": "voicing (voice-over)",
+            "ru": "озвучивающий"
+          },
+          {
+            "text": "მსახიობი",
+            "soundRu": "мса́-хи-о-би",
+            "en": "actor",
+            "ru": "актёр"
+          },
+          {
+            "text": "ვარ",
+            "soundRu": "вар",
+            "en": "I am",
+            "ru": "я есть"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-i-do.s1.mp3"
+      },
+      {
+        "text": "ძირითადად თავსატეხ სათავგადასავლო თამაშებს ვქმნი.",
+        "ipa": "/d͡ziritʰɑdɑd tʰɑvsɑtʼɛχ sɑtʰɑvɡɑdɑsɑvlɔ tʰɑmɑʃɛbs vkʰmni/",
+        "soundEn": "DZEE-ree-tah-dahd TAHV-sah-t'ehkh SAH-tahv-gah-dah-sahv-loh TAH-mah-shehbs vkmnee",
+        "soundRu": "дзи́-ри-та-дад та́в-са-т'эх са́-тав-га-да-сав-ло та́-ма-шэбс вкмни",
+        "en": "I mostly make puzzle adventure games.",
+        "ru": "В основном я делаю приключенческие игры-головоломки.",
+        "breakdown": [
+          {
+            "text": "ძირითადად",
+            "soundRu": "дзи́-ри-та-дад",
+            "en": "mostly",
+            "ru": "в основном"
+          },
+          {
+            "text": "თავსატეხ",
+            "soundRu": "та́в-са-т'эх",
+            "en": "puzzle (games)",
+            "ru": "головоломки (о играх)"
+          },
+          {
+            "text": "სათავგადასავლო",
+            "soundRu": "са́-тав-га-да-сав-ло",
+            "en": "adventure (games)",
+            "ru": "приключенческие"
+          },
+          {
+            "text": "თამაშებს",
+            "soundRu": "та́-ма-шэбс",
+            "en": "games",
+            "ru": "игры"
+          },
+          {
+            "text": "ვქმნი",
+            "soundRu": "вкмни",
+            "en": "I create, I make",
+            "ru": "я создаю"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-i-do.s2.mp3"
+      },
+      {
+        "text": "თავსატეხებს ვიგონებ და ვწყვეტ, რას გააკეთებენ მოთამაშეები.",
+        "ipa": "/tʰɑvsɑtʼɛχɛbs viɡɔnɛb dɑ vt͡sʼqʼvɛtʼ rɑs ɡɑɑkʼɛtʰɛbɛn mɔtʰɑmɑʃɛɛbi/",
+        "soundEn": "TAHV-sah-t'eh-khehbs VEE-goh-nehb dah vts'q'veht' rahs GAH-ah-k'eh-teh-behn MOH-tah-mah-sheh-eh-bee",
+        "soundRu": "та́в-са-т'э-хэбс ви́-го-нэб да вц'къвэт' рас га́-а-к'э-тэ-бэн мо́-та-ма-шэ-э-би",
+        "en": "I come up with the puzzles and decide what the players will do.",
+        "ru": "Я придумываю головоломки и решаю, что будут делать игроки.",
+        "breakdown": [
+          {
+            "text": "თავსატეხებს",
+            "soundRu": "та́в-са-т'э-хэбс",
+            "en": "puzzles",
+            "ru": "головоломки"
+          },
+          {
+            "text": "ვიგონებ",
+            "soundRu": "ви́-го-нэб",
+            "en": "I invent, I come up with",
+            "ru": "я придумываю"
+          },
+          {
+            "text": "და",
+            "soundRu": "да",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "ვწყვეტ",
+            "soundRu": "вц'къвэт'",
+            "en": "I decide",
+            "ru": "я решаю"
+          },
+          {
+            "text": "რას",
+            "soundRu": "рас",
+            "en": "what",
+            "ru": "что"
+          },
+          {
+            "text": "გააკეთებენ",
+            "soundRu": "га́-а-к'э-тэ-бэн",
+            "en": "they will do",
+            "ru": "сделают"
+          },
+          {
+            "text": "მოთამაშეები",
+            "soundRu": "мо́-та-ма-шэ-э-би",
+            "en": "players",
+            "ru": "игроки"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-i-do.s3.mp3"
+      },
+      {
+        "text": "სიუჟეტსაც მე ვწერ.",
+        "ipa": "/siuʒɛtʼsɑt͡sʰ mɛ vt͡sʼɛr/",
+        "soundEn": "SEE-oo-zheht'-sahts meh vts'ehr",
+        "soundRu": "си́-у-жэт'-сац мэ вц'эр",
+        "en": "I also write the story.",
+        "ru": "Сюжет тоже пишу я.",
+        "breakdown": [
+          {
+            "text": "სიუჟეტსაც",
+            "soundRu": "си́-у-жэт'-сац",
+            "en": "the story too",
+            "ru": "и сюжет"
+          },
+          {
+            "text": "მე",
+            "soundRu": "мэ",
+            "en": "I, me",
+            "ru": "я"
+          },
+          {
+            "text": "ვწერ",
+            "soundRu": "вц'эр",
+            "en": "I write",
+            "ru": "я пишу"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-i-do.s4.mp3"
+      },
+      {
+        "text": "ზოგჯერ თამაშში ჩემს ხმასაც გაიგებთ.",
+        "ipa": "/zɔɡd͡ʒɛr tʰɑmɑʃʃi t͡ʃʰɛms χmɑsɑt͡sʰ ɡɑiɡɛbtʰ/",
+        "soundEn": "ZOHG-jehr TAH-mahsh-shee chehms KHMAH-sahts GAH-ee-gehbt",
+        "soundRu": "зо́г-джэр та́-маш-ши чэмс хма́-сац га́-и-гэбт",
+        "en": "And sometimes you can hear my voice in the game.",
+        "ru": "А иногда в игре можно услышать и мой голос.",
+        "breakdown": [
+          {
+            "text": "ზოგჯერ",
+            "soundRu": "зо́г-джэр",
+            "en": "sometimes",
+            "ru": "иногда"
+          },
+          {
+            "text": "თამაშში",
+            "soundRu": "та́-маш-ши",
+            "en": "in a game",
+            "ru": "в игре"
+          },
+          {
+            "text": "ჩემს",
+            "soundRu": "чэмс",
+            "en": "my",
+            "ru": "моих, мой"
+          },
+          {
+            "text": "ხმასაც",
+            "soundRu": "хма́-сац",
+            "en": "voice too",
+            "ru": "и голос"
+          },
+          {
+            "text": "გაიგებთ",
+            "soundRu": "га́-и-гэбт",
+            "en": "you will hear",
+            "ru": "услышите"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-i-do.s5.mp3"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 3,
+    "audio": "audio/ka/phrases/me-story-what-i-do.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "me-story-how-i-started",
+    "concept": "me-story-how-i-started",
+    "type": "story",
+    "text": "თამაშების სფეროში თხუთმეტი წელია ვმუშაობ. მწერლად დავიწყე ერთ ბრაუზერულ თამაშზე. ეს იყო ონლაინ როლური თამაში. შევქმენი სამყარო, რუკა, ურჩხულები და პერსონაჟები. დიალოგებსაც მე ვწერდი. მერე თავსატეხების დიზაინზე გადავედი და მას შემდეგ ამას ვაკეთებ.",
+    "en": "How I started",
+    "ru": "Как я начинал",
+    "sentences": [
+      {
+        "text": "თამაშების სფეროში თხუთმეტი წელია ვმუშაობ.",
+        "ipa": "/tʰɑmɑʃɛbis spʰɛrɔʃi tʰχutʰmɛtʼi t͡sʼɛliɑ vmuʃɑɔb/",
+        "soundEn": "TAH-mah-sheh-bees SPEH-roh-shee TKHOOT-meh-t'ee TS'EH-lee-ah VMOO-shah-ohb",
+        "soundRu": "та́-ма-шэ-бис спэ́-ро-ши тху́т-мэ-т'и ц'э́-ли-а вму́-ша-об",
+        "en": "I've worked in games for fifteen years.",
+        "ru": "Я работаю в играх пятнадцать лет.",
+        "breakdown": [
+          {
+            "text": "თამაშების",
+            "soundRu": "та́-ма-шэ-бис",
+            "en": "of games",
+            "ru": "игр"
+          },
+          {
+            "text": "სფეროში",
+            "soundRu": "спэ́-ро-ши",
+            "en": "in the field",
+            "ru": "в сфере"
+          },
+          {
+            "text": "თხუთმეტი",
+            "soundRu": "тху́т-мэ-т'и",
+            "en": "fifteen",
+            "ru": "пятнадцать"
+          },
+          {
+            "text": "წელია",
+            "soundRu": "ц'э́-ли-а",
+            "en": "it's been … years",
+            "ru": "уже … лет"
+          },
+          {
+            "text": "ვმუშაობ",
+            "soundRu": "вму́-ша-об",
+            "en": "I work",
+            "ru": "я работаю"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-how-i-started.s1.mp3"
+      },
+      {
+        "text": "მწერლად დავიწყე ერთ ბრაუზერულ თამაშზე.",
+        "ipa": "/mt͡sʼɛrlɑd dɑvit͡sʼqʼɛ ɛrtʰ brɑuzɛrul tʰɑmɑʃzɛ/",
+        "soundEn": "MTS'EHR-lahd DAH-veets'-q'eh ehrt BRAH-oo-zeh-rool TAH-mahsh-zeh",
+        "soundRu": "мц'э́р-лад да́-виц'-къэ эрт бра́-у-зэ-рул та́-маш-зэ",
+        "en": "I started as a writer on a browser game.",
+        "ru": "Я начинал сценаристом в браузерной игре.",
+        "breakdown": [
+          {
+            "text": "მწერლად",
+            "soundRu": "мц'э́р-лад",
+            "en": "as a writer",
+            "ru": "писателем"
+          },
+          {
+            "text": "დავიწყე",
+            "soundRu": "да́-виц'-къэ",
+            "en": "I started",
+            "ru": "я начал"
+          },
+          {
+            "text": "ერთ",
+            "soundRu": "эрт",
+            "en": "one, a",
+            "ru": "одной"
+          },
+          {
+            "text": "ბრაუზერულ",
+            "soundRu": "бра́-у-зэ-рул",
+            "en": "browser (game)",
+            "ru": "браузерной"
+          },
+          {
+            "text": "თამაშზე",
+            "soundRu": "та́-маш-зэ",
+            "en": "on a game",
+            "ru": "над игрой"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-how-i-started.s2.mp3"
+      },
+      {
+        "text": "ეს იყო ონლაინ როლური თამაში.",
+        "ipa": "/ɛs iqʼɔ ɔnlɑin rɔluri tʰɑmɑʃi/",
+        "soundEn": "ehs EE-q'oh OHN-lah-een ROH-loo-ree TAH-mah-shee",
+        "soundRu": "эс и́-къо о́н-ла-ин ро́-лу-ри та́-ма-ши",
+        "en": "It was an online RPG.",
+        "ru": "Это была онлайн-ролевая игра.",
+        "breakdown": [
+          {
+            "text": "ეს",
+            "soundRu": "эс",
+            "en": "this, it",
+            "ru": "это"
+          },
+          {
+            "text": "იყო",
+            "soundRu": "и́-къо",
+            "en": "was",
+            "ru": "был, была"
+          },
+          {
+            "text": "ონლაინ",
+            "soundRu": "о́н-ла-ин",
+            "en": "online",
+            "ru": "онлайн"
+          },
+          {
+            "text": "როლური",
+            "soundRu": "ро́-лу-ри",
+            "en": "role-playing",
+            "ru": "ролевая"
+          },
+          {
+            "text": "თამაში",
+            "soundRu": "та́-ма-ши",
+            "en": "game",
+            "ru": "игра"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-how-i-started.s3.mp3"
+      },
+      {
+        "text": "შევქმენი სამყარო, რუკა, ურჩხულები და პერსონაჟები.",
+        "ipa": "/ʃɛvkʰmɛni sɑmqʼɑrɔ rukʼɑ urt͡ʃʰχulɛbi dɑ pʼɛrsɔnɑʒɛbi/",
+        "soundEn": "SHEHV-kmeh-nee SAHM-q'ah-roh ROO-k'ah OOR-chkhoo-leh-bee dah P'EHR-soh-nah-zheh-bee",
+        "soundRu": "шэ́в-кмэ-ни са́м-къа-ро ру́-к'а у́р-чху-лэ-би да п'э́р-со-на-жэ-би",
+        "en": "I created the world, the map, the monsters and the characters.",
+        "ru": "Я создал мир, карту, монстров и персонажей.",
+        "breakdown": [
+          {
+            "text": "შევქმენი",
+            "soundRu": "шэ́в-кмэ-ни",
+            "en": "I created",
+            "ru": "я создал"
+          },
+          {
+            "text": "სამყარო",
+            "soundRu": "са́м-къа-ро",
+            "en": "world",
+            "ru": "мир"
+          },
+          {
+            "text": "რუკა",
+            "soundRu": "ру́-к'а",
+            "en": "map",
+            "ru": "карту"
+          },
+          {
+            "text": "ურჩხულები",
+            "soundRu": "у́р-чху-лэ-би",
+            "en": "monsters",
+            "ru": "чудовища"
+          },
+          {
+            "text": "და",
+            "soundRu": "да",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "პერსონაჟები",
+            "soundRu": "п'э́р-со-на-жэ-би",
+            "en": "characters",
+            "ru": "персонажи"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-how-i-started.s4.mp3"
+      },
+      {
+        "text": "დიალოგებსაც მე ვწერდი.",
+        "ipa": "/diɑlɔɡɛbsɑt͡sʰ mɛ vt͡sʼɛrdi/",
+        "soundEn": "DEE-ah-loh-gehb-sahts meh VTS'EHR-dee",
+        "soundRu": "ди́-а-ло-гэб-сац мэ вц'э́р-ди",
+        "en": "I wrote the dialogue too.",
+        "ru": "Диалоги тоже писал я.",
+        "breakdown": [
+          {
+            "text": "დიალოგებსაც",
+            "soundRu": "ди́-а-ло-гэб-сац",
+            "en": "the dialogues too",
+            "ru": "и диалоги"
+          },
+          {
+            "text": "მე",
+            "soundRu": "мэ",
+            "en": "I, me",
+            "ru": "я"
+          },
+          {
+            "text": "ვწერდი",
+            "soundRu": "вц'э́р-ди",
+            "en": "I wrote, I was writing",
+            "ru": "я писал"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-how-i-started.s5.mp3"
+      },
+      {
+        "text": "მერე თავსატეხების დიზაინზე გადავედი და მას შემდეგ ამას ვაკეთებ.",
+        "ipa": "/mɛrɛ tʰɑvsɑtʼɛχɛbis dizɑinzɛ ɡɑdɑvɛdi dɑ mɑs ʃɛmdɛɡ ɑmɑs vɑkʼɛtʰɛb/",
+        "soundEn": "MEH-reh TAHV-sah-t'eh-kheh-bees DEE-zah-een-zeh GAH-dah-veh-dee dah mahs SHEHM-dehg AH-mahs VAH-k'eh-tehb",
+        "soundRu": "мэ́-рэ та́в-са-т'э-хэ-бис ди́-за-ин-зэ га́-да-вэ-ди да мас шэ́м-дэг а́-мас ва́-к'э-тэб",
+        "en": "Then I moved into puzzle design, and I've been doing it ever since.",
+        "ru": "Потом я перешёл на дизайн головоломок и с тех пор этим занимаюсь.",
+        "breakdown": [
+          {
+            "text": "მერე",
+            "soundRu": "мэ́-рэ",
+            "en": "then",
+            "ru": "потом"
+          },
+          {
+            "text": "თავსატეხების",
+            "soundRu": "та́в-са-т'э-хэ-бис",
+            "en": "of puzzles",
+            "ru": "головоломок"
+          },
+          {
+            "text": "დიზაინზე",
+            "soundRu": "ди́-за-ин-зэ",
+            "en": "to design",
+            "ru": "на дизайн"
+          },
+          {
+            "text": "გადავედი",
+            "soundRu": "га́-да-вэ-ди",
+            "en": "I moved (over), I switched",
+            "ru": "я перешёл"
+          },
+          {
+            "text": "და",
+            "soundRu": "да",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "მას",
+            "soundRu": "мас",
+            "en": "that (it)",
+            "ru": "то, тех"
+          },
+          {
+            "text": "შემდეგ",
+            "soundRu": "шэ́м-дэг",
+            "en": "after",
+            "ru": "после"
+          },
+          {
+            "text": "ამას",
+            "soundRu": "а́-мас",
+            "en": "this (it)",
+            "ru": "это, этим"
+          },
+          {
+            "text": "ვაკეთებ",
+            "soundRu": "ва́-к'э-тэб",
+            "en": "I do",
+            "ru": "я делаю"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-how-i-started.s6.mp3"
+      }
+    ],
+    "categories": [
+      "me-work"
+    ],
+    "level": 3,
+    "audio": "audio/ka/phrases/me-story-how-i-started.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "me-story-what-is-an-escape-room",
+    "concept": "me-story-what-is-an-escape-room",
+    "type": "story",
+    "text": "ესქეიპ რუმი არის თამაში ნამდვილ ადგილას. ოთახი შუა საუკუნეების ციხესიმაგრეს ან კოსმოსურ ხომალდს ჰგავს. მოთამაშეები შიგნით ჩაკეტილები არიან და ჩვეულებრივ ერთი საათი აქვთ. ისინი ამბის პერსონაჟებს თამაშობენ. მოსაგებად თავსატეხებს ხსნიან. პოულობენ განძს, ანეიტრალებენ ბომბს ან სვამენ კოსმოსურ ხომალდს.",
+    "en": "What is an escape room?",
+    "ru": "Что такое эскейп-рум?",
+    "sentences": [
+      {
+        "text": "ესქეიპ რუმი არის თამაში ნამდვილ ადგილას.",
+        "ipa": "/ɛskʰɛipʼ rumi ɑris tʰɑmɑʃi nɑmdvil ɑdɡilɑs/",
+        "soundEn": "EHS-keh-eep' ROO-mee AH-rees TAH-mah-shee NAHM-dveel AHD-gee-lahs",
+        "soundRu": "э́с-кэ-ип' ру́-ми а́-рис та́-ма-ши на́м-двил а́д-ги-лас",
+        "en": "An escape room is a game in a real place.",
+        "ru": "Эскейп-рум — это игра в настоящем месте.",
+        "breakdown": [
+          {
+            "text": "ესქეიპ",
+            "soundRu": "э́с-кэ-ип'",
+            "en": "escape",
+            "ru": "эскейп"
+          },
+          {
+            "text": "რუმი",
+            "soundRu": "ру́-ми",
+            "en": "room",
+            "ru": "рум"
+          },
+          {
+            "text": "არის",
+            "soundRu": "а́-рис",
+            "en": "is",
+            "ru": "есть, является"
+          },
+          {
+            "text": "თამაში",
+            "soundRu": "та́-ма-ши",
+            "en": "game",
+            "ru": "игра"
+          },
+          {
+            "text": "ნამდვილ",
+            "soundRu": "на́м-двил",
+            "en": "real",
+            "ru": "настоящей"
+          },
+          {
+            "text": "ადგილას",
+            "soundRu": "а́д-ги-лас",
+            "en": "in a place",
+            "ru": "в месте"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-is-an-escape-room.s1.mp3"
+      },
+      {
+        "text": "ოთახი შუა საუკუნეების ციხესიმაგრეს ან კოსმოსურ ხომალდს ჰგავს.",
+        "ipa": "/ɔtʰɑχi ʃuɑ sɑukʼunɛɛbis t͡sʰiχɛsimɑɡrɛs ɑn kʼɔsmɔsur χɔmɑlds hɡɑvs/",
+        "soundEn": "OH-tah-khee SHOO-ah SAH-oo-k'oo-neh-eh-bees TSEE-kheh-see-mahg-rehs ahn K'OHS-moh-soor KHOH-mahlds hgahvs",
+        "soundRu": "о́-та-хи шу́-а са́-у-к'у-нэ-э-бис ци́-хэ-си-маг-рэс ан к'о́с-мо-сур хо́-малдс һгавс",
+        "en": "The room looks like a medieval castle or a spaceship.",
+        "ru": "Комната похожа на средневековый замок или космический корабль.",
+        "breakdown": [
+          {
+            "text": "ოთახი",
+            "soundRu": "о́-та-хи",
+            "en": "room",
+            "ru": "комната"
+          },
+          {
+            "text": "შუა",
+            "soundRu": "шу́-а",
+            "en": "middle",
+            "ru": "средние"
+          },
+          {
+            "text": "საუკუნეების",
+            "soundRu": "са́-у-к'у-нэ-э-бис",
+            "en": "of the centuries",
+            "ru": "веков"
+          },
+          {
+            "text": "ციხესიმაგრეს",
+            "soundRu": "ци́-хэ-си-маг-рэс",
+            "en": "a castle",
+            "ru": "на замок"
+          },
+          {
+            "text": "ან",
+            "soundRu": "ан",
+            "en": "or",
+            "ru": "или"
+          },
+          {
+            "text": "კოსმოსურ",
+            "soundRu": "к'о́с-мо-сур",
+            "en": "space (ship)",
+            "ru": "космическому"
+          },
+          {
+            "text": "ხომალდს",
+            "soundRu": "хо́-малдс",
+            "en": "a ship",
+            "ru": "корабль"
+          },
+          {
+            "text": "ჰგავს",
+            "soundRu": "һгавс",
+            "en": "looks like",
+            "ru": "похож"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-is-an-escape-room.s2.mp3"
+      },
+      {
+        "text": "მოთამაშეები შიგნით ჩაკეტილები არიან და ჩვეულებრივ ერთი საათი აქვთ.",
+        "ipa": "/mɔtʰɑmɑʃɛɛbi ʃiɡnitʰ t͡ʃʰɑkʼɛtʼilɛbi ɑriɑn dɑ t͡ʃʰvɛulɛbriv ɛrtʰi sɑɑtʰi ɑkʰvtʰ/",
+        "soundEn": "MOH-tah-mah-sheh-eh-bee SHEEG-neet CHAH-k'eh-t'ee-leh-bee AH-ree-ahn dah CHVEH-oo-lehb-reev EHR-tee SAH-ah-tee ahkvt",
+        "soundRu": "мо́-та-ма-шэ-э-би ши́г-нит ча́-к'э-т'и-лэ-би а́-ри-ан да чвэ́-у-лэб-рив э́р-ти са́-а-ти аквт",
+        "en": "The players are locked inside, and they usually have one hour.",
+        "ru": "Игроки заперты внутри, и обычно у них есть час.",
+        "breakdown": [
+          {
+            "text": "მოთამაშეები",
+            "soundRu": "мо́-та-ма-шэ-э-би",
+            "en": "players",
+            "ru": "игроки"
+          },
+          {
+            "text": "შიგნით",
+            "soundRu": "ши́г-нит",
+            "en": "inside",
+            "ru": "внутри"
+          },
+          {
+            "text": "ჩაკეტილები",
+            "soundRu": "ча́-к'э-т'и-лэ-би",
+            "en": "locked in",
+            "ru": "запертые"
+          },
+          {
+            "text": "არიან",
+            "soundRu": "а́-ри-ан",
+            "en": "(they) are",
+            "ru": "(они) есть"
+          },
+          {
+            "text": "და",
+            "soundRu": "да",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "ჩვეულებრივ",
+            "soundRu": "чвэ́-у-лэб-рив",
+            "en": "usually",
+            "ru": "обычно"
+          },
+          {
+            "text": "ერთი",
+            "soundRu": "э́р-ти",
+            "en": "one",
+            "ru": "один"
+          },
+          {
+            "text": "საათი",
+            "soundRu": "са́-а-ти",
+            "en": "hour",
+            "ru": "час"
+          },
+          {
+            "text": "აქვთ",
+            "soundRu": "аквт",
+            "en": "they have",
+            "ru": "у них есть"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-is-an-escape-room.s3.mp3"
+      },
+      {
+        "text": "ისინი ამბის პერსონაჟებს თამაშობენ.",
+        "ipa": "/isini ɑmbis pʼɛrsɔnɑʒɛbs tʰɑmɑʃɔbɛn/",
+        "soundEn": "EE-see-nee AHM-bees P'EHR-soh-nah-zhehbs TAH-mah-shoh-behn",
+        "soundRu": "и́-си-ни а́м-бис п'э́р-со-на-жэбс та́-ма-шо-бэн",
+        "en": "They play characters in a story.",
+        "ru": "Они играют персонажей истории.",
+        "breakdown": [
+          {
+            "text": "ისინი",
+            "soundRu": "и́-си-ни",
+            "en": "they",
+            "ru": "они"
+          },
+          {
+            "text": "ამბის",
+            "soundRu": "а́м-бис",
+            "en": "of the story",
+            "ru": "истории"
+          },
+          {
+            "text": "პერსონაჟებს",
+            "soundRu": "п'э́р-со-на-жэбс",
+            "en": "characters",
+            "ru": "персонажей"
+          },
+          {
+            "text": "თამაშობენ",
+            "soundRu": "та́-ма-шо-бэн",
+            "en": "they play",
+            "ru": "играют"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-is-an-escape-room.s4.mp3"
+      },
+      {
+        "text": "მოსაგებად თავსატეხებს ხსნიან.",
+        "ipa": "/mɔsɑɡɛbɑd tʰɑvsɑtʼɛχɛbs χsniɑn/",
+        "soundEn": "MOH-sah-geh-bahd TAHV-sah-t'eh-khehbs KHSNEE-ahn",
+        "soundRu": "мо́-са-гэ-бад та́в-са-т'э-хэбс хсни́-ан",
+        "en": "To win, they solve puzzles.",
+        "ru": "Чтобы победить, они решают головоломки.",
+        "breakdown": [
+          {
+            "text": "მოსაგებად",
+            "soundRu": "мо́-са-гэ-бад",
+            "en": "in order to win",
+            "ru": "чтобы выиграть"
+          },
+          {
+            "text": "თავსატეხებს",
+            "soundRu": "та́в-са-т'э-хэбс",
+            "en": "puzzles",
+            "ru": "головоломки"
+          },
+          {
+            "text": "ხსნიან",
+            "soundRu": "хсни́-ан",
+            "en": "they solve",
+            "ru": "решают"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-is-an-escape-room.s5.mp3"
+      },
+      {
+        "text": "პოულობენ განძს, ანეიტრალებენ ბომბს ან სვამენ კოსმოსურ ხომალდს.",
+        "ipa": "/pʼɔulɔbɛn ɡɑnd͡zs ɑnɛitʼrɑlɛbɛn bɔmbs ɑn svɑmɛn kʼɔsmɔsur χɔmɑlds/",
+        "soundEn": "P'OH-oo-loh-behn gahndzs AH-neh-eet'-rah-leh-behn bohmbs ahn SVAH-mehn K'OHS-moh-soor KHOH-mahlds",
+        "soundRu": "п'о́-у-ло-бэн гандзс а́-нэ-ит'-ра-лэ-бэн бомбс ан сва́-мэн к'о́с-мо-сур хо́-малдс",
+        "en": "They find a treasure, disarm a bomb or land the spaceship.",
+        "ru": "Находят сокровище, обезвреживают бомбу или сажают космический корабль.",
+        "breakdown": [
+          {
+            "text": "პოულობენ",
+            "soundRu": "п'о́-у-ло-бэн",
+            "en": "they find",
+            "ru": "находят"
+          },
+          {
+            "text": "განძს",
+            "soundRu": "гандзс",
+            "en": "a treasure",
+            "ru": "сокровище"
+          },
+          {
+            "text": "ანეიტრალებენ",
+            "soundRu": "а́-нэ-ит'-ра-лэ-бэн",
+            "en": "they disarm, neutralise",
+            "ru": "обезвреживают"
+          },
+          {
+            "text": "ბომბს",
+            "soundRu": "бомбс",
+            "en": "a bomb",
+            "ru": "бомбу"
+          },
+          {
+            "text": "ან",
+            "soundRu": "ан",
+            "en": "or",
+            "ru": "или"
+          },
+          {
+            "text": "სვამენ",
+            "soundRu": "сва́-мэн",
+            "en": "they land (it)",
+            "ru": "сажают"
+          },
+          {
+            "text": "კოსმოსურ",
+            "soundRu": "к'о́с-мо-сур",
+            "en": "space (ship)",
+            "ru": "космическому"
+          },
+          {
+            "text": "ხომალდს",
+            "soundRu": "хо́-малдс",
+            "en": "a ship",
+            "ru": "корабль"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-what-is-an-escape-room.s6.mp3"
+      }
+    ],
+    "context": "Слова в истории: {{შუა საუკუნეები|шу́-а са́-у-к'у-нэ-э-би|средние века}}, {{ჩაკეტილი|ча́-к'э-т'и-ли|запертый}}, {{მოსაგებად|мо́-са-гэ-бад|чтобы выиграть}}.",
+    "categories": [
+      "me-escape"
+    ],
+    "level": 3,
+    "audio": "audio/ka/phrases/me-story-what-is-an-escape-room.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "me-story-a-detective-game-in-a-folder",
+    "concept": "me-story-a-detective-game-in-a-folder",
+    "type": "story",
+    "text": "ზოგი ჩემი თამაში გამოძიებაა. თამაში არის საქაღალდე, სავსე დოკუმენტებით, ფოტოებითა და მტკიცებულებებით. მოთამაშეები ყველაფერს კითხულობენ და კვალს იკვლევენ. მერე არკვევენ, ვინ არის მკვლელი.",
+    "en": "A detective game in a folder",
+    "ru": "Детектив в папке",
+    "sentences": [
+      {
+        "text": "ზოგი ჩემი თამაში გამოძიებაა.",
+        "ipa": "/zɔɡi t͡ʃʰɛmi tʰɑmɑʃi ɡɑmɔd͡ziɛbɑɑ/",
+        "soundEn": "ZOH-gee CHEH-mee TAH-mah-shee GAH-moh-dzee-eh-bah-ah",
+        "soundRu": "зо́-ги чэ́-ми та́-ма-ши га́-мо-дзи-э-ба-а",
+        "en": "One kind of game I make is an investigation.",
+        "ru": "Некоторые мои игры — это расследования.",
+        "breakdown": [
+          {
+            "text": "ზოგი",
+            "soundRu": "зо́-ги",
+            "en": "some",
+            "ru": "некоторые"
+          },
+          {
+            "text": "ჩემი",
+            "soundRu": "чэ́-ми",
+            "en": "my",
+            "ru": "мой, моя"
+          },
+          {
+            "text": "თამაში",
+            "soundRu": "та́-ма-ши",
+            "en": "game",
+            "ru": "игра"
+          },
+          {
+            "text": "გამოძიებაა",
+            "soundRu": "га́-мо-дзи-э-ба-а",
+            "en": "is an investigation",
+            "ru": "это расследование"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-a-detective-game-in-a-folder.s1.mp3"
+      },
+      {
+        "text": "თამაში არის საქაღალდე, სავსე დოკუმენტებით, ფოტოებითა და მტკიცებულებებით.",
+        "ipa": "/tʰɑmɑʃi ɑris sɑkʰɑɣɑldɛ sɑvsɛ dɔkʼumɛntʼɛbitʰ pʰɔtʼɔɛbitʰɑ dɑ mtʼkʼit͡sʰɛbulɛbɛbitʰ/",
+        "soundEn": "TAH-mah-shee AH-rees SAH-kah-ghahl-deh SAHV-seh DOH-k'oo-mehn-t'eh-beet POH-t'oh-eh-bee-tah dah MT'K'EE-tseh-boo-leh-beh-beet",
+        "soundRu": "та́-ма-ши а́-рис са́-ка-гхал-дэ са́в-сэ до́-к'у-мэн-т'э-бит по́-т'о-э-би-та да мт'к'и́-цэ-бу-лэ-бэ-бит",
+        "en": "The game is a folder full of documents, photographs and evidence.",
+        "ru": "Игра — это папка, полная документов, фотографий и улик.",
+        "breakdown": [
+          {
+            "text": "თამაში",
+            "soundRu": "та́-ма-ши",
+            "en": "game",
+            "ru": "игра"
+          },
+          {
+            "text": "არის",
+            "soundRu": "а́-рис",
+            "en": "is",
+            "ru": "есть, является"
+          },
+          {
+            "text": "საქაღალდე",
+            "soundRu": "са́-ка-гхал-дэ",
+            "en": "folder",
+            "ru": "папка"
+          },
+          {
+            "text": "სავსე",
+            "soundRu": "са́в-сэ",
+            "en": "full",
+            "ru": "полная"
+          },
+          {
+            "text": "დოკუმენტებით",
+            "soundRu": "до́-к'у-мэн-т'э-бит",
+            "en": "with documents",
+            "ru": "с документами"
+          },
+          {
+            "text": "ფოტოებითა",
+            "soundRu": "по́-т'о-э-би-та",
+            "en": "with photos (and)",
+            "ru": "с фотографиями"
+          },
+          {
+            "text": "და",
+            "soundRu": "да",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "მტკიცებულებებით",
+            "soundRu": "мт'к'и́-цэ-бу-лэ-бэ-бит",
+            "en": "with evidence",
+            "ru": "с уликами"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-a-detective-game-in-a-folder.s2.mp3"
+      },
+      {
+        "text": "მოთამაშეები ყველაფერს კითხულობენ და კვალს იკვლევენ.",
+        "ipa": "/mɔtʰɑmɑʃɛɛbi qʼvɛlɑpʰɛrs kʼitʰχulɔbɛn dɑ kʼvɑls ikʼvlɛvɛn/",
+        "soundEn": "MOH-tah-mah-sheh-eh-bee Q'VEH-lah-pehrs K'EET-khoo-loh-behn dah k'vahls EEK'-vleh-vehn",
+        "soundRu": "мо́-та-ма-шэ-э-би къвэ́-ла-пэрс к'и́т-ху-ло-бэн да к'валс и́к'-влэ-вэн",
+        "en": "The players read everything and examine the clues.",
+        "ru": "Игроки всё читают и изучают улики.",
+        "breakdown": [
+          {
+            "text": "მოთამაშეები",
+            "soundRu": "мо́-та-ма-шэ-э-би",
+            "en": "players",
+            "ru": "игроки"
+          },
+          {
+            "text": "ყველაფერს",
+            "soundRu": "къвэ́-ла-пэрс",
+            "en": "everything",
+            "ru": "всё"
+          },
+          {
+            "text": "კითხულობენ",
+            "soundRu": "к'и́т-ху-ло-бэн",
+            "en": "they read",
+            "ru": "читают"
+          },
+          {
+            "text": "და",
+            "soundRu": "да",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "კვალს",
+            "soundRu": "к'валс",
+            "en": "the clues, the trail",
+            "ru": "улики, следы"
+          },
+          {
+            "text": "იკვლევენ",
+            "soundRu": "и́к'-влэ-вэн",
+            "en": "they examine",
+            "ru": "изучают"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-a-detective-game-in-a-folder.s3.mp3"
+      },
+      {
+        "text": "მერე არკვევენ, ვინ არის მკვლელი.",
+        "ipa": "/mɛrɛ ɑrkʼvɛvɛn vin ɑris mkʼvlɛli/",
+        "soundEn": "MEH-reh AHR-k'veh-vehn veen AH-rees MK'VLEH-lee",
+        "soundRu": "мэ́-рэ а́р-к'вэ-вэн вин а́-рис мк'влэ́-ли",
+        "en": "Then they figure out who the killer is.",
+        "ru": "Потом они выясняют, кто убийца.",
+        "breakdown": [
+          {
+            "text": "მერე",
+            "soundRu": "мэ́-рэ",
+            "en": "then",
+            "ru": "потом"
+          },
+          {
+            "text": "არკვევენ",
+            "soundRu": "а́р-к'вэ-вэн",
+            "en": "they find out",
+            "ru": "выясняют"
+          },
+          {
+            "text": "ვინ",
+            "soundRu": "вин",
+            "en": "who",
+            "ru": "кто"
+          },
+          {
+            "text": "არის",
+            "soundRu": "а́-рис",
+            "en": "is",
+            "ru": "есть, является"
+          },
+          {
+            "text": "მკვლელი",
+            "soundRu": "мк'влэ́-ли",
+            "en": "killer",
+            "ru": "убийца"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-a-detective-game-in-a-folder.s4.mp3"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 3,
+    "audio": "audio/ka/phrases/me-story-a-detective-game-in-a-folder.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  },
+  {
+    "id": "me-story-the-monster-hunter",
+    "concept": "me-story-the-monster-hunter",
+    "type": "story",
+    "text": "ჩემს ერთ-ერთ თამაშში ურჩხულებზე მონადირე გაქრა. თქვენ გაქვთ მისი ჩანაწერები სანადირო დღიურიდან. მის კვალს მიჰყვებით და არკვევთ, რა დაემართა. ბოლოს აღმოაჩენთ, რომ ის მაქციამ წაიყვანა.",
+    "en": "The monster hunter",
+    "ru": "Охотник на чудовищ",
+    "sentences": [
+      {
+        "text": "ჩემს ერთ-ერთ თამაშში ურჩხულებზე მონადირე გაქრა.",
+        "ipa": "/t͡ʃʰɛms ɛrtʰ ɛrtʰ tʰɑmɑʃʃi urt͡ʃʰχulɛbzɛ mɔnɑdirɛ ɡɑkʰrɑ/",
+        "soundEn": "chehms ehrt-ehrt TAH-mahsh-shee OOR-chkhoo-lehb-zeh MOH-nah-dee-reh GAHK-rah",
+        "soundRu": "чэмс эрт-эрт та́-маш-ши у́р-чху-лэб-зэ мо́-на-ди-рэ га́к-ра",
+        "en": "In one of my games, a monster hunter has disappeared.",
+        "ru": "В одной из моих игр пропал охотник на чудовищ.",
+        "breakdown": [
+          {
+            "text": "ჩემს",
+            "soundRu": "чэмс",
+            "en": "my",
+            "ru": "моих, мой"
+          },
+          {
+            "text": "ერთ-ერთ",
+            "soundRu": "эрт-эрт",
+            "en": "one of",
+            "ru": "одной из"
+          },
+          {
+            "text": "თამაშში",
+            "soundRu": "та́-маш-ши",
+            "en": "in a game",
+            "ru": "в игре"
+          },
+          {
+            "text": "ურჩხულებზე",
+            "soundRu": "у́р-чху-лэб-зэ",
+            "en": "on monsters",
+            "ru": "на чудовищ"
+          },
+          {
+            "text": "მონადირე",
+            "soundRu": "мо́-на-ди-рэ",
+            "en": "hunter",
+            "ru": "охотник"
+          },
+          {
+            "text": "გაქრა",
+            "soundRu": "га́к-ра",
+            "en": "disappeared",
+            "ru": "исчез, пропал"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-the-monster-hunter.s1.mp3"
+      },
+      {
+        "text": "თქვენ გაქვთ მისი ჩანაწერები სანადირო დღიურიდან.",
+        "ipa": "/tʰkʰvɛn ɡɑkʰvtʰ misi t͡ʃʰɑnɑt͡sʼɛrɛbi sɑnɑdirɔ dɣiuridɑn/",
+        "soundEn": "tkvehn gahkvt MEE-see CHAH-nah-ts'eh-reh-bee SAH-nah-dee-roh DGHEE-oo-ree-dahn",
+        "soundRu": "тквэн гаквт ми́-си ча́-на-ц'э-рэ-би са́-на-ди-ро дгхи́-у-ри-дан",
+        "en": "You have his notes from his hunting journal.",
+        "ru": "У вас есть его записи из охотничьего дневника.",
+        "breakdown": [
+          {
+            "text": "თქვენ",
+            "soundRu": "тквэн",
+            "en": "you",
+            "ru": "вы"
+          },
+          {
+            "text": "გაქვთ",
+            "soundRu": "гаквт",
+            "en": "you have",
+            "ru": "у вас есть"
+          },
+          {
+            "text": "მისი",
+            "soundRu": "ми́-си",
+            "en": "his",
+            "ru": "его"
+          },
+          {
+            "text": "ჩანაწერები",
+            "soundRu": "ча́-на-ц'э-рэ-би",
+            "en": "notes",
+            "ru": "записи"
+          },
+          {
+            "text": "სანადირო",
+            "soundRu": "са́-на-ди-ро",
+            "en": "hunting",
+            "ru": "охотничьего"
+          },
+          {
+            "text": "დღიურიდან",
+            "soundRu": "дгхи́-у-ри-дан",
+            "en": "from the journal",
+            "ru": "из дневника"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-the-monster-hunter.s2.mp3"
+      },
+      {
+        "text": "მის კვალს მიჰყვებით და არკვევთ, რა დაემართა.",
+        "ipa": "/mis kʼvɑls mihqʼvɛbitʰ dɑ ɑrkʼvɛvtʰ rɑ dɑɛmɑrtʰɑ/",
+        "soundEn": "mees k'vahls MEEH-q'veh-beet dah AHR-k'vehvt rah DAH-eh-mahr-tah",
+        "soundRu": "мис к'валс ми́һ-къвэ-бит да а́р-к'вэвт ра да́-э-мар-та",
+        "en": "You follow his steps and find out what happened to him.",
+        "ru": "Вы идёте по его следам и выясняете, что с ним случилось.",
+        "breakdown": [
+          {
+            "text": "მის",
+            "soundRu": "мис",
+            "en": "his",
+            "ru": "его"
+          },
+          {
+            "text": "კვალს",
+            "soundRu": "к'валс",
+            "en": "the clues, the trail",
+            "ru": "улики, следы"
+          },
+          {
+            "text": "მიჰყვებით",
+            "soundRu": "ми́һ-къвэ-бит",
+            "en": "you follow",
+            "ru": "вы следуете"
+          },
+          {
+            "text": "და",
+            "soundRu": "да",
+            "en": "and",
+            "ru": "и"
+          },
+          {
+            "text": "არკვევთ",
+            "soundRu": "а́р-к'вэвт",
+            "en": "you find out",
+            "ru": "выясняете"
+          },
+          {
+            "text": "რა",
+            "soundRu": "ра",
+            "en": "what",
+            "ru": "что"
+          },
+          {
+            "text": "დაემართა",
+            "soundRu": "да́-э-мар-та",
+            "en": "happened (to him)",
+            "ru": "случилось (с ним)"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-the-monster-hunter.s3.mp3"
+      },
+      {
+        "text": "ბოლოს აღმოაჩენთ, რომ ის მაქციამ წაიყვანა.",
+        "ipa": "/bɔlɔs ɑɣmɔɑt͡ʃʰɛntʰ rɔm is mɑkʰt͡sʰiɑm t͡sʼɑiqʼvɑnɑ/",
+        "soundEn": "BOH-lohs AHGH-moh-ah-chehnt rohm ees MAHK-tsee-ahm TS'AH-eeq'-vah-nah",
+        "soundRu": "бо́-лос а́гх-мо-а-чэнт ром ис ма́к-ци-ам ц'а́-икъ-ва-на",
+        "en": "In the end, you discover that a werewolf took him.",
+        "ru": "В конце вы узнаёте, что его унёс оборотень.",
+        "breakdown": [
+          {
+            "text": "ბოლოს",
+            "soundRu": "бо́-лос",
+            "en": "in the end",
+            "ru": "в конце"
+          },
+          {
+            "text": "აღმოაჩენთ",
+            "soundRu": "а́гх-мо-а-чэнт",
+            "en": "you will discover",
+            "ru": "вы обнаружите"
+          },
+          {
+            "text": "რომ",
+            "soundRu": "ром",
+            "en": "that",
+            "ru": "что"
+          },
+          {
+            "text": "ის",
+            "soundRu": "ис",
+            "en": "he, she, it",
+            "ru": "он, она"
+          },
+          {
+            "text": "მაქციამ",
+            "soundRu": "ма́к-ци-ам",
+            "en": "a werewolf",
+            "ru": "оборотень"
+          },
+          {
+            "text": "წაიყვანა",
+            "soundRu": "ц'а́-икъ-ва-на",
+            "en": "took (away)",
+            "ru": "унёс, увёл"
+          }
+        ],
+        "audio": "audio/ka/phrases/me-story-the-monster-hunter.s4.mp3"
+      }
+    ],
+    "categories": [
+      "me-escape"
+    ],
+    "level": 3,
+    "audio": "audio/ka/phrases/me-story-the-monster-hunter.mp3",
+    "verified": false,
+    "doubt": "Ударение в грузинском слабое; в подсказках оно поставлено на первый слог — проверить."
+  }
+]

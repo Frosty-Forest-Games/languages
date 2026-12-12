@@ -36,7 +36,18 @@
         { "id": "documents", "name": "Documents and Public Service Hall", "icon": "🏛", "after": "places", "subdecks": [
           { "id": "documents-write", "name": "Write it in Georgian", "icon": "✍️" }
         ] },
-        { "id": "home-bills", "name": "Home and bills", "icon": "🔑", "after": "home" }
+        { "id": "home-bills", "name": "Home and bills", "icon": "🔑", "after": "home" },
+        { "id": "about-me", "name": "About me", "icon": "🙋", "pinned": true, "allName": "All about me", "subdecks": [
+          { "id": "me-who", "name": "Who I am", "icon": "👋" },
+          { "id": "me-work", "name": "My work", "icon": "💼" },
+          { "id": "me-escape", "name": "Escape rooms and puzzle games", "icon": "🧩" },
+          { "id": "me-writing", "name": "Writing and game design", "icon": "✍️" },
+          { "id": "me-voice", "name": "Voice acting", "icon": "🎙" },
+          { "id": "me-dnd", "name": "D&D and my channel", "icon": "🎲" },
+          { "id": "me-interests", "name": "My interests", "icon": "🎮" },
+          { "id": "me-languages", "name": "My languages", "icon": "🌍" },
+          { "id": "me-favourites", "name": "My favourites", "icon": "⭐" }
+        ] }
       ] },
     { "id": "phrases", "name": "Phrases", "icon": "💬", "layout": "standard", "sharedCategories": "phrases",
       "learnFirst": { "title": "Learn first", "subtitle": "Essential survival phrases", "decks": [] },
@@ -45,7 +56,18 @@
         { "id": "supermarket", "name": "Supermarket", "icon": "🛒", "after": "shopping" },
         { "id": "bank", "name": "Bank and money", "icon": "🏦", "after": "shopping" },
         { "id": "documents", "name": "Documents and offices", "icon": "🏛", "after": "hotel" },
-        { "id": "queues", "name": "Queues", "icon": "🧍", "after": "documents" }
+        { "id": "queues", "name": "Queues", "icon": "🧍", "after": "documents" },
+        { "id": "about-me", "name": "About me", "icon": "🙋", "pinned": true, "allName": "All about me", "subdecks": [
+          { "id": "me-who", "name": "Who I am", "icon": "👋" },
+          { "id": "me-work", "name": "My work", "icon": "💼" },
+          { "id": "me-escape", "name": "Escape rooms and puzzle games", "icon": "🧩" },
+          { "id": "me-writing", "name": "Writing and game design", "icon": "✍️" },
+          { "id": "me-voice", "name": "Voice acting", "icon": "🎙" },
+          { "id": "me-dnd", "name": "D&D and my channel", "icon": "🎲" },
+          { "id": "me-interests", "name": "My interests", "icon": "🎮" },
+          { "id": "me-languages", "name": "My languages", "icon": "🌍" },
+          { "id": "me-favourites", "name": "My favourites", "icon": "⭐" }
+        ] }
       ] }
   ],
   "conjugation": {

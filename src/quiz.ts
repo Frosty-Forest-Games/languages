@@ -116,7 +116,7 @@ function distractors(
   const seen = new Set([norm(correct)]);
   const out: Option[] = [];
   for (const group of [env.pool, env.wider]) {
-    const ranked = shuffle(group.filter((c) => c !== card && c.kind === card.kind), env.rng)
+    const ranked = shuffle(group.filter((c) => c !== card && c.kind === card.kind && !isStory(c)), env.rng)
       .map((c) => ({ c, s: c.categories.filter((x) => card.categories.includes(x)).length + extraScore(c) }))
       .sort((a, b) => b.s - a.s);
     for (const { c } of ranked) {
@@ -350,7 +350,11 @@ function englishQuestion(card: EnglishCard, type: QuizType, env: QuizEnv): Quest
 }
 
 /** One question about a card, using a random enabled type that works for it. */
+/** 📜 Story cards are too long for a quiz question: the quiz skips them (and never uses them as wrong answers). */
+export const isStory = (card: Card): boolean => card.kind === 'word' && card.type === 'story';
+
 export function makeQuestion(card: Card, env: QuizEnv): Question | null {
+  if (isStory(card)) return null;
   const types = shuffle(
     (Object.keys(QUIZ_TYPES) as QuizType[]).filter((t) => QUIZ_TYPES[t].kind === card.kind && env.enabled(t)),
     env.rng,

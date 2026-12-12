@@ -4,7 +4,7 @@ import { reportAudio, unreportAudio, type VariantChoice } from '../storage';
 import { FORM_LABELS, formsOf, glyphFor, type LetterForm } from '../letters';
 import { mainVariantFor, resolveExample, resolveWord, sameWord, shownVariantsFor, type ResolvedWord } from '../variants';
 import { parseRich } from '../rich';
-import { audioButton, play } from './audio';
+import { audioButton, play, playAll } from './audio';
 import { audioSource, audioUrl, configs, sistersOf } from '../data';
 import { flag } from './icons';
 import { diagramView } from '../diagrams';
@@ -92,6 +92,7 @@ function audioItems(card: Card, ctx: CardCtx): AudioItem[] {
       add(resolveWord(card, v).text, wordAudioFor(card, v, ctx).path);
       for (const o of shownVariantsFor(card, ctx.variants)) add(resolveWord(card, o).text, resolveWord(card, o).audio);
       for (const a of card.alsoSaid ?? []) add(a.text, a.audio);
+      for (const x of card.sentences ?? []) add(x.text, x.audio);
       break;
     }
     case 'letter': add(card.letter, card.audio); break;
@@ -272,7 +273,80 @@ function alsoSaidBlock(card: WordCard, config: LangConfig): HTMLElement | null {
       rich(a.note, card.lang, 'also-note')))));
 }
 
+// ---------- 🙋 About me: levels and 📜 story cards (plan §19) ----------
+
+export const LEVEL_NAMES: Record<number, string> = { 1: 'In one sentence', 2: 'A bit more', 3: 'The full story' };
+
+/** A small "Level 2 · A bit more" tag on About me phrases (the words are all level 1: no tag). */
+function levelTag(card: WordCard): HTMLElement | null {
+  return card.level && card.section === 'phrases' ? h('span', { class: 'level-tag' }, `Level ${card.level} · ${LEVEL_NAMES[card.level]}`) : null;
+}
+
+function breakdownList(card: WordCard, list: NonNullable<WordCard['breakdown']>): HTMLElement {
+  return h('ul', { class: 'breakdown' }, list.map((b) =>
+    h('li', null, target(card, b.text, 'target small'), b.soundRu && h('span', { class: 'reading-inline', lang: 'ru' }, b.soundRu), h('span', null, b.en), h('span', { class: 'ru', lang: 'ru' }, b.ru))));
+}
+
+/**
+ * 📜 A story card: the whole paragraph, each sentence tappable (its readings, meaning, word by word
+ * and audio), ▶ Play all, and the translation (collapsible).
+ */
+function storyFull(card: WordCard, ctx: CardCtx): HTMLElement {
+  const sentences = card.sentences ?? [];
+  const spans = sentences.map((s, i) => h('span', {
+    class: 'story-sentence', role: 'button', tabindex: '0', lang: card.lang,
+    onclick: (e: Event) => { e.stopPropagation(); pick(i, true); },
+    onkeydown: (e: KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); pick(i, true); } },
+  }, s.text));
+  const panel = h('div', { class: 'story-panel' }, h('p', { class: 'story-help' }, 'Tap a sentence to see how to read it and what it means.'));
+  let picked = -1;
+  function mark(i: number) {
+    spans.forEach((el, k) => el.classList.toggle('on', k === i));
+  }
+  function pick(i: number, sound: boolean) {
+    picked = i;
+    mark(i);
+    const s = sentences[i];
+    panel.replaceChildren(...[
+      h('div', { class: 'example-head' }, h('span', { class: 'story-num' }, `${i + 1} / ${sentences.length}`), target(card, s.text, 'target small'), audioButton(s.audio)),
+      pron(s.ipa, s.soundEn, s.soundRu),
+      h('div', { class: 'meaning' }, h('div', { class: 'en' }, s.en), h('div', { class: 'ru', lang: 'ru' }, s.ru)),
+      s.breakdown?.length ? breakdownList(card, s.breakdown) : null,
+    ].filter((x): x is HTMLElement => !!x));
+    if (sound) play(s.audio);
+  }
+  const hasAudio = sentences.some((s) => audioSource(s.audio ?? ''));
+  const playBtn = hasAudio ? h('button', {
+    class: 'start-btn story-play',
+    onclick: (e: Event) => {
+      e.stopPropagation();
+      playAll(sentences.map((s) => s.audio), (i) => {
+        if (i === -1) mark(picked);
+        else mark(i);
+      });
+    },
+  }, '▶ Play all') : null;
+  return h(
+    'article',
+    { class: 'card word story' },
+    h('div', { class: 'card-hero' },
+      h('div', { class: 'tags' }, h('span', { class: 'story-tag' }, '📜 Story'), levelTag(card)),
+      h('div', { class: 'meaning' }, h('div', { class: 'en' }, card.en), h('div', { class: 'ru', lang: 'ru' }, card.ru))),
+    h('p', { class: 'story-text' }, spans.flatMap((el, i) => (i ? [' ', el] : [el]))),
+    playBtn && h('div', { class: 'story-actions' }, playBtn),
+    panel,
+    h('details', { class: 'detail story-translation' },
+      h('summary', null, 'Translation'),
+      h('p', { class: 'en' }, sentences.map((s) => s.en).join(' ')),
+      h('p', { class: 'ru', lang: 'ru' }, sentences.map((s) => s.ru).join(' '))),
+    rich(card.notes, card.lang, 'note center'),
+    card.context && detail('Usage', rich(card.context, card.lang)),
+    footer(card, ctx),
+  );
+}
+
 function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
+  if (card.type === 'story') return storyFull(card, ctx);
   const v = mainVariantFor(card, ctx.variants);
   const w = resolveWord(card, v);
   const vinfo = v ? variantInfo(ctx)[v] : undefined;
@@ -282,6 +356,7 @@ function wordFull(card: WordCard, ctx: CardCtx): HTMLElement {
     h('div', { class: 'card-hero' },
       vinfo && cardVariants(card, ctx).length > 1 && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`),
       heardTag(card),
+      levelTag(card),
       regionTags(card, ctx.config),
       h('div', { class: 'headword' }, target(card, w.text, 'target big'), genderBadge(w.gender)),
       pron(w.ipa, w.soundEn, w.soundRu),
@@ -447,7 +522,9 @@ export function renderFull(card: Card, ctx: CardCtx): HTMLElement {
       case 'english': return englishFull(card, ctx);
     }
   })();
-  const key = signKey(el, ctx.config, card.lang);
+  // 📜 A story shows its sentences' readings only when one is tapped: count them in from the start.
+  const more = card.kind === 'word' ? (card.sentences ?? []).flatMap((x) => [x.soundEn, x.soundRu, ...(x.breakdown ?? []).map((b) => b.soundRu ?? '')]) : [];
+  const key = signKey(el, ctx.config, card.lang, more);
   if (key) el.insertBefore(key, el.querySelector(':scope > .card-foot'));
   return el;
 }
@@ -458,8 +535,8 @@ export function renderFull(card: Card, ctx: CardCtx): HTMLElement {
 const READING_SELECTOR = '.pchip:not(.ipa) .pchip-value, .reading-inline, .mention-reading, .example-pron > span:not(.ipa-inline), .variant-sound';
 
 /** A small key under the card: the signs its readings use. Tap to see what each means. */
-function signKey(el: HTMLElement, config: LangConfig, lang: string): HTMLElement | null {
-  const texts = [...el.querySelectorAll(READING_SELECTOR)].map((e) => e.textContent ?? '');
+function signKey(el: HTMLElement, config: LangConfig, lang: string, more: string[] = []): HTMLElement | null {
+  const texts = [...[...el.querySelectorAll(READING_SELECTOR)].map((e) => e.textContent ?? ''), ...more];
   const found = signsIn(texts, config.readingSigns);
   if (!found.length) return null;
   return h('details', { class: 'sign-key' },
@@ -485,6 +562,11 @@ export function renderFront(card: Card, ctx: CardCtx, face: Face): HTMLElement {
     case 'word': {
       const v = mainVariantFor(card, ctx.variants);
       const vinfo = v && cardVariants(card, ctx).length > 1 ? variantInfo(ctx)[v] : undefined;
+      if (card.type === 'story') {
+        main = [h('span', { class: 'story-tag' }, '📜 Story'), target(card, card.text ?? '', 'target story-text')];
+        hint = 'Read the story aloud, then tap Reveal';
+        break;
+      }
       main = [vinfo && h('span', { class: 'variant-tag' }, `${vinfo.flag} ${vinfo.name}`), heardTag(card), target(card, resolveWord(card, v).text, 'target huge')];
       break;
     }
@@ -530,6 +612,7 @@ export function cardAudio(card: Card, ctx: CardCtx): string | undefined {
 export function cardSummary(card: Card, ctx: CardCtx): { text: string; sub: string } {
   switch (card.kind) {
     case 'word': {
+      if (card.type === 'story') return { text: `📜 ${card.sentences?.[0]?.text ?? card.text ?? ''} …`, sub: card.en ?? '' };
       const w = resolveWord(card, mainVariantFor(card, ctx.variants));
       return { text: w.text, sub: [w.soundRu, w.en].filter(Boolean).join(' · ') };
     }

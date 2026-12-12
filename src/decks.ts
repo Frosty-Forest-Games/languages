@@ -27,6 +27,11 @@ export interface Deck {
   pack?: 'starred' | 'own' | 'search';
   /** A condition checked each time the deck is drawn (⭐ Starred: the card is still starred). */
   keep?: (card: Card) => boolean;
+  /**
+   * 🙋 About me: the levels its cards have (1 "In one sentence", 2 "A bit more", 3 "The full story").
+   * The cards are sorted level by level, and the start row shows the Level chips.
+   */
+  levels?: number[];
 }
 
 export interface MenuItem {
@@ -147,16 +152,30 @@ export function getDeck(data: LangData, sectionId: SectionId, key: string, visib
     const { cat, sub } = found;
     const practice = section.practice;
     const generate = sub && isPracticeDeck(sub.id) && practice ? (seed: number) => practice(seed, sub.id) : undefined;
+    const { cards, levels } = byLevel(sub ? subdeckCards(section, sub.id, visible) : categoryCards(section, cat, visible));
     return {
       key,
-      title: sub ? `${cat.name}: ${sub.name}` : cat.name,
+      title: sub ? `${cat.name}: ${sub.name}` : (cat.allName ?? cat.name),
       icon: sub?.icon ?? cat.icon,
-      cards: sub ? subdeckCards(section, sub.id, visible) : categoryCards(section, cat, visible),
+      cards,
       shuffleDefault: !!generate,
       generate,
+      levels,
     };
   }
   return null;
+}
+
+/** A card's level (🙋 About me cards; a card without one counts as level 1). */
+export function cardLevel(card: Card): number {
+  return (card.kind === 'word' && card.level) || 1;
+}
+
+/** Sorts a deck's cards level 1 → 2 → 3 (file order kept within a level), when any card has a level. */
+export function byLevel(cards: Card[]): { cards: Card[]; levels?: number[] } {
+  if (!cards.some((c) => c.kind === 'word' && c.level)) return { cards };
+  const sorted = cards.map((c, i) => [c, i] as const).sort((a, b) => cardLevel(a[0]) - cardLevel(b[0]) || a[1] - b[1]).map((x) => x[0]);
+  return { cards: sorted, levels: [...new Set(sorted.map(cardLevel))] };
 }
 
 /** A screen listing sub-decks, with "All" at the top: Learn First, or a category that has sub-decks. */
@@ -188,7 +207,7 @@ export function getMenu(data: LangData, sectionId: SectionId, key: string, visib
       title: cat.name,
       icon: cat.icon,
       items: [
-        { key: `cat.${cat.id}`, title: 'All', icon: '📚', cards: categoryCards(section, cat, visible) },
+        { key: `cat.${cat.id}`, title: cat.allName ?? 'All', icon: '📚', cards: categoryCards(section, cat, visible) },
         ...cat.subdecks!.map((s) => ({
           key: `cat.${s.id}`,
           title: s.name,

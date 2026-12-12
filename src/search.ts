@@ -71,6 +71,12 @@ function fieldsOf(card: Card): { main: string; fields: { text: string; kind: Fie
       for (const a of card.alsoSaid ?? []) t(a.text);
       for (const tense of Object.values(card.tenses ?? {})) for (const f of Object.values(tense.forms)) t(f.text);
       for (const f of card.forms ?? []) t(f.text);
+      // 📜 Story cards: each sentence and its meaning.
+      for (const st of card.sentences ?? []) {
+        t(st.text);
+        m(st.en);
+        m(st.ru);
+      }
       return { main: card.text ?? '', fields: out };
     }
     case 'letter':

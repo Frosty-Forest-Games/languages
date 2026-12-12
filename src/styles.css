@@ -1139,3 +1139,24 @@ button.verb-row:active { transform: scale(0.98); }
 .search-where { font-size: 0.75rem; color: var(--faint); white-space: nowrap; }
 .search-pack { font-weight: 650; }
 .search-marks { flex: none; font-size: 0.9rem; letter-spacing: 2px; }
+
+/* ---------- 🙋 About me: Level chips, level tag, 📜 story cards (plan §19) ---------- */
+.level-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.level-row-label { font-size: 0.8rem; color: var(--muted); font-weight: 600; margin-right: 2px; }
+.level-chip { flex: 0 0 auto; min-width: 44px; padding: 6px 12px; }
+.level-tag { font-size: 0.75rem; font-weight: 650; padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); align-self: center; }
+.story-tag { font-size: 0.75rem; font-weight: 650; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); align-self: center; }
+.story .card-hero .meaning .en { font-weight: 700; }
+.story-text { font-size: calc(1.15rem * var(--tscale)); line-height: 1.75; margin: 4px 0 0; text-align: left; }
+.front .story-text { font-size: calc(1.1rem * var(--tscale)); line-height: 1.7; text-align: left; margin-top: 10px; }
+.story-sentence { cursor: pointer; border-radius: 6px; padding: 1px 2px; transition: background 0.15s; -webkit-tap-highlight-color: transparent; }
+.story-sentence:hover { background: var(--surface-2); }
+.story-sentence.on { background: var(--accent-soft); color: var(--accent); }
+.story-actions { display: flex; justify-content: center; }
+.story-play { flex: 0 0 auto; padding: 8px 18px; }
+.story-panel { display: flex; flex-direction: column; gap: 8px; padding: 12px; border-radius: 12px; background: var(--surface-2); }
+.story-panel .meaning { text-align: left; }
+.story-help { margin: 0; color: var(--muted); font-size: 0.88rem; text-align: center; }
+.story-num { font-size: 0.75rem; color: var(--muted); font-weight: 650; }
+.story-translation summary { cursor: pointer; font-weight: 650; }
+.story-translation p { margin: 8px 0 0; line-height: 1.55; }
