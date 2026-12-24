@@ -7,7 +7,7 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 - **CONFIRMED**: a source supports the finding, and it is named.
 - **UNSURE**: no source settles it. Ask a native speaker.
 
-> **Not finished yet.** Still to do: Dutch, Portuguese, Swedish, Norwegian Bokmål, Danish, Turkish, Armenian.
+> **Not finished yet.** Still to do: Portuguese, Swedish, Norwegian Bokmål, Danish, Turkish, Armenian.
 
 ## Summary
 
@@ -18,7 +18,8 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 | Spanish | 90 | 11 | 2 | Only part |
 | English | 90 | 2 | 2 | No |
 | German | 85 | 1 | 0 | Only part |
-| **Total** | **485** | **32** | **5** | |
+| Dutch | 84 | 4 | 2 | Only part |
+| **Total** | **569** | **36** | **7** | |
 
 A card with both kinds of finding is counted once, under confirmed.
 
@@ -274,3 +275,57 @@ Checked: 40 words, 30 phrases, 15 reading. All 18 nouns in the sample match Wikt
 - Whole phrases have no dictionary entry: their translations and sentence stress were judged by reading. Two of their words (komme, heiße) had no dictionary pronunciation to compare with.
 - The 11 number rule cards are a separate card type and were not part of the sample. The audio was not listened to.
 - Only one Austrian or Swiss note was in the sample (Jänner, correct).
+
+## Dutch
+
+Checked: 40 words, 30 phrases, 14 reading. 38 of the 40 sampled words had their own Wiktionary entry and 34 had a pronunciation there to compare. The same goes for 63 of the 67 example words on the reading cards. As an extra, a script compared the stress of 253 word readings across all of Dutch: 242 agreed, and the 11 that did not are 6 hundreds, 3 compound numbers, hallo and Schiphol.
+
+**Full check: only part.** The words and phrases are in good shape: 1 confirmed mistake in 70 cards. Check the stress of all number cards, and have a second look at the reading cards, where 3 of 14 have a small confirmed mistake (all 14 were checked).
+
+### Confirmed mistakes
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| achthonderd (`n800`, ipa) | /ɑxtˈɦɔn.dərt/ | /ˈɑxtˌɦɔn.dərt/ (and soundEn AKHT-hon-duhrt, soundRu а́хт-хон-дэрт) | The card stresses "honderd". Both Wiktionaries put the main stress on the first part, "acht". A script measured five human recordings on Wikimedia Commons (200, 300, 500, 800, 900): they also have their highest pitch on the first part. The app's own 700 and 900 cards do stress the first part, so the hundreds also disagree with each other. | [English and Dutch Wiktionary (both give /ˈɑxtˌɦɔndərt/)](https://en.wiktionary.org/wiki/achthonderd#Dutch) |
+| ie (`oe-ie`, rule) | Читайте по второй букве у {{ie\|и}}, как в немецком. | Delete the sentence, or write: Читайте по первой букве: {{ie\|и}}. | The tip is the wrong way round. Dutch "ie" sounds like its first letter, i («и»). Reading it by the second letter would give «е». The trick only works with the English names of the letters, which the card does not say. | [Wikipedia, Dutch orthography (ie = /i/)](https://en.wikipedia.org/wiki/Dutch_orthography) |
+| gezellig (`g-flanders`, examples[1].variants.be.ipa) | /ɣ̟ə.ˈzɛ.ləɣ̟/ | /ɣ̟ə.ˈzɛ.ləx̟/ | Dutch consonants lose their voice at the end of a word, in Flanders too. The last g is therefore a soft "ch", not a voiced g. The Dutch version on the same card has this right (…ləx), and the g / ch card states the rule. | [Wikipedia, Dutch phonology (final devoicing: all obstruents at the ends of words)](https://en.wikipedia.org/wiki/Dutch_phonology) |
+| bloemetje (`diminutives`, examples[3].text) | bloemetje | kommetje (little bowl, /ˈkɔ.mə.cə/, ко́-мэ-тье), or keep bloemetje and mark it as an exception | This is the card's only example of -etje, but it does not follow the card's rule. The rule gives -etje only after a short vowel and -pje after other words in m, so bloem should give "bloempje". Bloemetje is a correct word, but it is an irregular second form. The card only has a general doubt note about exceptions and does not name this one. | [Taaladvies.net, Bloempje / bloemetje](http://taaladvies.net/taal/advies/vraag/1195/bloem_bloempje_bloemetje/) |
+
+### Unsure: ask a native speaker
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| Schiphol (`sch`, examples[2].ipa) | /ˈsxɪp.ɦɔl/ | /ˌsxɪpˈɦɔl/ (soundRu схип-хо́л, also in the rule text) | English and Dutch Wiktionary give only the stress on the second part. But an article in Onze Taal says the stress on the first part is spreading, and Wikipedia lists both. So the card is not clearly wrong; a native speaker should choose. | [Onze Taal 2008 (DBNL), Klemtoon in plaatsnamen; Wiktionary](https://www.dbnl.org/tekst/_taa014200801_01/_taa014200801_01_0006.php) |
+| tienduizend (`n10000`, ipa) | /tinˈdœy.zənt/ | /ˈtinˌdœy.zənt/ | Dutch Wiktionary stresses "tien". But for tweeduizend it lists both stresses, so the card's version may be acceptable too. | [Dutch Wiktionary](https://nl.wiktionary.org/wiki/tienduizend) |
+
+### Repeated mistakes (script count over the whole language)
+
+| Problem | Cards | Which |
+|---|---|---|
+| Hundreds stressed on "honderd" instead of on the first part (tweehonderd should be TWEE-honderd). Six number cards have it as their own reading; n100 (context note) and rule-one-word (example "duizend tweehonderd") repeat it for tweehonderd. zevenhonderd and negenhonderd are not affected: they stress the first part. | 8 of all 278 word, phrase and rule cards; 10 of them give a reading for 200, 300 … 900 on its own | `n200`, `n300`, `n400`, `n500`, `n600`, `n800`, `n100`, `rule-one-word` |
+
+### Confirmed mistakes noticed outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| tweehonderd (`n200`, ipa) | /tʋeːˈɦɔn.dərt/ | /ˈtʋeːˌɦɔn.dərt/ (and soundEn TWAY-hon-duhrt, soundRu твээ́-хон-дэрт) | Same mistake as achthonderd: the main stress belongs on the first part, not on "honderd". | [English and Dutch Wiktionary](https://en.wiktionary.org/wiki/tweehonderd#Dutch) |
+| driehonderd (`n300`, ipa) | /driˈɦɔn.dərt/ | /ˈdriˌɦɔn.dərt/ (and soundEn DREE-hon-duhrt, soundRu дри́-хон-дэрт) | Same mistake as achthonderd: the main stress belongs on the first part, not on "honderd". | [English and Dutch Wiktionary](https://en.wiktionary.org/wiki/driehonderd#Dutch) |
+| vierhonderd (`n400`, ipa) | /virˈɦɔn.dərt/ | /ˈvirˌɦɔn.dərt/ (and soundEn VEER-hon-duhrt, soundRu ви́р-хон-дэрт) | Same mistake as achthonderd: the main stress belongs on the first part, not on "honderd". | [English and Dutch Wiktionary](https://en.wiktionary.org/wiki/vierhonderd#Dutch) |
+| vijfhonderd (`n500`, ipa) | /vɛifˈɦɔn.dərt/ | /ˈvɛifˌɦɔn.dərt/ (and soundEn VEYF-hon-duhrt, soundRu вэ́йф-хон-дэрт) | Same mistake as achthonderd: the main stress belongs on the first part, not on "honderd". | [English and Dutch Wiktionary](https://en.wiktionary.org/wiki/vijfhonderd#Dutch) |
+| zeshonderd (`n600`, ipa) | /zɛsˈɦɔn.dərt/ | /ˈzɛsˌɦɔn.dərt/ (and soundEn ZES-hon-duhrt, soundRu зэ́с-хон-дэрт) | Same mistake as achthonderd: the main stress belongs on the first part, not on "honderd". | [English and Dutch Wiktionary](https://en.wiktionary.org/wiki/zeshonderd#Dutch) |
+
+### Unsure, outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| hallo (`hallo`, ipa) | /ˈɦɑ.loː/ | /ɦɑˈloː/ (soundEn ha-LOH, soundRu ха-лоо́) | English and Dutch Wiktionary give only the stress on the second syllable. As a greeting it may also be heard with the first syllable stressed, so ask a native speaker. | [English and Dutch Wiktionary](https://en.wiktionary.org/wiki/hallo#Dutch) |
+| tweeëntwintig (`rule-units-first`, examples[1].ipa) | /tʋeːənˈtʋɪn.təx/ | /ˈtʋeː.ənˌtʋɪn.təx/ | Wiktionary puts the main stress on the first part in 21, 22 and 35. But for 21 the Dutch edition also gives the stress on "twintig", as the card does. | [English and Dutch Wiktionary](https://nl.wiktionary.org/wiki/tweeëntwintig) |
+
+### Could not verify
+
+- The app's audio was not listened to, so it is not known whether the soft g can be heard in the Belgian voices (the card's own open question).
+- Whole phrases have no dictionary entry. Only their separate words were checked against Wiktionary; naturalness, word order and sentence stress rest on the checker's own knowledge.
+- The Belgian forms gsm, pinnen (not used) and doei (Netherlands) were confirmed in Wiktionary or Wikipedia. The notes that Flemings often say "het ticket", "salut" and "Goed, merci!" were not found in a source that was opened.
+- The card on the soft g compares it with Ukrainian г. Sources describe that sound as made in the throat or further forward, depending on the speaker, so the comparison could be neither confirmed nor rejected.
+- No grammar or pronouncing dictionary with the stress of compound numbers could be opened (only Wiktionary and its recordings). Stress in thousands and in numbers like 21 stays open.
+- Practical and cultural notes (tipping, tap water in cafés, paying by card, punctuality, the drogist) were judged from general knowledge, not looked up.
