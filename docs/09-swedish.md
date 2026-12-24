@@ -22,14 +22,22 @@ pronunciation get notes only.
 | ä | ɛː / ɛ | e (bed) | э |
 | ö | øː / œ | "e" with rounded lips | ё (без «й») |
 | u | ʉː / ɵ | a unique sound: "ee" with tight rounded lips | ю (очень округлённое) |
-| o | uː (often) / ɔ | oo / o | у (часто) / о |
-| y | yː / ʏ | rounded "ee" | ю (без «й») |
+| o | uː (often) / ɔ, sometimes short ʊ | oo / o | у (часто) / о |
+| y | yː / ʏ | rounded "ee": long ÜÜ, short Ü | ю (без «й»): долгий «юю», краткий «ю» |
 | **sj-sound:** sj, skj, stj, sk + soft vowel, -tion, sh in loanwords | ɧ | a breathy "hw-sh", unique to Swedish | хш (средний звук, «выдох со свистом») |
 | **tj-sound:** tj, kj, k + soft vowel (e, i, y, ä, ö) | ɕ | soft sh | щь (мягкое) |
 | g + soft vowel; dj, gj, hj, lj at the start | j | y | й |
-| rs | ʂ | sh | ш |
+| rs | ʂ | sh, no r before it | ш, без «р» перед ним |
 | rt / rd / rn / rl | ʈ ɖ ɳ ɭ | t / d / n / l, tongue curled back | т / д / н / л (ретрофлексные) |
 | long vowel vs short | ː | written CAPS + doubled letter, e.g. "VAAH-ken" | долгую гласную удвоить: «ваа́-кен» |
+
+**Easy to get wrong:**
+- **kort** is two words: the noun "kort" (card) is /kʊʈ/ («кут», "koot"; ett kort, kortet «ку́-тэт»), the
+  adjective "kort" (short) is /kɔʈ/ («кот», "kot"). Never give one reading for both meanings.
+- **Long y is yː, short y is ʏ.** Never write ʏː: menyn is /mɛˈnyːn/, «мэ-нюю́н».
+- **rs = ʂ alone,** also inside a word: ursäkta is /ˈʉː.ʂɛk.ta/, «юю́-шэк-та», not «юю́р-шэк-та».
+  The a in Lars is long: /lɑːʂ/, «лааш».
+- **varsågod** has two stresses: /ˈvɑː.ʂɔˈɡuː/, «ваа́-шо-гуу́». The final d is optional.
 
 **Soft vowels** = e, i, y, ä, ö. **Hard vowels** = a, o, u, å. The soft/hard rule decides how k, g, sk are read.
 
@@ -44,7 +52,8 @@ Mark accent 2 words with ♪ in `soundEn` / `soundRu`, and explain it in the Rea
 2. **Hard vs soft vowels:** the master rule for k, g, sk
 3. **The sj-sound** (sju, skjorta, stjärna, sked, station)
 4. **The tj-sound** (tjugo, kjol, kök, kyrka)
-5. **g / k before soft vowels** (göra, ge, köpa, kille vs kallt)
+5. **g / k before soft vowels** (göra, ge, köpa vs kallt); **kille** is an exception with a hard k
+   (a Swedish dialect word, not a loanword)
 6. **Silent letters at the start:** dj, gj, hj, lj → j (djur, gjorde, hjälp, ljus)
 7. **Retroflex combinations:** rs, rt, rd, rn, rl (Lars, kort, bord, barn)
 8. **Long vs short vowels:** a single consonant after the vowel = long; a double consonant = short (tak / tack, vit / vitt)
@@ -78,7 +87,7 @@ Mark accent 2 words with ♪ in `soundEn` / `soundRu`, and explain it in the Rea
 
 ### Numbers: rule cards
 - Regular: tjugoett, trettiotvå… (tens before units, unlike German)
-- Pronunciation shortcuts: tjugo → "shoo-goo", trettio → "TRET-tee", fyrtio → "FUR-tee", sju ("hwoo" with the sj-sound)
+- Pronunciation shortcuts: tjugo → "shoo-goo" (in speech also «щюю́-гэ», never «гю»), trettio → "TRET-tee", fyrtio → "FUR-tee", sju ("hwoo" with the sj-sound)
 - en / ett for "one" (depends on the noun)
 - Decimal comma; prices in kronor ("kr"), with spaces in thousands (1 000)
 

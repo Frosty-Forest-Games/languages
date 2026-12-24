@@ -305,9 +305,9 @@
     "text": "ursäkta",
     "en": "Excuse me",
     "ru": "Извините (можно пройти? / скажите…)",
-    "ipa": "/ˈʉːr.ʂɛk.ta/",
-    "soundEn": "OOR-shek-ta",
-    "soundRu": "юю́р-шэк-та",
+    "ipa": "/ˈʉː.ʂɛk.ta/",
+    "soundEn": "OO-shek-ta",
+    "soundRu": "юю́-шэк-та",
     "context": "Чтобы привлечь внимание или пройти мимо. Если нужно извиниться за ошибку — {{förlåt|фё-лоо́т|простите}}.",
     "categories": [
       "politeness"
@@ -317,8 +317,7 @@
       "order": 13
     },
     "audio": "audio/sv/words/ursakta.mp3",
-    "verified": false,
-    "doubt": "Ударение в {{ursäkta|юю́р-шэк-та|извините}} (на первом слоге) — проверить."
+    "verified": false
   },
   {
     "id": "forlat",
@@ -346,9 +345,9 @@
     "text": "varsågod",
     "en": "Here you are / Help yourself / You're welcome",
     "ru": "Вот, пожалуйста / Угощайтесь",
-    "ipa": "/ˈvɑː.ʂɔ.ɡuː/",
-    "soundEn": "VAA-sho-goo",
-    "soundRu": "ваа́-шо-гуу",
+    "ipa": "/ˈvɑː.ʂɔˈɡuː/",
+    "soundEn": "VAA-sho-GOO",
+    "soundRu": "ваа́-шо-гуу́",
     "context": "Говорят, когда что-то даёте или приглашаете начать: «прошу, берите». Последнее {{d|д}} обычно не слышно.",
     "categories": [
       "politeness"
@@ -359,7 +358,7 @@
     },
     "audio": "audio/sv/words/varsagod.mp3",
     "verified": false,
-    "doubt": "Конечное {{d|д}} в {{varsågod|ваа́-шо-гуу|пожалуйста}} обычно не произносится — проверить."
+    "doubt": "Конечное {{d|д}} в {{varsågod|ваа́-шо-гуу́|пожалуйста}} обычно не произносится — проверить."
   },
   {
     "id": "valkommen",
