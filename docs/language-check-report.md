@@ -7,7 +7,7 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 - **CONFIRMED**: a source supports the finding, and it is named.
 - **UNSURE**: no source settles it. Ask a native speaker.
 
-> **Not finished yet.** Still to do: Portuguese, Swedish, Norwegian Bokmål, Danish, Turkish, Armenian.
+> **Not finished yet.** Still to do: Portuguese, Norwegian Bokmål, Danish, Turkish, Armenian.
 
 ## Summary
 
@@ -19,7 +19,8 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 | English | 90 | 2 | 2 | No |
 | German | 85 | 1 | 0 | Only part |
 | Dutch | 84 | 4 | 2 | Only part |
-| **Total** | **569** | **36** | **7** | |
+| Swedish | 83 | 5 | 0 | No |
+| **Total** | **652** | **41** | **7** | |
 
 A card with both kinds of finding is counted once, under confirmed.
 
@@ -329,3 +330,52 @@ Checked: 40 words, 30 phrases, 14 reading. 38 of the 40 sampled words had their 
 - The card on the soft g compares it with Ukrainian г. Sources describe that sound as made in the throat or further forward, depending on the speaker, so the comparison could be neither confirmed nor rejected.
 - No grammar or pronouncing dictionary with the stress of compound numbers could be opened (only Wiktionary and its recordings). Stress in thousands and in numbers like 21 stays open.
 - Practical and cultural notes (tipping, tap water in cafés, paying by card, punctuality, the drogist) were judged from general knowledge, not looked up.
+
+## Swedish
+
+Checked: 40 words, 30 phrases, 13 reading. All 12 nouns with forms in the sample match Wiktionary for gender, and all 10 plurals shown are right. For pronunciation the script went beyond the sample: it paired 331 word readings from the whole language with Folkets lexikon, and 262 of them had a dictionary pronunciation to compare with. A second script compared the signs with the Russian reading in 342 places and found one mismatch (“menyn”).
+
+**Full check: no.** 5 of 83 cards have a confirmed mistake, and all are small: four are about pronunciation, one about a word origin. No spelling, grammar or translation mistakes were found. Most pronunciations in the whole language have already been compared with a dictionary, so fixing the listed cards should be enough.
+
+### Confirmed mistakes
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| Kan jag betala med kort? (`betala-med-kort`, ipa, soundEn, soundRu, breakdown) | ˈkɔʈ | ˈkʊʈ (Russian reading «кут» instead of «кот», English “koot” instead of “kot”, also in the word-by-word list) | Swedish has two different words spelled “kort”. The adjective “kort” (short) has an “o” sound. The noun “kort” (card) has a short “u” sound. The card gives the sound of “short”. | [Wiktionary (noun /kʊʈː/, adjective /kɔʈː/); Swedish Wiktionary and Folkets lexikon (KTH, Stockholm) say the same](https://en.wiktionary.org/wiki/kort#Swedish) |
+| Kan jag få menyn? (`kan-jag-fa-menyn`, ipa, soundEn, soundRu, breakdown) | mɛˈnʏːn | mɛˈnyːn (Russian reading «мэ-нюю́н» instead of «мэ-ню́н», English “me-NÜÜN” instead of “me-NÜN”) | The vowel is long. The card uses the sign for the short y together with a length mark, so the readings came out short. The app writes long vowels doubled, as in “fyra” («фюю́-ра»). | [Wiktionary, “menyn”; app rule in docs/09-swedish.md §1](https://en.wiktionary.org/wiki/menyn#Swedish) |
+| ursäkta (`ursakta`, ipa, soundEn, soundRu, doubt) | ˈʉːr.ʂɛk.ta | ˈʉː.ʂɛk.ta (Russian reading «юю́-шэк-та», English “OO-shek-ta”) | In standard Swedish r and s melt into one “sh” sound, so no separate r is heard. The card writes both the r and the “sh”. The app's own Reading card says the r is not heard, and “förstår” and “torsdag” are written correctly without it. | [Wiktionary (/ʉːˈʂɛkta/ for Sweden); Folkets lexikon (KTH, Stockholm) also joins r and s](https://en.wiktionary.org/wiki/urs%C3%A4kta#Swedish) |
+| kort (example) (`retroflex`, examples) | "en": "card; short" | Either keep the reading «кот» and give only the meaning “short / короткий”, or read it «кут» (/kʊʈ/) and give only “card / карта” | Swedish has two different words spelled “kort”. The adjective “kort” (short) has an “o” sound. The noun “kort” (card) has a short “u” sound. One reading cannot stand for both meanings. | [Wiktionary (noun /kʊʈː/, adjective /kɔʈː/); Swedish Wiktionary and Folkets lexikon (KTH, Stockholm) say the same](https://en.wiktionary.org/wiki/kort#Swedish) |
+| Lars (example) (`retroflex`, examples, rule) | /laʂ/ | /lɑːʂ/ (Russian reading «лааш» instead of «лаш») | The a in the name Lars is long. The same card already has the long a in Karl. | [Wikipedia, Swedish pronunciation given for Lars Magnus Ericsson (also Lars Levi Laestadius, Lars Lagerbäck and others)](https://en.wikipedia.org/wiki/Lars_Magnus_Ericsson) |
+| kille (exception) (`hard-soft`, rule) | Есть исключения, особенно в заимствованиях: {{kille\|ки́-лэ\|парень}}. | Есть исключения: {{kille\|ки́-лэ\|парень}}. | The word is a real exception to the rule, but it is not a borrowed word. It comes from a Swedish dialect word for “goat kid, small boy”. The sentence makes it look like a loanword. | [Wiktionary, “kille”, etymology 1](https://en.wiktionary.org/wiki/kille#Swedish) |
+
+### Repeated mistakes (script count over the whole language)
+
+| Problem | Cards | Which |
+|---|---|---|
+| “kort” (card) is read with the “o” of “kort” (short): «кот» instead of «кут» | 4 of 273 cards (all Swedish cards except About me) | `betala-med-kort`, `retroflex`, `kort`, `rule-en-ett` |
+
+### Confirmed mistakes noticed outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| kort (`kort`, ipa, soundEn, soundRu, forms) | /kɔʈ/ | /kʊʈ/ («кут», “koot”; forms «эт кут», «ку́-тэт», «кут») | Swedish has two different words spelled “kort”. The adjective “kort” (short) has an “o” sound. The noun “kort” (card) has a short “u” sound. This is the card for “card”, so it needs the “u” sound. | [Wiktionary (noun /kʊʈː/, adjective /kɔʈː/); Swedish Wiktionary and Folkets lexikon (KTH, Stockholm) say the same](https://en.wiktionary.org/wiki/kort#Swedish) |
+| ett kort (example) (`rule-en-ett`, examples) | /ɛt ˈkɔʈ/ | /ɛt ˈkʊʈ/ («эт кут») | Same mistake: here “kort” means “card”. | [Wiktionary (noun /kʊʈː/, adjective /kɔʈː/); Swedish Wiktionary and Folkets lexikon (KTH, Stockholm) say the same](https://en.wiktionary.org/wiki/kort#Swedish) |
+| varsågod (`varsagod`, ipa, soundEn, soundRu) | ˈvɑː.ʂɔ.ɡuː | ˈvɑː.ʂɔˈɡuː (Russian reading «ваа́-шо-гуу́», English “VAA-sho-GOO”) | The last syllable is stressed too. The card stresses only the first one. | [Wiktionary (/ˈvɑːrsɔˈɡuː(d)/); Folkets lexikon (KTH, Stockholm) also marks both stresses](https://en.wiktionary.org/wiki/vars%C3%A5god#Swedish) |
+| tjugo (`n20`, context) | {{tjugo\|щюю́-гю\|двадцать}} звучит и как «щюю-гэ» | {{tjugo\|щюю́-гэ\|двадцать}} («щюю-гэ») | The note gives two different readings of the same everyday form: «гю» and «гэ». The dictionary has the endings -go, -gi and -ge, but no «гю». | [Wiktionary, “tjugo”](https://en.wiktionary.org/wiki/tjugo#Swedish) |
+
+### Doubts on the cards that a source now settles
+
+- `ursakta`: Stress on the first syllable is correct: a Swedish dictionary marks it there. Wiktionary gives stress on the second syllable, so both are recorded. The extra r in the reading is a separate mistake (see above). (Folkets lexikon (KTH, Stockholm), “ursäkta”; Wiktionary)
+- `n50`: The short form with «-ти» is a real, listed pronunciation of “femtio”. (What the recorded voice says was not checked.) (Wiktionary /²fɛmtɪ/; Folkets lexikon (KTH, Stockholm) “fem:ti(o)”)
+- `n70`: The same for “sjuttio”: the short form with «-ти» is listed. The dictionary also shows it for 30, 40, 60, 80 and 90. (Wiktionary /²ɧɵtɪ/; Folkets lexikon (KTH, Stockholm))
+- `pitch-accent`: The tones on the card are right: “anden” (duck) and “tomten” (plot) have the simple tone, “anden” (spirit) and “tomten” (Santa) the double one. (The recording itself was not checked.) (Wiktionary, “anden”, “tomten”)
+- `varsagod`: The final d is optional: dictionaries list the word both with and without it. (Wiktionary /-ˈɡuː(d)/; Folkets lexikon (KTH, Stockholm))
+
+### Could not verify
+
+- The audio was not listened to. This includes whether the voice makes the melody difference in “anden” and “tomten”.
+- Whole phrases have no dictionary entry. Their translations and sentence stress were judged by reading; the single words in them were compared with dictionaries.
+- The note on the sj-sound card that it sounds closer to “f” plus “sh” in Stockholm was not settled (it is already marked as a doubt).
+- How best to show the difference between u and y in Russian letters needs a native speaker (already marked as a doubt).
+- Practical and cultural remarks were judged by reading, not looked up: free tap water in cafés, paying by card almost everywhere, 112 for emergencies, Midsummer, fredagsmys.
+- The pages of the Swedish Academy dictionaries (svenska.se) opened without their content, so they were not used as a source.
