@@ -38,6 +38,12 @@ gender is always visible, even for l' words. `context` is in Russian.
   "lundi" = on Monday), with `gender: "m"`. Seasons keep it (le printemps, l'été).
 - **Liaison in readings:** the linking consonant moves to the next syllable (deux euros дё-зё-ро́,
   vingt et un вэⁿ-тэ э́ⁿ).
+  - **Never** link a singular noun to the adjective after it: un virement instantané
+    эⁿ вир-маⁿ эⁿс-таⁿ-та-нэ́ (not «маⁿ-тэⁿс»), le constat amiable лё коⁿс-та а-мья́бль. The same in notes.
+  - **"on" stays nasal** when it links, and so do un, en, bien, rien: keep the ⁿ and add the «н»: on est оⁿ-нэ́,
+    on y va оⁿ-ни-ва́ (not «о-нэ́»).
+  - **bon and adjectives in -ain, -ein, -ien, -yen lose the nasal** before a noun that starts with a vowel, and
+    sound like the feminine: bon appétit бо-на-пэ-ти́, prochain arrêt про-шэ-на-рэ́ (not «про-шэⁿ-на-рэ́»).
 - **Numbers:** Number practice builds French numbers from `data/fr/number-parts.json` (see master
   plan §11): 70 = soixante-dix, 80 = quatre-vingts, et in 21–71, the plural -s of cents and
   quatre-vingts only at the end, traditional hyphens, and sound changes (six cents си саⁿ, six euros
@@ -56,7 +62,9 @@ ou [u] · oi [wa] · ai / ei [ɛ] · au / eau [o] · eu / œu [ø / œ] · ui [�
 
 ### 2. Nasal sounds
 an / am / en / em · on / om · in / im / ain / ein / yn / un · ien [jɛ̃] · oin [wɛ̃]
-- **When it is NOT nasal:** before a vowel or a double n/m (bon vs bonne, an vs année, fin vs fine)
+- **When it is NOT nasal:** before a vowel or a double n/m (bon vs bonne, an vs année, fin vs fine).
+  "Ennemi" (эн-ми́) follows this rule. The exception is the prefix en- / em-, which stays nasal before
+  n / m: emmener, ennui
 
 ### 3. Consonant combinations
 ch [ʃ] · gn [ɲ] · ph [f] · th [t] · qu [k] · gu [ɡ] · **ill / -ail / -eil / -euil / -ouil [j]**
@@ -81,7 +89,7 @@ accent**: silent e, the "uh" sound, and è before a double consonant (belle)
 - The final e is silent
 - **-ent in verbs is silent** (ils parlent = il parle)
 - -er / -ez / -et endings → [e] / [ɛ]
-- Plural -s / -x are silent
+- Plural -s / -x are silent: the plural is **usually** heard only in the article (but le cheval / les chevaux)
 
 ### 7. Linking words
 - **Liaison:** les amis, vous avez, petit ami. When it's required, optional and forbidden
@@ -221,6 +229,8 @@ Built on the shared verb system (master plan §16). Decisions:
   "nous sommes allé(e)s", "il est allé / elle est allée"; the recording says the plain form.
 - **Liaison after the auxiliary** is shown as in careful speech (il est‿allé, ils sont‿allés); a `doubt`
   note says that everyday speech often leaves it out.
+- **Spelling before a / o:** -cer verbs take ç (nous commençons), -ger verbs keep the e (nous mangeons). The
+  recording is made from the spelling, so a missing ç is also heard.
 - **Tags:** "-er" (parler), "-ir (-iss-)" (finir), "-re" (attendre), "irregular".
 - **Readings** come from hand-written IPA (syllables split by dots) with the conventions of §1: one stress
   mark per group on its last syllable, ⁿ for nasal vowels, ё for the weak e.

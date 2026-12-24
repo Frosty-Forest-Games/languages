@@ -291,9 +291,9 @@
     "id": "plural-silent",
     "pattern": "-s / -x",
     "title": "The plural -s and -x are silent",
-    "soundEn": "the plural is heard only in the article",
+    "soundEn": "the plural is usually heard only in the article",
     "soundRu": "не читаются",
-    "rule": "{{s|с}} и {{x|кс}} множественного числа не читаются. Множественное число слышно только в артикле: {{le chat|лё ша́|кошка}} — {{les chats|лэ ша́|кошки}}.",
+    "rule": "{{s|с}} и {{x|кс}} множественного числа не читаются. Обычно множественное число слышно только в артикле: {{le chat|лё ша́|кошка}} — {{les chats|лэ ша́|кошки}}.",
     "examples": [
       {
         "text": "le chat",
