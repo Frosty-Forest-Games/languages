@@ -21,9 +21,9 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 | Swedish | 83 | 5 | 0 | No |
 | Norwegian (Bokmål) | 86 | 6 | 1 | Only part |
 | Danish | 89 | 22 | 2 | Only part |
-| Turkish | 84 | 15 | 2 | Only part |
+| Turkish | 84 | 14 | 3 | Only part |
 | Armenian | 119 | 25 | 0 | Only part |
-| **Total** | **1113** | **115** | **13** | |
+| **Total** | **1113** | **114** | **14** | |
 
 A card with both kinds of finding is counted once, under confirmed.
 
@@ -614,7 +614,7 @@ Checked: 40 words, 30 phrases, 14 reading. 138 of the 157 different words in the
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
-| önce (`once`, soundRu (also ipa and soundEn), and the reading inside the note) | ён-джэ́ | ё́н-джэ (IPA /ˈøn.d͡ʒe/, English "ÖN-jeh") | The stress is on the first syllable, as in sonra and şimdi. The language doc followed Wiktionary here, which shows final stress, but the official Turkish dictionary marks "ö'nce" and a Turkish grammar page lists it with şimdi, yarın and sonra. | [TDK dictionary; also Türk Edebiyatı, "Vurgu ve Çeşitleri" (https://www.turkedebiyati.org/?p=13917)](https://sozluk.gov.tr/gts?ara=%C3%B6nce) |
+| önce (`once`, soundRu (also ipa and soundEn), and the reading inside the note) | ён-джэ́ | ё́н-джэ (IPA /ˈøn.d͡ʒe/, English "ÖN-jeh") | The stress is on the first syllable, as in sonra and şimdi. The official Turkish dictionary marks "ö'nce", and a Turkish grammar page lists it with şimdi, yarın and sonra. Wiktionary's entry has no stress mark, so it does not say otherwise. | [TDK dictionary; also Türk Edebiyatı, "Vurgu ve Çeşitleri" (https://www.turkedebiyati.org/?p=13917)](https://sozluk.gov.tr/gts?ara=%C3%B6nce) |
 | çarşamba (`carsamba`, soundRu (also ipa and soundEn)) | чар-ша́м-ба | чар-шам-ба́ (IPA /t͡ʃaɾ.ʃam.ˈba/, English "char-sham-BA") | The day has the stress on the last syllable. The TDK dictionary marks middle stress (çarşa'mba) only for the town called Çarşamba, not for the day. | [Wiktionary /tʃɑɾʃɑmˈbɑ/; TDK has separate entries for the day and the town (https://sozluk.gov.tr/gts?ara=%C3%A7ar%C5%9Famba)](https://en.wiktionary.org/wiki/%C3%A7ar%C5%9Famba) |
 | eczane (`eczane`, soundRu (also ipa and soundEn)) | эдж-за-нэ́ | эдж-заа-нэ́ (IPA /ed͡ʒ.zaː.ˈne/) | The "a" is long. The app writes long vowels with two letters (dağ "даа", hâlâ "хаа́-ляа"), so this one should be long too. The mistake is small: the spelling does not show the length. | [TDK dictionary (ecza:ne); Wiktionary /ed͡ʒ.zaːˈne/](https://sozluk.gov.tr/gts?ara=eczane) |
 | nöbetçi eczane (`nobetci-eczane`, soundRu (also ipa and soundEn) and breakdown) | эдж-за-нэ́ | эдж-заа-нэ́ (IPA /ed͡ʒ.zaː.ˈne/) | The "a" in eczane is long. Same small mistake as on the card "eczane". | [TDK dictionary (ecza:ne); Wiktionary /ed͡ʒ.zaːˈne/](https://sozluk.gov.tr/gts?ara=eczane) |
@@ -624,17 +624,17 @@ Checked: 40 words, 30 phrases, 14 reading. 138 of the 157 different words in the
 | Şehir merkezine nasıl gidebilirim? (`sehir-merkezine-nasil-gidebilirim`, soundRu (also ipa and soundEn) and breakdown) | ги-дэ-би-ли-ри́м | ги-дэ-би-ли́-рим (IPA /ɡi.de.bi.ˈli.ɾim/, English "gee-deh-bee-LEE-reem") | The ending for "I" never takes the stress after the -ir/-er form. The stress stays one syllable earlier, as in buLUrum "I find" and geLIrim "I come". | [Wikipedia, Turkish phonology (copular suffixes); Wiktionary, gelirim (verb) /ɟeˈli.ɾim/](https://en.wikipedia.org/wiki/Turkish_phonology) |
 | Kayboldum. (`kayboldum`, soundRu (also ipa and soundEn)) | кай-бол-ду́м | ка́й-бол-дум (IPA /ˈkaj.bol.dum/, English "KAY-bol-doom") | Kaybolmak is a compound verb (kayıp + olmak). The stress stays on its first part. | [TDK dictionary (ka'ybolmak); Wiktionary /ˈkaj.boɫ.mak/](https://sozluk.gov.tr/gts?ara=kaybolmak) |
 | Kayboldum. (`kayboldum`, breakdown (kaybol-)) | кай-бо́л | ка́й-бол | Same reason: the stress is on "kay". | [TDK dictionary (ka'ybolmak); Wiktionary /ˈkaj.boɫ.mak/](https://sozluk.gov.tr/gts?ara=kaybolmak) |
-| Hepsi ne kadar? (`hepsi-ne-kadar`, soundRu (also ipa and soundEn) and breakdown) | хэп-си́ | хэ́п-си (IPA /ˈhep.si/, English "HEP-see") | The official Turkish dictionary marks the stress on the first syllable. Wiktionary shows the last one, but its transcription there is generated automatically. | [TDK dictionary (he'psi)](https://sozluk.gov.tr/gts?ara=hepsi) |
 | Nerelisiniz? (`nerelisiniz`, breakdown (-siniz)) | си-ни́з | си-низ (no stress mark) | The ending -siniz "you are" never takes the stress. The main reading on the same card already has it without stress. | [Wikipedia, Turkish phonology (copular suffixes)](https://en.wikipedia.org/wiki/Turkish_phonology) |
 | Ambulans çağırın! (`ambulans-cagirin`, soundRu and breakdown) | ам-бу-ла́нс | ам-бу-ля́нс | The l in this French word is soft. "ла" gives a hard l. | [TDK dictionary ("l ince okunur": the l is read soft)](https://sozluk.gov.tr/gts?ara=ambulans) |
 | plaj (`j-zh`, examples and rule: soundRu) | плаж | пляж | The l in this French word is soft, just as in the Russian "пляж". | [TDK dictionary ("l ince okunur": the l is read soft)](https://sozluk.gov.tr/gts?ara=plaj) |
-| hala (aunt) (`circumflex`, examples and rule: soundRu, ipa) | ха-ла́ | ха́-ла (IPA /ˈha.la/) | Hala "father's sister" has the stress on the first syllable, like anne, teyze and abla. So hâlâ and hala differ in vowel length and the soft l, not in stress. The language doc followed Wiktionary, which shows final stress, but the other three sources disagree with it. | [TDK dictionary (ha'la); also Wikipedia, Turkish phonology, and Türk Edebiyatı (https://www.turkedebiyati.org/?p=13917)](https://sozluk.gov.tr/gts?ara=hala) |
+| hala (aunt) (`circumflex`, examples and rule: soundRu, ipa) | ха-ла́ | ха́-ла (IPA /ˈha.la/) | Hala "father's sister" has the stress on the first syllable, like anne, teyze and abla. So hâlâ and hala differ in vowel length and the soft l, not in stress. Three sources agree on this. Only Wiktionary shows the stress at the end. | [TDK dictionary (ha'la); also Wikipedia, Turkish phonology, and Türk Edebiyatı (https://www.turkedebiyati.org/?p=13917)](https://sozluk.gov.tr/gts?ara=hala) |
 | cami, acil, Cuma (`c-dj`, examples (and Cuma in the rule): soundRu, ipa) | джа-ми́ | cami джаа-ми́ (/d͡ʒaː.ˈmi/), acil аа-джи́ль (/aː.ˈd͡ʒil/), Cuma джу-маа́ (/d͡ʒu.ˈmaː/) | These three Arabic words have a long "a". The app writes long vowels with two letters elsewhere. The spelling does not show the length. | [TDK dictionary (ca:mi, a:cil, cuma:); Wiktionary, cami [dʒaːˈmi]](https://sozluk.gov.tr/gts?ara=cami) |
 
 ### Unsure: ask a native speaker
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
+| Hepsi ne kadar? (`hepsi-ne-kadar`, soundRu (also ipa and soundEn) and breakdown) | хэп-си́ | perhaps хэ́п-си (IPA /ˈhep.si/, English "HEP-see") | The two sources disagree. The official Turkish dictionary marks the stress on the first syllable (he'psi), Wiktionary shows it on the last one. The official dictionary is more likely right, but a native speaker should confirm. | [TDK dictionary (he'psi); Wiktionary /hepˈsi/](https://sozluk.gov.tr/gts?ara=hepsi) |
 | Kendimi iyi hissetmiyorum. (`kendimi-iyi-hissetmiyorum`, soundRu (also ipa and soundEn) and breakdown) | хис-сэ́т-ми-йо-рум | perhaps хи́с-сэт-ми-йо-рум | Hissetmek has the stress on "his" (TDK hi'ssetmek). But the negative ending -mi- can pull the stress to the syllable before it. The sources do not say which wins in this word. | [TDK dictionary (hi'ssetmek); Wikipedia, Turkish phonology](https://sozluk.gov.tr/gts?ara=hissetmek) |
 | Ne kadar? (`ne-kadar-price`, soundRu (also ipa and soundEn)) | нэ ка-да́р | perhaps нэ́ ка-дар (IPA /ˈne ka.daɾ/) | Wiktionary puts the stress on "ne". The official dictionary gives no stress for this expression, so one source is not enough. | [Wiktionary /ˈne kɑdɑɾ/](https://en.wiktionary.org/wiki/ne%20kadar) |
 
@@ -685,7 +685,7 @@ Checked: 40 words, 30 phrases, 14 reading. 138 of the 157 different words in the
 
 - The audio was not listened to.
 - Göksel and Kerslake's Turkish grammar, the standard work on stress, could not be opened. The stress rules rest on Wikipedia, the TDK dictionary and Wiktionary.
-- TDK marks stress only on some irregular words, and Wiktionary sometimes generates it automatically. A native speaker should confirm önce, hepsi and hala before they are changed, because Wiktionary disagrees with TDK on these three.
+- TDK marks stress only on some irregular words, and Wiktionary sometimes generates it automatically. For hala "aunt" three sources agree against Wiktionary; for hepsi it is one against one. A native speaker should hear both, and önce, before they are changed.
 - Haziran: TDK gives a long "i", Wiktionary says the length is optional. It was not counted as a mistake.
 - Numbers 11-19: Wiktionary stresses "on" (ON yedi). Wikipedia says speakers differ, so the cards were not counted as wrong.
 - Outside the sample, mayıs, hemen, sıfır, yukarı, aşağı and kredi differ from a source or have no source for their stress. They were not settled.
