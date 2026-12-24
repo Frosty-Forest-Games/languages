@@ -32,13 +32,17 @@ três, Rio, carro, porta.
 | ãe / ães | ɐ̃j̃ | nasal "eye" | аⁿй |
 | õe | õj̃ | nasal "oy" | оⁿй |
 | ã, am / an, em / en, im / in, om / on, um / un | nasal vowels | vowel + ⁿ | гласная + ⁿ (носовая) |
+| final -em / -ens (only at the end of a word) | 🇧🇷 ẽj̃ / 🇵🇹 ɐ̃j̃ | ayⁿ / aiⁿ | эⁿй / аⁿй |
+| em- / en- inside a word (embaixo, empurre) | plain ẽ, no glide | ehⁿ | эⁿ |
+| stressed a before m / n / nh (ano, exame, banho) | ɐ, not a (except the 🇵🇹 past ending -ámos: falámos) | uh | а |
 | lh | ʎ | ly (million) | ль(й) |
 | nh | ɲ | ny | нь |
 | ch | ʃ | sh | ш |
 | x | ʃ / ks / s / z | sh (usually) | ш (обычно) |
 | ç / c+e,i | s | s | с |
 | s between vowels | z | z | з |
-| s at the end of a syllable | 🇧🇷 s / 🇵🇹 ʃ | s / sh | с / ш |
+| s, z at the end of a syllable | 🇧🇷 s / 🇵🇹 ʃ | s / sh | с / ш |
+| s, z before a voiced consonant inside a word (mesmo) | 🇧🇷 z / 🇵🇹 ʒ | z / zh | з / ж |
 | r at the start, rr | 🇧🇷 h / x, 🇵🇹 ʁ or r | h (🇧🇷) / throaty r (🇵🇹) | х (🇧🇷) / гортанное р (🇵🇹) |
 | r between vowels | ɾ | quick tap r | р (одно касание) |
 | ti / di, final te / de | 🇧🇷 tʃi / dʒi | chee / jee | чи / джи |
@@ -141,6 +145,14 @@ francesinha, bifana (🇵🇹).
   otherwise it stays as a short «ы» / "uh" (vezes «вэ́-зыш», sempre «сэ́ⁿ-пры»), so readings never end
   in clusters a learner cannot say. Lisbon "ei" is ɐj, so 🇵🇹 leite is «лайт» / "LAIT" (not "LAYT"
   as in §2).
+- **🇵🇹 vowels to look up:** not every unstressed vowel is swallowed, so check each word's 🇵🇹 entry in
+  a dictionary. telemóvel keeps two open e's (/tɛ.lɛ.ˈmɔ.vɛɫ/, «тэ-лэ-мо́-вэл») although telefone has
+  ɨ; você has an open o (/vɔ.ˈse/, "vaw-SEH"; 🇧🇷 /vo.ˈse/); senhora has a closed o (/sɨ.ˈɲo.ɾɐ/; the
+  open one is 🇧🇷). A word that sounds different in 🇵🇹 gets its own reading in `variants.pt`, even when
+  the Russian reading is the same.
+- **Word-by-word lists:** translate each word as it is used in that phrase, don't copy the line from
+  another card: que is «какой» in "que dia" but «какие» in "que horas", me is «себя» in "me sinto"
+  but «мне» in "me ajudar", está is «есть» in "está aberto".
 - **Cards:** 🇧🇷 is the main variant (the card's own fields); `variants.pt` holds the 🇵🇹 text when
   the spelling or word differs (banheiro / casa de banho, celular / telemóvel, ponto de ônibus / paragem),
   its own reading, word-by-word breakdown and gender, and the notes. The variant system is the
