@@ -7,7 +7,7 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 - **CONFIRMED**: a source supports the finding, and it is named.
 - **UNSURE**: no source settles it. Ask a native speaker.
 
-> **Not finished yet.** Still to do: English, German, Dutch, Portuguese, Swedish, Norwegian Bokmål, Danish, Turkish, Armenian.
+> **Not finished yet.** Still to do: German, Dutch, Portuguese, Swedish, Norwegian Bokmål, Danish, Turkish, Armenian.
 
 ## Summary
 
@@ -16,7 +16,8 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 | Polish | 110 | 8 | 1 | Only part |
 | French | 110 | 10 | 0 | Only part |
 | Spanish | 90 | 11 | 2 | Only part |
-| **Total** | **310** | **29** | **3** | |
+| English | 90 | 2 | 2 | No |
+| **Total** | **400** | **31** | **5** | |
 
 A card with both kinds of finding is counted once, under confirmed.
 
@@ -196,3 +197,45 @@ Checked: 40 words, 30 phrases, 20 reading. A script compared 674 word pronunciat
 - Whether every sound is right in each region was compared with general descriptions, not with recordings. The audio files were not listened to.
 - Some usage notes had no source: which countries prefer con permiso or socorro, how relaxed people are about being late, and the exact hours for buenos días.
 - Not counted as a mistake, but a trap: the English reading of seis is written "says", which an English speaker reads as "sez". It is on 3 cards (seis, seiscientos, nos-vemos-a-las-seis).
+
+## English
+
+Checked: 60 words, 30 phrases. 60 of 60 words had a dictionary entry, and the IPA of 71 of the 90 cards was compared with Wiktionary by script, with every difference then read by hand. All 29 origin notes in the sample were read and compared with a source where one was available. The whole English section has 319 cards, so this sample covers 28% of it.
+
+**Full check: no.** Only 2 of 90 cards have a confirmed mistake, and both are small overstatements in a note or definition. No wrong meaning, wrong IPA, wrong region label or false word origin was found.
+
+### Confirmed mistakes
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| chagrin (`chagrin`, notes) | Almost always 'to someone's chagrin'. | Often used in the pattern 'to someone's chagrin'. | The pattern is common, but not 'almost always'. In Google Books (2000 to 2019) only about a third of all uses of 'chagrin' are 'to my / his / the … chagrin'. The rest are uses such as 'with chagrin' or 'his chagrin at…'. | [Google Books Ngram Viewer (English, 2000-2019)](https://books.google.com/ngrams/graph?content=chagrin%2Cto+*+chagrin&year_start=2000&year_end=2019&corpus=en-2019&smoothing=0) |
+| fuller (`fuller`, definition) | makes it lighter without weakening it | makes it lighter with little loss of strength | Small overstatement. Taking metal out does weaken the blade a little. The point of the groove is that the blade keeps most of its stiffness and strength for much less weight. | [Wikipedia, 'Blade' ('This loss of material necessarily weakens the blade'); Wikipedia, 'Fuller (weapon)' says the same ('much of the strength remains')](https://en.wikipedia.org/wiki/Blade) |
+
+### Unsure: ask a native speaker
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| mellifluous (`mellifluous`, ru) | медоточивый, сладкозвучный | сладкозвучный, ласкающий слух (perhaps without медоточивый) | The English word is praise for a voice. In Russian dictionaries 'медоточивый' is dated and usually means 'flattering, sugary'. But English-Russian dictionaries do give it as a translation, so a native speaker should decide. | [Ожегов and Малый академический словарь on gufo.me ('Льстивый, сладкоречивый'); against: wooordhunt.ru, which lists медоточивый](https://gufo.me/dict/ozhegov/медоточивый) |
+| crestfallen (`crestfallen`, origin) | Like a bird whose crest has dropped. | Perhaps from a cock (or a horse) with a drooping crest. | The card gives one explanation as fact, but sources disagree. Wiktionary says the picture is a beaten horse hanging its head. Vocabulary.com says experts can't agree between cocks and horses. | [Wiktionary; Vocabulary.com](https://en.wiktionary.org/wiki/crestfallen) |
+
+### Repeated mistakes (script count over the whole language)
+
+| Problem | Cards | Which |
+|---|---|---|
+| The note says a word is 'almost always' used in one set phrase, but book data shows many other uses | 2 of 319 cards (the whole English section, searched for 'almost always') | `chagrin`, `halcyon` |
+
+### Confirmed mistakes noticed outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| halcyon (`halcyon`, notes) | Almost always in 'halcyon days'. | Most often in 'halcyon days'. | The same overstatement as on the chagrin card. In Google Books (2000 to 2019) 'halcyon days' is only about half of the uses of lower-case 'halcyon'. | [Google Books Ngram Viewer (English, 2000-2019)](https://books.google.com/ngrams/graph?content=halcyon%2Chalcyon+days&year_start=2000&year_end=2019&corpus=en-2019&smoothing=0) |
+
+### Could not verify
+
+- Etymonline and Merriam-Webster block automated access, so their pages were not opened. Origins were checked mainly against Wiktionary, with Wikipedia and Phrase Finder for a few.
+- 2 of 60 words and 17 of 30 phrases have no pronunciation in Wiktionary under the card's exact text, so their IPA was checked by judgement (from the separate words).
+- Whole-phrase stress marks in the phrases (which word is stressed most) were checked by judgement only, apart from two phrases that have a Wiktionary transcription.
+- The Russian translations were checked by judgement, not word by word against a bilingual dictionary, except 'mellifluous'.
+- The South African note that plain 'now' means 'soon' was not settled. The order of 'now now' (sooner) and 'just now' (later) is supported by Wikipedia.
+- The note that 'I'll bear it in mind' often means 'no' was not checked against a source.
+- Practical statements in the examples and notes (for example how often a horse is reshod) were not looked up.
