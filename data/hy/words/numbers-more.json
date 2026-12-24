@@ -4,10 +4,10 @@
     "text": "առաջին",
     "en": "1st",
     "ru": "Первый",
-    "ipa": "/ɑ.rɑˈd͡ʒin/",
-    "soundEn": "ah-rah-JEEN",
-    "soundRu": "а-ра-джи́н",
-    "context": "Особая форма, как «первый» в русском. Остальные — число + {{-երորդ|э-ро́рд|-ый}}, кроме 2, 3, 4.",
+    "ipa": "/ɑ.rɑˈt͡ʃʰin/",
+    "soundEn": "ah-rah-CHEEN",
+    "soundRu": "а-ра-чи́н",
+    "context": "Особая форма, как «первый» в русском. Остальные — число + {{-երորդ|э-рорт|-ый}}, кроме 2, 3, 4.",
     "categories": [
       "numbers-ordinals"
     ],
@@ -21,26 +21,25 @@
     "text": "երկրորդ",
     "en": "2nd",
     "ru": "Второй",
-    "ipa": "/jɛɾ.kəˈɾɔɾd/",
-    "soundEn": "yer-kuh-RORD",
-    "soundRu": "ер-кы-ро́рд",
+    "ipa": "/jɛɾkˈɾɔɾtʰ/",
+    "soundEn": "yerk-RORT",
+    "soundRu": "ерк-ро́рт",
     "categories": [
       "numbers-ordinals"
     ],
     "audio": {
       "east": "audio/hy/words/yerkrord.mp3"
     },
-    "verified": false,
-    "doubt": "Скрытый звук в {{երկրորդ|ер-кы-ро́рд|второй}} — проверить."
+    "verified": false
   },
   {
     "id": "yerrord",
     "text": "երրորդ",
     "en": "3rd",
     "ru": "Третий",
-    "ipa": "/jɛɾˈɾɔɾd/",
-    "soundEn": "yer-RORD",
-    "soundRu": "ер-ро́рд",
+    "ipa": "/jɛɾˈɾɔɾtʰ/",
+    "soundEn": "yer-RORT",
+    "soundRu": "ер-ро́рт",
     "categories": [
       "numbers-ordinals"
     ],
@@ -54,9 +53,9 @@
     "text": "չորրորդ",
     "en": "4th",
     "ru": "Четвёртый",
-    "ipa": "/t͡ʃʰɔɾˈɾɔɾd/",
-    "soundEn": "chor-RORD",
-    "soundRu": "чор-ро́рд",
+    "ipa": "/t͡ʃʰɔɾˈɾɔɾtʰ/",
+    "soundEn": "chor-RORT",
+    "soundRu": "чор-ро́рт",
     "categories": [
       "numbers-ordinals"
     ],
@@ -70,10 +69,10 @@
     "text": "հինգերորդ",
     "en": "5th",
     "ru": "Пятый",
-    "ipa": "/hiŋ.ɡɛˈɾɔɾd/",
-    "soundEn": "heen-geh-RORD",
-    "soundRu": "һин-гэ-ро́рд",
-    "context": "{{հինգ|һинг|пять}} + {{-երորդ|э-ро́рд|-ый}}.",
+    "ipa": "/ˈhiŋ.ɡɛ.ɾɔɾtʰ/",
+    "soundEn": "HEEN-geh-rort",
+    "soundRu": "һи́н-гэ-рорт",
+    "context": "{{հինգ|һинг|пять}} + {{-երորդ|э-рорт|-ый}}.",
     "categories": [
       "numbers-ordinals"
     ],
@@ -87,9 +86,9 @@
     "text": "վեցերորդ",
     "en": "6th",
     "ru": "Шестой",
-    "ipa": "/vɛ.t͡sʰɛˈɾɔɾd/",
-    "soundEn": "veh-tseh-RORD",
-    "soundRu": "вэ-цэ-ро́рд",
+    "ipa": "/ˈvɛ.t͡sʰɛ.ɾɔɾtʰ/",
+    "soundEn": "VEH-tseh-rort",
+    "soundRu": "вэ́-цэ-рорт",
     "categories": [
       "numbers-ordinals"
     ],
@@ -103,9 +102,9 @@
     "text": "յոթերորդ",
     "en": "7th",
     "ru": "Седьмой",
-    "ipa": "/jɔ.tʰɛˈɾɔɾd/",
-    "soundEn": "yoh-teh-RORD",
-    "soundRu": "йо-тэ-ро́рд",
+    "ipa": "/ˈjɔ.tʰɛ.ɾɔɾtʰ/",
+    "soundEn": "YOH-teh-rort",
+    "soundRu": "йо́-тэ-рорт",
     "categories": [
       "numbers-ordinals"
     ],
@@ -119,9 +118,9 @@
     "text": "ութերորդ",
     "en": "8th",
     "ru": "Восьмой",
-    "ipa": "/u.tʰɛˈɾɔɾd/",
-    "soundEn": "oo-teh-RORD",
-    "soundRu": "у-тэ-ро́рд",
+    "ipa": "/ˈu.tʰɛ.ɾɔɾtʰ/",
+    "soundEn": "OO-teh-rort",
+    "soundRu": "у́-тэ-рорт",
     "categories": [
       "numbers-ordinals"
     ],
@@ -135,9 +134,9 @@
     "text": "իններորդ",
     "en": "9th",
     "ru": "Девятый",
-    "ipa": "/in.nɛˈɾɔɾd/",
-    "soundEn": "een-neh-RORD",
-    "soundRu": "ин-нэ-ро́рд",
+    "ipa": "/ˈin.nɛ.ɾɔɾtʰ/",
+    "soundEn": "EEN-neh-rort",
+    "soundRu": "и́н-нэ-рорт",
     "categories": [
       "numbers-ordinals"
     ],
@@ -151,9 +150,9 @@
     "text": "տասներորդ",
     "en": "10th",
     "ru": "Десятый",
-    "ipa": "/tɑs.nɛˈɾɔɾd/",
-    "soundEn": "tahs-neh-RORD",
-    "soundRu": "тас-нэ-ро́рд",
+    "ipa": "/ˈtɑs.nɛ.ɾɔɾtʰ/",
+    "soundEn": "TAHS-neh-rort",
+    "soundRu": "та́с-нэ-рорт",
     "categories": [
       "numbers-ordinals"
     ],
@@ -167,9 +166,9 @@
     "text": "քսաներորդ",
     "en": "20th",
     "ru": "Двадцатый",
-    "ipa": "/kʰə.sɑ.nɛˈɾɔɾd/",
-    "soundEn": "kuh-sah-neh-RORD",
-    "soundRu": "кы-са-нэ-ро́рд",
+    "ipa": "/kʰəˈsɑ.nɛ.ɾɔɾtʰ/",
+    "soundEn": "kuh-SAH-neh-rort",
+    "soundRu": "кы-са́-нэ-рорт",
     "categories": [
       "numbers-ordinals"
     ],
@@ -183,9 +182,9 @@
     "text": "հարյուրերորդ",
     "en": "100th",
     "ru": "Сотый",
-    "ipa": "/hɑɾ.ju.ɾɛˈɾɔɾd/",
-    "soundEn": "hahr-yoo-reh-RORD",
-    "soundRu": "һар-ю-рэ-ро́рд",
+    "ipa": "/hɑɾˈju.ɾɛ.ɾɔɾtʰ/",
+    "soundEn": "hahr-YOO-reh-rort",
+    "soundRu": "һар-ю́-рэ-рорт",
     "categories": [
       "numbers-ordinals"
     ],
@@ -199,9 +198,9 @@
     "text": "վերջին",
     "en": "Last",
     "ru": "Последний",
-    "ipa": "/vɛɾˈd͡ʒin/",
-    "soundEn": "ver-JEEN",
-    "soundRu": "вэр-джи́н",
+    "ipa": "/vɛɾˈt͡ʃʰin/",
+    "soundEn": "ver-CHEEN",
+    "soundRu": "вэр-чи́н",
     "categories": [
       "numbers-ordinals"
     ],
@@ -265,12 +264,12 @@
     "id": "rule-teens",
     "pattern": "տասն",
     "title": "11 to 19: տասն + unit",
-    "rule": "Числа 11–19 — это {{տասն|та́-сын|десять (в числах 11–19)}} + единица, одним словом: {{տասնմեկ|та-сын-мэ́к|11}}, {{տասնհինգ|та-сын-һи́нг|15}}. Перед гласной скрытого звука нет: {{տասնութ|тас-ну́т|18}}.",
+    "rule": "Числа 11–19 — это {{տասն|та́-сын|десять (в числах 11–19)}} + единица, одним словом: {{տասնմեկ|тас-ны-мэ́к|11}}, {{տասնհինգ|тас-ны-һи́нг|15}}. Перед согласной скрытый звук слышится после {{ն|н}}, а перед гласной его нет: {{տասնութ|тас-ну́т|18}}.",
     "examples": [
       {
         "text": "տասնմեկ",
-        "ipa": "/tɑ.sənˈmɛk/",
-        "soundRu": "та-сын-мэ́к",
+        "ipa": "/tɑs.nəˈmɛk/",
+        "soundRu": "тас-ны-мэ́к",
         "en": "11",
         "ru": "одиннадцать",
         "audio": {
@@ -289,8 +288,8 @@
       },
       {
         "text": "տասնհինգ",
-        "ipa": "/tɑ.sənˈhiŋɡ/",
-        "soundRu": "та-сын-һи́нг",
+        "ipa": "/tɑs.nəˈhiŋɡ/",
+        "soundRu": "тас-ны-һи́нг",
         "en": "15",
         "ru": "пятнадцать",
         "audio": {
@@ -311,8 +310,7 @@
     "categories": [
       "numbers-rules"
     ],
-    "verified": false,
-    "doubt": "Где звучит скрытый звук в числах 11–19 ({{տասնմեկ|та-сын-мэ́к|11}}, но {{տասնութ|тас-ну́т|18}}) — проверить."
+    "verified": false
   },
   {
     "id": "rule-hundreds-thousands",

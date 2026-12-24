@@ -422,6 +422,13 @@ describe('Armenian numbers', () => {
     expect(n(10).ipa).toBe('/ˈtɑ.sə/');
   });
 
+  it('puts the hidden schwa of 11, 14–17 and 90 after the n', () => {
+    expect(n(11).soundRu).toBe('тас-ны-мэ́к');
+    expect(n(16).ipa).toBe('/tɑs.nəˈvɛt͡sʰ/');
+    expect(n(18).soundRu).toBe('тас-ну́т');
+    expect(n(91).soundRu).toBe('ин-ны-сун-мэ́к');
+  });
+
   it('says prices in whole drams, the noun singular', () => {
     expect(buildPrice(500, 0, parts).text).toBe('հինգ հարյուր դրամ');
     expect(buildPrice(2, 0, parts).text).toBe('երկու դրամ');

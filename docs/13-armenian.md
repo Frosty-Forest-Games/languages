@@ -94,17 +94,22 @@ native-speaker check confirms it. Otherwise write the unaspirated stops plainly 
 придыхания" in Russian.
 
 ### 📘 Reading tips deck
-1. **Mostly phonetic**, with a few rules below
+1. **Mostly phonetic**, with a few rules below. The biggest exception: in many words written
+   voiced **բ դ գ ջ** are read as breathy **փ թ ք չ** (երբ = "yerp", արդեն = "arten", զուգարան =
+   "zukaran", աջ = "ach")
 2. **The hidden ը sound:** many words have an unwritten "ə" between consonants (մկրատ =
-   "mkrat" → "məkrat"; գրել → "gərel"). The key reading rule.
+   "mkrat" → "məkrat"; գրել → "gərel"; խնդրեմ → "khəntrem"). The key reading rule.
 3. **ե and ո at the start of a word:** "ye-" and "vo-" (Երևան = Yerevan, ոսկի = "voski"; exception: ով "who" = "ov")
 4. **ու = u**, and **և = yev** (and the word "և" = "and")
 5. **The three-way consonant sets** (as in Georgian), with minimal pairs
 6. **Eastern vs Western consonant swaps:** a comparison card (Petros / Bedros…)
-7. **Stress:** almost always on the **last syllable** (except the hidden-ը syllable)
+7. **Stress:** almost always on the **last syllable** (except the hidden-ը syllable). Second
+   exception: ordinals in **-երորդ**, from "fifth" up, are stressed **before** the ending
+   (հինգերորդ = "HIN-ge-rort"); so are a few common adverbs (գրեթե = "gə-RE-te")
 8. **Punctuation:** **։** is the full stop, **՞** marks a question (placed over the stressed
    vowel), **՜** an exclamation, **՝** a comma-like pause
-9. **Look-alike letters** (ո/ռ/ղ, ի/ւ/ս/ն, դ/գ/զ, Ս/Տ…)
+9. **Look-alike letters** (ո/ռ/ղ, ի/ւ/ս/ն, դ/գ/զ). Describe the shapes from the app's own fonts; capital
+   Ս looks like Latin U, Տ like Latin S
 
 ### Decisions made while building (Phase 12)
 
@@ -116,12 +121,22 @@ native-speaker check confirms it. Otherwise write the unaspirated stops plainly 
   found for Erkatagir, Bolorgir or Notrgir, and invented shapes would break the accuracy rule. The
   card shows the capital and small letter (Noto Sans Armenian), **Serif print** (Noto Serif
   Armenian) and **Sign style** (Handjet, a display font for screens and signs).
-- **Letter names** use the Eastern pronunciation (ayb, ben, gim… yi, vyun). Doubts on յի / հի and
-  վյուն / հյուն are noted on the cards.
+- **Letter names** use the Eastern pronunciation (ayb, ben, gim… hi, vyun). Յ is **hi** (հի) today in both
+  variants; յի "yi" is the old name. The doubt on վյուն / հյուն is noted on the card.
 - **Readings** come from one set of rules (a helper outside the app):
   - the hidden ը is written into the pronunciation, in all three readings: մկրատ → мык-ра́т
-    (/məkˈɾɑt/); before an initial ս / շ / զ + consonant it comes first: սպիտակ → ыс-пи-та́к;
-  - stress on the last syllable of each word, unless its vowel is ը (տասը → та́-сы);
+    (/məkˈɾɑt/). Before an initial ս / շ / զ + պ տ կ բ դ գ it may come first: սպիտակ → ыс-пи-та́к
+    (optional, often dropped today). Its place inside a word isn't predictable: look it up
+    (տասնմեկ → тас-ны-мэ́к, փետրվար → пэ-тыр-ва́р, իննսուն → ин-ны-су́н, but երկրորդ → ерк-ро́рт);
+  - **բ դ գ ջ are not always voiced:** in many words they are read as breathy փ թ ք չ, and the
+    spelling doesn't show it (երբ → ерп, արդեն → ар-тэ́н, խնդրեմ → хын-трэ́м, օգնել → ок-нэ́л, շաբաթ
+    → ша-па́т, աջ → ач; but դանդաղ → дан-да́гх, հաջող → һа-джо́гх). **Look up every word with one of
+    these letters** in Wiktionary (Eastern Armenian) before writing its reading; forms follow
+    their base word (օգնեցեք like օգնել);
+  - ղ before a voiceless consonant is "х": զեղչ → зэхч, կողքին → кох-ки́н;
+  - stress on the last syllable of each word, unless its vowel is ը (տասը → та́-сы). Ordinals in
+    -երորդ (5th and up) are stressed before the ending, and the final դ is a breathy т:
+    հինգերորդ → һи́н-гэ-рорт; 2nd–4th end in a stressed -ро́рт (երրորդ → ер-ро́рт);
   - initial ե = "е" (je), initial ո = "во" (vo), except ով and the forms of "to be" (եմ = эм…);
     և = "ев" at the start, "эв" inside a word; ու = "у"; n before գ / կ / ք = ŋ;
   - Russian: հ = "һ" (a light h, not "х"), ղ = "гх", ը = "ы", է / inner ե = "э";
@@ -130,8 +145,9 @@ native-speaker check confirms it. Otherwise write the unaspirated stops plainly 
     confirms the sound.
 - **Numbers:** a number builder for Number practice (`src/numbers.ts`, system `armenian`): tens
   and units are one word (քսանհինգ), երկու and երեք lose their "y" inside a word (քսաներկու =
-  кы-са-нэр-ку́), 11–19 are whole words, 100 and 1000 have no "one". Prices are in **whole drams**
-  (50–20 000 ֏); luma coins aren't used.
+  кы-са-нэр-ку́), 11–19 are whole words (hidden ը after ն before a
+  consonant: տասնմեկ = тас-ны-мэ́к; none before a vowel: տասնութ = тас-ну́т), 100 and 1000 have no
+  "one". Prices are in **whole drams** (50–20 000 ֏); luma coins aren't used.
 - **Audio:** Azure hy-AM (Anahit, female; Hayk, male), Eastern only. The voice test passed except
   the ligature **և**: the voice skips it (Բարև came out as "bar"), so the audio text writes it as
   **եւ** (`audioReplace` in the config). A ՞ ՛ ՜ at the end of a word made the voice stop as if
@@ -146,11 +162,11 @@ native-speaker check confirms it. Otherwise write the unaspirated stops plainly 
 
 ### Learn First sub-decks
 1. **Politeness and basics:** բարև (barev), **բարև ձեզ** (barev dzez, the polite form),
-   ողջույն (voghjuyn), բարի լույս (bari luys, good morning), ցտեսություն (tstesutyun,
+   ողջույն (voghjuyn, read "vokhchuyn"), բարի լույս (bari luys, good morning), ցտեսություն (tstesutyun,
    goodbye), հաջող (hajogh, bye), շնորհակալություն (shnorhakalutyun, thank you) and the
    casual **մերսի** (mersi), այո (ayo) / casual **հա** (ha), ոչ (voch) / casual **չէ** (che),
    լավ (lav, OK / good), and:
-   - **խնդրեմ** (khndrem): please / you're welcome / here you are
+   - **խնդրեմ** (khndrem, read "khəntrem"): please / you're welcome / here you are
    - **ներողություն** (neroghutyun): sorry, excuse me
    - **կներեք** (knerek): excuse me (polite, to get attention)
    - **դուք vs դու**: the polite vs informal "you"

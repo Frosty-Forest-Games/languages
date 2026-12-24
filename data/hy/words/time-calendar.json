@@ -7,7 +7,7 @@
     "ipa": "/jɛɾ.ku.ʃɑbˈtʰi/",
     "soundEn": "yer-koo-shahb-TEE",
     "soundRu": "ер-ку-шаб-ти́",
-    "context": "Дословно «второй день недели»: {{երկու|ер-ку́|два}} + {{շաբաթ|ша-ба́т|неделя; суббота}}. Так же устроены вторник, среда и четверг.",
+    "context": "Дословно «второй день недели»: {{երկու|ер-ку́|два}} + {{շաբաթ|ша-па́т|неделя; суббота}}. Так же устроены вторник, среда и четверг.",
     "categories": [
       "time-days"
     ],
@@ -69,9 +69,9 @@
     "text": "ուրբաթ",
     "en": "Friday",
     "ru": "Пятница",
-    "ipa": "/uɾˈbɑtʰ/",
-    "soundEn": "oor-BAHT",
-    "soundRu": "ур-ба́т",
+    "ipa": "/uɾˈpʰɑtʰ/",
+    "soundEn": "oor-PAHT",
+    "soundRu": "ур-па́т",
     "categories": [
       "time-days"
     ],
@@ -85,9 +85,9 @@
     "text": "շաբաթ",
     "en": "Saturday / Week",
     "ru": "Суббота / неделя",
-    "ipa": "/ʃɑˈbɑtʰ/",
-    "soundEn": "shah-BAHT",
-    "soundRu": "ша-ба́т",
+    "ipa": "/ʃɑˈpʰɑtʰ/",
+    "soundEn": "shah-PAHT",
+    "soundRu": "ша-па́т",
     "context": "Одно слово — и «суббота», и «неделя». Понятно по смыслу.",
     "categories": [
       "time-days",
@@ -136,17 +136,16 @@
     "text": "փետրվար",
     "en": "February",
     "ru": "Февраль",
-    "ipa": "/pʰɛt.ɾəˈvɑɾ/",
-    "soundEn": "pet-ruh-VAHR",
-    "soundRu": "пэт-ры-ва́р",
+    "ipa": "/pʰɛ.təɾˈvɑɾ/",
+    "soundEn": "peh-tuhr-VAHR",
+    "soundRu": "пэ-тыр-ва́р",
     "categories": [
       "time-months"
     ],
     "audio": {
       "east": "audio/hy/words/petrvar.mp3"
     },
-    "verified": false,
-    "doubt": "Скрытый звук в {{փետրվար|пэт-ры-ва́р|февраль}} — проверить."
+    "verified": false
   },
   {
     "id": "mart",
