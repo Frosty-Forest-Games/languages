@@ -7,8 +7,6 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 - **CONFIRMED**: a source supports the finding, and it is named.
 - **UNSURE**: no source settles it. Ask a native speaker.
 
-> **Not finished yet.** Still to do: Turkish, Armenian.
-
 ## Summary
 
 | Language | Cards checked | Cards with confirmed mistakes | Cards I'm unsure about | Full check recommended? |
@@ -23,7 +21,9 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 | Swedish | 83 | 5 | 0 | No |
 | Norwegian (Bokmål) | 86 | 6 | 1 | Only part |
 | Danish | 89 | 22 | 2 | Only part |
-| **Total** | **910** | **75** | **11** | |
+| Turkish | 84 | 15 | 2 | Only part |
+| Armenian | 119 | 25 | 0 | Only part |
+| **Total** | **1113** | **115** | **13** | |
 
 A card with both kinds of finding is counted once, under confirmed.
 
@@ -603,3 +603,232 @@ Checked: 40 words, 30 phrases, 19 reading. All 282 cards were compared by script
 - “tog” (train) and “vandet” (the water): the sources give forms both with and without a stød, so the cards were left alone.
 - Usage notes (politeness, the 112 number, paying by card, tap water) and the word-by-word lists were checked by reading, not against a source for each one.
 - Danish has no verb cards with Forms tables, so no verb tables were checked.
+
+## Turkish
+
+Checked: 40 words, 30 phrases, 14 reading. 138 of the 157 different words in the sample (main texts and reading examples) had an entry in Wiktionary or TDK, and 113 had a Wiktionary pronunciation. The rest are mostly inflected forms, which were checked with grammar rules. The stress and length marks in TDK were also looked up for the main words of all 303 cards; other fields outside the sample were only skimmed. Turkish has no verb cards with Forms tables.
+
+**Full check: only part.** Spelling, translations, meanings and suffix explanations had no mistakes in the sample. All the mistakes are in pronunciation: stress, long vowels and soft l. They repeat in a pattern, so correcting the stress rules and the exception list, then rebuilding the readings, should fix them.
+
+### Confirmed mistakes
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| önce (`once`, soundRu (also ipa and soundEn), and the reading inside the note) | ён-джэ́ | ё́н-джэ (IPA /ˈøn.d͡ʒe/, English "ÖN-jeh") | The stress is on the first syllable, as in sonra and şimdi. The language doc followed Wiktionary here, which shows final stress, but the official Turkish dictionary marks "ö'nce" and a Turkish grammar page lists it with şimdi, yarın and sonra. | [TDK dictionary; also Türk Edebiyatı, "Vurgu ve Çeşitleri" (https://www.turkedebiyati.org/?p=13917)](https://sozluk.gov.tr/gts?ara=%C3%B6nce) |
+| çarşamba (`carsamba`, soundRu (also ipa and soundEn)) | чар-ша́м-ба | чар-шам-ба́ (IPA /t͡ʃaɾ.ʃam.ˈba/, English "char-sham-BA") | The day has the stress on the last syllable. The TDK dictionary marks middle stress (çarşa'mba) only for the town called Çarşamba, not for the day. | [Wiktionary /tʃɑɾʃɑmˈbɑ/; TDK has separate entries for the day and the town (https://sozluk.gov.tr/gts?ara=%C3%A7ar%C5%9Famba)](https://en.wiktionary.org/wiki/%C3%A7ar%C5%9Famba) |
+| eczane (`eczane`, soundRu (also ipa and soundEn)) | эдж-за-нэ́ | эдж-заа-нэ́ (IPA /ed͡ʒ.zaː.ˈne/) | The "a" is long. The app writes long vowels with two letters (dağ "даа", hâlâ "хаа́-ляа"), so this one should be long too. The mistake is small: the spelling does not show the length. | [TDK dictionary (ecza:ne); Wiktionary /ed͡ʒ.zaːˈne/](https://sozluk.gov.tr/gts?ara=eczane) |
+| nöbetçi eczane (`nobetci-eczane`, soundRu (also ipa and soundEn) and breakdown) | эдж-за-нэ́ | эдж-заа-нэ́ (IPA /ed͡ʒ.zaː.ˈne/) | The "a" in eczane is long. Same small mistake as on the card "eczane". | [TDK dictionary (ecza:ne); Wiktionary /ed͡ʒ.zaːˈne/](https://sozluk.gov.tr/gts?ara=eczane) |
+| … nerede? (`nerede-phrase`, context (reading of eczane)) | эдж-за-нэ́ | эдж-заа-нэ́ | The "a" in eczane is long. Same small mistake as on the card "eczane". | [TDK dictionary (ecza:ne); Wiktionary /ed͡ʒ.zaːˈne/](https://sozluk.gov.tr/gts?ara=eczane) |
+| Beş dakika sonra. (`bes-dakika-sonra`, soundRu (also ipa and soundEn) and breakdown) | да-ки-ка́ | да-кии-ка́ (IPA /da.kiː.ˈka/) | The "i" in dakika is long. The app writes long vowels with two letters elsewhere. In fast speech the word is shortened. | [TDK dictionary (daki:ka); Wiktionary /da.ciːˈka/](https://sozluk.gov.tr/gts?ara=dakika) |
+| Yarın görüşürüz. (`yarin-gorusuruz`, soundRu (also ipa and soundEn) and breakdown) | гё-рю-шю-рю́з | гё-рю-шю́-рюз (IPA /ɡø.ɾy.ˈʃy.ɾyz/, English "gö-rü-SHÜ-rüz") | The ending for "we" never takes the stress after the -ir/-er form. The stress stays one syllable earlier, as in buLUrum "I find" and geLIrim "I come". | [Wikipedia, Turkish phonology (copular suffixes); Wiktionary, gelirim (verb) /ɟeˈli.ɾim/](https://en.wikipedia.org/wiki/Turkish_phonology) |
+| Şehir merkezine nasıl gidebilirim? (`sehir-merkezine-nasil-gidebilirim`, soundRu (also ipa and soundEn) and breakdown) | ги-дэ-би-ли-ри́м | ги-дэ-би-ли́-рим (IPA /ɡi.de.bi.ˈli.ɾim/, English "gee-deh-bee-LEE-reem") | The ending for "I" never takes the stress after the -ir/-er form. The stress stays one syllable earlier, as in buLUrum "I find" and geLIrim "I come". | [Wikipedia, Turkish phonology (copular suffixes); Wiktionary, gelirim (verb) /ɟeˈli.ɾim/](https://en.wikipedia.org/wiki/Turkish_phonology) |
+| Kayboldum. (`kayboldum`, soundRu (also ipa and soundEn)) | кай-бол-ду́м | ка́й-бол-дум (IPA /ˈkaj.bol.dum/, English "KAY-bol-doom") | Kaybolmak is a compound verb (kayıp + olmak). The stress stays on its first part. | [TDK dictionary (ka'ybolmak); Wiktionary /ˈkaj.boɫ.mak/](https://sozluk.gov.tr/gts?ara=kaybolmak) |
+| Kayboldum. (`kayboldum`, breakdown (kaybol-)) | кай-бо́л | ка́й-бол | Same reason: the stress is on "kay". | [TDK dictionary (ka'ybolmak); Wiktionary /ˈkaj.boɫ.mak/](https://sozluk.gov.tr/gts?ara=kaybolmak) |
+| Hepsi ne kadar? (`hepsi-ne-kadar`, soundRu (also ipa and soundEn) and breakdown) | хэп-си́ | хэ́п-си (IPA /ˈhep.si/, English "HEP-see") | The official Turkish dictionary marks the stress on the first syllable. Wiktionary shows the last one, but its transcription there is generated automatically. | [TDK dictionary (he'psi)](https://sozluk.gov.tr/gts?ara=hepsi) |
+| Nerelisiniz? (`nerelisiniz`, breakdown (-siniz)) | си-ни́з | си-низ (no stress mark) | The ending -siniz "you are" never takes the stress. The main reading on the same card already has it without stress. | [Wikipedia, Turkish phonology (copular suffixes)](https://en.wikipedia.org/wiki/Turkish_phonology) |
+| Ambulans çağırın! (`ambulans-cagirin`, soundRu and breakdown) | ам-бу-ла́нс | ам-бу-ля́нс | The l in this French word is soft. "ла" gives a hard l. | [TDK dictionary ("l ince okunur": the l is read soft)](https://sozluk.gov.tr/gts?ara=ambulans) |
+| plaj (`j-zh`, examples and rule: soundRu) | плаж | пляж | The l in this French word is soft, just as in the Russian "пляж". | [TDK dictionary ("l ince okunur": the l is read soft)](https://sozluk.gov.tr/gts?ara=plaj) |
+| hala (aunt) (`circumflex`, examples and rule: soundRu, ipa) | ха-ла́ | ха́-ла (IPA /ˈha.la/) | Hala "father's sister" has the stress on the first syllable, like anne, teyze and abla. So hâlâ and hala differ in vowel length and the soft l, not in stress. The language doc followed Wiktionary, which shows final stress, but the other three sources disagree with it. | [TDK dictionary (ha'la); also Wikipedia, Turkish phonology, and Türk Edebiyatı (https://www.turkedebiyati.org/?p=13917)](https://sozluk.gov.tr/gts?ara=hala) |
+| cami, acil, Cuma (`c-dj`, examples (and Cuma in the rule): soundRu, ipa) | джа-ми́ | cami джаа-ми́ (/d͡ʒaː.ˈmi/), acil аа-джи́ль (/aː.ˈd͡ʒil/), Cuma джу-маа́ (/d͡ʒu.ˈmaː/) | These three Arabic words have a long "a". The app writes long vowels with two letters elsewhere. The spelling does not show the length. | [TDK dictionary (ca:mi, a:cil, cuma:); Wiktionary, cami [dʒaːˈmi]](https://sozluk.gov.tr/gts?ara=cami) |
+
+### Unsure: ask a native speaker
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| Kendimi iyi hissetmiyorum. (`kendimi-iyi-hissetmiyorum`, soundRu (also ipa and soundEn) and breakdown) | хис-сэ́т-ми-йо-рум | perhaps хи́с-сэт-ми-йо-рум | Hissetmek has the stress on "his" (TDK hi'ssetmek). But the negative ending -mi- can pull the stress to the syllable before it. The sources do not say which wins in this word. | [TDK dictionary (hi'ssetmek); Wikipedia, Turkish phonology](https://sozluk.gov.tr/gts?ara=hissetmek) |
+| Ne kadar? (`ne-kadar-price`, soundRu (also ipa and soundEn)) | нэ ка-да́р | perhaps нэ́ ка-дар (IPA /ˈne ka.daɾ/) | Wiktionary puts the stress on "ne". The official dictionary gives no stress for this expression, so one source is not enough. | [Wiktionary /ˈne kɑdɑɾ/](https://en.wiktionary.org/wiki/ne%20kadar) |
+
+### Repeated mistakes (script count over the whole language)
+
+| Problem | Cards | Which |
+|---|---|---|
+| Stress on the last syllable of "I" and "we" forms like ederim, dilerim, gidebilirim, görüşürüz. It should be one syllable earlier. | 6 of all 303 Turkish cards | `sehir-merkezine-nasil-gidebilirim`, `yarin-gorusuruz`, `tesekkur-ederim`, `tesekkurler`, `rica-ederim`, `ozur-dilerim` |
+| A long vowel in a word of Arabic or Persian origin is shown as short, because the spelling does not mark it. Words: eczane, cami, acil, cuma, dakika, nisan, bazen, zaten, lazım, rica, afiyet, abi. All are marked long in the TDK dictionary. This is one decision for the whole language: either double these vowels too, or say in the language doc that the length is left out. | 17 of all 303 Turkish cards | `nerede-phrase`, `bir-dakika-lutfen`, `bes-dakika-sonra`, `c-dj`, `lazim`, `rica-ederim`, `afiyet-olsun`, `abi`, `acil-cikis`, `eczane`, `nobetci-eczane`, `cuma`, `cumartesi`, `nisan`, `zaten`, `bazen`, `dakika` |
+| Çarşamba and perşembe stressed in the middle instead of at the end. | 2 of all 303 Turkish cards | `carsamba`, `persembe` |
+| A soft l in a borrowed word is written with a hard "ла" (plaj, ambulans, lazım, selam). | 4 of all 303 Turkish cards | `ambulans-cagirin`, `j-zh`, `lazim`, `selam` |
+| Hala "aunt" stressed on the last syllable instead of the first. | 2 of all 303 Turkish cards | `circumflex`, `hala-still` |
+| The word breakdown puts a stress mark on an ending that has none in the card's own main reading (-siniz, -sınız, -iniz), or on the wrong vowel (-iyor). | 5 of all 303 Turkish cards | `nasilsiniz`, `nerelisiniz`, `istiyorum`, `itiniz`, `cekiniz` |
+| The signs girilmez and sigara içilmez stressed before -mez instead of on it. | 2 of all 303 Turkish cards | `girilmez`, `sigara-icilmez` |
+| UNSURE: ne kadar stressed on "kadar" instead of "ne". | 4 of all 303 Turkish cards | `ne-kadar-price`, `bir-bilet-ne-kadar`, `hepsi-ne-kadar`, `ne-kadar` |
+
+### Confirmed mistakes noticed outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| perşembe (`persembe`, soundRu (also ipa and soundEn)) | пэр-шэ́м-бэ | пэр-шэм-бэ́ (IPA /peɾ.ʃem.ˈbe/) | Same mistake as çarşamba. Only the town Perşembe has the stress in the middle. | [Wiktionary /pæɾʃæmˈbe/; TDK has separate entries for the day and the town (https://sozluk.gov.tr/gts?ara=per%C5%9Fembe)](https://en.wiktionary.org/wiki/per%C5%9Fembe) |
+| teşekkür ederim (`tesekkur-ederim`, soundRu (also ipa and soundEn) and breakdown) | э-дэ-ри́м | э-дэ́-рим (IPA /e.ˈde.ɾim/) | The ending for "I" never takes the stress after the -ir/-er form. The stress stays one syllable earlier, as in buLUrum "I find" and geLIrim "I come". Wiktionary shows final stress for this phrase, against its own entry for gelirim. | [Wikipedia, Turkish phonology (copular suffixes); Wiktionary, gelirim (verb) /ɟeˈli.ɾim/](https://en.wikipedia.org/wiki/Turkish_phonology) |
+| rica ederim (`rica-ederim`, soundRu (also ipa and soundEn) and breakdown) | э-дэ-ри́м | э-дэ́-рим (IPA /e.ˈde.ɾim/) | The ending for "I" never takes the stress after the -ir/-er form. The stress stays one syllable earlier, as in buLUrum "I find" and geLIrim "I come". | [Wikipedia, Turkish phonology (copular suffixes); Wiktionary, gelirim (verb) /ɟeˈli.ɾim/](https://en.wikipedia.org/wiki/Turkish_phonology) |
+| özür dilerim (`ozur-dilerim`, soundRu (also ipa and soundEn) and breakdown) | ди-лэ-ри́м | ди-лэ́-рим (IPA /di.ˈle.ɾim/) | The ending for "I" never takes the stress after the -ir/-er form. The stress stays one syllable earlier, as in buLUrum "I find" and geLIrim "I come". | [Wikipedia, Turkish phonology (copular suffixes); Wiktionary, gelirim (verb) /ɟeˈli.ɾim/](https://en.wikipedia.org/wiki/Turkish_phonology) |
+| girilmez (`girilmez`, soundRu (also ipa and soundEn)) | ги-ри́ль-мэз | ги-риль-мэ́з (IPA /ɡi.ɾil.ˈmez/) | In this tense the negative ending -mez takes the stress itself. It is the exception to the rule "stress before the negative". | [Wikipedia, Turkish phonology (sönMEZ)](https://en.wikipedia.org/wiki/Turkish_phonology) |
+| sigara içilmez (`sigara-icilmez`, soundRu (also ipa and soundEn)) | и-чи́ль-мэз | и-чиль-мэ́з (IPA /i.t͡ʃil.ˈmez/) | In this tense the negative ending -mez takes the stress itself. It is the exception to the rule "stress before the negative". | [Wikipedia, Turkish phonology (sönMEZ)](https://en.wikipedia.org/wiki/Turkish_phonology) |
+| istiyorum (`istiyorum`, breakdown (-iyor)) | и-йо́р | и́-йор | The ending -iyor is stressed on its first vowel. The main reading on the same card already has it right. | [Wikipedia, Turkish phonology (accented suffixes)](https://en.wikipedia.org/wiki/Turkish_phonology) |
+| Nasılsınız? (`nasilsiniz`, breakdown (-sınız)) | сы-ны́з | сы-ныз (no stress mark) | The ending "you are" never takes the stress. The main reading on the same card has it right. | [Wikipedia, Turkish phonology (copular suffixes)](https://en.wikipedia.org/wiki/Turkish_phonology) |
+| veya (`veya`, soundRu (also ipa and soundEn)) | вэ-я́ | вэ́-я (IPA /ˈve.ja/) | The official dictionary marks the stress on the first syllable. | [TDK dictionary (ve'ya:)](https://sozluk.gov.tr/gts?ara=veya) |
+| hâlâ (`hala-still`, context (reading of hala)) | ха-ла́ | ха́-ла | Hala "aunt" has the stress on the first syllable. Same mistake as on the reading card. | [TDK dictionary (ha'la); Wikipedia, Turkish phonology](https://sozluk.gov.tr/gts?ara=hala) |
+| lazım (`lazim`, soundRu) | ла-зы́м | ляа-зы́м (IPA /laː.ˈzɯm/) | The l is soft and the "a" is long. | [TDK dictionary (la:zım, "l ince okunur")](https://sozluk.gov.tr/gts?ara=laz%C4%B1m) |
+| selam (`selam`, soundRu) | сэ-ла́м | сэ-ля́м | The l is soft. | [TDK dictionary ("l ince okunur")](https://sozluk.gov.tr/gts?ara=selam) |
+
+### Unsure, outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| Tekrar eder misiniz? (`tekrar-eder-misiniz`, soundRu (also ipa and soundEn)) | тэк-ра́р | perhaps тэ́к-рар | As an adverb ("again") tekrar is listed with first-syllable stress on a Turkish grammar page. The official dictionary shows no stress mark. | [Türk Edebiyatı, "Vurgu ve Çeşitleri"](https://www.turkedebiyati.org/?p=13917) |
+
+### Doubts on the cards that a source now settles
+
+- `soft-g`: Both readings of değil are correct, with and without a light "й" (/ˈde.il/, /ˈde.jil/). The card can stay as it is. (Wiktionary, https://en.wiktionary.org/wiki/de%C4%9Fil)
+- `abla`: Yes, the stress is on the first syllable. The card is right. (TDK dictionary (a'bla), https://sozluk.gov.tr/gts?ara=abla)
+- `affedersiniz`: The stress is on "дэр". The ending -siniz never takes it. The card is right. (Wikipedia, Turkish phonology (copular suffixes), https://en.wikipedia.org/wiki/Turkish_phonology)
+- `sali`: The stress is on the last syllable. The card is right. (Wiktionary /saˈɫɯ/, https://en.wiktionary.org/wiki/sal%C4%B1)
+
+### Could not verify
+
+- The audio was not listened to.
+- Göksel and Kerslake's Turkish grammar, the standard work on stress, could not be opened. The stress rules rest on Wikipedia, the TDK dictionary and Wiktionary.
+- TDK marks stress only on some irregular words, and Wiktionary sometimes generates it automatically. A native speaker should confirm önce, hepsi and hala before they are changed, because Wiktionary disagrees with TDK on these three.
+- Haziran: TDK gives a long "i", Wiktionary says the length is optional. It was not counted as a mistake.
+- Numbers 11-19: Wiktionary stresses "on" (ON yedi). Wikipedia says speakers differ, so the cards were not counted as wrong.
+- Outside the sample, mayıs, hemen, sıfır, yukarı, aşağı and kredi differ from a source or have no source for their stress. They were not settled.
+- The claim that anlamadım is used more often than anlamıyorum was not checked, nor were the notes about duty pharmacies, bank cards and tea glasses, or the emergency number 112.
+- How natural the 30 phrases sound, and the stress in whole sentences, were judged without a source.
+
+## Armenian
+
+Checked: 40 letters, 40 words, 30 phrases, 9 reading. 122 of the 144 different words in the sampled readings had a dictionary pronunciation to compare with (255 of 312 in the whole language). All 40 letter cards were checked: every capital, number value, Western sound and the order are right, and no letter is missing. ու and և come last as extra cards, while the modern alphabet puts them at places 34 and 37.
+
+**Full check: only part.** 25 of the 119 sampled cards (21%) have a confirmed mistake, but almost all are in the readings and come from the same few rules. No wrong translation or spelling was found. Fix the rules, then re-check the reading of every Armenian card against the dictionary.
+
+### Confirmed mistakes
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| առաջին (`arajin`, ipa, soundEn, soundRu) | /ɑ.rɑˈd͡ʒin/ | /ɑ.rɑˈt͡ʃʰin/, ah-rah-CHEEN, а-ра-чи́н | The letter ջ is written voiced but is read as breathy "ch" in this word. | [Wiktionary: առաջին](https://en.wiktionary.org/wiki/%D5%A1%D5%BC%D5%A1%D5%BB%D5%AB%D5%B6) |
+| առաջին (`arajin`, context) | {{-երորդ\|э-ро́рд\|-ый}} | {{-երորդ\|э-рорт\|-ый}} (no stress on the ending) | The ending ends in a breathy "t" sound, and in numbers like "fifth" the stress falls before it, not on it. | [Wiktionary: հինգերորդ](https://en.wiktionary.org/wiki/%D5%B0%D5%AB%D5%B6%D5%A3%D5%A5%D6%80%D5%B8%D6%80%D5%A4) |
+| արդեն (`arden`, ipa, soundEn, soundRu) | /ɑɾˈdɛn/ | /ɑɾˈtʰɛn/, ahr-TEN, ар-тэ́н | The letter դ is written voiced but is read as breathy "t" in this word. | [Wiktionary: արդեն](https://en.wiktionary.org/wiki/%D5%A1%D6%80%D5%A4%D5%A5%D5%B6) |
+| երկրորդ (`yerkrord`, ipa, soundEn, soundRu) | /jɛɾ.kəˈɾɔɾd/ | /jɛɾkˈɾɔɾtʰ/, yerk-RORT, ерк-ро́рт | There is no hidden "uh" after կ, and the final դ is read as breathy "t". | [Wiktionary: երկրորդ](https://en.wiktionary.org/wiki/%D5%A5%D6%80%D5%AF%D6%80%D5%B8%D6%80%D5%A4) |
+| տասնվեց (`tasnvets`, ipa, soundEn, soundRu) | /tɑ.sənˈvɛt͡sʰ/ | /tɑs.nəˈvɛt͡sʰ/, tahs-nuh-VETS, тас-ны-вэ́ц | The hidden "uh" comes after ն, not before it. The card already marked this place as doubtful. | [Wiktionary: տասնվեց](https://en.wiktionary.org/wiki/%D5%BF%D5%A1%D5%BD%D5%B6%D5%BE%D5%A5%D6%81) |
+| երկուշաբթի (`yerkushabti`, context) | {{շաբաթ\|ша-ба́т\|неделя; суббота}} | {{շաբաթ\|ша-па́т\|неделя; суббота}} | The letter բ is written voiced but is read as breathy "p" in this word. | [Wiktionary: շաբաթ](https://en.wiktionary.org/wiki/%D5%B7%D5%A1%D5%A2%D5%A1%D5%A9) |
+| օգնեցե՛ք (`ognetseq`, ipa, soundEn, soundRu) | /ɔɡ.nɛˈt͡sʰɛkʰ/ | /ɔkʰ.nɛˈt͡sʰɛkʰ/, ok-neh-TSEK, ок-нэ-цэ́к | In the verb օգնել (to help) the letter գ is read as breathy "k". This is a form of that verb. | [Wiktionary: օգնել](https://en.wiktionary.org/wiki/%D6%85%D5%A3%D5%B6%D5%A5%D5%AC) |
+| Հաշիվը, խնդրեմ։ (`hashive-khndrem`, ipa, soundEn, soundRu, breakdown) | χənˈdɾɛm | χənˈtʰɾɛm, khuhn-TREM, хын-трэ́м | In խնդրեմ (please) the letter դ is read as breathy "t". | [Wiktionary: խնդրեմ](https://en.wiktionary.org/wiki/%D5%AD%D5%B6%D5%A4%D6%80%D5%A5%D5%B4) |
+| Այստեղ կանգնեք, խնդրեմ։ (`aystegh-kangneq`, ipa, soundEn, soundRu, breakdown) | χənˈdɾɛm | χənˈtʰɾɛm, khuhn-TREM, хын-трэ́м | In խնդրեմ (please) the letter դ is read as breathy "t". | [Wiktionary: խնդրեմ](https://en.wiktionary.org/wiki/%D5%AD%D5%B6%D5%A4%D6%80%D5%A5%D5%B4) |
+| Երկու տոմս, խնդրեմ։ (`yerku-toms`, ipa, soundEn, soundRu, breakdown) | χənˈdɾɛm | χənˈtʰɾɛm, khuhn-TREM, хын-трэ́м | In խնդրեմ (please) the letter դ is read as breathy "t". | [Wiktionary: խնդրեմ](https://en.wiktionary.org/wiki/%D5%AD%D5%B6%D5%A4%D6%80%D5%A5%D5%B4) |
+| Ջուր, խնդրեմ։ (`jur-khndrem`, ipa, soundEn, soundRu, breakdown) | χənˈdɾɛm | χənˈtʰɾɛm, khuhn-TREM, хын-трэ́м | In խնդրեմ (please) the letter դ is read as breathy "t". | [Wiktionary: խնդրեմ](https://en.wiktionary.org/wiki/%D5%AD%D5%B6%D5%A4%D6%80%D5%A5%D5%B4) |
+| Կրկնեք, խնդրեմ։ (`krkneq`, ipa, soundEn, soundRu, breakdown) | χənˈdɾɛm | χənˈtʰɾɛm, khuhn-TREM, хын-трэ́м | In խնդրեմ (please) the letter դ is read as breathy "t". | [Wiktionary: խնդրեմ](https://en.wiktionary.org/wiki/%D5%AD%D5%B6%D5%A4%D6%80%D5%A5%D5%B4) |
+| Մենյուն, խնդրեմ։ (`menyun-khndrem`, ipa, soundEn, soundRu, breakdown) | χənˈdɾɛm | χənˈtʰɾɛm, khuhn-TREM, хын-трэ́м | In խնդրեմ (please) the letter դ is read as breathy "t". | [Wiktionary: խնդրեմ](https://en.wiktionary.org/wiki/%D5%AD%D5%B6%D5%A4%D6%80%D5%A5%D5%B4) |
+| Կօգնե՞ք ինձ։ (`kogneq-indz`, ipa, soundEn, soundRu, breakdown) | kɔɡˈnɛkʰ | kɔkʰˈnɛkʰ, kok-NEK, кок-нэ́к | In the verb օգնել (to help) the letter գ is read as breathy "k". This is a form of that verb. | [Wiktionary: օգնել](https://en.wiktionary.org/wiki/%D6%85%D5%A3%D5%B6%D5%A5%D5%AC) |
+| Ինձ օգնություն է պետք։ (`ognutyun-e-petq`, ipa, soundEn, soundRu, breakdown) | ɔɡ.nuˈtʰjun | ɔkʰ.nuˈtʰjun, ok-noo-TYOON, ок-ну-тю́н | In օգնություն (help) the letter գ is read as breathy "k". | [Wiktionary: օգնություն](https://en.wiktionary.org/wiki/%D6%85%D5%A3%D5%B6%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6) |
+| Read it as it is written (`tip-phonetic`, rule) | все они — на следующих карточках | Add one more rule: in many words բ, դ, գ, ջ are read as breathy փ, թ, ք, չ (for example արդեն, երբ, աջ). | The card says all the rules are covered. This common one is missing everywhere in the app, and many readings are wrong because of it. | [Wikipedia: Eastern Armenian; Journal of the IPA (Seyfarth et al.), note 7](https://en.wikipedia.org/wiki/Eastern_Armenian) |
+| Look-alike letters (`tip-lookalikes`, rule) | у {{ռ\|р}} и {{ղ\|гх}} есть хвостик вниз, у {{ղ\|гх}} он с крючком | у {{ռ\|р}} хвостик вправо на строке, у {{ղ\|гх}} правая ножка уходит вниз и загнута вправо | The tail of ռ goes to the right along the line. Only ղ goes below the line. | The app's own fonts, Noto Sans Armenian and Noto Serif Armenian (letters drawn and looked at) |
+| Look-alike letters (`tip-lookalikes`, rule) | {{զ\|з}} — с хвостиком вниз слева | {{զ\|з}} — с хвостиком вниз справа, загнутым вправо | The tail of զ is on the right side, not the left. | The app's own fonts, Noto Sans Armenian and Noto Serif Armenian (letters drawn and looked at) |
+| Look-alike letters (`tip-lookalikes`, rule) | у {{ի\|и}} хвостик длиннее и загнут | {{ի\|и}} похожа на «h» с длинной прямой палочкой вниз, {{ւ\|в}} — маленькая палочка с ножкой вправо | The tail of ի is a long straight line. It is ւ that has a small foot to the right. | The app's own fonts, Noto Sans Armenian and Noto Serif Armenian (letters drawn and looked at) |
+| Look-alike letters (`tip-lookalikes`, rule) | Заглавные {{Ս\|с}} и {{Տ\|т}} тоже похожи: у {{Տ\|т}} справа есть хвостик | Заглавная {{Ս\|с}} похожа на латинскую «U», а {{Տ\|т}} — на латинскую «S» | These two capitals do not look alike, and Տ has no tail on the right. | The app's own fonts, Noto Sans Armenian and Noto Serif Armenian (letters drawn and looked at) |
+| զուգարան (`tip-lookalikes`, examples) | /zu.ɡɑˈɾɑn/ | /zu.kʰɑˈɾɑn/, зу-ка-ра́н | The letter գ is written voiced but is read as breathy "k" in this word. | [Wiktionary: զուգարան](https://en.wiktionary.org/wiki/%D5%A6%D5%B8%D6%82%D5%A3%D5%A1%D6%80%D5%A1%D5%B6) |
+| Գևորգ (`tip-east-west`, rule) | {{Գևորգ\|гэ-во́рг\|Геворг}} | {{Գևորգ\|гэ-во́рк\|Геворг}} | The last գ is read as breathy "k" in Eastern Armenian too. | [Wiktionary: Գևորգ](https://en.wiktionary.org/wiki/%D4%B3%D6%87%D5%B8%D6%80%D5%A3) |
+| The hidden “ə” sound (`tip-hidden-schwa`, rule) | и следующей идёт согласная, этот звук стоит в самом начале | и следующей идёт п, т, к, б, д или г, этот звук может стоять в самом начале (сегодня его часто не произносят) | The rule is too wide. In սխալ (mistake) the sound comes after the first letter, and the app itself reads շնորհակալություն as "шнор-". Before p, t, k, b, d, g the starting sound is optional in Eastern Armenian. | [Journal of the International Phonetic Association: Armenian (Yerevan Eastern and Beirut Western), Seyfarth et al.](https://doi.org/10.1017/S0025100323000130) |
+| խնդրեմ (`tip-hidden-schwa`, rule, examples) | /χənˈdɾɛm/ | /χənˈtʰɾɛm/, хын-трэ́м (also inside the rule text) | In խնդրեմ (please) the letter դ is read as breathy "t". | [Wiktionary: խնդրեմ](https://en.wiktionary.org/wiki/%D5%AD%D5%B6%D5%A4%D6%80%D5%A5%D5%B4) |
+| Stress is on the last syllable (`tip-stress`, rule) | Исключение — когда в последнем слоге звучит | Add a second exception: numbers with -երորդ from "fifth" up are stressed before the ending (հինգերորդ = һи́н-гэ-рорт), and so are a few common adverbs. | The card gives only one exception. Ordinal numbers are a well-known second one, and the app has eight of them with the wrong stress. | [Journal of the International Phonetic Association: Armenian (Yerevan Eastern and Beirut Western), Seyfarth et al.](https://doi.org/10.1017/S0025100323000130) |
+| Օգնեցե՛ք (`tip-punctuation`, examples) | /ɔɡ.nɛˈt͡sʰɛkʰ/ | /ɔkʰ.nɛˈt͡sʰɛkʰ/, ок-нэ-цэ́к | In the verb օգնել (to help) the letter գ is read as breathy "k". | [Wiktionary: օգնել](https://en.wiktionary.org/wiki/%D6%85%D5%A3%D5%B6%D5%A5%D5%AC) |
+| վարդ (`letter-vev`, examples) | /vɑɾd/ | /vɑɾtʰ/, варт | The last letter դ is read as breathy "t" in this word. | [Wiktionary: վարդ](https://en.wiktionary.org/wiki/%D5%BE%D5%A1%D6%80%D5%A4) |
+| զուգարան (`letter-za`, examples) | /zu.ɡɑˈɾɑn/ | /zu.kʰɑˈɾɑn/, зу-ка-ра́н | The letter գ is written voiced but is read as breathy "k" in this word. | [Wiktionary: զուգարան](https://en.wiktionary.org/wiki/%D5%A6%D5%B8%D6%82%D5%A3%D5%A1%D6%80%D5%A1%D5%B6) |
+| ճանապարհ (`letter-che`, examples) | /t͡ʃɑ.nɑˈpɑɾh/ | /t͡ʃɑ.nɑˈpɑɾ/, ча-на-па́р | The final հ is silent in this word. | [Wiktionary: ճանապարհ](https://en.wiktionary.org/wiki/%D5%B3%D5%A1%D5%B6%D5%A1%D5%BA%D5%A1%D6%80%D5%B0) |
+| յ (`letter-yi`, name, say) | yi | hi (written հի) | Today the letter is called "hi" in both Eastern and Western Armenian. "Yi" is the old name. The recording says the old name too. | [Wikipedia: Armenian alphabet; Wiktionary: հի](https://en.wikipedia.org/wiki/Armenian_alphabet) |
+| և (`letter-yev`, context) | Слитное написание {{ե\|э}} + {{վ\|в}} | Слитное написание {{ե\|э}} + {{ւ\|в}} | The joined letter was made from ե and the old letter ւ, not վ. Only the capital form is written with վ today. | [Wikipedia: Armenian alphabet](https://en.wikipedia.org/wiki/Armenian_alphabet) |
+
+### Unsure: ask a native speaker
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| Կրկնեք, խնդրեմ։ (`krkneq`, ipa, soundEn, soundRu, breakdown) | kəɾ.kəˈnɛkʰ | kəɾkˈnɛkʰ, kuhrk-NEK, кырк-нэ́к | The dictionary reads the verb կրկնել without a second hidden "uh". It does not give this exact form, so a native speaker should confirm. | [Wiktionary: կրկնել](https://en.wiktionary.org/wiki/%D5%AF%D6%80%D5%AF%D5%B6%D5%A5%D5%AC) |
+| Այստեղ կանգնեք, խնդրեմ։ (`aystegh-kangneq`, ipa, soundEn, soundRu, breakdown) | kɑŋ.ɡəˈnɛkʰ | kɑŋɡˈnɛkʰ, kahng-NEK, канг-нэ́к | The dictionary reads the verb կանգնել without a hidden "uh". It does not give this exact form, so a native speaker should confirm. | [Wiktionary: կանգնել](https://en.wiktionary.org/wiki/%D5%AF%D5%A1%D5%B6%D5%A3%D5%B6%D5%A5%D5%AC) |
+
+### Repeated mistakes (script count over the whole language)
+
+| Problem | Cards | Which |
+|---|---|---|
+| Written voiced letters (բ, դ, գ, ջ) that are really read as breathy p, t, k, ch in that word. All readings came from one letter-by-letter rule, so every such word is wrong. This count includes the word groups listed next. | 42 of 326 cards (all Armenian cards except About me) | `aj`, `arajin`, `arden`, `aystegh-kangneq`, `chorrord`, `haryurerord`, `hashive-khndrem`, `hingerord`, `innerord`, `jur-khndrem`, `khndrem`, `kogneq-indz`, `krkneq`, `letter-vev`, `letter-za`, `mek-surch`, `menyun-khndrem`, `ognetseq`, `ognutyun-e-petq`, `qsanerord`, `shabat`, `shtap-ognutyun`, `tasnerord`, `tip-east-west`, `tip-hidden-schwa`, `tip-lookalikes`, `tip-punctuation`, `urbat`, `uterord`, `verjin`, `vetserord`, `voghjuyn`, `vortegh-e-zugarane`, `yerb`, `yerbemn`, `yerbeq`, `yerkrord`, `yerku-toms`, `yerkushabti`, `yerrord` … |
+| խնդրեմ (please) read with "d" instead of breathy "t" | 9 of 326 cards (all Armenian cards except About me) | `aystegh-kangneq`, `hashive-khndrem`, `jur-khndrem`, `khndrem`, `krkneq`, `mek-surch`, `menyun-khndrem`, `tip-hidden-schwa`, `yerku-toms` |
+| Words from օգնել (to help) read with "g" instead of breathy "k" | 5 of 326 cards (all Armenian cards except About me) | `kogneq-indz`, `ognetseq`, `ognutyun-e-petq`, `shtap-ognutyun`, `tip-punctuation` |
+| զուգարան (toilet) read with "g" instead of breathy "k" | 4 of 326 cards (all Armenian cards except About me) | `letter-za`, `tip-lookalikes`, `vortegh-e-zugarane`, `zugaran` |
+| Ordinal numbers ending in -րդ read with "d" instead of breathy "t" | 12 of 326 cards (all Armenian cards except About me) | `arajin`, `yerkrord`, `yerrord`, `chorrord`, `hingerord`, `vetserord`, `yoterord`, `uterord`, `innerord`, `tasnerord`, `qsanerord`, `haryurerord` |
+| Ordinal numbers with -երորդ stressed on the ending instead of before it | 9 of 326 cards (all Armenian cards except About me) | `hingerord`, `vetserord`, `yoterord`, `uterord`, `innerord`, `tasnerord`, `qsanerord`, `haryurerord`, `arajin` |
+| Numbers 11 and 14 to 17: hidden "uh" put before ն instead of after it | 7 of 326 cards (all Armenian cards except About me) | `rule-teens`, `tasnchors`, `tasnhing`, `tasnmek`, `tasnvets`, `tasnyot`, `tasy` |
+
+### Confirmed mistakes noticed outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| աջ (`aj`, ipa, soundEn, soundRu) | /ɑd͡ʒ/ | /ɑt͡ʃʰ/, ahch, ач | The written voiced letter is read as a breathy one in this word. | [Wiktionary: աջ](https://en.wiktionary.org/wiki/%D5%A1%D5%BB) |
+| վերջին (`verjin`, ipa, soundEn, soundRu) | /vɛɾˈd͡ʒin/ | /vɛɾˈt͡ʃʰin/, ver-CHEEN, вэр-чи́н | The written voiced letter is read as a breathy one in this word. | [Wiktionary: վերջին](https://en.wiktionary.org/wiki/%D5%BE%D5%A5%D6%80%D5%BB%D5%AB%D5%B6) |
+| երբ (`yerb`, ipa, soundEn, soundRu) | /jɛɾb/ | /jɛɾpʰ/, yerp, ерп | The written voiced letter is read as a breathy one in this word. | [Wiktionary: երբ](https://en.wiktionary.org/wiki/%D5%A5%D6%80%D5%A2) |
+| երբեք (`yerbeq`, ipa, soundEn, soundRu) | /jɛɾˈbɛkʰ/ | /jɛɾˈpʰɛkʰ/, yer-PEK, ер-пэ́к | The written voiced letter is read as a breathy one in this word. | [Wiktionary: երբեք](https://en.wiktionary.org/wiki/%D5%A5%D6%80%D5%A2%D5%A5%D6%84) |
+| երբեմն (`yerbemn`, ipa, soundEn, soundRu) | /jɛɾˈbɛ.mən/ | /jɛɾˈpʰɛ.mən/, yer-PEH-muhn, ер-пэ́-мын | The written voiced letter is read as a breathy one in this word. | [Wiktionary: երբեմն](https://en.wiktionary.org/wiki/%D5%A5%D6%80%D5%A2%D5%A5%D5%B4%D5%B6) |
+| ողջույն (`voghjuyn`, ipa, soundEn, soundRu) | /vɔʁˈd͡ʒujn/ | /vɔχˈt͡ʃʰujn/, vokh-CHOOYN, вох-чу́йн | Both ղ and ջ lose their voice in this word. | [Wiktionary: ողջույն](https://en.wiktionary.org/wiki/%D5%B8%D5%B2%D5%BB%D5%B8%D6%82%D5%B5%D5%B6) |
+| զեղչ (`zeghch`, ipa, soundEn, soundRu) | /zɛʁt͡ʃʰ/ | /zɛχt͡ʃʰ/, zekhch, зэхч | Before չ the letter ղ is read as "kh". | [Wiktionary: զեղչ](https://en.wiktionary.org/wiki/%D5%A6%D5%A5%D5%B2%D5%B9) |
+| շաբաթ (`shabat`, ipa, soundEn, soundRu) | /ʃɑˈbɑtʰ/ | /ʃɑˈpʰɑtʰ/, shah-PAHT, ша-па́т | The written voiced letter is read as a breathy one in this word. | [Wiktionary: շաբաթ](https://en.wiktionary.org/wiki/%D5%B7%D5%A1%D5%A2%D5%A1%D5%A9) |
+| ուրբաթ (`urbat`, ipa, soundEn, soundRu) | /uɾˈbɑtʰ/ | /uɾˈpʰɑtʰ/, oor-PAHT, ур-па́т | The written voiced letter is read as a breathy one in this word. | [Wiktionary: ուրբաթ](https://en.wiktionary.org/wiki/%D5%B8%D6%82%D6%80%D5%A2%D5%A1%D5%A9) |
+| զուգարան (`zugaran`, ipa, soundEn, soundRu) | /zu.ɡɑˈɾɑn/ | /zu.kʰɑˈɾɑn/, zoo-kah-RAHN, зу-ка-ра́н | The written voiced letter is read as a breathy one in this word. | [Wiktionary: զուգարան](https://en.wiktionary.org/wiki/%D5%A6%D5%B8%D6%82%D5%A3%D5%A1%D6%80%D5%A1%D5%B6) |
+| Որտե՞ղ է զուգարանը։ (`vortegh-e-zugarane`, ipa, soundEn, soundRu) | zu.ɡɑˈɾɑ.nə | zu.kʰɑˈɾɑ.nə, zoo-kah-RAH-nuh, зу-ка-ра́-ны | The written voiced letter is read as a breathy one in this word. | [Wiktionary: զուգարան](https://en.wiktionary.org/wiki/%D5%A6%D5%B8%D6%82%D5%A3%D5%A1%D6%80%D5%A1%D5%B6) |
+| խնդրեմ (`khndrem`, ipa, soundEn, soundRu) | /χənˈdɾɛm/ | /χənˈtʰɾɛm/, khuhn-TREM, хын-трэ́м | The written voiced letter is read as a breathy one in this word. | [Wiktionary: խնդրեմ](https://en.wiktionary.org/wiki/%D5%AD%D5%B6%D5%A4%D6%80%D5%A5%D5%B4) |
+| Մեկ սուրճ, խնդրեմ։ (`mek-surch`, ipa, soundEn, soundRu) | χənˈdɾɛm | χənˈtʰɾɛm, khuhn-TREM, хын-трэ́м | The written voiced letter is read as a breathy one in this word. | [Wiktionary: խնդրեմ](https://en.wiktionary.org/wiki/%D5%AD%D5%B6%D5%A4%D6%80%D5%A5%D5%B4) |
+| Շտապ օգնություն կանչեք։ (`shtap-ognutyun`, ipa, soundEn, soundRu) | ɔɡ.nuˈtʰjun | ɔkʰ.nuˈtʰjun, ok-noo-TYOON, ок-ну-тю́н | The written voiced letter is read as a breathy one in this word. | [Wiktionary: օգնություն](https://en.wiktionary.org/wiki/%D6%85%D5%A3%D5%B6%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6) |
+| երրորդ (`yerrord`, ipa, soundEn, soundRu) | /jɛɾˈɾɔɾd/ | /jɛɾˈɾɔɾtʰ/, yer-RORT, ер-ро́рт | The final դ is read as breathy "t". | [Wiktionary: երրորդ](https://en.wiktionary.org/wiki/%D5%A5%D6%80%D6%80%D5%B8%D6%80%D5%A4) |
+| չորրորդ (`chorrord`, ipa, soundEn, soundRu) | /t͡ʃʰɔɾˈɾɔɾd/ | /t͡ʃʰɔɾˈɾɔɾtʰ/, chor-RORT, чор-ро́рт | The final դ is read as breathy "t". | [Wiktionary: չորրորդ](https://en.wiktionary.org/wiki/%D5%B9%D5%B8%D6%80%D6%80%D5%B8%D6%80%D5%A4) |
+| հինգերորդ (`hingerord`, ipa, soundEn, soundRu) | /hiŋ.ɡɛˈɾɔɾd/ | /ˈhiŋ.ɡɛ.ɾɔɾtʰ/, HEEN-geh-rort, һи́н-гэ-рорт | The stress falls before the ending -երորդ, and the final դ is read as breathy "t". | [Wiktionary: հինգերորդ](https://en.wiktionary.org/wiki/%D5%B0%D5%AB%D5%B6%D5%A3%D5%A5%D6%80%D5%B8%D6%80%D5%A4) |
+| վեցերորդ (`vetserord`, ipa, soundEn, soundRu) | /vɛ.t͡sʰɛˈɾɔɾd/ | /ˈvɛ.t͡sʰɛ.ɾɔɾtʰ/, VEH-tseh-rort, вэ́-цэ-рорт | The stress falls before the ending -երորդ, and the final դ is read as breathy "t". | [Wiktionary: վեցերորդ](https://en.wiktionary.org/wiki/%D5%BE%D5%A5%D6%81%D5%A5%D6%80%D5%B8%D6%80%D5%A4) |
+| յոթերորդ (`yoterord`, ipa, soundEn, soundRu) | /jɔ.tʰɛˈɾɔɾd/ | /ˈjɔ.tʰɛ.ɾɔɾtʰ/, YOH-teh-rort, йо́-тэ-рорт | The stress falls before the ending -երորդ, and the final դ is read as breathy "t". | [Wiktionary: յոթերորդ](https://en.wiktionary.org/wiki/%D5%B5%D5%B8%D5%A9%D5%A5%D6%80%D5%B8%D6%80%D5%A4) |
+| ութերորդ (`uterord`, ipa, soundEn, soundRu) | /u.tʰɛˈɾɔɾd/ | /ˈu.tʰɛ.ɾɔɾtʰ/, OO-teh-rort, у́-тэ-рорт | The stress falls before the ending -երորդ, and the final դ is read as breathy "t". | [Wiktionary: ութերորդ](https://en.wiktionary.org/wiki/%D5%B8%D6%82%D5%A9%D5%A5%D6%80%D5%B8%D6%80%D5%A4) |
+| իններորդ (`innerord`, ipa, soundEn, soundRu) | /in.nɛˈɾɔɾd/ | /ˈin.nɛ.ɾɔɾtʰ/, EEN-neh-rort, и́н-нэ-рорт | The stress falls before the ending -երորդ, and the final դ is read as breathy "t". | [Wiktionary: իններորդ](https://en.wiktionary.org/wiki/%D5%AB%D5%B6%D5%B6%D5%A5%D6%80%D5%B8%D6%80%D5%A4) |
+| տասներորդ (`tasnerord`, ipa, soundEn, soundRu) | /tɑs.nɛˈɾɔɾd/ | /ˈtɑs.nɛ.ɾɔɾtʰ/, TAHS-neh-rort, та́с-нэ-рорт | The stress falls before the ending -երորդ, and the final դ is read as breathy "t". | [Wiktionary: տասներորդ](https://en.wiktionary.org/wiki/%D5%BF%D5%A1%D5%BD%D5%B6%D5%A5%D6%80%D5%B8%D6%80%D5%A4) |
+| քսաներորդ (`qsanerord`, ipa, soundEn, soundRu) | /kʰə.sɑ.nɛˈɾɔɾd/ | /kʰəˈsɑ.nɛ.ɾɔɾtʰ/, kuh-SAH-neh-rort, кы-са́-нэ-рорт | The stress falls before the ending -երորդ, and the final դ is read as breathy "t". | [Wiktionary: քսաներորդ](https://en.wiktionary.org/wiki/%D6%84%D5%BD%D5%A1%D5%B6%D5%A5%D6%80%D5%B8%D6%80%D5%A4) |
+| հարյուրերորդ (`haryurerord`, ipa, soundEn, soundRu) | /hɑɾ.ju.ɾɛˈɾɔɾd/ | /hɑɾˈju.ɾɛ.ɾɔɾtʰ/, hahr-YOO-reh-rort, һар-ю́-рэ-рорт | The stress falls before the ending -երորդ, and the final դ is read as breathy "t". | [Wiktionary: հարյուրերորդ](https://en.wiktionary.org/wiki/%D5%B0%D5%A1%D6%80%D5%B5%D5%B8%D6%82%D6%80%D5%A5%D6%80%D5%B8%D6%80%D5%A4) |
+| տասնմեկ (`tasnmek`, ipa, soundEn, soundRu) | /tɑ.sənˈmɛk/ | /tɑs.nəˈmɛk/, tahs-nuh-MEK, тас-ны-мэ́к | The hidden "uh" comes after ն, not before it. | [Wiktionary: տասնմեկ](https://en.wiktionary.org/wiki/%D5%BF%D5%A1%D5%BD%D5%B6%D5%B4%D5%A5%D5%AF) |
+| տասնչորս (`tasnchors`, ipa, soundEn, soundRu) | /tɑ.sənˈt͡ʃʰɔɾs/ | /tɑs.nəˈt͡ʃʰɔɾs/, tahs-nuh-CHORS, тас-ны-чо́рс | The hidden "uh" comes after ն, not before it. | [Wiktionary: տասնչորս](https://en.wiktionary.org/wiki/%D5%BF%D5%A1%D5%BD%D5%B6%D5%B9%D5%B8%D6%80%D5%BD) |
+| տասնհինգ (`tasnhing`, ipa, soundEn, soundRu) | /tɑ.sənˈhiŋɡ/ | /tɑs.nəˈhiŋɡ/, tahs-nuh-HEENG, тас-ны-һи́нг | The hidden "uh" comes after ն, not before it. | [Wiktionary: տասնհինգ](https://en.wiktionary.org/wiki/%D5%BF%D5%A1%D5%BD%D5%B6%D5%B0%D5%AB%D5%B6%D5%A3) |
+| տասնյոթ (`tasnyot`, ipa, soundEn, soundRu) | /tɑ.sənˈjɔtʰ/ | /tɑs.nəˈjɔtʰ/, tahs-nuh-YOT, тас-ны-йо́т | The hidden "uh" comes after ն, not before it. | [Wiktionary: տասնյոթ](https://en.wiktionary.org/wiki/%D5%BF%D5%A1%D5%BD%D5%B6%D5%B5%D5%B8%D5%A9) |
+| տասն (`rule-teens`, rule, examples) | {{տասնմեկ\|та-сын-мэ́к\|11}} | {{տասնմեկ\|тас-ны-мэ́к\|11}} and the same for 15 | The hidden "uh" comes after ն, not before it. | [Wiktionary: տասնմեկ](https://en.wiktionary.org/wiki/%D5%BF%D5%A1%D5%BD%D5%B6%D5%B4%D5%A5%D5%AF) |
+| տասը (`tasy`, context) | {{տասնմեկ\|та-сын-мэ́к\|одиннадцать}} | {{տասնմեկ\|тас-ны-мэ́к\|одиннадцать}} | The hidden "uh" comes after ն, not before it. | [Wiktionary: տասնմեկ](https://en.wiktionary.org/wiki/%D5%BF%D5%A1%D5%BD%D5%B6%D5%B4%D5%A5%D5%AF) |
+| փետրվար (`petrvar`, ipa, soundEn, soundRu) | /pʰɛt.ɾəˈvɑɾ/ | /pʰɛ.təɾˈvɑɾ/, peh-tuhr-VAHR, пэ-тыр-ва́р | The hidden "uh" comes before ր, not after it. | [Wiktionary: փետրվար](https://en.wiktionary.org/wiki/%D6%83%D5%A5%D5%BF%D6%80%D5%BE%D5%A1%D6%80) |
+| իննսուն (`innsun`, ipa, soundEn, soundRu) | /innˈsun/ | /in.nəˈsun/, een-nuh-SOON, ин-ны-су́н | There is a hidden "uh" after the double ն. | [Wiktionary: իննսուն](https://en.wiktionary.org/wiki/%D5%AB%D5%B6%D5%B6%D5%BD%D5%B8%D6%82%D5%B6) |
+
+### Unsure, outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| Խնդրում եմ, ավելի դանդաղ խոսեք։ (`aveli-dandagh`, ipa, soundEn, soundRu, breakdown) | χənˈdɾum | χənˈtʰɾum, khuhn-TROOM, хын-тру́м | This is the same verb as խնդրեմ, where դ is read as breathy "t". The dictionary does not give this exact form. | [Wiktionary: խնդրեմ](https://en.wiktionary.org/wiki/%D5%AD%D5%B6%D5%A4%D6%80%D5%A5%D5%B4) |
+
+### Doubts on the cards that a source now settles
+
+- `letter-pe`: Standard Eastern Armenian has no throat-closing consonants like Georgian. Some speakers add it, but it is not required. The plain spelling is right. (Wikipedia: Eastern Armenian (quoting Dum-Tragut 2009); Journal of the IPA, Seyfarth et al.)
+- `letter-ken`: Standard Eastern Armenian has no throat-closing consonants like Georgian. Some speakers add it, but it is not required. The plain spelling is right. (Wikipedia: Eastern Armenian (quoting Dum-Tragut 2009); Journal of the IPA, Seyfarth et al.)
+- `letter-tyun`: Standard Eastern Armenian has no throat-closing consonants like Georgian. Some speakers add it, but it is not required. The plain spelling is right. (Wikipedia: Eastern Armenian (quoting Dum-Tragut 2009); Journal of the IPA, Seyfarth et al.)
+- `letter-tsa`: Standard Eastern Armenian has no throat-closing consonants like Georgian. Some speakers add it, but it is not required. The plain spelling is right. (Wikipedia: Eastern Armenian (quoting Dum-Tragut 2009); Journal of the IPA, Seyfarth et al.)
+- `letter-che`: Standard Eastern Armenian has no throat-closing consonants like Georgian. Some speakers add it, but it is not required. The plain spelling is right. (Wikipedia: Eastern Armenian (quoting Dum-Tragut 2009); Journal of the IPA, Seyfarth et al.)
+- `letter-yi`: The modern name is "hi" in both Eastern and Western. See the finding. (Wikipedia: Armenian alphabet; Wiktionary: հի)
+- `letter-vyun`: Both names are right. "Hyun" is the main one and "vyun" is an accepted second form. (Wiktionary: հյուն, վյուն; Wikipedia: Armenian alphabet)
+- `letter-et`: The name ըթ is read ətʰ, as the card says. (Wiktionary: ըթ)
+- `letter-u`: In the modern Armenian spelling ու is a separate letter, number 34, and և is number 37. In the old spelling they are not separate letters. (Wikipedia: Armenian alphabet)
+- `yerkrord`: There is no hidden sound: jerk-RORT. See the finding. (Wiktionary: երկրորդ)
+- `tasnerku`: The card is right: tas-ner-KU. In casual speech also tas-nuh-yer-KU. (Wiktionary: տասներկու)
+- `tasnvets`: The hidden sound comes after ն: tas-nuh-VETS. See the finding. (Wiktionary: տասնվեց)
+- `manr-chunem`: The card is right: MA-nuhr. (Wiktionary: մանր)
+- `vaghe-ktesnvenq`: The hidden sound before վ is right: the dictionary reads the verb as tes-nuh-VEL. (Wiktionary: տեսնվել)
+- `krkneq`: The dictionary reads the verb without a second hidden sound: kuhrk-NEL. See the unsure finding. (Wiktionary: կրկնել)
+- `aystegh-kangneq`: The dictionary reads the verb without a hidden sound: kang-NEL. See the unsure finding. (Wiktionary: կանգնել)
+- `vat-em-zgum`: Both readings exist. The starting "uh" is optional in Eastern Armenian and is often left out today. (Journal of the IPA, Seyfarth et al.; Wiktionary: զգալ)
+- `zgushatsum`: Both readings exist. The starting "uh" is optional in Eastern Armenian and is often left out today. (Journal of the IPA, Seyfarth et al.; Wiktionary: զգուշացում)
+- `tip-east-west`: The four Western readings in the examples are right. (Wiktionary: Պետրոս, Տիգրան, բարև, ջուր)
+- `tip-three-way`: The meanings and sounds of all four example words are right. (Wiktionary: կար, քար, ճար, չար)
+- `tip-lookalikes`: Checked against the app's fonts: four of the descriptions are wrong. See the findings. (Noto Sans Armenian and Noto Serif Armenian)
+- `petrvar`: The hidden sound comes before ր: pe-tuhr-VAR. (Wiktionary: փետրվար)
+- `innsun`: There is a hidden sound: in-nuh-SUN. (Wiktionary: իննսուն)
+
+### Could not verify
+
+- How natural the phrases sound was not checked with a native speaker, including the ones the cards already mark (hing-ropeits, aysqane, inchpes-hasnem-kentron).
+- Weekdays with -շաբթի: Wiktionary's simple transcription has "b", as the cards do, but its exact one has breathy "p". So "shahp-TEE" / "шап-ти́" would be closer. Not counted as a mistake.
+- Inflected forms such as ժամը, քանիսն or կտեսնվենք have no dictionary entry of their own. They were checked through their base word where possible.
+- The place of the hidden sound in the clock phrases with the article ն (քանիսն է, երեքն է) could not be checked.
+- The breakdown of 70 as "seven" + "-անասուն" was not found in any source.
+- In Western Armenian ռ and ր now usually sound the same. The cards do not mention it. Wikipedia says both are still taught, so it is not counted as a mistake.
+- After a vowel և is read "yev" (նաև = na-YEV), which the cards do not mention. No card in the app has such a word.
+- The recordings were not listened to.
