@@ -7,7 +7,7 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 - **CONFIRMED**: a source supports the finding, and it is named.
 - **UNSURE**: no source settles it. Ask a native speaker.
 
-> **Not finished yet.** Still to do: German, Dutch, Portuguese, Swedish, Norwegian Bokmål, Danish, Turkish, Armenian.
+> **Not finished yet.** Still to do: Dutch, Portuguese, Swedish, Norwegian Bokmål, Danish, Turkish, Armenian.
 
 ## Summary
 
@@ -17,7 +17,8 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 | French | 110 | 10 | 0 | Only part |
 | Spanish | 90 | 11 | 2 | Only part |
 | English | 90 | 2 | 2 | No |
-| **Total** | **400** | **31** | **5** | |
+| German | 85 | 1 | 0 | Only part |
+| **Total** | **485** | **32** | **5** | |
 
 A card with both kinds of finding is counted once, under confirmed.
 
@@ -239,3 +240,37 @@ Checked: 60 words, 30 phrases. 60 of 60 words had a dictionary entry, and the IP
 - The South African note that plain 'now' means 'soon' was not settled. The order of 'now now' (sooner) and 'just now' (later) is supported by Wikipedia.
 - The note that 'I'll bear it in mind' often means 'no' was not checked against a source.
 - Practical statements in the examples and notes (for example how often a horse is reshod) were not looked up.
+
+## German
+
+Checked: 40 words, 30 phrases, 15 reading. All 18 nouns in the sample match Wiktionary for gender, and all 10 plurals shown are right. Of 181 different word pronunciations compared by script, 171 matched Wiktionary directly, 8 differed only in notation or in an accepted stress variant, and 2 had no entry. A second script compared the pronunciation signs with the Russian reading in 379 places across the whole language and found no real mismatch.
+
+**Full check: only part.** The sample is very clean: 1 mistake in 85 cards, and it is an incomplete tip, not a wrong word. But 2 of the 8 Austrian and Swiss notes in the whole language are wrong and 1 more is doubtful, so those notes and the 11 unsampled number rules are worth a short check.
+
+### Confirmed mistakes
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| ei · ie (`ei-ie`, rule) | Читайте по второй букве | Читайте вторую букву по-английски (i = «ай», e = «ии») | The trick only works with the ENGLISH names of the letters: i is called “eye”, e is called “ee”. The card leaves that out. Read the Russian or German way, the second letter gives the opposite, wrong result: «и» for ei and «э» for ie. The sounds and the examples on the card are right. | [elon.io German grammar, Diphthongs (“Pronounce the digraph like the English name of its second letter”)](https://elon.io/grammar/german/pronunciation/diphthongs) |
+
+### Confirmed mistakes noticed outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| der Feber (`februar`, alsoSaid note) | В Австрии, в разговоре. | В Австрии, особенно в официальных текстах. | The note says the word is conversational. Duden labels it “Austrian, especially official language”, and German Wiktionary calls it formal. | [Duden, Feber (also German Wiktionary, Feber)](https://www.duden.de/rechtschreibung/Feber) |
+| das Billett (`fahrkarte`, alsoSaid ipa (also soundEn, soundRu)) | /das bɪl.ˈjɛt/ | /das ˈbi.lɛt/ (soundEn BI-let, soundRu би́-лэт) | The word is marked as Swiss, but this is the pronunciation used in Germany. Duden says the Swiss mostly say it with the stress on the first syllable and without a “y” sound. | [Duden, Billett (“schweizerisch meist: [ˈbilɛt]”)](https://www.duden.de/rechtschreibung/Billett) |
+
+### Unsure, outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| Servus (`hallo`, alsoSaid ipa (also soundEn, soundRu)) | /ˈzɛʁ.vʊs/ | possibly /ˈsɛɐ̯.vʊs/, with «с» at the start | The word is marked as Austrian. Wiktionary gives the “z” sound as the standard form, but says Austria and Bavaria usually start it with “s”. Both exist, so a native speaker should decide which one to teach. | [Wiktionary, servus](https://en.wiktionary.org/wiki/servus) |
+
+### Could not verify
+
+- Not looked up in a source, only judged by reading: practical and cultural remarks (tips of about 10 %, tap water in cafés, the red “A” on pharmacies, emergency numbers 110 and 112).
+- The note that “das Frühjahr” is a little more official than “der Frühling”: Duden lists the two as synonyms and gives no such label, but nothing contradicts the note either.
+- The note that “Kein Ding” is mostly said by young people was not checked against a source.
+- Whole phrases have no dictionary entry: their translations and sentence stress were judged by reading. Two of their words (komme, heiße) had no dictionary pronunciation to compare with.
+- The 11 number rule cards are a separate card type and were not part of the sample. The audio was not listened to.
+- Only one Austrian or Swiss note was in the sample (Jänner, correct).
