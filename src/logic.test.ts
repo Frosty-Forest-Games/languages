@@ -563,6 +563,15 @@ describe('Dutch numbers', () => {
     expect(buildNumber(22, parts).breakdown.map((b) => b.text)).toEqual(['twee', 'ën', 'twintig']);
   });
 
+  it('stresses the first part of 200 to 900 (TWEE-honderd)', () => {
+    for (let h = 200; h < 1000; h += 100) expect(buildNumber(h, parts).ipa).toMatch(/^\/ˈ[^ˈ]+ˌɦɔn\.dərt\/$/);
+    expect(buildNumber(200, parts).ipa).toBe('/ˈtʋeːˌɦɔn.dərt/');
+    expect(buildNumber(200, parts).soundRu).toBe('твээ́-хон-дэрт');
+    expect(buildNumber(101, parts).ipa).toBe('/ˈɦɔn.dərteːn/');
+    expect(buildNumber(1200, parts).ipa).toBe('/ˈdœy.zənt ˈtʋeːˌɦɔn.dərt/');
+    expect(buildNumber(2000, parts).ipa).toBe('/tʋeːˈdœy.zənt/');
+  });
+
   it('says prices in euros, with the sign first', () => {
     expect(buildPrice(2, 50, parts).text).toBe('twee euro vijftig');
     expect(buildPrice(1, 0, parts).text).toBe('één euro');

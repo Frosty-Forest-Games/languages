@@ -221,11 +221,62 @@
     "soundRu": "эн",
     "ru": "и (после e)"
   },
+  "beforeHundred": {
+    "2": {
+      "text": "twee",
+      "ipa": "ˈtʋeː",
+      "soundEn": "TWAY",
+      "soundRu": "твээ́",
+      "ru": "два"
+    },
+    "3": {
+      "text": "drie",
+      "ipa": "ˈdri",
+      "soundEn": "DREE",
+      "soundRu": "дри́",
+      "ru": "три"
+    },
+    "4": {
+      "text": "vier",
+      "ipa": "ˈvir",
+      "soundEn": "VEER",
+      "soundRu": "ви́р",
+      "ru": "четыре"
+    },
+    "5": {
+      "text": "vijf",
+      "ipa": "ˈvɛif",
+      "soundEn": "VEYF",
+      "soundRu": "вэ́йф",
+      "ru": "пять"
+    },
+    "6": {
+      "text": "zes",
+      "ipa": "ˈzɛs",
+      "soundEn": "ZES",
+      "soundRu": "зэ́с",
+      "ru": "шесть"
+    },
+    "8": {
+      "text": "acht",
+      "ipa": "ˈɑxt",
+      "soundEn": "AKHT",
+      "soundRu": "а́хт",
+      "ru": "восемь"
+    }
+  },
   "hundred": {
     "text": "honderd",
     "ipa": "ˈɦɔn.dərt",
     "soundEn": "HON-duhrt",
     "soundRu": "хо́н-дэрт",
+    "ru": "сто"
+  },
+  "hundredAfterUnit": {
+    "text": "honderd",
+    "ipa": "ˌɦɔn.dərt",
+    "soundEn": "hon-duhrt",
+    "soundRu": "хон-дэрт",
     "ru": "сто"
   },
   "thousand": {

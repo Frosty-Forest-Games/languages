@@ -281,8 +281,12 @@ export interface DutchParts {
   and: NumberPiece;
   /** ën: the same "en" after a unit ending in e (twee, drie). */
   andAfterE: NumberPiece;
-  /** honderd: 100 alone, 200 = tweehonderd. */
+  /** 2 to 6 and 8 before honderd, where they are stressed: TWEE-honderd (zeven and negen always carry their stress). */
+  beforeHundred: Record<string, NumberPiece>;
+  /** honderd: 100 alone and in 101 to 199. */
   hundred: NumberPiece;
+  /** honderd after 2 to 9, with the weaker stress: 200 = TWEE-honderd. */
+  hundredAfterUnit: NumberPiece;
   /** duizend: 1000 alone, 2000 = tweeduizend; a space after it. */
   thousand: NumberPiece;
   /** € 2,50 = twee euro vijftig; under one euro: vijftig cent. Euro and cent don't take a plural. */
@@ -616,7 +620,9 @@ function dutchBelow1000(n: number, p: DutchParts): Part[] {
   }
   const h = Math.floor(n / 100);
   const r = n % 100;
-  const head: Part[] = [...(h === 1 ? [] : dutchBelow1000(h, p)), { piece: p.hundred, label: h === 1 ? '100' : '× 100' }];
+  const head: Part[] = h === 1
+    ? [{ piece: p.hundred, label: '100' }]
+    : [{ piece: p.beforeHundred[h] ?? p.units[h], label: String(h) }, { piece: p.hundredAfterUnit, label: '× 100' }];
   return r ? [...head, ...dutchBelow1000(r, p)] : head;
 }
 

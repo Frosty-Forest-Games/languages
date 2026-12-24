@@ -39,6 +39,15 @@ the north) and some vocabulary and politeness (Flemish: "u" more often, "excusee
 
 Stress: CAPS in `soundEn`, ´ in `soundRu`. Usually on the first syllable of the stem.
 
+- **Hundreds (200 to 900) have the main stress on the first part:** TWEE-honderd, ACHT-honderd, never
+  on "honderd", which only has the weaker stress (ˌ in the IPA, no mark in the readings):
+  /ˈtʋeːˌɦɔn.dərt/, «твээ́-хон-дэрт», "TWAY-hon-duhrt", the same
+  inside a bigger number (driehonderdvierenvijftig, duizend tweehonderd).
+- **Tip for ie:** it is read by its **first** letter, i («и»). The German tip ("read the second letter")
+  does not work in Dutch.
+- **Final devoicing, in Flanders too:** at the end of a word a voiced consonant loses its voice, so a
+  final g is /x/ in 🇳🇱 and /x̟/ in 🇧🇪, never /ɣ/ or /ɣ̟/: gezellig /ɣ̟ə.ˈzɛ.ləx̟/.
+
 ---
 
 ## 2. 🗣 Reading section
@@ -51,7 +60,9 @@ Stress: CAPS in `soundEn`, ´ in `soundRu`. Usually on the first syllable of the
 5. **sch and -isch** (Schiphol, logisch)
 6. **w and v** (and v → f in normal speech)
 7. **Dropped -n at the end** (lopen → "lopuh")
-8. **Diminutives** -je / -tje / -pje / -etje and how they're read (huisje, bloemetje)
+8. **Diminutives** -je / -tje / -pje / -etje and how they're read (huisje, kommetje). -etje comes only
+   after a short vowel + l, m, n, r, ng (kom → kommetje), otherwise -m takes -pje (boom → boompje).
+   Don't use bloemetje as the example: it is a correct word, but an exception (the rule gives bloempje)
 9. **Stress**
 
 ---
@@ -141,7 +152,9 @@ Azure voices: nl-NL (default) and nl-BE for 🇧🇪. Follow the phased approach
   were heard correctly by speech-to-text (a lone "uit" in the male voice came back empty, but
   "de uitgang" was right). 🇧🇪: goeiendag, excuseer, smakelijk, gsm, frieten, "Hoeveel kost dat?",
   "Merci, tot ziens!" and goedemorgen were heard correctly in both voices.
-- **Numbers:** a new `"system": "dutch"` builder (master plan §11 "Dutch numbers"). Prices are shown
+- **Numbers:** a new `"system": "dutch"` builder (master plan §11 "Dutch numbers"). `beforeHundred`
+  holds the stressed forms of 2 to 6 and 8 used in the hundreds (7 and 9 always carry their stress),
+  `hundredAfterUnit` the weaker "honderd" after them. Prices are shown
   as "€ 2,50". Years before 2000 are a rule card (negentienhonderd…); Number practice says them as
   plain numbers, like German.
 - **Time:** rule cards for half drie, kwart over / voor, the tricky "vijf voor half drie" (2:25) and

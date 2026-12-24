@@ -655,7 +655,8 @@ data/<lang>/diagrams/<deck>.svg  English: a line drawing that cards can highligh
 - **Dutch numbers** (decided in Phase 18): `"system": "dutch"`: units before tens with "en"
   (eenentwintig), written "ën" after twee and drie (tweeëntwintig); one word below a thousand and a
   space after "duizend" (tweeduizend vijfentwintig); 1 alone is "één", inside a number "een"; prices
-  "twee euro vijftig", "vijftig cent", shown as "€ 2,50" (`signBefore`).
+  "twee euro vijftig", "vijftig cent", shown as "€ 2,50" (`signBefore`). `beforeHundred`: 2 to 6 and 8
+  with their stress, and `hundredAfterUnit`: the weaker "honderd" after them, for 200 to 900 (TWEE-honderd).
 - **Diagrams** (decided in Phase 10): each part a card can show has `data-part="…"` in the SVG
   (classes: `zone` = a highlight area with no outline, `line` = an outline only, `dot`, `dashed` = a
   hidden part such as the tang). A card's `"diagram": { "deck": "knife", "highlight": "tang" }` shows

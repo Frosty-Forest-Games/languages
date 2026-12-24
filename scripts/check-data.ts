@@ -426,7 +426,9 @@ for (const lang of readdirSync(ROOT).filter((d) => !d.startsWith('_') && statSyn
       pieces = [
         ...units,
         ...[20, 30, 40, 50, 60, 70, 80, 90].map((t): [string, NumberPiece | undefined] => [String(t), p.tens[t]]),
-        ['een', p.one], ['en', p.and], ['ën', p.andAfterE], ['100', p.hundred], ['1000', p.thousand], ['money major', p.money.major], ['money minor', p.money.minor],
+        ['een', p.one], ['en', p.and], ['ën', p.andAfterE],
+        ...[2, 3, 4, 5, 6, 8].map((d): [string, NumberPiece | undefined] => [`${d} before honderd`, p.beforeHundred?.[d]]),
+        ['100', p.hundred], ['× 100', p.hundredAfterUnit], ['1000', p.thousand], ['money major', p.money.major], ['money minor', p.money.minor],
       ];
     } else if (parts.system === 'turkish') {
       const p = parts;
