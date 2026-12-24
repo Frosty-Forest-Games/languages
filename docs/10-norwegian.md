@@ -35,9 +35,17 @@ form and the plural (for example "en bil, bilen, biler"). `context` is in Russia
 | sj, skj, sk + i / y, rs (East) | ʃ / ʂ | sh | ш |
 | rt / rd / rn / rl | ʈ ɖ ɳ ɭ | t / d / n / l, tongue curled back | т / д / н / л (ретрофлексные) |
 | g + i / y; gj, hj, lj at the start | j | y | й |
-| silent letters: final -d (god, med), hv- (hva → "va"), -g in -ig (viktig → "VIK-tee") | | silent | не читается |
+| silent letters: often final -d (god, med; not always, see below), hv- (hva → "va"), -g in -ig (viktig → "VIK-tee") | | silent | не читается |
 
 Pitch accent: mark accent 2 with ♪, as in Swedish (bønder "farmers" vs bønner "beans").
+
+**Exceptions to remember** (sources: the Norwegian part of `language-check-report.md`):
+- **Short vowels before one consonant:** øl /œl/ «ёл», smør /smœr/ «смёр», når /nɔr/ «нор», hvor /ʋʊr/ «вур»,
+  hvordan /ˈʋʊ.ɖɑn/ «ву́-дан», hvorfor /ˈʋʊr.fɔr/ «ву́р-фор». For a long ø use sjø or kjøre.
+- **kort** ("card" and "short") has an "o": /kɔʈ/ «кот». **fortsatt** too, and its s after rt is "sh": /ˈfɔʈ.ʂɑt/ «фо́т-шат».
+- **e before r** is often an open æ (er, her), but not always: mer, ser, flere and dere have a closed long e.
+- **Final d** is often silent, but it is heard in tilbud, nød and måned (/ˈmoː.nəd/ «моо́-нэд»: a "d", never a "t").
+- **k before øy stays hard** (køye, "bunk bed"). sk before øy is "sh" (skøyte, "skate").
 
 ---
 
@@ -47,10 +55,10 @@ Pitch accent: mark accent 2 with ♪, as in Swedish (bønder "farmers" vs bønne
 3. **The kj-sound** (kjøre, kino, kylling)
 4. **The sj-sound family** (sjø, skje, ski, norsk)
 5. **The retroflexes** (kort, bord, barn, Karl), and rs = sh (norsk, Lars, "har sett")
-6. **Silent letters:** d (god, med, land), hv-, g in -ig / -lig, h before j / v
+6. **Silent letters:** d (often: god, med, land; heard in tilbud, nød, måned), hv-, g in -ig / -lig, h before j / v
 7. **Long vs short vowels** (double consonants after a vowel → short)
 8. **Pitch accent:** the Norwegian "sing-song"
-9. **Common irregular words:** jeg ("yai"), meg / deg / seg ("mai / dai / sai"), det ("de"), og ("o"), de / dem ("dom")
+9. **Common irregular words:** jeg ("yai"), meg / deg / seg ("mai / dai / sai", in Russian «мэй / дэй / сэй», not «май»), det ("de"), og ("o"), de / dem ("dom")
 10. **Bokmål vs Nynorsk on signs:** a few common pairs (ikkje / ikke, eg / jeg, kva / hva)
 
 ---
@@ -85,6 +93,7 @@ Pitch accent: mark accent 2 with ♪, as in Swedish (bønder "farmers" vs bønne
 - sju / syv (both used for 7); prices in kroner (kr)
 
 ### Time: notes
+- "today" is written only as two words: **i dag** (not "idag")
 - **"halv tre" = 2:30**; kvart over / kvart på
 
 ### Grammar notes
