@@ -45,10 +45,9 @@
     "text": "farvel",
     "en": "Goodbye",
     "ru": "До свидания",
-    "ipa": "/fɑˈvɛlˀ/",
-    "soundEn": "fa-VELˀ",
-    "soundRu": "фа-вэ́лˀ",
-    "stod": true,
+    "ipa": "/fɑˈvɛl/",
+    "soundEn": "fa-VEL",
+    "soundRu": "фа-вэ́л",
     "context": "Чуть официальнее, чем {{hej hej|хай хай|пока}}. {{r|—}} после гласной почти не слышно.",
     "categories": [
       "politeness"
@@ -202,9 +201,10 @@
     "text": "selv tak",
     "en": "You're welcome (reply to thanks)",
     "ru": "Не за что",
-    "ipa": "/ˈsɛl ˈtɑk/",
-    "soundEn": "sel tak",
-    "soundRu": "сэл так",
+    "ipa": "/ˈsɛlˀ ˈtɑk/",
+    "soundEn": "selˀ tak",
+    "soundRu": "сэлˀ так",
+    "stod": true,
     "context": "Дословно «сам спасибо». Ответ на {{tak|так|спасибо}}. Ещё говорят {{det var så lidt|дэ ва со лэт|не за что}}.",
     "categories": [
       "politeness"
@@ -241,9 +241,10 @@
     "text": "nej",
     "en": "No",
     "ru": "Нет",
-    "ipa": "/nɑj/",
-    "soundEn": "nai",
-    "soundRu": "най",
+    "ipa": "/nɑjˀ/",
+    "soundEn": "naiˀ",
+    "soundRu": "найˀ",
+    "stod": true,
     "categories": [
       "politeness"
     ],
@@ -341,10 +342,11 @@
     "text": "værsgo",
     "en": "Here you are / Help yourself",
     "ru": "Пожалуйста (вот, берите)",
-    "ipa": "/ˈvɛɐ̯s.ɡo/",
-    "soundEn": "VEAS-go",
-    "soundRu": "вэ́ас-го",
-    "context": "Говорят, когда что-то дают или приглашают к столу. Ответ на {{tak|так|спасибо}} — нет, для этого {{selv tak|сэл так|не за что}}.",
+    "ipa": "/ˈvɛɐ̯sˈɡoˀ/",
+    "soundEn": "VEAS-GOˀ",
+    "soundRu": "вэ́ас-го́ˀ",
+    "stod": true,
+    "context": "Говорят, когда что-то дают или приглашают к столу. Ответ на {{tak|так|спасибо}} — нет, для этого {{selv tak|сэлˀ так|не за что}}.",
     "categories": [
       "politeness"
     ],
@@ -381,9 +383,9 @@
     "text": "tak for sidst",
     "en": "Thanks for last time",
     "ru": "Спасибо за прошлую встречу",
-    "ipa": "/ˈtɑk fʌ ˈsest/",
-    "soundEn": "tak fo sest",
-    "soundRu": "так фо сэст",
+    "ipa": "/ˈtɑk fʌ ˈsist/",
+    "soundEn": "tak fo sist",
+    "soundRu": "так фо сист",
     "context": "Говорят при новой встрече с тем, у кого были в гостях или с кем провели время.",
     "categories": [
       "politeness"

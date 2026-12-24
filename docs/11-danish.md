@@ -34,7 +34,23 @@ Variant: standard Copenhagen Danish (rigsdansk).
 | **stød** | ˀ | a brief "catch" in the throat, like the stop in "uh-oh" | гортанная «запинка» (как пауза в англ. «uh-oh») |
 
 **Stød** is a creaky throat catch that changes meaning: hun (she) vs hund (dog, with stød),
-mand (man, with stød) vs man (one / you). Write it with ˀ: `hunˀ`, «хунˀ».
+mand (man, with stød) vs man (one / you). Write it with ˀ: hund = `hunˀ`, «хунˀ» (hun has none: `hun`, «хун»).
+
+**Where stød can stand:** on a long vowel, on l, m, n, ng, on the soft d, and on the "y / w / a" sounds
+that g, v and r turn into (engelsk «э́нгˀ-элск», rød «рёðˀ», bog «боуˀ», bord «боаˀ»). A short word can have
+it on its final vowel (to «тоˀ»). **It can't be guessed from the spelling: look up every word and every
+form** (udtaleordbog.dk, Wiktionary), because it comes and goes inside one word:
+- **Verbs in -er often have it** where the infinitive or the noun has none: kommer «ко́мˀ-а», taler
+  «тээ́ˀ-ла» (tale «тээ́-лэ»; the noun taler, "speaker", has none), hedder «хэ́ðˀ-а», læser «лээ́ˀ-са». But not
+  all: koster and siger have none.
+- **Some nouns get it only in the definite form:** tilbud → tilbuddet «тэ́л-буðˀ-эð», stoppested →
+  stoppestedet «сто́-пэ-стэðˀ-эð», menu → menuen «мэ-нюю́ˀ-эн». If the basic form has it, check that the
+  definite form keeps it (spor → sporet «споо́ˀ-аð»).
+- **syvende, niende, tiende keep the stød of their number**, but femte has none (fem «фэмˀ»).
+- **No stød:** han, hun, far, mor, farvel, and the noun "stød" itself. **With stød:** nej, maj, juni, juli,
+  fredag, selv, over, værsgo (stressed, on the last syllable).
+- A word can lose its stød when it is unstressed in a sentence (har «ха», but jeg har «я хааˀ»). If the
+  reading shows the word stressed, write the stød.
 
 ---
 
@@ -121,8 +137,9 @@ hund, man / mand, meget, København, halvfjerds. Human recordings are most valua
   first asked for «д», then decided to keep ð (Dec 2026): the special signs stay, and every card that
   uses one shows a key that explains it (plan §17), e.g. ð "very soft д, almost л". Russian has no letter for it; the Reading card
   explains the sound too. The r after a vowel and the ending -er are
-  a light «а» ("моаˀ", "вэ́-на"). The letter a is «э» in most words (mad «мэð», kat «кэт») and «а»
-  next to r and before k / ng (tak, far), as the Reading card explains.
+  a light «а» ("моа", "вэ́-на"). The letter a is «э» in most words (mad «мэð», kat «кэт»,
+  kasse «кэ́-сэ», station «стэ-шоо́ˀн», april «э-прии́ˀл») and «а» next to r and before k / f / ng (tak, far,
+  kaffe «ка́-фэ»), as the Reading card explains. There are exceptions (gammel, godnat), so look each word up.
 - **English readings:** ej / aj are "ai" (hej "hai", jeg "yai"), not "ay".
 - **j + æ is «е» in Russian readings** (ja «е», januar «е́-ну-ааˀ»), the same as j + э elsewhere
   (hjælp «елп»): the Danish æ sounds close to э. (It was «я» at first, copied from the Norwegian
@@ -133,6 +150,8 @@ hund, man / mand, meget, København, halvfjerds. Human recordings are most valua
   sig, sige / sagde, have, København, tog, også), each with a short sentence.
 - **Stød pairs are spoken inside short sentences** (Hun er her. / Hun har en hund. etc.): in the
   voice test, single words were often misheard, sentences never.
+- **Open å in IPA:** the "oo" in otte and noget is ɔː (`ˈɔː.tə`, `ˈnɔː.əð`), not the closed oː of krone. The
+  Russian and English readings are the same for both.
 - **Numbers:** units first with og, one word under 100 (enogtyve, treoghalvfjerds). The stress mark
   in these numbers is on the tens part, the same in every card and in Number practice; a doubt asks
   a native speaker to check it. Hundreds and thousands are separate words with og before the last

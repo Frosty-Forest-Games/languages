@@ -13,7 +13,7 @@
     ],
     "audio": "audio/da/words/forste.mp3",
     "verified": false,
-    "context": "В датах пишут цифру с точкой и {{den|дэн|артикль}} перед ней: {{den 1. maj|дэн фё́а-стэ май|первое мая}}."
+    "context": "В датах пишут цифру с точкой и {{den|дэн|артикль}} перед ней: {{den 1. maj|дэн фё́а-стэ майˀ|первое мая}}."
   },
   {
     "id": "anden",
@@ -52,15 +52,15 @@
     "text": "fjerde",
     "en": "4th",
     "ru": "Четвёртый",
-    "ipa": "/ˈfjɑː.ɐ/",
-    "soundEn": "FYAA-a",
-    "soundRu": "фьяа́-а",
+    "ipa": "/ˈfjɛː.ɐ/",
+    "soundEn": "FYEH-a",
+    "soundRu": "фьее́-а",
     "categories": [
       "numbers-ordinals"
     ],
     "audio": "audio/da/words/fjerde.mp3",
     "verified": false,
-    "context": "{{d|—}} не читается: «фья́а-а»."
+    "context": "{{d|—}} не читается: «фьее́-а»."
   },
   {
     "id": "femte",
@@ -98,9 +98,10 @@
     "text": "syvende",
     "en": "7th",
     "ru": "Седьмой",
-    "ipa": "/ˈsyː.və.nə/",
-    "soundEn": "SÜÜ-ve-ne",
-    "soundRu": "сюю́-вэ-нэ",
+    "ipa": "/ˈsyːˀ.və.nə/",
+    "soundEn": "SÜÜˀ-ve-ne",
+    "soundRu": "сюю́ˀ-вэ-нэ",
+    "stod": true,
     "categories": [
       "numbers-ordinals"
     ],
@@ -128,9 +129,10 @@
     "text": "niende",
     "en": "9th",
     "ru": "Девятый",
-    "ipa": "/ˈniː.ə.nə/",
-    "soundEn": "NEE-e-ne",
-    "soundRu": "нии́-э-нэ",
+    "ipa": "/ˈniːˀ.ə.nə/",
+    "soundEn": "NEEˀ-e-ne",
+    "soundRu": "нии́ˀ-э-нэ",
+    "stod": true,
     "categories": [
       "numbers-ordinals"
     ],
@@ -143,9 +145,10 @@
     "text": "tiende",
     "en": "10th",
     "ru": "Десятый",
-    "ipa": "/ˈtiː.ə.nə/",
-    "soundEn": "TEE-e-ne",
-    "soundRu": "тии́-э-нэ",
+    "ipa": "/ˈtiːˀ.ə.nə/",
+    "soundEn": "TEEˀ-e-ne",
+    "soundRu": "тии́ˀ-э-нэ",
+    "stod": true,
     "categories": [
       "numbers-ordinals"
     ],
