@@ -17,7 +17,7 @@ nouns** (m / f / n). `context` is in Russian. Russian sound-alikes work especial
 | ę | ɛ̃ | nasal "en" | эн (носовое) |
 | c | t͡s | ts | ц |
 | ć / ci | t͡ɕ | soft ch | ч; at the end of a word чь |
-| cz | t͡ʂ | ch (hard) | ч (твёрдое) |
+| cz | t͡ʂ | ch (hard) | ч (твёрдое); cz + e = чэ (czekolada чэ-ко-ла́-да), because че is the soft cie |
 | ch / h | x | kh | х |
 | dz | d͡z | dz | дз |
 | dź / dzi | d͡ʑ | soft j | дж |
@@ -42,7 +42,9 @@ nouns** (m / f / n). `context` is in Russian. Russian sound-alikes work especial
 | ź / zi | ʑ | soft zh | зь (zima зи́-ма) |
 
 **Stress** is almost always on the **second-to-last syllable**. Mark it with CAPS in `soundEn` and
-with ´ in `soundRu`; words of one syllable get no mark. IPA marks it with ˈ.
+with ´ in `soundRu`; words of one syllable get no mark. IPA marks it with ˈ. This also holds for the examples
+on reading cards and for every {{…}} reading in a note. Abbreviations read letter by letter are stressed on
+the **last** letter: WC ву-цэ́, ON о-э́н, PLN пэ-эль-э́н, PKP пэ-ка-пэ́.
 
 **Decided in Phase 7** (keep these the same in every card):
 - **Nasal vowels** in `soundRu`: ą = он, ę = эн, also at the end of a word for ą (kartą ка́р-тон);
@@ -51,6 +53,12 @@ with ´ in `soundRu`; words of one syllable get no mark. IPA marks it with ˈ.
 - **Soft i after a consonant** before a vowel is written ь: wiem вьем, pięć пьенчь, piątek пьо́н-тэк.
   But ki, gi, li stay ки, ги, ли (kiedy ке́-ды, angielsku ан-гье́л-ску).
 - **Final devoicing:** d → т, b → п, w → ф, ż / rz → ш at the end of a word (listopad лис-то́-пат).
+- **Small prepositions are not devoiced like that** (corrected Dec 2026): w, z, bez, przez, nad, pod, od, przed
+  are read as one word with the next one. Before a vowel, a voiced consonant or m, n, l, r, j, ł they stay
+  voiced: od razu од ра́-зу (/ɔd ˈrazu/, ohd RAH-zoo), przed jedzeniem пшэд е-дзэ́-ньем, bez mięsa бэз мье́н-са,
+  nad morzem над мо́-жэм. Before a voiceless consonant they are voiceless: bez cukru бэс цу́-кру, od której
+  от кту́-рэй, przed piątą пшэт пьо́н-тон. Alone (its own card, or alone in a breakdown),
+  bez, od, przed, nad and przez are voiceless: бэс, от, пшэт. ipa, soundEn, soundRu and the breakdown must agree.
 - **Numbers:** pięćdziesiąt пьень-дже́-сьонт and sześćdziesiąt шэзь-дже́-сьонт (the ć merges);
   piętnaście / dziewiętnaście without the nasal (пьет-на́сь-че); czterysta, siedemset, osiemset,
   dziewięćset stressed on the first syllable (the norm; colloquially often the second-to-last).
@@ -85,7 +93,8 @@ makes the consonant soft, and before another vowel it isn't read as a separate s
 
 ### 4. Reading rules
 - **w = v**, **ł = w**: the classic traps
-- **Final devoicing:** chleb → [xlɛp], róg → [ruk], paw → [paf]
+- **Final devoicing:** chleb → [xlɛp], róg → [ruk], paw → [paf] (but not in small prepositions before a
+  voiced sound: od razu → [ɔd ˈrazu], see §1)
 - **Voicing assimilation:** wtorek → [ftɔrɛk], "w" before voiceless consonants
 - **rz after a voiceless consonant sounds like sz:** przepraszam → [pʂɛ…], trzy → [tʂɨ], krzesło
 - **Nasal vowels change:** ę at the end of a word ≈ e (idę → [idɛ]); before b/p, ą → om and

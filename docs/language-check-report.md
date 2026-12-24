@@ -29,6 +29,10 @@ A card with both kinds of finding is counted once, under confirmed.
 
 ## Polish
 
+> **Fixed on 24 December 2026:** all 8 confirmed mistakes, the 3 found outside the sample, and both repeated mistakes on every card that has them: 23 cards. The small prepositions od, przed, bez and nad now stay voiced before a voiced sound (11 cards), and the missing stress marks are added (5 cards). The rules behind them are corrected in docs/02-polish.md. No sound file had to be made again.
+> **Still open:** the spelling "лэ" or "ле" for Polish "le" (17 cards, UNSURE) waits for a native speaker. The two stresses of "chciałabym" are left as they were.
+> The text below shows the cards as they were before the fixes.
+
 Checked: 40 words, 20 verbs, 30 phrases, 20 reading. All 360 verb forms in the 20 tables match Wiktionary. Of the 123 words and reading examples compared, 112 had a dictionary pronunciation and 110 agreed; the other two were the stress of "chciałabym" and a difference in notation only. A script also compared 3164 IPA readings in the whole language with the spelling rules, and the stress in all three readings.
 
 **Full check: only part.** Meanings, genders, verb forms and IPA are very reliable, and a script has already compared the readings of the whole language with the spelling rules. Fix the listed cards and the repeated preposition mistake; beyond that, only the free-text notes would be worth reading in full.
@@ -37,36 +41,36 @@ Checked: 40 words, 20 verbs, 30 phrases, 20 reading. All 360 verb forms in the 2
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
-| Przed jedzeniem czy po jedzeniu? (`przed-jedzeniem-czy-po-jedzeniu`, soundRu (also ipa, soundEn and breakdown)) | пшэт е-дзэ́-ньем | пшэд е-дзэ́-ньем (IPA /pʂɛd jɛˈd͡zɛɲɛm/, soundEn "pshed yeh-DZEH-nyem") | The small prepositions w, z, bez, przez, nad, pod, od, przed keep their voiced last sound before a vowel, a voiced consonant, or m, n, l, r, j, ł. So it is "pshed", not "pshet". | [Wikipedia, Polish phonology ("always voiced before sonorants"); Wiktionary gives the same for "przed laty": /pʂɛd‿ˈla.tɨ/](https://en.wikipedia.org/wiki/Polish_phonology) |
-| Nie ma gazu (`nie-ma-gazu`, context (reading of 992)) | дже́-вьен-чьсэт дже-вьен-дждже́-сьонт два | дже́-вьенчь-сэт дже-вьень-дже́-сьонт два | The reading is garbled: "чьсэт" and "дждже" cannot be read out. The number cards 900 and 90 already have the correct spelling. | The app's own spelling rules, docs/02-polish.md section 1 |
-| biegam (`v-run`, ru) | Я бегаю, бегу | Я бегаю | "Biegam" is only "бегаю" (regularly, or around). "Бегу" is "biegnę", from the other verb "biec". The card's own note says this too. | [Wiktionary, biegać (the "indeterminate" verb; its partner for one direction is biec)](https://en.wiktionary.org/wiki/biegać) |
-| gotuję (`v-cook`, context) | Значит именно «варить» | Значит и «готовить (еду)», и «варить, кипятить» | The first meaning of "gotować" is to cook food in general; boiling is the second. The note also contradicts the card's own translation "готовлю, варю". | [Wiktionary, gotować](https://en.wiktionary.org/wiki/gotować) |
-| czekolada (`cz`, examples[1].soundRu) | че-ко-ла́-да | чэ-ко-ла́-да | In this app "че" stands for the soft Polish "cie", and hard "cz" + e is written "чэ". The mistake is on the very card that teaches the hard sound. | The app's own spelling rules, docs/02-polish.md section 1 |
-| pieniądze (`dz`, examples[2].soundRu) | пье-нён-дзэ | пье-нё́н-дзэ | The stress mark is missing. The app marks the stress in every word of two or more syllables, and marks this same word correctly in the phrase "Chcę wypłacić pieniądze". | The app's own spelling rules, docs/02-polish.md section 1 |
-| w trzcinie (`tw-chrzaszcz`, examples[3].ipa and examples[4].ipa) | ftʂt͡ɕiɲɛ | ˈftʂt͡ɕiɲɛ | The stress sign is missing in the IPA, both in the single word and in the full tongue twister. The Russian reading has it. | [Wiktionary, trzcinie: /ˈtʂt͡ɕi.ɲɛ/](https://en.wiktionary.org/wiki/trzcinie) |
-| Jak rozpętałem drugą wojnę światową (`tw-brzeczyszczykiewicz`, doubt) | вой-нэ | во́й-нэ | The stress mark is missing in the film title in the note. | The app's own spelling rules, docs/02-polish.md section 1 |
+| Przed jedzeniem czy po jedzeniu? (`przed-jedzeniem-czy-po-jedzeniu`, soundRu (also ipa, soundEn and breakdown)) ✅ | пшэт е-дзэ́-ньем | пшэд е-дзэ́-ньем (IPA /pʂɛd jɛˈd͡zɛɲɛm/, soundEn "pshed yeh-DZEH-nyem") | The small prepositions w, z, bez, przez, nad, pod, od, przed keep their voiced last sound before a vowel, a voiced consonant, or m, n, l, r, j, ł. So it is "pshed", not "pshet". | [Wikipedia, Polish phonology ("always voiced before sonorants"); Wiktionary gives the same for "przed laty": /pʂɛd‿ˈla.tɨ/](https://en.wikipedia.org/wiki/Polish_phonology) |
+| Nie ma gazu (`nie-ma-gazu`, context (reading of 992)) ✅ | дже́-вьен-чьсэт дже-вьен-дждже́-сьонт два | дже́-вьенчь-сэт дже-вьень-дже́-сьонт два | The reading is garbled: "чьсэт" and "дждже" cannot be read out. The number cards 900 and 90 already have the correct spelling. | The app's own spelling rules, docs/02-polish.md section 1 |
+| biegam (`v-run`, ru) ✅ | Я бегаю, бегу | Я бегаю | "Biegam" is only "бегаю" (regularly, or around). "Бегу" is "biegnę", from the other verb "biec". The card's own note says this too. | [Wiktionary, biegać (the "indeterminate" verb; its partner for one direction is biec)](https://en.wiktionary.org/wiki/biegać) |
+| gotuję (`v-cook`, context) ✅ | Значит именно «варить» | Значит и «готовить (еду)», и «варить, кипятить» | The first meaning of "gotować" is to cook food in general; boiling is the second. The note also contradicts the card's own translation "готовлю, варю". | [Wiktionary, gotować](https://en.wiktionary.org/wiki/gotować) |
+| czekolada (`cz`, examples[1].soundRu) ✅ | че-ко-ла́-да | чэ-ко-ла́-да | In this app "че" stands for the soft Polish "cie", and hard "cz" + e is written "чэ". The mistake is on the very card that teaches the hard sound. | The app's own spelling rules, docs/02-polish.md section 1 |
+| pieniądze (`dz`, examples[2].soundRu) ✅ | пье-нён-дзэ | пье-нё́н-дзэ | The stress mark is missing. The app marks the stress in every word of two or more syllables, and marks this same word correctly in the phrase "Chcę wypłacić pieniądze". | The app's own spelling rules, docs/02-polish.md section 1 |
+| w trzcinie (`tw-chrzaszcz`, examples[3].ipa and examples[4].ipa) ✅ | ftʂt͡ɕiɲɛ | ˈftʂt͡ɕiɲɛ | The stress sign is missing in the IPA, both in the single word and in the full tongue twister. The Russian reading has it. | [Wiktionary, trzcinie: /ˈtʂt͡ɕi.ɲɛ/](https://en.wiktionary.org/wiki/trzcinie) |
+| Jak rozpętałem drugą wojnę światową (`tw-brzeczyszczykiewicz`, doubt) ✅ | вой-нэ | во́й-нэ | The stress mark is missing in the film title in the note. | The app's own spelling rules, docs/02-polish.md section 1 |
 
 ### Unsure: ask a native speaker
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
-| źle (`z-acute`, examples[0].soundRu) | зьлэ | зьле | Most cards write Polish "le" as "ле", but some write "лэ". The app's rules call Polish l "light, closer to ль", which suggests "ле". A native speaker should choose one spelling. | The app's own spelling rules, docs/02-polish.md section 1 |
+| źle (`z-acute`, examples[0].soundRu) ⏸ | зьлэ | зьле | Most cards write Polish "le" as "ле", but some write "лэ". The app's rules call Polish l "light, closer to ль", which suggests "ле". A native speaker should choose one spelling. | The app's own spelling rules, docs/02-polish.md section 1 |
 
 ### Repeated mistakes (script count over the whole language)
 
 | Problem | Cards | Which |
 |---|---|---|
-| The prepositions od, przed, bez, nad are read with a voiceless ending (от, пшэт, бэс, нат) before a voiced sound. They should be од, пшэд, бэз, над. Only the card "bez glutenu" has it right. Some hits are in the notes, others in the main reading. | 11 of all 1438 cards; 12 of them have such a preposition written as a separate word before a voiced sound | `przed-jedzeniem-czy-po-jedzeniu`, `jestesmy-otwarci-od-dziewiatej-do-osiemnastej`, `bez-miesa-prosze`, `mieszkam-tu-od-roku`, `od-razu`, `czy-jest-cos-przeciwbolowego`, `przed`, `recepta`, `bez`, `bez-cukru`, `morze` |
-| No stress mark in the Russian reading of a word or abbreviation with two or more syllables (pieniądze, wojnę, and the abbreviations ON, PLN, WC). | 5 of all 1438 cards (main readings, examples and notes) | `dz`, `tw-brzeczyszczykiewicz`, `benzyna`, `zloty`, `toaleta` |
-| UNSURE: Polish "le" is written "лэ" instead of the usual "ле". The word "ile" has both spellings on different cards. | 17 of all 1438 cards; about 140 cards write "ле" | `ile-to-kosztuje`, `zle-sie-czuje`, `ile-to-trwa`, `ile-kosztuje-bilet`, `poprosze-dwa-bilety`, `ile-masz-lat`, `z-acute`, `fioletowy`, `z-powrotem`, `ziemniaki`, `maslo`, `olej`, `kotlet-schabowy`, `ile`, `to`, `ale`, `bilet` |
+| The prepositions od, przed, bez, nad are read with a voiceless ending (от, пшэт, бэс, нат) before a voiced sound. They should be од, пшэд, бэз, над. Only the card "bez glutenu" has it right. Some hits are in the notes, others in the main reading. ✅ | 11 of all 1438 cards; 12 of them have such a preposition written as a separate word before a voiced sound | `przed-jedzeniem-czy-po-jedzeniu`, `jestesmy-otwarci-od-dziewiatej-do-osiemnastej`, `bez-miesa-prosze`, `mieszkam-tu-od-roku`, `od-razu`, `czy-jest-cos-przeciwbolowego`, `przed`, `recepta`, `bez`, `bez-cukru`, `morze` |
+| No stress mark in the Russian reading of a word or abbreviation with two or more syllables (pieniądze, wojnę, and the abbreviations ON, PLN, WC). ✅ | 5 of all 1438 cards (main readings, examples and notes) | `dz`, `tw-brzeczyszczykiewicz`, `benzyna`, `zloty`, `toaleta` |
+| UNSURE: Polish "le" is written "лэ" instead of the usual "ле". The word "ile" has both spellings on different cards. ⏸ | 17 of all 1438 cards; about 140 cards write "ле" | `ile-to-kosztuje`, `zle-sie-czuje`, `ile-to-trwa`, `ile-kosztuje-bilet`, `poprosze-dwa-bilety`, `ile-masz-lat`, `z-acute`, `fioletowy`, `z-powrotem`, `ziemniaki`, `maslo`, `olej`, `kotlet-schabowy`, `ile`, `to`, `ale`, `bilet` |
 
 ### Confirmed mistakes noticed outside the sample
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
-| od razu (`od-razu`, ipa (also soundEn, soundRu)) | /ɔt ˈrazu/ | /ɔd ˈrazu/ (од ра́-зу, ohd RAH-zoo) | Same problem as in "przed jedzeniem": the preposition stays voiced before r. | [Wiktionary, od razu: /ɔd‿ˈra.zu/](https://en.wiktionary.org/wiki/od_razu) |
-| weekend (`dzien-wolny`, context) | вэ-э́-кэнт | у̯и́-кэнт | Poles say "weekend" as in English, with a w sound. The app's own card "weekend" has the correct reading. | [Wiktionary, weekend: /ˈwi.kɛnt/](https://en.wiktionary.org/wiki/weekend) |
-| Skąd jesteś? (`skad-pan-jest`, context) | е́с-тэщь | е́с-тэсь | The final "ś" is written "сь" everywhere else in the app, not "щь". | The app's own spelling rules, docs/02-polish.md section 1 |
+| od razu (`od-razu`, ipa (also soundEn, soundRu)) ✅ | /ɔt ˈrazu/ | /ɔd ˈrazu/ (од ра́-зу, ohd RAH-zoo) | Same problem as in "przed jedzeniem": the preposition stays voiced before r. | [Wiktionary, od razu: /ɔd‿ˈra.zu/](https://en.wiktionary.org/wiki/od_razu) |
+| weekend (`dzien-wolny`, context) ✅ | вэ-э́-кэнт | у̯и́-кэнт | Poles say "weekend" as in English, with a w sound. The app's own card "weekend" has the correct reading. | [Wiktionary, weekend: /ˈwi.kɛnt/](https://en.wiktionary.org/wiki/weekend) |
+| Skąd jesteś? (`skad-pan-jest`, context) ✅ | е́с-тэщь | е́с-тэсь | The final "ś" is written "сь" everywhere else in the app, not "щь". | The app's own spelling rules, docs/02-polish.md section 1 |
 
 ### Doubts on the cards that a source now settles
 
