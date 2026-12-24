@@ -27,7 +27,7 @@
     "ipa": "/ke ˈon.da/",
     "soundEn": "keh OHN-dah",
     "soundRu": "кэ о́н-да",
-    "context": "Дружеское приветствие, только с друзьями и ровесниками. Ответ: {{nada, aquí nomás|на́-да, а-ки́ но-ма́с|да ничего}}.",
+    "context": "Дружеское приветствие, только с друзьями и ровесниками. Обычно в Мексике и Центральной Америке, ещё в Аргентине и Боливии; в Чили так говорит молодёжь, в Уругвае — редко. Ответ в Мексике: {{nada, aquí nomás|на́-да, а-ки́ но-ма́с|да ничего}}.",
     "breakdown": [
       {
         "text": "qué",
@@ -43,13 +43,19 @@
       }
     ],
     "onlyIn": [
-      "mx"
+      "mx",
+      "rio",
+      "cl"
     ],
     "categories": [
-      "slang-mx"
+      "slang-mx",
+      "slang-rio",
+      "slang-cl"
     ],
     "audio": {
-      "mx": "audio/es/phrases/que-onda.mx.mp3"
+      "mx": "audio/es/phrases/que-onda.mx.mp3",
+      "rio": "audio/es/phrases/que-onda.rio.mp3",
+      "cl": "audio/es/phrases/que-onda.cl.mp3"
     },
     "verified": false
   }

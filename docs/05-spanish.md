@@ -18,12 +18,14 @@
 | `mx` | 🇲🇽 **Mexico and Central America** | Mexico, Guatemala, Honduras, El Salvador, Nicaragua… | seseo (z = s); clear consonants, weakened unstressed vowels; ustedes; lots of unique vocabulary ("ahorita", "¿mande?") |
 | `car` | 🌴 **Caribbean** | Cuba, Puerto Rico, Dominican Republic, coastal Venezuela and Colombia | fast; s at the end of a syllable becomes h or disappears ("ehtá"); l/r swapping ("puelto"); swallowed d ("cansao") |
 | `and` | 🏔 **Andean** | inland Colombia, Peru, Ecuador, Bolivia | very clear and slow; consonants kept; frequent "usted" (Bogotá even between friends) |
-| `rio` | 🧉 **Rioplatense** | Argentina and Uruguay | ll/y → "sh" [ʃ] or "zh" [ʒ] (sheísmo/zheísmo); **voseo** ("vos tenés"); Italian-like melody; lunfardo slang. Note Argentina–Uruguay differences (for example, parts of Uruguay mix tú and vos) in the card's notes. |
-| `cl` | 🇨🇱 **Chile** | Chile | very fast; s aspirated or dropped; "ch" sometimes softer [ʃ]; verb voseo in casual speech ("¿cómo estái?"); unique slang ("po", "cachai", "weón") |
+| `rio` | 🧉 **Rioplatense** | Argentina and Uruguay | ll/y → "sh" [ʃ] or "zh" [ʒ] (sheísmo/zheísmo); **voseo** ("vos tenés"); s before a consonant is normally a soft h; Italian-like melody; lunfardo slang. Note Argentina–Uruguay differences (for example, parts of Uruguay mix tú and vos) in the card's notes. |
+| `cl` | 🇨🇱 **Chile** | Chile | very fast; s aspirated or dropped; "ch" sometimes softer [ʃ]; verb voseo in casual speech ("¿cómo estái?"); unique slang ("po", "¿cachái?", "weón") |
 
 Notes for content: **Andalusian and Canary Spanish** (south of Spain) sound closer to Latin
-American and Caribbean Spanish (seseo, aspirated s). Mention this in the Reading section, but
-they don't need their own variant.
+American and Caribbean Spanish (aspirated s; seseo in the Canaries and in only **part** of Andalusia,
+such as the cities of Seville and Córdoba). Other parts of Andalusia have ceceo (everything "th") or
+keep s and z apart, as in Madrid. Mention this in the Reading section, but they don't need their own
+variant.
 
 ---
 
@@ -168,7 +170,7 @@ A variant-only card (slang):
 | ll, y | 🧉 | ʃ (or ʒ) | sh (or zh) | ш (или ж) |
 | j, g+e/i | 🇪🇸 | x | kh (harsh) | х (жёсткое) |
 | j, g+e/i | Latin America | h / x | h (soft) | х (мягкое) |
-| s at the end of a syllable | 🌴 🇨🇱 (often 🧉 too) | h / dropped | h / dropped | х (лёгкое) / не произносится |
+| s at the end of a syllable | 🌴 🇨🇱 (🧉: normal before a consonant, but said only in the `aspirated-s` note, not in the readings) | h / dropped | h / dropped | х (лёгкое) / не произносится |
 | r (single, between vowels) | all | ɾ | quick tap "r" | р (одно касание) |
 | rr, r at the start of a word | all | r | rolled r | рр (раскатистое) |
 | b / v | all | b / β | b (soft between vowels) | б (мягкое между гласными) |
@@ -201,9 +203,15 @@ lives outside the app; a native speaker should still check the cards). The rules
   (also before r: pehr-DOHN); b and v are both "b"; θ = th; j = kh (Spain) or h; ai = "eye" at the
   start of a word, "ai" after a consonant (bai-LAHR); an aspirated s is not written (GRAH-syah).
 - **IPA:** syllables with dots, ˈ before the stressed syllable; b d g → β ð ɣ after a vowel or
-  r/s/l (but d stays after l), also across words; n → m before b/p/m and ŋ before k/g/x.
+  r/s/l (but d stays after l, also when that l is a Caribbean r: verdad 🌴 /belˈda/),
+  also across words; n → m before b/p/m and ŋ before k/g/x.
 - **Notes** (`{{word|reading|meaning}}`) use the Latin American seseo reading, unless the word belongs
-  to one variant (then that variant's reading, e.g. {{zumo|θу́-мо|сок}}).
+  to one variant (then that variant's reading, e.g. {{zumo|θу́-мо|сок}}; {{el sheísmo|эль ше-и́с-мо|шеи́смо}}
+  has "ш", the sound it names).
+- **Voseo:** when a card's phrase uses the tú form, 🧉 gets its own `text` and readings with the vos form
+  (¿Cómo te llamás?, ¿Cuántos años tenés?), not only a note.
+- **Gender:** a variant whose word has another gender than the card needs its own `gender`
+  (la parada, but el paradero in 🏔 and 🇨🇱).
 - **Card data:** when the word is the same everywhere, the card has the shared `text` and the reading
   most variants share; `variants` holds only the readings that differ. When the word differs, every
   variant has its own `text` and reading. Every card had audio for all six variants (or its
@@ -247,12 +255,15 @@ Xochimilco)
 - The three stress rules (ending in a vowel / n / s → second-to-last syllable; otherwise the last syllable)
 - The written accent (á é í ó ú) breaks the rule
 - Accents that change meaning: si / sí, tu / tú, el / él, mas / más, que / qué
+- Melody of questions: the voice rises at the end in yes/no questions (¿Está lejos?), but usually falls
+  in questions with a question word (¿Dónde está?)
 
 ### 3. How the variants sound (a comparison deck)
 One card per feature. Each card has the **same example words played in each variant**:
 - **Distinción vs seseo:** "th" vs "s" (cerveza, gracias, zapato)
 - **Yeísmo vs sheísmo:** ll/y as "y" vs "sh" (calle, yo, pollo, playa). Andean ll in some areas.
-- **Aspirated or dropped s:** Caribbean, Chile, Andalusia ("¿cómo estás?" → "¿cómo ehtá?")
+- **Aspirated or dropped s:** Caribbean, Chile, Andalusia ("¿cómo estás?" → "¿cómo ehtá?"); in
+  Argentina and Uruguay it is the norm before a consonant
 - **The j sound:** harsh Spain vs soft Latin America
 - **Caribbean l/r and dropped d:** "puerta" → "puelta", "cansado" → "cansao"
 - **Chilean speed and swallowed endings:** "¿cómo estái, po?"
@@ -279,16 +290,19 @@ One card per feature. Each card has the **same example words played in each vari
    - **señor / señora / señorita**
 2. **Signs:** abierto, cerrado, entrada, salida, empuje / **tire (🇪🇸) vs jale (🇲🇽 and much of
    Latin America)**, baños / servicios / aseos (🇪🇸), damas / caballeros, farmacia, caja,
-   prohibido el paso, salida de emergencia, parada / paradero (🇨🇱 🏔), ofertas, ocupado / libre
+   prohibido el paso, salida de emergencia, la parada / el paradero (🇨🇱 🏔), ofertas, ocupado / libre
 3. **Directions:** a la izquierda, a la derecha, **todo recto (🇪🇸) vs derecho / todo derecho
    (Latin America)**, aquí / acá, allí / allá, cerca, lejos, arriba, abajo
 4. **Question words and little words:** qué, dónde, cuándo, cuánto, quién, por qué, esto, eso, yo, tú / vos, y, pero, no
 5. **Essential verbs and needs:** quiero, quisiera (polite), tengo, necesito, entiendo / no
    entiendo, hablo, pagar, puedo, plus el agua, el dinero / la plata (Latin America), la tarjeta,
-   el efectivo, la cuenta
+   el efectivo, la cuenta. A cash machine is el cajero automático, or el cajero for short, in every variant.
 
 ### Numbers: rule cards
 - 16–29 are one word (dieciséis, veintiuno, veintitrés). From 31 on, they use **y** (treinta y uno).
+- **Floors:** in Spain, Mexico, Argentina and Uruguay the ground floor is la planta baja and el primer
+  piso is the floor above it (Russian второй этаж). In Chile, Colombia, Ecuador and Peru el primer piso
+  is the ground floor (первый этаж). Never translate a floor number without saying this.
 - cien vs ciento; irregular hundreds (quinientos, setecientos, novecientos); mil, un millón
 - **Decimal comma vs point:** 🇪🇸 🧉 🇨🇱 use 3,5. 🇲🇽 and parts of the Caribbean use 3.5.
 - **Money:** euro (🇪🇸), peso (🇲🇽 🇦🇷 🇺🇾 🇨🇱 🇨🇴 🇨🇺…), sol (🇵🇪), boliviano, colón… and slang
@@ -340,11 +354,11 @@ differs. Many words are identical everywhere, apart from pronunciation.
 **Extra phrase category: 🗣 Regional slang and expressions**, with a sub-deck per variant.
 These are `onlyIn` cards, so they show only when their variant is selected. For example:
 - 🇪🇸 ¡Qué guay!, tío / tía, ¡Vale!, flipar, mola
-- 🇲🇽 ¿Qué onda?, ¡Qué padre!, güey, no manches, chido
+- 🇲🇽 ¿Qué onda? (also 🧉 and 🇨🇱), ¡Qué padre!, güey, no manches, chido
 - 🌴 ¿Qué es lo que hay?, chévere, asere (🇨🇺), wepa (🇵🇷)
 - 🏔 ¡Qué chévere!, parcero (🇨🇴), bacán (🇵🇪), ¿Qué más?
 - 🧉 che, boludo (friendly vs insulting!), ¡Qué copado!, laburo, re-
-- 🇨🇱 ¿cachai?, po, bacán, al tiro, weón (friendly vs insulting!)
+- 🇨🇱 ¿cachái? (with the accent; "cachai" is a misspelling), po, bacán, al tiro, weón (friendly vs insulting!)
 
 Mark the register carefully (friendly / rude / vulgar) in `context`.
 

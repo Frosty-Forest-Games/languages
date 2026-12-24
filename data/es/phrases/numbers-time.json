@@ -1529,7 +1529,31 @@
         ]
       },
       "rio": {
-        "notes": "С {{vos|бос|ты}}: {{¿Cuántos años tenés?|куа́н-тос а́-ньос тэ-нэ́с|сколько тебе лет?}}"
+        "text": "¿Cuántos años tenés?",
+        "ipa": "/ˈkwan.tos ˈa.ɲos teˈnes/",
+        "soundEn": "KWAHN-tohs AH-nyohs teh-NES",
+        "soundRu": "куа́н-тос а́-ньос тэ-нэ́с",
+        "notes": "Форма для {{vos|бос|ты}}: ударение на последний слог.",
+        "breakdown": [
+          {
+            "text": "cuántos",
+            "soundRu": "куа́н-тос",
+            "en": "how many",
+            "ru": "сколько"
+          },
+          {
+            "text": "años",
+            "soundRu": "а́-ньос",
+            "en": "years",
+            "ru": "лет"
+          },
+          {
+            "text": "tenés",
+            "soundRu": "тэ-нэ́с",
+            "en": "you have",
+            "ru": "у тебя есть"
+          }
+        ]
       },
       "cl": {
         "ipa": "/ˈkwan.toh ˈa.ɲoh ˈtje.neh/",
