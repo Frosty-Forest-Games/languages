@@ -31,10 +31,21 @@ Turkish is **almost perfectly phonetic** (one letter = one sound), so the Readin
 | r | ɾ (end: often a soft hissy r) | quick tap r | р (на конце — мягкое, с призвуком) |
 | â, û, î | long vowel / softens the consonant before it | | смягчение: «кя», «гя» (kâr, rüzgâr) |
 | double consonants | long | hold the sound longer | долгая согласная (как «касса») |
+| long vowel in a borrowed word (eczane, cuma) | aː, iː | written twice: aa ("ee" already covers a long i) | гласная дважды: «эдж-заа-нэ́», «нии-са́н» |
+| l in some borrowed words (plaj, selam) | l | l | мягкая: «ля», not «ла» |
 
-**Stress:** usually on the last syllable, but with important exceptions: place names (ANkara,
-İsTANbul), many adverbs (ŞİMdi, YARın), and some suffixes that never take stress (the negative
--me: GELmedi). Mark the stress with CAPS / ´.
+**Stress:** usually on the last syllable, but with important exceptions. Mark it with CAPS / ´.
+- **Place names** (ANkara, İsTANbul) and **many adverbs** (ŞİMdi, YARın). Two weekdays look like
+  towns: the days çarşamBA and perşemBE are final, only the towns ÇarŞAMba and PerŞEMbe are not.
+- **Endings that mean "am / are" never take the stress** (-im, -iz, -sin, -siniz: iYİyim, NEreli-siniz).
+  The same endings after the -ir / -er form: gidebiLİrim, eDErim, diLErim, görüŞÜrüz. So the stress is one
+  syllable before the end. (The past -dim and "my" -im are different endings, and are stressed: gelDİM, aDIM.)
+- **Before the negative -me / -ma:** GELmedi, anLAmadım. **But -mez / -maz takes the stress itself:** girilMEZ,
+  içilMEZ.
+- **Before -yor:** the vowel in front of it is stressed (isTİyorum; the ending alone is İyor), unless a negative comes first: BİLmiyorum.
+- **Verbs built with olmak / etmek as one word** (kaybolmak) keep the stress on the first part: KAYboldum.
+  Written as two words (teşekkür ederim), each word has its own. Exception: affeDERsiniz. Look each verb up.
+- In a `breakdown`, an ending that has no stress in the card's main reading gets no stress mark.
 
 ---
 
@@ -127,12 +138,22 @@ Azure tr-TR. Voice test words: ağaç, ılık, kız, değil, dağ, kâğıt, şi
   "ёё-рэт-мэ́н"); between two equal vowels they merge into one long vowel (ağaç "аач"); between
   different vowels it is silent (değil "дэ́-иль"). Syllable-final l after a front vowel is «ль»
   (güzel "гю-зэ́ль"). k, g, l before â are «кя», «гя», «ля» (kâr "кяр").
+- **What the spelling does not show: look up every word borrowed from Arabic, Persian or French** in the TDK
+  dictionary (sozluk.gov.tr), field "telaffuz":
+  - a colon after a vowel (ecza:ne) = a **long vowel**, written twice like a long vowel from ğ: eczane "эдж-заа-нэ́",
+    cami "джаа-ми́", acil "аа-джи́ль", cuma "джу-маа́", dakika "да-кии-ка́", nisan "нии-са́н", bazen
+    "баа́-зэн", zaten "заа́-тэн", rica "ри-джаа́", afiyet "аа-фи-е́т", abi "аа-би́", maden "маа-дэ́н", defa
+    "дэ-фаа́", veya "вэ́-яа". (Decision, Dec 2026: show the length on every card.) In cumartesi the a is short;
+  - if the length is shown only with an ending (zaman, "zama:nı"), the basic form is short: zaman "за-ма́н";
+  - "l ince okunur" = a **soft l**: plaj "пляж", ambulans "ам-бу-ля́нс", selam "сэ-ля́м", lazım "ляа-зы́м";
+  - an apostrophe (ka'ybolmak) = the stressed syllable.
 - **Stress** is on the last syllable unless a word is on the exception list (place names, many
-  adverbs, -ca / -ce language names, the syllable before the negative -me / -ma and before -yor,
-  unstressed endings such as -la and the copula). The question particle mi is never stressed. The
-  uncertain words were checked against Wiktionary (Dec 2026): salı, pazar, ağustos, neden, önce, daha,
-  abi and hala (aunt) are final; değil, hâlâ, bazen, zaten, sonra and the compounds ilkbahar /
-  sonbahar are stressed on the first syllable. Cards still in doubt say so in `doubt` (affedersiniz,
+  adverbs, -ca / -ce language names, the syllable before the negative -me / -ma (not -mez / -maz) and
+  before -yor, unstressed endings such as -la and the copula, also after -ir / -er; see §1). The question
+  particle mi is never stressed. The uncertain words were checked against Wiktionary (Dec 2026; veya
+  and the weekdays çarşamba and perşembe against TDK): salı, pazar, çarşamba, perşembe, ağustos, neden, daha and abi are final; değil, hâlâ, bazen, zaten, sonra, veya and
+  the compounds ilkbahar / sonbahar are stressed on the first syllable. For önce and hala (aunt) the sources
+  disagree: a native speaker decides, don't change them before that. Cards still in doubt say so in `doubt` (affedersiniz,
   abla, cuma, pazar, salı, mayıs).
 - **No special reading signs**, so the config has no `readingSigns`: long vowels are doubled letters
   and the stress is ´ / CAPS, as in the other languages.
