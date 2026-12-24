@@ -184,6 +184,8 @@ For audio, regional phrases use a voice with the matching accent where available
 - **Diagrams:** `data/en/diagrams/knife.svg` (see the plan, §11). Its parts: blade, edge, point, tip,
   spine, belly, heel, choil, bolster, tang, handle (the Scales card), rivets, pommel, ricasso, fuller,
   guard, bevel. Drawings are simple line art, point to the right, about 400 × 76.
+- **Usage notes:** don't write "almost always in…", "usually in…" or "only in…" about a set phrase without data
+  (for example Google Books Ngram: the phrase against all uses of the word). Without it, write "often" or "also".
 - **Audio:** every non-regional card in UK (main file), US, AU and IE voices, female and male.
   Regional cards in their region's voice only (Scottish uses the UK voice, US South the US voice;
   the dreich card notes this).

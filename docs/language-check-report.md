@@ -219,6 +219,10 @@ Checked: 40 words, 30 phrases, 20 reading. A script compared 674 word pronunciat
 
 ## English
 
+> **Fixed on 24 December 2026:** the 2 confirmed mistakes, the 1 found outside the sample, and the repeated mistake on every card shown to have it: 6 cards. Besides `chagrin` and `halcyon`, three notes with "usually" claimed too much about one set phrase, by the same Google Books test: `sidle` ("sidle up to" is about a quarter of uses), `barking-up-the-wrong-tree` ("you're barking…" is under a fifth) and `move-the-needle` (the negative is about a tenth). A rule about such notes is added in docs/04-english.md. No sound file had to be made again.
+> **Still open:** `mellifluous` and `crestfallen` (UNSURE) wait for a native speaker.
+> The text below shows the cards as they were before the fixes.
+
 Checked: 60 words, 30 phrases. 60 of 60 words had a dictionary entry, and the IPA of 71 of the 90 cards was compared with Wiktionary by script, with every difference then read by hand. All 29 origin notes in the sample were read and compared with a source where one was available. The whole English section has 319 cards, so this sample covers 28% of it.
 
 **Full check: no.** Only 2 of 90 cards have a confirmed mistake, and both are small overstatements in a note or definition. No wrong meaning, wrong IPA, wrong region label or false word origin was found.
@@ -227,27 +231,27 @@ Checked: 60 words, 30 phrases. 60 of 60 words had a dictionary entry, and the IP
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
-| chagrin (`chagrin`, notes) | Almost always 'to someone's chagrin'. | Often used in the pattern 'to someone's chagrin'. | The pattern is common, but not 'almost always'. In Google Books (2000 to 2019) only about a third of all uses of 'chagrin' are 'to my / his / the … chagrin'. The rest are uses such as 'with chagrin' or 'his chagrin at…'. | [Google Books Ngram Viewer (English, 2000-2019)](https://books.google.com/ngrams/graph?content=chagrin%2Cto+*+chagrin&year_start=2000&year_end=2019&corpus=en-2019&smoothing=0) |
-| fuller (`fuller`, definition) | makes it lighter without weakening it | makes it lighter with little loss of strength | Small overstatement. Taking metal out does weaken the blade a little. The point of the groove is that the blade keeps most of its stiffness and strength for much less weight. | [Wikipedia, 'Blade' ('This loss of material necessarily weakens the blade'); Wikipedia, 'Fuller (weapon)' says the same ('much of the strength remains')](https://en.wikipedia.org/wiki/Blade) |
+| chagrin (`chagrin`, notes) ✅ | Almost always 'to someone's chagrin'. | Often used in the pattern 'to someone's chagrin'. | The pattern is common, but not 'almost always'. In Google Books (2000 to 2019) only about a third of all uses of 'chagrin' are 'to my / his / the … chagrin'. The rest are uses such as 'with chagrin' or 'his chagrin at…'. | [Google Books Ngram Viewer (English, 2000-2019)](https://books.google.com/ngrams/graph?content=chagrin%2Cto+*+chagrin&year_start=2000&year_end=2019&corpus=en-2019&smoothing=0) |
+| fuller (`fuller`, definition) ✅ | makes it lighter without weakening it | makes it lighter with little loss of strength | Small overstatement. Taking metal out does weaken the blade a little. The point of the groove is that the blade keeps most of its stiffness and strength for much less weight. | [Wikipedia, 'Blade' ('This loss of material necessarily weakens the blade'); Wikipedia, 'Fuller (weapon)' says the same ('much of the strength remains')](https://en.wikipedia.org/wiki/Blade) |
 
 ### Unsure: ask a native speaker
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
-| mellifluous (`mellifluous`, ru) | медоточивый, сладкозвучный | сладкозвучный, ласкающий слух (perhaps without медоточивый) | The English word is praise for a voice. In Russian dictionaries 'медоточивый' is dated and usually means 'flattering, sugary'. But English-Russian dictionaries do give it as a translation, so a native speaker should decide. | [Ожегов and Малый академический словарь on gufo.me ('Льстивый, сладкоречивый'); against: wooordhunt.ru, which lists медоточивый](https://gufo.me/dict/ozhegov/медоточивый) |
-| crestfallen (`crestfallen`, origin) | Like a bird whose crest has dropped. | Perhaps from a cock (or a horse) with a drooping crest. | The card gives one explanation as fact, but sources disagree. Wiktionary says the picture is a beaten horse hanging its head. Vocabulary.com says experts can't agree between cocks and horses. | [Wiktionary; Vocabulary.com](https://en.wiktionary.org/wiki/crestfallen) |
+| mellifluous (`mellifluous`, ru) ⏸ | медоточивый, сладкозвучный | сладкозвучный, ласкающий слух (perhaps without медоточивый) | The English word is praise for a voice. In Russian dictionaries 'медоточивый' is dated and usually means 'flattering, sugary'. But English-Russian dictionaries do give it as a translation, so a native speaker should decide. | [Ожегов and Малый академический словарь on gufo.me ('Льстивый, сладкоречивый'); against: wooordhunt.ru, which lists медоточивый](https://gufo.me/dict/ozhegov/медоточивый) |
+| crestfallen (`crestfallen`, origin) ⏸ | Like a bird whose crest has dropped. | Perhaps from a cock (or a horse) with a drooping crest. | The card gives one explanation as fact, but sources disagree. Wiktionary says the picture is a beaten horse hanging its head. Vocabulary.com says experts can't agree between cocks and horses. | [Wiktionary; Vocabulary.com](https://en.wiktionary.org/wiki/crestfallen) |
 
 ### Repeated mistakes (script count over the whole language)
 
 | Problem | Cards | Which |
 |---|---|---|
-| The note says a word is 'almost always' used in one set phrase, but book data shows many other uses | 2 of 319 cards (the whole English section, searched for 'almost always') | `chagrin`, `halcyon` |
+| The note says a word is 'almost always' used in one set phrase, but book data shows many other uses ✅ | 2 of 319 cards (the whole English section, searched for 'almost always') | `chagrin`, `halcyon` |
 
 ### Confirmed mistakes noticed outside the sample
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
-| halcyon (`halcyon`, notes) | Almost always in 'halcyon days'. | Most often in 'halcyon days'. | The same overstatement as on the chagrin card. In Google Books (2000 to 2019) 'halcyon days' is only about half of the uses of lower-case 'halcyon'. | [Google Books Ngram Viewer (English, 2000-2019)](https://books.google.com/ngrams/graph?content=halcyon%2Chalcyon+days&year_start=2000&year_end=2019&corpus=en-2019&smoothing=0) |
+| halcyon (`halcyon`, notes) ✅ | Almost always in 'halcyon days'. | Most often in 'halcyon days'. | The same overstatement as on the chagrin card. In Google Books (2000 to 2019) 'halcyon days' is only about half of the uses of lower-case 'halcyon'. | [Google Books Ngram Viewer (English, 2000-2019)](https://books.google.com/ngrams/graph?content=halcyon%2Chalcyon+days&year_start=2000&year_end=2019&corpus=en-2019&smoothing=0) |
 
 ### Could not verify
 
