@@ -7,7 +7,7 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 - **CONFIRMED**: a source supports the finding, and it is named.
 - **UNSURE**: no source settles it. Ask a native speaker.
 
-> **Not finished yet.** Still to do: Spanish, English, German, Dutch, Portuguese, Swedish, Norwegian Bokmål, Danish, Turkish, Armenian.
+> **Not finished yet.** Still to do: English, German, Dutch, Portuguese, Swedish, Norwegian Bokmål, Danish, Turkish, Armenian.
 
 ## Summary
 
@@ -15,7 +15,8 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 |---|---|---|---|---|
 | Polish | 110 | 8 | 1 | Only part |
 | French | 110 | 10 | 0 | Only part |
-| **Total** | **220** | **18** | **1** | |
+| Spanish | 90 | 11 | 2 | Only part |
+| **Total** | **310** | **29** | **3** | |
 
 A card with both kinds of finding is counted once, under confirmed.
 
@@ -133,3 +134,65 @@ Checked: 40 words, 20 verbs, 30 phrases, 20 reading. All 360 rows of the 20 Form
 - The note that Comté is the most popular cheese in France depends on the measure. It does well in opinion polls, but Emmental leads in sales. I did not count it as a mistake.
 - IPA for «un» is written two ways: [œ̃] on 19 cards and [ɛ̃] on others. Both are correct French, so this is not counted as a mistake.
 - I did not listen to any audio.
+
+## Spanish
+
+Checked: 40 words, 30 phrases, 20 reading. A script compared 674 word pronunciations with Wiktionary: 622 matched, 27 had no entry to compare, and 25 differed; 24 of those were accepted spelling or regional differences and 1 was a real mistake. Another script went through 1,262 main readings of the whole language: the stress in the IPA, English and Russian versions agreed wherever they could be compared.
+
+**Full check: only part.** Spelling, stress and basic translations were clean. The mistakes are in the notes, the reading rules and the regional details, so a check of the remaining notes, the 10 unchecked reading cards and the regional variants is enough.
+
+### Confirmed mistakes
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| paradero (`bus-stop`, gender) | "gender": "f" | add "gender": "m" to the Andean variant | Paradero is masculine: el paradero. The Andean variant has no gender of its own, so it takes the card's "f". The Chilean variant on the same card already says "m". | [Diccionario de americanismos (ASALE), "paradero" (m.; Mx, Co, Ec, Pe, Bo, Ch)](https://www.asale.org/damer/paradero) |
+| primero (`primero`, context) | {{el primer piso\|эль при-мэ́р пи́-со\|первый этаж}} | Say that in Spain, Mexico, Argentina and Uruguay el primer piso is the floor above the ground floor (Russian второй этаж), and the ground floor is la planta baja; in Chile, Colombia, Ecuador and Peru it is the ground floor (первый этаж). Or use another example. | In many countries a Russian speaker would go to the wrong floor. The translation "первый этаж" is right only in some of the six variants. | [Wikipedia, "Storey" (section Latin America)](https://en.wikipedia.org/wiki/Storey) |
+| caja (`caja`, context) | {{el cajero\|эль ка-хэ́-ро\|банкомат}} (в Испании {{el cajero automático\|эль ка-хэ́-ро ау-то-ма́-ти-ко\|банкомат}}) | {{el cajero automático\|…\|банкомат}}, коротко {{el cajero\|…\|банкомат}} (everywhere, no "in Spain") | The card presents a Spain / Latin America difference that does not exist. The dictionaries give cajero automático and its short form cajero with no country label. | [Diccionario de la lengua española (RAE), "cajero", senses 1.b; Diccionario de americanismos also uses "cajero automático" as the general word](https://dle.rae.es/cajero) |
+| ¿Qué onda? (`que-onda`, onlyIn) | ["mx"] | ["mx", "rio", "cl"] (also Bolivia) | The card is marked as existing only in Mexico and Central America, so it stays hidden for the other variants. The dictionary also lists it for Argentina, for Chile (young people), for Uruguay (little used) and for Bolivia. | [Diccionario de americanismos (ASALE), "onda", ¿qué onda?](https://www.asale.org/damer/onda) |
+| ¿Cuántos años tienes? (`cuantos-anos-tienes`, variants.rio) | ¿Cuántos años tienes? | The Rioplatense variant needs its own text, ¿Cuántos años tenés?, with its own reading (тэ-нэ́с) | For Argentina and Uruguay the card shows the tú form as the main phrase, and the normal form with vos is only in a note. The cards bien-gracias and como-te-llamas already show the vos form as the main text. | [Wikipedia, "Rioplatense Spanish" (voseo is the standard form there); Wiktionary, "tenés"](https://en.wikipedia.org/wiki/Rioplatense_Spanish) |
+| ¿ ? · ¡ ! (`question-marks`, rule) | Интонация вопроса — повышение голоса в конце. | В вопросах «да/нет» голос в конце повышается ({{¿Está lejos?\|…}}), а в вопросах с вопросительным словом (qué, dónde, cómo…) обычно понижается. | The voice rises at the end only in yes/no questions. Questions that begin with a question word normally end low in most varieties, and all four question examples on this card are of that kind. | [Libro de estilo de la lengua española (RAE), "La entonación"](https://www.rae.es/libro-estilo-lengua-espa%C3%B1ola/la-entonaci%C3%B3n) |
+| el sheísmo (`yeismo-sheismo`, rule) | {{el sheísmo\|эль сэ-и́с-мо\|шеи́смо}} | {{el sheísmo\|эль шэ-и́с-мо\|шеи́смо}} | The word is said with "sh", which is the very sound it names. The reading on the card has a plain "s". | [Wiktionary, "sheísmo" /ʃeˈis.mo/](https://kaikki.org/dictionary/Spanish/meaning/s/sh/she%C3%ADsmo.jsonl) |
+| 🇪🇸 ☀️ (`andalusia-canarias`, rule) | в большей части Андалусии и на Канарах {{z\|с}} читают как «с» | на Канарах и в части Андалусии (Севилья, Кордова) …; в других частях Андалусии — ceceo (всё как «θ») или различают, как в Мадриде | Reading z as "s" is the habit of only part of Andalusia. Other large areas use ceceo (most of Cádiz, Málaga and Seville provinces) or keep the two sounds apart (most of Almería and Jaén, eastern Granada). | [Wikipedia, "Andalusian Spanish" (after Penny 2000)](https://en.wikipedia.org/wiki/Andalusian_Spanish) |
+| verdad (`caribbean-l-r`, examples[4].variants.car.ipa) | /belˈða/ | /belˈda/ | After l, Spanish d is a hard d, not the soft ð. The app's own rule in docs/05-spanish.md says the same ("d stays after l"). | [Wikipedia, "Spanish phonology" (consonants); docs/05-spanish.md, section 4](https://en.wikipedia.org/wiki/Spanish_phonology) |
+| s → h (`aspirated-s`, rule) | В Аргентине так бывает в быстрой речи перед согласной. | В Аргентине и Уругвае перед согласной так говорят обычно, не только в быстрой речи. | In Argentina and Uruguay a soft "h" before a consonant is the normal pronunciation, not something that only happens in fast speech. | [Wikipedia, "Rioplatense Spanish" (phonology: "Weakening the final /s/ before consonants through aspiration is the norm")](https://en.wikipedia.org/wiki/Rioplatense_Spanish) |
+| ¿Cachai? (`chile-speed`, examples[2].text and rule) | ¿Cachai? | ¿Cachái? | The stress is on the last syllable and the word ends in a vowel, so it needs an accent mark, like estái on the same card. Many Chileans leave the mark out in messages, but the dictionary calls that a misspelling. | [Wiktionary, "cachai" (misspelling of cachái) and "cachái"](https://kaikki.org/dictionary/Spanish/meaning/c/ca/cach%C3%A1i.jsonl) |
+
+### Unsure: ask a native speaker
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| celeste / azul claro (`celeste`, context and variants.and) | В других странах чаще {{azul claro\|а-су́ль кла́-ро\|светло-синий}} | Possibly celeste for Peru, Ecuador and Bolivia too | Celeste is probably also the everyday word in Peru, Ecuador and Bolivia, which belong to the Andean variant. The dictionaries give no country labels for this meaning, so a speaker from there should confirm. | [Checked without result: Diccionario de americanismos and DLE, "celeste"](https://www.asale.org/damer/celeste) |
+| Dos boletos, por favor (`dos-boletos`, variants.car and variants.and) | Dos boletos, por favor | Possibly tiquetes or pasajes for Colombia, and another word for Cuba and Puerto Rico | For a travel ticket the dictionary lists boleto in Venezuela, Ecuador, Peru and Bolivia, but not in Colombia, Cuba, Puerto Rico or the Dominican Republic. A speaker should say which word is usual there. | [Diccionario de americanismos (ASALE), "boleto" (Ho, ES, Ve, Ec, Pe, Bo, Ch, Ar, Ur)](https://www.asale.org/damer/boleto) |
+
+### Repeated mistakes (script count over the whole language)
+
+| Problem | Cards | Which |
+|---|---|---|
+| A floor number is translated literally, although in Spain, Mexico, Argentina and Uruguay floors are counted from above the ground floor | 2 of all 419 Spanish cards, searched for piso and planta | `primero`, `decimo` |
+| Says that most of Andalusia pronounces z as "s" | 2 of all 419 Spanish cards, searched for Andalusia | `andalusia-canarias`, `distincion-seseo` |
+| The Chilean word cachái is written without its accent mark | 2 of all 419 Spanish cards, searched for cachai | `chile-speed`, `entiendo` |
+
+### Confirmed mistakes noticed outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| ¿cachai? (`entiendo`, context) | {{¿cachai?\|ка́-чай\|понимаешь?}} | {{¿cachái?\|ка-ча́й\|понимаешь?}} | The stress is on the wrong syllable. The card chile-speed has it right (ка-ча́й). The accent mark is missing too. | [Wiktionary, "cachái" /kaˈt͡ʃai/](https://kaikki.org/dictionary/Spanish/meaning/c/ca/cach%C3%A1i.jsonl) |
+| z · ce · ci (`distincion-seseo`, soundEn and rule) | в большей части Андалусии все три звучат как «с» | в части Андалусии | Same mistake as on andalusia-canarias: only part of Andalusia says "s" here. The English line "most of Andalusia" has the same problem. | [Wikipedia, "Andalusian Spanish" (after Penny 2000)](https://en.wikipedia.org/wiki/Andalusian_Spanish) |
+| décimo (`decimo`, context) | {{el piso once\|эль пи́-со о́н-сэ\|одиннадцатый этаж}} | Add that in Spain, Mexico and Argentina floors are counted from above the ground floor, so piso once is the Russian двенадцатый этаж | Same problem as on primero: the translation is right only in some of the six variants. | [Wikipedia, "Storey" (section Latin America)](https://en.wikipedia.org/wiki/Storey) |
+
+### Unsure, outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| hale (`pull`, context) | {{hale\|а́-ле\|тяните}} | One reading everywhere on the card: ха́-ле or а́-ле | The card contradicts itself. The note gives а́-ле (silent h), while the Caribbean and Colombian variants give ха́-ле. The RAE dictionary of doubts confirms that h is breathed in some areas, but not which reading is usual in each country. | [Diccionario panhispánico de dudas (RAE), "halar"](https://www.rae.es/dpd/halar) |
+
+### Doubts on the cards that a source now settles
+
+- `sandia`: Partly settled: melón de agua is a real Cuban word for watermelon (labelled Cuba and Andalusia). How common it is there compared with sandía is still open. (Wiktionary, "melón de agua", https://kaikki.org/dictionary/Spanish/meaning/m/me/mel%C3%B3n%20de%20agua.jsonl)
+
+### Could not verify
+
+- How the melody differs between variants (Mexico and Chile rising at the end, Spain flatter) was not checked against a source. Only the Italian-like melody of Argentina and Uruguay was found in one.
+- Whether every sound is right in each region was compared with general descriptions, not with recordings. The audio files were not listened to.
+- Some usage notes had no source: which countries prefer con permiso or socorro, how relaxed people are about being late, and the exact hours for buenos días.
+- Not counted as a mistake, but a trap: the English reading of seis is written "says", which an English speaker reads as "sez". It is on 3 cards (seis, seiscientos, nos-vemos-a-las-seis).
