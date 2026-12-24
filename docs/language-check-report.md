@@ -7,7 +7,7 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 - **CONFIRMED**: a source supports the finding, and it is named.
 - **UNSURE**: no source settles it. Ask a native speaker.
 
-> **Not finished yet.** Still to do: Portuguese, Norwegian Bokmål, Danish, Turkish, Armenian.
+> **Not finished yet.** Still to do: Norwegian Bokmål, Danish, Turkish, Armenian.
 
 ## Summary
 
@@ -19,8 +19,9 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 | English | 90 | 2 | 2 | No |
 | German | 85 | 1 | 0 | Only part |
 | Dutch | 84 | 4 | 2 | Only part |
+| Portuguese | 83 | 6 | 1 | No |
 | Swedish | 83 | 5 | 0 | No |
-| **Total** | **652** | **41** | **7** | |
+| **Total** | **735** | **47** | **8** | |
 
 A card with both kinds of finding is counted once, under confirmed.
 
@@ -330,6 +331,61 @@ Checked: 40 words, 30 phrases, 14 reading. 38 of the 40 sampled words had their 
 - The card on the soft g compares it with Ukrainian г. Sources describe that sound as made in the throat or further forward, depending on the speaker, so the comparison could be neither confirmed nor rejected.
 - No grammar or pronouncing dictionary with the stress of compound numbers could be opened (only Wiktionary and its recordings). Stress in thousands and in numbers like 21 stays open.
 - Practical and cultural notes (tipping, tap water in cafés, paying by card, punctuality, the drogist) were judged from general knowledge, not looked up.
+
+## Portuguese
+
+Checked: 40 words, 30 phrases, 13 reading. In the sample, 399 single-word pronunciations (Brazil and Portugal) could be compared with Wiktionary by script: 387 matched, and I looked at the other 12 by hand. In the whole language it was 1,109 of 1,138. Stress, syllables and word-by-word readings agree with each other on every card, by script. Noun genders were compared with Wiktionary too, with no mistakes.
+
+**Full check: no.** The mistakes in the sample are few and small, and most change only one sound or one word of a breakdown. The scripts already went over the readings of all 294 cards, and I read the text and notes of the other cards once (except the plain number cards). Fixing the listed cards should be enough.
+
+### Confirmed mistakes
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| o telemóvel (Portugal) (`celular`, variants.pt.ipa, soundEn, soundRu, and the reading inside the note) | у ты-лы-мо́-вэл | у тэ-лэ-мо́-вэл (IPA /u tɛ.lɛ.ˈmɔ.vɛɫ/, English "oo teh-leh-MAW-vehl") | In Portugal the first two e's of this word are open and clear, not swallowed. The card treats them like the e's in "telefone", which really are swallowed. The same slip is in the IPA (/u tɨ.lɨ.ˈmɔ.vɛɫ/), the English reading and the note. | [Wiktionary; Portal da Língua Portuguesa, phonetic dictionary (Lisbon standard)](http://www.portaldalinguaportuguesa.org/index.php?action=fonetica&region=lbx&act=details&id=53387) |
+| está (`ate-que-horas-esta-aberto`, breakdown (Brazil and Portugal): ru) | поживаете | «есть» (literally "is"), or «вы (открыты)» | "Está aberto" means "is open". «Поживаете» belongs only to the greeting "Como está?" and makes no sense here. It looks copied from that card. | [Wiktionary (está: a form of estar, "to be")](https://en.wiktionary.org/wiki/está#Portuguese) |
+| me (`nao-me-sinto-bem`, breakdown (Brazil and Portugal): en and ru) | мне | себя (English: myself) | Here "me" is reflexive: "sentir-se" is "to feel (oneself)", in Russian «чувствовать себя». «Мне» is right on "Pode me ajudar?" but not here. | [Wiktionary (me: "reflexive pronoun; myself"; sentir: pronominal)](https://en.wiktionary.org/wiki/me#Portuguese) |
+| s · ss · ç · z (`s-c-z`, rule) | На конце слога {{s\|с}} и {{z\|с}} в Бразилии звучат «с» | На конце слога s и z в Бразилии звучат «с», а перед звонким согласным — «з» (mesmo — «мэ́з-му») | The rule mentions voicing only for Portugal and Rio. In the rest of Brazil the s also becomes voiced before a voiced consonant. The card's own example "mesmo", read «мэ́з-му», contradicts the rule as written. | [Wiktionary (mesmo: Brazil /ˈmez.mu/, Portugal /ˈmeʒ.mu/)](https://en.wiktionary.org/wiki/mesmo#Portuguese) |
+| exame (`x`, examples[2].ipa (Brazil)) | /e.ˈza.mi/ | /e.ˈzɐ.mi/ | A stressed "a" before m or n is the closed, nasal-coloured ɐ in Brazil. The app writes it that way on its other cards (anos, chame, ano, semana). The Russian reading does not change. | [Wiktionary; Portal da Língua Portuguesa (Rio and São Paulo)](http://www.portaldalinguaportuguesa.org/index.php?action=fonetica&region=lbx&act=details&id=13796) |
+| exame (`x`, examples[2].variants.pt.ipa (Portugal)) | /i.ˈza.mɨ/ | /i.ˈzɐ.mɨ/ | The same slip in the Portugal version: standard Lisbon has ɐ. The Russian reading does not change. | [Wiktionary; Portal da Língua Portuguesa (Lisbon standard)](http://www.portaldalinguaportuguesa.org/index.php?action=fonetica&region=lbx&act=details&id=13796) |
+| você (`accent-marks`, examples[3].ipa (no Portugal version)) | /vo.ˈse/ | Portugal: /vɔ.ˈse/ (Brazil stays /vo.ˈse/) | In Portugal the first o is open. The card has no separate Portugal version, so a learner of Portuguese from Portugal sees the Brazilian sound. The Russian reading «во-сэ́» does not change. | [Wiktionary; Portal da Língua Portuguesa (Lisbon standard)](http://www.portaldalinguaportuguesa.org/index.php?action=fonetica&region=lbx&act=details&id=31642) |
+
+### Unsure: ask a native speaker
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| Fala inglês? (`voce-fala-ingles`, alsoSaid[0].note) | так спрашивают чаще всего | perhaps: «так тоже спрашивают» | The note says that in Brazil people most often ask without "você". Studies of Brazilian Portuguese describe the opposite trend: the pronoun is dropped less and less. I found no figures for this exact question, so a Brazilian should decide. | No source settles it |
+
+### Repeated mistakes (script count over the whole language)
+
+| Problem | Cards | Which |
+|---|---|---|
+| The Portugal pronunciation of "você" is missing, so the Brazilian closed o (/vo.ˈse/) is shown for Portugal too. It should be /vɔ.ˈse/. | 2 of all 294 Portuguese cards | `accent-marks`, `voce` |
+| UNSURE: Brazilian "homens" is written with an open ɔ. Most of Brazil has a closed o, but the open one is also listed for São Paulo. Both cards are outside the sample. | 2 of all 294 Portuguese cards | `homens`, `rule-gender` |
+
+### Confirmed mistakes noticed outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| você (`voce`, ipa (no Portugal version)) | /vo.ˈse/ | Portugal: /vɔ.ˈse/, English "vaw-SEH" | Same problem as on the accent-marks card: in Portugal the o is open. | [Wiktionary; Portal da Língua Portuguesa (Lisbon standard)](http://www.portaldalinguaportuguesa.org/index.php?action=fonetica&region=lbx&act=details&id=31642) |
+| senhoras (Portugal) (`mulheres`, variants.pt.ipa, soundEn) | /sɨ.ˈɲɔ.ɾɐʃ/ | /sɨ.ˈɲo.ɾɐʃ/, English with "NYOH" | In Portugal "senhora" has a closed o. The open one is heard in Brazil. The Russian reading does not change. | [Wiktionary; Portal da Língua Portuguesa (Lisbon standard)](http://www.portaldalinguaportuguesa.org/index.php?action=fonetica&region=lbx&act=details&id=27915) |
+| embaixo (`embaixo`, ipa, soundEn, soundRu (Brazil)) | /ẽj̃.ˈbaj.ʃu/ | /ẽ.ˈbaj.ʃu/, «эⁿ-ба́й-шу» | The "ei" glide appears only when -em ends a word. Inside a word it is a plain nasal e, as on the app's own card "empurre". Two words "em baixo" (Portugal) are right with the glide. | [Wiktionary](https://en.wiktionary.org/wiki/embaixo#Portuguese) |
+| que (`que-dia-e-hoje`, breakdown (Brazil and Portugal): ru) | какие | какой | "Que dia" is "which day", one day: «какой день». «Какие» fits only "que horas". | [Wiktionary (que: "what", used to ask for a specification; dia: masculine singular)](https://en.wiktionary.org/wiki/que#Portuguese) |
+
+### Unsure, outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| homens (`homens`, ipa, soundEn (Brazil)) | /ˈɔ.mẽj̃s/ | perhaps /ˈo.mẽj̃s/, English "OH-mayⁿs" | Most of Brazil says a closed, nasal o. But Wiktionary also lists the card's open ɔ for São Paulo, so it may be acceptable. A Brazilian should decide which one to teach. | [Wiktionary; Portal da Língua Portuguesa (homem: Rio and São Paulo)](http://www.portaldalinguaportuguesa.org/index.php?action=fonetica&region=lbx&act=details&id=16515) |
+| quatorze (`n14`, ipa, soundEn, soundRu (Brazil)) | /ka.ˈtoh.zi/ | perhaps /kwa.ˈtoh.zi/, «куа-то́х-зи» | Dictionaries give "kwa" for the spelling quatorze and "ka" for catorze. Whether Brazilians also say "ka" when they write quatorze is for a native speaker to decide. | [Wiktionary and Portal da Língua Portuguesa give "kwa"](http://www.portaldalinguaportuguesa.org/index.php?action=fonetica&region=lbx&act=details&id=25348) |
+
+### Could not verify
+
+- Everything here was checked on paper. No recording was listened to.
+- Infopédia blocked the script and the Priberam page gave no pronunciation, so Portugal's sounds rest on Wiktionary and, for the disputed words, the phonetic dictionary of the Portal da Língua Portuguesa.
+- Sentence-level sound in phrases (how words run together) was not checked. Only the separate words were.
+- Three usage notes in the sample rest on general knowledge, not on a page I opened: the 10% service charge in Brazil, what "um cafezinho" is, and leaving out "você" with strangers in Portugal.
+- Two points need a native Brazilian: how often people ask "Fala inglês?" without "você", and whether "quatorze" is said with "ka" or "kwa".
 
 ## Swedish
 
