@@ -265,6 +265,10 @@ Checked: 60 words, 30 phrases. 60 of 60 words had a dictionary entry, and the IP
 
 ## German
 
+> **Fixed on 24 December 2026:** the 1 confirmed mistake and the 2 found outside the sample: 3 cards. The whole German section was searched for the same three mistakes, and no other card has them. The tip for ei / ie and a rule for Austrian and Swiss words are added in docs/06-german.md. No sound file had to be made again.
+> **Still open:** "Servus" on the card `hallo` (UNSURE) waits for a native speaker. The recording of "das Billett" was not listened to: the Swiss voice may still stress the second part.
+> The text below shows the cards as they were before the fixes.
+
 Checked: 40 words, 30 phrases, 15 reading. All 18 nouns in the sample match Wiktionary for gender, and all 10 plurals shown are right. Of 181 different word pronunciations compared by script, 171 matched Wiktionary directly, 8 differed only in notation or in an accepted stress variant, and 2 had no entry. A second script compared the pronunciation signs with the Russian reading in 379 places across the whole language and found no real mismatch.
 
 **Full check: only part.** The sample is very clean: 1 mistake in 85 cards, and it is an incomplete tip, not a wrong word. But 2 of the 8 Austrian and Swiss notes in the whole language are wrong and 1 more is doubtful, so those notes and the 11 unsampled number rules are worth a short check.
@@ -273,20 +277,20 @@ Checked: 40 words, 30 phrases, 15 reading. All 18 nouns in the sample match Wikt
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
-| ei · ie (`ei-ie`, rule) | Читайте по второй букве | Читайте вторую букву по-английски (i = «ай», e = «ии») | The trick only works with the ENGLISH names of the letters: i is called “eye”, e is called “ee”. The card leaves that out. Read the Russian or German way, the second letter gives the opposite, wrong result: «и» for ei and «э» for ie. The sounds and the examples on the card are right. | [elon.io German grammar, Diphthongs (“Pronounce the digraph like the English name of its second letter”)](https://elon.io/grammar/german/pronunciation/diphthongs) |
+| ei · ie (`ei-ie`, rule) ✅ | Читайте по второй букве | Читайте вторую букву по-английски (i = «ай», e = «ии») | The trick only works with the ENGLISH names of the letters: i is called “eye”, e is called “ee”. The card leaves that out. Read the Russian or German way, the second letter gives the opposite, wrong result: «и» for ei and «э» for ie. The sounds and the examples on the card are right. | [elon.io German grammar, Diphthongs (“Pronounce the digraph like the English name of its second letter”)](https://elon.io/grammar/german/pronunciation/diphthongs) |
 
 ### Confirmed mistakes noticed outside the sample
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
-| der Feber (`februar`, alsoSaid note) | В Австрии, в разговоре. | В Австрии, особенно в официальных текстах. | The note says the word is conversational. Duden labels it “Austrian, especially official language”, and German Wiktionary calls it formal. | [Duden, Feber (also German Wiktionary, Feber)](https://www.duden.de/rechtschreibung/Feber) |
-| das Billett (`fahrkarte`, alsoSaid ipa (also soundEn, soundRu)) | /das bɪl.ˈjɛt/ | /das ˈbi.lɛt/ (soundEn BI-let, soundRu би́-лэт) | The word is marked as Swiss, but this is the pronunciation used in Germany. Duden says the Swiss mostly say it with the stress on the first syllable and without a “y” sound. | [Duden, Billett (“schweizerisch meist: [ˈbilɛt]”)](https://www.duden.de/rechtschreibung/Billett) |
+| der Feber (`februar`, alsoSaid note) ✅ | В Австрии, в разговоре. | В Австрии, особенно в официальных текстах. | The note says the word is conversational. Duden labels it “Austrian, especially official language”, and German Wiktionary calls it formal. | [Duden, Feber (also German Wiktionary, Feber)](https://www.duden.de/rechtschreibung/Feber) |
+| das Billett (`fahrkarte`, alsoSaid ipa (also soundEn, soundRu)) ✅ | /das bɪl.ˈjɛt/ | /das ˈbi.lɛt/ (soundEn BI-let, soundRu би́-лэт) | The word is marked as Swiss, but this is the pronunciation used in Germany. Duden says the Swiss mostly say it with the stress on the first syllable and without a “y” sound. | [Duden, Billett (“schweizerisch meist: [ˈbilɛt]”)](https://www.duden.de/rechtschreibung/Billett) |
 
 ### Unsure, outside the sample
 
 | Card | Now | Should be | Why | Source |
 |---|---|---|---|---|
-| Servus (`hallo`, alsoSaid ipa (also soundEn, soundRu)) | /ˈzɛʁ.vʊs/ | possibly /ˈsɛɐ̯.vʊs/, with «с» at the start | The word is marked as Austrian. Wiktionary gives the “z” sound as the standard form, but says Austria and Bavaria usually start it with “s”. Both exist, so a native speaker should decide which one to teach. | [Wiktionary, servus](https://en.wiktionary.org/wiki/servus) |
+| Servus (`hallo`, alsoSaid ipa (also soundEn, soundRu)) ⏸ | /ˈzɛʁ.vʊs/ | possibly /ˈsɛɐ̯.vʊs/, with «с» at the start | The word is marked as Austrian. Wiktionary gives the “z” sound as the standard form, but says Austria and Bavaria usually start it with “s”. Both exist, so a native speaker should decide which one to teach. | [Wiktionary, servus](https://en.wiktionary.org/wiki/servus) |
 
 ### Could not verify
 

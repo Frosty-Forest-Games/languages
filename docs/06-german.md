@@ -38,6 +38,9 @@ cards that have a regional note. The full variant system (master plan §12) can 
 | r at the end / -er | ɐ | uh (r almost silent) | а (лёгкое) |
 | final b / d / g | p / t / k | p / t / k | п / т / к (оглушение, как в русском) |
 
+**Tip for ei / ie:** say the **English** name of the second letter: ei → i ("eye"), ie → e ("ee").
+Always say that it is the English name: with the Russian or German names the tip gives the wrong sound.
+
 Stress: CAPS in `soundEn`, ´ in `soundRu`. It usually falls on the first syllable of the stem.
 
 ---
@@ -141,6 +144,9 @@ Azure voices: de-DE (default: Katja, Conrad); de-AT (Ingrid, Jonas) and de-CH (L
   Jänner, Feber, Billett, Fahrschein). The card shows a small 🇦🇹 Austria / 🇨🇭 Switzerland tag, and
   their audio uses the Austrian (Ingrid, Jonas) or Swiss (Leni, Jan) voice. This is a shared feature
   (master plan §4.1); the full variant system is not switched on.
+- **Regional words** get the region's own pronunciation and register, both looked up in Duden, not
+  guessed from the German form: Swiss Billett is /ˈbi.lɛt/ (in Germany /bɪl.ˈjɛt/), and Austrian Feber
+  is mostly official language, not conversational.
 - **Reading** has three decks: 🔤 Special letters (ä, ö, ü, ß), 🔡 Letter combinations (ei / ie,
   eu / au, sch / sp / st, ch, w / v / z / s / j, pf / qu / tsch / th) and 📏 Reading rules (long and
   short vowels, final devoicing, r sounds, endings, stress). They cover all of §2.
