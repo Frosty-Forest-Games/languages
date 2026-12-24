@@ -7,7 +7,7 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 - **CONFIRMED**: a source supports the finding, and it is named.
 - **UNSURE**: no source settles it. Ask a native speaker.
 
-> **Not finished yet.** Still to do: Norwegian Bokmål, Turkish, Armenian.
+> **Not finished yet.** Still to do: Turkish, Armenian.
 
 ## Summary
 
@@ -21,8 +21,9 @@ This is a report only: no card, language doc or audio file was changed. Georgian
 | Dutch | 84 | 4 | 2 | Only part |
 | Portuguese | 83 | 6 | 1 | No |
 | Swedish | 83 | 5 | 0 | No |
+| Norwegian (Bokmål) | 86 | 6 | 1 | Only part |
 | Danish | 89 | 22 | 2 | Only part |
-| **Total** | **824** | **69** | **10** | |
+| **Total** | **910** | **75** | **11** | |
 
 A card with both kinds of finding is counted once, under confirmed.
 
@@ -436,6 +437,70 @@ Checked: 40 words, 30 phrases, 13 reading. All 12 nouns with forms in the sample
 - How best to show the difference between u and y in Russian letters needs a native speaker (already marked as a doubt).
 - Practical and cultural remarks were judged by reading, not looked up: free tap water in cafés, paying by card almost everywhere, 112 for emergencies, Midsummer, fredagsmys.
 - The pages of the Swedish Academy dictionaries (svenska.se) opened without their content, so they were not used as a source.
+
+## Norwegian (Bokmål)
+
+Checked: 40 words, 30 phrases, 16 reading. All 146 different words in the sample that have a pronunciation were compared by script with the NST lexicon (every one had an entry; only måned, øl and smør differ), and most also with NAOB or Wiktionary. For cards outside the sample, the pronunciations were compared the same way, but the other fields were only skimmed.
+
+**Full check: only part.** The words and phrases are good: 1 mistake in 70 cards. The reading rules need corrections (5 of 16 cards, plus 1 unsure). The pronunciation of the whole language has now been compared by script, so fixing the listed cards and adding exceptions to the reading rules should be enough.
+
+### Confirmed mistakes
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| måned (`maned`, ipa) | /ˈmoː.nət/ | /ˈmoː.nəd/ (soundEn "MOH-ned", soundRu "моо́-нэд"; remove the note "Конечная {{d\|т}} звучит как «т»") | The final d is said as "d" (or dropped), not as "t". The note teaching "d sounds like t" is wrong too. NAOB lists a "t" only in two different shortened forms ("må:ənt", "må:ntə"). | [NAOB (Norwegian Academy dictionary); also Wiktionary and the NST pronunciation lexicon of the National Library](https://naob.no/ordbok/m%C3%A5ned) |
+| øl (`o-slash`, examples) | /øːl/ | /œl/ (soundRu "ёл"). The rule text also has "ёёл". Use another word to show the long ø, for example sjø or kjøre. | The word for "beer" has a short vowel. Wiktionary calls the long one dated. The card uses it as its main example of a long ø. | [NAOB [øl:]; also Wiktionary and the NST lexicon](https://naob.no/ordbok/%C3%B8l_2) |
+| smør (`o-slash`, examples) | /smøːr/ | /smœr/ (soundRu "смёр") | The word for "butter" has a short vowel. Only the verb form "smør!" (spread!) has a long one. | [NAOB [smør:]; also the NST lexicon (noun short, verb long)](https://naob.no/ordbok/sm%C3%B8r) |
+| æ (`ae`, rule) | Так же звучит {{e\|э}} перед {{r\|р}} | Say "often, but not always", and list exceptions: mer, ser, flere and dere have a closed long "e" (/meːr/, /seːr/, /ˈfleːrə/, /ˈdeːrə/). | The rule is given without exceptions, but some of the most common words break it. The app itself writes dere as /ˈdeː.rə/. | [NAOB (mer, flere, dere); Wikipedia, Norwegian phonology, names "ser" as an exception](https://naob.no/ordbok/mer) |
+| d (`silent`, rule) | на конце после гласной | Say "often" and list exceptions where the final d is heard: tilbud, nød, måned. | The final d is silent in god, med and ned, but many words keep it. The app itself teaches tilbud ("ти́л-бююд") and nød ("нёёд") with a spoken d. | [NAOB (nød [nø:d], tilbud); NST lexicon](https://naob.no/ordbok/n%C3%B8d) |
+| k + øy (`kj-sound`, rule) | {{øy\|ёй}} | Remove øy from this list. It can stay on the sj-sound card, where skøyte fits. | In Bokmål, k before øy stays hard: køye (bunk bed) is said with a normal "k". The NST lexicon has no Bokmål word with the soft sound here. The rule for i, y and ei is fine, though keiser (emperor) usually has a hard k. | [NAOB [køi`ə]; also the NST lexicon](https://naob.no/ordbok/k%C3%B8ye_2) |
+| meg, deg, seg (`irregular`, rule) | «май», «дай», «сай» | «мэй», «дэй», «сэй» | The rule gives two different readings for the same words. "мэй, дэй, сэй" is right, as in the rest of the app. "май" is how the month mai sounds. | [NAOB [mæi], [dæi], [sæi]](https://naob.no/ordbok/meg) |
+
+### Unsure: ask a native speaker
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| y (`y`, rule) | Губы для {{y\|юю}} сжаты сильнее, чем для {{u\|юю}} | Probably drop this sentence. | Sources do not agree on this. Some describe the lips as pushed forward for y and pressed together for u, which is the opposite of the card. | [Wikipedia, Norwegian phonology (says descriptions differ)](https://en.wikipedia.org/wiki/Norwegian_phonology) |
+
+### Repeated mistakes (script count over the whole language)
+
+| Problem | Cards | Which |
+|---|---|---|
+| hvor and hvordan written with a long "oo" (вуур, вуу́-дан) instead of a short one. The phrases have it right, so the app contradicts itself. | 4 of all 283 Norwegian cards | `hvor`, `hvordan`, `hvor-mye`, `hvordan-gar-det` |
+| Two-part numbers (21, 35, 49 ...) stressed on the tens instead of the units. Number practice builds 21-99 from the same pieces (data/no/number-parts.json), so all 72 such numbers there also carry a stress mark on the tens. | 3 of all 283 Norwegian cards | `rule-tens-units`, `rule-years`, `rule-prices` |
+
+### Confirmed mistakes noticed outside the sample
+
+| Card | Now | Should be | Why | Source |
+|---|---|---|---|---|
+| kort (`kort`, ipa) | /kʊʈ/ | /kɔʈ/ (soundEn "kot", soundRu "кот"; forms "эт кот", "ко́-тэ", "кот") | The word for "card" has an "o" sound, not "oo". The app has it right in the phrase "Kan jeg betale med kort?" and on the reading card about r. | [NAOB [kårt]; also Wiktionary /kɔʈ/ and the NST lexicon](https://naob.no/ordbok/kort_1) |
+| når (`nar`, ipa) | /noːr/ | /nɔr/ (soundEn "nor", soundRu "нор") | The word for "when" has a short vowel. The app has it right in the phrase "Når åpner dere?". | [NAOB [når:]; also Wiktionary /nɔɾ/ and the NST lexicon](https://naob.no/ordbok/n%C3%A5r) |
+| hvor (`hvor`, ipa) | /ʋuːr/ | /ʋʊr/ (soundRu "вур") | The vowel is short. The phrases in the app already have it right. | [NAOB [vor:]; also Wiktionary /ʋʊɾ/ and the NST lexicon](https://naob.no/ordbok/hvor) |
+| hvor mye (`hvor-mye`, ipa) | /ʋuːr ˈmyː.ə/ | /ʋʊr ˈmyː.ə/ (soundRu "вур мюю́-э"; the same in the note: "вур ма́нг-э") | The vowel in hvor is short. | [NAOB [vor:]](https://naob.no/ordbok/hvor) |
+| hvordan (`hvordan`, ipa) | /ˈʋuː.ɖɑn/ | /ˈʋʊ.ɖɑn/ (soundRu "ву́-дан") | The first vowel is short. The phrase "Hvordan kommer jeg til sentrum?" already has it right. | [Wiktionary [ʋʊɖɑn]; also NAOB and the NST lexicon](https://en.wiktionary.org/wiki/hvordan) |
+| hvordan går det? (`hvordan-gar-det`, ipa) | /ˈʋuː.ɖɑn ˈɡoː.ɖe/ | /ˈʋʊ.ɖɑn ˈɡoː.ɖe/ (soundRu "ву́-дан гоо́-дэ"; the same in the note) | The first vowel in hvordan is short. | [Wiktionary [ʋʊɖɑn]; also NAOB and the NST lexicon](https://en.wiktionary.org/wiki/hvordan) |
+| fortsatt (`fortsatt`, ipa) | /ˈfʊʈ.sɑt/ | /ˈfɔʈ.ʂɑt/ (soundEn "FOT-shat", soundRu "фо́т-шат") | The first vowel is "o", not "oo". In Eastern speech the s after rt also becomes "sh". | [NAOB [få´rtsat] for the vowel; Wiktionary (Urban East) and the NST lexicon for "sh"](https://naob.no/ordbok/fortsatt) |
+| tjueen, trettifem, førtito, nittini (`rule-tens-units`, examples) | /ˈçʉː.ə.eːn/ | Stress on the last part: /çʉ.ə.ˈeːn/, /trɛ.tɪ.ˈfɛm/, /fœ.ʈɪ.ˈtuː/, /nɪ.tɪ.ˈniː/ (soundRu "хюю-э-ээ́н", "трэ-ти-фэ́м" and so on) | In numbers like 21 or 35 the main stress is on the units, not on the tens. All four examples and tjuefem in the rule have it on the tens. | [NST pronunciation lexicon (National Library of Norway): all such numbers looked up have the stress at the end](https://www.nb.no/sbfil/leksikalske_databaser/leksikon/no.leksikon.tar.gz) |
+| åttisju, tjuefire (`rule-years`, examples) | ˈɔ.tɪ.ʂʉː/ | ɔ.tɪ.ˈʂʉː/, and likewise çʉ.ə.ˈfiː.rə for tjuefire | Same problem: the main stress is on the units. | [NST pronunciation lexicon (National Library of Norway)](https://www.nb.no/sbfil/leksikalske_databaser/leksikon/no.leksikon.tar.gz) |
+| førtini (`rule-prices`, examples) | /ˈfœ.ʈɪ.niː ˈnɪ.tɪ/ | /fœ.ʈɪ.ˈniː ˈnɪ.tɪ/ (soundRu "фё-ти-нии́ ни́-ти") | Same problem: the main stress is on the units. | [NST pronunciation lexicon (National Library of Norway)](https://www.nb.no/sbfil/leksikalske_databaser/leksikon/no.leksikon.tar.gz) |
+| i dag (`i-dag`, context) | Пишут и слитно: {{idag\|и-даа́г\|сегодня}} | Say that only the two-word spelling "i dag" is standard Bokmål. | The official dictionary has only "i dag". It has no entry for "idag", so the note should not offer it as an equal spelling. | [Bokmålsordboka (ordbøkene)](https://ord.uib.no/bm/article/118063.json) |
+| fjerde (`fjerde`, context) | «фьяа́-рэ» | «фяэ́-рэ», as in the card's own reading | The note gives a different vowel ("a") from the card's own reading. The vowel is an open "e". | [NAOB [fjæ:`rə]](https://naob.no/ordbok/fjerde) |
+
+### Doubts on the cards that a source now settles
+
+- `salg`: The final g in salg is spoken: [salg]. The card is right. (NAOB, https://naob.no/ordbok/salg; Wiktionary /sɑlɡ/)
+- `irregular`: The standard readings are de /diː/ and dem /dɛm/, as on the card. How often people in Oslo say "dom" was not checked. (NAOB (de), https://naob.no/ordbok/de; Wiktionary (de, dem))
+- `kj-sound`: Younger speakers in Oslo, Bergen and Stavanger do merge this sound with "sh", as the note says. (Wikipedia, Norwegian phonology, citing Kristoffersen 2000: https://en.wikipedia.org/wiki/Norwegian_phonology)
+- `pitch-accent`: The melodies are marked correctly: bønder has tone 1 and bønner tone 2. Whether the recorded voice makes the difference was not checked. (Wiktionary, https://en.wiktionary.org/wiki/b%C3%B8nder; NST lexicon)
+
+### Could not verify
+
+- The audio was not listened to.
+- Phrases: single words were checked against dictionaries. Stress and vowel length in whole sentences, and how natural the 30 phrases sound, were judged without a source.
+- The four Nynorsk examples (ikkje, eg, kva, kvar) match the NST lexicon, but were not checked in a Nynorsk dictionary.
+- Notes about customs (coffee drinking, free tap water in cafés, how common Nynorsk is in the west) were not checked against a source.
+- The kontanter note says cash is not taken everywhere. Since 1 October 2024 staffed shops must accept it, but vending machines and unstaffed shops are exempt (Norges Bank), so the note was not counted as a mistake.
+- The stress in numbers like 21 rests on one source, the NST lexicon. NAOB and Wiktionary have no entries for these numbers.
 
 ## Danish
 
